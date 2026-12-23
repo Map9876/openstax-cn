@@ -1,5 +1,41 @@
-# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v6（CI 唯一调度器 + 事件驱动多角色接力 + 零汇报 + 大批量翻译）
+# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v7（CI 唯一调度器 + 事件驱动多角色接力 + 零汇报 + 大批量翻译）
 # 角色定义见 .cnb/settings.yml，执行规格见 docs/guides/，调度状态见 docs/ops/
+.auto_merge: &auto_merge
+  lock: &auto_merge_lock
+    key: npc-auto-merge-$CNB_PULL_REQUEST_IID
+    expires: 1800
+    wait: false
+  runner: &auto_merge_runner
+    cpus: 2
+  docker: &auto_merge_docker
+    image: node:20
+  stages: &auto_merge_stages
+    - name: auto-merge-gate
+      imports: https://cnb.cool/kfc50/OpenStax-cn-secrets/-/blob/main/auto-merge.yml
+      script: |
+        set -e
+        git config user.name cnb
+        git config user.email cnb@noreply.cnb.cool
+        node tools/auto-merge.mjs
+
+.progress: &progress
+  lock: &progress_lock
+    key: npc-progress-sync
+    expires: 600
+    wait: true
+    timeout: 600
+    cancel-in-wait: false
+  runner: &progress_runner
+    cpus: 2
+  docker: &progress_docker
+    image: node:20
+  stages: &progress_stages
+    - name: progress-sync
+      script: |
+        set -e
+        git config user.name cnb
+        git config user.email cnb@noreply.cnb.cool
+        node tools/progress.mjs
 
 $:
   vscode:
@@ -28,14 +64,12 @@ $:
             node tools/check-relay.mjs
             node tools/check-site.mjs
 
-  # 唯一调度入口：事件驱动，不轮询。只放行「工作模式派工」和「合并后收尾」两类评论
+  # 唯一 NPC 入口：门禁校验 main 上的签发记录，历史/重复评论直接短路
   issue.comment@npc:
     - lock:
         key: npc-issue-$CNB_ISSUE_IID
         expires: 7200
-        wait: true
-        timeout: 7200
-        cancel-in-wait: false
+        wait: false
       runner:
         cpus: 2
       docker:
@@ -49,86 +83,20 @@ $:
           type: npc:go
 
   pull_request.comment@npc:
-    - lock:
-        key: npc-pr-$CNB_PULL_REQUEST_IID
-        expires: 7200
-        wait: true
-        timeout: 7200
-        cancel-in-wait: false
-      runner:
-        cpus: 2
-      docker:
-        image: cnbcool/default-npc:latest
-      stages:
-        - name: dispatch-gate
+    - stages:
+        - name: noop
           script: |
-            set -e
-            node tools/dispatch-gate.mjs
-        - name: npc-go
-          type: npc:go
+            echo 'noop: PR comments do not trigger NPC'
 
 main:
-  # 全自动 PR 合并：PR 创建 / 可合并时触发，校验通过自动 rebase + 合并
   pull_request:
-    - lock: &auto_merge_lock
-        key: npc-auto-merge-$CNB_PULL_REQUEST_IID
-        expires: 1800
-        wait: false
-      runner: &auto_merge_runner
-        cpus: 2
-      docker: &auto_merge_docker
-        image: node:20
-      stages: &auto_merge_stages
-        - name: auto-merge-gate
-          imports: https://cnb.cool/kfc50/OpenStax-cn-secrets/-/blob/main/auto-merge.yml
-          script: |
-            set -e
-            git config user.name cnb
-            git config user.email cnb@noreply.cnb.cool
-            node tools/auto-merge.mjs
+    - *auto_merge
 
   pull_request.mergeable:
-    - lock: *auto_merge_lock
-      runner: *auto_merge_runner
-      docker: *auto_merge_docker
-      stages: *auto_merge_stages
+    - *auto_merge
 
-  # 合并后由 CI 无 AI 登记进度、滚动承接 Issue、推进下一大批；再以工作模式派 Translator
   pull_request.merged:
-    - lock:
-        key: npc-progress-sync
-        expires: 600
-        wait: true
-        timeout: 600
-        cancel-in-wait: false
-      runner:
-        cpus: 2
-      docker:
-        image: node:20
-      stages:
-        - name: progress-sync
-          script: |
-            set -e
-            git config user.name cnb
-            git config user.email cnb@noreply.cnb.cool
-            node tools/progress.mjs
+    - *progress
 
-  # 仅作补漏（默认每 30 分钟一轮）：若已有大批翻译在跑或队列空闲则直接结束
   "crontab: */30 * * * *":
-    - lock:
-        key: npc-progress-sync
-        expires: 600
-        wait: true
-        timeout: 600
-        cancel-in-wait: false
-      runner:
-        cpus: 2
-      docker:
-        image: node:20
-      stages:
-        - name: progress-sync
-          script: |
-            set -e
-            git config user.name cnb
-            git config user.email cnb@noreply.cnb.cool
-            node tools/progress.mjs
+    - *progress

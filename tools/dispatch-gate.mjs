@@ -1,28 +1,55 @@
-// 事件驱动派工门禁：只放行 CI 发出的当前 Issue 派工评论，其余历史/汇报评论直接短路退出
-// 运行在 issue.comment@npc / pull_request.comment@npc 的 npc:go 之前；exit 1 终止构建
+// 派工门禁：只允许当前承接 Issue 上、由权威 CI 签发的唯一有效派工触发 NPC
+// 全部判断均来自权威 main（origin/main）与平台 NPC 调用记录，exit 1 直接短路，杜绝重复与历史评论自激
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 
 const body = process.env.CNB_COMMENT_BODY || process.env.CNB_NPC_TRIGGER_CONTENT || '';
 const role = process.env.CNB_NPC_NAME || process.env.CNB_BUILD_USER_NPC_NAME || '';
-const gate = JSON.parse(fs.readFileSync('docs/ops/config.json', 'utf8'));
-const activeIssue = Number(JSON.parse(fs.readFileSync('docs/ops/queue.json', 'utf8')).issue);
-const marker = gate.dispatch_marker || '【派工】';
+const event = process.env.CNB_EVENT || '';
+const iid = String(process.env.CNB_ISSUE_IID || process.env.CNB_PULL_REQUEST_IID || '');
+const commentId = String(process.env.CNB_COMMENT_ID || '');
+const token = process.env.CNB_TOKEN_FOR_WORKBUDDYCODE || process.env.CNB_TOKEN;
+const endpoint = process.env.CNB_API_ENDPOINT || 'https://api.cnb.cool';
+const repo = process.env.CNB_REPO_SLUG;
 
-// 从权威 main 读取 queue.json，避免构建在旧 sha 上拿到过期 activeIssue
-const latest = (() => {
-  try { return JSON.parse(execFileSync('git', ['show', 'origin/main:docs/ops/queue.json'], { encoding: 'utf8' })).issue; }
-  catch { return activeIssue; }
-})();
-const currentIssue = Number(latest) || activeIssue;
+const mainFile = (p) => execFileSync('git', ['show', `origin/main:${p}`], { encoding: 'utf8' });
+const deny = (reason) => { console.log(`dispatch-gate: deny (${reason})`); process.exit(1); };
 
-const isDispatch = (role === 'Dispatcher' || role === 'Translator' || role === 'Closeout')
-  && body.includes(marker)
-  && /@kfc50\/OpenStax-cn\((Translator|Closeout)\)/.test(body)
-  && (currentIssue ? body.includes(`Ref #${currentIssue}`) : true);
+if (!['issue.comment@npc', 'pull_request.comment@npc'].includes(event)) deny(`event=${event}`);
+if (!commentId || !iid) deny('missing comment/issue context');
 
-if (!isDispatch) {
-  console.log(`dispatch-gate: skip (not an active dispatch, issue=#${currentIssue})`);
-  process.exit(1);
+const cfg = JSON.parse(mainFile('docs/ops/config.json'));
+const queue = JSON.parse(mainFile('docs/ops/queue.json'));
+const batches = JSON.parse(mainFile('docs/ops/batches.json'));
+const marker = cfg.dispatch_marker || '【派工】';
+const activeIssue = String(queue.issue || '');
+const next = (batches.pending || [])[0];
+
+if (event !== 'issue.comment@npc' || iid !== activeIssue) deny(`not active issue #${activeIssue}`);
+if (!next) deny('no pending batch');
+if (!body.includes(marker) || !body.includes(`承接 ${next.id}（`)) deny('not current batch dispatch');
+
+const target = body.match(/@kfc50\/OpenStax-cn\((Translator|Closeout)\)/)?.[1];
+if (!target || role !== 'Dispatcher') deny(`role=${role} target=${target || 'none'}`);
+if (!body.includes(`Ref #${activeIssue}`)) deny('missing Ref');
+
+// 权威签发记录是续跑令牌：由 CI 写入 main，保证一条派工只对应一次真实 NPC 运行
+const receipt = next.dispatch_receipt;
+if (!receipt || String(receipt.issue) !== activeIssue || String(receipt.batch) !== next.id
+    || String(receipt.comment_id) !== commentId || receipt.role !== target) {
+  deny('no matching main dispatch receipt');
 }
-console.log(`dispatch-gate: allow ${role} -> ${body.match(/@kfc50\/OpenStax-cn\((Translator|Closeout)\)/)[1]}`);
+
+const api = (path) => {
+  const raw = execFileSync('curl', ['-sS', '-H', `Authorization: Bearer ${token}`,
+    '-H', 'Accept: application/vnd.cnb.api+json', `${endpoint}/${repo}/${path}`], { encoding: 'utf8' });
+  try { return JSON.parse(raw); } catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
+};
+const obs = api('npc-observability/actions?page_size=100');
+const items = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
+const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
+  && x.npc_name === target && x.work_mode === 1 && x.status === 0);
+// 仅允许签发时的那一次调用；同批重复评论/重放均无签发记录，且调用记录必须唯一
+if (match.length !== 1 || match[0].create_time !== receipt.create_time) deny('dispatch already consumed or not observed');
+
+console.log(`dispatch-gate: allow ${next.id} ${target} on #${activeIssue} (comment=${commentId})`);

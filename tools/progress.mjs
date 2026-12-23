@@ -2,9 +2,10 @@
 // 由 main 的 pull_request.merged 与 crontab: */30 * * * * 驱动；全局单锁串行，不建 PR、不评论汇报（只发派工评论）
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 
 const root = process.cwd();
+const ws = process.env.CNB_BUILD_WORKSPACE || root;
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 const write = (p, s) => fs.writeFileSync(path.join(root, p), s);
 const json = (p) => JSON.parse(read(p));
@@ -14,6 +15,16 @@ const now = () => new Date().toISOString();
 const run = (cmd, args = []) => {
   try { return execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); }
   catch (e) { throw new Error(`${cmd} ${args.join(' ')} failed:\n${e.stdout || ''}${e.stderr || ''}`); }
+};
+
+// 先对齐权威 main，拿最新签发状态；避免旧快照重复派工
+run('git', ['fetch', 'origin', 'main']);
+run('git', ['checkout', '-B', 'main', 'origin/main']);
+
+const inRepo = (cmd, args) => {
+  const r = spawnSync(cmd, args, { cwd: ws, encoding: 'utf8' });
+  if (r.status !== 0) throw new Error(`${cmd} ${args.join(' ')} failed:\n${r.stdout || ''}${r.stderr || ''}`);
+  return r.stdout;
 };
 
 const cfg = json('docs/ops/config.json');
@@ -50,7 +61,7 @@ run('node', ['--check', 'src/js/app.js', 'src/js/i18n.js', 'src/js/render.js']);
 const lines = read('PROGRESS.md').split('\n');
 const pct = (b) => (b.page_count ? (b.translated_pages / b.page_count * 100).toFixed(2) : '0.00');
 const coverage = '教材覆盖：' + registry.books.map((b) => `${b.slug} ${b.translated_pages}/${b.page_count}（${pct(b)}%）`).join('、');
-const arch = `- 架构 v6：唯一调度器 + 事件驱动多角色接力、零汇报、大批量并发翻译、PR 流水线自动合并；当前批次 ${queue.current}（承接 Issue #${queue.issue}）`;
+const arch = `- 架构 v7：唯一调度器 + 事件驱动多角色接力、零汇报、大批量并发翻译、PR 流水线自动合并；当前批次 ${queue.current}（承接 Issue #${queue.issue}）`;
 for (let i = 0; i < lines.length; i++) {
   if (lines[i].startsWith('- 教材覆盖：')) lines[i] = coverage;
   if (lines[i].startsWith('- 架构 v')) lines[i] = arch;
@@ -63,12 +74,25 @@ const done = (b) => b.slugs.every((s) => translated[b.book]?.includes(s));
 for (const b of batches.pending || []) {
   if (done(b)) {
     b.state = 'completed';
+    delete b.dispatch_receipt;
     if (!batches.completed.some((x) => x.id === b.id)) batches.completed.push(b);
   }
 }
 batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed');
 
-// 权威状态先提交 main，再发外部副作用（建 Issue / 派工评论）；顺序不可颠倒
+// 权威状态先提交 main，再发外部副作用；CI 侧失败可安全重试
+const call = (repo && token) ? api : null;
+const getComments = (issue) => {
+  if (!call) return null;
+  const c = call('GET', `issues/${issue}/comments?page_size=100`);
+  return Array.isArray(c) ? c : (c && !c.errcode ? (c.data || []) : null);
+};
+const getActions = () => {
+  if (!call) return [];
+  const c = call('GET', 'npc-observability/actions?page_size=100');
+  return Array.isArray(c) ? c : (c && !c.errcode ? (c.items || c.data || []) : []);
+};
+
 const persistState = () => {
   const files = ['docs/ops/queue.json', 'docs/ops/heartbeat.json', 'docs/ops/batches.json', 'PROGRESS.md', registryPath,
     ...registry.books.map((b) => `data/books/${b.slug}/toc.json`)];
@@ -77,30 +101,9 @@ const persistState = () => {
     run('git', ['commit', '-m', `chore(progress): sync state ${queue.current || 'idle'} on #${queue.issue}`]);
     run('git', ['push', '--force-with-lease', 'origin', 'HEAD:main']);
     console.log(`progress: state committed to main (issue=#${queue.issue})`);
+  } else {
+    console.log('progress: state unchanged on main');
   }
-};
-
-const token = process.env.CNB_TOKEN_FOR_WORKBUDDYCODE || process.env.CNB_TOKEN;
-const repo = process.env.CNB_REPO_SLUG;
-const endpoint = process.env.CNB_API_ENDPOINT || 'https://api.cnb.cool';
-// 显式区分 API 路径：建 Issue 与发评论端点不同，禁止用 POST '' 推断
-const api = (method, urlPath, body) => {
-  if (!repo || !token) return null;
-  const url = urlPath.startsWith('http') ? urlPath : `${endpoint}/${repo}/-/${urlPath.replace(/^\/+/, '')}`;
-  const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
-    '-H', 'Accept: application/vnd.cnb.api+json'];
-  if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
-  args.push(url);
-  const raw = run('curl', args);
-  try { return JSON.parse(raw); }
-  catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
-};
-
-const call = (repo && token) ? api : null;
-const getComments = (issue) => {
-  if (!call) return null;
-  const c = call('GET', `issues/${issue}/comments?page_size=100`);
-  return Array.isArray(c) ? c : (c && !c.errcode ? (c.data || []) : null);
 };
 
 // 承接 Issue 滚动：达阈值先建「承接自 #N」新 Issue、切 queue.issue、关闭旧 Issue；幂等
@@ -146,12 +149,6 @@ if (call) {
 
 const next = batches.pending[0] || null;
 const marker = cfg.dispatch_marker || '【派工】';
-// 滚动后重读当前 Issue 评论再判重：同批次在同一承接 Issue 已有派工评论即视为已派工
-const comments = getComments(queue.issue) || [];
-const activeDispatched = (batchId) => comments.some((c) => {
-  const body = c.body || '';
-  return body.includes(marker) && body.includes(`承接 ${batchId}（`) && !body.includes('【收尾】');
-});
 
 if (next) {
   next.issue = queue.issue;
@@ -161,26 +158,46 @@ if (next) {
   saveJson('docs/ops/queue.json', queue);
   saveJson('docs/ops/batches.json', batches);
   saveJson('docs/ops/heartbeat.json', {
-    last_run_at: now(),
-    last_action: 'dispatch',
-    last_issue: queue.issue,
-    last_role: 'Translator',
-    last_n: next.id,
+    last_run_at: now(), last_action: 'dispatch', last_issue: queue.issue, last_role: 'Translator', last_n: next.id,
   });
   persistState();
-  if (call && !activeDispatched(next.id)) {
+
+  const actions = getActions();
+  const active = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
+    && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
+    && (x.create_time || '') >= (next.dispatched_at || ''));
+  if (next.dispatch_receipt || active) {
+    if (!next.dispatched_at) {
+      next.dispatched_at = active?.create_time || now();
+      saveJson('docs/ops/batches.json', batches);
+      persistState();
+    }
+    console.log(`progress: ${next.id} already dispatched on #${queue.issue}, skip`);
+  } else if (call) {
     const body = `${marker} @kfc50/OpenStax-cn(Translator)\n`
       + `承接 ${next.id}（工作模式）：一次翻译 ${next.slugs.length} 页，book=${next.book}。\n`
       + `slugs: ${next.slugs.join(' ')}\n`
       + `目标：按段落级 block id 产出 data/books/${next.book}/pages/<slug>.json 与 data/translations/${next.book}/<slug>.json，同步 translated_pages；四份 check 与 node --check 全绿。\n`
       + `分支：npc/translator/${next.id}-${next.book}-batch\n`
-      + `交付：提交并建 PR（正文含 Ref: #${queue.issue}；派工 Ref #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
-    // cnb-cli --work-mode 会同时设置 work_mode 与 repo-npc-start:rw；裸 curl 派工不会触发 NPC
-    try {
-      run('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue), '--work-mode', '--body', body]);
-      console.log(`progress: dispatched ${next.id} (${next.slugs.length} pages) on #${queue.issue}`);
-    } catch (e) {
-      console.warn(`progress: dispatch failed (${e.message}), retry next run`);
+      + `交付：提交并建 PR（正文含 Ref: #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
+    const r = inRepo('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue),
+      '--work-mode', '--body', body]);
+    const commentId = String(r.match(/"id"\s*:\s*"?(\d{10,})"?/)?.[1] || '');
+    if (!commentId) {
+      console.warn('progress: dispatch failed (no comment id), retry next run');
+    } else {
+      const issuedAt = now();
+      const after = getActions().find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
+        && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
+        && (x.create_time || '') >= issuedAt.slice(0, 10));
+      next.dispatched_at = issuedAt;
+      next.dispatch_receipt = {
+        issue: queue.issue, batch: next.id, comment_id: commentId, role: 'Translator',
+        create_time: after?.create_time || issuedAt,
+      };
+      saveJson('docs/ops/batches.json', batches);
+      persistState();
+      console.log(`progress: dispatched ${next.id} (${next.slugs.length} pages) on #${queue.issue} (comment=${commentId})`);
     }
   }
 } else {

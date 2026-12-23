@@ -1,4 +1,4 @@
-// 架构 v6 门禁：CI 唯一调度器、事件驱动多角色接力、零汇报、大批量翻译、PR 自动合并
+// 架构 v7 门禁：CI 唯一调度器、事件驱动多角色接力、零汇报、大批量翻译、PR 自动合并
 import fs from 'node:fs';
 
 const yml = fs.readFileSync('.cnb.yml', 'utf8');
@@ -44,18 +44,20 @@ const checks = [
   ['push fail-fast', /set -e/.test(push)],
   ['push static checks', ['check-data', 'check-plan-docs', 'check-relay', 'check-site']
     .every((n) => push.includes(`node tools/${n}.mjs`))],
-  ['event-driven npc gate', [npcEvent, prNpcEvent].every((t) =>
-    /key:\s*npc-(issue|pr)-\$CNB_/.test(t) && /node tools\/dispatch-gate\.mjs/.test(t)
-    && /type:\s*npc:go/.test(t))],
-  ['auto-merge gate', (main.get('pull_request') || '').includes('node tools/auto-merge.mjs')
+  ['single NPC gate', /key:\s*npc-issue-\$CNB_ISSUE_IID/.test(npcEvent)
+    && /wait:\s*false/.test(npcEvent) && /node tools\/dispatch-gate\.mjs/.test(npcEvent)
+    && /type:\s*npc:go/.test(npcEvent) && /noop/.test(prNpcEvent)
+    && !/type:\s*npc:go/.test(prNpcEvent)],
+  ['auto-merge gate', yml.includes('node tools/auto-merge.mjs')
     && yml.includes('OpenStax-cn-secrets')
-    && /stages:\s*\*auto_merge_stages/.test(main.get('pull_request.mergeable') || '')],
-  ['merged + fallback progress', merged.includes('node tools/progress.mjs')
-    && progressCron.includes('node tools/progress.mjs')
-    && /key:\s*npc-progress-sync/.test(merged) && /key:\s*npc-progress-sync/.test(progressCron)
-    && [merged, progressCron].every((t) => /wait:\s*true/.test(t) && /timeout:\s*600/.test(t))],
+    && /-\s*\*auto_merge/.test(main.get('pull_request') || '')
+    && /\*auto_merge/.test(main.get('pull_request.mergeable') || '')],
+  ['merged + fallback progress', yml.includes('node tools/progress.mjs')
+    && /key:\s*npc-progress-sync/.test(yml)
+    && /wait:\s*true/.test(yml) && /timeout:\s*600/.test(yml)
+    && /\*progress/.test(merged) && /\*progress/.test(progressCron)],
   ['no 5/15min polling', !/crontab: \*\/5 |crontab: \*\/15 |crontab: \*\/3 /.test(yml)],
-  ['config v6', cfg.issue_max_comments === 40
+  ['config v7', cfg.issue_max_comments === 40
     && cfg.relay_interval_minutes === 30 && cfg.auto_merge === true
     && cfg.auto_merge_style === 'pull-request' && cfg.closeout_batch === true
     && Number.isInteger(cfg.batch_size) && cfg.batch_size >= 12 && cfg.batch_size <= 20
@@ -68,11 +70,11 @@ const checks = [
   ['zero-report rules', (() => {
     const blocks = settings.split(/^\s*- name:\s*/m).slice(1);
     return blocks.length === 3 && blocks.every((b) => /不评论|不写任何评论/.test(b)
-      && /不 @|不写任何评论/.test(b) && /不手工合并 PR/.test(b));
+      && (/不 @|不写任何评论/.test(b)) && (/不手工合并 PR|不合并 PR/.test(b)));
   })()],
-  ['dispatcher active-issue gate', /origin\/main:docs\/ops\/queue\.json/.test(gate)
-    && /CNB_COMMENT_BODY/.test(gate)
-    && /dispatch_marker/.test(gate) && /Ref #/.test(gate)
+  ['signed dispatch gate', /mainFile\('docs\/ops\/batches\.json'\)/.test(gate)
+    && /CNB_COMMENT_ID/.test(gate) && /dispatch_receipt/.test(gate)
+    && /npc-observability\/actions/.test(gate) && /match\.length\s*!==\s*1/.test(gate)
     && /process\.exit\(1\)/.test(gate)],
   ['event-driven rollover rule', docs.every((t) => t.includes('issue_max_comments') && t.includes('承接自 #'))
     && /40/.test(read('docs/ops/README.md'))],
@@ -85,10 +87,13 @@ const checks = [
     && /saveJson\('docs\/ops\/batches\.json'/.test(progress)
     && /comment_count/.test(progress) && /state:\s*'closed'/.test(progress)
     && /承接自 #/.test(progress) && /call\('POST', 'issues',/.test(progress)
-    && /cnb', \['issues', 'comment'/.test(progress)
-    && /activeDispatched/.test(progress) && /persistState\(\)/.test(progress)
+    && /'issues', 'comment'/.test(progress)
+    && /dispatch_receipt/.test(progress) && /npc-observability\/actions/.test(progress)
+    && /checkout', '-B', 'main', 'origin\/main'/.test(progress)
+    && /CNB_BUILD_WORKSPACE/.test(progress) && /spawnSync/.test(progress)
+    && /persistState\(\)/.test(progress)
     && /【派工】/.test(progress)],
-  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 6 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
+  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 7 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
   ['rollover batches', (() => {
     const b = json('docs/ops/batches.json');
@@ -98,7 +103,7 @@ const checks = [
   })()],
   ['batch state', (() => {
     const b = json('docs/ops/batches.json');
-    return b.version === 6 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
+    return b.version === 7 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
       && b.pending.every((x) => x.id && x.book && Array.isArray(x.slugs) && x.slugs.length === cfg.batch_size && x.issue > 0 && x.state);
   })()],
 ];
