@@ -86,10 +86,11 @@ const endpoint = process.env.CNB_API_ENDPOINT || 'https://api.cnb.cool';
 // 显式区分 API 路径：建 Issue 与发评论端点不同，禁止用 POST '' 推断
 const api = (method, urlPath, body) => {
   if (!repo || !token) return null;
+  const url = urlPath.startsWith('http') ? urlPath : `${endpoint}/${repo}/-/${urlPath.replace(/^\/+/, '')}`;
   const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
     '-H', 'Accept: application/vnd.cnb.api+json'];
   if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
-  args.push(urlPath.startsWith('http') ? urlPath : `${endpoint}/${repo}/${urlPath}`);
+  args.push(url);
   const raw = run('curl', args);
   try { return JSON.parse(raw); }
   catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
