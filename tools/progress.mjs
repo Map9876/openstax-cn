@@ -198,10 +198,12 @@ if (next) {
       const action = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
         && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
         && String(x.create_time || '').slice(0, 16) === String(existing.created_at || '').slice(0, 16));
-      next.dispatch_receipt = {
-        issue: queue.issue, batch: next.id, comment_id: String(existing.id), role: 'Translator',
-        create_time: action?.create_time || existing.created_at,
-      };
+      if (!next.dispatch_receipt || !next.dispatch_receipt.create_time) {
+        next.dispatch_receipt = {
+          issue: queue.issue, batch: next.id, comment_id: String(existing.id), role: 'Translator',
+          create_time: action?.create_time || existing.created_at,
+        };
+      }
       saveJson('docs/ops/batches.json', batches);
       persistState();
     }
