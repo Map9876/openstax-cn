@@ -17,11 +17,18 @@ if (!token || !repo) { console.log('auto-merge: missing CNB_TOKEN or CNB_REPO_SL
 
 // 1. 直接调用 CNB OpenAPI 读取 PR 详情，避免 CLI 摘要/限流导致解析失败
 const api = (path, method = 'GET', body) => {
-  const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
-    '-H', 'Accept: application/vnd.cnb.api+json'];
-  if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
-  args.push(`${endpoint}/${repo}/-/pulls/${path}`);
-  return JSON.parse(run('curl', args));
+  const url = `${endpoint}/${repo}/-/pulls/${path}`;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
+      '-H', 'Accept: application/vnd.cnb.api+json'];
+    if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
+    args.push(url);
+    const res = JSON.parse(run('curl', args));
+    if (res.errcode !== 8) return res;
+    // 429 限流退避重试
+    run('sleep', [String(2 * (attempt + 1))]);
+  }
+  return { errcode: 8, errmsg: 'Too many requests after retries' };
 };
 const detail = api(pr);
 if (detail.errcode) { console.log(`auto-merge: API error ${detail.errcode}: ${detail.errmsg}`); process.exit(0); }

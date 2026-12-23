@@ -38,7 +38,7 @@ const checks = [
   ['pr lock no cancel-in-wait', /cancel-in-wait:\s*false/.test(shared.get('pull_request.comment@npc') || '')],
   ['PM relay lock', /key:\s*npc-pm-relay/.test(yml)],
   ['auto-merge pipeline', /auto-merge-gate/.test(yml)],
-  ['auto-merge API', /'merge-pull'/.test(fs.readFileSync('tools/auto-merge.mjs', 'utf8'))],
+  ['auto-merge API', /\/merge|'merge-pull'/.test(fs.readFileSync('tools/auto-merge.mjs', 'utf8'))],
   ['queue config', (() => { const c = JSON.parse(fs.readFileSync('docs/ops/config.json', 'utf8')); return c.rollover_comments > 0 && c.rollover_comments < 180 && c.auto_merge === true; })()],
   ['queue state', (() => { const q = JSON.parse(fs.readFileSync('docs/ops/queue.json', 'utf8')); return Array.isArray(q.items) && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = JSON.parse(fs.readFileSync('docs/ops/heartbeat.json', 'utf8')); return Object.hasOwn(h, 'last_run_at') && Object.hasOwn(h, 'last_action'); })()],
