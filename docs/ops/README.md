@@ -29,5 +29,5 @@ v6 的 `progress.mjs` 在构建目录里执行 `git add` / `cnb issues comment`�
 
 ## 监督者（每 30 分钟巡检）
 - `tools/supervisor.mjs` 由 `crontab: */30 * * * *` 与 `api_trigger` 驱动，锁 `npc-supervisor`（`wait: true`），与进度同步串行。
-- 读取当前承接 Issue 的评论、`npc-observability/actions` 与构建历史，确认 Translator 无在途运行且距最近活动已超过 `supervisor.stale_minutes`（30 分钟）时，在非工作模式发一条 `【监督唤醒】 @kfc50/OpenStax-cn(Translator)` 评论，并写 `docs/ops/supervisor.json` 的 `last_wake` 签发凭据。
+- 读取当前承接 Issue 的评论、`npc-observability/actions` 与 `cnb build get-build-logs` 构建历史，以构建 `pending/running` 判定 Translator 在途（`obs.status=0` 只代表触发记录）；无在途且距最近活动超过 `supervisor.stale_minutes`（30 分钟）时，发一条非工作模式的 `【监督唤醒】 @kfc50/OpenStax-cn(Translator)` 评论，并写 `docs/ops/supervisor.json` 的 `last_wake` 签发凭据。
 - `dispatch-gate` 只放行与 `last_wake` 精确匹配、且无在途 Translator 的那一次评论；`cooldown_minutes`（30 分钟）防止重复唤醒。监督者不建 PR、不改队列、不产生 AI 汇报。

@@ -40,6 +40,14 @@ const api = (method, pathPart, body) => {
   const raw = run('curl', args);
   try { return JSON.parse(raw); } catch { return { errcode: -1, errmsg: raw.slice(0, 140) }; }
 };
+const buildLogs = () => {
+  try {
+    const raw = execFileSync('cnb', ['build', 'get-build-logs', '--repo', repo, '--page-size', '100', '-v'],
+      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    const j = JSON.parse(raw.slice(raw.indexOf('{')));
+    return j.data?.data || [];
+  } catch { return []; }
+};
 const list = (r, pathPart, key) => {
   if (!r) return null;
   const d = Array.isArray(r) ? r : (r.errcode ? null : (r.data?.data || r.data?.[key] || r[key] || []));
@@ -55,13 +63,13 @@ if (!issue || !next) {
 }
 
 const actions = list(api('GET', 'npc-observability/actions?page_size=100'), '', 'items') || [];
-const builds = list(api('GET', 'build/get-build-logs?page_size=100'), '', 'data') || [];
+const builds = buildLogs();
 const comments = list(api('GET', `issues/${issue}/comments?page_size=100`), '', 'data') || [];
-const active = (x) => x.status === 'pending' || x.status === 'running' || x.status === 'in_progress';
+const active = (x) => x === 'pending' || x === 'running' || x === 'in_progress';
 const inFlight = actions.some((x) => x.npc_name === 'Translator' && Number(x.iid) === issue
   && active(x) && minutesAgo(x.create_time) < 180);
 const building = builds.some((x) => x.event === 'issue.comment@npc' && active(x.status)
-  && minutesAgo(x.createTime) < 180 && /Translator|【派工】/.test(String(x.title || '')));
+  && minutesAgo(x.createTime) < 180 && /Translator|【派工】|【监督唤醒】/.test(String(x.title || '')));
 const latestAction = actions
   .filter((x) => x.npc_name === 'Translator' && Number(x.iid) === issue && x.work_mode === 1)
   .sort((a, b) => ts(b.create_time) - ts(a.create_time))[0];
@@ -100,7 +108,7 @@ const body = `${wakeTag} @kfc50/OpenStax-cn(Translator)\n`
   + `幂等键：${code}；Ref #${issue}`;
 
 const before = new Set(comments.map((c) => String(c.id)));
-const posted = api('POST', `issues/${issue}/comments`, { body, work_mode: true });
+const posted = api('POST', `issues/${issue}/comments`, { body, work_mode: false });
 if (posted?.errcode) {
   console.warn(`supervisor: wake comment failed (${posted.errcode}: ${posted.errmsg})`);
   process.exit(0);
@@ -119,7 +127,7 @@ const receipt = {
 };
 const observed = (list(api('GET', 'npc-observability/actions?page_size=100'), '', 'items') || [])
   .filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === issue
-    && x.npc_name === 'Translator' && x.work_mode === 1
+    && x.npc_name === 'Translator'
     && Math.abs(ts(x.create_time) - ts(created.created_at)) <= 60000)
   .sort((a, b) => ts(a.create_time) - ts(b.create_time))[0];
 receipt.last_wake.create_time = observed?.create_time || created.created_at;

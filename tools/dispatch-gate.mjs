@@ -23,6 +23,14 @@ const obsApi = (path) => {
     '-H', 'Accept: application/vnd.cnb.api+json', `${endpoint}/${repo}/-/${path}`], { encoding: 'utf8' });
   try { return JSON.parse(raw); } catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
 };
+const buildLogs = () => {
+  try {
+    const raw = execFileSync('cnb', ['build', 'get-build-logs', '--repo', repo, '--page-size', '100', '-v'],
+      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    const j = JSON.parse(raw.slice(raw.indexOf('{')));
+    return j.data?.data || [];
+  } catch { return []; }
+};
 const cfg = JSON.parse(mainFile('docs/ops/config.json'));
 const queue = JSON.parse(mainFile('docs/ops/queue.json'));
 const batches = JSON.parse(mainFile('docs/ops/batches.json'));
@@ -68,12 +76,12 @@ if (isWake) {
       console.log(`dispatch-gate: allow supervisor wake ${next.id} on #${activeIssue} (comment=${commentId}, sn=${hit[0].sn || 'n/a'})`);
       process.exit(0);
     }
-    const inFlight = items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
-      && (x.status === 0 || x.status === 'pending' || x.status === 'running')
-      && x.work_mode === 1 && minutesAgo(x.create_time) < 30);
-    const recentWake = items.some((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
-      && x.npc_name === 'Translator' && x.work_mode === 1 && minutesAgo(x.create_time) < 30);
-    if (!recentWake) {
+    // npc-observability 的 status=0 只表示触发记录，不反映会话状态；用构建状态判在途
+    const builds = buildLogs();
+    const inFlight = builds.some((x) => x.event === 'issue.comment@npc' && /Translator|监督唤醒/.test(String(x.title || ''))
+      && (x.status === 'pending' || x.status === 'running' || x.status === 'in_progress')
+      && minutesAgo(x.createTime) < 180);
+    if (!inFlight) {
       console.log(`dispatch-gate: allow supervisor wake retry ${next.id} on #${activeIssue} (comment=${commentId})`);
       process.exit(0);
     }
