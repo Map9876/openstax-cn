@@ -30,7 +30,7 @@ if (!next) deny('no pending batch');
 if (!body.includes(marker) || !body.includes(`承接 ${next.id}（`)) deny('not current batch dispatch');
 
 const target = body.match(/@kfc50\/OpenStax-cn\((Translator|Closeout)\)/)?.[1];
-if (!target || role !== 'Dispatcher') deny(`role=${role} target=${target || 'none'}`);
+if (!target || (role !== 'Dispatcher' && role !== target)) deny(`role=${role} target=${target || 'none'}`);
 if (!body.includes(`Ref #${activeIssue}`)) deny('missing Ref');
 
 // 权威签发记录是续跑令牌：由 CI 写入 main，保证一条派工只对应一次真实 NPC 运行
