@@ -100,7 +100,7 @@ const body = `${wakeTag} @kfc50/OpenStax-cn(Translator)\n`
   + `幂等键：${code}；Ref #${issue}`;
 
 const before = new Set(comments.map((c) => String(c.id)));
-const posted = api('POST', `issues/${issue}/comments`, { body, work_mode: false });
+const posted = api('POST', `issues/${issue}/comments`, { body, work_mode: true });
 if (posted?.errcode) {
   console.warn(`supervisor: wake comment failed (${posted.errcode}: ${posted.errmsg})`);
   process.exit(0);
@@ -122,6 +122,7 @@ const observed = (list(api('GET', 'npc-observability/actions?page_size=100'), ''
     && x.npc_name === 'Translator' && x.work_mode === 1
     && Math.abs(ts(x.create_time) - ts(created.created_at)) <= 60000)
   .sort((a, b) => ts(a.create_time) - ts(b.create_time))[0];
+receipt.last_wake.create_time = observed?.create_time || created.created_at;
 if (observed?.sn) receipt.last_wake.sn = observed.sn;
 saveJson('docs/ops/supervisor.json', receipt);
 run('git', ['add', 'docs/ops/supervisor.json']);

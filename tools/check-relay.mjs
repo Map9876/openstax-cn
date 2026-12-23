@@ -105,7 +105,8 @@ const checks = [
     && /【派工】/.test(progress)],
   ['supervisor engine', /npc-observability\/actions/.test(read('tools/supervisor.mjs'))
     && /build\/get-build-logs/.test(read('tools/supervisor.mjs'))
-    && /work_mode:\s*false/.test(read('tools/supervisor.mjs'))
+    && /work_mode:\s*true/.test(read('tools/supervisor.mjs'))
+    && /last_wake\.create_time/.test(read('tools/supervisor.mjs'))
     && /docs\/ops\/supervisor\.json/.test(read('tools/supervisor.mjs'))
     && /last_wake/.test(gate) && /wake_marker/.test(gate)
     && /supervisor\.json/.test(gate)],
