@@ -4,7 +4,8 @@
 - 已完成：N001–N010 基础设施（workspace 2 CPU、cnb.yml、NPC 角色与接班、N001..N100 文档、静态站点骨架、段落锚定、biology-2e 3.3 Lipids 中文化）；N011 优先物化生逐页汉化接力（biology-2e 3-2-carbohydrates 44 块、3-4-proteins 55 块段落级中英对齐，Tester 验收通过，PR #3）
 - 已完成：N012（仓库目录与数据契约 · 第 2 轮；data/registry|books|i18n|translations 与 src/modules 分层，PR #3 细粒度 44/55 块并入，check-data 段落级契约固化，Tester 分层验收通过，PR #4）
 - 已完成：N013（2 CPU workspace 与 CI 门禁 · 第 2 轮；vscode/push 2 CPU 与 push 四份静态校验门禁固化于 check-relay.mjs，Tester 分层验收通过，main `aa47002`）
-- 进行中：N014（NPC 角色与交替接班机制 · 第 2 轮，待分派）
+- 已完成：N014（NPC 角色与交替接班机制 · 第 2 轮；架构 v2 单调度 + 工作队列 + 自动合并，四角色与工作模式交接口径一致，PR #6 为 N013 唯一交付）
+- 进行中：N015（定时巡检与 Issue 拆分规则 · 第 2 轮，待分派）
 - 教材覆盖：biology-2e 3/495（0.61%）、concepts-biology 0/213、chemistry-2e 0/253、physics 0/374
 
 ## 接班机制
@@ -17,3 +18,4 @@ PM 巡检 → Translator 抓取翻译 → Dev 前端校验 → Tester 分层验�
 - 2026-12-23：N012 Tester 分层验收通过（PR #4 / #2，L1–L4 全绿，registry/toc translated_pages=3 与译文 1:1），标记 N012 完成并派 N013。
 - 2026-12-23：N013 Dev 强化 .cnb.yml 的 vscode/push 2 CPU 与 push 四份静态校验门禁检查（check-relay.mjs），待 Tester 验收。
 - 2026-12-23：N013 Tester 分层验收通过（main `aa47002`，L1–L4 全绿），PM 标记 N013 完成并派生 N014。
+- 2026-12-23：N014 Tester 分层验收通过（PR #6 / #2，`f7a3928`，L1–L4 全绿），PM 标记 N013/N014 完成并派生 N015。
