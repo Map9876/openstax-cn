@@ -42,11 +42,7 @@ const apiRetry = async (path, method = 'GET', body) => {
 };
 const detail = await apiRetry(pr);
 if (detail.errcode) { console.log(`auto-merge: API error ${detail.errcode}: ${detail.errmsg}`); process.exit(0); }
-if (process.env.CNB_EVENT === 'pull_request.comment@npc') {
-  console.log('auto-merge: checks passed (NPC comment gate does not merge)');
-  process.exit(0);
-}
-if (detail.state !== 'open' || detail.is_wip) { console.log(`auto-merge: PR #${pr} not mergeable, skip`); process.exit(0); }
+if (detail.state !== 'open' || detail.is_wip || detail.is_merged) { console.log(`auto-merge: PR #${pr} not mergeable, skip`); process.exit(0); }
 const head = detail.head?.ref?.replace(/^refs\/heads\//, '') || process.env.CNB_PULL_REQUEST_BRANCH;
 const base = detail.base?.ref?.replace(/^refs\/heads\//, '') || 'main';
 if (!head) { console.log('auto-merge: cannot resolve head branch, skip'); process.exit(0); }
