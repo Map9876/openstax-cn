@@ -135,7 +135,7 @@ if (next) {
       + `目标：按段落级 block id 产出 data/books/${next.book}/pages/<slug>.json 与 data/translations/${next.book}/<slug>.json，同步 translated_pages；四份 check 与 node --check 全绿。\n`
       + `分支：${branch}\n`
       + `交付：提交并建 PR（正文含 Ref: #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
-    const res = call('', 'POST', { body, work_mode: true });
+    const res = call('', 'POST', { body });
     if (res.errcode) console.warn(`progress: dispatch failed (${res.errcode}: ${res.errmsg}), retry next run`);
     else console.log(`progress: dispatched ${next.id} (${next.slugs.length} pages) on #${queue.issue}`);
   }
