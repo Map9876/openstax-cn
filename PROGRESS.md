@@ -7,11 +7,11 @@
 - 已完成：N014（NPC 角色与交替接班机制 · 第 2 轮；架构 v2 单调度 + 工作队列 + 自动合并，四角色与工作模式交接口径一致，PR #6 为 N013 唯一交付）
 - 已完成：N015（定时巡检与 Issue 拆分规则 · 第 2 轮；crontab 15 分钟巡检与 `npc-pm-relay` 主锁、`rollover_comments: 120` / `max_comments_hard: 180` 承接 Issue 拆分规则复核，`check-relay.mjs` 门禁强化，#2 48/120 未达阈值无需滚动，四份 check 与 `node --check` 全绿）
 - 已完成：N016（N1..N100 文档体系与进度看板 · 第 2 轮；归档为 v3 调度索引，基础设施已闭环，后续以词组批次推进翻译）
-- 架构 v3：词组批量翻译（每批 2 页）+ PR 自动合并 + Closeout 合并后收尾 + 按词组（40..80 条评论）新建承接 Issue；B004 已收尾，B005 已派 Translator（承接 Issue #26）
-- 教材覆盖：biology-2e 11/495（2.22%）、concepts-biology 0/213、chemistry-2e 0/253、physics 0/374
+- 架构 v4：单 Translator 自驱直推 main、零 @ 汇报、CI 登记进度、按评论数事件驱动滚动承接 Issue；当前批次无待办（承接 Issue #26）
+教材覆盖：biology-2e 13/495（2.63%）、concepts-biology 0/213（0.00%）、chemistry-2e 0/253（0.00%）、physics 0/374（0.00%）
 
 ## 接班机制
-PM 派词组 → Translator 抓取翻译并建 PR → 流水线自动合并 → Closeout 核验合并结果并登记进度 → PM 推进下一词组。
+Translator 直推 main → CI 自动登记进度并滚动承接 Issue → 下一词组（零 @、零交班评论、零状态 PR）。
 
 ## 更新记录
 - 2026-12-23：初始化仓库、控制台、文档与首批内容。
