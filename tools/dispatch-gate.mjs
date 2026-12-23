@@ -57,7 +57,7 @@ if (isWake) {
   const nextBatch = JSON.parse(mainFile('docs/ops/batches.json')).pending[0];
   const bodyTime = ts(c?.created_at) || (nextBatch?.dispatched_at ? ts(nextBatch.dispatched_at) : 0);
   // 监督唤醒按幂等键 + Ref 放行，同一 (issue, batch, code) 仅允许一次真实 NPC 调用
-  const code = (body.match(/幂等键：(\S+)/) || [])[1];
+  const code = (body.match(/幂等键：([A-Za-z0-9_-]+)/) || [])[1];
   const expectedCode = `SUP-${activeIssue}-${next.id}`;
   console.log(`dispatch-gate: debug wake code=${code} expected=${expectedCode} bodyTime=${bodyTime} role=${role} marker=${isWake}`);
   if (code === expectedCode && target === 'Translator' && bodyTime && (body.includes(`Ref #${activeIssue}`) || body.includes(`Ref: #${activeIssue}`))) {
