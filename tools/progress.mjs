@@ -24,7 +24,9 @@ const api = (p, method = 'GET', body) => {
     '-H', 'Accept: application/vnd.cnb.api+json'];
   if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
   args.push(`${endpoint}/${repo}/-/issues/${p}`);
-  return JSON.parse(run('curl', args));
+  const raw = run('curl', args);
+  try { return JSON.parse(raw); }
+  catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
 };
 
 const cfg = json('docs/ops/config.json');
