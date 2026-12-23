@@ -1,5 +1,6 @@
-# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v3（词组批量 + 自动合并后收尾）
-# 角色定义见 .cnb/settings.yml，执行规格见 docs/guides/，调度状态见 docs/ops/
+# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v4（单 Translator 自驱流水线）
+# 架构 v4：翻译与进度登记全在 CI，NPC 只做翻译；无 @、无交班评论、无状态 PR
+# 角色定义见 .cnb/settings.yml，调度状态见 docs/ops/
 
 $:
   vscode:
@@ -28,82 +29,62 @@ $:
             node tools/check-relay.mjs
             node tools/check-site.mjs
 
-  # NPC 事件：按主线 Issue / PR 串行去抖，防止写冲突；cancel-in-wait: false 保证交接不丢
+  # 兜底：历史评论触发的 NPC 事件直接退出，不再产生任何 AI 汇报
   issue.comment@npc:
-    - lock:
-        key: npc-issue-$CNB_ISSUE_IID
-        expires: 7200
-        wait: true
-        timeout: 7200
-        cancel-in-wait: false
-      runner:
+    - runner:
         cpus: 2
       docker:
-        image: cnbcool/default-npc:latest
+        image: node:20
       stages:
-        - name: npc-go
-          type: npc:go
+        - name: noop
+          script: echo 'architecture v4: NPC only runs from crontab driver'
 
   pull_request.comment@npc:
-    - lock:
-        key: npc-pr-$CNB_PULL_REQUEST_IID
-        expires: 7200
-        wait: true
-        timeout: 7200
-        cancel-in-wait: false
-      runner:
+    - runner:
         cpus: 2
       docker:
-        image: cnbcool/default-npc:latest
+        image: node:20
       stages:
-        - name: npc-go
-          type: npc:go
+        - name: noop
+          script: echo 'architecture v4: NPC only runs from crontab driver'
 
 main:
-  # 全自动 PR 合并：PR 创建 / 可合并时触发，校验通过自动 rebase + 合并
-  pull_request:
-    - lock: &auto_merge_lock
-        key: npc-auto-merge-$CNB_PULL_REQUEST_IID
-        expires: 1800
-        wait: false
-      runner: &auto_merge_runner
-        cpus: 2
-      docker: &auto_merge_docker
-        image: node:20
-      stages: &auto_merge_stages
-        - name: auto-merge-gate
-          # PR 事件属不可信事件，CNB_TOKEN 默认仅 repo-pr:r；
-          # 通过密钥仓库注入具 repo-pr:rw 的合并令牌，凭证不落代码库。
-          imports: https://cnb.cool/kfc50/OpenStax-cn-secrets/-/blob/main/auto-merge.yml
-          script: |
-            set -e
-            git config user.name cnb
-            git config user.email cnb@noreply.cnb.cool
-            node tools/auto-merge.mjs
-
-  pull_request.mergeable:
-    - lock: *auto_merge_lock
-      runner: *auto_merge_runner
-      docker: *auto_merge_docker
-      stages: *auto_merge_stages
-
-  # 唯一调度者：每 15 分钟唤醒 PM，一轮只派一个词组/一个收尾；主锁保证不并发
-  "crontab: */15 * * * *":
+  # 翻译主驱动：5 分钟一轮，一次触发 Translator 自驱翻译多页并直接推 main
+  # 主锁保证同时只有一个 Translator；producer 与 progress 各自独立锁
+  "crontab: */5 * * * *":
     - lock:
-        key: npc-pm-relay
-        expires: 900
+        key: npc-translator-loop
+        expires: 1800
         wait: false
       runner:
         cpus: 2
       docker:
         image: cnbcool/default-npc:latest
       stages:
-        - name: pm-relay
+        - name: npc-translator
           type: npc:go
           options:
-            role: PM
+            role: Translator
             systemPrompt: |
-              你是 OpenStax-cn 唯一调度者 PM（架构 v3）。先读 docs/guides/pm.md、docs/ops/README.md、docs/ops/config.json、docs/ops/queue.json、docs/ops/heartbeat.json、docs/ops/batches.json，再运行 node tools/pm-sync.mjs 获取唯一当前任务与下一词组。
-              严格按 docs/guides/pm.md 执行：翻译词组优先，一轮只派一个角色一个任务（词组 → 自动合并 → Closeout 收尾 → 下一词组）；派工前先查 queue.issue 是否已有同批次工作模式派工评论，有则本轮无动作；禁止重复派工、禁止状态播报、禁止按单个 N 轮转架构复核；PR 由流水线自动合并，PM 不手动合并。
+              你是 OpenStax-cn 唯一执行角色 Translator（架构 v4）。必读 docs/guides/translator.md。
+              严格按 docs/guides/translator.md 的单轮流程执行：读 docs/ops/queue.json 取当前批次 → 逐页抓取翻译（翻完一页即校验并直推 main，不等整批）→ 四份 check 与 node --check → 最后运行 node tools/progress.mjs 登记进度。
+              铁律：不 @ 任何人、不写任何 Issue/PR 评论、不建 PR、不建 Issue、不改 queue.json/heartbeat.json、不写 PROGRESS.md 或 batches.json（这些由 CI 自动完成）。
+              若本轮无新任务或时间不足，直接结束，不解释、不汇报。
             userPrompt: |
-              执行本轮 PM 调度：运行 node tools/pm-sync.mjs，按 docs/guides/pm.md 的「单轮决策流程」处理当前唯一任务（派词组 / 派收尾 / 建承接 Issue / 无动作），把结果写入 docs/ops/heartbeat.json、docs/ops/queue.json 与 docs/ops/batches.json。无新动作时不评论。
+              执行一轮 OpenStax-cn 翻译：按 docs/guides/translator.md 处理 docs/ops/queue.json 的当前批次，直接推送 main 并运行 node tools/progress.mjs；不评论、不 @、不建 PR/Issue。
+
+  # 无 AI 介入：把已合并页面登记为进度、滚动承接 Issue、推进下一词组
+  "crontab: */3 * * * *":
+    - lock:
+        key: npc-progress-sync
+        expires: 300
+        wait: false
+      runner:
+        cpus: 2
+      docker:
+        image: node:20
+      stages:
+        - name: progress-sync
+          script: |
+            set -e
+            node tools/progress.mjs

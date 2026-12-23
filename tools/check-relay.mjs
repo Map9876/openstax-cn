@@ -1,4 +1,4 @@
-// 验收：NPC 接力配置、2 CPU、push 静态校验门禁、架构 v3 词组/收尾/滚动规则
+// 架构 v4 门禁：单 Translator 自驱、零 @ 汇报、CI 登记进度、事件驱动滚动
 import fs from 'node:fs';
 
 const yml = fs.readFileSync('.cnb.yml', 'utf8');
@@ -26,11 +26,14 @@ const root = sections(yml, 0);
 let bad = 0;
 const check = (name, ok) => { console.log((ok ? '✓ ' : '✗ ') + name); if (!ok) bad++; };
 const shared = sections(root.get('$') || '', 2);
+const main = sections(root.get('main') || '', 2);
 const vscode = shared.get('vscode') || '';
 const push = shared.get('push') || '';
-const cron = sections(root.get('main') || '', 2).get('"crontab: */15 * * * *"') || '';
+const translatorCron = main.get('"crontab: */5 * * * *"') || '';
+const progressCron = main.get('"crontab: */3 * * * *"') || '';
 const cfg = json('docs/ops/config.json');
-const docs = ['docs/ops/README.md', 'docs/guides/pm.md', '.cnb/settings.yml'].map(read);
+const docs = ['docs/ops/README.md', 'docs/guides/translator.md', 'docs/guides/pm.md', '.cnb/settings.yml'].map(read);
+const progress = read('tools/progress.mjs');
 
 const checks = [
   ['vscode 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(vscode)],
@@ -38,57 +41,48 @@ const checks = [
   ['push fail-fast', /set -e/.test(push)],
   ['push static checks', ['check-data', 'check-plan-docs', 'check-relay', 'check-site']
     .every((n) => push.includes(`node tools/${n}.mjs`))],
-  ['issue lock', /lock:\s*\n\s*key:/.test(shared.get('issue.comment@npc') || '')],
-  ['issue lock no cancel-in-wait', /cancel-in-wait:\s*false/.test(shared.get('issue.comment@npc') || '')],
-  ['pr lock', /lock:\s*\n\s*key:/.test(shared.get('pull_request.comment@npc') || '')],
-  ['pr lock no cancel-in-wait', /cancel-in-wait:\s*false/.test(shared.get('pull_request.comment@npc') || '')],
-  ['PM relay lock', /key:\s*npc-pm-relay/.test(yml)],
-  ['auto-merge pipeline', /auto-merge-gate/.test(yml)],
-  ['auto-merge API', /\/merge|'merge-pull'/.test(read('tools/auto-merge.mjs'))],
-  ['crontab', /^\s*"crontab: \*\/15 \* \* \* \*"\s*:/m.test(yml)],
-  ['crontab relay lock', /key:\s*npc-pm-relay/.test(cron) && /expires:\s*900/.test(cron) && /type:\s*npc:go/.test(cron) && /role:\s*PM/.test(cron)],
-  ['rollover config', cfg.rollover_comments === 120 && cfg.max_comments_hard === 180
-    && cfg.relay_interval_minutes === 15 && cfg.auto_merge === true],
-  ['batch config', Number.isInteger(cfg.batch_size) && cfg.batch_size >= 1 && cfg.batch_size <= 5
-    && Number.isInteger(cfg.batch_issue_min) && Number.isInteger(cfg.batch_issue_max)
-    && cfg.batch_issue_min >= 10 && cfg.batch_issue_max <= cfg.rollover_comments
-    && cfg.batch_issue_min < cfg.batch_issue_max && cfg.merge_then_closeout === true],
-  ['rollover rule', docs.every((t) => t.includes('rollover_comments') && t.includes('承接自 #')
-    && t.includes('Closeout') && t.includes('batch_issue_min')) && /queue\.issue/.test(read('docs/guides/pm.md'))],
-  ['dispatch idempotency', ['docs/guides/pm.md', '.cnb/settings.yml', '.cnb.yml'].every((f) => /同批次/.test(read(f)) && /工作模式派工评论/.test(read(f)))],
-  ['batch issue rule', ['docs/ops/README.md', 'docs/guides/pm.md', '.cnb/settings.yml']
-    .every((f) => /batch_issue_min/.test(read(f)) && /batch_issue_max/.test(read(f))
-      && /按词组|词组批量/.test(read(f)) && /不按单个 N|不按单 N/.test(read(f)))],
-  ['queue state', (() => { const q = json('docs/ops/queue.json'); return Array.isArray(q.items) && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
+  ['translator crontab 5min', /key:\s*npc-translator-loop/.test(translatorCron)
+    && /expires:\s*1800/.test(translatorCron) && /wait:\s*false/.test(translatorCron)
+    && /type:\s*npc:go/.test(translatorCron) && /role:\s*Translator/.test(translatorCron)],
+  ['progress crontab 3min', /key:\s*npc-progress-sync/.test(progressCron)
+    && /wait:\s*false/.test(progressCron) && /node tools\/progress\.mjs/.test(progressCron)],
+  ['npc comment events noop', ['issue.comment@npc', 'pull_request.comment@npc']
+    .every((k) => (shared.get(k) || '').includes('architecture v4: NPC only runs from crontab driver')
+      && !/npc:go/.test(shared.get(k) || ''))],
+  ['no relay / PR machinery', !/auto-merge-gate|npc-pm-relay|work-mode|Closeout|pull_request:/.test(yml)],
+  ['config v4', cfg.issue_max_comments === 40 && cfg.relay_interval_minutes === 5
+    && Number.isInteger(cfg.batch_size) && cfg.batch_size >= 1 && cfg.batch_size <= 5
+    && Number.isInteger(cfg.max_pages_per_run) && cfg.max_pages_per_run >= 1 && cfg.max_pages_per_run <= 5
+    && cfg.auto_merge === true && cfg.auto_merge_style === 'direct-push'],
+  ['single Translator role', (() => {
+    const roles = [...settings.matchAll(/^\s*- name:\s*(\S+)/gm)].map((m) => m[1]);
+    return roles.length === 1 && roles[0] === 'Translator';
+  })()],
+  ['translator zero-report rules', (() => {
+    const t = settings.split(/^\s*- name:\s*Translator/m)[1] || '';
+    return /不 @ 任何人/.test(t) && /不写任何 Issue\/PR 评论/.test(t)
+      && /不建 PR/.test(t) && /不建 Issue/.test(t) && /不用工作模式/.test(t)
+      && /直推 main|直接推送 main/.test(t) && /不手工合并 PR/.test(t)
+      && /直推 main|直接推送 main/.test(read('docs/guides/translator.md'));
+  })()],
+  ['no @ in settings prompts', !/@kfc50\/OpenStax-cn\(/.test(settings)],
+  ['event-driven rollover rule', docs.every((t) => t.includes('issue_max_comments') && t.includes('承接自 #'))
+    && /评论数/.test(read('docs/ops/README.md')) && /40/.test(read('docs/ops/README.md'))],
+  ['no closeout/PM roles in docs', !/Closeout|PM 派/.test(read('docs/ops/README.md'))
+    && !/工作模式派工/.test(read('docs/guides/pm.md'))],
+  ['progress engine', /check-data/.test(progress) && /translated_pages/.test(progress)
+    && /saveJson\('docs\/ops\/queue\.json'/.test(progress)
+    && /saveJson\('docs\/ops\/heartbeat\.json'/.test(progress)
+    && /saveJson\('docs\/ops\/batches\.json'/.test(progress)
+    && /comment_count/.test(progress) && /state:\s*'closed'/.test(progress)
+    && /承接自 #/.test(progress)],
+  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 4 && Array.isArray(q.items) && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
   ['batch state', (() => {
     const b = json('docs/ops/batches.json');
-    return b.version === 3 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
-      && b.pending.length > 0 && b.pending.every((x) => x.id && x.book && Array.isArray(x.slugs)
-        && x.slugs.length === cfg.batch_size && x.issue > 0 && x.state);
+    return b.version === 4 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
+      && b.pending.every((x) => x.id && x.book && Array.isArray(x.slugs) && x.slugs.length === cfg.batch_size && x.issue > 0 && x.state);
   })()],
-  ['PM role', /name:\s*PM/.test(settings)],
-  ['Translator role', /name:\s*Translator/.test(settings)],
-  ['Dev role', /name:\s*Dev/.test(settings)],
-  ['Tester role', /name:\s*Tester/.test(settings)],
-  ['Closeout role', /name:\s*Closeout/.test(settings)],
-  ['settings work-mode handoff', (() => {
-    const roleBlocks = settings.split(/^\s*- name: /m).slice(1);
-    const byName = new Map(roleBlocks.map((b) => [b.split(/\s/)[0], b]));
-    const pm = byName.get('PM') || '';
-    const exec = ['Translator', 'Dev', 'Tester', 'Closeout'].map((n) => byName.get(n) || '');
-    return /pm-sync\.mjs/.test(pm) && /工作模式/.test(pm)
-      && /交班链/.test(pm) && /自动合并 PR/.test(pm) && /Closeout/.test(pm)
-      && exec.every((t) => /@kfc50\/OpenStax-cn\(PM\)/.test(t)
-        && /不开工作模式/.test(t) && /不带其他 @/.test(t)
-        && /不自行新建承接 Issue/.test(t) && /不手工合并 PR/.test(t))
-      && /工作模式口径/.test(settings.split(/^npc:/m)[0]);
-  })()],
-  ['merge ownership', /自动合并流水线/.test(read('docs/guides/pm.md')) && /pull_request\.mergeable/.test(read('docs/guides/pm.md'))
-    && /NPC 都不调用 merge API/.test(settings)
-    && /合并\*\*不是 NPC 手工做的\*\*/.test(read('docs/ops/README.md'))],
-  ['single active issue', /旧承接 Issue 关闭后不再向其中派工/.test(read('docs/guides/pm.md'))
-    && /单一活性承接 Issue/.test(read('docs/ops/README.md'))],
 ];
 for (const [name, ok] of checks) check(name, ok);
 if (bad) process.exit(1);
