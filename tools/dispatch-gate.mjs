@@ -70,7 +70,9 @@ if (isWake) {
     const inFlight = items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
       && (x.status === 0 || x.status === 'pending' || x.status === 'running')
       && x.work_mode === 1 && minutesAgo(x.create_time) < 30);
-    if (!inFlight) {
+    const recentWake = items.some((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
+      && x.npc_name === 'Translator' && x.work_mode === 1 && minutesAgo(x.create_time) < 30);
+    if (!recentWake) {
       console.log(`dispatch-gate: allow supervisor wake retry ${next.id} on #${activeIssue} (comment=${commentId})`);
       process.exit(0);
     }
