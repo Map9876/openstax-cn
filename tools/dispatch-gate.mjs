@@ -54,7 +54,8 @@ if (isWake) {
   const comment = obsApi(`issues/${activeIssue}/comments?page_size=100`);
   const cList = Array.isArray(comment) ? comment : (comment && !comment.errcode ? (comment.data || []) : []);
   const c = cList.find((x) => String(x.id) === commentId);
-  const bodyTime = ts(c?.created_at) || ts(wake?.created_at);
+  const nextBatch = JSON.parse(mainFile('docs/ops/batches.json')).pending[0];
+  const bodyTime = ts(c?.created_at) || (nextBatch?.dispatched_at ? ts(nextBatch.dispatched_at) : 0);
   // 监督唤醒按幂等键 + Ref 放行，同一 (issue, batch, code) 仅允许一次真实 NPC 调用
   const code = (body.match(/幂等键：(\S+)/) || [])[1];
   const expectedCode = `SUP-${activeIssue}-${next.id}`;
