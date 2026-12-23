@@ -54,11 +54,11 @@ if (isWake) {
   const comment = obsApi(`issues/${activeIssue}/comments?page_size=100`);
   const cList = Array.isArray(comment) ? comment : (comment && !comment.errcode ? (comment.data || []) : []);
   const c = cList.find((x) => String(x.id) === commentId);
-  const bodyTime = ts(c?.created_at);
+  const bodyTime = ts(c?.created_at) || ts(wake?.created_at);
   // 监督唤醒按幂等键 + Ref 放行，同一 (issue, batch, code) 仅允许一次真实 NPC 调用
   const code = (body.match(/幂等键：(\S+)/) || [])[1];
   const expectedCode = `SUP-${activeIssue}-${next.id}`;
-  if (code === expectedCode && target === 'Translator' && c && (body.includes(`Ref #${activeIssue}`) || body.includes(`Ref: #${activeIssue}`))) {
+  if (code === expectedCode && target === 'Translator' && bodyTime && (body.includes(`Ref #${activeIssue}`) || body.includes(`Ref: #${activeIssue}`))) {
     const hit = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
       && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
       && Math.abs(ts(x.create_time) - bodyTime) <= windowSec * 1000);
