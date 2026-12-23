@@ -28,3 +28,4 @@ PM 派词组 → Translator 抓取翻译并建 PR → 流水线自动合并 → 
 - 2026-12-23：B002（biology-2e 2-1 Atoms, Isotopes, Ions, and Molecules: The Building Blocks 79 块 + 2-2 Water 49 块）由 PR #28 合并至 main（`583f600`），en/zh 逐块 id 对齐、`translated_pages=7`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 7/495（1.41%），`docs/ops/batches.json` 中 B002 标记 completed。
 - 2026-12-23：B003（biology-2e `2-3-carbon` + `2-introduction`）由 PR #32 自动合并至 main（`6e52d53`），`translated_pages=9`；已关闭旧承接 Issue #2、#22，仅保留 #26 为单一活性承接 Issue，合并统一由流水线自动执行。
 - 2026-12-23：B003（biology-2e `2-3-carbon` 36 块 + `2-introduction` 7 块）由 PR #32 合并至 main（`6e52d53`），en/zh 逐块 id 对齐、`translated_pages=9`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 9/495（1.82%），`docs/ops/batches.json` 中 B003 标记 completed。
+- 2026-12-23：Closeout 已交班 B003（PR #32 / main `6e52d53`），PM 核验合并结果与进度登记后推进下一词组 B004（`3-introduction` + `3-key-terms`），在 #26 以工作模式派发 Translator；#26 现 12 条评论，未达 40 条滚动下限。
