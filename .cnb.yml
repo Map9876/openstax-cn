@@ -1,5 +1,5 @@
-# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 交替接班
-# 角色定义见 .cnb/settings.yml，执行规格见 docs/guides/，进度文档见 docs/plan/N001..N100.md
+# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v2（单调度 + 队列 + 自动合并）
+# 角色定义见 .cnb/settings.yml，执行规格见 docs/guides/，调度状态见 docs/ops/
 
 $:
   vscode:
@@ -28,7 +28,7 @@ $:
             node tools/check-relay.mjs
             node tools/check-site.mjs
 
-  # NPC 事件：按 Issue/PR 编号串行去抖，防止同一主线并发写冲突
+  # NPC 事件：按主线 Issue / PR 串行去抖，防止写冲突；cancel-in-wait: false 保证交接不丢
   issue.comment@npc:
     - lock:
         key: npc-issue-$CNB_ISSUE_IID
@@ -59,10 +59,38 @@ $:
         - name: npc-go
           type: npc:go
 
-# 接力调度：定时唤醒 PM，按 N001..N100 顺序派工；最小间隔 5 分钟
 main:
+  # 全自动 PR 合并：PR 创建 / 可合并时触发，校验通过自动 rebase + 合并
+  pull_request:
+    - lock: &auto_merge_lock
+        key: npc-auto-merge-$CNB_PULL_REQUEST_IID
+        expires: 1800
+        wait: false
+      runner: &auto_merge_runner
+        cpus: 2
+      docker: &auto_merge_docker
+        image: node:20
+      stages: &auto_merge_stages
+        - name: auto-merge-gate
+          script: |
+            set -e
+            git config user.name cnb
+            git config user.email cnb@noreply.cnb.cool
+            node tools/auto-merge.mjs
+
+  pull_request.mergeable:
+    - lock: *auto_merge_lock
+      runner: *auto_merge_runner
+      docker: *auto_merge_docker
+      stages: *auto_merge_stages
+
+  # 唯一调度者：每 15 分钟唤醒 PM，一轮只派一条 N 任务；主锁保证不并发
   "crontab: */15 * * * *":
-    - runner:
+    - lock:
+        key: npc-pm-relay
+        expires: 900
+        wait: false
+      runner:
         cpus: 2
       docker:
         image: cnbcool/default-npc:latest
@@ -72,8 +100,7 @@ main:
           options:
             role: PM
             systemPrompt: |
-              你是 OpenStax-cn 的 PM，执行规格见 docs/guides/pm.md、进度文档见 docs/plan/。
-              按 N001..N100 顺序扫描任务，只分派依赖已满足的一条主线，召唤 NPC 时评论必须带工作模式。
+              你是 OpenStax-cn 唯一调度者 PM。先读 docs/guides/pm.md、docs/ops/README.md、docs/ops/config.json、docs/ops/queue.json、docs/ops/heartbeat.json，再运行 node tools/pm-sync.mjs 获取唯一当前任务。
+              严格按 docs/guides/pm.md 执行：一轮只做一件事，禁止重复派工、禁止状态播报、禁止多个角色接力评论；PR 由流水线自动合并，PM 不手动合并。
             userPrompt: |
-              定时接力巡检：读取 docs/plan/ 中第一个未完成的 N 文档与 PROGRESS.md，
-              分派对应角色 NPC 完成；若无任务或全部阻塞，本轮不评论、不输出。
+              执行本轮 PM 调度：运行 node tools/pm-sync.mjs，按 docs/guides/pm.md 的「单轮决策流程」处理当前唯一 N 任务（派工 / 验收收口 / 评论滚动 / 无动作），把结果写入 docs/ops/heartbeat.json 与 docs/ops/queue.json。无新动作时不评论。
