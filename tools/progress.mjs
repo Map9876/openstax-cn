@@ -223,7 +223,7 @@ if (next) {
       + `slugs: ${next.slugs.join(' ')}\n`
       + `目标：按段落级 block id 产出 data/books/${next.book}/pages/<slug>.json 与 data/translations/${next.book}/<slug>.json，同步 translated_pages；四份 check 与 node --check 全绿。\n`
       + `分支：npc/translator/${next.id}-${next.book}-batch\n`
-      + `交付：提交并建 PR（正文含 Ref: #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
+      + `交付：提交并建 PR（正文含 Ref: #${queue.issue}；派工 Ref #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
     try {
       const before = new Set((getComments(queue.issue) || []).map((c) => String(c.id)));
       const issuedAt = now();
