@@ -8,7 +8,7 @@ const gate = JSON.parse(fs.readFileSync('docs/ops/config.json', 'utf8'));
 const activeIssue = Number(JSON.parse(fs.readFileSync('docs/ops/queue.json', 'utf8')).issue);
 
 const marker = gate.dispatch_marker || '【派工】';
-console.log(`dispatch-gate: debug role=${role} bodyLen=${body.length} marker=${body.includes(marker)} ref=${body.includes(`Ref #${activeIssue}`)}`);
+
 const isDispatch = (role === 'Dispatcher' || role === 'Translator' || role === 'Closeout')
   && body.includes(marker)
   && /@kfc50\/OpenStax-cn\((Translator|Closeout)\)/.test(body)
