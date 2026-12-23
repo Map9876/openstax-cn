@@ -104,17 +104,6 @@ batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed')
 
 // 权威状态先提交 main，再发外部副作用；CI 侧失败可安全重试
 const marker0 = cfg.dispatch_marker || '【派工】';
-const call = (repo && token) ? api : null;
-const getComments = (issue) => {
-  if (!call) return null;
-  const c = call('GET', `issues/${issue}/comments?page_size=100`);
-  return Array.isArray(c) ? c : (c && !c.errcode ? (c.data || []) : null);
-};
-const getActions = () => {
-  if (!call) return [];
-  const c = call('GET', 'npc-observability/actions?page_size=100');
-  return Array.isArray(c) ? c : (c && !c.errcode ? (c.items || c.data || []) : []);
-};
 // 用平台工作模式调用记录与派工评论时间匹配，已真实派工即不再重复发评论
 const dispatchedCommentIds = (actions) => {
   const comments = getComments(queue.issue) || [];
