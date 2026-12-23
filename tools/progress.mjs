@@ -20,8 +20,8 @@ const run = (cmd, args = []) => {
 run('git', ['fetch', 'origin', 'main']);
 run('git', ['checkout', '-B', 'main', 'origin/main']);
 
-const inRepo = (cmd, args) => {
-  const r = spawnSync(cmd, args, { cwd: ws, encoding: 'utf8' });
+const inRepo = (cmd, args, opts = {}) => {
+  const r = spawnSync(cmd, args, { cwd: ws, encoding: 'utf8', stdio: opts.stdio });
   if (r.status !== 0) throw new Error(`${cmd} ${args.join(' ')} failed:\n${r.stdout || ''}${r.stderr || ''}`);
   return r.stdout;
 };
@@ -217,8 +217,8 @@ if (next) {
       + `交付：提交并建 PR（正文含 Ref: #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
     try {
       const r = inRepo('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue),
-        '--work-mode', '--body', body]);
-      const commentId = String(r.match(/"id"\s*:\s*"?(\d{10,})"?/)?.[1] || '');
+        '--work-mode', '-v', '--body', body], { stdio: ['ignore', 'pipe', 'ignore'] });
+      const commentId = String(r.match(/\b(\d{15,})\b/)?.[1] || '');
       if (!commentId) {
         console.warn('progress: dispatch failed (no comment id), retry next run');
       } else {
