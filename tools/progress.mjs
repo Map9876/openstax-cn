@@ -149,19 +149,24 @@ const marker = cfg.dispatch_marker || '【派工】';
 const comments = getComments(queue.issue) || [];
 const matchedIds = new Set();
 if (call) {
-  const obs = call('GET', 'npc-observability/actions?page_size=50');
+  const obs = call('GET', 'npc-observability/actions?page_size=100');
   const obsItems = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
+  const used = new Set();
   for (const x of obsItems) {
-    if (x.work_mode === 1 && x.iid == queue.issue && x.npc_name === 'Translator') {
-      matchedIds.add(String(x.create_time).slice(0, 16));
-    }
+    if (x.work_mode !== 1 || x.iid != queue.issue || x.npc_name !== 'Translator') continue;
+    const minute = String(x.create_time).slice(0, 16);
+    // 同一工作模式分钟只匹配一条派工评论，避免一次派工被多条评论共用时间窗口
+    const c = comments.find((y) => !used.has(y.id)
+      && String(y.created_at).slice(0, 16) === minute
+      && (y.body || '').includes(marker));
+    if (c) { matchedIds.add(c.id); used.add(c.id); }
   }
 }
 const activeDispatched = (batchId) => comments.some((c) => {
   const body = c.body || '';
   return body.includes(marker) && body.includes(`承接 ${batchId}（`) && !body.includes('【收尾】')
     && (Array.isArray(c.statuses?.npc) && c.statuses.npc.length > 0
-      || matchedIds.has(String(c.created_at).slice(0, 16)));
+      || matchedIds.has(c.id));
 });
 
 if (next) {
