@@ -29,8 +29,11 @@ if (m) {
     const en = tag === 'ul' ? '<ul>' + lis.map((x) => `<li>${x}</li>`).join('') + '</ul>' : `<p>${clean(inner)}</p>`;
     return { id: `abstract-${i + 1}`, tag, en, zh: '', text_en: clean(inner), text_zh: '' };
   });
-  const dir = path.join('data/books', book, 'pages');
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, `${slug}.abstract.json`), JSON.stringify(blocks, null, 2));
+  if (blocks.length) {
+    const dir = path.join('data/abstracts', book);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, `${slug}.json`), JSON.stringify(blocks, null, 2));
+  }
 }
-execFileSync('node', ['scripts/build-page-data.mjs', book, slug, tmp], { stdio: 'inherit' });
+const isComposite = /data-type="composite-page"/.test(html);
+execFileSync('node', [isComposite ? 'scripts/parse-composite.mjs' : 'scripts/build-page-data.mjs', book, slug, tmp], { stdio: 'inherit' });
