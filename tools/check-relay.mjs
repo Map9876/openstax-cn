@@ -9,7 +9,7 @@ const sections = (text, indent) => {
   let key = null;
   let buf = [];
   for (const line of text.split(/\r?\n/)) {
-    const m = line.match(new RegExp(`^ {${indent}}([^\\s#][^:]*):\\s*(.*)$`));
+    const m = line.match(new RegExp(`^ {${indent}}((?:"[^"]+"|[^\\s#][^:]*)):\\s*(.*)$`));
     if (m) {
       if (key !== null) result.set(key, buf.join('\n'));
       key = m[1];
@@ -39,10 +39,18 @@ const checks = [
   ['PM relay lock', /key:\s*npc-pm-relay/.test(yml)],
   ['auto-merge pipeline', /auto-merge-gate/.test(yml)],
   ['auto-merge API', /\/merge|'merge-pull'/.test(fs.readFileSync('tools/auto-merge.mjs', 'utf8'))],
-  ['queue config', (() => { const c = JSON.parse(fs.readFileSync('docs/ops/config.json', 'utf8')); return c.rollover_comments > 0 && c.rollover_comments < 180 && c.auto_merge === true; })()],
+  ['rollover config', (() => { const c = JSON.parse(fs.readFileSync('docs/ops/config.json', 'utf8')); return c.rollover_comments === 120 && c.max_comments_hard === 180 && c.relay_interval_minutes === 15 && c.auto_merge === true; })()],
+  ['rollover rule', ['docs/ops/README.md', 'docs/guides/pm.md', '.cnb/settings.yml'].every((f) => {
+    const t = fs.readFileSync(f, 'utf8');
+    return t.includes('rollover_comments') && t.includes('承接自 #');
+  }) && /queue\.issue/.test(fs.readFileSync('docs/guides/pm.md', 'utf8'))],
   ['queue state', (() => { const q = JSON.parse(fs.readFileSync('docs/ops/queue.json', 'utf8')); return Array.isArray(q.items) && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
-  ['heartbeat state', (() => { const h = JSON.parse(fs.readFileSync('docs/ops/heartbeat.json', 'utf8')); return Object.hasOwn(h, 'last_run_at') && Object.hasOwn(h, 'last_action'); })()],
-  ['crontab', /crontab:\s*\*\/15/.test(yml)],
+  ['heartbeat state', (() => { const h = JSON.parse(fs.readFileSync('docs/ops/heartbeat.json', 'utf8')); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
+  ['crontab', /^\s*"crontab: \*\/15 \* \* \* \*"\s*:/m.test(yml)],
+  ['crontab relay lock', (() => {
+    const cron = sections(root.get('main') || '', 2).get('"crontab: */15 * * * *"') || '';
+    return /key:\s*npc-pm-relay/.test(cron) && /expires:\s*900/.test(cron) && /type:\s*npc:go/.test(cron) && /role:\s*PM/.test(cron);
+  })()],
   ['PM role', /name:\s*PM/.test(settings)],
   ['Translator role', /name:\s*Translator/.test(settings)],
   ['Dev role', /name:\s*Dev/.test(settings)],
