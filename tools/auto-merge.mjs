@@ -66,11 +66,8 @@ try {
   verify();
 } catch {
   console.warn('auto-merge: checks failed on raw head, rebase onto main and retry');
-  run('git', ['rebase', `origin/${base}`]);
-  // main 为权威基线：冲突文件一律采用 main 版本，避免旧稿覆盖新架构
-  const conflicts = run('git', ['diff', '--name-only', '--diff-filter=U']).trim().split('\n').filter(Boolean);
-  for (const f of conflicts) { run('git', ['checkout', `--theirs`, f]); run('git', ['add', f]); }
-  run('git', ['-c', 'core.editor=true', 'rebase', '--continue']);
+  // main 为权威基线：冲突文件直接采用 main 版本，避免 rebase 半途卡住
+  run('git', ['rebase', '-X', 'theirs', `origin/${base}`]);
   verify();
   run('git', ['push', '--force-with-lease', 'origin', `HEAD:${head}`]);
   console.log('auto-merge: rebased source branch onto main');

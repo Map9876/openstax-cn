@@ -83,7 +83,9 @@ batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed')
 const call = api();
 if (call) {
   const detail = call(String(queue.issue));
-  if (!detail.errcode && (detail.comment_count || 0) >= cfg.issue_max_comments) {
+  if (detail.errcode || typeof detail !== 'object') {
+    console.warn(`progress: issue detail unavailable (${detail?.errcode || 'invalid'}), skip rollover`);
+  } else if ((detail.comment_count || 0) >= cfg.issue_max_comments) {
     const old = Number(queue.issue);
     const created = call('', 'POST', {
       title: `词组汉化接力：${batches.pending[0]?.id || '下一大批'}（承接自 #${old}）`,
@@ -109,7 +111,8 @@ if (call) {
 // 派工去重：当前 Issue 已有未完成任务的工作模式派工，则不重复派
 const comments = call ? call(`${queue.issue}/comments?page_size=100`) : null;
 const marker = cfg.dispatch_marker || '【派工】';
-const alreadyDispatched = comments && !comments.errcode && (comments.data || []).some((c) =>
+const commentList = Array.isArray(comments) ? comments : (comments && !comments.errcode ? (comments.data || []) : null);
+const alreadyDispatched = commentList && commentList.some((c) =>
   (c.body || '').includes(marker) && (c.body || '').includes('Ref #' + queue.issue)
   && !(c.body || '').includes('【收尾】'));
 
