@@ -7,7 +7,7 @@
 - 已完成：N014（NPC 角色与交替接班机制 · 第 2 轮；架构 v2 单调度 + 工作队列 + 自动合并，四角色与工作模式交接口径一致，PR #6 为 N013 唯一交付）
 - 已完成：N015（定时巡检与 Issue 拆分规则 · 第 2 轮；crontab 15 分钟巡检与 `npc-pm-relay` 主锁、`rollover_comments: 120` / `max_comments_hard: 180` 承接 Issue 拆分规则复核，`check-relay.mjs` 门禁强化，#2 48/120 未达阈值无需滚动，四份 check 与 `node --check` 全绿）
 - 已完成：N016（N1..N100 文档体系与进度看板 · 第 2 轮；归档为 v3 调度索引，基础设施已闭环，后续以词组批次推进翻译）
-- 架构 v3：词组批量翻译（每批 2 页）+ PR 自动合并 + Closeout 合并后收尾 + 按词组（40..80 条评论）新建承接 Issue；B002 已收尾，B003 已派 Translator（承接 Issue #26）
+- 架构 v3：词组批量翻译（每批 2 页）+ PR 自动合并 + Closeout 合并后收尾 + 按词组（40..80 条评论）新建承接 Issue；B003 已收尾，B004 待派（承接 Issue #26）
 - 教材覆盖：biology-2e 9/495（1.82%）、concepts-biology 0/213、chemistry-2e 0/253、physics 0/374
 
 ## 接班机制
@@ -27,3 +27,4 @@ PM 派词组 → Translator 抓取翻译并建 PR → 流水线自动合并 → 
 - 2026-12-23：N014 复核强化 `.cnb/settings.yml` 四角色与工作模式交接口径（仅 PM 派工开启工作模式，执行角色一次交班 @PM 且不开工作模式；`tools/check-relay.mjs` 增补 `settings work-mode handoff` 断言，27 项全绿），四份 check 与 `node --check` 全绿；待 Tester 分层验收。
 - 2026-12-23：B002（biology-2e 2-1 Atoms, Isotopes, Ions, and Molecules: The Building Blocks 79 块 + 2-2 Water 49 块）由 PR #28 合并至 main（`583f600`），en/zh 逐块 id 对齐、`translated_pages=7`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 7/495（1.41%），`docs/ops/batches.json` 中 B002 标记 completed。
 - 2026-12-23：B003（biology-2e `2-3-carbon` + `2-introduction`）由 PR #32 自动合并至 main（`6e52d53`），`translated_pages=9`；已关闭旧承接 Issue #2、#22，仅保留 #26 为单一活性承接 Issue，合并统一由流水线自动执行。
+- 2026-12-23：B003（biology-2e `2-3-carbon` 36 块 + `2-introduction` 7 块）由 PR #32 合并至 main（`6e52d53`），en/zh 逐块 id 对齐、`translated_pages=9`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 9/495（1.82%），`docs/ops/batches.json` 中 B003 标记 completed。
