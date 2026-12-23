@@ -172,7 +172,7 @@ saveJson('docs/ops/heartbeat.json', {
 try {
   run('git', ['add', 'docs/ops/queue.json', 'docs/ops/heartbeat.json', 'docs/ops/batches.json', 'PROGRESS.md', registryPath,
     ...registry.books.map((b) => `data/books/${b.slug}/toc.json`)]);
-  if (run('git', ['diff', '--cached', '--quiet']).length === 0) {
+  if (run('git', ['diff', '--cached', '--name-only']).trim()) {
     run('git', ['commit', '-m', `chore(progress): sync state ${queue.current || 'idle'} on #${queue.issue}`]);
     run('git', ['pull', '--rebase', 'origin', 'main']);
     run('git', ['push', 'origin', 'HEAD:main']);
