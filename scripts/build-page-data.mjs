@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const [book, slug, file] = process.argv.slice(2);
+// B006 fetch enhancement: composite pages, footnotes & sub-book-tree nodes
 if (!book || !slug || !file) { console.error('usage: build-page-data.mjs <book> <slug> <html-file>'); process.exit(1); }
 const raw = fs.readFileSync(file, 'utf8');
 const toc = JSON.parse(fs.readFileSync(path.join('data/books', book, 'toc.json'), 'utf8'));
