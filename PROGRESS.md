@@ -7,8 +7,8 @@
 - 已完成：N014（NPC 角色与交替接班机制 · 第 2 轮；架构 v2 单调度 + 工作队列 + 自动合并，四角色与工作模式交接口径一致，PR #6 为 N013 唯一交付）
 - 已完成：N015（定时巡检与 Issue 拆分规则 · 第 2 轮；crontab 15 分钟巡检与 `npc-pm-relay` 主锁、`rollover_comments: 120` / `max_comments_hard: 180` 承接 Issue 拆分规则复核，`check-relay.mjs` 门禁强化，#2 48/120 未达阈值无需滚动，四份 check 与 `node --check` 全绿）
 - 已完成：N016（N1..N100 文档体系与进度看板 · 第 2 轮；归档为 v3 调度索引，基础设施已闭环，后续以词组批次推进翻译）
-- 架构 v3：词组批量翻译（每批 2 页）+ PR 自动合并 + Closeout 合并后收尾 + 按词组（40..80 条评论）新建承接 Issue；下一词组 B001：biology-2e 3-1 Synthesis of Biological Macromolecules + 3-5 Nucleic Acids
-- 教材覆盖：biology-2e 3/495（0.61%）、concepts-biology 0/213、chemistry-2e 0/253、physics 0/374
+- 架构 v3：词组批量翻译（每批 2 页）+ PR 自动合并 + Closeout 合并后收尾 + 按词组（40..80 条评论）新建承接 Issue；当前词组 B002：biology-2e 2-1 Atoms, Isotopes, Ions, and Molecules: The Building Blocks + 2-2 Water（承接 Issue #26）
+- 教材覆盖：biology-2e 5/495（1.01%）、concepts-biology 0/213、chemistry-2e 0/253、physics 0/374
 
 ## 接班机制
 PM 派词组 → Translator 抓取翻译并建 PR → 流水线自动合并 → Closeout 核验合并结果并登记进度 → PM 推进下一词组。
@@ -23,3 +23,4 @@ PM 派词组 → Translator 抓取翻译并建 PR → 流水线自动合并 → 
 - 2026-12-23：N014 Tester 分层验收通过（PR #6 / #2，`f7a3928`，L1–L4 全绿），PM 标记 N013/N014 完成并派生 N015。
 - 2026-12-23：N015 复核并强化 crontab/rollover 门禁（`tools/check-relay.mjs` 22 项全绿），#2 48/120 未达阈值不新建承接 Issue；同步 queue/heartbeat，PM 收口并派 N016。
 - 2026-12-23：按用户最新口径升级架构 v3：不再按 N 轮转架构复核，改为词组批量翻译（每批 2 页、Closeout 合并后收尾、按词组 40..80 条评论新建承接 Issue）；`config.json`/`.cnb.yml`/`settings.yml`/`pm.md`/`closeout.md`/`batches.json`/`check-relay.mjs` 与 `pm-sync.mjs` 同步，N016 归档完成，下一词组 B001 待派。
+- 2026-12-23：B001（biology-2e 3-1 Synthesis of Biological Macromolecules 16 块 + 3-5 Nucleic Acids 32 块）由 PR #25 合并至 main（`3b26daf`），en/zh 逐块 id 对齐、`translated_pages=5`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 5/495（1.01%）。按词组滚动规则新建承接 Issue #26（承接自 #22），已派 B002。
