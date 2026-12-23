@@ -42,7 +42,7 @@ if (!receipt || String(receipt.issue) !== activeIssue || String(receipt.batch) !
 
 const api = (path) => {
   const raw = execFileSync('curl', ['-sS', '-H', `Authorization: Bearer ${token}`,
-    '-H', 'Accept: application/vnd.cnb.api+json', `${endpoint}/${repo}/${path}`], { encoding: 'utf8' });
+    '-H', 'Accept: application/vnd.cnb.api+json', `${endpoint}/${repo}/-/${path}`], { encoding: 'utf8' });
   try { return JSON.parse(raw); } catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
 };
 const obs = api('npc-observability/actions?page_size=100');
@@ -50,6 +50,7 @@ const items = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || ob
 const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
   && x.npc_name === target && x.work_mode === 1 && x.status === 0);
 // 仅允许签发时的那一次调用；同批重复评论/重放均无签发记录，且调用记录必须唯一
-if (match.length !== 1 || match[0].create_time !== receipt.create_time) deny('dispatch already consumed or not observed');
+const sec = (t) => String(t || '').slice(0, 19);
+if (match.length !== 1 || sec(match[0].create_time) !== sec(receipt.create_time)) deny('dispatch already consumed or not observed');
 
 console.log(`dispatch-gate: allow ${next.id} ${target} on #${activeIssue} (comment=${commentId})`);
