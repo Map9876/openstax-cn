@@ -1,8 +1,10 @@
-// 验收：NPC 接力配置、2 CPU、push 静态校验门禁与角色齐备
+// 验收：NPC 接力配置、2 CPU、push 静态校验门禁、架构 v3 词组/收尾/滚动规则
 import fs from 'node:fs';
 
 const yml = fs.readFileSync('.cnb.yml', 'utf8');
 const settings = fs.readFileSync('.cnb/settings.yml', 'utf8');
+const read = (p) => fs.readFileSync(p, 'utf8');
+const json = (p) => JSON.parse(read(p));
 
 const sections = (text, indent) => {
   const result = new Map();
@@ -21,11 +23,15 @@ const sections = (text, indent) => {
 };
 
 const root = sections(yml, 0);
-const check = (name, ok) => { console.log((ok ? '✓ ' : '✗ ') + name); if (!ok) bad++; };
 let bad = 0;
+const check = (name, ok) => { console.log((ok ? '✓ ' : '✗ ') + name); if (!ok) bad++; };
 const shared = sections(root.get('$') || '', 2);
 const vscode = shared.get('vscode') || '';
 const push = shared.get('push') || '';
+const cron = sections(root.get('main') || '', 2).get('"crontab: */15 * * * *"') || '';
+const cfg = json('docs/ops/config.json');
+const docs = ['docs/ops/README.md', 'docs/guides/pm.md', '.cnb/settings.yml'].map(read);
+
 const checks = [
   ['vscode 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(vscode)],
   ['push 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(push)],
@@ -38,23 +44,33 @@ const checks = [
   ['pr lock no cancel-in-wait', /cancel-in-wait:\s*false/.test(shared.get('pull_request.comment@npc') || '')],
   ['PM relay lock', /key:\s*npc-pm-relay/.test(yml)],
   ['auto-merge pipeline', /auto-merge-gate/.test(yml)],
-  ['auto-merge API', /\/merge|'merge-pull'/.test(fs.readFileSync('tools/auto-merge.mjs', 'utf8'))],
-  ['rollover config', (() => { const c = JSON.parse(fs.readFileSync('docs/ops/config.json', 'utf8')); return c.rollover_comments === 120 && c.max_comments_hard === 180 && c.relay_interval_minutes === 15 && c.auto_merge === true; })()],
-  ['rollover rule', ['docs/ops/README.md', 'docs/guides/pm.md', '.cnb/settings.yml'].every((f) => {
-    const t = fs.readFileSync(f, 'utf8');
-    return t.includes('rollover_comments') && t.includes('承接自 #');
-  }) && /queue\.issue/.test(fs.readFileSync('docs/guides/pm.md', 'utf8'))],
-  ['queue state', (() => { const q = JSON.parse(fs.readFileSync('docs/ops/queue.json', 'utf8')); return Array.isArray(q.items) && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
-  ['heartbeat state', (() => { const h = JSON.parse(fs.readFileSync('docs/ops/heartbeat.json', 'utf8')); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
+  ['auto-merge API', /\/merge|'merge-pull'/.test(read('tools/auto-merge.mjs'))],
   ['crontab', /^\s*"crontab: \*\/15 \* \* \* \*"\s*:/m.test(yml)],
-  ['crontab relay lock', (() => {
-    const cron = sections(root.get('main') || '', 2).get('"crontab: */15 * * * *"') || '';
-    return /key:\s*npc-pm-relay/.test(cron) && /expires:\s*900/.test(cron) && /type:\s*npc:go/.test(cron) && /role:\s*PM/.test(cron);
+  ['crontab relay lock', /key:\s*npc-pm-relay/.test(cron) && /expires:\s*900/.test(cron) && /type:\s*npc:go/.test(cron) && /role:\s*PM/.test(cron)],
+  ['rollover config', cfg.rollover_comments === 120 && cfg.max_comments_hard === 180
+    && cfg.relay_interval_minutes === 15 && cfg.auto_merge === true],
+  ['batch config', Number.isInteger(cfg.batch_size) && cfg.batch_size >= 1 && cfg.batch_size <= 5
+    && Number.isInteger(cfg.batch_issue_min) && Number.isInteger(cfg.batch_issue_max)
+    && cfg.batch_issue_min >= 10 && cfg.batch_issue_max <= cfg.rollover_comments
+    && cfg.batch_issue_min < cfg.batch_issue_max && cfg.merge_then_closeout === true],
+  ['rollover rule', docs.every((t) => t.includes('rollover_comments') && t.includes('承接自 #')
+    && t.includes('Closeout') && t.includes('batch_issue_min')) && /queue\.issue/.test(read('docs/guides/pm.md'))],
+  ['batch issue rule', ['docs/ops/README.md', 'docs/guides/pm.md', '.cnb/settings.yml']
+    .every((f) => /batch_issue_min/.test(read(f)) && /batch_issue_max/.test(read(f))
+      && /按词组|词组批量/.test(read(f)) && /不按单个 N|不按单 N/.test(read(f)))],
+  ['queue state', (() => { const q = json('docs/ops/queue.json'); return Array.isArray(q.items) && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
+  ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
+  ['batch state', (() => {
+    const b = json('docs/ops/batches.json');
+    return b.version === 3 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
+      && b.pending.length > 0 && b.pending.every((x) => x.id && x.book && Array.isArray(x.slugs)
+        && x.slugs.length === cfg.batch_size && x.issue > 0 && x.state);
   })()],
   ['PM role', /name:\s*PM/.test(settings)],
   ['Translator role', /name:\s*Translator/.test(settings)],
   ['Dev role', /name:\s*Dev/.test(settings)],
   ['Tester role', /name:\s*Tester/.test(settings)],
+  ['Closeout role', /name:\s*Closeout/.test(settings)],
 ];
 for (const [name, ok] of checks) check(name, ok);
 if (bad) process.exit(1);

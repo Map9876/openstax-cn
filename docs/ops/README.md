@@ -1,19 +1,20 @@
-# NPC 协作架构 v2（单调度 + 工作队列 + 自动合并）
+# NPC 协作架构 v3（唯一调度 + 词组批量 + 合并后收尾 + 批量滚动）
 
-## 为什么重构
-旧架构里 PM / Translator / Dev / Tester 都可以在 Issue 和 PR 里 @ 下一班并开启工作模式，导致同一完成事实被反复播报、互相触发、锁等待堆积；进度只靠评论推断，所以一直不新建承接 Issue；PR 合并只靠人工，长期堆积冲突。
+## 为什么改
+v2 把 100 张 N 文档当成 100 次派工，PM 陷在「复核架构 / 更新看板 / 建文档」循环里，实际翻译停摆；同时按单 N 建 Issue 太碎、按评论数被动滚动又太长。v3 改为**以词组交付为主、架构任务只做一次、合并后由收尾角色闭环、按词组新建 Issue**。
 
 ## 新架构
-1. **唯一调度者**：只有 `PM` 能派工和推进进度；Translator / Dev / Tester 只交付并向 PM 交班，禁止互相 @、禁止工作模式交班、禁止状态播报。
-2. **状态在文件，不在评论**：`docs/ops/queue.json` 是唯一工作队列，`docs/ops/heartbeat.json` 记录每轮调度结果；`docs/plan/N*.md` 与 `PROGRESS.md` 是进度权威。运行 `node tools/pm-sync.mjs` 获取唯一当前任务。
-3. **一轮一任务**：`main` 每 15 分钟 `crontab` 唤醒 PM，主锁 `npc-pm-relay` 保证同时只有一个 PM 在跑；PM 只处理 `queue.current` 或依赖已满足的第一个 N 任务。
-4. **承接 Issue 自动滚动**：当前 Issue 评论数 ≥ `docs/ops/config.json` 的 `rollover_comments`（默认 120，硬上限 180）时，PM 先创建新 Issue（正文含「承接自 #N」）、把 `queue.issue` 指向新 Issue，再派工。旧 Issue 不再承接新任务，避免 200 条上限后 NPC 事件失效。
-5. **PR 全自动合并**：`main` 的 `pull_request` / `pull_request.mergeable` 触发 `tools/auto-merge.mjs`：静态校验 + `node --check` → 冲突时自动 rebase 到 main 并重试 → `cnb pulls merge-pull` 合并。
+1. **唯一调度者**：只有 `PM` 能派工和推进进度；Translator / Dev / Tester / Closeout 只交付并向 PM 交班，禁止互相 @、禁止工作模式交班、禁止状态播报。
+2. **状态在文件，不在评论**：`docs/ops/queue.json`（唯一工作队列）、`docs/ops/heartbeat.json`（每轮调度结果）、`docs/ops/batches.json`（词组批次与 Issue 映射）、`docs/plan/N*.md` 与 `PROGRESS.md` 是进度权威。运行 `node tools/pm-sync.mjs` 获取唯一当前任务。
+3. **一轮一任务，词组批量**：`main` 每 15 分钟 `crontab` 唤醒 PM，主锁 `npc-pm-relay` 保证同时只有一个 PM 在跑。PM 只处理 `queue.current`；一次派工就是一个「词组」（默认 `batch_size: 2` 个 slide/pages，例：`biology-2e 3-1 + 3-5`），不再一轮只派基础设施。基础设施 N 文档已够用，仅在确有缺口时由 PM 直接修，不按 N 轮转。
+4. **合并后收尾**：PR 由 `main` 的 `pull_request` / `pull_request.mergeable` 跑 `tools/auto-merge.mjs` 自动合并（校验 + rebase + 合并）。PR 合并后 PM 派 `Closeout` 复查合并结果、登记进度与覆盖率、把批次标记完成，再向 PM 交班。收尾后 PM 才推进下一个词组。
+5. **按词组建 Issue（不按单 N、不硬等评论阈值）**：一个 Issue 承载 `batch_issue_min..batch_issue_max`（默认 40..80）条评论对应的词组量；当前 Issue 评论数 ≥ `batch_issue_min` 且新批次将使预计评论数 > `batch_issue_max`，或 ≥ `rollover_comments`（120，硬上限 180）时，PM 先创建新 Issue（正文首行「承接自 #<旧Issue>」），更新 `queue.issue` 与该批次 item.issue，再派工。旧 Issue 不再承接新任务。这样 Issue 长度适中，既不是每个 N 一个，也不会拖到上百条。
 6. **防重复护栏**：按 Issue/PR 编号的 NPC 去抖锁 + PM 主锁 + heartbeat 幂等判断 + 角色 prompt 禁令，四层阻断重复评论与重复派工。
 
 ## 文件说明
-- `docs/ops/config.json`：可调参数（滚动阈值、分支前缀、自动合并开关）
+- `docs/ops/config.json`：可调参数（词组大小、单 Issue 评论区间、滚动阈值、分支前缀、自动合并开关）
 - `docs/ops/queue.json`：任务队列，PM 唯一读写
 - `docs/ops/heartbeat.json`：调度心跳，用于幂等判断
-- `tools/pm-sync.mjs`：只读状态推导，输出当前唯一任务
+- `docs/ops/batches.json`：词组批次与 Issue 映射（新架构的派工单位）
+- `tools/pm-sync.mjs`：只读状态推导，输出当前唯一任务与下一词组
 - `tools/auto-merge.mjs`：全自动合并门禁

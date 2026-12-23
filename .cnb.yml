@@ -1,4 +1,4 @@
-# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v2（单调度 + 队列 + 自动合并）
+# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v3（词组批量 + 自动合并后收尾）
 # 角色定义见 .cnb/settings.yml，执行规格见 docs/guides/，调度状态见 docs/ops/
 
 $:
@@ -84,7 +84,7 @@ main:
       docker: *auto_merge_docker
       stages: *auto_merge_stages
 
-  # 唯一调度者：每 15 分钟唤醒 PM，一轮只派一条 N 任务；主锁保证不并发
+  # 唯一调度者：每 15 分钟唤醒 PM，一轮只派一个词组/一个收尾；主锁保证不并发
   "crontab: */15 * * * *":
     - lock:
         key: npc-pm-relay
@@ -100,7 +100,7 @@ main:
           options:
             role: PM
             systemPrompt: |
-              你是 OpenStax-cn 唯一调度者 PM。先读 docs/guides/pm.md、docs/ops/README.md、docs/ops/config.json、docs/ops/queue.json、docs/ops/heartbeat.json，再运行 node tools/pm-sync.mjs 获取唯一当前任务。
-              严格按 docs/guides/pm.md 执行：一轮只做一件事，禁止重复派工、禁止状态播报、禁止多个角色接力评论；PR 由流水线自动合并，PM 不手动合并。
+              你是 OpenStax-cn 唯一调度者 PM（架构 v3）。先读 docs/guides/pm.md、docs/ops/README.md、docs/ops/config.json、docs/ops/queue.json、docs/ops/heartbeat.json、docs/ops/batches.json，再运行 node tools/pm-sync.mjs 获取唯一当前任务与下一词组。
+              严格按 docs/guides/pm.md 执行：翻译词组优先，一轮只派一个角色一个任务（词组 → 自动合并 → Closeout 收尾 → 下一词组），禁止重复派工、禁止状态播报、禁止按单个 N 轮转架构复核；PR 由流水线自动合并，PM 不手动合并。
             userPrompt: |
-              执行本轮 PM 调度：运行 node tools/pm-sync.mjs，按 docs/guides/pm.md 的「单轮决策流程」处理当前唯一 N 任务（派工 / 验收收口 / 评论滚动 / 无动作），把结果写入 docs/ops/heartbeat.json 与 docs/ops/queue.json。无新动作时不评论。
+              执行本轮 PM 调度：运行 node tools/pm-sync.mjs，按 docs/guides/pm.md 的「单轮决策流程」处理当前唯一任务（派词组 / 派收尾 / 建承接 Issue / 无动作），把结果写入 docs/ops/heartbeat.json、docs/ops/queue.json 与 docs/ops/batches.json。无新动作时不评论。
