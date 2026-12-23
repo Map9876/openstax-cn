@@ -54,7 +54,8 @@ const windowSec = Number(cfg.dispatch_match_window_seconds || 60);
 const issued = ts(receipt?.create_time);
 const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
   && x.npc_name === target && x.work_mode === 1 && x.status === 0
-  && Math.abs(ts(x.create_time) - issued) <= windowSec * 1000);
+  && Math.abs(ts(x.create_time) - issued) <= windowSec * 1000
+  && (!receipt.sn || !x.sn || x.sn === receipt.sn));
 if (match.length !== 1) deny('dispatch already consumed or not observed');
 if (receipt.sn && match[0].sn !== receipt.sn) deny('dispatch sn mismatch');
 
