@@ -218,7 +218,7 @@ if (next) {
     try {
       const before = new Set((getComments(queue.issue) || []).map((c) => String(c.id)));
       const issuedAt = now();
-      const posted = call('POST', `issues/${queue.issue}/comments`, { body, work_mode: 1 });
+      const posted = call('POST', `issues/${queue.issue}/comments`, { body, work_mode: true });
       if (posted?.errcode) throw new Error(`POST comment failed: ${posted.errcode} ${posted.errmsg}`);
       const created = (getComments(queue.issue) || []).find((c) => !before.has(String(c.id))
         && (c.body || '').includes(`承接 ${next.id}（`));
