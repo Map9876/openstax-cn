@@ -51,24 +51,32 @@ if (isWake) {
   const supState = JSON.parse(mainFile('docs/ops/supervisor.json'));
   const wake = supState.last_wake;
   const wakeIssued = ts(wake?.create_time);
-  const wakeEntry = items.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
-    && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
-    && Math.abs(ts(x.create_time) - wakeIssued) <= windowSec * 1000);
-  // 平台偶发 Prepare 阶段瞬时失败：未观测到 NPC 调用（非重复运行）则放行工作模式重试
-  if (!wakeEntry && wake && String(wake.issue) === activeIssue && wake.batch === next.id
-      && target === 'Translator' && minutesAgo(wake.created_at) < 120
-      && !items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
-        && x.work_mode === 1 && Math.abs(ts(x.create_time) - wakeIssued) <= windowSec * 1000)) {
-    console.log(`dispatch-gate: allow supervisor wake retry ${next.id} on #${activeIssue} (comment=${commentId})`);
-    process.exit(0);
+  const comment = obsApi(`issues/${activeIssue}/comments?page_size=100`);
+  const cList = Array.isArray(comment) ? comment : (comment && !comment.errcode ? (comment.data || []) : []);
+  const c = cList.find((x) => String(x.id) === commentId);
+  const bodyTime = ts(c?.created_at);
+  // 监督唤醒按幂等键 + Ref 放行，同一 (issue, batch, code) 仅允许一次真实 NPC 调用
+  const code = (body.match(/幂等键：(\S+)/) || [])[1];
+  const expectedCode = `SUP-${activeIssue}-${next.id}`;
+  if (code === expectedCode && target === 'Translator' && c && (body.includes(`Ref #${activeIssue}`) || body.includes(`Ref: #${activeIssue}`))) {
+    const hit = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
+      && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
+      && Math.abs(ts(x.create_time) - bodyTime) <= windowSec * 1000);
+    if (hit.length === 1) {
+      console.log(`dispatch-gate: allow supervisor wake ${next.id} on #${activeIssue} (comment=${commentId}, sn=${hit[0].sn || 'n/a'})`);
+      process.exit(0);
+    }
+    const inFlight = items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
+      && (x.status === 0 || x.status === 'pending' || x.status === 'running')
+      && x.work_mode === 1 && minutesAgo(x.create_time) < 30);
+    if (!inFlight) {
+      console.log(`dispatch-gate: allow supervisor wake retry ${next.id} on #${activeIssue} (comment=${commentId})`);
+      process.exit(0);
+    }
+    deny('translator already in flight');
   }
   if (!wake || String(wake.comment_id) !== commentId || String(wake.issue) !== activeIssue
       || wake.batch !== next.id || target !== 'Translator') deny('no matching supervisor wake receipt');
-  const inFlight = items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
-    && (x.status === 0 || x.status === 'pending' || x.status === 'running')
-    && x.work_mode === 1 && minutesAgo(x.create_time) < 30
-    && (!wake.sn || x.sn !== wake.sn));
-  if (inFlight) deny('translator already in flight');
   console.log(`dispatch-gate: allow supervisor wake ${next.id} on #${activeIssue} (comment=${commentId})`);
   process.exit(0);
 }
