@@ -218,8 +218,8 @@ if (next) {
     try {
       const before = new Set((getComments(queue.issue) || []).map((c) => String(c.id)));
       const issuedAt = now();
-      inRepo('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue),
-        '--work-mode', '--body', body], { stdio: ['ignore', 'pipe', 'ignore'] });
+      const posted = call('POST', `issues/${queue.issue}/comments`, { body, work_mode: 1 });
+      if (posted?.errcode) throw new Error(`POST comment failed: ${posted.errcode} ${posted.errmsg}`);
       const created = (getComments(queue.issue) || []).find((c) => !before.has(String(c.id))
         && (c.body || '').includes(`承接 ${next.id}（`));
       if (!created) {

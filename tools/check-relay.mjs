@@ -87,7 +87,7 @@ const checks = [
     && /saveJson\('docs\/ops\/batches\.json'/.test(progress)
     && /comment_count/.test(progress) && /state:\s*'closed'/.test(progress)
     && /承接自 #/.test(progress) && /call\('POST', 'issues',/.test(progress)
-    && /'issues', 'comment'/.test(progress)
+    && /work_mode:\s*1/.test(progress)
     && /dispatch_receipt/.test(progress) && /npc-observability\/actions/.test(progress)
     && /checkout', '-B', 'main', 'origin\/main'/.test(progress)
     && /CNB_BUILD_WORKSPACE/.test(progress) && /spawnSync/.test(progress)
