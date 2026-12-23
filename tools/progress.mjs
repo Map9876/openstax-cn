@@ -195,22 +195,25 @@ if (next) {
     && (c.body || '').includes(`承接 ${next.id}（`));
   const receiptOk = (r) => {
     if (!r || !r.create_time) return false;
+    const rt = Date.parse(String(r.create_time || ''));
     const action = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
       && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
-      && String(x.create_time || '').slice(0, 19) === String(r.create_time || '').slice(0, 19));
+      && Math.abs(Date.parse(String(x.create_time || '')) - rt) <= 60000);
     const st = (comments.find((c) => String(c.id) === String(r.comment_id))?.statuses?.npc || [])
       .flatMap((x) => x.statuses || []).map((x) => x.state);
     return Boolean(action) && !st.includes('error');
   };
   if (receiptOk(next.dispatch_receipt) || (existing && !next.dispatch_receipt)) {
     if (!next.dispatch_receipt && existing) {
+      const existingMs = Date.parse(String(existing.created_at || ''));
       const action = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
         && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
-        && String(x.create_time || '').slice(0, 16) === String(existing.created_at || '').slice(0, 16));
+        && Math.abs(Date.parse(String(x.create_time || '')) - existingMs) <= 60000);
       if (!next.dispatch_receipt || !next.dispatch_receipt.create_time) {
         next.dispatch_receipt = {
           issue: queue.issue, batch: next.id, comment_id: String(existing.id), role: 'Translator',
           create_time: action?.create_time || existing.created_at,
+          ...(action?.sn ? { sn: action.sn } : {}),
         };
       }
       saveJson('docs/ops/batches.json', batches);
@@ -234,13 +237,15 @@ if (next) {
       if (!created) {
         console.warn('progress: dispatch failed (comment not visible), retry next run');
       } else {
+      const createdMs = Date.parse(String(created.created_at || ''));
       const after = getActions().find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
         && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
-        && String(x.create_time || '').slice(0, 16) === String(created.created_at || '').slice(0, 16));
+        && Math.abs(Date.parse(String(x.create_time || '')) - createdMs) <= 60000);
       next.dispatched_at = issuedAt;
       next.dispatch_receipt = {
         issue: queue.issue, batch: next.id, comment_id: String(created.id), role: 'Translator',
         create_time: after?.create_time || created.created_at,
+        ...(after?.sn ? { sn: after.sn, create_time: after.create_time } : {}),
       };
       saveJson('docs/ops/batches.json', batches);
       persistState();

@@ -18,6 +18,11 @@ const deny = (reason) => { console.log(`dispatch-gate: deny (${reason})`); proce
 if (!['issue.comment@npc', 'pull_request.comment@npc'].includes(event)) deny(`event=${event}`);
 if (!commentId || !iid) deny('missing comment/issue context');
 
+const obsApi = (path) => {
+  const raw = execFileSync('curl', ['-sS', '-H', `Authorization: Bearer ${token}`,
+    '-H', 'Accept: application/vnd.cnb.api+json', `${endpoint}/${repo}/-/${path}`], { encoding: 'utf8' });
+  try { return JSON.parse(raw); } catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
+};
 const cfg = JSON.parse(mainFile('docs/ops/config.json'));
 const queue = JSON.parse(mainFile('docs/ops/queue.json'));
 const batches = JSON.parse(mainFile('docs/ops/batches.json'));
@@ -40,18 +45,18 @@ if (!receipt || String(receipt.issue) !== activeIssue || String(receipt.batch) !
   deny('no matching main dispatch receipt');
 }
 
-const api = (path) => {
-  const raw = execFileSync('curl', ['-sS', '-H', `Authorization: Bearer ${token}`,
-    '-H', 'Accept: application/vnd.cnb.api+json', `${endpoint}/${repo}/-/${path}`], { encoding: 'utf8' });
-  try { return JSON.parse(raw); } catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
-};
-const obs = api('npc-observability/actions?page_size=100');
+const obs = obsApi('npc-observability/actions?page_size=100');
 const items = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
-const sec = (t) => String(t || '').slice(0, 19);
+const ts = (t) => Date.parse(String(t || ''));
 // 仅允许签发凭据对应的那一次调用；同批重复评论/重放均无签发记录
+// observability 的 create_time 可能比评论晚 1~2 秒，按 ±60s 窗口匹配，再用 sn 唯一性防重放
+const windowSec = Number(cfg.dispatch_match_window_seconds || 60);
+const issued = ts(receipt?.create_time);
 const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
   && x.npc_name === target && x.work_mode === 1 && x.status === 0
-  && sec(x.create_time) === sec(receipt.create_time));
+  && Math.abs(ts(x.create_time) - issued) <= windowSec * 1000);
 if (match.length !== 1) deny('dispatch already consumed or not observed');
+if (receipt.sn && match[0].sn !== receipt.sn) deny('dispatch sn mismatch');
+if (receipt.comment_id && match[0].iid !== commentId) deny('dispatch iid mismatch');
 
 console.log(`dispatch-gate: allow ${next.id} ${target} on #${activeIssue} (comment=${commentId})`);
