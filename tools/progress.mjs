@@ -86,10 +86,11 @@ batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed')
 
 // 承接 Issue 滚动：达到阈值先建新 Issue、切 queue.issue、关闭旧 Issue；无令牌时跳过，不卡翻译
 const call = (repo && token) ? api : null;
+let commentList = null;
 if (call) {
   const detail = call(`${queue.issue}`);
   const c = call(`${queue.issue}/comments?page_size=100`);
-  const commentList = Array.isArray(c) ? c : (c && !c.errcode ? (c.data || []) : null);
+  commentList = Array.isArray(c) ? c : (c && !c.errcode ? (c.data || []) : null);
   const count = commentList ? commentList.length : (detail.comment_count || 0);
   const openIssues = call('?state=open&page_size=50');
   const openList = Array.isArray(openIssues) ? openIssues : (openIssues && !openIssues.errcode ? (openIssues.data || []) : null);
@@ -167,4 +168,17 @@ saveJson('docs/ops/heartbeat.json', {
   last_role: 'Translator',
   last_n: queue.current || '',
 });
+// 状态必须落 main：dispatch-gate 从 queue.json 读取 activeIssue，否则滚动后无法放行新 Issue 派工
+try {
+  run('git', ['add', 'docs/ops/queue.json', 'docs/ops/heartbeat.json', 'docs/ops/batches.json', 'PROGRESS.md', registryPath,
+    ...registry.books.map((b) => `data/books/${b.slug}/toc.json`)]);
+  if (run('git', ['diff', '--cached', '--quiet']).length === 0) {
+    run('git', ['commit', '-m', `chore(progress): sync state ${queue.current || 'idle'} on #${queue.issue}`]);
+    run('git', ['pull', '--rebase', 'origin', 'main']);
+    run('git', ['push', 'origin', 'HEAD:main']);
+    console.log(`progress: state committed to main (issue=#${queue.issue})`);
+  }
+} catch (e) {
+  console.warn(`progress: state commit skipped (${e.message}), retry next run`);
+}
 console.log(`progress: current=${queue.current} issue=${queue.issue} coverage=${coverage}`);
