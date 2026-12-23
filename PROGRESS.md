@@ -24,4 +24,5 @@ PM 派词组 → Translator 抓取翻译并建 PR → 流水线自动合并 → 
 - 2026-12-23：N015 复核并强化 crontab/rollover 门禁（`tools/check-relay.mjs` 22 项全绿），#2 48/120 未达阈值不新建承接 Issue；同步 queue/heartbeat，PM 收口并派 N016。
 - 2026-12-23：按用户最新口径升级架构 v3：不再按 N 轮转架构复核，改为词组批量翻译（每批 2 页、Closeout 合并后收尾、按词组 40..80 条评论新建承接 Issue）；`config.json`/`.cnb.yml`/`settings.yml`/`pm.md`/`closeout.md`/`batches.json`/`check-relay.mjs` 与 `pm-sync.mjs` 同步，N016 归档完成，下一词组 B001 待派。
 - 2026-12-23：B001（biology-2e 3-1 Synthesis of Biological Macromolecules 16 块 + 3-5 Nucleic Acids 32 块）由 PR #25 合并至 main（`3b26daf`），en/zh 逐块 id 对齐、`translated_pages=5`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 5/495（1.01%）。按词组滚动规则新建承接 Issue #26（承接自 #22），已派 B002。
+- 2026-12-23：N014 复核强化 `.cnb/settings.yml` 四角色与工作模式交接口径（仅 PM 派工开启工作模式，执行角色一次交班 @PM 且不开工作模式；`tools/check-relay.mjs` 增补 `settings work-mode handoff` 断言，27 项全绿），四份 check 与 `node --check` 全绿；待 Tester 分层验收。
 - 2026-12-23：B002（biology-2e 2-1 Atoms, Isotopes, Ions, and Molecules: The Building Blocks 79 块 + 2-2 Water 49 块）由 PR #28 合并至 main（`583f600`），en/zh 逐块 id 对齐、`translated_pages=7`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 7/495（1.41%），`docs/ops/batches.json` 中 B002 标记 completed。

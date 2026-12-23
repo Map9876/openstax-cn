@@ -72,6 +72,18 @@ const checks = [
   ['Dev role', /name:\s*Dev/.test(settings)],
   ['Tester role', /name:\s*Tester/.test(settings)],
   ['Closeout role', /name:\s*Closeout/.test(settings)],
+  ['settings work-mode handoff', (() => {
+    const roleBlocks = settings.split(/^\s*- name: /m).slice(1);
+    const byName = new Map(roleBlocks.map((b) => [b.split(/\s/)[0], b]));
+    const pm = byName.get('PM') || '';
+    const exec = ['Translator', 'Dev', 'Tester', 'Closeout'].map((n) => byName.get(n) || '');
+    return /pm-sync\.mjs/.test(pm) && /工作模式/.test(pm)
+      && /交班链/.test(pm) && /自动合并 PR/.test(pm) && /Closeout/.test(pm)
+      && exec.every((t) => /@kfc50\/OpenStax-cn\(PM\)/.test(t)
+        && /不开工作模式/.test(t) && /不带其他 @/.test(t)
+        && /不自行新建承接 Issue/.test(t) && /不合并 PR/.test(t))
+      && /工作模式口径/.test(settings.split(/^npc:/m)[0]);
+  })()],
 ];
 for (const [name, ok] of checks) check(name, ok);
 if (bad) process.exit(1);

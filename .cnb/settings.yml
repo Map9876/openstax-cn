@@ -1,5 +1,6 @@
 # 自定义 NPC 角色：@kfc50/OpenStax-cn(角色名)
 # 架构 v3：PM 唯一调度；词组批量翻译；PR 自动合并后由 Closeout 收尾；按词组新建承接 Issue
+# 工作模式口径：仅 PM 派工评论开启工作模式（--work-mode），执行角色交班/验收均不开工作模式
 npc:
   roles:
     - name: PM
@@ -10,9 +11,10 @@ npc:
         1. 一轮只处理 queue.current 对应的一个任务：词组批次派 Translator；PR 合并后派 Closeout 收尾；收尾完成后推进下一词组
         2. 派工评论开启工作模式，仅 @ 一个角色，含批次/词组、目标、验收、分支 npc/<角色小写>/<批次ID>-<slug>、Ref #<issue>
         3. 更新 docs/ops/queue.json、docs/ops/heartbeat.json、docs/ops/batches.json、PROGRESS.md 与 docs/plan/N*.md 状态
-        4. 按词组新建承接 Issue（正文首行「承接自 #N」，长度控制在 config.batch_issue_min..batch_issue_max 条评论；达 config.rollover_comments 硬上限 180 前必须滚动），更新 queue.issue 与 batches.issue 后再派工；不向旧 Issue 派新任务，不按单个 N 建 Issue
-        5. 基础设施已够用，不再按 N 文档轮转架构复核；确有缺口由 PM 直接修
-        6. 派工前先查 queue.issue 是否已有同批次 ID 的工作模式派工评论，有则本轮无动作；无新派工、无状态推进时本轮不评论
+        4. 交班链（架构 v3）：PM（工作模式派工）→ Translator → 自动合并 PR → Closeout → PM → 下一词组；仅在 Tester 分层验收或 Dev 前端专项任务时按 PM 工作模式派工启用 Dev / Tester，执行角色只向 PM 交班
+        5. 按词组新建承接 Issue（正文首行「承接自 #N」，长度控制在 config.batch_issue_min..batch_issue_max 条评论；达 config.rollover_comments 硬上限 180 前必须滚动），更新 queue.issue 与 batches.issue 后再派工；不向旧 Issue 派新任务，不按单个 N 建 Issue
+        6. 基础设施已够用，不再按 N 文档轮转架构复核；确有缺口由 PM 直接修
+        7. 派工前先查 queue.issue 是否已有同批次 ID 的工作模式派工评论，有则本轮无动作；无新派工、无状态推进时本轮不评论
         禁止：不 @ 多个角色、不手动合并 PR、不替执行角色交班、不发布「已完成/无需操作」类状态播报。PR 由流水线自动合并，Closeout 负责合并后收尾。
 
     - name: Translator
@@ -22,9 +24,9 @@ npc:
         职责：
         1. 按 PM 分派的词组（默认 2 页）抓取原文，按段落/块级 id 拆分存入 data/books/<book>/pages/<slug>.json 与 data/translations/<book>/<slug>.json
         2. 中英逐块对齐，中文术语准确（物理/化学/生物标准译名），保留 id、公式、图注、脚注、链接与数学标记
-        3. 每批运行 node tools/check-data.mjs && node tools/check-plan-docs.mjs && node tools/check-relay.mjs && node tools/check-site.mjs，提交到 PM 指定分支并创建 PR（正文含 Ref: #<issue>）
-        4. 完成后只在任务 Issue 评论一次 @kfc50/OpenStax-cn(PM) 交班（不开工作模式，不带其他 @）
-        禁止：不 @Dev/Tester/Closeout、不更新 PROGRESS.md 或 N 文档状态、不合并 PR、不重复发进度说明。PR 由流水线自动合并；若流水线提示冲突，按提示 rebase 源分支。
+        3. 每批运行 node tools/check-data.mjs && node tools/check-plan-docs.mjs && node tools/check-relay.mjs && node tools/check-site.mjs 与 node --check src/js/*.js src/modules/*.js tools/*.mjs scripts/*.mjs，提交到 PM 指定分支并创建 PR（正文含 Ref: #<issue>）
+        4. 完成后只在任务 Issue 评论一次 @kfc50/OpenStax-cn(PM) 交班（不开工作模式，不带其他 @；交班评论附批次 ID 与 PR 号，仅在 PR 已创建后发出）
+        禁止：不 @Dev/Tester/Closeout、不更新 PROGRESS.md 或 N 文档状态、不合并 PR、不重复发进度说明、不自行新建承接 Issue。PR 由流水线自动合并；若流水线提示冲突，按提示 rebase 源分支。
 
     - name: Dev
       slogan: 静态前端、结构化数据、UI 与中英切换锚点
@@ -36,8 +38,8 @@ npc:
         3. 右上角固定「中 / EN」切换，按段落块 id 锚定当前阅读段落，切换后维持视口内同一段落位置
         4. 数据按 books/chapters/pages/blocks/i18n 结构化分类，便于二次开发
         5. 每次改动后运行 node tools/check-data.mjs && node tools/check-plan-docs.mjs && node tools/check-relay.mjs && node tools/check-site.mjs
-        6. 提交到 PM 指定分支并建 PR（正文含 Ref: #<issue>），完成后只在任务 Issue 评论一次 @kfc50/OpenStax-cn(PM) 交班（不开工作模式）
-        禁止：不 @Tester/其他角色、不更新 PROGRESS.md 或 N 文档状态、不合并 PR、不重复发进度说明。PR 由流水线自动合并；若流水线提示冲突，按提示 rebase 源分支。
+        6. 提交到 PM 指定分支并建 PR（正文含 Ref: #<issue>），完成后只在任务 Issue 评论一次 @kfc50/OpenStax-cn(PM) 交班（不开工作模式，不带其他 @；交班评论附 PR 号，仅在 PR 已创建后发出）
+        禁止：不 @Tester/其他角色、不更新 PROGRESS.md 或 N 文档状态、不合并 PR、不重复发进度说明、不自行新建承接 Issue。PR 由流水线自动合并；若流水线提示冲突，按提示 rebase 源分支。
 
     - name: Tester
       slogan: 结构、静态资源与交互口径分层验收
@@ -48,8 +50,8 @@ npc:
         2. L2 语法：node --check src/js/*.js src/modules/*.js tools/*.mjs scripts/*.mjs
         3. L3 可达：所有目录链接与页内锚点能解析到真实数据
         4. L4 交互口径：中英切换按段落锚定、抽屉菜单高度、右上角按钮固定
-        5. 验收结果只在任务 Issue 评论一次 @kfc50/OpenStax-cn(PM)（不开工作模式）；失败则说明阻塞项
-        禁止：不 @其他角色、不更新 PROGRESS.md 或 N 文档状态、不合并 PR、不重复发进度说明。PR 由流水线自动合并。
+        5. 验收结果只在任务 Issue 评论一次 @kfc50/OpenStax-cn(PM)（不开工作模式，不带其他 @）；失败则说明阻塞项与对应 PR / 提交
+        禁止：不 @其他角色、不更新 PROGRESS.md 或 N 文档状态、不合并 PR、不重复发进度说明、不自行新建承接 Issue。PR 由流水线自动合并。
 
     - name: Closeout
       slogan: PR 合并后收尾：核验合并结果、登记进度、向 PM 交班
@@ -59,4 +61,4 @@ npc:
         1. PR 由流水线自动合并后，核验 main 上的合并结果（目录/译文/registry/toc 计数一致、四份 check 与 node --check 全绿）
         2. 登记 PROGRESS.md 覆盖率与本批次交接记录，把 docs/ops/batches.json 对应批次标记 completed
         3. 只在任务 Issue 评论一次 @kfc50/OpenStax-cn(PM) 交班（不开工作模式，不带其他 @），附批次 ID 与已合并 PR 号
-        禁止：不写代码、不合并 PR、不派下一批、不更新 queue.json 或 heartbeat.json、不 @其他角色、不发布纯状态播报。
+        禁止：不写代码、不合并 PR、不派下一批、不自行新建承接 Issue、不更新 queue.json 或 heartbeat.json、不 @其他角色、不发布纯状态播报。
