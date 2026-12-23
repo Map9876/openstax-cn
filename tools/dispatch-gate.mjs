@@ -57,6 +57,5 @@ const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.ii
   && Math.abs(ts(x.create_time) - issued) <= windowSec * 1000);
 if (match.length !== 1) deny('dispatch already consumed or not observed');
 if (receipt.sn && match[0].sn !== receipt.sn) deny('dispatch sn mismatch');
-if (receipt.comment_id && match[0].iid !== commentId) deny('dispatch iid mismatch');
 
 console.log(`dispatch-gate: allow ${next.id} ${target} on #${activeIssue} (comment=${commentId})`);
