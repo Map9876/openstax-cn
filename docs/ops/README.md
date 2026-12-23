@@ -1,4 +1,4 @@
-# NPC 协作架构 v7（签发式单次派工 + 唯一调度器 + 零汇报 + 大批量翻译）
+# NPC 协作架构 v7（签发式单次派工 + 唯一调度器 + 监督者 + 零汇报 + 大批量翻译）
 
 ## 为什么改到 v7
 v6 的 `progress.mjs` 在构建目录里执行 `git add` / `cnb issues comment`，且判重只靠「先看评论再提交状态」的竞态窗口：多条 `chore(progress)` 并发覆盖 `heartbeat.json`，同批 B006 在 #26/#61 被连发 7 次；`pull_request.comment@npc` 还会唤起 NPC，进一步放大自激。
@@ -26,3 +26,8 @@ v6 的 `progress.mjs` 在构建目录里执行 `git add` / `cnb issues comment`�
 ## 整站发现（site discovery）
 - `node scripts/discover-site.mjs [--all] [--limit-books=N] [--dry-run]`：从 OpenStax CMS 书目 + REX `content.book.tree` 生成 `data/registry/site-catalog.json`，补齐 registry/toc 与 12 页/批待办队列。
 - 站点目录主页 `#site` 读取 `site-catalog.json`，按学科 → 教材 → 章节展示整站目录；协调规则见 `docs/guides/site-discovery.md`。
+
+## 监督者（每 30 分钟巡检）
+- `tools/supervisor.mjs` 由 `crontab: */30 * * * *` 与 `api_trigger` 驱动，锁 `npc-supervisor`（`wait: true`），与进度同步串行。
+- 读取当前承接 Issue 的评论、`npc-observability/actions` 与构建历史，确认 Translator 无在途运行且距最近活动已超过 `supervisor.stale_minutes`（30 分钟）时，在非工作模式发一条 `【监督唤醒】 @kfc50/OpenStax-cn(Translator)` 评论，并写 `docs/ops/supervisor.json` 的 `last_wake` 签发凭据。
+- `dispatch-gate` 只放行与 `last_wake` 精确匹配、且无在途 Translator 的那一次评论；`cooldown_minutes`（30 分钟）防止重复唤醒。监督者不建 PR、不改队列、不产生 AI 汇报。

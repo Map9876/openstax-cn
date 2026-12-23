@@ -57,6 +57,16 @@ const checks = [
     && /wait:\s*true/.test(yml) && /timeout:\s*600/.test(yml)
     && /\*progress/.test(merged) && /\*progress/.test(progressCron)],
   ['no 5/15min polling', !/crontab: \*\/5 |crontab: \*\/15 |crontab: \*\/3 /.test(yml)],
+  ['supervisor watchdog', (() => {
+    const sup = cfg.supervisor || {};
+    const c = main.get('"crontab: */30 * * * *"') || '';
+    const api = main.get('api_trigger') || '';
+    return /key:\s*npc-supervisor/.test(yml) && /wait:\s*true/.test(yml)
+      && /node tools\/supervisor\.mjs/.test(yml)
+      && /\*supervisor/.test(c) && /\*supervisor/.test(api)
+      && sup.stale_minutes === 30 && sup.cooldown_minutes === 30
+      && sup.wake_marker === '【监督唤醒】';
+  })()],
   ['config v7', cfg.issue_max_comments === 40
     && cfg.relay_interval_minutes === 30 && cfg.auto_merge === true
     && cfg.auto_merge_style === 'pull-request' && cfg.closeout_batch === true
@@ -93,12 +103,19 @@ const checks = [
     && /CNB_BUILD_WORKSPACE/.test(progress) && /spawnSync/.test(progress)
     && /persistState\(\)/.test(progress)
     && /【派工】/.test(progress)],
+  ['supervisor engine', /npc-observability\/actions/.test(read('tools/supervisor.mjs'))
+    && /build\/get-build-logs/.test(read('tools/supervisor.mjs'))
+    && /work_mode:\s*false/.test(read('tools/supervisor.mjs'))
+    && /docs\/ops\/supervisor\.json/.test(read('tools/supervisor.mjs'))
+    && /last_wake/.test(gate) && /wake_marker/.test(gate)
+    && /supervisor\.json/.test(gate)],
   ['whole-site discovery', /scripts\/discover-site\.mjs --all/.test(yml)
     && /crontab: 0 4 /.test(yml)
     && fs.existsSync('data/registry/site-catalog.json')
     && /content\?\.book\?\.tree/.test(read('scripts/discover-site.mjs'))],
   ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 7 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
+  ['supervisor state', (() => { const s = json('docs/ops/supervisor.json'); return s && typeof s === 'object'; })()],
   ['rollover batches', (() => {
     const b = json('docs/ops/batches.json');
     const counts = {};

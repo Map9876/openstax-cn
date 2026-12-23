@@ -32,11 +32,35 @@ const next = (batches.pending || [])[0];
 
 if (event !== 'issue.comment@npc' || iid !== activeIssue) deny(`not active issue #${activeIssue}`);
 if (!next) deny('no pending batch');
-if (!body.includes(marker) || !body.includes(`承接 ${next.id}（`)) deny('not current batch dispatch');
+const sup = cfg.supervisor || {};
+const wakeMarker = sup.wake_marker || '【监督唤醒】';
+const isWake = body.includes(wakeMarker);
 
 const target = body.match(/@kfc50\/OpenStax-cn\((Translator|Closeout)\)/)?.[1];
 if (!target || (role !== 'Dispatcher' && role !== target)) deny(`role=${role} target=${target || 'none'}`);
 if (!body.includes(`Ref #${activeIssue}`) && !body.includes(`Ref: #${activeIssue}`)) deny('missing Ref');
+
+const obs = obsApi('npc-observability/actions?page_size=100');
+const items = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
+const ts = (t) => Date.parse(String(t || ''));
+const minutesAgo = (t) => Math.max(0, (Date.now() - ts(t)) / 60000);
+
+// 监督唤醒：巡检确认无在途 Translator 后，工作模式 @Translator 接管当前批次；无需覆盖 dispatch_receipt
+if (isWake) {
+  const supState = JSON.parse(mainFile('docs/ops/supervisor.json'));
+  const wake = supState.last_wake;
+  if (!wake || String(wake.comment_id) !== commentId || String(wake.issue) !== activeIssue
+      || wake.batch !== next.id || target !== 'Translator') deny('no matching supervisor wake receipt');
+  const inFlight = items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
+    && (x.status === 0 || x.status === 'pending' || x.status === 'running')
+    && x.work_mode === 1 && minutesAgo(x.create_time) < 30
+    && (!wake.sn || x.sn !== wake.sn));
+  if (inFlight) deny('translator already in flight');
+  console.log(`dispatch-gate: allow supervisor wake ${next.id} on #${activeIssue} (comment=${commentId})`);
+  process.exit(0);
+}
+
+if (!body.includes(marker) || !body.includes(`承接 ${next.id}（`)) deny('not current batch dispatch');
 
 // 权威签发记录是续跑令牌：由 CI 写入 main，保证一条派工只对应一次真实 NPC 运行
 const receipt = next.dispatch_receipt;
@@ -44,10 +68,6 @@ if (!receipt || String(receipt.issue) !== activeIssue || String(receipt.batch) !
     || String(receipt.comment_id) !== commentId || receipt.role !== target) {
   deny('no matching main dispatch receipt');
 }
-
-const obs = obsApi('npc-observability/actions?page_size=100');
-const items = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
-const ts = (t) => Date.parse(String(t || ''));
 // 仅允许签发凭据对应的那一次调用；同批重复评论/重放均无签发记录
 // observability 的 create_time 可能比评论晚 1~2 秒，按 ±60s 窗口匹配，再用 sn 唯一性防重放
 const windowSec = Number(cfg.dispatch_match_window_seconds || 60);

@@ -8,5 +8,11 @@
   "max_pages_per_run": 12,
   "dispatch_marker": "【派工】",
   "closeout_batch": true,
-  "priority_books": ["physics", "chemistry-2e", "biology-2e", "concepts-biology"]
+  "priority_books": ["physics", "chemistry-2e", "biology-2e", "concepts-biology"],
+  "supervisor": {
+    "stale_minutes": 30,
+    "cooldown_minutes": 30,
+    "wake_marker": "【监督唤醒】",
+    "wake_prompt": "请按本 @ 之前最近一条【派工】的配额继续翻译并交付 PR；不要重复已完成的页面。"
+  }
 }

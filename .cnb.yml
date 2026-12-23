@@ -37,6 +37,25 @@
         git config user.email cnb@noreply.cnb.cool
         node tools/progress.mjs
 
+.supervisor: &supervisor
+  lock:
+    key: npc-supervisor
+    expires: 600
+    wait: true
+    timeout: 600
+    cancel-in-wait: false
+  runner:
+    cpus: 2
+  docker:
+    image: node:20
+  stages:
+    - name: super-check
+      script: |
+        set -e
+        git config user.name cnb
+        git config user.email cnb@noreply.cnb.cool
+        node tools/supervisor.mjs
+
 $:
   vscode:
     - runner:
@@ -120,16 +139,8 @@ main:
 
   "crontab: */30 * * * *":
     - *progress
+    - *supervisor
 
   api_trigger:
-    - runner:
-        cpus: 2
-      docker:
-        image: node:20
-      stages:
-        - name: progress-sync
-          script: |
-            set -e
-            git config user.name cnb
-            git config user.email cnb@noreply.cnb.cool
-            node tools/progress.mjs
+    - *progress
+    - *supervisor
