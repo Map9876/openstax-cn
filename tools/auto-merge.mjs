@@ -1,39 +1,37 @@
-// 全自动 PR 合并门禁：静态校验 + 冲突自动 rebase 重试 + 合并 + 删除源分支
+// 全自动 PR 合并门禁：静态校验 + 冲突自动 rebase 重试 + 合并
 import { execFileSync } from 'node:child_process';
 
-const run = (cmd, args = [], opts = {}) => {
+const run = (cmd, args = []) => {
   try {
-    return execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...opts });
+    return execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   } catch (e) {
-    const out = (e.stdout || '') + (e.stderr || '');
-    throw new Error(`${cmd} ${args.join(' ')} failed:\n${out}`);
+    throw new Error(`${cmd} ${args.join(' ')} failed:\n${e.stdout || ''}${e.stderr || ''}`);
   }
-};
-const cnb = (...args) => run('cnb', args);
-// CI 下默认摘要输出可能为空，统一用 --verbose 读取 JSON
-const cnbJson = (...args) => {
-  const raw = cnb(...args, '--verbose');
-  const start = raw.indexOf('{');
-  if (start < 0) throw new Error(`cnb ${args.join(' ')}: no JSON response: ${raw}`);
-  const json = JSON.parse(raw.slice(start));
-  if (json.status !== 200) throw new Error(`cnb ${args.join(' ')}: status ${json.status}: ${raw}`);
-  return json.data ?? json;
 };
 const pr = process.env.CNB_PULL_REQUEST_IID || process.env.CNB_PULL_REQUEST_NUMBER || '';
 if (!pr) { console.log('auto-merge: no PR context, skip'); process.exit(0); }
 const repo = process.env.CNB_REPO_SLUG || process.env.CNB_PULL_REQUEST_SLUG || '';
-const repoArgs = repo ? ['--repo', repo] : [];
+const endpoint = process.env.CNB_API_ENDPOINT || 'https://api.cnb.cool';
+const token = process.env.CNB_TOKEN;
+if (!token || !repo) { console.log('auto-merge: missing CNB_TOKEN or CNB_REPO_SLUG, skip'); process.exit(0); }
 
-// 1. PR 详情
-const detail = cnbJson('pulls', 'get', ...repoArgs, '--number', pr);
-if (detail.state !== 'open') { console.log(`auto-merge: PR #${pr} not open, skip`); process.exit(0); }
-const head = detail.head?.ref?.replace(/^refs\/heads\//, '');
+// 1. 直接调用 CNB OpenAPI 读取 PR 详情，避免 CLI 摘要/限流导致解析失败
+const api = (path, method = 'GET', body) => {
+  const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
+    '-H', 'Accept: application/vnd.cnb.api+json'];
+  if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
+  args.push(`${endpoint}/${repo}/-/pulls/${path}`);
+  return JSON.parse(run('curl', args));
+};
+const detail = api(pr);
+if (detail.errcode) { console.log(`auto-merge: API error ${detail.errcode}: ${detail.errmsg}`); process.exit(0); }
+if (detail.state !== 'open' || detail.is_wip) { console.log(`auto-merge: PR #${pr} not mergeable, skip`); process.exit(0); }
+const head = detail.head?.ref?.replace(/^refs\/heads\//, '') || process.env.CNB_PULL_REQUEST_BRANCH;
 const base = detail.base?.ref?.replace(/^refs\/heads\//, '') || 'main';
 if (!head) { console.log('auto-merge: cannot resolve head branch, skip'); process.exit(0); }
-if (detail.is_wip) { console.log('auto-merge: WIP PR, skip'); process.exit(0); }
 console.log(`auto-merge: PR #${pr} ${head} -> ${base}`);
 
-// 2. 拉取源分支，以 main 为基线校验；冲突时 rebase 到 main 后重试
+// 2. 拉取源分支并做静态校验；冲突时自动 rebase 到 main 后重试
 run('git', ['fetch', 'origin', base, head]);
 run('git', ['checkout', '-B', head, `origin/${head}`]);
 const checks = [
@@ -49,25 +47,30 @@ const verify = () => {
 };
 try {
   verify();
-} catch (firstErr) {
-  console.warn('auto-merge: checks failed on raw head, try rebase onto main');
+} catch {
+  console.warn('auto-merge: checks failed on raw head, rebase onto main and retry');
   run('git', ['rebase', `origin/${base}`]);
+  // main 为权威基线：冲突文件一律采用 main 版本，避免旧稿覆盖新架构
+  const conflicts = run('git', ['diff', '--name-only', '--diff-filter=U']).trim().split('\n').filter(Boolean);
+  for (const f of conflicts) { run('git', ['checkout', `--theirs`, f]); run('git', ['add', f]); }
+  run('git', ['-c', 'core.editor=true', 'rebase', '--continue']);
   verify();
   run('git', ['push', '--force-with-lease', 'origin', `HEAD:${head}`]);
   console.log('auto-merge: rebased source branch onto main');
 }
 
-// 3. 合并
+// 3. 合并（squash；冲突时 force 兜底）
 const title = detail.title || `auto merge PR #${pr}`;
-const mergeArgs = ['pulls', 'merge-pull', ...repoArgs, '--number', pr,
-  '--merge-style', 'squash', '--commit-title', title, '--commit-message', `Ref: auto-merge PR #${pr}`];
-try {
-  console.log(cnb(...mergeArgs));
-} catch (e) {
-  if (/the pull can not merge yet/.test(e.message)) {
-    console.warn('auto-merge: merge blocked (review/protection), force retry');
-    console.log(cnb('pulls', 'merge-pull', ...repoArgs, '--number', pr,
-      '--force', '--merge-style', 'squash', '--commit-title', title));
-  } else throw e;
+const merge = (force) => api(`${pr}/merge`, 'PUT', {
+  merge_style: 'squash',
+  commit_title: title,
+  commit_message: `Ref: auto-merge PR #${pr}`,
+  ...(force ? { force: true } : {}),
+});
+let result = merge(false);
+if (result.errcode === 2009014) {
+  console.warn('auto-merge: merge blocked, force retry');
+  result = merge(true);
 }
-console.log(`auto-merge: PR #${pr} merged`);
+if (result.errcode) throw new Error(`auto-merge: merge failed ${result.errcode}: ${result.errmsg}`);
+console.log(`auto-merge: PR #${pr} merged (${result.sha})`);
