@@ -16,6 +16,7 @@ const token = process.env.CNB_TOKEN;
 if (!token || !repo) { console.log('auto-merge: missing CNB_TOKEN or CNB_REPO_SLUG, skip'); process.exit(0); }
 
 // 1. 直接调用 CNB OpenAPI 读取 PR 详情，避免 CLI 摘要/限流导致解析失败
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const api = (path, method = 'GET', body) => {
   const url = `${endpoint}/${repo}/-/pulls/${path}`;
   for (let attempt = 0; attempt < 4; attempt++) {
@@ -30,7 +31,16 @@ const api = (path, method = 'GET', body) => {
   }
   return { errcode: 8, errmsg: 'Too many requests after retries' };
 };
-const detail = api(pr);
+const apiRetry = async (path, method = 'GET', body) => {
+  for (let i = 0; i < 4; i++) {
+    const res = api(path, method, body);
+    if (res.errcode !== 8) return res;
+    console.warn(`auto-merge: API rate limited, retry ${i + 1}/4`);
+    await sleep(3000 * (i + 1));
+  }
+  return api(path, method, body);
+};
+const detail = await apiRetry(pr);
 if (detail.errcode) { console.log(`auto-merge: API error ${detail.errcode}: ${detail.errmsg}`); process.exit(0); }
 if (detail.state !== 'open' || detail.is_wip) { console.log(`auto-merge: PR #${pr} not mergeable, skip`); process.exit(0); }
 const head = detail.head?.ref?.replace(/^refs\/heads\//, '') || process.env.CNB_PULL_REQUEST_BRANCH;
@@ -68,16 +78,18 @@ try {
 
 // 3. 合并（squash；冲突时 force 兜底）
 const title = detail.title || `auto merge PR #${pr}`;
-const merge = (force) => api(`${pr}/merge`, 'PUT', {
+let result = await apiRetry(`${pr}/merge`, 'PUT', {
   merge_style: 'squash',
   commit_title: title,
   commit_message: `Ref: auto-merge PR #${pr}`,
-  ...(force ? { force: true } : {}),
 });
-let result = merge(false);
 if (result.errcode === 2009014) {
   console.warn('auto-merge: merge blocked, force retry');
-  result = merge(true);
+  result = await apiRetry(`${pr}/merge`, 'PUT', {
+    merge_style: 'squash',
+    commit_title: title,
+    force: true,
+  });
 }
 if (result.errcode) throw new Error(`auto-merge: merge failed ${result.errcode}: ${result.errmsg}`);
 console.log(`auto-merge: PR #${pr} merged (${result.sha})`);
