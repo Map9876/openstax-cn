@@ -120,6 +120,12 @@ const commentList = Array.isArray(comments) ? comments : (comments && !comments.
 const alreadyDispatched = commentList && commentList.some((c) =>
   (c.body || '').includes(marker) && (c.body || '').includes('Ref #' + queue.issue)
   && !(c.body || '').includes('【收尾】'));
+// 旧派工缺 Ref # 时按当前批次 ID 去重，避免重复派工
+const alreadyDispatchedBatch = commentList && commentList.some((c) =>
+  next && (c.body || '').includes(marker) && (c.body || '').includes(`承接 ${next.id}（`));
+if (alreadyDispatchedBatch && !alreadyDispatched) {
+  console.warn(`progress: legacy dispatch for ${next?.id} without Ref #${queue.issue}, skip repost`);
+}
 
 const next = batches.pending[0] || null;
 if (next) {
@@ -129,7 +135,7 @@ if (next) {
   batches.current = next.id;
   saveJson('docs/ops/queue.json', queue);
   saveJson('docs/ops/batches.json', batches);
-  if (call && !alreadyDispatched) {
+  if (call && !alreadyDispatched && !alreadyDispatchedBatch) {
     const branch = `npc/translator/${next.id}-${next.book}-batch`;
     const slugList = next.slugs.join(' ');
     const body = `${marker} @kfc50/OpenStax-cn(Translator)\n`
