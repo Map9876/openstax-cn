@@ -145,12 +145,23 @@ if (call) {
 
 const next = batches.pending[0] || null;
 const marker = cfg.dispatch_marker || '【派工】';
-// 滚动后重读当前 Issue 评论再判重；只认真实触发 NPC 的工作模式派工（statuses.npc 存在）
+// 滚动后重读当前 Issue 评论再判重；用 obs 工作模式记录确认已有真实派工在途，避免重复派工
 const comments = getComments(queue.issue) || [];
+const matchedIds = new Set();
+if (call) {
+  const obs = call('GET', 'npc-observability/actions?page_size=50');
+  const obsItems = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
+  for (const x of obsItems) {
+    if (x.work_mode === 1 && x.iid == queue.issue && x.npc_name === 'Translator') {
+      matchedIds.add(String(x.create_time).slice(0, 16));
+    }
+  }
+}
 const activeDispatched = (batchId) => comments.some((c) => {
   const body = c.body || '';
   return body.includes(marker) && body.includes(`承接 ${batchId}（`) && !body.includes('【收尾】')
-    && Array.isArray(c.statuses?.npc) && c.statuses.npc.length > 0;
+    && (Array.isArray(c.statuses?.npc) && c.statuses.npc.length > 0
+      || matchedIds.has(String(c.created_at).slice(0, 16)));
 });
 
 if (next) {

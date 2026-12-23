@@ -86,7 +86,8 @@ const checks = [
     && /comment_count/.test(progress) && /state:\s*'closed'/.test(progress)
     && /承接自 #/.test(progress) && /call\('POST', 'issues',/.test(progress)
     && /cnb', \['issues', 'comment'/.test(progress)
-    && /statuses\?\.npc/.test(progress) && /persistState\(\)/.test(progress)
+    && /statuses\?\.npc/.test(progress) && /npc-observability\/actions/.test(progress)
+    && /persistState\(\)/.test(progress)
     && /【派工】/.test(progress)],
   ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 6 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
