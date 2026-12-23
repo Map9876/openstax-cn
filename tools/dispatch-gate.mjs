@@ -44,11 +44,24 @@ const obs = obsApi('npc-observability/actions?page_size=100');
 const items = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
 const ts = (t) => Date.parse(String(t || ''));
 const minutesAgo = (t) => Math.max(0, (Date.now() - ts(t)) / 60000);
+const windowSec = Number(cfg.dispatch_match_window_seconds || 60);
 
 // 监督唤醒：巡检确认无在途 Translator 后，工作模式 @Translator 接管当前批次；无需覆盖 dispatch_receipt
 if (isWake) {
   const supState = JSON.parse(mainFile('docs/ops/supervisor.json'));
   const wake = supState.last_wake;
+  const wakeIssued = ts(wake?.create_time);
+  const wakeEntry = items.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
+    && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
+    && Math.abs(ts(x.create_time) - wakeIssued) <= windowSec * 1000);
+  // 平台偶发 Prepare 阶段瞬时失败：未观测到 NPC 调用（非重复运行）则放行工作模式重试
+  if (!wakeEntry && wake && String(wake.issue) === activeIssue && wake.batch === next.id
+      && target === 'Translator' && minutesAgo(wake.created_at) < 120
+      && !items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
+        && x.work_mode === 1 && Math.abs(ts(x.create_time) - wakeIssued) <= windowSec * 1000)) {
+    console.log(`dispatch-gate: allow supervisor wake retry ${next.id} on #${activeIssue} (comment=${commentId})`);
+    process.exit(0);
+  }
   if (!wake || String(wake.comment_id) !== commentId || String(wake.issue) !== activeIssue
       || wake.batch !== next.id || target !== 'Translator') deny('no matching supervisor wake receipt');
   const inFlight = items.some((x) => x.npc_name === 'Translator' && Number(x.iid) === Number(activeIssue)
@@ -70,7 +83,6 @@ if (!receipt || String(receipt.issue) !== activeIssue || String(receipt.batch) !
 }
 // 仅允许签发凭据对应的那一次调用；同批重复评论/重放均无签发记录
 // observability 的 create_time 可能比评论晚 1~2 秒，按 ±60s 窗口匹配，再用 sn 唯一性防重放
-const windowSec = Number(cfg.dispatch_match_window_seconds || 60);
 const issued = ts(receipt?.create_time);
 const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
   && x.npc_name === target && x.work_mode === 1 && x.status === 0
