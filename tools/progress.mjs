@@ -216,24 +216,26 @@ if (next) {
       + `分支：npc/translator/${next.id}-${next.book}-batch\n`
       + `交付：提交并建 PR（正文含 Ref: #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
     try {
-      const r = inRepo('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue),
-        '--work-mode', '-v', '--body', body], { stdio: ['ignore', 'pipe', 'ignore'] });
-      const commentId = String(r.match(/\b(\d{15,})\b/)?.[1] || '');
-      if (!commentId) {
-        console.warn('progress: dispatch failed (no comment id), retry next run');
-      } else {
+      const before = new Set((getComments(queue.issue) || []).map((c) => String(c.id)));
       const issuedAt = now();
+      inRepo('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue),
+        '--work-mode', '--body', body], { stdio: ['ignore', 'pipe', 'ignore'] });
+      const created = (getComments(queue.issue) || []).find((c) => !before.has(String(c.id))
+        && (c.body || '').includes(`承接 ${next.id}（`));
+      if (!created) {
+        console.warn('progress: dispatch failed (comment not visible), retry next run');
+      } else {
       const after = getActions().find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
         && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
-        && (x.create_time || '') >= issuedAt.slice(0, 10));
+        && String(x.create_time || '').slice(0, 16) === String(created.created_at || '').slice(0, 16));
       next.dispatched_at = issuedAt;
       next.dispatch_receipt = {
-        issue: queue.issue, batch: next.id, comment_id: commentId, role: 'Translator',
-        create_time: after?.create_time || issuedAt,
+        issue: queue.issue, batch: next.id, comment_id: String(created.id), role: 'Translator',
+        create_time: after?.create_time || created.created_at,
       };
       saveJson('docs/ops/batches.json', batches);
       persistState();
-      console.log(`progress: dispatched ${next.id} (${next.slugs.length} pages) on #${queue.issue} (comment=${commentId})`);
+      console.log(`progress: dispatched ${next.id} (${next.slugs.length} pages) on #${queue.issue} (comment=${created.id})`);
       }
     } catch (e) {
       console.warn(`progress: dispatch failed (${e.message.slice(0, 300)}), retry next run`);
