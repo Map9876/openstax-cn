@@ -25,7 +25,10 @@
 交付：提交并建 PR（正文含 Ref: #<issue>）；完成后仅 @kfc50/OpenStax-cn(PM) 交班，不开工作模式。
 ```
 
-5. 若 `heartbeat.last_n === current.id && heartbeat.last_action === "dispatch"`：本轮不重复派工；仅在出现新的 PR 合并或交班事实时推进状态。
+5. 幂等护栏（满足任一即本轮无动作、不评论）：
+   - `heartbeat.last_n === current.id && heartbeat.last_action === "dispatch"`；
+   - 当前 `queue.issue` 中已存在同批次 ID 的工作模式派工评论（无论作者是 PM 还是 WorkBuddyCode）。
+   仅当出现新的 PR 合并或执行角色交班事实时推进状态，不因定时唤醒重复派工。
 6. 若 `queue.issue` 对应 Issue 评论数 ≥ `rollover_comments`（120，硬上限 180）：先创建新 Issue，正文首行写「承接自 #<旧Issue>」，更新 `queue.issue`、`batches.issue` 与该批次 item 的 issue，后续只在新 Issue 派工。
 7. 每轮结束把 `last_run_at`、`last_action`、`last_issue`、`last_role`、`last_n` 写入 `docs/ops/heartbeat.json`。
 

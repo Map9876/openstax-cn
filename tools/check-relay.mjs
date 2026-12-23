@@ -55,6 +55,7 @@ const checks = [
     && cfg.batch_issue_min < cfg.batch_issue_max && cfg.merge_then_closeout === true],
   ['rollover rule', docs.every((t) => t.includes('rollover_comments') && t.includes('承接自 #')
     && t.includes('Closeout') && t.includes('batch_issue_min')) && /queue\.issue/.test(read('docs/guides/pm.md'))],
+  ['dispatch idempotency', ['docs/guides/pm.md', '.cnb/settings.yml', '.cnb.yml'].every((f) => /同批次/.test(read(f)) && /工作模式派工评论/.test(read(f)))],
   ['batch issue rule', ['docs/ops/README.md', 'docs/guides/pm.md', '.cnb/settings.yml']
     .every((f) => /batch_issue_min/.test(read(f)) && /batch_issue_max/.test(read(f))
       && /按词组|词组批量/.test(read(f)) && /不按单个 N|不按单 N/.test(read(f)))],
