@@ -66,11 +66,15 @@ try {
   verify();
 } catch {
   console.warn('auto-merge: checks failed on raw head, rebase onto main and retry');
-  // main 为权威基线：冲突文件直接采用 main 版本，避免 rebase 半途卡住
+  // main 为权威基线：冲突文件取 main 版本，仅保留本次 PR 的非冲突改动
   run('git', ['rebase', '-X', 'theirs', `origin/${base}`]);
   verify();
-  run('git', ['push', '--force-with-lease', 'origin', `HEAD:${head}`]);
-  console.log('auto-merge: rebased source branch onto main');
+  if (run('git', ['rev-parse', 'HEAD']).trim() !== run('git', ['rev-parse', `origin/${base}`]).trim()) {
+    run('git', ['push', '--force-with-lease', 'origin', `HEAD:${head}`]);
+    console.log('auto-merge: rebased source branch onto main');
+  } else {
+    console.log('auto-merge: head identical to main after conflict resolution');
+  }
 }
 
 // 3. 合并（squash；冲突时 force 兜底）
