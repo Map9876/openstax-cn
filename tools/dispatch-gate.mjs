@@ -47,10 +47,11 @@ const api = (path) => {
 };
 const obs = api('npc-observability/actions?page_size=100');
 const items = Array.isArray(obs) ? obs : (obs && !obs.errcode ? (obs.items || obs.data || []) : []);
-const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
-  && x.npc_name === target && x.work_mode === 1 && x.status === 0);
-// 仅允许签发时的那一次调用；同批重复评论/重放均无签发记录，且调用记录必须唯一
 const sec = (t) => String(t || '').slice(0, 19);
-if (match.length !== 1 || sec(match[0].create_time) !== sec(receipt.create_time)) deny('dispatch already consumed or not observed');
+// 仅允许签发凭据对应的那一次调用；同批重复评论/重放均无签发记录
+const match = items.filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(activeIssue)
+  && x.npc_name === target && x.work_mode === 1 && x.status === 0
+  && sec(x.create_time) === sec(receipt.create_time));
+if (match.length !== 1) deny('dispatch already consumed or not observed');
 
 console.log(`dispatch-gate: allow ${next.id} ${target} on #${activeIssue} (comment=${commentId})`);
