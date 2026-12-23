@@ -1,7 +1,10 @@
-# PM 已由 CI 取代（架构 v4）
+# 调度器已由 CI 取代（架构 v5）
 
-架构 v4 取消 PM 角色与一切交班评论。唯一调度依据是 `docs/ops/queue.json`，由 `main` 的 `crontab: */3 * * * *` 运行 `node tools/progress.mjs` 自动推进；Translator 由 `crontab: */5 * * * *` 驱动，直接读队列并翻译。
+架构 v5 恢复事件驱动的多角色接力，但把「派工 / 记账 / 滚动」全部交给无 AI 的 CI：
 
-Issue 滚动按事件驱动：`tools/progress.mjs` 检测到当前承接 Issue 评论数 ≥ `config.issue_max_comments`（默认 40）时，先建「承接自 #<旧Issue>」新 Issue，更新 `queue.issue` 与 `batches.issue`，再关闭旧 Issue；不存在 40 条下限或 120 条硬等阈值。
+- `main` 的 `pull_request` / `pull_request.mergeable` 跑 `tools/auto-merge.mjs`，校验通过后自动 rebase 并合并 PR。
+- `pull_request.merged` 与兜底 `crontab: */30 * * * *` 跑 `tools/progress.mjs`：核验 main 译文、更新 registry/toc/PROGRESS、按 `config.issue_max_comments`（默认 40）滚动「承接自 #<旧Issue>」新 Issue、推进下一大批（默认 12 页），并以工作模式在 `queue.issue` 发一条 `【派工】` 评论。
+- `issue.comment@npc` / `pull_request.comment@npc` 先过 `tools/dispatch-gate.mjs`：仅放行事实时有效、带 `【派工】`、工作模式的派工评论，历史交班与「已完成」类评论直接短路退出，不产生任何 AI 汇报。
+- 放行后由 `Dispatcher` 角色原样分发给 `@kfc50/OpenStax-cn(Translator)` 或 `@kfc50/OpenStax-cn(Closeout)`；执行角色一次翻完整批（12 页）并建 PR，不评论、不 @、不合并。
 
-无派工评论、无 @ 交班、无状态播报、无状态 PR。
+无 PM 轮询、无 5/15 分钟空转、无交班评论、无状态播报、无状态 PR。

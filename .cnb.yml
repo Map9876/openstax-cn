@@ -1,6 +1,5 @@
-# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v4（单 Translator 自驱流水线）
-# 架构 v4：翻译与进度登记全在 CI，NPC 只做翻译；无 @、无交班评论、无状态 PR
-# 角色定义见 .cnb/settings.yml，调度状态见 docs/ops/
+# OpenStax-cn: 静态前端 + 2 CPU 云原生开发 + NPC 架构 v5（事件驱动多角色接力 + 零汇报 + 大批量翻译）
+# 角色定义见 .cnb/settings.yml，执行规格见 docs/guides/，调度状态见 docs/ops/
 
 $:
   vscode:
@@ -29,52 +28,73 @@ $:
             node tools/check-relay.mjs
             node tools/check-site.mjs
 
-  # 兜底：历史评论触发的 NPC 事件直接退出，不再产生任何 AI 汇报
+  # 唯一调度入口：事件驱动，不轮询。只放行「工作模式派工」和「合并后收尾」两类评论
   issue.comment@npc:
-    - runner:
-        cpus: 2
-      docker:
-        image: node:20
-      stages:
-        - name: noop
-          script: echo 'architecture v4: NPC only runs from crontab driver'
-
-  pull_request.comment@npc:
-    - runner:
-        cpus: 2
-      docker:
-        image: node:20
-      stages:
-        - name: noop
-          script: echo 'architecture v4: NPC only runs from crontab driver'
-
-main:
-  # 翻译主驱动：5 分钟一轮，一次触发 Translator 自驱翻译多页并直接推 main
-  # 主锁保证同时只有一个 Translator；producer 与 progress 各自独立锁
-  "crontab: */5 * * * *":
     - lock:
-        key: npc-translator-loop
-        expires: 1800
-        wait: false
+        key: npc-issue-$CNB_ISSUE_IID
+        expires: 7200
+        wait: true
+        timeout: 7200
+        cancel-in-wait: false
       runner:
         cpus: 2
       docker:
         image: cnbcool/default-npc:latest
       stages:
-        - name: npc-translator
+        - name: dispatch-gate
+          script: |
+            set -e
+            node tools/dispatch-gate.mjs
+        - name: npc-go
           type: npc:go
-          options:
-            role: Translator
-            systemPrompt: |
-              你是 OpenStax-cn 唯一执行角色 Translator（架构 v4）。必读 docs/guides/translator.md。
-              严格按 docs/guides/translator.md 的单轮流程执行：读 docs/ops/queue.json 取当前批次 → 逐页抓取翻译（翻完一页即校验并直推 main，不等整批）→ 四份 check 与 node --check → 最后运行 node tools/progress.mjs 登记进度。
-              铁律：不 @ 任何人、不写任何 Issue/PR 评论、不建 PR、不建 Issue、不改 queue.json/heartbeat.json、不写 PROGRESS.md 或 batches.json（这些由 CI 自动完成）。
-              若本轮无新任务或时间不足，直接结束，不解释、不汇报。
-            userPrompt: |
-              执行一轮 OpenStax-cn 翻译：按 docs/guides/translator.md 处理 docs/ops/queue.json 的当前批次，直接推送 main 并运行 node tools/progress.mjs；不评论、不 @、不建 PR/Issue。
 
-  # 无 AI 介入：把已合并页面登记为进度、滚动承接 Issue、推进下一词组
-  "crontab: */3 * * * *":
+  pull_request.comment@npc:
+    - lock:
+        key: npc-pr-$CNB_PULL_REQUEST_IID
+        expires: 7200
+        wait: true
+        timeout: 7200
+        cancel-in-wait: false
+      runner:
+        cpus: 2
+      docker:
+        image: cnbcool/default-npc:latest
+      stages:
+        - name: dispatch-gate
+          script: |
+            set -e
+            node tools/dispatch-gate.mjs
+        - name: npc-go
+          type: npc:go
+
+main:
+  # 全自动 PR 合并：PR 创建 / 可合并时触发，校验通过自动 rebase + 合并
+  pull_request:
+    - lock: &auto_merge_lock
+        key: npc-auto-merge-$CNB_PULL_REQUEST_IID
+        expires: 1800
+        wait: false
+      runner: &auto_merge_runner
+        cpus: 2
+      docker: &auto_merge_docker
+        image: node:20
+      stages: &auto_merge_stages
+        - name: auto-merge-gate
+          imports: https://cnb.cool/kfc50/OpenStax-cn-secrets/-/blob/main/auto-merge.yml
+          script: |
+            set -e
+            git config user.name cnb
+            git config user.email cnb@noreply.cnb.cool
+            node tools/auto-merge.mjs
+
+  pull_request.mergeable:
+    - lock: *auto_merge_lock
+      runner: *auto_merge_runner
+      docker: *auto_merge_docker
+      stages: *auto_merge_stages
+
+  # 合并后由 CI 无 AI 登记进度、滚动承接 Issue、推进下一大批；再以工作模式派 Translator
+  pull_request.merged:
     - lock:
         key: npc-progress-sync
         expires: 300
@@ -87,4 +107,24 @@ main:
         - name: progress-sync
           script: |
             set -e
+            git config user.name cnb
+            git config user.email cnb@noreply.cnb.cool
+            node tools/progress.mjs
+
+  # 仅作补漏（默认每 30 分钟一轮）：若已有大批翻译在跑或队列空闲则直接结束
+  "crontab: */30 * * * *":
+    - lock:
+        key: npc-progress-sync
+        expires: 300
+        wait: false
+      runner:
+        cpus: 2
+      docker:
+        image: node:20
+      stages:
+        - name: progress-sync
+          script: |
+            set -e
+            git config user.name cnb
+            git config user.email cnb@noreply.cnb.cool
             node tools/progress.mjs

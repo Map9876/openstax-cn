@@ -1,6 +1,5 @@
-// 架构 v4 无 AI 进度登记：核验 main 译文 → 更新 registry/toc/PROGRESS/batches/queue/heartbeat → 按评论数滚动承接 Issue
-// 注意：本文件运行于 CI，所有变更直接提交 main；不建 PR、不评论、不 @
-// 由 main 的 crontab: */3 * * * * 驱动，只需 repo-issue:r（滚动时另需写权限，缺失则记 rollover_pending）
+// 架构 v5 无 AI 进度引擎：核验 main 译文 → 更新 registry/toc/PROGRESS → 滚动承接 Issue → 推进下一大批 → 工作模式派 Translator
+// 由 main 的 pull_request.merged 与 crontab: */30 * * * * 驱动；不建 PR、不评论汇报（只发派工评论）
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -16,18 +15,16 @@ const run = (cmd, args = []) => {
   try { return execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); }
   catch (e) { throw new Error(`${cmd} ${args.join(' ')} failed:\n${e.stdout || ''}${e.stderr || ''}`); }
 };
-const api = () => {
-  const repo = process.env.CNB_REPO_SLUG;
-  const token = process.env.CNB_TOKEN_FOR_WORKBUDDYCODE || process.env.CNB_TOKEN;
-  const endpoint = process.env.CNB_API_ENDPOINT || 'https://api.cnb.cool';
+const token = process.env.CNB_TOKEN_FOR_WORKBUDDYCODE || process.env.CNB_TOKEN;
+const repo = process.env.CNB_REPO_SLUG;
+const endpoint = process.env.CNB_API_ENDPOINT || 'https://api.cnb.cool';
+const api = (p, method = 'GET', body) => {
   if (!repo || !token) return null;
-  return (p, method = 'GET', body) => {
-    const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
-      '-H', 'Accept: application/vnd.cnb.api+json'];
-    if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
-    args.push(`${endpoint}/${repo}/-/issues/${p}`);
-    return JSON.parse(run('curl', args));
-  };
+  const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
+    '-H', 'Accept: application/vnd.cnb.api+json'];
+  if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
+  args.push(`${endpoint}/${repo}/-/issues/${p}`);
+  return JSON.parse(run('curl', args));
 };
 
 const cfg = json('docs/ops/config.json');
@@ -60,22 +57,21 @@ for (const script of ['check-data', 'check-plan-docs', 'check-relay', 'check-sit
 }
 run('node', ['--check', 'src/js/app.js', 'src/js/i18n.js', 'src/js/render.js']);
 
-// 更新 PROGRESS.md 覆盖率与当前架构说明
 const lines = read('PROGRESS.md').split('\n');
 const pct = (b) => (b.page_count ? (b.translated_pages / b.page_count * 100).toFixed(2) : '0.00');
 const coverage = '教材覆盖：' + registry.books.map((b) => `${b.slug} ${b.translated_pages}/${b.page_count}（${pct(b)}%）`).join('、');
-const arch = `- 架构 v4：单 Translator 自驱直推 main、零 @ 汇报、CI 登记进度、按评论数事件驱动滚动承接 Issue；当前批次 ${json('docs/ops/queue.json').current}（承接 Issue #${json('docs/ops/queue.json').issue}）`;
+const queue = json('docs/ops/queue.json');
+const arch = `- 架构 v5：事件驱动多角色接力、零汇报、大批量并发翻译、PR 流水线自动合并；当前批次 ${queue.current}（承接 Issue #${queue.issue}）`;
 for (let i = 0; i < lines.length; i++) {
   if (lines[i].startsWith('- 教材覆盖：')) lines[i] = coverage;
   if (lines[i].startsWith('- 架构 v')) lines[i] = arch;
-  if (lines[i].startsWith('PM 派词组')) lines[i] = 'Translator 直推 main → CI 自动登记进度并滚动承接 Issue → 下一词组（零 @、零交班评论、零状态 PR）。';
+  if (lines[i].startsWith('PM 派词组')) lines[i] = 'CI 自动推进大批次 → 工作模式派 Translator 一次翻完 → PR 自动合并 → CI 登记并派下一批（零汇报、零 @ 交班）。';
 }
 write('PROGRESS.md', lines.join('\n'));
 
-// 批次状态：已全部翻译的批次标 completed
 const batches = json('docs/ops/batches.json');
 const done = (b) => b.slugs.every((s) => count[b.book]?.includes(s));
-for (const b of [...(batches.pending || []), ...(batches.completed || [])]) {
+for (const b of batches.pending || []) {
   if (done(b)) {
     b.state = 'completed';
     if (!batches.completed.some((x) => x.id === b.id)) batches.completed.push(b);
@@ -83,41 +79,15 @@ for (const b of [...(batches.pending || []), ...(batches.completed || [])]) {
 }
 batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed');
 
-// 按队列顺序找下一个未完成批次
-const queue = json('docs/ops/queue.json');
-const next = batches.pending[0] || null;
-if (next) {
-  queue.current = next.id;
-  queue.issue = next.issue || queue.issue;
-  batches.current = next.id;
-  for (const item of queue.items || []) {
-    if (item.id === next.id && item.state !== 'completed') item.state = 'dispatched';
-  }
-} else {
-  queue.current = null;
-  batches.current = null;
-}
-queue.updated_at = now();
-batches.issue = queue.issue;
-saveJson('docs/ops/queue.json', queue);
-saveJson('docs/ops/batches.json', batches);
-saveJson('docs/ops/heartbeat.json', {
-  last_run_at: now(),
-  last_action: next ? 'dispatch' : 'idle',
-  last_issue: queue.issue,
-  last_role: 'Translator',
-  last_n: queue.current || '',
-});
-
-// 事件驱动滚动：承接 Issue 评论数达阈值即建新 Issue 并关闭旧 Issue
+// 承接 Issue 滚动：达到阈值先建新 Issue、切 queue.issue、关闭旧 Issue；无令牌时跳过，不卡翻译
 const call = api();
 if (call) {
   const detail = call(String(queue.issue));
   if (!detail.errcode && (detail.comment_count || 0) >= cfg.issue_max_comments) {
     const old = Number(queue.issue);
     const created = call('', 'POST', {
-      title: `词组汉化接力：${batches.current || '下一词组'}（承接自 #${old}）`,
-      body: `承接自 #${old}\n\n架构 v4 自动滚动：#${old} 评论数达 ${cfg.issue_max_comments} 条，后续翻译在 #${old} 不再派工、不再交班；本 Issue 作为新的单一活性承接 Issue。`,
+      title: `词组汉化接力：${batches.pending[0]?.id || '下一大批'}（承接自 #${old}）`,
+      body: `承接自 #${old}\n\n架构 v5 事件驱动滚动：#${old} 评论数达 ${cfg.issue_max_comments} 条，后续翻译在 #${old} 不再派工；本 Issue 作为新的单一活性承接 Issue。`,
     });
     if (created.errcode) {
       console.warn(`progress: rollover create failed (${created.errcode}: ${created.errmsg}), retry next run`);
@@ -128,7 +98,6 @@ if (call) {
         call(`${old}`, 'PATCH', { state: 'closed' });
         queue.issue = fresh;
         batches.issue = fresh;
-        if (next) next.issue = fresh;
         saveJson('docs/ops/queue.json', queue);
         saveJson('docs/ops/batches.json', batches);
         console.log(`progress: rollover #${old} -> #${fresh}`);
@@ -136,4 +105,46 @@ if (call) {
     }
   }
 }
+
+// 派工去重：当前 Issue 已有未完成任务的工作模式派工，则不重复派
+const comments = call ? call(`${queue.issue}/comments?page_size=100`) : null;
+const marker = cfg.dispatch_marker || '【派工】';
+const alreadyDispatched = comments && !comments.errcode && (comments.data || []).some((c) =>
+  (c.body || '').includes(marker) && (c.body || '').includes('Ref #' + queue.issue)
+  && !(c.body || '').includes('【收尾】'));
+
+const next = batches.pending[0] || null;
+if (next) {
+  next.issue = queue.issue;
+  next.state = 'dispatched';
+  queue.current = next.id;
+  batches.current = next.id;
+  saveJson('docs/ops/queue.json', queue);
+  saveJson('docs/ops/batches.json', batches);
+  if (call && !alreadyDispatched) {
+    const branch = `npc/translator/${next.id}-${next.book}-batch`;
+    const slugList = next.slugs.join(' ');
+    const body = `${marker} @kfc50/OpenStax-cn(Translator)\n`
+      + `承接 ${next.id}（工作模式）：一次翻译 ${next.slugs.length} 页，book=${next.book}。\n`
+      + `slugs: ${slugList}\n`
+      + `目标：按段落级 block id 产出 data/books/${next.book}/pages/<slug>.json 与 data/translations/${next.book}/<slug>.json，同步 translated_pages；四份 check 与 node --check 全绿。\n`
+      + `分支：${branch}\n`
+      + `交付：提交并建 PR（正文含 Ref: #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
+    const res = call('', 'POST', { body, work_mode: true });
+    if (res.errcode) console.warn(`progress: dispatch failed (${res.errcode}: ${res.errmsg}), retry next run`);
+    else console.log(`progress: dispatched ${next.id} (${next.slugs.length} pages) on #${queue.issue}`);
+  }
+} else {
+  queue.current = null;
+  batches.current = null;
+  saveJson('docs/ops/queue.json', queue);
+  saveJson('docs/ops/batches.json', batches);
+}
+saveJson('docs/ops/heartbeat.json', {
+  last_run_at: now(),
+  last_action: next ? 'dispatch' : 'idle',
+  last_issue: queue.issue,
+  last_role: 'Translator',
+  last_n: queue.current || '',
+});
 console.log(`progress: current=${queue.current} issue=${queue.issue} coverage=${coverage}`);

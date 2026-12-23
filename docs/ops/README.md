@@ -1,21 +1,22 @@
-# NPC 协作架构 v4（单自驱 Translator + 零汇报 + CI 登记进度 + 事件驱动滚动）
+# NPC 协作架构 v5（事件驱动多角色接力 + 零汇报 + 大批量并发翻译）
 
 ## 为什么要改
-旧架构一轮翻译要经 4 次 NPC 会话：调度 → 建 PR → 合并 → 收尾 → 再调度。每批产生多条 @ 评论与状态 PR，AI 大部分 token 花在互相传递「已完成」上，data 每几分钟才新增一页。
+v3 一轮只翻 2 页，要经过 PM 派工 → Translator 建 PR → 合并 → Closeout 收尾 → PM 再派，AI 大部分 token 花在互相传话；
+v4 改成单 Translator 由 5 分钟 crontab 空转驱动，触发延迟、且没有任务传递。
 
-v4 把**信息传递全部移出 AI**：只有 `Translator` 一个执行角色，直接从 `docs/ops/queue.json` 读当前批次；翻完直接推 `main`；进度登记、Issue 滚动、下一批推进由 CI 里的 `tools/progress.mjs` 完成，全程零 @、零交班评论、零状态 PR。
+v5 保留原来的多角色接力，但**全部由事件驱动、零汇报、大批量**：
+- 翻译一批 = 12 页（可在 `config.batch_size` 调整），Translator 一次翻完一整批再建 PR，不再「翻一点等十分钟审批」。
+- 合并由流水线完成，合并事件立即触发 CI 登记并派下一批，无需定时轮询等待。
 
 ## 架构
-1. **唯一执行角色**：`main` 的 `"crontab: */5 * * * *"` 唤醒一次 `Translator`（锁 `npc-translator-loop`，`wait: false`），一次可翻 `max_pages_per_run` 页，翻完一页即推 `main`；不建 PR、不评论、不 @。
-2. **无 AI 调度器**：没有调度/收尾/验收角色接力，也没有工作模式派工评论。`issue.comment@npc` 与 `pull_request.comment@npc` 是 noop，历史评论不再触发任何 AI 汇报。
-3. **CI 自动记账**：`"crontab: */3 * * * *"` 跑 `node tools/progress.mjs`（锁 `npc-progress-sync`）。它对比 `main` 上的 `data/translations` 与 `data/books/*/pages`，自动更新 `registry/toc` 的 `translated_pages`、`PROGRESS.md` 覆盖率、`docs/ops/batches.json`、`docs/ops/queue.json` 与 `docs/ops/heartbeat.json`。
-4. **事件驱动 Issue 滚动**：不设 40 条下限、不靠评论数触发。任一活性承接 Issue 评论数达到 `issue_max_comments`（默认 40）时，由 `tools/progress.mjs` 先建「承接自 #<旧Issue>」新 Issue、切换 `queue.issue` 与 `batches.issue`，再关闭旧 Issue；找不到令牌时只记 `rollover_pending`，下轮重试，绝不卡住翻译。
-5. **流式翻译**：批次（`batch_size: 2`）仅用于组织队列；Translator 按页落地，不因凑齐词组或等合并而停顿。
+1. **事件驱动入口**：`issue.comment@npc` 先跑 `tools/dispatch-gate.mjs`，只放行当前 `queue.issue` 上带 `【派工】` 的工作模式派工评论；其余历史评论一律 exit 1 短路，不产生 AI 汇报。
+2. **角色**：`Dispatcher` 路由 → `Translator` 整批翻译建 PR → 流水线自动合并 → `Closeout` 合并后核验登记（按需）。执行角色只交付代码/PR，不评论、不 @、不合并。
+3. **CI 记账与派工**：`pull_request.merged` 与兜底 `crontab: */30 * * * *` 跑 `tools/progress.mjs`：核验译文与目录契约 → 更新 registry/toc/PROGRESS.md → 评论数达 `issue_max_comments`（默认 40）时先建「承接自 #<旧Issue>」新 Issue、切 `queue.issue`、关旧 Issue → 推进下一批并以工作模式发一条派工评论。
+4. **自动合并**：`pull_request` / `pull_request.mergeable` 用密钥仓库注入的令牌跑 `tools/auto-merge.mjs`，四份 check + 冲突自动 rebase + squash 合并。
 
 ## 文件说明
-- `docs/ops/config.json`：可调参数（`issue_max_comments`、`relay_interval_minutes`、`batch_size`、`max_pages_per_run`）
-- `docs/ops/queue.json`：唯一工作队列，CI 推进
-- `docs/ops/heartbeat.json`：调度心跳，CI 写入
-- `docs/ops/batches.json`：批次与承接 Issue 映射，CI 写入
-- `tools/progress.mjs`：无 AI 进度登记与 Issue 滚动（CI 驱动）
-- `tools/pm-sync.mjs`：只读状态推导，输出当前批次与下一词组
+- `docs/ops/config.json`：`batch_size`（默认 12）、`issue_max_comments`（40）、`dispatch_marker`、优先级书单
+- `docs/ops/queue.json` / `batches.json` / `heartbeat.json`：CI 维护的唯一状态源
+- `tools/dispatch-gate.mjs`：派工门禁（去抖、防历史评论触发）
+- `tools/progress.mjs`：无 AI 进度登记、Issue 滚动与派工
+- `tools/auto-merge.mjs`：PR 自动合并

@@ -1,4 +1,4 @@
-// 架构 v4 门禁：单 Translator 自驱、零 @ 汇报、CI 登记进度、事件驱动滚动
+// 架构 v5 门禁：事件驱动多角色接力、零汇报、大批量翻译、PR 自动合并
 import fs from 'node:fs';
 
 const yml = fs.readFileSync('.cnb.yml', 'utf8');
@@ -8,17 +8,17 @@ const json = (p) => JSON.parse(read(p));
 
 const sections = (text, indent) => {
   const result = new Map();
-  let key = null;
+  let last = null;
   let buf = [];
   for (const line of text.split(/\r?\n/)) {
-    const m = line.match(new RegExp(`^ {${indent}}((?:"[^"]+"|[^\\s#][^:]*)):\\s*(.*)$`));
+    const m = line.match(new RegExp('^ {' + indent + '}(?:"[^"]+"|[^\\s#][^:]*):\\s*(.*)$'));
     if (m) {
-      if (key !== null) result.set(key, buf.join('\n'));
-      key = m[1];
-      buf = [m[2] ? line : ''];
-    } else if (key !== null) buf.push(line);
+      if (last !== null) result.set(last, buf.join('\n'));
+      last = m[0].replace(/:$/, '').trim();
+      buf = [m[1] ? line : ''];
+    } else if (last !== null) buf.push(line);
   }
-  if (key !== null) result.set(key, buf.join('\n'));
+  if (last !== null) result.set(last, buf.join('\n'));
   return result;
 };
 
@@ -29,11 +29,14 @@ const shared = sections(root.get('$') || '', 2);
 const main = sections(root.get('main') || '', 2);
 const vscode = shared.get('vscode') || '';
 const push = shared.get('push') || '';
-const translatorCron = main.get('"crontab: */5 * * * *"') || '';
-const progressCron = main.get('"crontab: */3 * * * *"') || '';
+const npcEvent = shared.get('issue.comment@npc') || '';
+const prNpcEvent = shared.get('pull_request.comment@npc') || '';
+const merged = main.get('pull_request.merged') || '';
+const progressCron = [...main.entries()].find(([k]) => k.startsWith('"crontab: */30'))?.[1] || '';
 const cfg = json('docs/ops/config.json');
-const docs = ['docs/ops/README.md', 'docs/guides/translator.md', 'docs/guides/pm.md', '.cnb/settings.yml'].map(read);
+const docs = ['docs/ops/README.md', 'docs/guides/pm.md'].map(read);
 const progress = read('tools/progress.mjs');
+const gate = read('tools/dispatch-gate.mjs');
 
 const checks = [
   ['vscode 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(vscode)],
@@ -41,46 +44,51 @@ const checks = [
   ['push fail-fast', /set -e/.test(push)],
   ['push static checks', ['check-data', 'check-plan-docs', 'check-relay', 'check-site']
     .every((n) => push.includes(`node tools/${n}.mjs`))],
-  ['translator crontab 5min', /key:\s*npc-translator-loop/.test(translatorCron)
-    && /expires:\s*1800/.test(translatorCron) && /wait:\s*false/.test(translatorCron)
-    && /type:\s*npc:go/.test(translatorCron) && /role:\s*Translator/.test(translatorCron)],
-  ['progress crontab 3min', /key:\s*npc-progress-sync/.test(progressCron)
-    && /wait:\s*false/.test(progressCron) && /node tools\/progress\.mjs/.test(progressCron)],
-  ['npc comment events noop', ['issue.comment@npc', 'pull_request.comment@npc']
-    .every((k) => (shared.get(k) || '').includes('architecture v4: NPC only runs from crontab driver')
-      && !/npc:go/.test(shared.get(k) || ''))],
-  ['no relay / PR machinery', !/auto-merge-gate|npc-pm-relay|work-mode|Closeout|pull_request:/.test(yml)],
-  ['config v4', cfg.issue_max_comments === 40 && cfg.relay_interval_minutes === 5
-    && Number.isInteger(cfg.batch_size) && cfg.batch_size >= 1 && cfg.batch_size <= 5
-    && Number.isInteger(cfg.max_pages_per_run) && cfg.max_pages_per_run >= 1 && cfg.max_pages_per_run <= 5
-    && cfg.auto_merge === true && cfg.auto_merge_style === 'direct-push'],
-  ['single Translator role', (() => {
+  ['event-driven npc gate', [npcEvent, prNpcEvent].every((t) =>
+    /key:\s*npc-(issue|pr)-\$CNB_/.test(t) && /node tools\/dispatch-gate\.mjs/.test(t)
+    && /type:\s*npc:go/.test(t))],
+  ['auto-merge gate', (main.get('pull_request') || '').includes('node tools/auto-merge.mjs')
+    && yml.includes('OpenStax-cn-secrets')
+    && /stages:\s*\*auto_merge_stages/.test(main.get('pull_request.mergeable') || '')],
+  ['merged + fallback progress', merged.includes('node tools/progress.mjs')
+    && progressCron.includes('node tools/progress.mjs')
+    && /key:\s*npc-progress-sync/.test(merged) && /key:\s*npc-progress-sync/.test(progressCron)],
+  ['no 5/15min polling', !/crontab: \*\/5 |crontab: \*\/15 |crontab: \*\/3 /.test(yml)],
+  ['config v5', cfg.issue_max_comments === 40
+    && cfg.relay_interval_minutes === 30 && cfg.auto_merge === true
+    && cfg.auto_merge_style === 'pull-request' && cfg.closeout_batch === true
+    && Number.isInteger(cfg.batch_size) && cfg.batch_size >= 12 && cfg.batch_size <= 20
+    && cfg.max_pages_per_run === cfg.batch_size
+    && Array.isArray(cfg.priority_books) && cfg.priority_books.length === 4],
+  ['multi-role relay', (() => {
     const roles = [...settings.matchAll(/^\s*- name:\s*(\S+)/gm)].map((m) => m[1]);
-    return roles.length === 1 && roles[0] === 'Translator';
+    return roles.length === 3 && roles.join(',') === 'Dispatcher,Translator,Closeout';
   })()],
-  ['translator zero-report rules', (() => {
-    const t = settings.split(/^\s*- name:\s*Translator/m)[1] || '';
-    return /不 @ 任何人/.test(t) && /不写任何 Issue\/PR 评论/.test(t)
-      && /不建 PR/.test(t) && /不建 Issue/.test(t) && /不用工作模式/.test(t)
-      && /直推 main|直接推送 main/.test(t) && /不手工合并 PR/.test(t)
-      && /直推 main|直接推送 main/.test(read('docs/guides/translator.md'));
+  ['zero-report rules', (() => {
+    const blocks = settings.split(/^\s*- name:\s*/m).slice(1);
+    return blocks.length === 3 && blocks.every((b) => /不评论|不写任何评论/.test(b)
+      && /不 @|不写任何评论/.test(b) && /不手工合并 PR/.test(b));
   })()],
-  ['no @ in settings prompts', !/@kfc50\/OpenStax-cn\(/.test(settings)],
+  ['dispatcher active-issue gate', /CNB_NPC_ENABLE_WORKMODE/.test(gate)
+    && /CNB_COMMENT_BODY/.test(gate) && /dispatch_marker/.test(gate)
+    && /process\.exit\(1\)/.test(gate)],
   ['event-driven rollover rule', docs.every((t) => t.includes('issue_max_comments') && t.includes('承接自 #'))
-    && /评论数/.test(read('docs/ops/README.md')) && /40/.test(read('docs/ops/README.md'))],
-  ['no closeout/PM roles in docs', !/Closeout|PM 派/.test(read('docs/ops/README.md'))
-    && !/工作模式派工/.test(read('docs/guides/pm.md'))],
+    && /40/.test(read('docs/ops/README.md'))],
+  ['no state PRs / no crontab translator', !/crontab: \*\/5/.test(yml)
+    && !/crontab: \*\/15/.test(yml)
+    && !/type:\s*npc:go/.test(progressCron + merged)],
   ['progress engine', /check-data/.test(progress) && /translated_pages/.test(progress)
     && /saveJson\('docs\/ops\/queue\.json'/.test(progress)
     && /saveJson\('docs\/ops\/heartbeat\.json'/.test(progress)
     && /saveJson\('docs\/ops\/batches\.json'/.test(progress)
     && /comment_count/.test(progress) && /state:\s*'closed'/.test(progress)
-    && /承接自 #/.test(progress)],
-  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 4 && Array.isArray(q.items) && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
+    && /承接自 #/.test(progress) && /work_mode:\s*true/.test(progress)
+    && /【派工】/.test(progress)],
+  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 5 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
   ['batch state', (() => {
     const b = json('docs/ops/batches.json');
-    return b.version === 4 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
+    return b.version === 5 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
       && b.pending.every((x) => x.id && x.book && Array.isArray(x.slugs) && x.slugs.length === cfg.batch_size && x.issue > 0 && x.state);
   })()],
 ];
