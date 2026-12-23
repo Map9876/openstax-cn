@@ -83,7 +83,7 @@ batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed')
 
 // 承接 Issue 滚动：达到阈值先建新 Issue、切 queue.issue、关闭旧 Issue；无令牌时跳过，不卡翻译
 const call = api();
-if (call) {
+if (typeof call === 'function') {
   const detail = call(String(queue.issue));
   if (detail.errcode || typeof detail !== 'object') {
     console.warn(`progress: issue detail unavailable (${detail?.errcode || 'invalid'}), skip rollover`);
