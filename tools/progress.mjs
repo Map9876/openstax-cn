@@ -201,7 +201,8 @@ if (next) {
       && Math.abs(Date.parse(String(x.create_time || '')) - rt) <= 60000);
     const st = (comments.find((c) => String(c.id) === String(r.comment_id))?.statuses?.npc || [])
       .flatMap((x) => x.statuses || []).map((x) => x.state);
-    return Boolean(action) && !st.includes('error');
+    const stale = st.includes('error') && r.sn && action && action.sn && action.sn !== r.sn;
+    return Boolean(action) && (!st.includes('error') || stale);
   };
   if (receiptOk(next.dispatch_receipt) || (existing && !next.dispatch_receipt)) {
     if (!next.dispatch_receipt && existing) {
