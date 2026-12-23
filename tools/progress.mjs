@@ -102,7 +102,34 @@ for (const b of batches.pending || []) {
 }
 batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed');
 
-// 权威状态先提交 main，再发外部副作用（建 Issue / 派工评论）；顺序不可颠倒
+// 权威状态先提交 main，再发外部副作用；CI 侧失败可安全重试
+const marker0 = cfg.dispatch_marker || '【派工】';
+const call = (repo && token) ? api : null;
+const getComments = (issue) => {
+  if (!call) return null;
+  const c = call('GET', `issues/${issue}/comments?page_size=100`);
+  return Array.isArray(c) ? c : (c && !c.errcode ? (c.data || []) : null);
+};
+const getActions = () => {
+  if (!call) return [];
+  const c = call('GET', 'npc-observability/actions?page_size=100');
+  return Array.isArray(c) ? c : (c && !c.errcode ? (c.items || c.data || []) : []);
+};
+// 用平台工作模式调用记录与派工评论时间匹配，已真实派工即不再重复发评论
+const dispatchedCommentIds = (actions) => {
+  const comments = getComments(queue.issue) || [];
+  const used = new Set();
+  for (const x of actions) {
+    if (x.event !== 'issue.comment@npc' || Number(x.iid) !== Number(queue.issue)
+      || x.npc_name !== 'Translator' || x.work_mode !== 1 || x.status !== 0) continue;
+    const minute = String(x.create_time || '').slice(0, 16);
+    const c = comments.find((y) => !used.has(y.id) && String(y.created_at || '').slice(0, 16) === minute
+      && (y.body || '').includes(marker0));
+    if (c) used.add(c.id);
+  }
+  return used;
+};
+
 const persistState = () => {
   const files = ['docs/ops/queue.json', 'docs/ops/heartbeat.json', 'docs/ops/batches.json', 'PROGRESS.md', registryPath,
     ...registry.books.map((b) => `data/books/${b.slug}/toc.json`)];
@@ -173,12 +200,13 @@ if (next) {
   persistState();
 
   const actions = getActions();
-  const active = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
-    && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
-    && (x.create_time || '') >= (next.dispatched_at || ''));
-  if (next.dispatch_receipt || active) {
-    if (!next.dispatched_at) {
-      next.dispatched_at = active?.create_time || now();
+  const usedComments = dispatchedCommentIds(actions);
+  const comments = getComments(queue.issue) || [];
+  const existing = comments.find((c) => usedComments.has(c.id)
+    && (c.body || '').includes(`承接 ${next.id}（`));
+  if (next.dispatch_receipt || existing) {
+    if (!next.dispatch_receipt && existing) {
+      next.dispatch_receipt = { issue: queue.issue, batch: next.id, comment_id: String(existing.id), role: 'Translator' };
       saveJson('docs/ops/batches.json', batches);
       persistState();
     }
