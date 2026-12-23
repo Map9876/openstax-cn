@@ -87,27 +87,39 @@ batches.pending = (batches.pending || []).filter((b) => b.state !== 'completed')
 // 承接 Issue 滚动：达到阈值先建新 Issue、切 queue.issue、关闭旧 Issue；无令牌时跳过，不卡翻译
 const call = (repo && token) ? api : null;
 if (call) {
-  const detail = call(String(queue.issue));
-  if (detail.errcode || typeof detail !== 'object') {
-    console.warn(`progress: issue detail unavailable (${detail?.errcode || 'invalid'}), skip rollover`);
-  } else if ((detail.comment_count || 0) >= cfg.issue_max_comments) {
+  const detail = call(`${queue.issue}`);
+  const c = call(`${queue.issue}/comments?page_size=100`);
+  const commentList = Array.isArray(c) ? c : (c && !c.errcode ? (c.data || []) : null);
+  const count = commentList ? commentList.length : (detail.comment_count || 0);
+  const openIssues = call('?state=open&page_size=50');
+  const openList = Array.isArray(openIssues) ? openIssues : (openIssues && !openIssues.errcode ? (openIssues.data || []) : null);
+  const marker = `承接自 #${queue.issue}`;
+  const fresh = openList && openList.find((x) => (x.body || '').includes(marker));
+  if (fresh && Number(fresh.number) !== Number(queue.issue)) {
+    const old = Number(queue.issue);
+    call(`${old}`, 'PATCH', { state: 'closed', state_reason: 'completed' });
+    queue.issue = Number(fresh.number);
+    batches.issue = queue.issue;
+    saveJson('docs/ops/queue.json', queue);
+    saveJson('docs/ops/batches.json', batches);
+    console.log(`progress: adopt existing rollover #${old} -> #${queue.issue}`);
+  } else if (count >= cfg.issue_max_comments) {
     const old = Number(queue.issue);
     const created = call('', 'POST', {
       title: `词组汉化接力：${batches.pending[0]?.id || '下一大批'}（承接自 #${old}）`,
-      body: `承接自 #${old}\n\n架构 v5 事件驱动滚动：#${old} 评论数达 ${cfg.issue_max_comments} 条，后续翻译在 #${old} 不再派工；本 Issue 作为新的单一活性承接 Issue。`,
+      body: `${marker}\n\n架构 v5 事件驱动滚动：#${old} 评论数达 ${cfg.issue_max_comments} 条，后续翻译在 #${old} 不再派工；本 Issue 作为新的单一活性承接 Issue。`,
     });
     if (created.errcode) {
       console.warn(`progress: rollover create failed (${created.errcode}: ${created.errmsg}), retry next run`);
     } else {
-      const raw = created.number || created.data?.number;
-      const fresh = Number(String(raw).replace(/^#/, ''));
-      if (fresh && fresh !== old) {
-        call(`${old}`, 'PATCH', { state: 'closed' });
-        queue.issue = fresh;
-        batches.issue = fresh;
+      const num = Number(String(created.number || created.data?.number || '').replace(/^#/, ''));
+      if (num && num !== old) {
+        call(`${old}`, 'PATCH', { state: 'closed', state_reason: 'completed' });
+        queue.issue = num;
+        batches.issue = num;
         saveJson('docs/ops/queue.json', queue);
         saveJson('docs/ops/batches.json', batches);
-        console.log(`progress: rollover #${old} -> #${fresh}`);
+        console.log(`progress: rollover #${old} -> #${num}`);
       }
     }
   }
@@ -116,9 +128,8 @@ if (call) {
 const next = batches.pending[0] || null;
 
 // 派工去重：当前 Issue 已有本批次工作模式派工（含旧稿缺 Ref #）则不重复派
-const comments = call ? call(`${queue.issue}/comments?page_size=100`) : null;
+const comments = commentList || null;
 const marker = cfg.dispatch_marker || '【派工】';
-const commentList = Array.isArray(comments) ? comments : (comments && !comments.errcode ? (comments.data || []) : null);
 const alreadyDispatched = Boolean(commentList && next && commentList.some((c) => {
   const body = c.body || '';
   return body.includes(marker) && body.includes(`承接 ${next.id}（`) && !body.includes('【收尾】');
