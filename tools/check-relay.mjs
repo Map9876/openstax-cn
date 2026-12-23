@@ -1,4 +1,4 @@
-// 架构 v5 门禁：事件驱动多角色接力、零汇报、大批量翻译、PR 自动合并
+// 架构 v6 门禁：CI 唯一调度器、事件驱动多角色接力、零汇报、大批量翻译、PR 自动合并
 import fs from 'node:fs';
 
 const yml = fs.readFileSync('.cnb.yml', 'utf8');
@@ -52,9 +52,10 @@ const checks = [
     && /stages:\s*\*auto_merge_stages/.test(main.get('pull_request.mergeable') || '')],
   ['merged + fallback progress', merged.includes('node tools/progress.mjs')
     && progressCron.includes('node tools/progress.mjs')
-    && /key:\s*npc-progress-sync/.test(merged) && /key:\s*npc-progress-sync/.test(progressCron)],
+    && /key:\s*npc-progress-sync/.test(merged) && /key:\s*npc-progress-sync/.test(progressCron)
+    && [merged, progressCron].every((t) => /wait:\s*true/.test(t) && /timeout:\s*600/.test(t))],
   ['no 5/15min polling', !/crontab: \*\/5 |crontab: \*\/15 |crontab: \*\/3 /.test(yml)],
-  ['config v5', cfg.issue_max_comments === 40
+  ['config v6', cfg.issue_max_comments === 40
     && cfg.relay_interval_minutes === 30 && cfg.auto_merge === true
     && cfg.auto_merge_style === 'pull-request' && cfg.closeout_batch === true
     && Number.isInteger(cfg.batch_size) && cfg.batch_size >= 12 && cfg.batch_size <= 20
@@ -82,13 +83,21 @@ const checks = [
     && /saveJson\('docs\/ops\/heartbeat\.json'/.test(progress)
     && /saveJson\('docs\/ops\/batches\.json'/.test(progress)
     && /comment_count/.test(progress) && /state:\s*'closed'/.test(progress)
-    && /承接自 #/.test(progress) && /call\('', 'POST', \{ body \}\)/.test(progress)
+    && /承接自 #/.test(progress) && /call\('POST', 'issues',/.test(progress)
+    && /cnb', \['issues', 'comment'/.test(progress)
+    && /statuses\?\.npc/.test(progress) && /persistState\(\)/.test(progress)
     && /【派工】/.test(progress)],
-  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 5 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
+  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 6 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
+  ['rollover batches', (() => {
+    const b = json('docs/ops/batches.json');
+    const counts = {};
+    for (const x of [...(b.completed || []), ...(b.pending || [])]) counts[x.issue] = (counts[x.issue] || 0) + 1;
+    return Object.keys(counts).length <= 6;
+  })()],
   ['batch state', (() => {
     const b = json('docs/ops/batches.json');
-    return b.version === 5 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
+    return b.version === 6 && b.batch_size === cfg.batch_size && Array.isArray(b.pending)
       && b.pending.every((x) => x.id && x.book && Array.isArray(x.slugs) && x.slugs.length === cfg.batch_size && x.issue > 0 && x.state);
   })()],
 ];
