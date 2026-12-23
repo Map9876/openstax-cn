@@ -190,12 +190,13 @@ if (next) {
       + `目标：按段落级 block id 产出 data/books/${next.book}/pages/<slug>.json 与 data/translations/${next.book}/<slug>.json，同步 translated_pages；四份 check 与 node --check 全绿。\n`
       + `分支：npc/translator/${next.id}-${next.book}-batch\n`
       + `交付：提交并建 PR（正文含 Ref: #${queue.issue}）；不评论、不 @、不合并，PR 由流水线自动合并。`;
-    const r = inRepo('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue),
-      '--work-mode', '--body', body]);
-    const commentId = String(r.match(/"id"\s*:\s*"?(\d{10,})"?/)?.[1] || '');
-    if (!commentId) {
-      console.warn('progress: dispatch failed (no comment id), retry next run');
-    } else {
+    try {
+      const r = inRepo('cnb', ['issues', 'comment', '--repo', repo, '--number', String(queue.issue),
+        '--work-mode', '--body', body]);
+      const commentId = String(r.match(/"id"\s*:\s*"?(\d{10,})"?/)?.[1] || '');
+      if (!commentId) {
+        console.warn('progress: dispatch failed (no comment id), retry next run');
+      } else {
       const issuedAt = now();
       const after = getActions().find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
         && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
@@ -208,6 +209,9 @@ if (next) {
       saveJson('docs/ops/batches.json', batches);
       persistState();
       console.log(`progress: dispatched ${next.id} (${next.slugs.length} pages) on #${queue.issue} (comment=${commentId})`);
+      }
+    } catch (e) {
+      console.warn(`progress: dispatch failed (${e.message.slice(0, 300)}), retry next run`);
     }
   }
 } else {
