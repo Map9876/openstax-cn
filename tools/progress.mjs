@@ -113,21 +113,16 @@ if (call) {
   }
 }
 
-// 派工去重：当前 Issue 已有未完成任务的工作模式派工，则不重复派
+const next = batches.pending[0] || null;
+
+// 派工去重：当前 Issue 已有本批次工作模式派工（含旧稿缺 Ref #）则不重复派
 const comments = call ? call(`${queue.issue}/comments?page_size=100`) : null;
 const marker = cfg.dispatch_marker || '【派工】';
 const commentList = Array.isArray(comments) ? comments : (comments && !comments.errcode ? (comments.data || []) : null);
-const alreadyDispatched = commentList && commentList.some((c) =>
-  (c.body || '').includes(marker) && (c.body || '').includes('Ref #' + queue.issue)
-  && !(c.body || '').includes('【收尾】'));
-// 旧派工缺 Ref # 时按当前批次 ID 去重，避免重复派工
-const alreadyDispatchedBatch = commentList && commentList.some((c) =>
-  next && (c.body || '').includes(marker) && (c.body || '').includes(`承接 ${next.id}（`));
-if (alreadyDispatchedBatch && !alreadyDispatched) {
-  console.warn(`progress: legacy dispatch for ${next?.id} without Ref #${queue.issue}, skip repost`);
-}
-
-const next = batches.pending[0] || null;
+const alreadyDispatched = Boolean(commentList && next && commentList.some((c) => {
+  const body = c.body || '';
+  return body.includes(marker) && body.includes(`承接 ${next.id}（`) && !body.includes('【收尾】');
+}));
 if (next) {
   next.issue = queue.issue;
   next.state = 'dispatched';
@@ -135,7 +130,7 @@ if (next) {
   batches.current = next.id;
   saveJson('docs/ops/queue.json', queue);
   saveJson('docs/ops/batches.json', batches);
-  if (call && !alreadyDispatched && !alreadyDispatchedBatch) {
+  if (call && !alreadyDispatched) {
     const branch = `npc/translator/${next.id}-${next.book}-batch`;
     const slugList = next.slugs.join(' ');
     const body = `${marker} @kfc50/OpenStax-cn(Translator)\n`
