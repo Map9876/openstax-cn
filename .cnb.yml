@@ -102,7 +102,11 @@ main:
     - *progress
 
   api_trigger:
-    - stages:
+    - runner:
+        cpus: 2
+      docker:
+        image: node:20
+      stages:
         - name: progress-sync
           script: |
             set -e
