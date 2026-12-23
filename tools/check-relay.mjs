@@ -81,9 +81,14 @@ const checks = [
       && /交班链/.test(pm) && /自动合并 PR/.test(pm) && /Closeout/.test(pm)
       && exec.every((t) => /@kfc50\/OpenStax-cn\(PM\)/.test(t)
         && /不开工作模式/.test(t) && /不带其他 @/.test(t)
-        && /不自行新建承接 Issue/.test(t) && /不合并 PR/.test(t))
+        && /不自行新建承接 Issue/.test(t) && /不手工合并 PR/.test(t))
       && /工作模式口径/.test(settings.split(/^npc:/m)[0]);
   })()],
+  ['merge ownership', /自动合并流水线/.test(read('docs/guides/pm.md')) && /pull_request\.mergeable/.test(read('docs/guides/pm.md'))
+    && /NPC 都不调用 merge API/.test(settings)
+    && /合并\*\*不是 NPC 手工做的\*\*/.test(read('docs/ops/README.md'))],
+  ['single active issue', /旧承接 Issue 关闭后不再向其中派工/.test(read('docs/guides/pm.md'))
+    && /单一活性承接 Issue/.test(read('docs/ops/README.md'))],
 ];
 for (const [name, ok] of checks) check(name, ok);
 if (bad) process.exit(1);
