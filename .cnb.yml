@@ -102,4 +102,10 @@ main:
     - *progress
 
   api_trigger:
-    - *progress
+    - stages:
+        - name: progress-sync
+          script: |
+            set -e
+            git config user.name cnb
+            git config user.email cnb@noreply.cnb.cool
+            node tools/progress.mjs
