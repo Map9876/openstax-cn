@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OpenStax-cn · 开放教材中文化</title>
+  <link rel="stylesheet" href="src/css/vendor/openstax-rex.css">
+  <link rel="stylesheet" href="src/css/app.css">
+</head>
+<body>
+  <header class="cn-header">
+    <button id="cn-menu-btn" class="cn-icon-btn" aria-label="打开目录">☰</button>
+    <a class="cn-brand" href="#"><span class="cn-brand-mark">OS</span>OpenStax-cn</a>
+    <span id="cn-book-title" class="cn-book-title"></span>
+    <span class="cn-spacer"></span>
+    <button id="cn-books-btn" class="cn-icon-btn" aria-label="教材列表">▤</button>
+  </header>
+
+  <div class="cn-lang-toggle" role="group" aria-label="语言切换">
+    <button type="button" data-lang="zh" class="active">中</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
+
+  <div id="cn-drawer-mask" class="cn-drawer-mask"></div>
+  <aside id="cn-drawer" class="cn-drawer" aria-label="目录">
+    <div class="cn-drawer-tabs">
+      <button type="button" data-tab="toc" class="active">目录</button>
+      <button type="button" data-tab="books">教材</button>
+    </div>
+    <div class="cn-drawer-body">
+      <div id="cn-drawer-toc"></div>
+      <div id="cn-drawer-books" style="display:none"></div>
+    </div>
+  </aside>
+
+  <main id="cn-main" class="cn-main"></main>
+  <script type="module" src="src/js/app.js"></script>
+</body>
+</html>

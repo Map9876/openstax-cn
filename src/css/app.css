@@ -1,0 +1,61 @@
+/* OpenStax-cn：沿用 OpenStax REX 变量名与品牌色，抽屉式目录 + 固定顶栏 */
+html { font-size: 62.5%; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; color: var(--color-neutral-foreground, #424242); background: #fff; }
+:root { --cn-header-h: 5.6rem; --cn-drawer-w: min(80vw, 34rem); }
+
+.cn-header { position: fixed; top: 0; left: 0; right: 0; height: var(--cn-header-h); z-index: 40; display: flex; align-items: center; gap: 1.2rem; padding: 0 1.6rem; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+.cn-header .cn-brand { display: flex; align-items: center; gap: .8rem; font-weight: 600; font-size: 1.6rem; text-decoration: none; color: #fff; white-space: nowrap; }
+.cn-header .cn-brand-mark { width: 2.8rem; height: 2.8rem; border-radius: 50%; background: #fff; color: var(--color-primary-gray-base); display: grid; place-items: center; font-weight: 800; font-size: 1.3rem; }
+.cn-header .cn-book-title { font-size: 1.4rem; opacity: .92; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cn-header .cn-spacer { flex: 1; }
+.cn-icon-btn { border: 0; background: transparent; color: #fff; cursor: pointer; width: 3.8rem; height: 3.8rem; border-radius: .4rem; font-size: 2rem; display: grid; place-items: center; }
+.cn-icon-btn:hover { background: rgba(255,255,255,.14); }
+.cn-lang-toggle { position: fixed; top: 1rem; right: 1.6rem; z-index: 50; display: inline-flex; border: 1px solid rgba(255,255,255,.6); border-radius: .4rem; overflow: hidden; height: 3.6rem; }
+.cn-lang-toggle button { border: 0; background: rgba(255,255,255,.12); color: #fff; padding: 0 1.1rem; font-size: 1.3rem; cursor: pointer; }
+.cn-lang-toggle button.active { background: #fff; color: var(--color-primary-gray-base); font-weight: 700; }
+
+.cn-drawer-mask { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 45; opacity: 0; pointer-events: none; transition: opacity .18s ease; }
+.cn-drawer-mask.open { opacity: 1; pointer-events: auto; }
+.cn-drawer { position: fixed; top: var(--cn-header-h); left: 0; bottom: 0; width: var(--cn-drawer-w); max-height: calc(100vh - var(--cn-header-h)); background: #fff; z-index: 46; transform: translateX(-100%); transition: transform .2s ease; display: flex; flex-direction: column; box-shadow: 2px 0 12px rgba(0,0,0,.2); overflow: hidden; }
+.cn-drawer.open { transform: translateX(0); }
+.cn-drawer-tabs { display: flex; border-bottom: 1px solid #e5e5e5; flex: none; }
+.cn-drawer-tabs button { flex: 1; border: 0; background: #f5f5f5; padding: 1.1rem .6rem; font-size: 1.3rem; cursor: pointer; }
+.cn-drawer-tabs button.active { background: #fff; color: var(--color-link, #027eb5); font-weight: 700; border-bottom: 2px solid var(--color-link, #027eb5); }
+.cn-drawer-body { flex: 1; overflow-y: auto; padding: 1.2rem 1.6rem 3rem; }
+.cn-drawer-body a { color: var(--color-link, #027eb5); text-decoration: none; }
+.cn-drawer-body a:hover { text-decoration: underline; }
+.cn-unit { font-size: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #767676; margin: 1.8rem 0 .6rem; }
+.cn-chapter { font-size: 1.4rem; font-weight: 700; margin: 1.2rem 0 .4rem; }
+.cn-page-link { display: block; font-size: 1.35rem; padding: .35rem .6rem; border-radius: .3rem; }
+.cn-page-link.active { background: #e8f4fa; font-weight: 700; }
+.cn-book-item { display: block; padding: 1rem .8rem; border-bottom: 1px solid #eee; font-size: 1.4rem; }
+.cn-book-item .cn-meta { display: block; font-size: 1.15rem; color: #767676; margin-top: .3rem; }
+.cn-search-input { width: 100%; padding: .9rem 1rem; border: 1px solid #d5d5d5; border-radius: .4rem; font-size: 1.4rem; box-sizing: border-box; }
+
+.cn-main { margin-top: var(--cn-header-h); padding: 2.4rem 1.6rem 8rem; min-height: calc(100vh - var(--cn-header-h)); }
+.cn-content-wrap { max-width: 82.5rem; margin: 0 auto; }
+.cn-breadcrumb { font-size: 1.25rem; color: #767676; margin-bottom: 1.2rem; }
+.cn-content { font-size: 1.6rem; line-height: 1.65; }
+.cn-content h2[data-type="document-title"] { font-size: 2.6rem; line-height: 1.25; margin: 0 0 2rem; font-weight: 700; }
+.cn-content h3 { font-size: 2rem; margin: 2.4rem 0 1rem; }
+.cn-content h3 .os-title-label { font-weight: 700; }
+.cn-content p, .cn-content ul, .cn-content ol { margin: 0 0 1.6rem; }
+.cn-content a { color: var(--color-link, #027eb5); }
+.cn-content [data-type="abstract"] { background: #f5f5f5; border-left: 3px solid var(--color-primary-gray-base); padding: 1.4rem 1.8rem; margin-bottom: 2.4rem; }
+.cn-content [data-type="note"] { background: #f5f5f5; border: 1px solid #e5e5e5; padding: 1.4rem 1.8rem; margin: 2rem 0; }
+.cn-content .os-figure { margin: 2rem 0; }
+.cn-content .os-figure img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.cn-content .os-caption-container { font-size: 1.35rem; color: #424242; margin-top: .8rem; }
+.cn-content .os-title-label, .cn-content .os-number { font-weight: 700; }
+.cn-content [data-type="term"] { font-weight: 700; }
+.cn-block { scroll-margin-top: calc(var(--cn-header-h) + 1.2rem); }
+.cn-pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3.6rem; padding-top: 1.6rem; border-top: 1px solid #e5e5e5; }
+.cn-pager a { color: var(--color-link, #027eb5); text-decoration: none; font-size: 1.4rem; }
+.cn-home-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr)); gap: 1.6rem; margin-top: 2rem; }
+.cn-book-card { border: 1px solid #e5e5e5; border-radius: .6rem; padding: 1.6rem; text-decoration: none; color: inherit; }
+.cn-book-card:hover { border-color: var(--color-link, #027eb5); }
+.cn-book-card h3 { margin: 0 0 .6rem; font-size: 1.8rem; }
+.cn-book-card .cn-meta { font-size: 1.3rem; color: #767676; }
+.cn-tag { display: inline-block; font-size: 1.1rem; padding: .2rem .6rem; border-radius: .3rem; background: #e8f4fa; color: var(--color-link, #027eb5); margin-left: .6rem; }
+.cn-untranslated { opacity: .72; }
+@media (max-width: 600px) { .cn-header .cn-book-title { display: none; } .cn-lang-toggle { right: 1rem; } }
