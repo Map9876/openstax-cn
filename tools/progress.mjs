@@ -193,7 +193,16 @@ if (next) {
   const comments = getComments(queue.issue) || [];
   const existing = comments.find((c) => usedComments.has(c.id)
     && (c.body || '').includes(`承接 ${next.id}（`));
-  if (next.dispatch_receipt || existing) {
+  const receiptOk = (r) => {
+    if (!r || !r.create_time) return false;
+    const action = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
+      && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
+      && String(x.create_time || '').slice(0, 19) === String(r.create_time || '').slice(0, 19));
+    const st = (comments.find((c) => String(c.id) === String(r.comment_id))?.statuses?.npc || [])
+      .flatMap((x) => x.statuses || []).map((x) => x.state);
+    return Boolean(action) && !st.includes('error');
+  };
+  if (receiptOk(next.dispatch_receipt) || (existing && !next.dispatch_receipt)) {
     if (!next.dispatch_receipt && existing) {
       const action = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === Number(queue.issue)
         && x.npc_name === 'Translator' && x.work_mode === 1 && x.status === 0
