@@ -63,6 +63,7 @@ $:
             node tools/check-plan-docs.mjs
             node tools/check-relay.mjs
             node tools/check-site.mjs
+            node tools/check-site-catalog.mjs
 
   # 唯一 NPC 入口：门禁校验 main 上的签发记录，历史/重复评论直接短路
   issue.comment@npc:
@@ -97,6 +98,25 @@ main:
 
   pull_request.merged:
     - *progress
+
+  "crontab: 0 4 * * *":
+    - runner:
+        cpus: 2
+      docker:
+        image: node:20
+      stages:
+        - name: site-discovery
+          script: |
+            set -e
+            git config user.name cnb
+            git config user.email cnb@noreply.cnb.cool
+            node scripts/discover-site.mjs --all
+            for t in check-data check-plan-docs check-relay check-site check-site-catalog; do node tools/$t.mjs; done
+            if ! git diff --quiet; then
+              git add data/registry docs/ops/batches.json
+              git commit -m "chore(site): refresh whole-site catalog and queue" || true
+              git push origin HEAD:main
+            fi
 
   "crontab: */30 * * * *":
     - *progress

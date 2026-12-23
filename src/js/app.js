@@ -1,10 +1,10 @@
 import { createI18n } from './i18n.js';
 import { loadJson, parseRoute, getLayers, bookTitle, tocPath, pagePath, translationPath, mergePageTranslations } from '../modules/data.js';
-import { renderHome, renderChapterOrBook, renderDrawer } from '../modules/catalog.js';
+import { renderHome, renderChapterOrBook, renderDrawer, renderSiteDirectory } from '../modules/catalog.js';
 import { renderPage } from '../modules/reader.js';
 import { updateToggle, bindUi } from '../modules/ui.js';
 
-const state = { registry: null, book: null, slug: null, toc: null, page: null, ui: null };
+const state = { registry: null, catalog: null, book: null, slug: null, toc: null, page: null, ui: null };
 const $ = (s) => document.querySelector(s);
 const main = $('#cn-main');
 const drawer = $('#cn-drawer');
@@ -24,6 +24,12 @@ async function loadRoute() {
   state.book = book;
   state.slug = slug;
   main.innerHTML = '<div class="cn-content-wrap">加载中…</div>';
+  if (book === 'site') {
+    main.innerHTML = renderSiteDirectory(state.catalog, state.registry, i18n.getLang());
+    $('#cn-book-title').textContent = i18n.getLang() === 'zh' ? '全站目录' : 'Site Directory';
+    renderDrawerView();
+    return;
+  }
   if (!book) return renderHomeView();
   const layers = getLayers(state.registry);
   try {
@@ -80,6 +86,7 @@ window.addEventListener('hashchange', () => { window.scrollTo(0, 0); loadRoute()
 
 (async () => {
   state.registry = await loadJson('data/registry/books.json');
+  try { state.catalog = await loadJson('data/registry/site-catalog.json'); } catch { state.catalog = null; }
   state.ui = await loadJson('data/i18n/ui.json');
   await loadRoute();
 })();

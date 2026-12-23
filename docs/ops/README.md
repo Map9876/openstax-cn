@@ -22,3 +22,7 @@ v6 的 `progress.mjs` 在构建目录里执行 `git add` / `cnb issues comment`�
 - `tools/dispatch-gate.mjs`：签发式派工门禁
 - `tools/progress.mjs`：唯一调度器
 - `tools/auto-merge.mjs`：PR 自动合并（密钥仓库注入令牌）
+
+## 整站发现（site discovery）
+- `node scripts/discover-site.mjs [--all] [--limit-books=N] [--dry-run]`：从 OpenStax CMS 书目 + REX `content.book.tree` 生成 `data/registry/site-catalog.json`，补齐 registry/toc 与 12 页/批待办队列。
+- 站点目录主页 `#site` 读取 `site-catalog.json`，按学科 → 教材 → 章节展示整站目录；协调规则见 `docs/guides/site-discovery.md`。

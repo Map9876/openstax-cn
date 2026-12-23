@@ -42,7 +42,7 @@ const checks = [
   ['vscode 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(vscode)],
   ['push 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(push)],
   ['push fail-fast', /set -e/.test(push)],
-  ['push static checks', ['check-data', 'check-plan-docs', 'check-relay', 'check-site']
+  ['push static checks', ['check-data', 'check-plan-docs', 'check-relay', 'check-site', 'check-site-catalog']
     .every((n) => push.includes(`node tools/${n}.mjs`))],
   ['single NPC gate', /key:\s*npc-issue-\$CNB_ISSUE_IID/.test(npcEvent)
     && /wait:\s*false/.test(npcEvent) && /node tools\/dispatch-gate\.mjs/.test(npcEvent)
@@ -93,6 +93,10 @@ const checks = [
     && /CNB_BUILD_WORKSPACE/.test(progress) && /spawnSync/.test(progress)
     && /persistState\(\)/.test(progress)
     && /【派工】/.test(progress)],
+  ['whole-site discovery', /scripts\/discover-site\.mjs --all/.test(yml)
+    && /crontab: 0 4 /.test(yml)
+    && fs.existsSync('data/registry/site-catalog.json')
+    && /content\?\.book\?\.tree/.test(read('scripts/discover-site.mjs'))],
   ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 7 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
   ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
   ['rollover batches', (() => {
