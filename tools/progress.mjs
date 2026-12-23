@@ -33,7 +33,7 @@ const api = (method, urlPath, body) => {
   const args = ['-sS', '-X', method, '-H', `Authorization: Bearer ${token}`,
     '-H', 'Accept: application/vnd.cnb.api+json'];
   if (body) args.push('-H', 'Content-Type: application/json', '-d', JSON.stringify(body));
-  args.push(urlPath.startsWith('http') ? urlPath : `${endpoint}/${repo}/${urlPath}`);
+  args.push(urlPath.startsWith('http') ? urlPath : `${endpoint}/${repo}/-/${urlPath}`);
   const raw = run('curl', args);
   try { return JSON.parse(raw); } catch { return { errcode: -1, errmsg: raw.slice(0, 120) }; }
 };
