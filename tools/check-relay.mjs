@@ -70,7 +70,8 @@ const checks = [
     return blocks.length === 3 && blocks.every((b) => /不评论|不写任何评论/.test(b)
       && /不 @|不写任何评论/.test(b) && /不手工合并 PR/.test(b));
   })()],
-  ['dispatcher active-issue gate', /CNB_COMMENT_BODY/.test(gate)
+  ['dispatcher active-issue gate', /origin\/main:docs\/ops\/queue\.json/.test(gate)
+    && /CNB_COMMENT_BODY/.test(gate)
     && /dispatch_marker/.test(gate) && /Ref #/.test(gate)
     && /process\.exit\(1\)/.test(gate)],
   ['event-driven rollover rule', docs.every((t) => t.includes('issue_max_comments') && t.includes('承接自 #'))
