@@ -72,6 +72,9 @@ main:
         image: node:20
       stages: &auto_merge_stages
         - name: auto-merge-gate
+          # PR 事件属不可信事件，CNB_TOKEN 默认仅 repo-pr:r；
+          # 通过密钥仓库注入具 repo-pr:rw 的合并令牌，凭证不落代码库。
+          imports: https://cnb.cool/kfc50/OpenStax-cn-secrets/-/blob/main/auto-merge.yml
           script: |
             set -e
             git config user.name cnb

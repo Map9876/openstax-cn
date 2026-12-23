@@ -12,7 +12,7 @@ const pr = process.env.CNB_PULL_REQUEST_IID || process.env.CNB_PULL_REQUEST_NUMB
 if (!pr) { console.log('auto-merge: no PR context, skip'); process.exit(0); }
 const repo = process.env.CNB_REPO_SLUG || process.env.CNB_PULL_REQUEST_SLUG || '';
 const endpoint = process.env.CNB_API_ENDPOINT || 'https://api.cnb.cool';
-const token = process.env.CNB_TOKEN;
+const token = process.env.CNB_TOKEN_FOR_WORKBUDDYCODE || process.env.CNB_TOKEN;
 if (!token || !repo) { console.log('auto-merge: missing CNB_TOKEN or CNB_REPO_SLUG, skip'); process.exit(0); }
 
 // 1. 直接调用 CNB OpenAPI 读取 PR 详情，避免 CLI 摘要/限流导致解析失败
