@@ -7,7 +7,7 @@
 - 已完成：N014（NPC 角色与交替接班机制 · 第 2 轮；架构 v2 单调度 + 工作队列 + 自动合并，四角色与工作模式交接口径一致，PR #6 为 N013 唯一交付）
 - 已完成：N015（定时巡检与 Issue 拆分规则 · 第 2 轮；crontab 15 分钟巡检与 `npc-pm-relay` 主锁、`rollover_comments: 120` / `max_comments_hard: 180` 承接 Issue 拆分规则复核，`check-relay.mjs` 门禁强化，#2 48/120 未达阈值无需滚动，四份 check 与 `node --check` 全绿）
 - 已完成：N016（N1..N100 文档体系与进度看板 · 第 2 轮；归档为 v3 调度索引，基础设施已闭环，后续以词组批次推进翻译）
-- 架构 v3：词组批量翻译（每批 2 页）+ PR 自动合并 + Closeout 合并后收尾 + 按词组（40..80 条评论）新建承接 Issue；B002 已收尾，下一词组 B003 待 PM 派工（承接 Issue #26）
+- 架构 v3：词组批量翻译（每批 2 页）+ PR 自动合并 + Closeout 合并后收尾 + 按词组（40..80 条评论）新建承接 Issue；B002 已收尾，B003 已派 Translator（承接 Issue #26）
 - 教材覆盖：biology-2e 7/495（1.41%）、concepts-biology 0/213、chemistry-2e 0/253、physics 0/374
 
 ## 接班机制
