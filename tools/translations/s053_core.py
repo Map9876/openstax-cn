@@ -28,6 +28,7 @@ def h3map(slug, mapping):
         if b['tag'] in ('h3', 'h4'):
             txt = re.sub(r'<[^>]+>', '', b['en']).strip()
             if txt in mapping:
+                z = b['en']
                 z = re.sub(r'(<span class="os-text">)[^<]*(</span>)',
                            lambda m: m.group(1) + mapping[txt] + m.group(2), b['en'])
                 if '<span class="os-text">' not in z:
@@ -83,7 +84,7 @@ def listmap(slug, lists_zh):
         en = bm[bid]['en']
         vals = iter(items)
         out[bid] = re.sub(r'(<li[^>]*>)([\s\S]*?)(</li>)',
-                          lambda m: m.group(1) + next(vals) + m.group(2), en)
+                          lambda m: m.group(1) + next(vals) + m.group(3), en)
         assert next(vals, None) is None, (slug, bid, 'extra lis')
     return out
 
