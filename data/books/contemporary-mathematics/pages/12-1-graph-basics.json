@@ -1,0 +1,463 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "12-1-graph-basics",
+  "title": {
+    "en": "12.1 Graph Basics",
+    "zh": "12.1 图论基础"
+  },
+  "chapter": "",
+  "chapter_title": "12 Graph Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/12-1-graph-basics",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-12-1-graph-basics",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.1 Graph Basics</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.1 图论基础</span></h2>",
+      "text_en": " 12.1 Graph Basics",
+      "text_zh": "12.1 图论基础"
+    },
+    {
+      "id": "page_311c4d5d-2a52-4588-829f-00dcad5e546c_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_311c4d5d-2a52-4588-829f-00dcad5e546c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Graph Basics</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_311c4d5d-2a52-4588-829f-00dcad5e546c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span data-type=\"\" itemprop=\"\" class=\"os-text\">12.1 图论基础</span></h2>",
+      "text_en": "12.1 Graph Basics",
+      "text_zh": "12.1 图论基础"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A close-up view of three people holding cell phones.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A close-up view of three people holding cell phones.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f767967f1a50cf32b45fb13ab0ee6f75f7a34d7a\" data-media-type=\"image/jpg\" alt=\"A close-up view of three people holding cell phones.\" width=\"800\" height=\"630\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f767967f1a50cf32b45fb13ab0ee6f75f7a34d7a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.2</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Cell phone networks connect individuals. (credit: \"Business people using their phones\" by Rawpixel Ltd./Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A close-up view of three people holding cell phones.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A close-up view of three people holding cell phones.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f767967f1a50cf32b45fb13ab0ee6f75f7a34d7a\" data-media-type=\"image/jpg\" alt=\"A close-up view of three people holding cell phones.\" width=\"800\" height=\"630\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f767967f1a50cf32b45fb13ab0ee6f75f7a34d7a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.2</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">手机网络将个人连接起来。（来源：“Business people using their phones”，Rawpixel Ltd./Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.2 Cell phone networks connect individuals. (credit: \"Business people using their phones\" by Rawpixel Ltd./Flickr, CC BY 2.0)",
+      "text_zh": "图 12.2 手机网络将个人连接起来。（来源：“Business people using their phones”，Rawpixel Ltd./Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Identify parts of a graph.</li>\n    <li>Model applications of graph basics.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>识别图的各个组成部分。</li><li>为图论基础的应用建立模型。</li></ol>",
+      "text_en": "Identify parts of a graph. Model applications of graph basics.",
+      "text_zh": "识别图的各个组成部分。 为图论基础的应用建立模型。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">When you hear the word, <em data-effect=\"italics\">graph</em>, what comes to mind? You might think of the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi mathvariant=\"italic\">xy</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi mathvariant=\"italic\">xy</mi></annotation-xml></semantics></math></span>-coordinate system you learned about earlier in this course, or you might think of the line graphs and bar charts that are used to display data in news reports. The graphs we discuss in this chapter are probably very different from what you think of as a graph. They look like a bunch of dots connected by short line segments. The dots represent a group of objects and the line segments represent the connections, or relationships, between them. The objects might be bus stops, computers, Snapchat accounts, family members, or any other objects that have direct connections to each other. The connections can be physical or virtual, formal or casual, scientific or social. Regardless of the kind of connections, the purpose of the graph is to help us visualize the structure of the entire network to better understand the interactions of the objects within it.</p>",
+      "zh": "<p id=\"para-00002\">听到“图”（graph）这个词时，你会想到什么？你可能会想到本课程前面学过的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi mathvariant=\"italic\">xy</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi mathvariant=\"italic\">xy</mi></annotation-xml></semantics></math></span> 坐标系，也可能想到新闻报道中用来展示数据的折线图和条形图。本章讨论的图很可能与你所熟悉的图大不相同。它们看起来像是由短线段连接起来的一些点。这些点代表一组对象，线段代表对象之间的连接或关系。这些对象可以是公交车站、计算机、Snapchat 账号、家庭成员，或任何彼此有直接联系的对象。连接可以是实体的或虚拟的、正式的或非正式的、科学上的或社会性的。无论连接属于哪一类，图的目的都是帮助我们直观呈现整个网络的结构，从而更好地理解网络中各对象之间的相互作用。</p>",
+      "text_en": "When you hear the word, graph , what comes to mind? You might think of the xy xy -coordinate system you learned about earlier in this course, or you might think of the line graphs and bar charts that are used to display data in news reports. The graphs we discuss in this chapter are probably very different from what you think of as a graph. They look like a bunch of dots connected by short line segments. The dots represent a group of objects and the line segments represent the connections, or relationships, between them. The objects might be bus stops, computers, Snapchat accounts, family members, or any other objects that have direct connections to each other. The connections can be physical or virtual, formal or casual, scientific or social. Regardless of the kind of connections, the purpose of the graph is to help us visualize the structure of the entire network to better understand the interactions of the objects within it.",
+      "text_zh": "听到“图”（graph）这个词时，你会想到什么？你可能会想到本课程前面学过的 xy xy 坐标系，也可能想到新闻报道中用来展示数据的折线图和条形图。本章讨论的图很可能与你所熟悉的图大不相同。它们看起来像是由短线段连接起来的一些点。这些点代表一组对象，线段代表对象之间的连接或关系。这些对象可以是公交车站、计算机、Snapchat 账号、家庭成员，或任何彼此有直接联系的对象。连接可以是实体的或虚拟的、正式的或非正式的、科学上的或社会性的。无论连接属于哪一类，图的目的都是帮助我们直观呈现整个网络的结构，从而更好地理解网络中各对象之间的相互作用。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Parts of a Graph</h3>",
+      "zh": "<h3 data-type=\"title\">图的组成部分</h3>",
+      "text_en": "Parts of a Graph",
+      "text_zh": "图的组成部分"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In a <span data-type=\"term\" id=\"term-00001\" group-by=\"g\">graph</span>, the objects are represented with dots and their connections are represented with lines like those in <a href=\"12-1-graph-basics#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.3\">Figure 12.3</a>. <a href=\"12-1-graph-basics#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.3\">Figure 12.3</a> displays a <span data-type=\"term\" id=\"term-00002\" group-by=\"s\">simple graph</span> labeled <em data-effect=\"italics\">G</em> and a <span data-type=\"term\" id=\"term-00003\" group-by=\"m\">multigraph</span> labeled <em data-effect=\"italics\">H</em>. The dots are called <span data-type=\"term\" id=\"term-00004\" group-by=\"v\">vertices</span>; an individual dot is a <strong>vertex</strong>, which is one object of a set of objects, some of which may be connected. We often label vertices with letters. For example, Graph <em data-effect=\"italics\">G</em> has vertices <em data-effect=\"italics\">a, b, c</em>, and <em data-effect=\"italics\">d</em>, and Multigraph <em data-effect=\"italics\">H</em> has vertices, <em data-effect=\"italics\">e, f, g</em>, and <em data-effect=\"italics\">h</em>. Each line segment or connection joining two vertices is referred to as an <span data-type=\"term\" id=\"term-00005\" group-by=\"e\">edge</span>. <em data-effect=\"italics\">H</em> is considered a multigraph because it has a double edge between <em data-effect=\"italics\">f</em> and <em data-effect=\"italics\">h</em>, and a double edge between <em data-effect=\"italics\">h</em> and <em data-effect=\"italics\">g</em>. Another reason <em data-effect=\"italics\">H</em> is called a multigraph is that it has a <span data-type=\"term\" id=\"term-00006\" group-by=\"l\">loop</span> connecting vertex <em data-effect=\"italics\">e</em> to itself; a loop is an edge that joins a vertex to itself. Loops and double edges are not allowed in a simple graph.</p>",
+      "zh": "<p id=\"para-00003\">在<span data-type=\"term\" id=\"term-00001\" group-by=\"g\">图</span>中，对象用点表示，对象之间的连接用线表示，如 <a href=\"12-1-graph-basics#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.3\">图 12.3</a> 所示。<a href=\"12-1-graph-basics#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.3\">图 12.3</a> 展示了一个标记为 <em data-effect=\"italics\">G</em> 的<span data-type=\"term\" id=\"term-00002\" group-by=\"s\">简单图</span>和一个标记为 <em data-effect=\"italics\">H</em> 的<span data-type=\"term\" id=\"term-00003\" group-by=\"m\">多重图</span>。这些点称为<span data-type=\"term\" id=\"term-00004\" group-by=\"v\">顶点</span>；单个点就是一个<strong>顶点</strong>，即一组对象中可能与其他对象相连的某一个对象。我们常用字母标记顶点。例如，图 <em data-effect=\"italics\">G</em> 的顶点为 <em data-effect=\"italics\">a, b, c</em> 和 <em data-effect=\"italics\">d</em>，多重图 <em data-effect=\"italics\">H</em> 的顶点为 <em data-effect=\"italics\">e, f, g</em> 和 <em data-effect=\"italics\">h</em>。连接两个顶点的每条线段或连接称为<span data-type=\"term\" id=\"term-00005\" group-by=\"e\">边</span>。<em data-effect=\"italics\">H</em> 之所以被视为多重图，是因为它在 <em data-effect=\"italics\">f</em> 与 <em data-effect=\"italics\">h</em> 之间有一条重边，在 <em data-effect=\"italics\">h</em> 与 <em data-effect=\"italics\">g</em> 之间也有一条重边。<em data-effect=\"italics\">H</em> 称为多重图的另一个原因是它有一条把顶点 <em data-effect=\"italics\">e</em> 与自身连接起来的<span data-type=\"term\" id=\"term-00006\" group-by=\"l\">环</span>；环是把一个顶点与自身相连的边。简单图中不允许出现环或重边。</p>",
+      "text_en": "In a graph , the objects are represented with dots and their connections are represented with lines like those in Figure 12.3 . Figure 12.3 displays a simple graph labeled G and a multigraph labeled H . The dots are called vertices ; an individual dot is a vertex , which is one object of a set of objects, some of which may be connected. We often label vertices with letters. For example, Graph G has vertices a, b, c , and d , and Multigraph H has vertices, e, f, g , and h . Each line segment or connection joining two vertices is referred to as an edge . H is considered a multigraph because it has a double edge between f and h , and a double edge between h and g . Another reason H is called a multigraph is that it has a loop connecting vertex e to itself; a loop is an edge that joins a vertex to itself. Loops and double edges are not allowed in a simple graph.",
+      "text_zh": "在 图 中，对象用点表示，对象之间的连接用线表示，如 图 12.3 所示。 图 12.3 展示了一个标记为 G 的 简单图 和一个标记为 H 的 多重图 。这些点称为 顶点 ；单个点就是一个 顶点 ，即一组对象中可能与其他对象相连的某一个对象。我们常用字母标记顶点。例如，图 G 的顶点为 a, b, c 和 d ，多重图 H 的顶点为 e, f, g 和 h 。连接两个顶点的每条线段或连接称为 边 。 H 之所以被视为多重图，是因为它在 f 与 h 之间有一条重边，在 h 与 g 之间也有一条重边。 H 称为多重图的另一个原因是它有一条把顶点 e 与自身连接起来的 环 ；环是把一个顶点与自身相连的边。简单图中不允许出现环或重边。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">To sum up, a simple graph is a collection of vertices and any edges that may connect them, such that every edge connects two vertices with no loops and no two vertices are joined by more than one edge. A multigraph is a graph in which there may be loops or pairs of vertices that are joined by more than one edge. In this chapter, most of our work will be with simple graphs, which we will call graphs for convenience.</p>",
+      "zh": "<p id=\"para-00004\">总之，简单图是顶点以及可能连接这些顶点的边的集合，其中每条边连接两个顶点，没有环，也没有任意两个顶点由多条边相连。多重图则是可能有环，或允许一对顶点由多条边相连的图。本章大部分内容讨论简单图，为方便起见，我们将其简称为图。</p>",
+      "text_en": "To sum up, a simple graph is a collection of vertices and any edges that may connect them, such that every edge connects two vertices with no loops and no two vertices are joined by more than one edge. A multigraph is a graph in which there may be loops or pairs of vertices that are joined by more than one edge. In this chapter, most of our work will be with simple graphs, which we will call graphs for convenience.",
+      "text_zh": "总之，简单图是顶点以及可能连接这些顶点的边的集合，其中每条边连接两个顶点，没有环，也没有任意两个顶点由多条边相连。多重图则是可能有环，或允许一对顶点由多条边相连的图。本章大部分内容讨论简单图，为方便起见，我们将其简称为图。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs are labeled graph G and multigraph H. Graph G has four vertices, a, b, c, and d. Two edges connect a with b and c. Two edges connect c with b and d. Multigraph H has four vertices, e, f, g, and h. A double edge connects f and h. A double edge connects h and g. Two edges connect e with f and h. A loop connects vertex e to itself.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs are labeled graph G and multigraph H. Graph G has four vertices, a, b, c, and d. Two edges connect a with b and c. Two edges connect c with b and d. Multigraph H has four vertices, e, f, g, and h. A double edge connects f and h. A double edge connects h and g. Two edges connect e with f and h. A loop connects vertex e to itself.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/672d32b0b9f20c2adf3ba916a1eaeb1a6a5a0ba1\" data-media-type=\"image/png\" alt=\"Two graphs are labeled graph G and multigraph H. Graph G has four vertices, a, b, c, and d. Two edges connect a with b and c. Two edges connect c with b and d. Multigraph H has four vertices, e, f, g, and h. A double edge connects f and h. A double edge connects h and g. Two edges connect e with f and h. A loop connects vertex e to itself.\" width=\"997\" height=\"499\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/672d32b0b9f20c2adf3ba916a1eaeb1a6a5a0ba1\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.3</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A Graph and a Multigraph</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs are labeled graph G and multigraph H. Graph G has four vertices, a, b, c, and d. Two edges connect a with b and c. Two edges connect c with b and d. Multigraph H has four vertices, e, f, g, and h. A double edge connects f and h. A double edge connects h and g. Two edges connect e with f and h. A loop connects vertex e to itself.\">\n    <button type=\"button\" aria-label=\"点击放大图像：Two graphs are labeled graph G and multigraph H. Graph G has four vertices, a, b, c, and d. Two edges connect a with b and c. Two edges connect c with b and d. Multigraph H has four vertices, e, f, g, and h. A double edge connects f and h. A double edge connects h and g. Two edges connect e with f and h. A loop connects vertex e to itself.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/672d32b0b9f20c2adf3ba916a1eaeb1a6a5a0ba1\" data-media-type=\"image/png\" alt=\"Two graphs are labeled graph G and multigraph H. Graph G has four vertices, a, b, c, and d. Two edges connect a with b and c. Two edges connect c with b and d. Multigraph H has four vertices, e, f, g, and h. A double edge connects f and h. A double edge connects h and g. Two edges connect e with f and h. A loop connects vertex e to itself.\" width=\"997\" height=\"499\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/672d32b0b9f20c2adf3ba916a1eaeb1a6a5a0ba1\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.3</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图与多重图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.3 A Graph and a Multigraph",
+      "text_zh": "图 12.3 图与多重图"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">It is not necessary for the edges in a graph to be straight. In fact, you can draw an edge any way you want. In graph theory, the focus is on which vertices are connected, not how the connections are drawn (see <a href=\"12-1-graph-basics#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.4\">Figure 12.4</a>). In a graph, each edge can be named by the two letters of the associated vertices. The four edges in Graph <em data-effect=\"italics\">X</em> in <a href=\"12-1-graph-basics#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.4\">Figure 12.4</a> are <em data-effect=\"italics\">ab, ac, ad</em>, and <em data-effect=\"italics\">ae</em>. The order of the letters is not important when you name the edge of a graph. For example, <em data-effect=\"italics\">ab</em> refers to the same edge as <em data-effect=\"italics\">ba</em>.</p>",
+      "zh": "<p id=\"para-00005\">图中的边不必是直线。事实上，你可以按任意方式画一条边。在图论中，关注的是哪些顶点相连，而不是连接如何绘制（见 <a href=\"12-1-graph-basics#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.4\">图 12.4</a>）。在图中，每条边可用其关联的两个顶点的字母来命名。<a href=\"12-1-graph-basics#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.4\">图 12.4</a> 中图 <em data-effect=\"italics\">X</em> 的四条边为 <em data-effect=\"italics\">ab, ac, ad</em> 和 <em data-effect=\"italics\">ae</em>。命名图的边时，字母顺序并不重要。例如，<em data-effect=\"italics\">ab</em> 与 <em data-effect=\"italics\">ba</em> 指的是同一条边。</p>",
+      "text_en": "It is not necessary for the edges in a graph to be straight. In fact, you can draw an edge any way you want. In graph theory, the focus is on which vertices are connected, not how the connections are drawn (see Figure 12.4 ). In a graph, each edge can be named by the two letters of the associated vertices. The four edges in Graph X in Figure 12.4 are ab, ac, ad , and ae . The order of the letters is not important when you name the edge of a graph. For example, ab refers to the same edge as ba .",
+      "text_zh": "图中的边不必是直线。事实上，你可以按任意方式画一条边。在图论中，关注的是哪些顶点相连，而不是连接如何绘制（见 图 12.4 ）。在图中，每条边可用其关联的两个顶点的字母来命名。 图 12.4 中图 X 的四条边为 ab, ac, ad 和 ae 。命名图的边时，字母顺序并不重要。例如， ab 与 ba 指的是同一条边。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs are labeled graph X. In each graph, six vertices are present: a, b, c, d, e, and f. Edges connect a with b, c, d, and e. In the first graph, the edges are straight lines. In the second graph, the edges are curved.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs are labeled graph X. In each graph, six vertices are present: a, b, c, d, e, and f. Edges connect a with b, c, d, and e. In the first graph, the edges are straight lines. In the second graph, the edges are curved.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/54d106925a7ee4d29afc7cb5c7afc8dcebbd6974\" data-media-type=\"image/png\" alt=\"Two graphs are labeled graph X. In each graph, six vertices are present: a, b, c, d, e, and f. Edges connect a with b, c, d, and e. In the first graph, the edges are straight lines. In the second graph, the edges are curved.\" width=\"978\" height=\"492\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/54d106925a7ee4d29afc7cb5c7afc8dcebbd6974\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.4</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Different Representations of the Same Graph</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs are labeled graph X. In each graph, six vertices are present: a, b, c, d, e, and f. Edges connect a with b, c, d, and e. In the first graph, the edges are straight lines. In the second graph, the edges are curved.\">\n    <button type=\"button\" aria-label=\"点击放大图像：Two graphs are labeled graph X. In each graph, six vertices are present: a, b, c, d, e, and f. Edges connect a with b, c, d, and e. In the first graph, the edges are straight lines. In the second graph, the edges are curved.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/54d106925a7ee4d29afc7cb5c7afc8dcebbd6974\" data-media-type=\"image/png\" alt=\"Two graphs are labeled graph X. In each graph, six vertices are present: a, b, c, d, e, and f. Edges connect a with b, c, d, and e. In the first graph, the edges are straight lines. In the second graph, the edges are curved.\" width=\"978\" height=\"492\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/54d106925a7ee4d29afc7cb5c7afc8dcebbd6974\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.4</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">同一图的不同画法</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.4 Different Representations of the Same Graph",
+      "text_zh": "图 12.4 同一图的不同画法"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Edges and Vertices</h4>",
+      "zh": "<h4 data-type=\"title\">识别边与顶点</h4>",
+      "text_en": "Identifying Edges and Vertices",
+      "text_zh": "识别边与顶点"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Name all the vertices and edges of graph <em data-effect=\"italics\">F</em> in <a href=\"12-1-graph-basics#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.5\">Figure 12.5</a>.</p>",
+      "zh": "<p id=\"para-00007\">写出 <a href=\"12-1-graph-basics#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.5\">图 12.5</a> 中图 <em data-effect=\"italics\">F</em> 的所有顶点和边。</p>",
+      "text_en": "Name all the vertices and edges of graph F in Figure 12.5 .",
+      "text_zh": "写出 图 12.5 中图 F 的所有顶点和边。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph labeled graph F. The graph has five vertices: V, W, X, Y, and Z. Four edges connect X with V, W, Y, and Z. Two edges connect W with V and Z.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph labeled graph F. The graph has five vertices: V, W, X, Y, and Z. Four edges connect X with V, W, Y, and Z. Two edges connect W with V and Z.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/628ecee27158270d88be2057af1cc9cc9b4e503f\" data-media-type=\"image/png\" alt=\"A graph labeled graph F. The graph has five vertices: V, W, X, Y, and Z. Four edges connect X with V, W, Y, and Z. Two edges connect W with V and Z.\" width=\"381\" height=\"585\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/628ecee27158270d88be2057af1cc9cc9b4e503f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.5</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">F</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph labeled graph F. The graph has five vertices: V, W, X, Y, and Z. Four edges connect X with V, W, Y, and Z. Two edges connect W with V and Z.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A graph labeled graph F. The graph has five vertices: V, W, X, Y, and Z. Four edges connect X with V, W, Y, and Z. Two edges connect W with V and Z.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/628ecee27158270d88be2057af1cc9cc9b4e503f\" data-media-type=\"image/png\" alt=\"A graph labeled graph F. The graph has five vertices: V, W, X, Y, and Z. Four edges connect X with V, W, Y, and Z. Two edges connect W with V and Z.\" width=\"381\" height=\"585\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/628ecee27158270d88be2057af1cc9cc9b4e503f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.5</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">F</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.5 Graph F",
+      "text_zh": "图 12.5 图 F"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Since the purpose of a graph is to represent the connections between objects, it is very important to know if two vertices share a common edge. The two vertices at either end of a given edge are referred to as <span data-type=\"term\" id=\"term-00007\" group-by=\"n\">neighboring</span>, or <span data-type=\"term\" id=\"term-00008\" group-by=\"a\">adjacent</span>. For example, in <a href=\"12-1-graph-basics#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.5\">Figure 12.5</a>, vertices <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">w</em> are adjacent, but vertices <em data-effect=\"italics\">y</em> and <em data-effect=\"italics\">w</em> are not.</p>",
+      "zh": "<p id=\"para-00011\">由于图的目的是表示对象之间的连接，因此判断两个顶点是否共享同一条边非常重要。某条边两端的两个顶点称为<span data-type=\"term\" id=\"term-00007\" group-by=\"n\">相邻</span>或<span data-type=\"term\" id=\"term-00008\" group-by=\"a\">邻接</span>。例如，在 <a href=\"12-1-graph-basics#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.5\">图 12.5</a> 中，顶点 <em data-effect=\"italics\">x</em> 与 <em data-effect=\"italics\">w</em> 邻接，而顶点 <em data-effect=\"italics\">y</em> 与 <em data-effect=\"italics\">w</em> 不邻接。</p>",
+      "text_en": "Since the purpose of a graph is to represent the connections between objects, it is very important to know if two vertices share a common edge. The two vertices at either end of a given edge are referred to as neighboring , or adjacent . For example, in Figure 12.5 , vertices x and w are adjacent, but vertices y and w are not.",
+      "text_zh": "由于图的目的是表示对象之间的连接，因此判断两个顶点是否共享同一条边非常重要。某条边两端的两个顶点称为 相邻 或 邻接 。例如，在 图 12.5 中，顶点 x 与 w 邻接，而顶点 y 与 w 不邻接。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Vertices That Are Not Adjacent</h4>",
+      "zh": "<h4 data-type=\"title\">识别不邻接的顶点</h4>",
+      "text_en": "Identifying Vertices That Are Not Adjacent",
+      "text_zh": "识别不邻接的顶点"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Name all the pairs of vertices of graph <i>A</i> in Your Turn 12.1 that are <i>not</i> adjacent.</div>",
+      "zh": "<div data-type=\"question-stem\">写出“轮到你试一试 12.1”中图 <i>A</i> 所有<i>不</i>邻接的顶点对。</div>",
+      "text_en": "Name all the pairs of vertices of graph A in Your Turn 12.1 that are not adjacent.",
+      "text_zh": "写出“轮到你试一试 12.1”中图 A 所有 不 邻接的顶点对。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Sergey Brin and Laurence Page</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\"><span class=\"os-subtitle-label\">谢尔盖·布林与拉里·佩奇</span></h4>",
+      "text_en": "Sergey Brin and Laurence Page",
+      "text_zh": "谢尔盖·布林与拉里·佩奇"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Analyzing Geographical Maps with Graphs</h3>",
+      "zh": "<h3 data-type=\"title\">用图分析地理地图</h3>",
+      "text_en": "Analyzing Geographical Maps with Graphs",
+      "text_zh": "用图分析地理地图"
+    },
+    {
+      "id": "fig-00014",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A map shows dots representing the flight connections from a particular airport.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A map shows dots representing the flight connections from a particular airport.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8409e8c5bc6c94b2f34779dda479cae7f3dcfafa\" data-media-type=\"image/jpg\" alt=\"A map shows dots representing the flight connections from a particular airport.\" width=\"1803\" height=\"1172\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8409e8c5bc6c94b2f34779dda479cae7f3dcfafa\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.6</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Commercial airlines' route systems create a global network.</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A map shows dots representing the flight connections from a particular airport.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A map shows dots representing the flight connections from a particular airport.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8409e8c5bc6c94b2f34779dda479cae7f3dcfafa\" data-media-type=\"image/jpg\" alt=\"A map shows dots representing the flight connections from a particular airport.\" width=\"1803\" height=\"1172\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8409e8c5bc6c94b2f34779dda479cae7f3dcfafa\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.6</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">商业航空公司的航线系统构成全球网络。</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.6 Commercial airlines' route systems create a global network.",
+      "text_zh": "图 12.6 商业航空公司的航线系统构成全球网络。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">When graphs are used to model and analyze real-world applications, the number of edges that meet at a particular vertex is important. For example, a graph may represent the direct flight connections for a particular airport as in <a href=\"12-1-graph-basics#fig-00014\" class=\"autogenerated-content\" aria-label=\"View Figure 12.6\">Figure 12.6</a>. Representing the connections with a graph rather than a map shifts the focus away from the relative positions and toward which airports are connected. In <a href=\"12-1-graph-basics#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 12.7\">Figure 12.7</a>, the vertices are the airports, and the edges are the direct flight paths. The number of flight connections between a particular airport and other South Florida airports is the number of edges meeting at a particular vertex. For example, Key West has direct flights to three of the five airports on the graph. In graph theory terms, we would say that vertex FYW has <span data-type=\"term\" id=\"term-00009\" group-by=\"d\">degree</span> 3. The degree of a vertex is the number of edges that connect to that vertex.</p>",
+      "zh": "<p id=\"para-00016\">用图来建模和分析现实应用时，汇聚于某一特定顶点的边数很重要。例如，图可以表示某个机场的直飞航线连接，如 <a href=\"12-1-graph-basics#fig-00014\" class=\"autogenerated-content\" aria-label=\"View Figure 12.6\">图 12.6</a> 所示。用图而不是地图来表示这些连接，会把注意力从相对位置转移到哪些机场彼此相连上。在 <a href=\"12-1-graph-basics#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 12.7\">图 12.7</a> 中，顶点是机场，边是直飞航线。某机场与南佛罗里达其他机场之间的直飞连接数，就是汇聚于该顶点的边数。例如，基韦斯特与图中五个机场中的三个有直飞航班。用图论术语来说，顶点 EYW 的<span data-type=\"term\" id=\"term-00009\" group-by=\"d\">度</span>为 3。顶点的度是与该顶点相连的边的条数。</p>",
+      "text_en": "When graphs are used to model and analyze real-world applications, the number of edges that meet at a particular vertex is important. For example, a graph may represent the direct flight connections for a particular airport as in Figure 12.6 . Representing the connections with a graph rather than a map shifts the focus away from the relative positions and toward which airports are connected. In Figure 12.7 , the vertices are the airports, and the edges are the direct flight paths. The number of flight connections between a particular airport and other South Florida airports is the number of edges meeting at a particular vertex. For example, Key West has direct flights to three of the five airports on the graph. In graph theory terms, we would say that vertex FYW has degree 3. The degree of a vertex is the number of edges that connect to that vertex.",
+      "text_zh": "用图来建模和分析现实应用时，汇聚于某一特定顶点的边数很重要。例如，图可以表示某个机场的直飞航线连接，如 图 12.6 所示。用图而不是地图来表示这些连接，会把注意力从相对位置转移到哪些机场彼此相连上。在 图 12.7 中，顶点是机场，边是直飞航线。某机场与南佛罗里达其他机场之间的直飞连接数，就是汇聚于该顶点的边数。例如，基韦斯特与图中五个机场中的三个有直飞航班。用图论术语来说，顶点 EYW 的 度 为 3。顶点的度是与该顶点相连的边的条数。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the direct flights between South Florida airports. The graph has five vertices. Edges from the vertex, Tampa T P A connect with Key West E Y W, Miami M I A, Fort Lauderdale F L L, and West Palm Beach P B I. An edge connects Fort Lauderdale with Key West. An edge connects Miami with Key West.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the direct flights between South Florida airports. The graph has five vertices. Edges from the vertex, Tampa T P A connect with Key West E Y W, Miami M I A, Fort Lauderdale F L L, and West Palm Beach P B I. An edge connects Fort Lauderdale with Key West. An edge connects Miami with Key West.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4f830857b9a1c450c19eb1786d7c5735f2e4b656\" data-media-type=\"image/png\" alt=\"A graph represents the direct flights between South Florida airports. The graph has five vertices. Edges from the vertex, Tampa T P A connect with Key West E Y W, Miami M I A, Fort Lauderdale F L L, and West Palm Beach P B I. An edge connects Fort Lauderdale with Key West. An edge connects Miami with Key West.\" width=\"552\" height=\"601\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4f830857b9a1c450c19eb1786d7c5735f2e4b656\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.7</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Direct Flights between South Florida Airports</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the direct flights between South Florida airports. The graph has five vertices. Edges from the vertex, Tampa T P A connect with Key West E Y W, Miami M I A, Fort Lauderdale F L L, and West Palm Beach P B I. An edge connects Fort Lauderdale with Key West. An edge connects Miami with Key West.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A graph represents the direct flights between South Florida airports. The graph has five vertices. Edges from the vertex, Tampa T P A connect with Key West E Y W, Miami M I A, Fort Lauderdale F L L, and West Palm Beach P B I. An edge connects Fort Lauderdale with Key West. An edge connects Miami with Key West.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4f830857b9a1c450c19eb1786d7c5735f2e4b656\" data-media-type=\"image/png\" alt=\"A graph represents the direct flights between South Florida airports. The graph has five vertices. Edges from the vertex, Tampa T P A connect with Key West E Y W, Miami M I A, Fort Lauderdale F L L, and West Palm Beach P B I. An edge connects Fort Lauderdale with Key West. An edge connects Miami with Key West.\" width=\"552\" height=\"601\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4f830857b9a1c450c19eb1786d7c5735f2e4b656\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.7</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">南佛罗里达各机场之间的直飞航班</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.7 Direct Flights between South Florida Airports",
+      "text_zh": "图 12.7 南佛罗里达各机场之间的直飞航班"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining the Degree of a Vertex</h4>",
+      "zh": "<h4 data-type=\"title\">确定顶点的度</h4>",
+      "text_en": "Determining the Degree of a Vertex",
+      "text_zh": "确定顶点的度"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Determine the degree of each vertex of Graph <em data-effect=\"italics\">J</em> in <a href=\"12-1-graph-basics#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 12.8\">Figure 12.8</a>. If graph <em data-effect=\"italics\">J</em> represents direct flights between a set of airports, do any of the airports have direct flights to two or more of the other cities on the graph?</p>",
+      "zh": "<p id=\"para-00017\">确定 <a href=\"12-1-graph-basics#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 12.8\">图 12.8</a> 中图 <em data-effect=\"italics\">J</em> 每个顶点的度。如果图 <em data-effect=\"italics\">J</em> 表示一组机场之间的直飞航班，那么是否有机场直飞图中两个或更多其他城市？</p>",
+      "text_en": "Determine the degree of each vertex of Graph J in Figure 12.8 . If graph J represents direct flights between a set of airports, do any of the airports have direct flights to two or more of the other cities on the graph?",
+      "text_zh": "确定 图 12.8 中图 J 每个顶点的度。如果图 J 表示一组机场之间的直飞航班，那么是否有机场直飞图中两个或更多其他城市？"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph labeled graph J. The graph has five vertices, a, b, c, d, and e. Edges connect a with b, c, and d. An edge connects c with d.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph labeled graph J. The graph has five vertices, a, b, c, d, and e. Edges connect a with b, c, and d. An edge connects c with d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c6af1558def9f1ec68029293f02a11b2bd3d5285\" data-media-type=\"image/png\" alt=\"A graph labeled graph J. The graph has five vertices, a, b, c, d, and e. Edges connect a with b, c, and d. An edge connects c with d.\" width=\"419\" height=\"367\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c6af1558def9f1ec68029293f02a11b2bd3d5285\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.8</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">J</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph labeled graph J. The graph has five vertices, a, b, c, d, and e. Edges connect a with b, c, and d. An edge connects c with d.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A graph labeled graph J. The graph has five vertices, a, b, c, d, and e. Edges connect a with b, c, and d. An edge connects c with d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c6af1558def9f1ec68029293f02a11b2bd3d5285\" data-media-type=\"image/png\" alt=\"A graph labeled graph J. The graph has five vertices, a, b, c, d, and e. Edges connect a with b, c, and d. An edge connects c with d.\" width=\"419\" height=\"367\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c6af1558def9f1ec68029293f02a11b2bd3d5285\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.8</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">J</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.8 Graph J",
+      "text_zh": "图 12.8 图 J"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Name a vertex of Graph <i>A</i> in Your Turn 12.1 with degree 4.</div>",
+      "zh": "<div data-type=\"question-stem\">写出“轮到你试一试 12.1”中图 <i>A</i> 的一个度为 4 的顶点。</div>",
+      "text_en": "Name a vertex of Graph A in Your Turn 12.1 with degree 4.",
+      "text_zh": "写出“轮到你试一试 12.1”中图 A 的一个度为 4 的顶点。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">Graphs are also used to analyze regional boundaries. The states of Utah, Colorado, Arizona, and New Mexico all meet at a single point known as the “Four Corners,” which is shown in the map in <a href=\"12-1-graph-basics#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 12.10\">Figure 12.10</a>.</p>",
+      "zh": "<p id=\"para-00021\">图也用于分析区域边界。犹他州、科罗拉多州、亚利桑那州和新墨西哥州交汇于一个称为“四角”（Four Corners）的点，如 <a href=\"12-1-graph-basics#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 12.10\">图 12.10</a> 地图所示。</p>",
+      "text_en": "Graphs are also used to analyze regional boundaries. The states of Utah, Colorado, Arizona, and New Mexico all meet at a single point known as the “Four Corners,” which is shown in the map in Figure 12.10 .",
+      "text_zh": "图也用于分析区域边界。犹他州、科罗拉多州、亚利桑那州和新墨西哥州交汇于一个称为“四角”（Four Corners）的点，如 图 12.10 地图所示。"
+    },
+    {
+      "id": "fig-00008",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A map of the USA with the four corners region highlighted. It includes Utah, Colorado, Arizona, and New Mexico.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A map of the USA with the four corners region highlighted. It includes Utah, Colorado, Arizona, and New Mexico.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4d8ab1704073aa122530401f30cd233a3e812b31\" data-media-type=\"image/png\" alt=\"A map of the USA with the four corners region highlighted. It includes Utah, Colorado, Arizona, and New Mexico.\" width=\"1876\" height=\"1068\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4d8ab1704073aa122530401f30cd233a3e812b31\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Map of the Four Corners</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A map of the USA with the four corners region highlighted. It includes Utah, Colorado, Arizona, and New Mexico.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A map of the USA with the four corners region highlighted. It includes Utah, Colorado, Arizona, and New Mexico.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4d8ab1704073aa122530401f30cd233a3e812b31\" data-media-type=\"image/png\" alt=\"A map of the USA with the four corners region highlighted. It includes Utah, Colorado, Arizona, and New Mexico.\" width=\"1876\" height=\"1068\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4d8ab1704073aa122530401f30cd233a3e812b31\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">四角地区地图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.10 Map of the Four Corners",
+      "text_zh": "图 12.10 四角地区地图"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">In <a href=\"12-1-graph-basics#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 12.11\">Figure 12.11</a>, each vertex represents one of these states, and each edge represents a shared border. States like Utah and New Mexico that meet at only a single point are <em data-effect=\"italics\">not</em> considered to have a shared border. By representing this map as a graph, where the connections are shared borders, we shift our perspective from physical attributes such as shape, size and distance, toward the existence of the relationship of having a shared boundary.</p>",
+      "zh": "<p id=\"para-00022\">在 <a href=\"12-1-graph-basics#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 12.11\">图 12.11</a> 中，每个顶点代表上述一个州，每条边代表一条共同边界。像犹他州与新墨西哥州这样仅在一个点相遇的州，<em data-effect=\"italics\">不</em>视为拥有共同边界。把这张地图表示为以共同边界为连接的图后，我们的视角便从形状、大小和距离等物理属性，转向“是否存在共享边界”这一关系本身。</p>",
+      "text_en": "In Figure 12.11 , each vertex represents one of these states, and each edge represents a shared border. States like Utah and New Mexico that meet at only a single point are not considered to have a shared border. By representing this map as a graph, where the connections are shared borders, we shift our perspective from physical attributes such as shape, size and distance, toward the existence of the relationship of having a shared boundary.",
+      "text_zh": "在 图 12.11 中，每个顶点代表上述一个州，每条边代表一条共同边界。像犹他州与新墨西哥州这样仅在一个点相遇的州， 不 视为拥有共同边界。把这张地图表示为以共同边界为连接的图后，我们的视角便从形状、大小和距离等物理属性，转向“是否存在共享边界”这一关系本身。"
+    },
+    {
+      "id": "fig-00009",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph of four corner states. The graph shows four edges and four vertices forming a rectangle. The vertices are Utah, Colorado, Arizona, and New Mexico.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph of four corner states. The graph shows four edges and four vertices forming a rectangle. The vertices are Utah, Colorado, Arizona, and New Mexico.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/aeceeb372e6c22d2fe3570888f07db8a1eed68a3\" data-media-type=\"image/png\" alt=\"A graph of four corner states. The graph shows four edges and four vertices forming a rectangle. The vertices are Utah, Colorado, Arizona, and New Mexico.\" width=\"473\" height=\"329\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/aeceeb372e6c22d2fe3570888f07db8a1eed68a3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of the Shared Boundaries of Four Corners States</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph of four corner states. The graph shows four edges and four vertices forming a rectangle. The vertices are Utah, Colorado, Arizona, and New Mexico.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A graph of four corner states. The graph shows four edges and four vertices forming a rectangle. The vertices are Utah, Colorado, Arizona, and New Mexico.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/aeceeb372e6c22d2fe3570888f07db8a1eed68a3\" data-media-type=\"image/png\" alt=\"A graph of four corner states. The graph shows four edges and four vertices forming a rectangle. The vertices are Utah, Colorado, Arizona, and New Mexico.\" width=\"473\" height=\"329\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/aeceeb372e6c22d2fe3570888f07db8a1eed68a3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">四角各州共同边界图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.11 Graph of the Shared Boundaries of Four Corners States",
+      "text_zh": "图 12.11 四角各州共同边界图"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Graphing the Midwestern States</h4>",
+      "zh": "<h4 data-type=\"title\">绘制中西部各州图</h4>",
+      "text_en": "Graphing the Midwestern States",
+      "text_zh": "绘制中西部各州图"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">A map of the Midwest is given in <a href=\"12-1-graph-basics#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 12.12\">Figure 12.12</a>. Create a graph of the region in which each vertex represents a state and each edge represents a shared border.</p>",
+      "zh": "<p id=\"para-00023\"><a href=\"12-1-graph-basics#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 12.12\">图 12.12</a> 给出了中西部地图。请为该地区绘制一个图，使每个顶点代表一个州，每条边代表一条共同边界。</p>",
+      "text_en": "A map of the Midwest is given in Figure 12.12 . Create a graph of the region in which each vertex represents a state and each edge represents a shared border.",
+      "text_zh": "图 12.12 给出了中西部地图。请为该地区绘制一个图，使每个顶点代表一个州，每条边代表一条共同边界。"
+    },
+    {
+      "id": "fig-00010",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A partial map of the USA with the midwestern states. The Midwestern states are North Dakota, South Dakota, Nebraska, Kansas, Minnesota, Iowa, Missouri, Wisconsin, Illinois, Indiana, Michigan, and Ohio.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A partial map of the USA with the midwestern states. The Midwestern states are North Dakota, South Dakota, Nebraska, Kansas, Minnesota, Iowa, Missouri, Wisconsin, Illinois, Indiana, Michigan, and Ohio.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5aaf69d3738d8576d06891a9b1dfaade765ca8e4\" data-media-type=\"image/png\" alt=\"A partial map of the USA with the midwestern states. The Midwestern states are North Dakota, South Dakota, Nebraska, Kansas, Minnesota, Iowa, Missouri, Wisconsin, Illinois, Indiana, Michigan, and Ohio.\" width=\"1055\" height=\"800\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5aaf69d3738d8576d06891a9b1dfaade765ca8e4\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Map of Midwestern States</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A partial map of the USA with the midwestern states. The Midwestern states are North Dakota, South Dakota, Nebraska, Kansas, Minnesota, Iowa, Missouri, Wisconsin, Illinois, Indiana, Michigan, and Ohio.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A partial map of the USA with the midwestern states. The Midwestern states are North Dakota, South Dakota, Nebraska, Kansas, Minnesota, Iowa, Missouri, Wisconsin, Illinois, Indiana, Michigan, and Ohio.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5aaf69d3738d8576d06891a9b1dfaade765ca8e4\" data-media-type=\"image/png\" alt=\"A partial map of the USA with the midwestern states. The Midwestern states are North Dakota, South Dakota, Nebraska, Kansas, Minnesota, Iowa, Missouri, Wisconsin, Illinois, Indiana, Michigan, and Ohio.\" width=\"1055\" height=\"800\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5aaf69d3738d8576d06891a9b1dfaade765ca8e4\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">中西部各州地图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.12 Map of Midwestern States",
+      "text_zh": "图 12.12 中西部各州地图"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Graphs of Social Interactions</h3>",
+      "zh": "<h3 data-type=\"title\">社会交往图</h3>",
+      "text_en": "Graphs of Social Interactions",
+      "text_zh": "社会交往图"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">Geographical maps are just one of many real-world scenarios which graphs can depict. Any scenario in which objects are connected to each other can be represented with a graph, and the connections don’t have to be physical. Just think about all the connections you have to people around the world through social media! Who is in your network of Twitter followers? Whose Snapchat network are you connected to?</p>",
+      "zh": "<p id=\"para-00029\">地理地图只是图可以刻画的众多现实场景之一。任何对象彼此相连的场景都能用图表示，而且这种连接不必是物理上的。想想你通过社交媒体与世界各地的人建立的所有连接吧！谁在你的 Twitter 关注者网络中？你又与谁的 Snapchat 网络相连？</p>",
+      "text_en": "Geographical maps are just one of many real-world scenarios which graphs can depict. Any scenario in which objects are connected to each other can be represented with a graph, and the connections don’t have to be physical. Just think about all the connections you have to people around the world through social media! Who is in your network of Twitter followers? Whose Snapchat network are you connected to?",
+      "text_zh": "地理地图只是图可以刻画的众多现实场景之一。任何对象彼此相连的场景都能用图表示，而且这种连接不必是物理上的。想想你通过社交媒体与世界各地的人建立的所有连接吧！谁在你的 Twitter 关注者网络中？你又与谁的 Snapchat 网络相连？"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Graphing Chloe’s <em data-effect=\"italics\">Roblox</em> Friends</h4>",
+      "zh": "<h4 data-type=\"title\">绘制科洛的 <em data-effect=\"italics\">Roblox</em> 好友图</h4>",
+      "text_en": "Graphing Chloe’s Roblox Friends",
+      "text_zh": "绘制科洛的 Roblox 好友图"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a particular poker tournament, five groups of five players will play at a table until one player wins, then the five winning players will play each other at a table in a final round. Explain how a graph or multigraph might be drawn to model this scenario by identifying the objects that could be represented by vertices and the connections that could be represented by edges. Indicate whether a graph or a multigraph would be a better model.</div>",
+      "zh": "<div data-type=\"question-stem\">在某场扑克锦标赛中，五组各五名选手将在一张桌前比赛，直到产生一名胜者，随后五名胜者围坐一桌进行决赛。请说明如何通过确定可用顶点表示的对象和可用边表示的连接，画出图或多重图来为这一情境建模，并指出图与多重图哪一种更适合作为模型。</div>",
+      "text_en": "In a particular poker tournament, five groups of five players will play at a table until one player wins, then the five winning players will play each other at a table in a final round. Explain how a graph or multigraph might be drawn to model this scenario by identifying the objects that could be represented by vertices and the connections that could be represented by edges. Indicate whether a graph or a multigraph would be a better model.",
+      "text_zh": "在某场扑克锦标赛中，五组各五名选手将在一张桌前比赛，直到产生一名胜者，随后五名胜者围坐一桌进行决赛。请说明如何通过确定可用顶点表示的对象和可用边表示的连接，画出图或多重图来为这一情境建模，并指出图与多重图哪一种更适合作为模型。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Using Graph Theory to Reduce Internet Fraud</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\"><span class=\"os-subtitle-label\">用图论减少网络欺诈</span></h4>",
+      "text_en": "Using Graph Theory to Reduce Internet Fraud",
+      "text_zh": "用图论减少网络欺诈"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"> A simple graph has no loops.</div>",
+      "zh": "<div data-type=\"question-stem\">简单图没有环。</div>",
+      "text_en": "A simple graph has no loops.",
+      "text_zh": "简单图没有环。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\"><li data-type=\"question-answer\" data-correctness=\"1.0\"><div data-type=\"answer-content\">正确</div></li><li data-type=\"question-answer\" data-correctness=\"0.0\"><div data-type=\"answer-content\">错误</div></li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">It is not possible to have a vertex of degree 0.</div>",
+      "zh": "<div data-type=\"question-stem\">不可能存在度为 0 的顶点。</div>",
+      "text_en": "It is not possible to have a vertex of degree 0.",
+      "text_zh": "不可能存在度为 0 的顶点。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\"><li data-type=\"question-answer\" data-correctness=\"0.0\"><div data-type=\"answer-content\">正确</div></li><li data-type=\"question-answer\" data-correctness=\"1.0\"><div data-type=\"answer-content\">错误</div></li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A graph with three vertices has at most three edges.</div>",
+      "zh": "<div data-type=\"question-stem\">具有三个顶点的图至多有三条边。</div>",
+      "text_en": "A graph with three vertices has at most three edges.",
+      "text_zh": "具有三个顶点的图至多有三条边。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\"><li data-type=\"question-answer\" data-correctness=\"1.0\"><div data-type=\"answer-content\">正确</div></li><li data-type=\"question-answer\" data-correctness=\"0.0\"><div data-type=\"answer-content\">错误</div></li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A multigraph with three vertices has at most three edges.</div>",
+      "zh": "<div data-type=\"question-stem\">具有三个顶点的多重图至多有三条边。</div>",
+      "text_en": "A multigraph with three vertices has at most three edges.",
+      "text_zh": "具有三个顶点的多重图至多有三条边。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\"><li data-type=\"question-answer\" data-correctness=\"0.0\"><div data-type=\"answer-content\">正确</div></li><li data-type=\"question-answer\" data-correctness=\"1.0\"><div data-type=\"answer-content\">错误</div></li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If vertex <i>a</i> is adjacent to vertex <i>b</i>, and vertex <i>b</i> is adjacent to vertex <i>c</i>, then vertex <i>a</i> must be adjacent to vertex <i>c</i>.</div>",
+      "zh": "<div data-type=\"question-stem\">若顶点 <i>a</i> 与顶点 <i>b</i> 邻接，且顶点 <i>b</i> 与顶点 <i>c</i> 邻接，则顶点 <i>a</i> 必与顶点 <i>c</i> 邻接。</div>",
+      "text_en": "If vertex a is adjacent to vertex b , and vertex b is adjacent to vertex c , then vertex a must be adjacent to vertex c .",
+      "text_zh": "若顶点 a 与顶点 b 邻接，且顶点 b 与顶点 c 邻接，则顶点 a 必与顶点 c 邻接。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\"><li data-type=\"question-answer\" data-correctness=\"0.0\"><div data-type=\"answer-content\">正确</div></li><li data-type=\"question-answer\" data-correctness=\"1.0\"><div data-type=\"answer-content\">错误</div></li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 12.1 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\"><span class=\"os-text\">12.1 节习题</span></h3>",
+      "text_en": "Section 12.1 Exercises",
+      "text_zh": "12.1 节习题"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The Centers for Disease Control and Prevention (CDC) is tracking the spread of a virus. The CDC is attempting to determine where the virus began by identifying where each known carrier contracted the virus.</div>",
+      "zh": "<div data-type=\"question-stem\">美国疾病控制与预防中心（CDC）正在追踪一种病毒的传播。CDC 试图通过确定每位已知感染者在哪里感染该病毒，来追查病毒的起源。</div>",
+      "text_en": "The Centers for Disease Control and Prevention (CDC) is tracking the spread of a virus. The CDC is attempting to determine where the virus began by identifying where each known carrier contracted the virus.",
+      "text_zh": "美国疾病控制与预防中心（CDC）正在追踪一种病毒的传播。CDC 试图通过确定每位已知感染者在哪里感染该病毒，来追查病毒的起源。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The faculty members in a college mathematics department have a “telephone tree” that assigns each faculty member two other faculty members to call with information in the event of an emergency. The chairperson of the department contacts two faculty members. Each of these faculty members contacts two faculty members, and so on, until all faculty members have been notified.</div>",
+      "zh": "<div data-type=\"question-stem\">某大学数学系的教师有一套“电话树”：在紧急情况下，每位教师负责给另外两位教师打电话传递信息。系主任联系两位教师，这两位教师各自再联系两位教师，依此类推，直到所有教师都得到通知。</div>",
+      "text_en": "The faculty members in a college mathematics department have a “telephone tree” that assigns each faculty member two other faculty members to call with information in the event of an emergency. The chairperson of the department contacts two faculty members. Each of these faculty members contacts two faculty members, and so on, until all faculty members have been notified.",
+      "text_zh": "某大学数学系的教师有一套“电话树”：在紧急情况下，每位教师负责给另外两位教师打电话传递信息。系主任联系两位教师，这两位教师各自再联系两位教师，依此类推，直到所有教师都得到通知。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">There is a theory that any two people on earth are no more than six social connections apart, which is known as “six degrees of separation” or the “six handshake rule.” It means that there is a chain of a “friend of a friend” that connects any two people through at most six steps.</div>",
+      "zh": "<div data-type=\"question-stem\">有一种理论认为，地球上任意两人之间相隔不超过六层社会关系，即所谓“六度分离”或“六次握手法则”。这意味着存在一条“朋友的朋友”的链条，最多经过六步就能把任意两人联系起来。</div>",
+      "text_en": "There is a theory that any two people on earth are no more than six social connections apart, which is known as “six degrees of separation” or the “six handshake rule.” It means that there is a chain of a “friend of a friend” that connects any two people through at most six steps.",
+      "text_zh": "有一种理论认为，地球上任意两人之间相隔不超过六层社会关系，即所谓“六度分离”或“六次握手法则”。这意味着存在一条“朋友的朋友”的链条，最多经过六步就能把任意两人联系起来。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The U.S. Postal Service has a network of post offices that move mail around the United States. Mail trucks from one post office follow routes deliver mail to other locations. These mail trucks also pick up mail to bring back to their home post office.</div>",
+      "zh": "<div data-type=\"question-stem\">美国邮政署拥有一个邮局网络，在全美范围内运送邮件。各邮局的邮车沿固定路线把邮件送往其他地点，同时也会揽收邮件带回所属邮局。</div>",
+      "text_en": "The U.S. Postal Service has a network of post offices that move mail around the United States. Mail trucks from one post office follow routes deliver mail to other locations. These mail trucks also pick up mail to bring back to their home post office.",
+      "text_zh": "美国邮政署拥有一个邮局网络，在全美范围内运送邮件。各邮局的邮车沿固定路线把邮件送往其他地点，同时也会揽收邮件带回所属邮局。"
+    }
+  ]
+}
