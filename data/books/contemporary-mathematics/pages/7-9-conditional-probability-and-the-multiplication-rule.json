@@ -1,0 +1,551 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "7-9-conditional-probability-and-the-multiplication-rule",
+  "title": {
+    "en": "7.9 Conditional Probability and the Multiplication Rule",
+    "zh": "7.9 条件概率与乘法法则"
+  },
+  "chapter": "",
+  "chapter_title": "7 Probability",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/7-9-conditional-probability-and-the-multiplication-rule",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-9-conditional-probability-and-the-multiplication-rule",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.9 Conditional Probability and the Multiplication Rule</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.9 条件概率与乘法法则</span></h2>",
+      "text_en": " 7.9 Conditional Probability and the Multiplication Rule",
+      "text_zh": "7.9 条件概率与乘法法则"
+    },
+    {
+      "id": "page_7239783d-6c65-42b5-87f1-da126da632e7_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_7239783d-6c65-42b5-87f1-da126da632e7_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.9</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Conditional Probability and the Multiplication Rule</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_7239783d-6c65-42b5-87f1-da126da632e7_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.9</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">条件概率与乘法法则</span></h2>",
+      "text_en": "7.9 Conditional Probability and the Multiplication Rule",
+      "text_zh": "7.9 条件概率与乘法法则"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two red dice are shown. The first die shows 5 and the second die shows 1.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two red dice are shown. The first die shows 5 and the second die shows 1.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d7642d8e2bb8c4876edd5e6dd3f277fc0c6453a7\" data-media-type=\"image/jpg\" alt=\"Two red dice are shown. The first die shows 5 and the second die shows 1.\" width=\"800\" height=\"371\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d7642d8e2bb8c4876edd5e6dd3f277fc0c6453a7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.37</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\"> If you roll two dice by throwing them one at a time, the face showing on the first die will affect the possible outcomes for the sum of the two dice. (credit: “dice” by Ciarán Archer/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"若逐枚掷两枚骰子，第一枚朝上的面会影响两枚点数之和的可能结果\">\n    <button type=\"button\" aria-label=\"放大查看图片：若逐枚掷两枚骰子，第一枚朝上的面会影响两枚点数之和的可能结果\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d7642d8e2bb8c4876edd5e6dd3f277fc0c6453a7\" data-media-type=\"image/jpg\" alt=\"若逐枚掷两枚骰子，第一枚朝上的面会影响两枚点数之和的可能结果\" width=\"800\" height=\"371\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d7642d8e2bb8c4876edd5e6dd3f277fc0c6453a7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.37</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\"> 若逐枚掷出两枚骰子，第一枚朝上的面会影响两枚点数之和的可能结果。（来源：Ciarán Archer/Flickr 的“dice”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.37 If you roll two dice by throwing them one at a time, the face showing on the first die will affect the possible outcomes for the sum of the two dice. (credit: “dice” by Ciarán Archer/Flickr, CC BY 2.0)",
+      "text_zh": "图 7.37 若逐枚掷出两枚骰子，第一枚朝上的面会影响两枚点数之和的可能结果。（来源：Ciarán Archer/Flickr 的“dice”，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\"><strong>After completing this section, you should be able to:</strong></p>",
+      "zh": "<p id=\"para-00001\"><strong>完成本节学习后，你应能够：</strong></p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Calculate conditional probabilities.</li>\n    <li>Apply the Multiplication Rule for Probability to compute probabilities.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    <li>计算条件概率。</li>\n    <li>应用概率乘法法则计算概率。</li></ol>",
+      "text_en": "Calculate conditional probabilities. Apply the Multiplication Rule for Probability to compute probabilities.",
+      "text_zh": "计算条件概率。 应用概率乘法法则计算概率。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Back in <a href=\"7-5-basic-concepts-of-probability\" class=\"autogenerated-content\" aria-label=\"Go to Example 7.18\" data-page-slug=\"7-5-basic-concepts-of-probability\" data-page-uuid=\"a947bbec-54cb-41b9-a68d-f047f00cad1c\" data-page-fragment=\"exam-00003\">Example 7.18</a>, we constructed the following table (<a href=\"7-9-conditional-probability-and-the-multiplication-rule#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 7.38\">Figure 7.38</a>) to help us find the probabilities associated with rolling two standard 6-sided dice:</p>",
+      "zh": "<p id=\"para-00002\">回到<a href=\"7-5-basic-concepts-of-probability\" class=\"autogenerated-content\" aria-label=\"前往例 7.18\" data-page-slug=\"7-5-basic-concepts-of-probability\" data-page-uuid=\"a947bbec-54cb-41b9-a68d-f047f00cad1c\" data-page-fragment=\"exam-00003\">例 7.18</a>，我们构造了下面这张表（<a href=\"7-9-conditional-probability-and-the-multiplication-rule#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 7.38\">图 7.38</a>），帮助求掷两枚标准 6 面骰子的相关概率：</p>",
+      "text_en": "Back in Example 7.18 , we constructed the following table ( Figure 7.38 ) to help us find the probabilities associated with rolling two standard 6-sided dice:",
+      "text_zh": "回到 例 7.18 ，我们构造了下面这张表（ 图 7.38 ），帮助求掷两枚标准 6 面骰子的相关概率："
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table with 6 rows and 6 columns. The columns represent the first die and are titled, 1, 2, 3, 4, 5, and 6. The rows represent the second die and are titled, 1, 2, 3, 4, 5, and 6. The data is as follows: Row 1: 2, 3, 4, 5, 6, 7. Row 2: 3, 4, 5, 6, 7, 8. Row 3: 4, 5, 6, 7, 8, 9. Row 4: 5, 6, 7, 8, 9, 10. Row 5: 6, 7, 8, 9, 10, 11. Row 6: 7, 8, 9, 10, 11, 12.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A table with 6 rows and 6 columns. The columns represent the first die and are titled, 1, 2, 3, 4, 5, and 6. The rows represent the second die and are titled, 1, 2, 3, 4, 5, and 6. The data is as follows: Row 1: 2, 3, 4, 5, 6, 7. Row 2: 3, 4, 5, 6, 7, 8. Row 3: 4, 5, 6, 7, 8, 9. Row 4: 5, 6, 7, 8, 9, 10. Row 5: 6, 7, 8, 9, 10, 11. Row 6: 7, 8, 9, 10, 11, 12.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4fca65b62609a77c03999a95d13fd73ea482137a\" data-media-type=\"image/png\" alt=\"A table with 6 rows and 6 columns. The columns represent the first die and are titled, 1, 2, 3, 4, 5, and 6. The rows represent the second die and are titled, 1, 2, 3, 4, 5, and 6. The data is as follows: Row 1: 2, 3, 4, 5, 6, 7. Row 2: 3, 4, 5, 6, 7, 8. Row 3: 4, 5, 6, 7, 8, 9. Row 4: 5, 6, 7, 8, 9, 10. Row 5: 6, 7, 8, 9, 10, 11. Row 6: 7, 8, 9, 10, 11, 12.\" width=\"610\" height=\"825\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4fca65b62609a77c03999a95d13fd73ea482137a\"></button>\n    </span>\n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.38</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table with 6 rows and 6 columns. The columns represent the first die and are titled, 1, 2, 3, 4, 5, and 6. The rows represent the second die and are titled, 1, 2, 3, 4, 5, and 6. The data is as follows: Row 1: 2, 3, 4, 5, 6, 7. Row 2: 3, 4, 5, 6, 7, 8. Row 3: 4, 5, 6, 7, 8, 9. Row 4: 5, 6, 7, 8, 9, 10. Row 5: 6, 7, 8, 9, 10, 11. Row 6: 7, 8, 9, 10, 11, 12.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A table with 6 rows and 6 columns. The columns represent the first die and are titled, 1, 2, 3, 4, 5, and 6. The rows represent the second die and are titled, 1, 2, 3, 4, 5, and 6. The data is as follows: Row 1: 2, 3, 4, 5, 6, 7. Row 2: 3, 4, 5, 6, 7, 8. Row 3: 4, 5, 6, 7, 8, 9. Row 4: 5, 6, 7, 8, 9, 10. Row 5: 6, 7, 8, 9, 10, 11. Row 6: 7, 8, 9, 10, 11, 12.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4fca65b62609a77c03999a95d13fd73ea482137a\" data-media-type=\"image/png\" alt=\"A table with 6 rows and 6 columns. The columns represent the first die and are titled, 1, 2, 3, 4, 5, and 6. The rows represent the second die and are titled, 1, 2, 3, 4, 5, and 6. The data is as follows: Row 1: 2, 3, 4, 5, 6, 7. Row 2: 3, 4, 5, 6, 7, 8. Row 3: 4, 5, 6, 7, 8, 9. Row 4: 5, 6, 7, 8, 9, 10. Row 5: 6, 7, 8, 9, 10, 11. Row 6: 7, 8, 9, 10, 11, 12.\" width=\"610\" height=\"825\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4fca65b62609a77c03999a95d13fd73ea482137a\"></button>\n    </span>\n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.38</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 7.38",
+      "text_zh": "图 7.38"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">For example, 3 of these 36 equally likely outcomes correspond to rolling a sum of 10, so the probability of rolling a 10 is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>3</mn><mrow><mn>36</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>3</mn><mrow><mn>36</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>. However, if you choose to roll the dice one at a time, the probability of rolling a 10 will change after the first die comes to rest. For example, if the first die shows a 5, then the probability of rolling a sum of 10 has jumped to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></annotation-xml></semantics></math></span>—the event will occur if the second die also shows a 5, which is 1 of 6 equally likely outcomes for the second die. If instead the first die shows a 3, then the probability of rolling a sum of 10 drops to 0—there are no outcomes for the second die that will give us a sum of 10.</p>",
+      "zh": "<p id=\"para-00003\">例如，这 36 个等可能结果中有 3 个对应点数之和为 10，所以掷出和为 10 的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>3</mn><mrow><mn>36</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>3</mn><mrow><mn>36</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>。然而，若逐枚掷骰子，第一枚落定后，掷出和为 10 的概率就会改变。例如第一枚显示 5，则和为 10 的概率跃升为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></annotation-xml></semantics></math></span>——只要第二枚也显示 5 即可，这是第二枚 6 个等可能结果中的 1 个。若第一枚显示 3，则和为 10 的概率降为 0——第二枚无论掷出什么都无法使和为 10。</p>",
+      "text_en": "For example, 3 of these 36 equally likely outcomes correspond to rolling a sum of 10, so the probability of rolling a 10 is 3 36 = 1 12 3 36 = 1 12 . However, if you choose to roll the dice one at a time, the probability of rolling a 10 will change after the first die comes to rest. For example, if the first die shows a 5, then the probability of rolling a sum of 10 has jumped to 1 6 1 6 —the event will occur if the second die also shows a 5, which is 1 of 6 equally likely outcomes for the second die. If instead the first die shows a 3, then the probability of rolling a sum of 10 drops to 0—there are no outcomes for the second die that will give us a sum of 10.",
+      "text_zh": "例如，这 36 个等可能结果中有 3 个对应点数之和为 10，所以掷出和为 10 的概率是 3 36 = 1 12 3 36 = 1 12 。然而，若逐枚掷骰子，第一枚落定后，掷出和为 10 的概率就会改变。例如第一枚显示 5，则和为 10 的概率跃升为 1 6 1 6 ——只要第二枚也显示 5 即可，这是第二枚 6 个等可能结果中的 1 个。若第一枚显示 3，则和为 10 的概率降为 0——第二枚无论掷出什么都无法使和为 10。"
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\">Understanding how probabilities can shift as we learn new information is critical in the analysis of our second type of compound events: those built with “and.” This section will explain how to compute probabilities of those compound events.</p>",
+      "zh": "<p id=\"para-00043\">理解随着新信息出现概率如何变化，对于分析第二类复合事件（用「和」构成的事件）至关重要。本节将说明如何计算这类复合事件的概率。</p>",
+      "text_en": "Understanding how probabilities can shift as we learn new information is critical in the analysis of our second type of compound events: those built with “and.” This section will explain how to compute probabilities of those compound events.",
+      "text_zh": "理解随着新信息出现概率如何变化，对于分析第二类复合事件（用「和」构成的事件）至关重要。本节将说明如何计算这类复合事件的概率。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Conditional Probabilities</h3>",
+      "zh": "<h3 data-type=\"title\">条件概率</h3>",
+      "text_en": "Conditional Probabilities",
+      "text_zh": "条件概率"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">When we analyze experiments with multiple stages, we often update the probabilities of the possible final outcomes or the later stages of the experiment based on the results of one or more of the initial stages. These updated probabilities are called <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">conditional probabilities</span>.</p>",
+      "zh": "<p id=\"para-00004\">分析多阶段实验时，我们常根据前面一个或多个阶段的结果，更新最终结局或后续阶段各种结果的概率。这些更新后的概率称为<span data-type=\"term\" id=\"term-00001\" group-by=\"c\">条件概率</span>。</p>",
+      "text_en": "When we analyze experiments with multiple stages, we often update the probabilities of the possible final outcomes or the later stages of the experiment based on the results of one or more of the initial stages. These updated probabilities are called conditional probabilities .",
+      "text_zh": "分析多阶段实验时，我们常根据前面一个或多个阶段的结果，更新最终结局或后续阶段各种结果的概率。这些更新后的概率称为 条件概率 。"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">In other words, if <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> is a possible outcome of the first stage in a multistage experiment, then the probability of an event <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> conditional on <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> (denoted <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo>|</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo>|</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span>, read “the probability of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span>”) is the updated probability of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> under the assumption that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> occurred.</p>",
+      "zh": "<p id=\"para-00044\">换言之，若 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> 是多阶段实验第一阶段的一个可能结果，则在 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> 发生的条件下事件 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> 的概率（记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo>|</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo>|</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span>，读作「在 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> 给定下 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> 的概率」）就是假定 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> 已发生时 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> 的更新概率。</p>",
+      "text_en": "In other words, if O O is a possible outcome of the first stage in a multistage experiment, then the probability of an event E E conditional on O O (denoted P ( E | O ) P ( E | O ) , read “the probability of E E given O O ”) is the updated probability of E E under the assumption that O O occurred.",
+      "text_zh": "换言之，若 O O 是多阶段实验第一阶段的一个可能结果，则在 E E 发生的条件下事件 O O 的概率（记作 P ( E | O ) P ( E | O ) ，读作「在 E E 给定下 O O 的概率」）就是假定 E E 已发生时 O O 的更新概率。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">In the example that opened this section, we might consider rolling two dice as a multistage experiment: rolling one, then the other. If we define <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> to be the event “roll a sum of 10,” <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> to be the event “first die shows 5,” and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>Q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>Q</mi></annotation-xml></semantics></math></span> to be the event “first die shows 3,” then we computed <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>O</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>O</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></annotation-xml></semantics></math></span>, and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>Q</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>Q</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00005\">在本节开头的例子中，可把掷两枚骰子视为一个多阶段实验：先掷一枚，再掷另一枚。若定义 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>E</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>E</mi></annotation-xml></semantics></math></span> 为「点数之和为 10」，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> 为「第一枚显示 5」，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>Q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>Q</mi></annotation-xml></semantics></math></span> 为「第一枚显示 3」，则我们算出了 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>、<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>O</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>O</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></annotation-xml></semantics></math></span> 与 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>Q</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>Q</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "In the example that opened this section, we might consider rolling two dice as a multistage experiment: rolling one, then the other. If we define E E to be the event “roll a sum of 10,” O O to be the event “first die shows 5,” and Q Q to be the event “first die shows 3,” then we computed P ( E ) = 1 12 P ( E ) = 1 12 , P ( E | O ) = 1 6 P ( E | O ) = 1 6 , and P ( E | Q ) = 0 P ( E | Q ) = 0 .",
+      "text_zh": "在本节开头的例子中，可把掷两枚骰子视为一个多阶段实验：先掷一枚，再掷另一枚。若定义 E E 为「点数之和为 10」， O O 为「第一枚显示 5」， Q Q 为「第一枚显示 3」，则我们算出了 P ( E ) = 1 12 P ( E ) = 1 12 、 P ( E | O ) = 1 6 P ( E | O ) = 1 6 与 P ( E | Q ) = 0 P ( E | Q ) = 0 。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing Conditional Probabilities</h4>",
+      "zh": "<h4 data-type=\"title\">计算条件概率</h4>",
+      "text_en": "Computing Conditional Probabilities",
+      "text_zh": "计算条件概率"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>April is playing a coin-flipping game with Ben. She will flip a coin 3 times. If the coin lands on heads more than tails, April wins; if it lands on tails more than heads, Ben wins. Let <math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math> be the event “April wins,” <math display=\"inline\"><semantics><mrow><mi>H</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>H</mi></annotation-xml></semantics></math> be “first flip is heads,” and <math display=\"inline\"><semantics><mrow><mi>T</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>T</mi></annotation-xml></semantics></math> be “first flip is tails.” Compute <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>H</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>H</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, and <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>T</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>T</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>.</li>\n    <li>You are about to draw 2 cards without replacement from a deck containing only these 10 cards: <math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♡</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♡</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♣</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♣</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♢</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♢</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>K</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>K</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>K</mtext><mo>♣</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>K</mtext><mo>♣</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>Q</mtext><mo>♡</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Q</mtext><mo>♡</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>Q</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Q</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>J</mtext><mo>♡</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>J</mtext><mo>♡</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>J</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>J</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>. We’ll define the following events: <math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math> is “both cards are the same rank,” <math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math> is “first card is an ace,” and <math display=\"inline\"><semantics><mrow><mi>K</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>K</mi></annotation-xml></semantics></math> is “first card is a king.” Compute <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>.</li>\n    <li>Jim’s sock drawer contains 5 black socks and 3 blue socks. To avoid waking his partner, Jim doesn’t want to turn the lights on, so he puts on 2 socks at random. Let <math display=\"inline\"><semantics><mrow><mi>M</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi></annotation-xml></semantics></math> be the event “Jim’s 2 socks match,” let <math display=\"inline\"><semantics><mrow><mi>K</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>K</mi></annotation-xml></semantics></math> be the event “the sock on Jim’s left foot is black,” and let <math display=\"inline\"><semantics><mrow><mi>L</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>L</mi></annotation-xml></semantics></math> be the event “the sock on Jim’s left foot is blue.” Compute <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, and <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>L</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>L</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    <li>艾普丽尔（April）和本（Ben）玩抛硬币游戏。她抛一枚硬币 3 次。若正面多于反面，艾普丽尔胜；若反面多于正面，本胜。设 <math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math> 为「艾普丽尔获胜」，<math display=\"inline\"><semantics><mrow><mi>H</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>H</mi></annotation-xml></semantics></math> 为「第一次为正面」，<math display=\"inline\"><semantics><mrow><mi>T</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>T</mi></annotation-xml></semantics></math> 为「第一次为反面」。计算 <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>H</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>H</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, and <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>T</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo>|</mo><mi>T</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>.</li>\n    <li>你将从只含以下 10 张牌的牌堆中不放回地抽 2 张：<math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♡</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♡</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♣</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♣</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>A</mtext><mo>♢</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>A</mtext><mo>♢</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>K</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>K</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>K</mtext><mo>♣</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>K</mtext><mo>♣</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>Q</mtext><mo>♡</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Q</mtext><mo>♡</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>Q</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Q</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>J</mtext><mo>♡</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>J</mtext><mo>♡</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mtext>J</mtext><mo>♠</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>J</mtext><mo>♠</mo></mrow></annotation-xml></semantics></math>. 定义事件：<math display=\"inline\"><semantics><mrow><mi>F</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math> 为「两张牌点数相同」，<math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math> 为「第一张是 A」，<math display=\"inline\"><semantics><mrow><mi>K</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>K</mi></annotation-xml></semantics></math> 为「第一张是 K」。计算 <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math> 与 <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>.</li>\n    <li>吉姆（Jim）的袜子抽屉里有 5 只黑袜和 3 只蓝袜。为了不吵醒伴侣，吉姆不开灯，随机穿 2 只袜子。设 <math display=\"inline\"><semantics><mrow><mi>M</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>M</mi></annotation-xml></semantics></math> 为「吉姆的 2 只袜子颜色相同」，<math display=\"inline\"><semantics><mrow><mi>K</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>K</mi></annotation-xml></semantics></math> 为「左脚袜子是黑色」，<math display=\"inline\"><semantics><mrow><mi>L</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>L</mi></annotation-xml></semantics></math> 为「左脚袜子是蓝色」。计算 <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>, and <math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>L</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mi>L</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math>.</li></ol>",
+      "text_en": "April is playing a coin-flipping game with Ben. She will flip a coin 3 times. If the coin lands on heads more than tails, April wins; if it lands on tails more than heads, Ben wins. Let A A be the event “April wins,” H H be “first flip is heads,” and T T be “first flip is tails.” Compute P ( A ) P ( A ) , P ( A | H ) P ( A | H ) , and P ( A | T ) P ( A | T ) . You are about to draw 2 cards without replacement from a deck containing only these 10 cards: A ♡ A ♡ , A ♠ A ♠ , A ♣ A ♣ , A ♢ A ♢ , K ♠ K ♠ , K ♣ K ♣ , Q ♡ Q ♡ , Q ♠ Q ♠ , J ♡ J ♡ , J ♠ J ♠ . We’ll define the following events: F F is “both cards are the same rank,” A A is “first card is an ace,” and K K is “first card is a king.” Compute P ( F | A ) P ( F | A ) and P ( F | K ) P ( F | K ) . Jim’s sock drawer contains 5 black socks and 3 blue socks. To avoid waking his partner, Jim doesn’t want to turn the lights on, so he puts on 2 socks at random. Let M M be the event “Jim’s 2 socks match,” let K K be the event “the sock on Jim’s left foot is black,” and let L L be the event “the sock on Jim’s left foot is blue.” Compute P ( M ) P ( M ) , P ( M | K ) P ( M | K ) , and P ( M | L ) P ( M | L ) .",
+      "text_zh": "艾普丽尔（April）和本（Ben）玩抛硬币游戏。她抛一枚硬币 3 次。若正面多于反面，艾普丽尔胜；若反面多于正面，本胜。设 A A 为「艾普丽尔获胜」， H H 为「第一次为正面」， T T 为「第一次为反面」。计算 P ( A ) P ( A ) , P ( A | H ) P ( A | H ) , and P ( A | T ) P ( A | T ) . 你将从只含以下 10 张牌的牌堆中不放回地抽 2 张： A ♡ A ♡ , A ♠ A ♠ , A ♣ A ♣ , A ♢ A ♢ , K ♠ K ♠ , K ♣ K ♣ , Q ♡ Q ♡ , Q ♠ Q ♠ , J ♡ J ♡ , J ♠ J ♠ . 定义事件： F F 为「两张牌点数相同」， A A 为「第一张是 A」， K K 为「第一张是 K」。计算 P ( F | A ) P ( F | A ) 与 P ( F | K ) P ( F | K ) . 吉姆（Jim）的袜子抽屉里有 5 只黑袜和 3 只蓝袜。为了不吵醒伴侣，吉姆不开灯，随机穿 2 只袜子。设 M M 为「吉姆的 2 只袜子颜色相同」， K K 为「左脚袜子是黑色」， L L 为「左脚袜子是蓝色」。计算 P ( M ) P ( M ) , P ( M | K ) P ( M | K ) , and P ( M | L ) P ( M | L ) ."
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{the letter is a vowel}}{|}{\\text{the number is orange}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the letter is a vowel</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo stretchy=\"false\">|</mo>\n    </mrow>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is orange</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{the letter is a vowel}}{|}{\\text{the number is orange}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the letter is a vowel</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo stretchy=\"false\">|</mo>\n    </mrow>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is orange</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( the letter is a vowel | the number is orange )",
+      "text_zh": "P ( the letter is a vowel | the number is orange )"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P\\,({\\text{the number is 1}}{|}{\\text{the number is red}})\">\n  <mi>P</mi>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is 1</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo stretchy=\"false\">|</mo>\n    </mrow>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is red</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P\\,({\\text{the number is 1}}{|}{\\text{the number is red}})\">\n  <mi>P</mi>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is 1</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo stretchy=\"false\">|</mo>\n    </mrow>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is red</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( the number is 1 | the number is red )",
+      "text_zh": "P ( the number is 1 | the number is red )"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P\\,({\\text{the number is red}}{|}{\\text{the number is 1}})\">\n  <mi>P</mi>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is red</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo stretchy=\"false\">|</mo>\n    </mrow>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is 1</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P\\,({\\text{the number is red}}{|}{\\text{the number is 1}})\">\n  <mi>P</mi>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is red</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo stretchy=\"false\">|</mo>\n    </mrow>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>the number is 1</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( the number is red | the number is 1 )",
+      "text_zh": "P ( the number is red | the number is 1 )"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Protecting Bombers in World War II</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;二战中保护轰炸机&lt;/span&gt;</span></h4>",
+      "text_en": "Protecting Bombers in World War II",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;二战中保护轰炸机&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Compound Events Using “And” and the Multiplication Rule</h3>",
+      "zh": "<h3 data-type=\"title\">用「和」构成的复合事件与乘法法则</h3>",
+      "text_en": "Compound Events Using “And” and the Multiplication Rule",
+      "text_zh": "用「和」构成的复合事件与乘法法则"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">For multistage experiments, the outcomes of the experiment as a whole are often stated in terms of the outcomes of the individual stages. Commonly, those statements are joined with “and.” For example, in the sock drawer example just above, one outcome might be “the left sock is black and the right sock is blue.” As with “or” compound events, these probabilities can be computed with basic arithmetic.</p>",
+      "zh": "<p id=\"para-00010\">对多阶段实验，整个实验的结果常用各阶段结果来表述，这些表述通常以「和」连接。例如上文的袜子抽屉例子中，一个结果可以是「左脚袜子是黑色且右脚袜子是蓝色」。与「或」复合事件一样，这类概率也可用基本算术计算。</p>",
+      "text_en": "For multistage experiments, the outcomes of the experiment as a whole are often stated in terms of the outcomes of the individual stages. Commonly, those statements are joined with “and.” For example, in the sock drawer example just above, one outcome might be “the left sock is black and the right sock is blue.” As with “or” compound events, these probabilities can be computed with basic arithmetic.",
+      "text_zh": "对多阶段实验，整个实验的结果常用各阶段结果来表述，这些表述通常以「和」连接。例如上文的袜子抽屉例子中，一个结果可以是「左脚袜子是黑色且右脚袜子是蓝色」。与「或」复合事件一样，这类概率也可用基本算术计算。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Multiplication Rule for Probability</h4>",
+      "zh": "<h4 data-type=\"title\">使用概率乘法法则</h4>",
+      "text_en": "Using the Multiplication Rule for Probability",
+      "text_zh": "使用概率乘法法则"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">You are president of a club with 10 members: 4 seniors, 3 juniors, 2 sophomores, and 1 first-year. You need to choose 2 members to represent the club on 2 college committees. The first person selected will be on the Club Awards Committee and the second will be on the New Club Orientation Committee. The same person cannot be selected for both. You decide to select these representatives at random.</p>",
+      "zh": "<p id=\"para-00013\">你是一个 10 人俱乐部的会长：4 名大四、3 名大三、2 名大二、1 名大一。需要选 2 名成员分别代表俱乐部参加两个大学委员会：第一位进入俱乐部评奖委员会，第二位进入新社团迎新委员会，同一人不能兼任。你决定随机选取这两名代表。</p>",
+      "text_en": "You are president of a club with 10 members: 4 seniors, 3 juniors, 2 sophomores, and 1 first-year. You need to choose 2 members to represent the club on 2 college committees. The first person selected will be on the Club Awards Committee and the second will be on the New Club Orientation Committee. The same person cannot be selected for both. You decide to select these representatives at random.",
+      "text_zh": "你是一个 10 人俱乐部的会长：4 名大四、3 名大三、2 名大二、1 名大一。需要选 2 名成员分别代表俱乐部参加两个大学委员会：第一位进入俱乐部评奖委员会，第二位进入新社团迎新委员会，同一人不能兼任。你决定随机选取这两名代表。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>What is the probability that a senior is chosen for both positions?</li>\n    <li>What is the probability that a junior is chosen first and a sophomore is chosen second?</li>\n    <li>What is the probability that a sophomore is chosen first and a senior is chosen second?</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n    <li>两个职位都由大四学生担任的概率是多少？</li>\n    <li>先选到大三学生、再选到大二学生的概率是多少？</li>\n    <li>先选到大二学生、再选到大四学生的概率是多少？</li></ol>",
+      "text_en": "What is the probability that a senior is chosen for both positions? What is the probability that a junior is chosen first and a sophomore is chosen second? What is the probability that a sophomore is chosen first and a senior is chosen second?",
+      "text_zh": "两个职位都由大四学生担任的概率是多少？ 先选到大三学生、再选到大二学生的概率是多少？ 先选到大二学生、再选到大四学生的概率是多少？"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{draw}}\\,{\\text{a}}\\,{\\text{♡}}\\,{\\text{first}}\\,{\\text{and a}}\\,{\\text{♠}}\\,{\\text{second}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>draw</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>♡</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>first</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>and a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>♠</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>second</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{draw}}\\,{\\text{a}}\\,{\\text{♡}}\\,{\\text{first}}\\,{\\text{and a}}\\,{\\text{♠}}\\,{\\text{second}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>draw</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>♡</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>first</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>and a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>♠</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>second</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( draw a ♡ first and a ♠ second )",
+      "text_zh": "P ( draw a ♡ first and a ♠ second )"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{draw}}\\,{\\text{a}}\\,{\\text{9}}\\,{\\text{first}}\\,{\\text{and}}\\,{\\text{a}}\\,{\\text{6}}\\,{\\text{second}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>draw</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>9</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>first</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>and</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>6</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>second</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{draw}}\\,{\\text{a}}\\,{\\text{9}}\\,{\\text{first}}\\,{\\text{and}}\\,{\\text{a}}\\,{\\text{6}}\\,{\\text{second}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>draw</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>9</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>first</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>and</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>a</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>6</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>second</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( draw a 9 first and a 6 second )",
+      "text_zh": "P ( draw a 9 first and a 6 second )"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{draw}}\\,{\\text{two}}\\,{\\text{hearts}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>draw</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>two</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>hearts</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P({\\text{draw}}\\,{\\text{two}}\\,{\\text{hearts}})\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>draw</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>two</mtext>\n  </mrow>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>hearts</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( draw two hearts )",
+      "text_zh": "P ( draw two hearts )"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">The Birthday Problem</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;生日问题&lt;/span&gt;</span></h4>",
+      "text_en": "The Birthday Problem",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;生日问题&lt;/span&gt;"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">One of the most famous problems in probability theory is the Birthday Problem, which has to do with shared birthdays in a large group. To make the analysis easier, we’ll ignore leap days, and assume that the probability of being born on any given date is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>. Now, if you have 366 people in a room, we’re guaranteed to have at least one pair of people who share a single birthday. Imagine filling the room by first admitting someone born on January 1, then someone born on January 2, and so on… The 365th person admitted would be born on December 31. If you add one more person to the room, that person’s birthday would <em data-effect=\"italics\">have</em> to match someone else’s.</p>",
+      "zh": "<p id=\"para-00015\">概率论中最著名的问题之一是生日问题，它讨论大群体中有人生日相同的情况。为简化分析，忽略闰日，并假定任意一天出生的概率都是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>。现在若房间里有 366 人，则必然至少有一对人生日相同。想象依次让人进屋：先进一位 1 月 1 日出生的，再进一位 1 月 2 日出生的，依此类推……第 365 位进屋的人出生在 12 月 31 日。若再添一人，此人的生日就<em data-effect=\"italics\">必定</em>与别人重合。</p>",
+      "text_en": "One of the most famous problems in probability theory is the Birthday Problem, which has to do with shared birthdays in a large group. To make the analysis easier, we’ll ignore leap days, and assume that the probability of being born on any given date is 1 365 1 365 . Now, if you have 366 people in a room, we’re guaranteed to have at least one pair of people who share a single birthday. Imagine filling the room by first admitting someone born on January 1, then someone born on January 2, and so on… The 365th person admitted would be born on December 31. If you add one more person to the room, that person’s birthday would have to match someone else’s.",
+      "text_zh": "概率论中最著名的问题之一是生日问题，它讨论大群体中有人生日相同的情况。为简化分析，忽略闰日，并假定任意一天出生的概率都是 1 365 1 365 。现在若房间里有 366 人，则必然至少有一对人生日相同。想象依次让人进屋：先进一位 1 月 1 日出生的，再进一位 1 月 2 日出生的，依此类推……第 365 位进屋的人出生在 12 月 31 日。若再添一人，此人的生日就 必定 与别人重合。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Let’s look at the other end of the spectrum. If you choose two people at random, what is the probability that they share a birthday? As with many probability questions, this is best addressed by find out the probability that they do <em data-effect=\"italics\">not</em> share a birthday. The first person’s birthday can be anything (probability 1), and the second person’s birthday can be anything other than the first person’s birthday (probability <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>). The probability that they have <em data-effect=\"italics\">different</em> birthdays is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>×</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>×</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>. So, the probability that they share a birthday is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00016\">再看另一端：随机选两个人，他们生日相同的概率是多少？与许多概率问题一样，最好先求他们<em data-effect=\"italics\">不</em>同生日的概率。第一个人的生日可以是任意一天（概率 1），第二个人的生日可以是除第一人以外的任意一天（概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>）。他们生日<em data-effect=\"italics\">不同</em>的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>×</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>×</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>，所以生日相同的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "Let’s look at the other end of the spectrum. If you choose two people at random, what is the probability that they share a birthday? As with many probability questions, this is best addressed by find out the probability that they do not share a birthday. The first person’s birthday can be anything (probability 1), and the second person’s birthday can be anything other than the first person’s birthday (probability 364 365 364 365 ). The probability that they have different birthdays is 1 × 364 365 = 364 365 1 × 364 365 = 364 365 . So, the probability that they share a birthday is 1 − 364 365 = 1 365 1 − 364 365 = 1 365 .",
+      "text_zh": "再看另一端：随机选两个人，他们生日相同的概率是多少？与许多概率问题一样，最好先求他们 不 同生日的概率。第一个人的生日可以是任意一天（概率 1），第二个人的生日可以是除第一人以外的任意一天（概率 364 365 364 365 ）。他们生日 不同 的概率是 1 × 364 365 = 364 365 1 × 364 365 = 364 365 ，所以生日相同的概率是 1 − 364 365 = 1 365 1 − 364 365 = 1 365 。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">What if we have three people? The probability that they all have different birthdays can be obtained by extending our previous calculation: The probability that two people have different birthdays is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>, so if we add a third to the mix, the probability that they have a different birthday from the other two is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>. So, the probability that all three have different birthdays is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>×</mo><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>≈</mo><mn>0.9918</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>×</mo><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>≈</mo><mn>0.9918</mn></mrow></annotation-xml></semantics></math></span>, and thus the probability that there’s a shared birthday in the group is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>−</mo><mn>0.9918</mn><mo>≈</mo><mn>0.0082</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>−</mo><mn>0.9918</mn><mo>≈</mo><mn>0.0082</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00017\">若有三个人呢？三人生日都不同的概率可在上面计算的基础上延伸：两人生日不同的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>，再加入第三人时，其生日与前两人都不同的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>。所以三人生日都不同的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>×</mo><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>≈</mo><mn>0.9918</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>364</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>×</mo><mfrac><mrow><mn>363</mn></mrow><mrow><mn>365</mn></mrow></mfrac><mo>≈</mo><mn>0.9918</mn></mrow></annotation-xml></semantics></math></span>，从而群体中有人生日相同的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>−</mo><mn>0.9918</mn><mo>≈</mo><mn>0.0082</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>−</mo><mn>0.9918</mn><mo>≈</mo><mn>0.0082</mn></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "What if we have three people? The probability that they all have different birthdays can be obtained by extending our previous calculation: The probability that two people have different birthdays is 364 365 364 365 , so if we add a third to the mix, the probability that they have a different birthday from the other two is 363 365 363 365 . So, the probability that all three have different birthdays is 364 365 × 363 365 ≈ 0.9918 364 365 × 363 365 ≈ 0.9918 , and thus the probability that there’s a shared birthday in the group is 1 − 0.9918 ≈ 0.0082 1 − 0.9918 ≈ 0.0082 .",
+      "text_zh": "若有三个人呢？三人生日都不同的概率可在上面计算的基础上延伸：两人生日不同的概率是 364 365 364 365 ，再加入第三人时，其生日与前两人都不同的概率是 363 365 363 365 。所以三人生日都不同的概率是 364 365 × 363 365 ≈ 0.9918 364 365 × 363 365 ≈ 0.9918 ，从而群体中有人生日相同的概率是 1 − 0.9918 ≈ 0.0082 1 − 0.9918 ≈ 0.0082 。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">It is often useful to combine the rules we’ve seen so far with the techniques we used for finding sample spaces. In particular, trees can be helpful when we want to identify the probabilities of every possible outcome in a multistage experiment. The next example will illustrate this.</p>",
+      "zh": "<p id=\"para-00019\">把目前学到的法则与求样本空间的方法结合起来往往很有用。特别是当我们要确定多阶段实验中每个可能结果的概率时，树形图很有帮助。下一个例子将说明这一点。</p>",
+      "text_en": "It is often useful to combine the rules we’ve seen so far with the techniques we used for finding sample spaces. In particular, trees can be helpful when we want to identify the probabilities of every possible outcome in a multistage experiment. The next example will illustrate this.",
+      "text_zh": "把目前学到的法则与求样本空间的方法结合起来往往很有用。特别是当我们要确定多阶段实验中每个可能结果的概率时，树形图很有帮助。下一个例子将说明这一点。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Tree Diagrams to Help Find Probabilities</h4>",
+      "zh": "<h4 data-type=\"title\">用树形图辅助求概率</h4>",
+      "text_en": "Using Tree Diagrams to Help Find Probabilities",
+      "text_zh": "用树形图辅助求概率"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">The Monty Hall Problem</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;蒙提·霍尔问题&lt;/span&gt;</span></h4>",
+      "text_en": "The Monty Hall Problem",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;蒙提·霍尔问题&lt;/span&gt;"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">On the original version of the game show <em data-effect=\"italics\">Let’s Make a Deal</em>, originally hosted by Monty Hall and now hosted by Wayne Brady, one contestant was chosen to play a game for the grand prize of the day (often a car). Here’s how it worked: On the stage were three areas concealed by numbered curtains. The car was hidden behind one of the curtains; the other two curtains hid worthless prizes (called “Zonks” on the show). The contestant would guess which curtain concealed the car. To build tension, Monty would then reveal what was behind one of the <em data-effect=\"italics\">other</em> curtains, which was always one of the Zonks (Since Monty knew where the car was hidden, he always had at least one Zonk curtain that hadn’t been chosen that he could reveal). Monty then turned to the contestant and asked: “Do you want to stick with your original choice, or do you want to switch your choice to the other curtain?” What should the contestant do? Does it matter?</p>",
+      "zh": "<p id=\"para-00033\">在游戏节目<em data-effect=\"italics\">《让我们做笔交易》</em>的原版中（最初由蒙提·霍尔主持，现由韦恩·布雷迪主持），一位参赛者被选中角逐当日大奖（常为一辆汽车）。规则如下：舞台上有三个用编号幕布遮住的区域，汽车藏在其中一块幕布后，另两块后面是没有价值的奖品（节目中称为「Zonk」）。参赛者猜测哪块幕布后藏着汽车。为制造紧张气氛，蒙提随后揭开<em data-effect=\"italics\">另外</em>两块幕布中一块的背后，而那总是一块 Zonk（因为蒙提知道汽车在哪，他总能找到一块未被选中的 Zonk 幕布来揭开）。然后蒙提问参赛者：「你是坚持原来的选择，还是换到另一块幕布？」参赛者该怎么做？换与不换有区别吗？</p>",
+      "text_en": "On the original version of the game show Let’s Make a Deal , originally hosted by Monty Hall and now hosted by Wayne Brady, one contestant was chosen to play a game for the grand prize of the day (often a car). Here’s how it worked: On the stage were three areas concealed by numbered curtains. The car was hidden behind one of the curtains; the other two curtains hid worthless prizes (called “Zonks” on the show). The contestant would guess which curtain concealed the car. To build tension, Monty would then reveal what was behind one of the other curtains, which was always one of the Zonks (Since Monty knew where the car was hidden, he always had at least one Zonk curtain that hadn’t been chosen that he could reveal). Monty then turned to the contestant and asked: “Do you want to stick with your original choice, or do you want to switch your choice to the other curtain?” What should the contestant do? Does it matter?",
+      "text_zh": "在游戏节目 《让我们做笔交易》 的原版中（最初由蒙提·霍尔主持，现由韦恩·布雷迪主持），一位参赛者被选中角逐当日大奖（常为一辆汽车）。规则如下：舞台上有三个用编号幕布遮住的区域，汽车藏在其中一块幕布后，另两块后面是没有价值的奖品（节目中称为「Zonk」）。参赛者猜测哪块幕布后藏着汽车。为制造紧张气氛，蒙提随后揭开 另外 两块幕布中一块的背后，而那总是一块 Zonk（因为蒙提知道汽车在哪，他总能找到一块未被选中的 Zonk 幕布来揭开）。然后蒙提问参赛者：「你是坚持原来的选择，还是换到另一块幕布？」参赛者该怎么做？换与不换有区别吗？"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling 2 orange faces?</div>",
+      "zh": "<div data-type=\"question-stem\">掷出 2 个橙色面的概率是多少？</div>",
+      "text_en": "What is the probability of rolling 2 orange faces?",
+      "text_zh": "掷出 2 个橙色面的概率是多少？"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling 2 green faces?</div>",
+      "zh": "<div data-type=\"question-stem\">掷出 2 个绿色面的概率是多少？</div>",
+      "text_en": "What is the probability of rolling 2 green faces?",
+      "text_zh": "掷出 2 个绿色面的概率是多少？"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling 1 orange and 1 green face (in any order)?</div>",
+      "zh": "<div data-type=\"question-stem\">掷出 1 个橙色面和 1 个绿色面（顺序不限）的概率是多少？</div>",
+      "text_en": "What is the probability of rolling 1 orange and 1 green face (in any order)?",
+      "text_zh": "掷出 1 个橙色面和 1 个绿色面（顺序不限）的概率是多少？"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing 2 aces?</div>",
+      "zh": "<div data-type=\"question-stem\">抽出 2 张 A 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing 2 aces?",
+      "text_zh": "抽出 2 张 A 的概率是多少？"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing an ace first and a king second?</div>",
+      "zh": "<div data-type=\"question-stem\">先抽到 A、再抽到 K 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing an ace first and a king second?",
+      "text_zh": "先抽到 A、再抽到 K 的概率是多少？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing a <math alttext=\"\\clubsuit\">\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math> and a <math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> (in any order)?</div>",
+      "zh": "<div data-type=\"question-stem\">抽出一张 <math alttext=\"\\clubsuit\">\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math> 和一张 <math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>（顺序不限）的概率是多少？</div>",
+      "text_en": "What is the probability of drawing a ♣ and a ♠ (in any order)?",
+      "text_zh": "抽出一张 ♣ 和一张 ♠ （顺序不限）的概率是多少？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 7.9 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">   &lt;span class=\"os-text\"&gt;7.9 节 习题&lt;/span&gt;</span></h3>",
+      "text_en": "Section 7.9 Exercises",
+      "text_zh": "&lt;span class=\"os-text\"&gt;7.9 节 习题&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling two 1s?</div>",
+      "zh": "<div data-type=\"question-stem\">掷出两个 1 点的概率是多少？</div>",
+      "text_en": "What is the probability of rolling two 1s?",
+      "text_zh": "掷出两个 1 点的概率是多少？"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling two vowels?</div>",
+      "zh": "<div data-type=\"question-stem\">掷出两个元音的概率是多少？</div>",
+      "text_en": "What is the probability of rolling two vowels?",
+      "text_zh": "掷出两个元音的概率是多少？"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling an even number first and an odd number second?</div>",
+      "zh": "<div data-type=\"question-stem\">先掷出偶数、再掷出奇数的概率是多少？</div>",
+      "text_en": "What is the probability of rolling an even number first and an odd number second?",
+      "text_zh": "先掷出偶数、再掷出奇数的概率是多少？"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling an even number and an odd number in any order?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序掷出一个偶数和一个奇数的概率是多少？</div>",
+      "text_en": "What is the probability of rolling an even number and an odd number in any order?",
+      "text_zh": "以任意顺序掷出一个偶数和一个奇数的概率是多少？"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling a consonant first and a 1 second?</div>",
+      "zh": "<div data-type=\"question-stem\">先掷出辅音、再掷出 1 点的概率是多少？</div>",
+      "text_en": "What is the probability of rolling a consonant first and a 1 second?",
+      "text_zh": "先掷出辅音、再掷出 1 点的概率是多少？"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of rolling one number less than 3 and one number greater than 3, in any order?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序掷出一个小于 3 的数和一个大于 3 的数的概率是多少？</div>",
+      "text_en": "What is the probability of rolling one number less than 3 and one number greater than 3, in any order?",
+      "text_zh": "以任意顺序掷出一个小于 3 的数和一个大于 3 的数的概率是多少？"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "p",
+      "en": "<p>In the following exercises deal with the game “Punch a Bunch,” which appears on the TV game show <i>The Price Is Right</i>. In this game, contestants have a chance to punch through up to 4 paper circles on a board; behind each circle is a card with a dollar amount printed on it. There are 50 of these circles; the dollar amounts are given in this table:</p>",
+      "zh": "<p>下列习题涉及电视游戏节目<i>《价格猜猜看》</i>中的「Punch a Bunch」游戏。参赛者最多可以戳破板上 4 个圆形纸圈，每个纸圈后有一张印着美元金额的卡片。共有 50 个纸圈，金额见下表：</p>",
+      "text_en": "In the following exercises deal with the game “Punch a Bunch,” which appears on the TV game show The Price Is Right . In this game, contestants have a chance to punch through up to 4 paper circles on a board; behind each circle is a card with a dollar amount printed on it. There are 50 of these circles; the dollar amounts are given in this table:",
+      "text_zh": "下列习题涉及电视游戏节目 《价格猜猜看》 中的「Punch a Bunch」游戏。参赛者最多可以戳破板上 4 个圆形纸圈，每个纸圈后有一张印着美元金额的卡片。共有 50 个纸圈，金额见下表："
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that both punches are worth less than $1,000?</div>",
+      "zh": "<div data-type=\"question-stem\">两次戳中的金额都低于 1,000 美元的概率是多少？</div>",
+      "text_en": "What is the probability that both punches are worth less than $1,000?",
+      "text_zh": "两次戳中的金额都低于 1,000 美元的概率是多少？"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that both punches are worth more than $2,500?</div>",
+      "zh": "<div data-type=\"question-stem\">两次戳中的金额都高于 2,500 美元的概率是多少？</div>",
+      "text_en": "What is the probability that both punches are worth more than $2,500?",
+      "text_zh": "两次戳中的金额都高于 2,500 美元的概率是多少？"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that the second punch is worth more than the first punch, given that the first punch was worth $250?</div>",
+      "zh": "<div data-type=\"question-stem\">已知第一次戳中 250 美元，第二次金额高于第一次的概率是多少？</div>",
+      "text_en": "What is the probability that the second punch is worth more than the first punch, given that the first punch was worth $250?",
+      "text_zh": "已知第一次戳中 250 美元，第二次金额高于第一次的概率是多少？"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that the second punch is worth more than the first punch, given that the first punch was worth $1,000?</div>",
+      "zh": "<div data-type=\"question-stem\">已知第一次戳中 1,000 美元，第二次金额高于第一次的概率是多少？</div>",
+      "text_en": "What is the probability that the second punch is worth more than the first punch, given that the first punch was worth $1,000?",
+      "text_zh": "已知第一次戳中 1,000 美元，第二次金额高于第一次的概率是多少？"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that the second punch is worth less than the first punch, given that the first punch was worth $250?</div>",
+      "zh": "<div data-type=\"question-stem\">已知第一次戳中 250 美元，第二次金额低于第一次的概率是多少？</div>",
+      "text_en": "What is the probability that the second punch is worth less than the first punch, given that the first punch was worth $250?",
+      "text_zh": "已知第一次戳中 250 美元，第二次金额低于第一次的概率是多少？"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that the second punch is worth less than the first punch, given that the first punch was worth $1,000?</div>",
+      "zh": "<div data-type=\"question-stem\">已知第一次戳中 1,000 美元，第二次金额低于第一次的概率是多少？</div>",
+      "text_en": "What is the probability that the second punch is worth less than the first punch, given that the first punch was worth $1,000?",
+      "text_zh": "已知第一次戳中 1,000 美元，第二次金额低于第一次的概率是多少？"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that both punches are worth $100?</div>",
+      "zh": "<div data-type=\"question-stem\">两次都戳中 100 美元的概率是多少？</div>",
+      "text_en": "What is the probability that both punches are worth $100?",
+      "text_zh": "两次都戳中 100 美元的概率是多少？"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that both punches are worth the same amount?</div>",
+      "zh": "<div data-type=\"question-stem\">两次戳中相同金额的概率是多少？</div>",
+      "text_en": "What is the probability that both punches are worth the same amount?",
+      "text_zh": "两次戳中相同金额的概率是多少？"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that Team A wins the series given that Team B wins the first game?</div>",
+      "zh": "<div data-type=\"question-stem\">已知 B 队赢下第一场，A 队赢得整个系列赛的概率是多少？</div>",
+      "text_en": "What is the probability that Team A wins the series given that Team B wins the first game?",
+      "text_zh": "已知 B 队赢下第一场，A 队赢得整个系列赛的概率是多少？"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that Team B wins the series given that Team B wins the first game?</div>",
+      "zh": "<div data-type=\"question-stem\">已知 B 队赢下第一场，B 队赢得整个系列赛的概率是多少？</div>",
+      "text_en": "What is the probability that Team B wins the series given that Team B wins the first game?",
+      "text_zh": "已知 B 队赢下第一场，B 队赢得整个系列赛的概率是多少？"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that Team B wins the series given that Team A wins the first game?</div>",
+      "zh": "<div data-type=\"question-stem\">已知 A 队赢下第一场，B 队赢得整个系列赛的概率是多少？</div>",
+      "text_en": "What is the probability that Team B wins the series given that Team A wins the first game?",
+      "text_zh": "已知 A 队赢下第一场，B 队赢得整个系列赛的概率是多少？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that Team A wins the series given that Team A wins the first game?</div>",
+      "zh": "<div data-type=\"question-stem\">已知 A 队赢下第一场，A 队赢得整个系列赛的概率是多少？</div>",
+      "text_en": "What is the probability that Team A wins the series given that Team A wins the first game?",
+      "text_zh": "已知 A 队赢下第一场，A 队赢得整个系列赛的概率是多少？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Build a tree diagram that shows all possible outcomes of the series. Label the edges with appropriate probabilities.</div>",
+      "zh": "<div data-type=\"question-stem\">画一棵树形图，展示该系列赛所有可能结果，并在各条边上标注相应的概率。</div>",
+      "text_en": "Build a tree diagram that shows all possible outcomes of the series. Label the edges with appropriate probabilities.",
+      "text_zh": "画一棵树形图，展示该系列赛所有可能结果，并在各条边上标注相应的概率。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that Team A wins the series?</div>",
+      "zh": "<div data-type=\"question-stem\">A 队赢得整个系列赛的概率是多少？</div>",
+      "text_en": "What is the probability that Team A wins the series?",
+      "text_zh": "A 队赢得整个系列赛的概率是多少？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If instead Team A has a 75% chance of winning each game, what is the probability that Team A wins the series?</div>",
+      "zh": "<div data-type=\"question-stem\">若 A 队每场获胜概率改为 75%，A 队赢得系列赛的概率是多少？</div>",
+      "text_en": "If instead Team A has a 75% chance of winning each game, what is the probability that Team A wins the series?",
+      "text_zh": "若 A 队每场获胜概率改为 75%，A 队赢得系列赛的概率是多少？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If instead Team A has a 90% chance of winning each game, what is the probability that Team A wins the series?</div>",
+      "zh": "<div data-type=\"question-stem\">若 A 队每场获胜概率改为 90%，A 队赢得系列赛的概率是多少？</div>",
+      "text_en": "If instead Team A has a 90% chance of winning each game, what is the probability that Team A wins the series?",
+      "text_zh": "若 A 队每场获胜概率改为 90%，A 队赢得系列赛的概率是多少？"
+    }
+  ]
+}

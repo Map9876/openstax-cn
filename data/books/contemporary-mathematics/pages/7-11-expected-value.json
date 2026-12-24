@@ -1,0 +1,415 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "7-11-expected-value",
+  "title": {
+    "en": "7.11 Expected Value",
+    "zh": "7.11 期望值"
+  },
+  "chapter": "",
+  "chapter_title": "7 Probability",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/7-11-expected-value",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-11-expected-value",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.11 Expected Value</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.11 期望值</span></h2>",
+      "text_en": " 7.11 Expected Value",
+      "text_zh": "7.11 期望值"
+    },
+    {
+      "id": "page_3d4e8c5e-da3e-464c-a5a0-308d03d1c239_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_3d4e8c5e-da3e-464c-a5a0-308d03d1c239_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.11</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Expected Value</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_3d4e8c5e-da3e-464c-a5a0-308d03d1c239_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.11</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">期望值</span></h2>",
+      "text_en": "7.11 Expected Value",
+      "text_zh": "7.11 期望值"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A game of roulette is in progress. Players have placed chips over numbers on the board. The wheel is spinning.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A game of roulette is in progress. Players have placed chips over numbers on the board. The wheel is spinning.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4a0e2ec4232d5852e44d4b05851f2b0e11f18257\" data-media-type=\"image/jpg\" alt=\"A game of roulette is in progress. Players have placed chips over numbers on the board. The wheel is spinning.\" width=\"800\" height=\"371\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4a0e2ec4232d5852e44d4b05851f2b0e11f18257\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.46</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The concept of expected value allows us to analyze games that involve randomness, like Roulette. (credit: “Roulette Table and Roulette Wheel in a Casino with People betting on numbers” by Marco Verch/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"一场轮盘赌正在进行，玩家已在盘面数字上下注，转轮正在旋转\">\n    <button type=\"button\" aria-label=\"放大查看图片：一场轮盘赌正在进行，玩家已在盘面数字上下注，转轮正在旋转\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4a0e2ec4232d5852e44d4b05851f2b0e11f18257\" data-media-type=\"image/jpg\" alt=\"一场轮盘赌正在进行，玩家已在盘面数字上下注，转轮正在旋转\" width=\"800\" height=\"371\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4a0e2ec4232d5852e44d4b05851f2b0e11f18257\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.46</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\"> 期望值的概念使我们能够分析像轮盘赌这样含随机性的游戏。（来源：Marco Verch/Flickr 的“Roulette Table and Roulette Wheel in a Casino with People betting on numbers”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.46 The concept of expected value allows us to analyze games that involve randomness, like Roulette. (credit: “Roulette Table and Roulette Wheel in a Casino with People betting on numbers” by Marco Verch/Flickr, CC BY 2.0)",
+      "text_zh": "图 7.46 期望值的概念使我们能够分析像轮盘赌这样含随机性的游戏。（来源：Marco Verch/Flickr 的“Roulette Table and Roulette Wheel in a Casino with People betting on numbers”，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\"><strong>After completing this section, you should be able to:</strong></p>",
+      "zh": "<p id=\"para-00001\"><strong>完成本节学习后，你应能够：</strong></p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Calculate the expected value of an experiment.</li>\n    <li>Interpret the expected value of an experiment.</li>\n    <li>Use expected value to analyze applications.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    <li>计算实验的期望值。</li>\n    <li>解释实验期望值的含义。</li>\n    <li>用期望值分析应用问题。</li></ol>",
+      "text_en": "Calculate the expected value of an experiment. Interpret the expected value of an experiment. Use expected value to analyze applications.",
+      "text_zh": "计算实验的期望值。 解释实验期望值的含义。 用期望值分析应用问题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">The casino game roulette has dozens of different bets that can be made. These bets have different probabilities of winning but also have different payouts. In general, the lower the probability of winning a bet is, the more money a player wins for that bet. With so many options, is there one bet that’s “smarter” than the rest? What’s the best play to make at a roulette table? In this section, we’ll develop the tools we need to answer these questions.</p>",
+      "zh": "<p id=\"para-00002\">赌场游戏轮盘赌有几十种不同的投注方式。这些注的中奖概率不同，赔付也不同。一般地，中奖概率越低，赢钱越多。面对如此多的选择，有没有哪一种注比别的更「聪明」？在轮盘赌桌上怎样下注最好？本节将建立回答这些问题所需的工具。</p>",
+      "text_en": "The casino game roulette has dozens of different bets that can be made. These bets have different probabilities of winning but also have different payouts. In general, the lower the probability of winning a bet is, the more money a player wins for that bet. With so many options, is there one bet that’s “smarter” than the rest? What’s the best play to make at a roulette table? In this section, we’ll develop the tools we need to answer these questions.",
+      "text_zh": "赌场游戏轮盘赌有几十种不同的投注方式。这些注的中奖概率不同，赔付也不同。一般地，中奖概率越低，赢钱越多。面对如此多的选择，有没有哪一种注比别的更「聪明」？在轮盘赌桌上怎样下注最好？本节将建立回答这些问题所需的工具。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Expected Value</h3>",
+      "zh": "<h3 data-type=\"title\">期望值</h3>",
+      "text_en": "Expected Value",
+      "text_zh": "期望值"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Many experiments have numbers associated with their outcomes. Some are easy to define; if you roll 2 dice, the sum of the numbers showing is a good example. In some card games, cards have different point values associated with them; for example, in some forms of the game rummy, aces are worth 15 points; 10s, jacks, queens, and kings are worth 10; and all other cards are worth 5. The outcomes of casino and lottery games are all associated with an amount of money won or lost. These outcome values are used to find the <span data-type=\"term\" id=\"term-00001\" group-by=\"e\">expected value</span> of an experiment: the mean of the values associated with the outcomes that we would observe over a large number of repetitions of the experiment. (See <a href=\"7-9-conditional-probability-and-the-multiplication-rule\" aria-label=\"Go to Conditional Probability and the Multiplication Rule\" data-page-slug=\"7-9-conditional-probability-and-the-multiplication-rule\" data-page-uuid=\"7239783d-6c65-42b5-87f1-da126da632e7\" data-page-fragment=\"sect-00001\">Conditional Probability and the Multiplication Rule</a> for more on means.)</p>",
+      "zh": "<p id=\"para-00003\">许多实验的结果都关联着数值。有些很容易定义：例如掷 2 枚骰子，朝上点数之和就是一例。在有些纸牌游戏中，牌面带有不同的分值；例如某些拉米牌（rummy）玩法中，A 记 15 分，10、J、Q、K 记 10 分，其余牌记 5 分。赌场和彩票游戏的结果则都关联着赢或输的金额。利用这些结果值可求出实验的<span data-type=\"term\" id=\"term-00001\" group-by=\"e\">期望值</span>：在大量重复实验中所观察到的结果值的平均数。（关于平均数的更多内容，参见<a href=\"7-9-conditional-probability-and-the-multiplication-rule\" aria-label=\"前往条件概率与乘法法则\" data-page-slug=\"7-9-conditional-probability-and-the-multiplication-rule\" data-page-uuid=\"7239783d-6c65-42b5-87f1-da126da632e7\" data-page-fragment=\"sect-00001\">条件概率与乘法法则</a>。）</p>",
+      "text_en": "Many experiments have numbers associated with their outcomes. Some are easy to define; if you roll 2 dice, the sum of the numbers showing is a good example. In some card games, cards have different point values associated with them; for example, in some forms of the game rummy, aces are worth 15 points; 10s, jacks, queens, and kings are worth 10; and all other cards are worth 5. The outcomes of casino and lottery games are all associated with an amount of money won or lost. These outcome values are used to find the expected value of an experiment: the mean of the values associated with the outcomes that we would observe over a large number of repetitions of the experiment. (See Conditional Probability and the Multiplication Rule for more on means.)",
+      "text_zh": "许多实验的结果都关联着数值。有些很容易定义：例如掷 2 枚骰子，朝上点数之和就是一例。在有些纸牌游戏中，牌面带有不同的分值；例如某些拉米牌（rummy）玩法中，A 记 15 分，10、J、Q、K 记 10 分，其余牌记 5 分。赌场和彩票游戏的结果则都关联着赢或输的金额。利用这些结果值可求出实验的 期望值 ：在大量重复实验中所观察到的结果值的平均数。（关于平均数的更多内容，参见 条件概率与乘法法则 。）"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">That definition is a little vague; How many is “a large number?” In practice, it depends on the experiment; the number has to be large enough that every outcome would be expected to appear at least a few times. For example, if we’re talking about rolling a standard 6-sided die and we note the number showing, a few dozen replications should be enough that the mean would be representative. Since the probability of each outcome is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></annotation-xml></semantics></math></span>, we would expect to see each outcome about 8 times over the course of 48 replications. However, if we’re talking about the Powerball lottery, where the probability of winning the jackpot is about <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>292</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>292</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>, we would need several <em data-effect=\"italics\">billion</em> replications to ensure that every outcome appears a few times. Luckily, we can find the theoretical expected value before we even run the experiment the first time.</p>",
+      "zh": "<p id=\"para-00004\">这个定义略显模糊：「大量」究竟是多少？实践中取决于具体实验：重复次数必须足够大，使每个结果预计至少出现几次。例如掷一枚标准 6 面骰子并记录点数，几十次重复就足以让平均数具有代表性。由于每个结果的概率为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow></annotation-xml></semantics></math></span>，在 48 次重复中预计每个结果约出现 8 次。然而对于强力球彩票，中头奖概率约为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>292</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>292</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow></mfrac></mrow></annotation-xml></semantics></math></span>，则需要数十<em data-effect=\"italics\">亿</em>次重复才能确保每个结果都出现几次。幸运的是，我们甚至不必先做实验，就能求出理论期望值。</p>",
+      "text_en": "That definition is a little vague; How many is “a large number?” In practice, it depends on the experiment; the number has to be large enough that every outcome would be expected to appear at least a few times. For example, if we’re talking about rolling a standard 6-sided die and we note the number showing, a few dozen replications should be enough that the mean would be representative. Since the probability of each outcome is 1 6 1 6 , we would expect to see each outcome about 8 times over the course of 48 replications. However, if we’re talking about the Powerball lottery, where the probability of winning the jackpot is about 1 292 , 000 , 000 1 292 , 000 , 000 , we would need several billion replications to ensure that every outcome appears a few times. Luckily, we can find the theoretical expected value before we even run the experiment the first time.",
+      "text_zh": "这个定义略显模糊：「大量」究竟是多少？实践中取决于具体实验：重复次数必须足够大，使每个结果预计至少出现几次。例如掷一枚标准 6 面骰子并记录点数，几十次重复就足以让平均数具有代表性。由于每个结果的概率为 1 6 1 6 ，在 48 次重复中预计每个结果约出现 8 次。然而对于强力球彩票，中头奖概率约为 1 292 , 000 , 000 1 292 , 000 , 000 ，则需要数十 亿 次重复才能确保每个结果都出现几次。幸运的是，我们甚至不必先做实验，就能求出理论期望值。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Expected Value: If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> represents an outcome of an experiment and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo stretchy=\"false\">(</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo stretchy=\"false\">(</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span> represents the value of that outcome, then the expected value of the experiment is:</p>",
+      "zh": "<p id=\"para-00005\">期望值：若 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>O</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>O</mi></annotation-xml></semantics></math></span> 表示实验的一个结果，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo stretchy=\"false\">(</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo stretchy=\"false\">(</mo><mi>O</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span> 表示该结果对应的值，则实验的期望值为：</p>",
+      "text_en": "Expected Value: If O O represents an outcome of an experiment and n ( O ) n ( O ) represents the value of that outcome, then the expected value of the experiment is:",
+      "text_zh": "期望值：若 O O 表示实验的一个结果， n ( O ) n ( O ) 表示该结果对应的值，则实验的期望值为："
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding Expected Values</h4>",
+      "zh": "<h4 data-type=\"title\">求期望值</h4>",
+      "text_en": "Finding Expected Values",
+      "text_zh": "求期望值"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Find the expected values of the following experiments.</p>",
+      "zh": "<p id=\"para-00007\">求下列实验的期望值。</p>",
+      "text_en": "Find the expected values of the following experiments.",
+      "text_zh": "求下列实验的期望值。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>Roll a standard 6-sided die and note the number showing.</li>\n    <li>Roll two standard 6-sided dice and note the sum of the numbers showing.</li>\n    <li>Draw a card from a well-shuffled standard deck of cards and note its rummy value (15 for aces; 10 for tens, jacks, queens, and kings; 5 for everything else).</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    <li>掷一枚标准 6 面骰子并记录朝上点数。</li>\n    <li>掷两枚标准 6 面骰子并记录朝上点数之和。</li>\n    <li>从洗匀的标准牌堆中抽一张牌，记录其拉米牌分值（A 为 15；10、J、Q、K 为 10；其余为 5）。</li></ol>",
+      "text_en": "Roll a standard 6-sided die and note the number showing. Roll two standard 6-sided dice and note the sum of the numbers showing. Draw a card from a well-shuffled standard deck of cards and note its rummy value (15 for aces; 10 for tens, jacks, queens, and kings; 5 for everything else).",
+      "text_zh": "掷一枚标准 6 面骰子并记录朝上点数。 掷两枚标准 6 面骰子并记录朝上点数之和。 从洗匀的标准牌堆中抽一张牌，记录其拉米牌分值（A 为 15；10、J、Q、K 为 10；其余为 5）。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Let’s make note of some things we can learn from <a href=\"7-11-expected-value#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 7.37\">Example 7.37</a>. First, as Exercises 1 and 3 demonstrate, the expected value of an experiment might not be a value that could come up in the experiment. Remember that the expected value is interpreted as a mean, and the mean of a collection of numbers doesn’t have to actually be one of those numbers.</p>",
+      "zh": "<p id=\"para-00017\">从<a href=\"7-11-expected-value#exam-00001\" class=\"autogenerated-content\" aria-label=\"前往例 7.37\">例 7.37</a>中可以注意到几点。第一，如习题 1 和 3 所示，实验的期望值可能并不是实验中实际可能出现的值。记住期望值被解释为平均数，而一组数的平均数不必等于其中某一个数。</p>",
+      "text_en": "Let’s make note of some things we can learn from Example 7.37 . First, as Exercises 1 and 3 demonstrate, the expected value of an experiment might not be a value that could come up in the experiment. Remember that the expected value is interpreted as a mean, and the mean of a collection of numbers doesn’t have to actually be one of those numbers.",
+      "text_zh": "从 例 7.37 中可以注意到几点。第一，如习题 1 和 3 所示，实验的期望值可能并不是实验中实际可能出现的值。记住期望值被解释为平均数，而一组数的平均数不必等于其中某一个数。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Interpreting Expected Values</h3>",
+      "zh": "<h3 data-type=\"title\">解释期望值</h3>",
+      "text_en": "Interpreting Expected Values",
+      "text_zh": "解释期望值"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">As we noted, the expected value of an experiment is the mean of the values we would observe if we repeated the experiment a large number of times. (This interpretation is due to an important theorem in the theory of probability called the Law of Large Numbers.) Let’s use that to interpret the results of the <a href=\"7-11-expected-value#exam-00001\" aria-label=\"Go to previous example\">previous example</a>.</p>",
+      "zh": "<p id=\"para-00019\">如前所述，实验的期望值是把实验大量重复后所观察到的数值的平均数。（这一解释源于概率论中一条重要定理，即大数定律。）下面用它来解释<a href=\"7-11-expected-value#exam-00001\" aria-label=\"Go to previous example\">上一个例子</a>的结果。</p>",
+      "text_en": "As we noted, the expected value of an experiment is the mean of the values we would observe if we repeated the experiment a large number of times. (This interpretation is due to an important theorem in the theory of probability called the Law of Large Numbers.) Let’s use that to interpret the results of the previous example .",
+      "text_zh": "如前所述，实验的期望值是把实验大量重复后所观察到的数值的平均数。（这一解释源于概率论中一条重要定理，即大数定律。）下面用它来解释 上一个例子 的结果。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Interpreting Expected Values</h4>",
+      "zh": "<h4 data-type=\"title\">解释期望值</h4>",
+      "text_en": "Interpreting Expected Values",
+      "text_zh": "解释期望值"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Interpret the expected values of the following experiments.</p>",
+      "zh": "<p id=\"para-00020\">解释下列实验的期望值。</p>",
+      "text_en": "Interpret the expected values of the following experiments.",
+      "text_zh": "解释下列实验的期望值。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>Roll a standard 6-sided die and note the number showing.</li>\n    <li>Roll 2 standard 6-sided dice and note the sum of the numbers showing.</li>\n    <li>Draw a card from a well-shuffled standard deck of cards and note its <em data-effect=\"italics\">Rummy</em> value (15 for aces; 10 for tens, jacks, queens, and kings; 5 for everything else).</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n    <li>掷一枚标准 6 面骰子并记录朝上点数。</li>\n    <li>掷 2 枚标准 6 面骰子并记录朝上点数之和。</li>\n    <li>从洗匀的标准牌堆中抽一张牌，记录其<em data-effect=\"italics\">拉米牌</em>分值（A 为 15；10、J、Q、K 为 10；其余为 5）。</li></ol>",
+      "text_en": "Roll a standard 6-sided die and note the number showing. Roll 2 standard 6-sided dice and note the sum of the numbers showing. Draw a card from a well-shuffled standard deck of cards and note its Rummy value (15 for aces; 10 for tens, jacks, queens, and kings; 5 for everything else).",
+      "text_zh": "掷一枚标准 6 面骰子并记录朝上点数。 掷 2 枚标准 6 面骰子并记录朝上点数之和。 从洗匀的标准牌堆中抽一张牌，记录其 拉米牌 分值（A 为 15；10、J、Q、K 为 10；其余为 5）。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret the expected value of the number showing when you roll a special 6-sided die with faces {1, 1, 2, 3, 5, 8}.</div>",
+      "zh": "<div data-type=\"question-stem\">解释掷一枚特殊 6 面骰子（各面为 {1, 1, 2, 3, 5, 8}）时朝上点数的期望值。</div>",
+      "text_en": "Interpret the expected value of the number showing when you roll a special 6-sided die with faces {1, 1, 2, 3, 5, 8}.",
+      "text_zh": "解释掷一枚特殊 6 面骰子（各面为 {1, 1, 2, 3, 5, 8}）时朝上点数的期望值。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret the expected value of the number of heads showing if you flip a coin 3 times.</div>",
+      "zh": "<div data-type=\"question-stem\">若抛一枚硬币 3 次，解释正面出现次数的期望值。</div>",
+      "text_en": "Interpret the expected value of the number of heads showing if you flip a coin 3 times.",
+      "text_zh": "若抛一枚硬币 3 次，解释正面出现次数的期望值。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You are about to play a game where you flip a coin 3 times. If all 3 flips result in heads, you win $20. If you get 2 heads, you win $10. If you flip 1 or 0 heads, you win nothing. Interpret the expected value of your winnings.</div>",
+      "zh": "<div data-type=\"question-stem\">你要玩一个游戏：抛一枚硬币 3 次。若 3 次全为正面，赢得 20 美元；若 2 次正面，赢得 10 美元；若 1 次或 0 次正面，则一无所获。解释你赢得金额的期望值。</div>",
+      "text_en": "You are about to play a game where you flip a coin 3 times. If all 3 flips result in heads, you win $20. If you get 2 heads, you win $10. If you flip 1 or 0 heads, you win nothing. Interpret the expected value of your winnings.",
+      "text_zh": "你要玩一个游戏：抛一枚硬币 3 次。若 3 次全为正面，赢得 20 美元；若 2 次正面，赢得 10 美元；若 1 次或 0 次正面，则一无所获。解释你赢得金额的期望值。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Pascal’s Wager</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;帕斯卡的赌注&lt;/span&gt;</span></h4>",
+      "text_en": "Pascal’s Wager",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;帕斯卡的赌注&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Expected Value</h3>",
+      "zh": "<h3 data-type=\"title\">运用期望值</h3>",
+      "text_en": "Using Expected Value",
+      "text_zh": "运用期望值"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Expected Values in Football</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;橄榄球中的期望值&lt;/span&gt;</span></h4>",
+      "text_en": "Expected Values in Football",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;橄榄球中的期望值&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Pierre de Fermat and Blaise Pascal</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;皮埃尔·德·费马与布莱兹·帕斯卡&lt;/span&gt;</span></h4>",
+      "text_en": "Pierre de Fermat and Blaise Pascal",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;皮埃尔·德·费马与布莱兹·帕斯卡&lt;/span&gt;"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">In 1654, a French writer and amateur mathematician named Antoine Gombaud (who called himself the Chevalier du Mére) reached out to his gambling buddy Blaise Pascal to answer a question that he’d read about called the “problem of points.” The question goes like this: Suppose you’re playing a game that is scored using points, and the first person to earn 5 points is the winner. The game is interrupted with the score 4 points to 2. If the winner stood to win $100, how should the prize money be divided between the players? Certainly the person who is 1 point away from victory should get more, but <em data-effect=\"italics\">how much</em> more?</p>",
+      "zh": "<p id=\"para-00025\">1654 年，法国作家兼业余数学家安托万·贡博（Antoine Gombaud，自称梅雷骑士）向赌友布莱兹·帕斯卡（Blaise Pascal）请教一个读到的问题，即「分点问题」。问题如下：假设你在玩一个按得分计胜负的游戏，先得 5 分者胜。比赛在比分为 4 比 2 时中断。若胜者本可赢得 100 美元，这笔奖金应如何在两人之间分配？离胜利只差 1 分的人当然应分得更多，但究竟要多<em data-effect=\"italics\">多少</em>？</p>",
+      "text_en": "In 1654, a French writer and amateur mathematician named Antoine Gombaud (who called himself the Chevalier du Mére) reached out to his gambling buddy Blaise Pascal to answer a question that he’d read about called the “problem of points.” The question goes like this: Suppose you’re playing a game that is scored using points, and the first person to earn 5 points is the winner. The game is interrupted with the score 4 points to 2. If the winner stood to win $100, how should the prize money be divided between the players? Certainly the person who is 1 point away from victory should get more, but how much more?",
+      "text_zh": "1654 年，法国作家兼业余数学家安托万·贡博（Antoine Gombaud，自称梅雷骑士）向赌友布莱兹·帕斯卡（Blaise Pascal）请教一个读到的问题，即「分点问题」。问题如下：假设你在玩一个按得分计胜负的游戏，先得 5 分者胜。比赛在比分为 4 比 2 时中断。若胜者本可赢得 100 美元，这笔奖金应如何在两人之间分配？离胜利只差 1 分的人当然应分得更多，但究竟要多 多少 ？"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\"> We have developed tools in this section to answer this question. At its heart, it’s a question about conditional probabilities and expected value. At the time that Pascal first started thinking about it, though, those ideas hadn’t yet been invented. Pascal reached out to a colleague named Pierre de Fermat, and over the course of a couple of months, their correspondence with each other would eventually solve the problem. In the process, they first described conditional probabilities and expected values!</p>",
+      "zh": "<p id=\"para-00026\">本节已建立了回答这个问题的工具。本质上，它关乎条件概率与期望值。不过在帕斯卡开始思考它时，这些概念尚未被发明。帕斯卡向同行皮埃尔·德·费马（Pierre de Fermat）求助，两人经过数月的通信往来最终解决了这个问题。在此过程中，他们首次描述了条件概率与期望值！</p>",
+      "text_en": "We have developed tools in this section to answer this question. At its heart, it’s a question about conditional probabilities and expected value. At the time that Pascal first started thinking about it, though, those ideas hadn’t yet been invented. Pascal reached out to a colleague named Pierre de Fermat, and over the course of a couple of months, their correspondence with each other would eventually solve the problem. In the process, they first described conditional probabilities and expected values!",
+      "text_zh": "本节已建立了回答这个问题的工具。本质上，它关乎条件概率与期望值。不过在帕斯卡开始思考它时，这些概念尚未被发明。帕斯卡向同行皮埃尔·德·费马（Pierre de Fermat）求助，两人经过数月的通信往来最终解决了这个问题。在此过程中，他们首次描述了条件概率与期望值！"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Apart from their work in probability, these men are famous for other work in mathematics (and, in Pascal’s case, philosophy and physics). Fermat is remembered for his work in geometry and in number theory. After his death, the statement of what came to be called “Fermat’s Last Theorem” was discovered scribbled in the margin of a book, with the note that Fermat had discovered a “marvelous proof that this margin is too small to contain.” The theorem says that any equation of the form <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msup><mi>a</mi><mi>n</mi></msup><mo>+</mo><msup><mi>b</mi><mi>n</mi></msup><mo>=</mo><msup><mi>c</mi><mi>n</mi></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup><mi>a</mi><mi>n</mi></msup><mo>+</mo><msup><mi>b</mi><mi>n</mi></msup><mo>=</mo><msup><mi>c</mi><mi>n</mi></msup></mrow></annotation-xml></semantics></math></span> has no positive integer solutions if <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>≥</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>≥</mo><mn>3</mn></mrow></annotation-xml></semantics></math></span>. No proof of that theorem was discovered until 1994, when Andrew Wiles used computers and new branches of geometry to finally prove the theorem!</p>",
+      "zh": "<p id=\"para-00027\">除概率方面的贡献外，二人还以其他数学成就闻名（帕斯卡在哲学与物理方面亦有建树）。费马以几何与数论工作著称。他去世后，人们在一本书的页边发现草草写下的「费马大定理」命题，旁边附注说费马已找到一个「绝妙的证明，只是页边太窄写不下」。该定理断言：对任意形如 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msup><mi>a</mi><mi>n</mi></msup><mo>+</mo><msup><mi>b</mi><mi>n</mi></msup><mo>=</mo><msup><mi>c</mi><mi>n</mi></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup><mi>a</mi><mi>n</mi></msup><mo>+</mo><msup><mi>b</mi><mi>n</mi></msup><mo>=</mo><msup><mi>c</mi><mi>n</mi></msup></mrow></annotation-xml></semantics></math></span> 的方程，当 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>≥</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>≥</mo><mn>3</mn></mrow></annotation-xml></semantics></math></span> 时没有正整数解。直到 1994 年，安德鲁·怀尔斯（Andrew Wiles）借助计算机和几何学新分支才最终证明了该定理！</p>",
+      "text_en": "Apart from their work in probability, these men are famous for other work in mathematics (and, in Pascal’s case, philosophy and physics). Fermat is remembered for his work in geometry and in number theory. After his death, the statement of what came to be called “Fermat’s Last Theorem” was discovered scribbled in the margin of a book, with the note that Fermat had discovered a “marvelous proof that this margin is too small to contain.” The theorem says that any equation of the form a n + b n = c n a n + b n = c n has no positive integer solutions if n ≥ 3 n ≥ 3 . No proof of that theorem was discovered until 1994, when Andrew Wiles used computers and new branches of geometry to finally prove the theorem!",
+      "text_zh": "除概率方面的贡献外，二人还以其他数学成就闻名（帕斯卡在哲学与物理方面亦有建树）。费马以几何与数论工作著称。他去世后，人们在一本书的页边发现草草写下的「费马大定理」命题，旁边附注说费马已找到一个「绝妙的证明，只是页边太窄写不下」。该定理断言：对任意形如 a n + b n = c n a n + b n = c n 的方程，当 n ≥ 3 n ≥ 3 时没有正整数解。直到 1994 年，安德鲁·怀尔斯（Andrew Wiles）借助计算机和几何学新分支才最终证明了该定理！"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Expected Values</h4>",
+      "zh": "<h4 data-type=\"title\">使用期望值</h4>",
+      "text_en": "Using Expected Values",
+      "text_zh": "使用期望值"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">In the casino game keno, a machine chooses at random 20 numbers between 1 and 80 (inclusive) without replacement. Players try to predict which numbers will be chosen. Players don’t try to guess all 20, though; generally, they’ll try to predict between 1 and 10 of the chosen numbers. The amount won depends on the number of guesses they made and the number of guesses that were correct.</p>",
+      "zh": "<p id=\"para-00029\">在赌场游戏基诺（keno）中，机器从 1 到 80（含）中不放回地随机选出 20 个数字。玩家尝试预测哪些数字会被选中。不过玩家一般不会猜全 20 个，通常只预测其中 1 到 10 个。赢得的金额取决于所猜个数与猜中个数。</p>",
+      "text_en": "In the casino game keno, a machine chooses at random 20 numbers between 1 and 80 (inclusive) without replacement. Players try to predict which numbers will be chosen. Players don’t try to guess all 20, though; generally, they’ll try to predict between 1 and 10 of the chosen numbers. The amount won depends on the number of guesses they made and the number of guesses that were correct.",
+      "text_zh": "在赌场游戏基诺（keno）中，机器从 1 到 80（含）中不放回地随机选出 20 个数字。玩家尝试预测哪些数字会被选中。不过玩家一般不会猜全 20 个，通常只预测其中 1 到 10 个。赢得的金额取决于所猜个数与猜中个数。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n    <li>At one casino, a player can try to guess just 1 number. If that number is among the 20 selected, the player wins $2; otherwise, the player loses $1. What is the expected value?</li>\n    <li>At the same casino, if a player makes 2 guesses and they’re both correct, the player wins $14; otherwise, the player loses $1. What is the expected value?</li>\n    <li>Players can also make 3 guesses. If 2 of the 3 guesses are correct, the player wins $1. If all 3 guesses are correct, the player wins $42. Otherwise, the player loses $1. What is the expected value?</li>\n    <li>Which of these games is the best for the player? Which is the best for the casino?</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n    <li>在某家赌场，玩家可只猜 1 个数字。若该数字在选出的 20 个之中，赢得 2 美元；否则输掉 1 美元。期望值是多少？</li>\n    <li>在同一家赌场，若玩家猜 2 个数字且两个都猜中，赢得 14 美元；否则输掉 1 美元。期望值是多少？</li>\n    <li>玩家也可猜 3 个数字。若 3 个中猜中 2 个，赢得 1 美元；若 3 个全中，赢得 42 美元；否则输掉 1 美元。期望值是多少？</li>\n    <li>这些游戏中哪一种对玩家最有利？哪一种对赌场最有利？</li></ol>",
+      "text_en": "At one casino, a player can try to guess just 1 number. If that number is among the 20 selected, the player wins $2; otherwise, the player loses $1. What is the expected value? At the same casino, if a player makes 2 guesses and they’re both correct, the player wins $14; otherwise, the player loses $1. What is the expected value? Players can also make 3 guesses. If 2 of the 3 guesses are correct, the player wins $1. If all 3 guesses are correct, the player wins $42. Otherwise, the player loses $1. What is the expected value? Which of these games is the best for the player? Which is the best for the casino?",
+      "text_zh": "在某家赌场，玩家可只猜 1 个数字。若该数字在选出的 20 个之中，赢得 2 美元；否则输掉 1 美元。期望值是多少？ 在同一家赌场，若玩家猜 2 个数字且两个都猜中，赢得 14 美元；否则输掉 1 美元。期望值是多少？ 玩家也可猜 3 个数字。若 3 个中猜中 2 个，赢得 1 美元；若 3 个全中，赢得 42 美元；否则输掉 1 美元。期望值是多少？ 这些游戏中哪一种对玩家最有利？哪一种对赌场最有利？"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Make Your Own Lottery</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;自己设计彩票&lt;/span&gt;</span></h4>",
+      "text_en": "Make Your Own Lottery",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;自己设计彩票&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the expected value of this game?</div>",
+      "zh": "<div data-type=\"question-stem\">这个游戏的期望值是多少？</div>",
+      "text_en": "What is the expected value of this game?",
+      "text_zh": "这个游戏的期望值是多少？"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">解释你的答案。</div>",
+      "text_en": "Interpret your answer.",
+      "text_zh": "解释你的答案。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Is  it advantageous to you to play the game? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\">玩这个游戏对你有利吗？你是如何判断的？</div>",
+      "text_en": "Is it advantageous to you to play the game? How do you know?",
+      "text_zh": "玩这个游戏对你有利吗？你是如何判断的？"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 7.11 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">   &lt;span class=\"os-text\"&gt;7.11 节 习题&lt;/span&gt;</span></h3>",
+      "text_en": "Section 7.11 Exercises",
+      "text_zh": "&lt;span class=\"os-text\"&gt;7.11 节 习题&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What’s the expected value of the number of points you win?</div>",
+      "zh": "<div data-type=\"question-stem\">你赢得点数的期望值是多少？</div>",
+      "text_en": "What’s the expected value of the number of points you win?",
+      "text_zh": "你赢得点数的期望值是多少？"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">解释你的答案。</div>",
+      "text_en": "Interpret your answer.",
+      "text_zh": "解释你的答案。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the expected value of playing the market?</div>",
+      "zh": "<div data-type=\"question-stem\">参与股市操作的期望值是多少？</div>",
+      "text_en": "What is the expected value of playing the market?",
+      "text_zh": "参与股市操作的期望值是多少？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret the answer.</div>",
+      "zh": "<div data-type=\"question-stem\">解释答案。</div>",
+      "text_en": "Interpret the answer.",
+      "text_zh": "解释答案。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the expected value of this speculation?</div>",
+      "zh": "<div data-type=\"question-stem\">这项投机的期望值是多少？</div>",
+      "text_en": "What is the expected value of this speculation?",
+      "text_zh": "这项投机的期望值是多少？"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">解释你的答案。</div>",
+      "text_en": "Interpret your answer.",
+      "text_zh": "解释你的答案。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which is better for <i>The Game of Life</i> players: playing the market or speculating? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\">对<i>《人生游戏》</i>的玩家来说，参与股市操作与投机哪一种更好？你是如何判断的？</div>",
+      "text_en": "Which is better for The Game of Life players: playing the market or speculating? How do you know?",
+      "text_zh": "对 《人生游戏》 的玩家来说，参与股市操作与投机哪一种更好？你是如何判断的？"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the expected value of a single ticket?</div>",
+      "zh": "<div data-type=\"question-stem\">单张彩票的期望值是多少？</div>",
+      "text_en": "What is the expected value of a single ticket?",
+      "text_zh": "单张彩票的期望值是多少？"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">解释你的答案。</div>",
+      "text_en": "Interpret your answer.",
+      "text_zh": "解释你的答案。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The organization is worried they won’t be able to sell all the tickets, so they announce that, in addition to the grand prize, they will offer 10 second prizes of $500 in cash. What is the new expected value of a single ticket?</div>",
+      "zh": "<div data-type=\"question-stem\">该组织担心无法售完所有彩票，于是宣布除头奖外再设 10 个二等奖，各奖 500 美元现金。单张彩票新的期望值是多少？</div>",
+      "text_en": "The organization is worried they won’t be able to sell all the tickets, so they announce that, in addition to the grand prize, they will offer 10 second prizes of $500 in cash. What is the new expected value of a single ticket?",
+      "text_zh": "该组织担心无法售完所有彩票，于是宣布除头奖外再设 10 个二等奖，各奖 500 美元现金。单张彩票新的期望值是多少？"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Interpret your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">解释你的答案。</div>",
+      "text_en": "Interpret your answer.",
+      "text_zh": "解释你的答案。"
+    }
+  ]
+}

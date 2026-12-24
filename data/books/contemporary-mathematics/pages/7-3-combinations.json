@@ -1,0 +1,679 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "7-3-combinations",
+  "title": {
+    "en": "7.3 Combinations",
+    "zh": "7.3 组合"
+  },
+  "chapter": "",
+  "chapter_title": "7 Probability",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/7-3-combinations",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-3-combinations",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.3 Combinations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.3 组合</span></h2>",
+      "text_en": " 7.3 Combinations",
+      "text_zh": "7.3 组合"
+    },
+    {
+      "id": "page_49373543-22ae-4ebd-8e49-6b29e80ccc3d_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_49373543-22ae-4ebd-8e49-6b29e80ccc3d_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Combinations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_49373543-22ae-4ebd-8e49-6b29e80ccc3d_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">组合</span></h2>",
+      "text_en": "7.3 Combinations",
+      "text_zh": "7.3 组合"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A person is shown holding 5 playing cards. The hand of another player is shown near a pile of plastic chips.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A person is shown holding 5 playing cards. The hand of another player is shown near a pile of plastic chips.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7baae475670cddd3db9810c0baf902ec06c8e679\" data-media-type=\"image/jpg\" alt=\"A person is shown holding 5 playing cards. The hand of another player is shown near a pile of plastic chips.\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7baae475670cddd3db9810c0baf902ec06c8e679\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.8</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\"> Combinations help us count things like the number of possible card hands, when the order in which the cards were drawn doesn’t matter. (credit: “IMG_3177” by Zanaca/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"一人手持 5 张扑克牌，另一名玩家的手牌放在一叠塑料筹码旁\">\n      <button type=\"button\" aria-label=\"放大查看图片：一人手持 5 张扑克牌，另一名玩家的手牌放在一叠塑料筹码旁\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7baae475670cddd3db9810c0baf902ec06c8e679\" data-media-type=\"image/jpg\" alt=\"一人手持 5 张扑克牌，另一名玩家的手牌放在一叠塑料筹码旁\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7baae475670cddd3db9810c0baf902ec06c8e679\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.8</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\"> Combinations help us count things like the number of possible card hands, when the order in which the cards were drawn doesn’t matter. (credit: “IMG_3177” by Zanaca/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.8 Combinations help us count things like the number of possible card hands, when the order in which the cards were drawn doesn’t matter. (credit: “IMG_3177” by Zanaca/Flickr, CC BY 2.0)",
+      "text_zh": "Figure 7.8 Combinations help us count things like the number of possible card hands, when the order in which the cards were drawn doesn’t matter. (credit: “IMG_3177” by Zanaca/Flickr, CC BY 2.0)"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n      <li>Distinguish between permutation and combination uses.</li>\n      <li>Compute combinations.</li>\n      <li>Apply combinations to solve applications.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n      <li>区分排列与组合的适用场景。</li>\n      <li>计算组合数。</li>\n      <li>运用组合解决应用问题。</li></ol>",
+      "text_en": "Distinguish between permutation and combination uses. Compute combinations. Apply combinations to solve applications.",
+      "text_zh": "区分排列与组合的适用场景。 计算组合数。 运用组合解决应用问题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In <a href=\"7-2-permutations\" aria-label=\"Go to Permutations\" data-page-slug=\"7-2-permutations\" data-page-uuid=\"56937d91-3b31-4642-8716-a7563766e2c5\" data-page-fragment=\"sect-00001\">Permutations</a>, we studied permutations, which we use to count the number of ways to generate an ordered list of a given length from a group of objects. An important property of permutations is that the order of the list matters: The results of a race and the selection of club officers are examples of lists where the order is important. In other situations, the order is not important. For example, in most card games where a player receives a hand of cards, the order in which the cards are received is irrelevant; in fact, players often rearrange the cards in a way that helps them keep the cards organized.</p>",
+      "zh": "<p id=\"para-00002\">In <a href=\"7-2-permutations\" aria-label=\"前往排列\" data-page-slug=\"7-2-permutations\" data-page-uuid=\"56937d91-3b31-4642-8716-a7563766e2c5\" data-page-fragment=\"sect-00001\">Permutations</a>, we studied permutations, which we use to count the number of ways to generate an ordered list of a given length from a group of objects. An important property of permutations is that the order of the list matters: The results of a race and the selection of club officers are examples of lists where the order is important. In other situations, the order is not important. For example, in most card games where a player receives a hand of cards, the order in which the cards are received is irrelevant; in fact, players often rearrange the cards in a way that helps them keep the cards organized.</p>",
+      "text_en": "In Permutations , we studied permutations, which we use to count the number of ways to generate an ordered list of a given length from a group of objects. An important property of permutations is that the order of the list matters: The results of a race and the selection of club officers are examples of lists where the order is important. In other situations, the order is not important. For example, in most card games where a player receives a hand of cards, the order in which the cards are received is irrelevant; in fact, players often rearrange the cards in a way that helps them keep the cards organized.",
+      "text_zh": "In Permutations , we studied permutations, which we use to count the number of ways to generate an ordered list of a given length from a group of objects. An important property of permutations is that the order of the list matters: The results of a race and the selection of club officers are examples of lists where the order is important. In other situations, the order is not important. For example, in most card games where a player receives a hand of cards, the order in which the cards are received is irrelevant; in fact, players often rearrange the cards in a way that helps them keep the cards organized."
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Combinations: When Order Doesn’t Matter</h3>",
+      "zh": "<h3 data-type=\"title\">组合：当顺序无关紧要时</h3>",
+      "text_en": "Combinations: When Order Doesn’t Matter",
+      "text_zh": "组合：当顺序无关紧要时"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In situations in which the order of a list of objects doesn’t matter, the lists are no longer permutations. Instead, we call them <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">combinations</span>.</p>",
+      "zh": "<p id=\"para-00003\">当对象列表的顺序无关紧要时，这样的列表就不再是排列，我们称之为<span data-type=\"term\" id=\"term-00001\" group-by=\"c\">组合（combinations）</span>。</p>",
+      "text_en": "In situations in which the order of a list of objects doesn’t matter, the lists are no longer permutations. Instead, we call them combinations .",
+      "text_zh": "当对象列表的顺序无关紧要时，这样的列表就不再是排列，我们称之为 组合（combinations） 。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Distinguishing Between Permutations and Combinations</h4>",
+      "zh": "<h4 data-type=\"title\">区分排列与组合</h4>",
+      "text_en": "Distinguishing Between Permutations and Combinations",
+      "text_zh": "区分排列与组合"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">For each of the following situations, decide whether the chosen subset is a permutation or a combination.</p>",
+      "zh": "<p id=\"para-00005\">对下列每种情形，判断所选子集是排列还是组合。</p>",
+      "text_en": "For each of the following situations, decide whether the chosen subset is a permutation or a combination.",
+      "text_zh": "对下列每种情形，判断所选子集是排列还是组合。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n      <li>A social club selects 3 members to form a committee. Each of the members has an equal share of responsibility.</li>\n      <li>You are prompted to reset your email password; you select a password consisting of 10 characters without repeats.</li>\n      <li>At a dog show, the judge must choose first-, second-, and third-place finishers from a group of 16 dogs.</li>\n      <li>At a restaurant, the special of the day comes with the customer’s choice of 3 sides taken from a list of 6 possibilities.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n      <li>某社交俱乐部选出 3 名成员组成委员会，每名成员职责相同。</li>\n      <li>系统提示你重置电子邮箱密码；你选择了一个由 10 个不重复字符组成的密码。</li>\n      <li>在犬展上，评审须从 16 只狗中选出第一、第二、第三名。</li>\n      <li>在餐厅里，当日特色餐可从 6 种配菜中任选 3 种。</li></ol>",
+      "text_en": "A social club selects 3 members to form a committee. Each of the members has an equal share of responsibility. You are prompted to reset your email password; you select a password consisting of 10 characters without repeats. At a dog show, the judge must choose first-, second-, and third-place finishers from a group of 16 dogs. At a restaurant, the special of the day comes with the customer’s choice of 3 sides taken from a list of 6 possibilities.",
+      "text_zh": "某社交俱乐部选出 3 名成员组成委员会，每名成员职责相同。 系统提示你重置电子邮箱密码；你选择了一个由 10 个不重复字符组成的密码。 在犬展上，评审须从 16 只狗中选出第一、第二、第三名。 在餐厅里，当日特色餐可从 6 种配菜中任选 3 种。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">On Halloween, you give each kid who comes to your door 3 pieces of candy, taken randomly from a candy dish.</div>",
+      "zh": "<div data-type=\"question-stem\">万圣节时，你从糖果盘里随机取出 3 颗糖，分给每位上门的孩子。</div>",
+      "text_en": "On Halloween, you give each kid who comes to your door 3 pieces of candy, taken randomly from a candy dish.",
+      "text_zh": "万圣节时，你从糖果盘里随机取出 3 颗糖，分给每位上门的孩子。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Your class is going on a field trip, but there are too many people for one vehicle. Your instructor chooses half the class to take the first vehicle.</div>",
+      "zh": "<div data-type=\"question-stem\">全班要去郊游，但一辆车坐不下所有人。老师选出一半同学乘坐第一辆车。</div>",
+      "text_en": "Your class is going on a field trip, but there are too many people for one vehicle. Your instructor chooses half the class to take the first vehicle.",
+      "text_zh": "全班要去郊游，但一辆车坐不下所有人。老师选出一半同学乘坐第一辆车。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Counting Combinations</h3>",
+      "zh": "<h3 data-type=\"title\">计算组合数</h3>",
+      "text_en": "Counting Combinations",
+      "text_zh": "计算组合数"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Permutations and combinations are certainly related, because they both involve choosing a subset of a large group. Let’s explore that connection, so that we can figure out how to use what we know about permutations to help us count combinations. We’ll take a basic example. How many ways can we select 3 letters from the group A, B, C, D, and E? If order matters, that number is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>P</mi><mn>3</mn></msub><mo>=</mo><mn>60</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>P</mi><mn>3</mn></msub><mo>=</mo><mn>60</mn></mrow></annotation-xml></semantics></math></span>. That’s small enough that we can list them all out in the table below.</p>",
+      "zh": "<p id=\"para-00007\">排列与组合显然密切相关，因为二者都涉及从大群体中选取子集。下面探究这种联系，以便利用已知的排列知识来数出组合数。先看一个基本例子：从 A、B、C、D、E 这 5 个字母中选出 3 个，有多少种方法？若顺序重要，该数为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>P</mi><mn>3</mn></msub><mo>=</mo><mn>60</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>P</mi><mn>3</mn></msub><mo>=</mo><mn>60</mn></mrow></annotation-xml></semantics></math></span>。这个数不大，可以在下表中全部列出。</p>",
+      "text_en": "Permutations and combinations are certainly related, because they both involve choosing a subset of a large group. Let’s explore that connection, so that we can figure out how to use what we know about permutations to help us count combinations. We’ll take a basic example. How many ways can we select 3 letters from the group A, B, C, D, and E? If order matters, that number is 5 P 3 = 60 5 P 3 = 60 . That’s small enough that we can list them all out in the table below.",
+      "text_zh": "排列与组合显然密切相关，因为二者都涉及从大群体中选取子集。下面探究这种联系，以便利用已知的排列知识来数出组合数。先看一个基本例子：从 A、B、C、D、E 这 5 个字母中选出 3 个，有多少种方法？若顺序重要，该数为 5 P 3 = 60 5 P 3 = 60 。这个数不大，可以在下表中全部列出。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Now, let’s look back at that list and color-code it so that groupings of the same 3 letters get the same color, as shown in <a href=\"7-3-combinations#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 7.9\">Figure 7.9</a>:</p>",
+      "zh": "<p id=\"para-00008\">Now, let’s look back at that list and color-code it so that groupings of the same 3 letters get the same color, as shown in <a href=\"7-3-combinations#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 7.9\">Figure 7.9</a>:</p>",
+      "text_en": "Now, let’s look back at that list and color-code it so that groupings of the same 3 letters get the same color, as shown in Figure 7.9 :",
+      "text_zh": "Now, let’s look back at that list and color-code it so that groupings of the same 3 letters get the same color, as shown in Figure 7.9 :"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A table of possible combinations. The table has 10 rows and 6 columns. The data is as follows: Row 1, ABC, ABD, ABE, ACB, ACD, ACE. Row 2, ADB, ADC, ADE, AEB, AEC, AED. Row 3, BAC, BAD, BAE, BCA, BCD, BCE. Row 4, BDA, BDC, BDE, BEA, BEC, BED. Row 5, CAB, CAD, CAE, CBA, CBD, CBE. Row 6, CDA, CDB, CDE, CEA, CEB, CED. Row 7,  DAB, DAC, DAE, DBA, DBC, DBE. Row 8, DCA, DCB, DCE, DEA, DEB, DEC. Row 9, EAB, EAC, EAD, EBA, EBC, EBD. Row 10, ECA, ECB, ECD, EDA, EDB, EDC. The combinations are color-coded as follows: Dark red, ABC, ACB, BAC, BCA, CAB, CBA. Light red, ABD, ADB, BAD, BDA, DAB, DBA. Orange, ABE, AEB, BAE, BEA, EAB, EBA. Yellow, ACD, ADC, CAD, CDA, DAC, DCA. Light green, ACE, AEC, CAE, CEA, EAC, ECA. Dark green, ADE, AED, DAE, DEA, EAD, EDA. Light blue, BCD, BDC, CBD, CDB, DBC, DCB. Dark blue, BCE, BEC, CBE, CEB, EBC, ECB. Dark purple, BDE, BED, DBE, DEB, EBD, EDB. Light purple, CDE, CED, DCE, DEC, ECD, EDC.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A table of possible combinations. The table has 10 rows and 6 columns. The data is as follows: Row 1, ABC, ABD, ABE, ACB, ACD, ACE. Row 2, ADB, ADC, ADE, AEB, AEC, AED. Row 3, BAC, BAD, BAE, BCA, BCD, BCE. Row 4, BDA, BDC, BDE, BEA, BEC, BED. Row 5, CAB, CAD, CAE, CBA, CBD, CBE. Row 6, CDA, CDB, CDE, CEA, CEB, CED. Row 7,  DAB, DAC, DAE, DBA, DBC, DBE. Row 8, DCA, DCB, DCE, DEA, DEB, DEC. Row 9, EAB, EAC, EAD, EBA, EBC, EBD. Row 10, ECA, ECB, ECD, EDA, EDB, EDC. The combinations are color-coded as follows: Dark red, ABC, ACB, BAC, BCA, CAB, CBA. Light red, ABD, ADB, BAD, BDA, DAB, DBA. Orange, ABE, AEB, BAE, BEA, EAB, EBA. Yellow, ACD, ADC, CAD, CDA, DAC, DCA. Light green, ACE, AEC, CAE, CEA, EAC, ECA. Dark green, ADE, AED, DAE, DEA, EAD, EDA. Light blue, BCD, BDC, CBD, CDB, DBC, DCB. Dark blue, BCE, BEC, CBE, CEB, EBC, ECB. Dark purple, BDE, BED, DBE, DEB, EBD, EDB. Light purple, CDE, CED, DCE, DEC, ECD, EDC.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e7b23e2eb947c81b381e610fe76a6bb51159a4f8\" data-media-type=\"image/png\" alt=\"A table of possible combinations. The table has 10 rows and 6 columns. The data is as follows: Row 1, ABC, ABD, ABE, ACB, ACD, ACE. Row 2, ADB, ADC, ADE, AEB, AEC, AED. Row 3, BAC, BAD, BAE, BCA, BCD, BCE. Row 4, BDA, BDC, BDE, BEA, BEC, BED. Row 5, CAB, CAD, CAE, CBA, CBD, CBE. Row 6, CDA, CDB, CDE, CEA, CEB, CED. Row 7,  DAB, DAC, DAE, DBA, DBC, DBE. Row 8, DCA, DCB, DCE, DEA, DEB, DEC. Row 9, EAB, EAC, EAD, EBA, EBC, EBD. Row 10, ECA, ECB, ECD, EDA, EDB, EDC. The combinations are color-coded as follows: Dark red, ABC, ACB, BAC, BCA, CAB, CBA. Light red, ABD, ADB, BAD, BDA, DAB, DBA. Orange, ABE, AEB, BAE, BEA, EAB, EBA. Yellow, ACD, ADC, CAD, CDA, DAC, DCA. Light green, ACE, AEC, CAE, CEA, EAC, ECA. Dark green, ADE, AED, DAE, DEA, EAD, EDA. Light blue, BCD, BDC, CBD, CDB, DBC, DCB. Dark blue, BCE, BEC, CBE, CEB, EBC, ECB. Dark purple, BDE, BED, DBE, DEB, EBD, EDB. Light purple, CDE, CED, DCE, DEC, ECD, EDC.\" width=\"1343\" height=\"751\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e7b23e2eb947c81b381e610fe76a6bb51159a4f8\"></button>\n      </span>\n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.9</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A table of possible combinations. The table has 10 rows and 6 columns. The data is as follows: Row 1, ABC, ABD, ABE, ACB, ACD, ACE. Row 2, ADB, ADC, ADE, AEB, AEC, AED. Row 3, BAC, BAD, BAE, BCA, BCD, BCE. Row 4, BDA, BDC, BDE, BEA, BEC, BED. Row 5, CAB, CAD, CAE, CBA, CBD, CBE. Row 6, CDA, CDB, CDE, CEA, CEB, CED. Row 7,  DAB, DAC, DAE, DBA, DBC, DBE. Row 8, DCA, DCB, DCE, DEA, DEB, DEC. Row 9, EAB, EAC, EAD, EBA, EBC, EBD. Row 10, ECA, ECB, ECD, EDA, EDB, EDC. The combinations are color-coded as follows: Dark red, ABC, ACB, BAC, BCA, CAB, CBA. Light red, ABD, ADB, BAD, BDA, DAB, DBA. Orange, ABE, AEB, BAE, BEA, EAB, EBA. Yellow, ACD, ADC, CAD, CDA, DAC, DCA. Light green, ACE, AEC, CAE, CEA, EAC, ECA. Dark green, ADE, AED, DAE, DEA, EAD, EDA. Light blue, BCD, BDC, CBD, CDB, DBC, DCB. Dark blue, BCE, BEC, CBE, CEB, EBC, ECB. Dark purple, BDE, BED, DBE, DEB, EBD, EDB. Light purple, CDE, CED, DCE, DEC, ECD, EDC.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A table of possible combinations. The table has 10 rows and 6 columns. The data is as follows: Row 1, ABC, ABD, ABE, ACB, ACD, ACE. Row 2, ADB, ADC, ADE, AEB, AEC, AED. Row 3, BAC, BAD, BAE, BCA, BCD, BCE. Row 4, BDA, BDC, BDE, BEA, BEC, BED. Row 5, CAB, CAD, CAE, CBA, CBD, CBE. Row 6, CDA, CDB, CDE, CEA, CEB, CED. Row 7,  DAB, DAC, DAE, DBA, DBC, DBE. Row 8, DCA, DCB, DCE, DEA, DEB, DEC. Row 9, EAB, EAC, EAD, EBA, EBC, EBD. Row 10, ECA, ECB, ECD, EDA, EDB, EDC. The combinations are color-coded as follows: Dark red, ABC, ACB, BAC, BCA, CAB, CBA. Light red, ABD, ADB, BAD, BDA, DAB, DBA. Orange, ABE, AEB, BAE, BEA, EAB, EBA. Yellow, ACD, ADC, CAD, CDA, DAC, DCA. Light green, ACE, AEC, CAE, CEA, EAC, ECA. Dark green, ADE, AED, DAE, DEA, EAD, EDA. Light blue, BCD, BDC, CBD, CDB, DBC, DCB. Dark blue, BCE, BEC, CBE, CEB, EBC, ECB. Dark purple, BDE, BED, DBE, DEB, EBD, EDB. Light purple, CDE, CED, DCE, DEC, ECD, EDC.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e7b23e2eb947c81b381e610fe76a6bb51159a4f8\" data-media-type=\"image/png\" alt=\"A table of possible combinations. The table has 10 rows and 6 columns. The data is as follows: Row 1, ABC, ABD, ABE, ACB, ACD, ACE. Row 2, ADB, ADC, ADE, AEB, AEC, AED. Row 3, BAC, BAD, BAE, BCA, BCD, BCE. Row 4, BDA, BDC, BDE, BEA, BEC, BED. Row 5, CAB, CAD, CAE, CBA, CBD, CBE. Row 6, CDA, CDB, CDE, CEA, CEB, CED. Row 7,  DAB, DAC, DAE, DBA, DBC, DBE. Row 8, DCA, DCB, DCE, DEA, DEB, DEC. Row 9, EAB, EAC, EAD, EBA, EBC, EBD. Row 10, ECA, ECB, ECD, EDA, EDB, EDC. The combinations are color-coded as follows: Dark red, ABC, ACB, BAC, BCA, CAB, CBA. Light red, ABD, ADB, BAD, BDA, DAB, DBA. Orange, ABE, AEB, BAE, BEA, EAB, EBA. Yellow, ACD, ADC, CAD, CDA, DAC, DCA. Light green, ACE, AEC, CAE, CEA, EAC, ECA. Dark green, ADE, AED, DAE, DEA, EAD, EDA. Light blue, BCD, BDC, CBD, CDB, DBC, DCB. Dark blue, BCE, BEC, CBE, CEB, EBC, ECB. Dark purple, BDE, BED, DBE, DEB, EBD, EDB. Light purple, CDE, CED, DCE, DEC, ECD, EDC.\" width=\"1343\" height=\"751\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e7b23e2eb947c81b381e610fe76a6bb51159a4f8\"></button>\n      </span>\n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.9</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 7.9",
+      "text_zh": "图 7.9"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">After color-coding, we see that the 60 cells can be seen as 10 groups (colors) of 6. That’s no coincidence! We’ve already seen how to compute the number of permutations using the <a href=\"7-2-permutations\" aria-label=\"Go to formula\" data-page-slug=\"7-2-permutations\" data-page-uuid=\"56937d91-3b31-4642-8716-a7563766e2c5\" data-page-fragment=\"note-00003\">formula</a> To compute the number of combinations, let’s count them another way using the Multiplication Rule for Counting. We’ll do this in two steps:</p>",
+      "zh": "<p id=\"para-00009\">After color-coding, we see that the 60 cells can be seen as 10 groups (colors) of 6. That’s no coincidence! We’ve already seen how to compute the number of permutations using the <a href=\"7-2-permutations\" aria-label=\"前往公式\" data-page-slug=\"7-2-permutations\" data-page-uuid=\"56937d91-3b31-4642-8716-a7563766e2c5\" data-page-fragment=\"note-00003\">formula</a> To compute the number of combinations, let’s count them another way using the Multiplication Rule for Counting. We’ll do this in two steps:</p>",
+      "text_en": "After color-coding, we see that the 60 cells can be seen as 10 groups (colors) of 6. That’s no coincidence! We’ve already seen how to compute the number of permutations using the formula To compute the number of combinations, let’s count them another way using the Multiplication Rule for Counting. We’ll do this in two steps:",
+      "text_zh": "After color-coding, we see that the 60 cells can be seen as 10 groups (colors) of 6. That’s no coincidence! We’ve already seen how to compute the number of permutations using the formula To compute the number of combinations, let’s count them another way using the Multiplication Rule for Counting. We’ll do this in two steps:"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\"><strong>Step 1:</strong> Choose 3 letters (paying no attention to order).</p>",
+      "zh": "<p id=\"para-00010\"><strong><strong>第 1 步：</strong></strong> 选出 3 个字母（不考虑顺序）。</p>",
+      "text_en": "Step 1: Choose 3 letters (paying no attention to order).",
+      "text_zh": "第 1 步： 选出 3 个字母（不考虑顺序）。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\"><strong>Step 2:</strong> Put those letters in order.</p>",
+      "zh": "<p id=\"para-00011\"><strong><strong>第 2 步：</strong></strong> 将这 3 个字母排成顺序。</p>",
+      "text_en": "Step 2: Put those letters in order.",
+      "text_zh": "第 2 步： 将这 3 个字母排成顺序。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The number of ways to choose 3 letters from this group of 5 (A, B, C, D, E) is the number of combinations we’re looking for; let’s call that number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math></span> (read “the number of combinations of 5 objects taken 3 at a time”). We can see from our chart that this is ten (the number of colors used). We can generalize our findings this way: remember that the number of permutations of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> things taken <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> at a time is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac></mrow></annotation-xml></semantics></math></span>. That number is <em data-effect=\"italics\">also</em> equal to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>, and so it must be the case that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><msub><mo>=</mo><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><msub><mo>=</mo><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>. Dividing both sides of that equation by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span> gives us the formula below.</p>",
+      "zh": "<p id=\"para-00012\">从这 5 个字母（A、B、C、D、E）中选出 3 个的方法数就是我们要求的组合数，记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mn>5</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math></span>（读作“从 5 个对象中取 3 个的组合数”）。从表中可以看出它等于 10（所用颜色的数量）。我们可以把这一结论推广：记住从 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个对象中取 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> 个的排列数是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac></mrow></annotation-xml></semantics></math></span>。该数<em data-effect=\"italics\">也</em>等于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>，因此必有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><msub><mo>=</mo><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><msub><mo>=</mo><mi>n</mi></msub><msub><mi>C</mi><mi>r</mi></msub><mo>×</mo><mi>r</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>。把等式两边同时除以 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>，就得到下面的公式。</p>",
+      "text_en": "The number of ways to choose 3 letters from this group of 5 (A, B, C, D, E) is the number of combinations we’re looking for; let’s call that number 5 C 3 5 C 3 (read “the number of combinations of 5 objects taken 3 at a time”). We can see from our chart that this is ten (the number of colors used). We can generalize our findings this way: remember that the number of permutations of n n things taken r r at a time is n P r = n ! ( n − r ) ! n P r = n ! ( n − r ) ! . That number is also equal to n C r × r ! n C r × r ! , and so it must be the case that n ! ( n − r ) ! = n C r × r ! n ! ( n − r ) ! = n C r × r ! . Dividing both sides of that equation by r ! r ! gives us the formula below.",
+      "text_zh": "从这 5 个字母（A、B、C、D、E）中选出 3 个的方法数就是我们要求的组合数，记作 5 C 3 5 C 3 （读作“从 5 个对象中取 3 个的组合数”）。从表中可以看出它等于 10（所用颜色的数量）。我们可以把这一结论推广：记住从 n n 个对象中取 r r 个的排列数是 n P r = n ! ( n − r ) ! n P r = n ! ( n − r ) ! 。该数 也 等于 n C r × r ! n C r × r ! ，因此必有 n ! ( n − r ) ! = n C r × r ! n ! ( n − r ) ! = n C r × r ! 。把等式两边同时除以 r ! r ! ，就得到下面的公式。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Combination Formula</h4>",
+      "zh": "<h4 data-type=\"title\">使用组合公式</h4>",
+      "text_en": "Using the Combination Formula",
+      "text_zh": "使用组合公式"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">Compute the following:</p>",
+      "zh": "<p id=\"para-00014\">计算下列各式：</p>",
+      "text_en": "Compute the following:",
+      "text_zh": "计算下列各式："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mn>8</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mn>8</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>12</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>12</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>15</mn></mrow></msub><msub><mi>C</mi><mn>9</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>15</mn></mrow></msub><msub><mi>C</mi><mn>9</mn></msub></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mn>8</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mn>8</mn></msub><msub><mi>C</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>12</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>12</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>15</mn></mrow></msub><msub><mi>C</mi><mn>9</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>15</mn></mrow></msub><msub><mi>C</mi><mn>9</mn></msub></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "8 C 3 8 C 3 12 C 5 12 C 5 15 C 9 15 C 9",
+      "text_zh": "8 C 3 8 C 3 12 C 5 12 C 5 15 C 9 15 C 9"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"_6{C_4}\">\n  <msub>\n    <mi></mi>\n    <mn>6</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"_6{C_4}\">\n  <msub>\n    <mi></mi>\n    <mn>6</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "6 C 4",
+      "text_zh": "6 C 4"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"_{10}{C_8}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"_{10}{C_8}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "10 C 8",
+      "text_zh": "10 C 8"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{C_5}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{C_5}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "14 C 5",
+      "text_zh": "14 C 5"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Applying the Combination Formula</h4>",
+      "zh": "<h4 data-type=\"title\">应用组合公式</h4>",
+      "text_en": "Applying the Combination Formula",
+      "text_zh": "应用组合公式"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n      <li>In the card game Texas Hold’em (a variation of poker), players are dealt 2 cards from a standard deck to form their hands. How many different hands are possible?</li>\n      <li>The board game <em data-effect=\"italics\">Clue</em> uses a deck of 21 cards. If 3 people are playing, each person gets 6 cards for their hand. How many different 6-card <em data-effect=\"italics\">Clue</em> hands are possible?</li>\n      <li>Palmetto Cash 5 is a game offered by the South Carolina Education Lottery. Players choose 5 numbers from the whole numbers between 1 and 38 (inclusive); the player wins the jackpot of $100,000 if the randomizer selects those numbers in any order. How many different sets of winning numbers are possible?</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n      <li>在德州扑克（扑克的一种变体）中，玩家从一副标准牌中发到 2 张牌组成手牌。共有多少种不同的手牌？</li>\n      <li>桌游<em data-effect=\"italics\">妙探寻凶（Clue）</em>使用一副 21 张的牌。若有 3 人游玩，每人发 6 张手牌。共有多少种不同的 6 张<em data-effect=\"italics\">妙探寻凶</em>手牌？</li>\n      <li>Palmetto Cash 5 是南卡罗来纳州教育彩票推出的一款游戏。玩家从 1 到 38 的整数中选出 5 个数字（数字不重复，顺序无关）。若玩家选出的 5 个数字与开奖号码一致，即可中奖。共有多少种不同的选号方式？</li></ol>",
+      "text_en": "In the card game Texas Hold’em (a variation of poker), players are dealt 2 cards from a standard deck to form their hands. How many different hands are possible? The board game Clue uses a deck of 21 cards. If 3 people are playing, each person gets 6 cards for their hand. How many different 6-card Clue hands are possible? Palmetto Cash 5 is a game offered by the South Carolina Education Lottery. Players choose 5 numbers from the whole numbers between 1 and 38 (inclusive); the player wins the jackpot of $100,000 if the randomizer selects those numbers in any order. How many different sets of winning numbers are possible?",
+      "text_zh": "在德州扑克（扑克的一种变体）中，玩家从一副标准牌中发到 2 张牌组成手牌。共有多少种不同的手牌？ 桌游 妙探寻凶（Clue） 使用一副 21 张的牌。若有 3 人游玩，每人发 6 张手牌。共有多少种不同的 6 张 妙探寻凶 手牌？ Palmetto Cash 5 是南卡罗来纳州教育彩票推出的一款游戏。玩家从 1 到 38 的整数中选出 5 个数字（数字不重复，顺序无关）。若玩家选出的 5 个数字与开奖号码一致，即可中奖。共有多少种不同的选号方式？"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At  a charity event with 58 people in attendance, 3 raffle winners are chosen. All receive the same prize, so order doesn’t matter. How many different groups of 3 winners can be chosen?</div>",
+      "zh": "<div data-type=\"question-stem\">在一场有 58 人参加的慈善活动中，抽出 3 名抽奖获奖者。所有人获得相同奖品，因此顺序无关紧要。共有多少种不同的 3 人获奖组合？</div>",
+      "text_en": "At a charity event with 58 people in attendance, 3 raffle winners are chosen. All receive the same prize, so order doesn’t matter. How many different groups of 3 winners can be chosen?",
+      "text_zh": "在一场有 58 人参加的慈善活动中，抽出 3 名抽奖获奖者。所有人获得相同奖品，因此顺序无关紧要。共有多少种不同的 3 人获奖组合？"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A  sorority with 42 members needs to choose a committee with 4 members, each with equal responsibility. How many committees are possible?</div>",
+      "zh": "<div data-type=\"question-stem\">一个有 42 名成员的女生联谊会要选出 4 人委员会，各成员职责相同。共有多少种可能的委员会？</div>",
+      "text_en": "A sorority with 42 members needs to choose a committee with 4 members, each with equal responsibility. How many committees are possible?",
+      "text_zh": "一个有 42 名成员的女生联谊会要选出 4 人委员会，各成员职责相同。共有多少种可能的委员会？"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Early Eastern Mathematicians</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;早期东方数学家&lt;/span&gt;</span></h4>",
+      "text_en": "Early Eastern Mathematicians",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;早期东方数学家&lt;/span&gt;"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">Although combinations weren’t really studied in Europe until around the 13th century, mathematicians of the Middle and Far East had already been working on them for hundreds of years. The Indian mathematician known as Pingala had described them by the second century BCE; Varāhamihira (fl. sixth century) and Halayudha (fl. 10th century) extended Pingala’s work. In the ninth century, a Jain mathematician named Mahāvīra gave the formula for combinations that we use today.</p>",
+      "zh": "<p id=\"para-00018\">虽然组合直到约 13 世纪才在欧洲得到真正研究，但中东与远东的数学家早已对此研究了数百年。印度数学家平伽罗（Pingala）在公元前 2 世纪就已描述过组合；伐罗诃密希罗（Varāhamihira，约公元 6 世纪）与哈拉尤达（Halayudha，约公元 10 世纪）继承并拓展了平伽罗的工作。9 世纪，耆那教数学家摩诃毗罗（Mahāvīra）给出了我们今天仍在使用的组合公式。</p>",
+      "text_en": "Although combinations weren’t really studied in Europe until around the 13th century, mathematicians of the Middle and Far East had already been working on them for hundreds of years. The Indian mathematician known as Pingala had described them by the second century BCE; Varāhamihira (fl. sixth century) and Halayudha (fl. 10th century) extended Pingala’s work. In the ninth century, a Jain mathematician named Mahāvīra gave the formula for combinations that we use today.",
+      "text_zh": "虽然组合直到约 13 世纪才在欧洲得到真正研究，但中东与远东的数学家早已对此研究了数百年。印度数学家平伽罗（Pingala）在公元前 2 世纪就已描述过组合；伐罗诃密希罗（Varāhamihira，约公元 6 世纪）与哈拉尤达（Halayudha，约公元 10 世纪）继承并拓展了平伽罗的工作。9 世纪，耆那教数学家摩诃毗罗（Mahāvīra）给出了我们今天仍在使用的组合公式。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">In 10th-century Baghdad, a mathematician named Al-Karaji also knew formulas for combinations; though his work is now lost, it was known to (and repeated by) Persian mathematician Omar Khayyam, whose work survives. Khayyam is probably best remembered as a poet, with his <em data-effect=\"italics\">Rubaiyat</em> being his most famous work.</p>",
+      "zh": "<p id=\"para-00019\">10 世纪的巴格达，数学家阿尔·卡拉吉（Al-Karaji）也已知晓组合公式；尽管其著作现已散佚，但波斯数学家奥马尔·海亚姆（Omar Khayyam）曾读过并转述过这些结果，其著作留存至今。海亚姆最出名的身份或许是诗人，代表作是<em data-effect=\"italics\">《鲁拜集》</em>。</p>",
+      "text_en": "In 10th-century Baghdad, a mathematician named Al-Karaji also knew formulas for combinations; though his work is now lost, it was known to (and repeated by) Persian mathematician Omar Khayyam, whose work survives. Khayyam is probably best remembered as a poet, with his Rubaiyat being his most famous work.",
+      "text_zh": "10 世纪的巴格达，数学家阿尔·卡拉吉（Al-Karaji）也已知晓组合公式；尽管其著作现已散佚，但波斯数学家奥马尔·海亚姆（Omar Khayyam）曾读过并转述过这些结果，其著作留存至今。海亚姆最出名的身份或许是诗人，代表作是 《鲁拜集》 。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Meanwhile, in 11th-century China, Jia Xian also was working with combinations, as was his 13th-century successor Yang Hui.</p>",
+      "zh": "<p id=\"para-00020\">与此同时，11 世纪中国的贾宪也在研究组合，13 世纪继承其工作的杨辉同样如此。</p>",
+      "text_en": "Meanwhile, in 11th-century China, Jia Xian also was working with combinations, as was his 13th-century successor Yang Hui.",
+      "text_zh": "与此同时，11 世纪中国的贾宪也在研究组合，13 世纪继承其工作的杨辉同样如此。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Combining Combinations with the Multiplication Rule for Counting</h4>",
+      "zh": "<h4 data-type=\"title\">将组合与计数乘法法则结合使用</h4>",
+      "text_en": "Combining Combinations with the Multiplication Rule for Counting",
+      "text_zh": "将组合与计数乘法法则结合使用"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">The student government at a university consists of 10 seniors, 8 juniors, 6 sophomores, and 4 first-years.</p>",
+      "zh": "<p id=\"para-00022\">某大学学生会由 10 名大四学生、8 名大三学生、6 名大二学生和 4 名大一学生组成。</p>",
+      "text_en": "The student government at a university consists of 10 seniors, 8 juniors, 6 sophomores, and 4 first-years.",
+      "text_zh": "某大学学生会由 10 名大四学生、8 名大三学生、6 名大二学生和 4 名大一学生组成。"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\" type=\"1\">\n      <li>How many ways are there to choose a committee of 8 people from this group?</li>\n      <li>How many ways are to choose a committee of 8 people if the committee must consist of 2 people from each class?</li></ol>",
+      "zh": "<ol id=\"list-00008\" type=\"1\">\n      <li>从这群人中选出 8 人组成委员会有多少种方法？</li>\n      <li>如果委员会必须由每个年级各 2 人组成，选出 8 人委员会有多少种方法？</li></ol>",
+      "text_en": "How many ways are there to choose a committee of 8 people from this group? How many ways are to choose a committee of 8 people if the committee must consist of 2 people from each class?",
+      "text_zh": "从这群人中选出 8 人组成委员会有多少种方法？ 如果委员会必须由每个年级各 2 人组成，选出 8 人委员会有多少种方法？"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many ways are there to choose a hand of 6 cards from a standard deck with the constraint that 3 are <math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>, 2 are <math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, and 1 is <math alttext=\"\\clubsuit\">\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>?</div>",
+      "zh": "<div data-type=\"question-stem\">从一副标准牌中选 6 张手牌，要求其中 3 张是 <math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>、2 张是 <math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>、1 张是 <math alttext=\"\\clubsuit\">\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>，共有多少种选法？</div>",
+      "text_en": "How many ways are there to choose a hand of 6 cards from a standard deck with the constraint that 3 are ♠ , 2 are ♡ , and 1 is ♣ ?",
+      "text_zh": "从一副标准牌中选 6 张手牌，要求其中 3 张是 ♠ 、2 张是 ♡ 、1 张是 ♣ ，共有多少种选法？"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">   &lt;span class=\"os-subtitle-label\"&gt;组合问题的进一步探索&lt;/span&gt;</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;组合问题的进一步探索&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose you want to count the number of ways that you can arrange the apps on the home screen on your phone. Should you use permutations or combinations?</div>",
+      "zh": "<div data-type=\"question-stem\">假设你想数出手机主屏幕上排列应用程序的方法数。应使用排列还是组合？</div>",
+      "text_en": "Suppose you want to count the number of ways that you can arrange the apps on the home screen on your phone. Should you use permutations or combinations?",
+      "text_zh": "假设你想数出手机主屏幕上排列应用程序的方法数。应使用排列还是组合？"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Your little brother is packing up for a family vacation, but there’s only room for 3 of his toys. If you want to know how many possible groups of toys he can bring, should you use permutations or combinations?</div>",
+      "zh": "<div data-type=\"question-stem\">你弟弟要为一趟家庭旅行收拾行李，但车里只放得下他的 3 件玩具。若想知道他可能带走的玩具组合有多少种，应使用排列还是组合？</div>",
+      "text_en": "Your little brother is packing up for a family vacation, but there’s only room for 3 of his toys. If you want to know how many possible groups of toys he can bring, should you use permutations or combinations?",
+      "text_zh": "你弟弟要为一趟家庭旅行收拾行李，但车里只放得下他的 3 件玩具。若想知道他可能带走的玩具组合有多少种，应使用排列还是组合？"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute <math alttext=\"_{12}{C_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 <math alttext=\"_{12}{C_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Compute 12 C 10 .",
+      "text_zh": "计算 12 C 10 。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute <math alttext=\"_{16}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>16</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 <math alttext=\"_{16}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>16</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Compute 16 C 3 .",
+      "text_zh": "计算 16 C 3 。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You’re planning a road trip with some friends. Though you have 6 friends you’d consider bringing along, you only have room for 3 other people in the car. How many different possibilities are there for your road trip squad?</div>",
+      "zh": "<div data-type=\"question-stem\">你正计划和朋友自驾游。虽然考虑邀请的朋友有 6 位，但车里除你之外只能再坐 3 人。这次自驾游的同伴名单共有多少种可能？</div>",
+      "text_en": "You’re planning a road trip with some friends. Though you have 6 friends you’d consider bringing along, you only have room for 3 other people in the car. How many different possibilities are there for your road trip squad?",
+      "text_zh": "你正计划和朋友自驾游。虽然考虑邀请的朋友有 6 位，但车里除你之外只能再坐 3 人。这次自驾游的同伴名单共有多少种可能？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You’re packing for a trip, for which you need 3 shirts and 3 skirts. If you have 8 shirts and 5 skirts that would work for the trip, how many different ways are there to pack for the trip?</div>",
+      "zh": "<div data-type=\"question-stem\">你要为旅行收拾行李，需要 3 件衬衫和 3 条裙子。若适合这趟旅行的衬衫有 8 件、裙子有 5 条，共有多少种不同的打包方式？</div>",
+      "text_en": "You’re packing for a trip, for which you need 3 shirts and 3 skirts. If you have 8 shirts and 5 skirts that would work for the trip, how many different ways are there to pack for the trip?",
+      "text_zh": "你要为旅行收拾行李，需要 3 件衬衫和 3 条裙子。若适合这趟旅行的衬衫有 8 件、裙子有 5 条，共有多少种不同的打包方式？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 7.3 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">   &lt;span class=\"os-text\"&gt;7.3 节 习题&lt;/span&gt;</span></h3>",
+      "text_en": "Section 7.3 Exercises",
+      "text_zh": "&lt;span class=\"os-text\"&gt;7.3 节 习题&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You’re packing for vacation, and you need to pick 5 shirts.</div>",
+      "zh": "<div data-type=\"question-stem\">你要为度假收拾行李，需要挑出 5 件衬衫。</div>",
+      "text_en": "You’re packing for vacation, and you need to pick 5 shirts.",
+      "text_zh": "你要为度假收拾行李，需要挑出 5 件衬衫。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You and your friends are about to play a game, and you need to decide who will have the first turn, second turn, and so on.</div>",
+      "zh": "<div data-type=\"question-stem\">你和朋友们准备玩一个游戏，需要决定谁先手、谁第二手，以此类推。</div>",
+      "text_en": "You and your friends are about to play a game, and you need to decide who will have the first turn, second turn, and so on.",
+      "text_zh": "你和朋友们准备玩一个游戏，需要决定谁先手、谁第二手，以此类推。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You are watching your favorite reality show, and you want to know how many possibilities there are for the order of finish for the top three.</div>",
+      "zh": "<div data-type=\"question-stem\">你在看最喜欢的真人秀节目，想知道前三名到达顺序共有多少种可能。</div>",
+      "text_en": "You are watching your favorite reality show, and you want to know how many possibilities there are for the order of finish for the top three.",
+      "text_zh": "你在看最喜欢的真人秀节目，想知道前三名到达顺序共有多少种可能。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You are going to be working in groups of 4 with your classmates, and you want to know how many possibilities there are for the composition of your group.</div>",
+      "zh": "<div data-type=\"question-stem\">你要和同学分成 4 人一组，想知道自己所在小组的成员构成有多少种可能。</div>",
+      "text_en": "You are going to be working in groups of 4 with your classmates, and you want to know how many possibilities there are for the composition of your group.",
+      "text_zh": "你要和同学分成 4 人一组，想知道自己所在小组的成员构成有多少种可能。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_5{C_3}\">\n  <msub>\n    <mi></mi>\n    <mn>5</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_5{C_3}\">\n  <msub>\n    <mi></mi>\n    <mn>5</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "5 C 3",
+      "text_zh": "5 C 3"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_8{C_2}\">\n  <msub>\n    <mi></mi>\n    <mn>8</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_8{C_2}\">\n  <msub>\n    <mi></mi>\n    <mn>8</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "8 C 2",
+      "text_zh": "8 C 2"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_8{C_6}\">\n  <msub>\n    <mi></mi>\n    <mn>8</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_8{C_6}\">\n  <msub>\n    <mi></mi>\n    <mn>8</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "8 C 6",
+      "text_zh": "8 C 6"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{12}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{12}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "12 C 3",
+      "text_zh": "12 C 3"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{12}{C_5}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{12}{C_5}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "12 C 5",
+      "text_zh": "12 C 5"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "14 C 3",
+      "text_zh": "14 C 3"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{C_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{C_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "14 C 10",
+      "text_zh": "14 C 10"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{15}{C_5}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{15}{C_5}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "15 C 5",
+      "text_zh": "15 C 5"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{15}{C_{13}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>13</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{15}{C_{13}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>13</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "15 C 13",
+      "text_zh": "15 C 13"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{18}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{18}{C_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "18 C 3",
+      "text_zh": "18 C 3"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{18}{C_6}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{18}{C_6}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "18 C 6",
+      "text_zh": "18 C 6"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{20}{C_4}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>20</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{20}{C_4}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>20</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>C</mi>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "20 C 4",
+      "text_zh": "20 C 4"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In most variations of the card game poker, a hand consists of 5 cards, where the order doesn’t matter. How many different poker hands are there?</div>",
+      "zh": "<div data-type=\"question-stem\">在大多数扑克变体中，一手牌由 5 张牌组成，顺序无关紧要。共有多少种不同的扑克手牌？</div>",
+      "text_en": "In most variations of the card game poker, a hand consists of 5 cards, where the order doesn’t matter. How many different poker hands are there?",
+      "text_zh": "在大多数扑克变体中，一手牌由 5 张牌组成，顺序无关紧要。共有多少种不同的扑克手牌？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A professor starts each class by choosing 3 students to present solutions to homework problems to the class. If there are 41 students in the class, in how many different ways can the professor make those selections?</div>",
+      "zh": "<div data-type=\"question-stem\">一位教授每节课都随机选 3 名学生向全班讲解习题解答。若班上有 41 名学生，教授共有多少种不同的选法？</div>",
+      "text_en": "A professor starts each class by choosing 3 students to present solutions to homework problems to the class. If there are 41 students in the class, in how many different ways can the professor make those selections?",
+      "text_zh": "一位教授每节课都随机选 3 名学生向全班讲解习题解答。若班上有 41 名学生，教授共有多少种不同的选法？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">An election for at-large members of a school board has 7 candidates; 3 will be elected. How many different ways can those 3 seats be filled?</div>",
+      "zh": "<div data-type=\"question-stem\">某校董会全体席位的选举有 7 名候选人，将选出 3 人。这 3 个席位共有多少种不同的填补方式？</div>",
+      "text_en": "An election for at-large members of a school board has 7 candidates; 3 will be elected. How many different ways can those 3 seats be filled?",
+      "text_zh": "某校董会全体席位的选举有 7 名候选人，将选出 3 人。这 3 个席位共有多少种不同的填补方式？"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">There are 20 contestants on a reality TV show; at the end of the first episode, 10 are eliminated. How many different groups of eliminated contestants are possible?</div>",
+      "zh": "<div data-type=\"question-stem\">一档真人秀有 20 名参赛者；第一集结束时淘汰 10 人。被淘汰者名单共有多少种不同可能？</div>",
+      "text_en": "There are 20 contestants on a reality TV show; at the end of the first episode, 10 are eliminated. How many different groups of eliminated contestants are possible?",
+      "text_zh": "一档真人秀有 20 名参赛者；第一集结束时淘汰 10 人。被淘汰者名单共有多少种不同可能？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At a horse race, bettors can place a bet called an exacta box. For this bet, the player chooses 2 horses; if those horses finish first and second (in either order), the player wins. In a race with 12 horses in the field, how many possible exacta box bets are there?</div>",
+      "zh": "<div data-type=\"question-stem\">在赛马中，投注者可以下一种叫“精确前二复选”（exacta box）的注：玩家选 2 匹马，只要这两匹马以任意顺序获得第一、第二名即中奖。若有 12 匹马参赛，共有多少种可能的精确前二复选投注？</div>",
+      "text_en": "At a horse race, bettors can place a bet called an exacta box. For this bet, the player chooses 2 horses; if those horses finish first and second (in either order), the player wins. In a race with 12 horses in the field, how many possible exacta box bets are there?",
+      "text_zh": "在赛马中，投注者可以下一种叫“精确前二复选”（exacta box）的注：玩家选 2 匹马，只要这两匹马以任意顺序获得第一、第二名即中奖。若有 12 匹马参赛，共有多少种可能的精确前二复选投注？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A euchre hand contains 5 cards. How many ways are there to receive a 5-card hand (where the order in which the cards are received doesn’t matter, i.e., 9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, <math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>, <math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>, <math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> is the same as <math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, 9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, <math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>, <math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>)?</div>",
+      "zh": "<div data-type=\"question-stem\">一手尤克牌有 5 张。收到一手 5 张牌有多少种方法（发牌顺序无关紧要，即 9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>，J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>，<math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>，<math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>，<math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> 与 <math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>，9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>，<math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>，<math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>)？</div>",
+      "text_en": "A euchre hand contains 5 cards. How many ways are there to receive a 5-card hand (where the order in which the cards are received doesn’t matter, i.e., 9 ♡ , J ♡ , K ♣ , 9 ♠ , 10 ♠ is the same as 9 ♠ J ♡ , 9 ♡ , K ♣ , 10 ♠ )?",
+      "text_zh": "一手尤克牌有 5 张。收到一手 5 张牌有多少种方法（发牌顺序无关紧要，即 9 ♡ ，J ♡ ， K ♣ ， 9 ♠ ， 10 ♠ 与 9 ♠ J ♡ ，9 ♡ ， K ♣ ， 10 ♠ )？"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">After all 4 players get their hands, the remaining 4 cards are placed face down in the center of the table. How many different groups of 4 cards are there from this deck?</div>",
+      "zh": "<div data-type=\"question-stem\">4 名玩家各自拿好手牌后，剩下的 4 张牌背面朝上放在桌子中央。这副牌中共有多少种不同的 4 张牌组合？</div>",
+      "text_en": "After all 4 players get their hands, the remaining 4 cards are placed face down in the center of the table. How many different groups of 4 cards are there from this deck?",
+      "text_zh": "4 名玩家各自拿好手牌后，剩下的 4 张牌背面朝上放在桌子中央。这副牌中共有多少种不同的 4 张牌组合？"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Euchre is played with partners. How many ways are there for 2 partners to receive 5-card hands (where, as above, the order doesn’t matter)? Hint: After the first person gets their cards, there are <math alttext=\"52 - 5 = 47\">\n  <mn>52</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>5</mn>\n  <mo>=</mo>\n  <mn>47</mn>\n</math> cards left for the second person.</div>",
+      "zh": "<div data-type=\"question-stem\">尤克牌由搭档配对对战。2 名搭档各拿到 5 张手牌有多少种方法（与上文一样，顺序无关紧要）？提示：第一个人拿到牌后，还剩 <math alttext=\"52 - 5 = 47\">\n  <mn>52</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>5</mn>\n  <mo>=</mo>\n  <mn>47</mn>\n</math> 张牌供第二个人拿。</div>",
+      "text_en": "Euchre is played with partners. How many ways are there for 2 partners to receive 5-card hands (where, as above, the order doesn’t matter)? Hint: After the first person gets their cards, there are 52 − 5 = 47 cards left for the second person.",
+      "text_zh": "尤克牌由搭档配对对战。2 名搭档各拿到 5 张手牌有多少种方法（与上文一样，顺序无关紧要）？提示：第一个人拿到牌后，还剩 52 − 5 = 47 张牌供第二个人拿。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many ways are there to choose the 2 people in the front row?</div>",
+      "zh": "<div data-type=\"question-stem\">选出前排 2 人有多少种方法？</div>",
+      "text_en": "How many ways are there to choose the 2 people in the front row?",
+      "text_zh": "选出前排 2 人有多少种方法？"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Assuming the front row has been selected, how many ways are there to choose the 2 people in the middle row?</div>",
+      "zh": "<div data-type=\"question-stem\">假设前排已选定，选出中排 2 人有多少种方法？</div>",
+      "text_en": "Assuming the front row has been selected, how many ways are there to choose the 2 people in the middle row?",
+      "text_zh": "假设前排已选定，选出中排 2 人有多少种方法？"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Assuming the first 2 rows have been selected, how many ways are there to choose the 2 people in the back row?</div>",
+      "zh": "<div data-type=\"question-stem\">假设前两排已选定，选出后排 2 人有多少种方法？</div>",
+      "text_en": "Assuming the first 2 rows have been selected, how many ways are there to choose the 2 people in the back row?",
+      "text_zh": "假设前两排已选定，选出后排 2 人有多少种方法？"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Using the Multiplication Rule for Counting and your answers to the earlier parts of this exercise, how many ways are there for your friends to sort yourselves into rows to board the roller coaster?</div>",
+      "zh": "<div data-type=\"question-stem\">利用计数乘法法则以及前面各小题的答案，你的朋友们把队伍分成三排登上过山车共有多少种方法？</div>",
+      "text_en": "Using the Multiplication Rule for Counting and your answers to the earlier parts of this exercise, how many ways are there for your friends to sort yourselves into rows to board the roller coaster?",
+      "text_zh": "利用计数乘法法则以及前面各小题的答案，你的朋友们把队伍分成三排登上过山车共有多少种方法？"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many different committees of 4 are possible, assuming all of the duties are shared equally?</div>",
+      "zh": "<div data-type=\"question-stem\">假设所有职责平均分担，共有多少种不同的 4 人委员会？</div>",
+      "text_en": "How many different committees of 4 are possible, assuming all of the duties are shared equally?",
+      "text_zh": "假设所有职责平均分担，共有多少种不同的 4 人委员会？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Instead of sharing responsibility equally, one person will be chosen to be the committee chair. How many different committees are possible? Count these by selecting a chair first, then selecting the remaining 3 members of the committee from the remaining club members and use the Multiplication Rule for Counting. Show your work.</div>",
+      "zh": "<div data-type=\"question-stem\">若不平均分担职责，而是选出一人担任委员会主席。共有多少种不同的委员会？请按先选主席、再从其余会员中选 3 名委员的顺序来数，并使用计数乘法法则。写出你的计算过程。</div>",
+      "text_en": "Instead of sharing responsibility equally, one person will be chosen to be the committee chair. How many different committees are possible? Count these by selecting a chair first, then selecting the remaining 3 members of the committee from the remaining club members and use the Multiplication Rule for Counting. Show your work.",
+      "text_zh": "若不平均分担职责，而是选出一人担任委员会主席。共有多少种不同的委员会？请按先选主席、再从其余会员中选 3 名委员的顺序来数，并使用计数乘法法则。写出你的计算过程。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Let’s count the number of committees with chairs a different way: First, choose 4 people for the committee (as in the first question), then choose 1 of the 4 to be chair. Show your work. Do you get the same number?</div>",
+      "zh": "<div data-type=\"question-stem\">换一种方法来数设有主席的委员会：先选出 4 人组成委员会（如第一问），再从这 4 人中选 1 人担任主席。写出计算过程，你得到的结果相同吗？</div>",
+      "text_en": "Let’s count the number of committees with chairs a different way: First, choose 4 people for the committee (as in the first question), then choose 1 of the 4 to be chair. Show your work. Do you get the same number?",
+      "text_zh": "换一种方法来数设有主席的委员会：先选出 4 人组成委员会（如第一问），再从这 4 人中选 1 人担任主席。写出计算过程，你得到的结果相同吗？"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many different ways are there to choose the white balls? Players who match these 5 numbers exactly (but not the Powerball) win $1 million.</div>",
+      "zh": "<div data-type=\"question-stem\">选出 5 个白球有多少种方法？恰好猜中这 5 个号码（但未猜中强力球）的玩家可赢得 100 万美元。</div>",
+      "text_en": "How many different ways are there to choose the white balls? Players who match these 5 numbers exactly (but not the Powerball) win $1 million.",
+      "text_zh": "选出 5 个白球有多少种方法？恰好猜中这 5 个号码（但未猜中强力球）的玩家可赢得 100 万美元。"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many ways are there to choose the Powerball? Players who correctly pick the Powerball win $4.</div>",
+      "zh": "<div data-type=\"question-stem\">选出强力球有多少种方法？正确猜中强力球的玩家可赢得 4 美元。</div>",
+      "text_en": "How many ways are there to choose the Powerball? Players who correctly pick the Powerball win $4.",
+      "text_zh": "选出强力球有多少种方法？正确猜中强力球的玩家可赢得 4 美元。"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many ways are there to play the game altogether? Players who match all 5 white balls and the Powerball win (or share) the grand prize. (The grand prize starts at $40 million; if no players win the grand prize, the value goes up for the next drawing. The highest value it has ever reached is $1.586 <i>billion</i>!) How many ways are there to fill out a single Powerball ticket?</div>",
+      "zh": "<div data-type=\"question-stem\">玩这个游戏共有多少种方法？玩家若同时猜中 5 个白球和强力球，即可赢得（或分享）头奖。（头奖起始金额为 4000 万美元；若无人中头奖，下一期金额会递增。历史最高曾达 15.86 <i>十亿</i>美元！）填写一张强力球彩票共有多少种方式？</div>",
+      "text_en": "How many ways are there to play the game altogether? Players who match all 5 white balls and the Powerball win (or share) the grand prize. (The grand prize starts at $40 million; if no players win the grand prize, the value goes up for the next drawing. The highest value it has ever reached is $1.586 billion !) How many ways are there to fill out a single Powerball ticket?",
+      "text_zh": "玩这个游戏共有多少种方法？玩家若同时猜中 5 个白球和强力球，即可赢得（或分享）头奖。（头奖起始金额为 4000 万美元；若无人中头奖，下一期金额会递增。历史最高曾达 15.86 十亿 美元！）填写一张强力球彩票共有多少种方式？"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You are in charge of programming for a music festival. The festival has a main stage, a secondary stage, and several smaller stages. There are 40 bands confirmed for the festival. Five of those will play the main stage, and 8 will play the secondary stage. How many ways are there for you to allocate bands to these 2 stages?</div>",
+      "zh": "<div data-type=\"question-stem\">你负责为一场音乐节安排演出。音乐节设主舞台、副舞台和若干小舞台，已确认有 40 支乐队参加，其中 5 支在主舞台演出、8 支在副舞台演出。把乐队分配到这两个舞台共有多少种方法？</div>",
+      "text_en": "You are in charge of programming for a music festival. The festival has a main stage, a secondary stage, and several smaller stages. There are 40 bands confirmed for the festival. Five of those will play the main stage, and 8 will play the secondary stage. How many ways are there for you to allocate bands to these 2 stages?",
+      "text_zh": "你负责为一场音乐节安排演出。音乐节设主舞台、副舞台和若干小舞台，已确认有 40 支乐队参加，其中 5 支在主舞台演出、8 支在副舞台演出。把乐队分配到这两个舞台共有多少种方法？"
+    }
+  ]
+}

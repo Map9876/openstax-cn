@@ -1,0 +1,575 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "7-10-the-binomial-distribution",
+  "title": {
+    "en": "7.10 The Binomial Distribution",
+    "zh": "7.10 二项分布"
+  },
+  "chapter": "",
+  "chapter_title": "7 Probability",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/7-10-the-binomial-distribution",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-10-the-binomial-distribution",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.10 The Binomial Distribution</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.10 二项分布</span></h2>",
+      "text_en": " 7.10 The Binomial Distribution",
+      "text_zh": "7.10 二项分布"
+    },
+    {
+      "id": "page_685f0750-5d11-4693-8bbf-97284946ff6d_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_685f0750-5d11-4693-8bbf-97284946ff6d_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.10</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">The Binomial Distribution</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_685f0750-5d11-4693-8bbf-97284946ff6d_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.10</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">二项分布</span></h2>",
+      "text_en": "7.10 The Binomial Distribution",
+      "text_zh": "7.10 二项分布"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A baseball diamond is shown with a game in progress. The pitcher is pitching the ball to a batter at home plate.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A baseball diamond is shown with a game in progress. The pitcher is pitching the ball to a batter at home plate.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cdccafe3cd07341f0927e304ac0d273cb96c00e7\" data-media-type=\"image/jpg\" alt=\"A baseball diamond is shown with a game in progress. The pitcher is pitching the ball to a batter at home plate.\" width=\"800\" height=\"371\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cdccafe3cd07341f0927e304ac0d273cb96c00e7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.45</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">If one baseball team has a 65% chance of beating another in any single game, what’s the likelihood that they win a best-of-seven series? (credit: “baseball game” by Britt Reints/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"若一支棒球队单场胜率为 65%，它在七战四胜制系列赛中获胜的可能性有多大\">\n    <button type=\"button\" aria-label=\"放大查看图片：若一支棒球队单场胜率为 65%，它在七战四胜制系列赛中获胜的可能性有多大\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cdccafe3cd07341f0927e304ac0d273cb96c00e7\" data-media-type=\"image/jpg\" alt=\"若一支棒球队单场胜率为 65%，它在七战四胜制系列赛中获胜的可能性有多大\" width=\"800\" height=\"371\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cdccafe3cd07341f0927e304ac0d273cb96c00e7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.45</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\"> 若一支棒球队对另一支球队单场胜率为 65%，它在七战四胜制系列赛中获胜的可能性有多大？（来源：Britt Reints/Flickr 的“baseball game”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.45 If one baseball team has a 65% chance of beating another in any single game, what’s the likelihood that they win a best-of-seven series? (credit: “baseball game” by Britt Reints/Flickr, CC BY 2.0)",
+      "text_zh": "图 7.45 若一支棒球队对另一支球队单场胜率为 65%，它在七战四胜制系列赛中获胜的可能性有多大？（来源：Britt Reints/Flickr 的“baseball game”，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Identify binomial experiments.</li>\n    <li>Use the binomial distribution to analyze binomial experiments.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    <li>识别二项实验。</li>\n    <li>用二项分布分析二项实验。</li></ol>",
+      "text_en": "Identify binomial experiments. Use the binomial distribution to analyze binomial experiments.",
+      "text_zh": "识别二项实验。 用二项分布分析二项实验。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">It’s time for the World Series, which determines the champion for this season in Major League Baseball. The scrappy Los Angeles Angels are facing the powerhouse Cincinnati Reds. Computer models put the chances of the Reds winning any single game against the Angels at about 65%. The World Series, as its name implies, isn’t just one game, though: it’s what’s known as a “best-of-seven” contest: the teams play each other repeatedly until one team wins 4 games (which could take up to 7 games total, if each team wins three of the first 6 matchups). If the Reds truly have a 65% chance of winning a single game, then the probability that they win the series should be greater than 65%. Exactly how much bigger?</p>",
+      "zh": "<p id=\"para-00002\">世界大赛开赛了，它将决出美国职业棒球大联盟本赛季的冠军。顽强拼搏的洛杉矶天使队（Los Angeles Angels）对阵实力强劲的辛辛那提红人队（Cincinnati Reds）。计算机模型估计红人队单场战胜天使队的概率约为 65%。不过，世界大赛顾名思义并非只打一场，而是所谓的「七战四胜制」：两队反复交手，直到有一队赢得 4 场（若前 6 场双方各胜 3 场，则最多打满 7 场）。若红人队单场胜率确实为 65%，那么他们赢下整个系列赛的概率应高于 65%。究竟高出多少？</p>",
+      "text_en": "It’s time for the World Series, which determines the champion for this season in Major League Baseball. The scrappy Los Angeles Angels are facing the powerhouse Cincinnati Reds. Computer models put the chances of the Reds winning any single game against the Angels at about 65%. The World Series, as its name implies, isn’t just one game, though: it’s what’s known as a “best-of-seven” contest: the teams play each other repeatedly until one team wins 4 games (which could take up to 7 games total, if each team wins three of the first 6 matchups). If the Reds truly have a 65% chance of winning a single game, then the probability that they win the series should be greater than 65%. Exactly how much bigger?",
+      "text_zh": "世界大赛开赛了，它将决出美国职业棒球大联盟本赛季的冠军。顽强拼搏的洛杉矶天使队（Los Angeles Angels）对阵实力强劲的辛辛那提红人队（Cincinnati Reds）。计算机模型估计红人队单场战胜天使队的概率约为 65%。不过，世界大赛顾名思义并非只打一场，而是所谓的「七战四胜制」：两队反复交手，直到有一队赢得 4 场（若前 6 场双方各胜 3 场，则最多打满 7 场）。若红人队单场胜率确实为 65%，那么他们赢下整个系列赛的概率应高于 65%。究竟高出多少？"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">If you have the patience for it, you could use a tree diagram like we used in <a href=\"7-9-conditional-probability-and-the-multiplication-rule\" class=\"autogenerated-content\" aria-label=\"Go to Example 7.33\" data-page-slug=\"7-9-conditional-probability-and-the-multiplication-rule\" data-page-uuid=\"7239783d-6c65-42b5-87f1-da126da632e7\" data-page-fragment=\"exam-00003\">Example 7.33</a> to trace out all of the possible outcomes, find all the related probabilities, and add up the ones that result in the Reds winning the series. Such a tree diagram would have <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msup><mn>2</mn><mn>7</mn></msup><mo>=</mo><mn>128</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup><mn>2</mn><mn>7</mn></msup><mo>=</mo><mn>128</mn></mrow></annotation-xml></semantics></math></span> final nodes, though, so the calculations would be very tedious. Fortunately, we have tools at our disposal that allow us to find these probabilities very quickly. This section will introduce those tools and explain their use.</p>",
+      "zh": "<p id=\"para-00003\">若有耐心，可以像<a href=\"7-9-conditional-probability-and-the-multiplication-rule\" class=\"autogenerated-content\" aria-label=\"Go to Example 7.33\" data-page-slug=\"7-9-conditional-probability-and-the-multiplication-rule\" data-page-uuid=\"7239783d-6c65-42b5-87f1-da126da632e7\" data-page-fragment=\"exam-00003\">例 7.33</a>那样用树形图列出所有可能结果，算出相应概率，再把红人队赢得系列赛的那些概率相加。但这样的树形图会有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msup><mn>2</mn><mn>7</mn></msup><mo>=</mo><mn>128</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup><mn>2</mn><mn>7</mn></msup><mo>=</mo><mn>128</mn></mrow></annotation-xml></semantics></math></span> 个末端结点，计算会非常繁琐。幸好我们有一些工具能迅速求出这些概率。本节将介绍这些工具并说明其用法。</p>",
+      "text_en": "If you have the patience for it, you could use a tree diagram like we used in Example 7.33 to trace out all of the possible outcomes, find all the related probabilities, and add up the ones that result in the Reds winning the series. Such a tree diagram would have 2 7 = 128 2 7 = 128 final nodes, though, so the calculations would be very tedious. Fortunately, we have tools at our disposal that allow us to find these probabilities very quickly. This section will introduce those tools and explain their use.",
+      "text_zh": "若有耐心，可以像 例 7.33 那样用树形图列出所有可能结果，算出相应概率，再把红人队赢得系列赛的那些概率相加。但这样的树形图会有 2 7 = 128 2 7 = 128 个末端结点，计算会非常繁琐。幸好我们有一些工具能迅速求出这些概率。本节将介绍这些工具并说明其用法。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Binomial Experiments</h3>",
+      "zh": "<h3 data-type=\"title\">二项实验</h3>",
+      "text_en": "Binomial Experiments",
+      "text_zh": "二项实验"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">The tools of this section apply to multistage experiments that satisfy some pretty specific criteria. Before we move on to the analysis, we need to introduce and explain those criteria so that we can recognize experiments that fall into this category. Experiments that satisfy each of these criteria are called <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">binomial experiments</span>. A binomial experiment is an experiment with a fixed number of repeated independent binomial trials, where each trial has the same probability of success.</p>",
+      "zh": "<p id=\"para-00004\">本节的工具适用于满足若干特定条件的多阶段实验。在分析之前，先引入并解释这些条件，以便识别属于这一类的实验。满足全部条件的实验称为<span data-type=\"term\" id=\"term-00001\" group-by=\"b\">二项实验</span>。二项实验是包含固定次数重复独立伯努利试验（成功/失败试验）的实验，且每次试验的成功概率相同。</p>",
+      "text_en": "The tools of this section apply to multistage experiments that satisfy some pretty specific criteria. Before we move on to the analysis, we need to introduce and explain those criteria so that we can recognize experiments that fall into this category. Experiments that satisfy each of these criteria are called binomial experiments . A binomial experiment is an experiment with a fixed number of repeated independent binomial trials, where each trial has the same probability of success.",
+      "text_zh": "本节的工具适用于满足若干特定条件的多阶段实验。在分析之前，先引入并解释这些条件，以便识别属于这一类的实验。满足全部条件的实验称为 二项实验 。二项实验是包含固定次数重复独立伯努利试验（成功/失败试验）的实验，且每次试验的成功概率相同。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Repeated Binomial Trials</h4>",
+      "zh": "<h4 data-type=\"title\">重复的伯努利试验</h4>",
+      "text_en": "Repeated Binomial Trials",
+      "text_zh": "重复的伯努利试验"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Independent Trials</h4>",
+      "zh": "<h4 data-type=\"title\">独立试验</h4>",
+      "text_en": "Independent Trials",
+      "text_zh": "独立试验"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Fixed Number of Trials</h4>",
+      "zh": "<h4 data-type=\"title\">固定试验次数</h4>",
+      "text_en": "Fixed Number of Trials",
+      "text_zh": "固定试验次数"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constant Probability</h4>",
+      "zh": "<h4 data-type=\"title\">概率恒定</h4>",
+      "text_en": "Constant Probability",
+      "text_zh": "概率恒定"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">The next criterion needed for binomial experiments is related to the independence of the trials. We must make sure that the probability of success in each trial is the same as the probability of success in every other trial.</p>",
+      "zh": "<p id=\"para-00008\">二项实验所需的下一个条件与试验的独立性有关：必须保证每次试验的成功概率与其他任何一次都相同。</p>",
+      "text_en": "The next criterion needed for binomial experiments is related to the independence of the trials. We must make sure that the probability of success in each trial is the same as the probability of success in every other trial.",
+      "text_zh": "二项实验所需的下一个条件与试验的独立性有关：必须保证每次试验的成功概率与其他任何一次都相同。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Binomial Experiments</h4>",
+      "zh": "<h4 data-type=\"title\">识别二项实验</h4>",
+      "text_en": "Identifying Binomial Experiments",
+      "text_zh": "识别二项实验"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Decide whether each of the following is a binomial experiment. For those that aren’t, identify which criterion or criteria are violated.</p>",
+      "zh": "<p id=\"para-00009\">判断下列每个情形是否为二项实验。若不是，指出违反了哪个或哪些条件。</p>",
+      "text_en": "Decide whether each of the following is a binomial experiment. For those that aren’t, identify which criterion or criteria are violated.",
+      "text_zh": "判断下列每个情形是否为二项实验。若不是，指出违反了哪个或哪些条件。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>You roll a standard 6-sided die 10 times and write down the number that appears each time.</li>\n    <li>You roll a standard 6-sided die 10 times and write down whether the die shows a 6 or not.</li>\n    <li>You roll a standard 6-sided die until you get a 6.</li>\n    <li>You roll a standard 6-sided die 10 times. On the first roll, we define “success” as rolling a 4 or greater. After the first roll, we define “success” as rolling a number greater than the result of the previous roll.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    <li>将一枚标准 6 面骰子掷 10 次，记录每次出现的点数。</li>\n    <li>将一枚标准 6 面骰子掷 10 次，记录是否出现 6 点。</li>\n    <li>反复掷一枚标准 6 面骰子，直到出现 6 点为止。</li>\n    <li>将一枚标准 6 面骰子掷 10 次。第一次掷出后，把「成功」定义为掷出 4 点或更大；此后把「成功」定义为掷出大于上一次结果的点数。</li></ol>",
+      "text_en": "You roll a standard 6-sided die 10 times and write down the number that appears each time. You roll a standard 6-sided die 10 times and write down whether the die shows a 6 or not. You roll a standard 6-sided die until you get a 6. You roll a standard 6-sided die 10 times. On the first roll, we define “success” as rolling a 4 or greater. After the first roll, we define “success” as rolling a number greater than the result of the previous roll.",
+      "text_zh": "将一枚标准 6 面骰子掷 10 次，记录每次出现的点数。 将一枚标准 6 面骰子掷 10 次，记录是否出现 6 点。 反复掷一枚标准 6 面骰子，直到出现 6 点为止。 将一枚标准 6 面骰子掷 10 次。第一次掷出后，把「成功」定义为掷出 4 点或更大；此后把「成功」定义为掷出大于上一次结果的点数。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Draw a card from a well-shuffled deck, note its suit, and replace it. Repeat this process 5 times.</div>",
+      "zh": "<div data-type=\"question-stem\">从洗匀的牌堆中抽一张牌，记下花色后放回。重复 5 次。</div>",
+      "text_en": "Draw a card from a well-shuffled deck, note its suit, and replace it. Repeat this process 5 times.",
+      "text_zh": "从洗匀的牌堆中抽一张牌，记下花色后放回。重复 5 次。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Draw 5 cards from a well-shuffled deck and count the number of <math alttext=\"♣\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♣</mo>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">从洗匀的牌堆中抽 5 张牌，数一数其中有多少张 <math alttext=\"♣\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♣</mo>\n  </mrow>\n</math>。</div>",
+      "text_en": "Draw 5 cards from a well-shuffled deck and count the number of ♣ .",
+      "text_zh": "从洗匀的牌堆中抽 5 张牌，数一数其中有多少张 ♣ 。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Draw a card from a well-shuffled deck, note whether it is a <math alttext=\"♣\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♣</mo>\n  </mrow>\n</math> or not, and replace it. Repeat this process 5 times.</div>",
+      "zh": "<div data-type=\"question-stem\">从洗匀的牌堆中抽一张牌，记下是否为 <math alttext=\"♣\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♣</mo>\n  </mrow>\n</math> 后放回。重复 5 次。</div>",
+      "text_en": "Draw a card from a well-shuffled deck, note whether it is a ♣ or not, and replace it. Repeat this process 5 times.",
+      "text_zh": "从洗匀的牌堆中抽一张牌，记下是否为 ♣ 后放回。重复 5 次。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Draw cards from a well-shuffled deck until you get a <math alttext=\"♣\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♣</mo>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">从洗匀的牌堆中逐张抽牌，直到抽到一张 <math alttext=\"♣\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♣</mo>\n  </mrow>\n</math>。</div>",
+      "text_en": "Draw cards from a well-shuffled deck until you get a ♣ .",
+      "text_zh": "从洗匀的牌堆中逐张抽牌，直到抽到一张 ♣ 。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Binomial Formula</h3>",
+      "zh": "<h3 data-type=\"title\">二项公式</h3>",
+      "text_en": "The Binomial Formula",
+      "text_zh": "二项公式"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">If we flip a coin 100 times, you might expect the number of heads to be around 50, but you probably wouldn’t be surprised if the actual number of heads was 47 or 52. What is the probability that the number of heads is exactly 50? Or falls between 45 and 55? It seems unlikely that we would get more than 70 heads. Exactly how unlikely is that?</p>",
+      "zh": "<p id=\"para-00011\">若抛一枚硬币 100 次，你预计正面次数大约在 50 次左右，但实际为 47 次或 52 次也不足为奇。正面恰好为 50 次的概率是多少？落在 45 到 55 次之间的概率是多少？正面超过 70 次似乎不太可能，究竟有多不可能？</p>",
+      "text_en": "If we flip a coin 100 times, you might expect the number of heads to be around 50, but you probably wouldn’t be surprised if the actual number of heads was 47 or 52. What is the probability that the number of heads is exactly 50? Or falls between 45 and 55? It seems unlikely that we would get more than 70 heads. Exactly how unlikely is that?",
+      "text_zh": "若抛一枚硬币 100 次，你预计正面次数大约在 50 次左右，但实际为 47 次或 52 次也不足为奇。正面恰好为 50 次的概率是多少？落在 45 到 55 次之间的概率是多少？正面超过 70 次似乎不太可能，究竟有多不可能？"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Each of these questions is a question about the number of successes in a binomial experiment (flip a coin 100 times, “success” is flipping heads). We could theoretically use the techniques we’ve seen in earlier sections to answer each of these, but the number of calculations we’d have to do is astronomical; just building the tree diagram that represents this situation is more than we could complete in a lifetime; it would have <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msup><mn>2</mn><mrow><mn>100</mn></mrow></msup><mo>≈</mo><mn>1.3</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mrow><mn>30</mn></mrow></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup><mn>2</mn><mrow><mn>100</mn></mrow></msup><mo>≈</mo><mn>1.3</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mrow><mn>30</mn></mrow></msup></mrow></annotation-xml></semantics></math></span> final nodes! To put that number in perspective, if we could draw 1,000 dots every second, and we started at the moment of the Big Bang, we’d currently be about 0.00000003% of the way to drawing out those final nodes. Luckily, there’s a shortcut called the Binomial Formula that allows us to get around doing all those calculations!</p>",
+      "zh": "<p id=\"para-00012\">这些问题都是关于二项实验中成功次数的问题（抛硬币 100 次，「成功」为掷出正面）。理论上可用前面各节学过的方法逐一回答，但所需计算量极其庞大：光是画出表示这一情形的树形图，一辈子也画不完，它会有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msup><mn>2</mn><mrow><mn>100</mn></mrow></msup><mo>≈</mo><mn>1.3</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mrow><mn>30</mn></mrow></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup><mn>2</mn><mrow><mn>100</mn></mrow></msup><mo>≈</mo><mn>1.3</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mrow><mn>30</mn></mrow></msup></mrow></annotation-xml></semantics></math></span> 个末端结点！换个角度感受这个数：若每秒能画 1,000 个点，从宇宙大爆炸那一刻开始画，到今天也只画完这些末端结点的约 0.00000003%。幸好有一个叫二项公式的捷径，让我们免去所有这些计算！</p>",
+      "text_en": "Each of these questions is a question about the number of successes in a binomial experiment (flip a coin 100 times, “success” is flipping heads). We could theoretically use the techniques we’ve seen in earlier sections to answer each of these, but the number of calculations we’d have to do is astronomical; just building the tree diagram that represents this situation is more than we could complete in a lifetime; it would have 2 100 ≈ 1.3 × 10 30 2 100 ≈ 1.3 × 10 30 final nodes! To put that number in perspective, if we could draw 1,000 dots every second, and we started at the moment of the Big Bang, we’d currently be about 0.00000003% of the way to drawing out those final nodes. Luckily, there’s a shortcut called the Binomial Formula that allows us to get around doing all those calculations!",
+      "text_zh": "这些问题都是关于二项实验中成功次数的问题（抛硬币 100 次，「成功」为掷出正面）。理论上可用前面各节学过的方法逐一回答，但所需计算量极其庞大：光是画出表示这一情形的树形图，一辈子也画不完，它会有 2 100 ≈ 1.3 × 10 30 2 100 ≈ 1.3 × 10 30 个末端结点！换个角度感受这个数：若每秒能画 1,000 个点，从宇宙大爆炸那一刻开始画，到今天也只画完这些末端结点的约 0.00000003%。幸好有一个叫二项公式的捷径，让我们免去所有这些计算！"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Binomial Formula: Suppose we have a binomial experiment with <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> trials and the probability of success in each trial is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>. Then:</p>",
+      "zh": "<p id=\"para-00013\">二项公式：设有一个二项实验，共进行 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 次试验，每次试验成功概率为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>。则：</p>",
+      "text_en": "Binomial Formula: Suppose we have a binomial experiment with n n trials and the probability of success in each trial is p p . Then:",
+      "text_zh": "二项公式：设有一个二项实验，共进行 n n 次试验，每次试验成功概率为 p p 。则："
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">We can use this formula to answer one of our questions about 100 coin flips. What is the probability of flipping exactly 50 heads? In this case, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow></annotation-xml></semantics></math></span>, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></annotation-xml></semantics></math></span>, and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo>=</mo><mn>50</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo>=</mo><mn>50</mn></mrow></annotation-xml></semantics></math></span>, so <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>flip 50 heads</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mmultiscripts><mi>C</mi><mprescripts></mprescripts><mn>100</mn><none></none></mmultiscripts><msub><mrow></mrow><mi>50</mi></msub><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>50</mn></mrow></msup><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>100</mn><mo>−</mo><mn>50</mn></mrow></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>flip 50 heads</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mmultiscripts><mi>C</mi><mprescripts></mprescripts><mn>100</mn><none></none></mmultiscripts><msub><mrow></mrow><mi>50</mi></msub><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>50</mn></mrow></msup><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>100</mn><mo>−</mo><mn>50</mn></mrow></msup></mrow></annotation-xml></semantics></math></span>. Unfortunately, many calculators will balk at this calculation; that first factor (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>100</mn></mrow></msub><msub><mi>C</mi><mrow><mn>50</mn></mrow></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>100</mn></mrow></msub><msub><mi>C</mi><mrow><mn>50</mn></mrow></msub></mrow></annotation-xml></semantics></math></span>) is an enormous number, and the other two factors are very close to zero. Even if your calculator can handle numbers that large or small, the arithmetic can create serious errors in rounding off.</p>",
+      "zh": "<p id=\"para-00014\">可用这个公式回答关于 100 次抛硬币的一个问题：恰好 50 次正面的概率是多少？此时 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow></annotation-xml></semantics></math></span>、<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></annotation-xml></semantics></math></span>、<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>a</mi><mo>=</mo><mn>50</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>a</mi><mo>=</mo><mn>50</mn></mrow></annotation-xml></semantics></math></span>，所以 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>flip 50 heads</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mmultiscripts><mi>C</mi><mprescripts></mprescripts><mn>100</mn><none></none></mmultiscripts><msub><mrow></mrow><mi>50</mi></msub><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>50</mn></mrow></msup><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>100</mn><mo>−</mo><mn>50</mn></mrow></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>flip 50 heads</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mmultiscripts><mi>C</mi><mprescripts></mprescripts><mn>100</mn><none></none></mmultiscripts><msub><mrow></mrow><mi>50</mi></msub><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>50</mn></mrow></msup><mo>×</mo><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mn>100</mn><mo>−</mo><mn>50</mn></mrow></msup></mrow></annotation-xml></semantics></math></span>。可惜许多计算器面对这个计算会报错：第一个因子（<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>100</mn></mrow></msub><msub><mi>C</mi><mrow><mn>50</mn></mrow></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>100</mn></mrow></msub><msub><mi>C</mi><mrow><mn>50</mn></mrow></msub></mrow></annotation-xml></semantics></math></span>）是极大的数，另两个因子又极接近 0。即使计算器能处理这样大或小的数，运算也可能带来严重的舍入误差。</p>",
+      "text_en": "We can use this formula to answer one of our questions about 100 coin flips. What is the probability of flipping exactly 50 heads? In this case, n = 100 n = 100 , p = 1 2 p = 1 2 , and a = 50 a = 50 , so P ( flip 50 heads ) = C 100 50 × ( 1 2 ) 50 × ( 1 − 1 2 ) 100 − 50 P ( flip 50 heads ) = C 100 50 × ( 1 2 ) 50 × ( 1 − 1 2 ) 100 − 50 . Unfortunately, many calculators will balk at this calculation; that first factor ( 100 C 50 100 C 50 ) is an enormous number, and the other two factors are very close to zero. Even if your calculator can handle numbers that large or small, the arithmetic can create serious errors in rounding off.",
+      "text_zh": "可用这个公式回答关于 100 次抛硬币的一个问题：恰好 50 次正面的概率是多少？此时 n = 100 n = 100 、 p = 1 2 p = 1 2 、 a = 50 a = 50 ，所以 P ( flip 50 heads ) = C 100 50 × ( 1 2 ) 50 × ( 1 − 1 2 ) 100 − 50 P ( flip 50 heads ) = C 100 50 × ( 1 2 ) 50 × ( 1 − 1 2 ) 100 − 50 。可惜许多计算器面对这个计算会报错：第一个因子（ 100 C 50 100 C 50 ）是极大的数，另两个因子又极接近 0。即使计算器能处理这样大或小的数，运算也可能带来严重的舍入误差。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Binomial Formula</h4>",
+      "zh": "<h4 data-type=\"title\">使用二项公式</h4>",
+      "text_en": "Using the Binomial Formula",
+      "text_zh": "使用二项公式"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>Find the probability of rolling a standard 6-sided die 4 times and getting exactly one 6 <em data-effect=\"italics\">without using technology</em>.</li>\n    <li>Find the probability of rolling a standard 6-sided die 60 times and getting exactly ten 6s using technology.</li>\n    <li>Find the probability of rolling a standard 6-sided die 60 times and getting exactly eight 6s using technology.</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n    <li>求将一枚标准 6 面骰子掷 4 次恰好得到一个 6 点的概率 <em data-effect=\"italics\">, 不使用技术工具</em>。</li>\n    <li>使用技术工具求将一枚标准 6 面骰子掷 60 次恰好得到十个 6 点的概率。</li>\n    <li>使用技术工具求将一枚标准 6 面骰子掷 60 次恰好得到八个 6 点的概率。</li></ol>",
+      "text_en": "Find the probability of rolling a standard 6-sided die 4 times and getting exactly one 6 without using technology . Find the probability of rolling a standard 6-sided die 60 times and getting exactly ten 6s using technology. Find the probability of rolling a standard 6-sided die 60 times and getting exactly eight 6s using technology.",
+      "text_zh": "求将一枚标准 6 面骰子掷 4 次恰好得到一个 6 点的概率 , 不使用技术工具 。 使用技术工具求将一枚标准 6 面骰子掷 60 次恰好得到十个 6 点的概率。 使用技术工具求将一枚标准 6 面骰子掷 60 次恰好得到八个 6 点的概率。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You roll the die 10 times and get exactly four 2s.</div>",
+      "zh": "<div data-type=\"question-stem\">你掷骰子 10 次，恰好得到四个 2 点。</div>",
+      "text_en": "You roll the die 10 times and get exactly four 2s.",
+      "text_zh": "你掷骰子 10 次，恰好得到四个 2 点。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You roll the die 20 times and get exactly four 2s.</div>",
+      "zh": "<div data-type=\"question-stem\">你掷骰子 20 次，恰好得到四个 2 点。</div>",
+      "text_en": "You roll the die 20 times and get exactly four 2s.",
+      "text_zh": "你掷骰子 20 次，恰好得到四个 2 点。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You roll the die 30 times and get exactly four 2s.</div>",
+      "zh": "<div data-type=\"question-stem\">你掷骰子 30 次，恰好得到四个 2 点。</div>",
+      "text_en": "You roll the die 30 times and get exactly four 2s.",
+      "text_zh": "你掷骰子 30 次，恰好得到四个 2 点。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Binomial Distribution</h3>",
+      "zh": "<h3 data-type=\"title\">二项分布</h3>",
+      "text_en": "The Binomial Distribution",
+      "text_zh": "二项分布"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">If we are interested in the probability of more than just a single outcome in a binomial experiment, it’s helpful to think of the Binomial Formula as a function, whose input is the number of successes and whose output is the probability of observing that many successes. Generally, for a small number of trials, we’ll give that function in table form, with a complete list of the possible outcomes in one column and the probability in the other.</p>",
+      "zh": "<p id=\"para-00017\">若我们关心的不只是单个结果的概率，把二项公式看成一个函数会有帮助：输入成功次数，输出恰好观察到该成功次数的概率。通常试验次数较少时，我们以表格形式给出该函数，一列列出所有可能结果，另一列给出对应概率。</p>",
+      "text_en": "If we are interested in the probability of more than just a single outcome in a binomial experiment, it’s helpful to think of the Binomial Formula as a function, whose input is the number of successes and whose output is the probability of observing that many successes. Generally, for a small number of trials, we’ll give that function in table form, with a complete list of the possible outcomes in one column and the probability in the other.",
+      "text_zh": "若我们关心的不只是单个结果的概率，把二项公式看成一个函数会有帮助：输入成功次数，输出恰好观察到该成功次数的概率。通常试验次数较少时，我们以表格形式给出该函数，一列列出所有可能结果，另一列给出对应概率。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">For example, suppose Kristen is practicing her basketball free throws. Assume Kristen always makes 82% of those shots. If she attempts 5 free throws, then the Binomial Formula gives us these probabilities:</p>",
+      "zh": "<p id=\"para-00018\">例如，假设克里斯汀（Kristen）正在练习篮球罚球。假定她每次罚球命中率恒为 82%。若她罚 5 次，二项公式给出如下概率：</p>",
+      "text_en": "For example, suppose Kristen is practicing her basketball free throws. Assume Kristen always makes 82% of those shots. If she attempts 5 free throws, then the Binomial Formula gives us these probabilities:",
+      "text_zh": "例如，假设克里斯汀（Kristen）正在练习篮球罚球。假定她每次罚球命中率恒为 82%。若她罚 5 次，二项公式给出如下概率："
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">A table that lists all possible outcomes of an experiment along with the probabilities of those outcomes is an example of a <span data-type=\"term\" id=\"term-00004\" group-by=\"p\">probability density function</span> (PDF). A PDF may also be a formula that you can use to find the probability of any outcome of an experiment.</p>",
+      "zh": "<p id=\"para-00019\">列出实验所有可能结果及其概率的表格称为<span data-type=\"term\" id=\"term-00004\" group-by=\"p\">概率密度函数</span>（PDF）。PDF 也可以是一个公式，用来求实验任一结果的概率。</p>",
+      "text_en": "A table that lists all possible outcomes of an experiment along with the probabilities of those outcomes is an example of a probability density function (PDF). A PDF may also be a formula that you can use to find the probability of any outcome of an experiment.",
+      "text_zh": "列出实验所有可能结果及其概率的表格称为 概率密度函数 （PDF）。PDF 也可以是一个公式，用来求实验任一结果的概率。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">If we want to know the probability of a range of outcomes, we could add up the corresponding probabilities. Going back to Kristen’s free throws, we can find the probability that she makes 3 or fewer of her 5 attempts by adding up the probabilities associated with the corresponding outcomes (in this case: 0, 1, 2, or 3):</p>",
+      "zh": "<p id=\"para-00021\">若想知道某一结果范围的概率，只需把相应概率相加。回到克里斯汀的罚球，可把 0、1、2、3 次命中的概率相加，求出 5 次中命中 3 次或更少的概率：</p>",
+      "text_en": "If we want to know the probability of a range of outcomes, we could add up the corresponding probabilities. Going back to Kristen’s free throws, we can find the probability that she makes 3 or fewer of her 5 attempts by adding up the probabilities associated with the corresponding outcomes (in this case: 0, 1, 2, or 3):",
+      "text_zh": "若想知道某一结果范围的概率，只需把相应概率相加。回到克里斯汀的罚球，可把 0、1、2、3 次命中的概率相加，求出 5 次中命中 3 次或更少的概率："
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">The probability that the outcome of an experiment is less than or equal to a given number is called a <em data-effect=\"italics\">cumulative probability</em>. A table of the cumulative probabilities of all possible outcomes of an experiment is an example of a <span data-type=\"term\" id=\"term-00005\" group-by=\"c\">cumulative distribution function</span> (CDF). A CDF may also be a formula that you can use to find those cumulative probabilities.</p>",
+      "zh": "<p id=\"para-00022\">实验结局小于或等于某个给定数的概率称为<em data-effect=\"italics\">累积概率</em>。列出实验所有可能结果的累积概率的表格称为<span data-type=\"term\" id=\"term-00005\" group-by=\"c\">累积分布函数</span>（CDF）。CDF 也可以是用于求这些累积概率的公式。</p>",
+      "text_en": "The probability that the outcome of an experiment is less than or equal to a given number is called a cumulative probability . A table of the cumulative probabilities of all possible outcomes of an experiment is an example of a cumulative distribution function (CDF). A CDF may also be a formula that you can use to find those cumulative probabilities.",
+      "text_zh": "实验结局小于或等于某个给定数的概率称为 累积概率 。列出实验所有可能结果的累积概率的表格称为 累积分布函数 （CDF）。CDF 也可以是用于求这些累积概率的公式。"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Here are the PDF and CDF for Kristen’s free throws:</p>",
+      "zh": "<p id=\"para-00024\">下面是克里斯汀罚球的 PDF 与 CDF：</p>",
+      "text_en": "Here are the PDF and CDF for Kristen’s free throws:",
+      "text_zh": "下面是克里斯汀罚球的 PDF 与 CDF："
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Binomial CDF</h4>",
+      "zh": "<h4 data-type=\"title\">使用二项 CDF</h4>",
+      "text_en": "Using the Binomial CDF",
+      "text_zh": "使用二项 CDF"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">Suppose we are about to flip a fair coin 50 times. Let <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>H</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>H</mi></annotation-xml></semantics></math></span> represent the number of heads that result from those flips. Use technology to find the following:</p>",
+      "zh": "<p id=\"para-00026\">假设我们即将抛一枚均匀硬币 50 次。设 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>H</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>H</mi></annotation-xml></semantics></math></span> 表示这 50 次抛掷中正面出现的次数。用技术工具求下列各式：</p>",
+      "text_en": "Suppose we are about to flip a fair coin 50 times. Let H H represent the number of heads that result from those flips. Use technology to find the following:",
+      "text_zh": "假设我们即将抛一枚均匀硬币 50 次。设 H H 表示这 50 次抛掷中正面出现的次数。用技术工具求下列各式："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≤</mo><mn>22</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≤</mo><mn>22</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&lt;</mo><mn>26</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&lt;</mo><mn>26</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&gt;</mo><mn>28</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&gt;</mo><mn>28</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≥</mo><mn>20</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≥</mo><mn>20</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mn>20</mn><mo>&lt;</mo><mi>H</mi><mo>&lt;</mo><mn>25</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mn>20</mn><mo>&lt;</mo><mi>H</mi><mo>&lt;</mo><mn>25</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≤</mo><mn>22</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≤</mo><mn>22</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&lt;</mo><mn>26</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&lt;</mo><mn>26</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&gt;</mo><mn>28</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>&gt;</mo><mn>28</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≥</mo><mn>20</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>H</mi><mo>≥</mo><mn>20</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mn>20</mn><mo>&lt;</mo><mi>H</mi><mo>&lt;</mo><mn>25</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mn>20</mn><mo>&lt;</mo><mi>H</mi><mo>&lt;</mo><mn>25</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "P ( H ≤ 22 ) P ( H ≤ 22 ) P ( H &lt; 26 ) P ( H &lt; 26 ) P ( H &gt; 28 ) P ( H &gt; 28 ) P ( H ≥ 20 ) P ( H ≥ 20 ) P ( 20 &lt; H &lt; 25 ) P ( 20 &lt; H &lt; 25 )",
+      "text_zh": "P ( H ≤ 22 ) P ( H ≤ 22 ) P ( H &lt; 26 ) P ( H &lt; 26 ) P ( H &gt; 28 ) P ( H &gt; 28 ) P ( H ≥ 20 ) P ( H ≥ 20 ) P ( 20 &lt; H &lt; 25 ) P ( 20 &lt; H &lt; 25 )"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Finally, we can answer the question posed at the <a href=\"7-10-the-binomial-distribution#sect-00001\" aria-label=\"Go to beginning of this section\">beginning of this section</a>. Remember that the Reds are facing the Angels in the World Series, which is won by the team who is first to win 4 games. The Reds have a 65% chance to win any game against the Angels. So, what is the probability that the Reds win the World Series? At first glance, this is not a binomial experiment: The number of games played is not fixed, since the series ends as soon as one team wins 4 games. However, we can extend this situation to a binomial experiment: Let’s assume that 7 games are always played in the World Series, and the winner is the team who wins more games. In a way, this is what happens in reality; it’s as though the first team to lose 4 games (and thus cannot win more than the other team) forfeits the rest of their games. So, we can treat the actual World Series as a binomial experiment with seven trials. If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>W</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>W</mi></annotation-xml></semantics></math></span> is the number of games won by the Reds, the probability that the Reds win the World Series is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mo>≥</mo><mn>4</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mo>≥</mo><mn>4</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span>. Using the techniques from the last example, we get <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>Reds win the series</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.8002</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>Reds win the series</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.8002</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00028\">最后，可以回答<a href=\"7-10-the-binomial-distribution#sect-00001\" aria-label=\"前往本节开头\">本节开头</a>提出的问题。红人队与天使队在世界大赛交锋，先赢 4 场者夺冠。红人队对天使队单场胜率为 65%。那么红人队赢得世界大赛的概率是多少？乍看之下这不是二项实验：比赛场数不固定，因为一队赢满 4 场系列赛即告结束。不过，可以把这一情形扩展成二项实验：假定世界大赛总是打满 7 场，赢下更多场次者胜。在某种意义上，这与现实一致：先输 4 场（因而不可能反超）的球队相当于放弃了余下比赛。因此可把实际的世界大赛视为 7 次试验的二项实验。若 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>W</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>W</mi></annotation-xml></semantics></math></span> 是红人队获胜场数，则红人队夺冠的概率为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mo>≥</mo><mn>4</mn><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mo>≥</mo><mn>4</mn><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span>。用上一个例子的方法可得 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>Reds win the series</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.8002</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mtext>Reds win the series</mtext><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.8002</mn></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "Finally, we can answer the question posed at the beginning of this section . Remember that the Reds are facing the Angels in the World Series, which is won by the team who is first to win 4 games. The Reds have a 65% chance to win any game against the Angels. So, what is the probability that the Reds win the World Series? At first glance, this is not a binomial experiment: The number of games played is not fixed, since the series ends as soon as one team wins 4 games. However, we can extend this situation to a binomial experiment: Let’s assume that 7 games are always played in the World Series, and the winner is the team who wins more games. In a way, this is what happens in reality; it’s as though the first team to lose 4 games (and thus cannot win more than the other team) forfeits the rest of their games. So, we can treat the actual World Series as a binomial experiment with seven trials. If W W is the number of games won by the Reds, the probability that the Reds win the World Series is P ( W ≥ 4 ) P ( W ≥ 4 ) . Using the techniques from the last example, we get P ( Reds win the series ) = 0.8002 P ( Reds win the series ) = 0.8002 .",
+      "text_zh": "最后，可以回答 本节开头 提出的问题。红人队与天使队在世界大赛交锋，先赢 4 场者夺冠。红人队对天使队单场胜率为 65%。那么红人队赢得世界大赛的概率是多少？乍看之下这不是二项实验：比赛场数不固定，因为一队赢满 4 场系列赛即告结束。不过，可以把这一情形扩展成二项实验：假定世界大赛总是打满 7 场，赢下更多场次者胜。在某种意义上，这与现实一致：先输 4 场（因而不可能反超）的球队相当于放弃了余下比赛。因此可把实际的世界大赛视为 7 次试验的二项实验。若 W W 是红人队获胜场数，则红人队夺冠的概率为 P ( W ≥ 4 ) P ( W ≥ 4 ) 。用上一个例子的方法可得 P ( Reds win the series ) = 0.8002 P ( Reds win the series ) = 0.8002 。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Abraham de Moivre</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">   &lt;span class=\"os-subtitle-label\"&gt;亚伯拉罕·德·莫阿弗&lt;/span&gt;</span></h4>",
+      "text_en": "Abraham de Moivre",
+      "text_zh": "&lt;span class=\"os-subtitle-label\"&gt;亚伯拉罕·德·莫阿弗&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If you roll the die 5 times and note the color showing on each roll, is this a binomial experiment?</div>",
+      "zh": "<div data-type=\"question-stem\">若将骰子掷 5 次并记录每次朝上的颜色，这是二项实验吗？</div>",
+      "text_en": "If you roll the die 5 times and note the color showing on each roll, is this a binomial experiment?",
+      "text_zh": "若将骰子掷 5 次并记录每次朝上的颜色，这是二项实验吗？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If you roll the die 5 times and count the number times you roll a green face, is this a binomial experiment?</div>",
+      "zh": "<div data-type=\"question-stem\">若将骰子掷 5 次并数出掷出绿色面的次数，这是二项实验吗？</div>",
+      "text_en": "If you roll the die 5 times and count the number times you roll a green face, is this a binomial experiment?",
+      "text_zh": "若将骰子掷 5 次并数出掷出绿色面的次数，这是二项实验吗？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If you count how many times you roll the die until you get a blue face, is this a binomial experiment?</div>",
+      "zh": "<div data-type=\"question-stem\">若一直掷骰子直到出现蓝色面，数一数掷了多少次，这是二项实验吗？</div>",
+      "text_en": "If you count how many times you roll the die until you get a blue face, is this a binomial experiment?",
+      "text_zh": "若一直掷骰子直到出现蓝色面，数一数掷了多少次，这是二项实验吗？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P(O \\leq 7)\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>O</mi>\n  <mo>≤<!-- &#8804; --></mo>\n  <mn>7</mn>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P(O \\leq 7)\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>O</mi>\n  <mo>≤<!-- &#8804; --></mo>\n  <mn>7</mn>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( O ≤ 7 )",
+      "text_zh": "P ( O ≤ 7 )"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P(G = 5)\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>G</mi>\n  <mo>=</mo>\n  <mn>5</mn>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P(G = 5)\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>G</mi>\n  <mo>=</mo>\n  <mn>5</mn>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( G = 5 )",
+      "text_zh": "P ( G = 5 )"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"P(1 \\leq B \\leq 4)\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>≤<!-- &#8804; --></mo>\n  <mi>B</mi>\n  <mo>≤<!-- &#8804; --></mo>\n  <mn>4</mn>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"P(1 \\leq B \\leq 4)\">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>≤<!-- &#8804; --></mo>\n  <mi>B</mi>\n  <mo>≤<!-- &#8804; --></mo>\n  <mn>4</mn>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "P ( 1 ≤ B ≤ 4 )",
+      "text_zh": "P ( 1 ≤ B ≤ 4 )"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 7.10 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">   &lt;span class=\"os-text\"&gt;7.10 节 习题&lt;/span&gt;</span></h3>",
+      "text_en": "Section 7.10 Exercises",
+      "text_zh": "&lt;span class=\"os-text\"&gt;7.10 节 习题&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A golfer practices putts from 1 foot, 2 feet, 3 feet, 4 feet, and 5 feet; “success” is defined as making the putt.</div>",
+      "zh": "<div data-type=\"question-stem\">一位高尔夫球手分别在 1 英尺、2 英尺、3 英尺、4 英尺和 5 英尺处练习推杆；「成功」定义为推球入洞。</div>",
+      "text_en": "A golfer practices putts from 1 foot, 2 feet, 3 feet, 4 feet, and 5 feet; “success” is defined as making the putt.",
+      "text_zh": "一位高尔夫球手分别在 1 英尺、2 英尺、3 英尺、4 英尺和 5 英尺处练习推杆；「成功」定义为推球入洞。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A game designer rolls a pair of dice 100 times and counts the number of times the sum is at least 10.</div>",
+      "zh": "<div data-type=\"question-stem\">一名游戏设计师掷一对骰子 100 次，记录点数之和至少为 10 的次数。</div>",
+      "text_en": "A game designer rolls a pair of dice 100 times and counts the number of times the sum is at least 10.",
+      "text_zh": "一名游戏设计师掷一对骰子 100 次，记录点数之和至少为 10 的次数。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A student who is completely unprepared for a multiple-choice pop quiz guesses on all 10 questions. There are 4 choices for each of the first 5 questions and 5 choices for each of the last 5 questions. “Success” is defined as answering the question correctly.</div>",
+      "zh": "<div data-type=\"question-stem\">一名对随堂选择题测验毫无准备的学生，10 道题全靠猜。前 5 题各有 4 个选项，后 5 题各有 5 个选项。「成功」定义为答对。</div>",
+      "text_en": "A student who is completely unprepared for a multiple-choice pop quiz guesses on all 10 questions. There are 4 choices for each of the first 5 questions and 5 choices for each of the last 5 questions. “Success” is defined as answering the question correctly.",
+      "text_zh": "一名对随堂选择题测验毫无准备的学生，10 道题全靠猜。前 5 题各有 4 个选项，后 5 题各有 5 个选项。「成功」定义为答对。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A baseball player is practicing pitching; he throws pitches until he gets 50 strikes.</div>",
+      "zh": "<div data-type=\"question-stem\">一名棒球运动员练习投球，一直投到取得 50 次好球为止。</div>",
+      "text_en": "A baseball player is practicing pitching; he throws pitches until he gets 50 strikes.",
+      "text_zh": "一名棒球运动员练习投球，一直投到取得 50 次好球为止。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A statistician stops 20 college students at random outside a dining hall and notes their class year.</div>",
+      "zh": "<div data-type=\"question-stem\">一位统计学家在食堂外随机拦下 20 名大学生，记录他们的年级。</div>",
+      "text_en": "A statistician stops 20 college students at random outside a dining hall and notes their class year.",
+      "text_zh": "一位统计学家在食堂外随机拦下 20 名大学生，记录他们的年级。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">An employee at a bowling alley watches each patron’s first ball and counts how many are strikes over the course of his shift.</div>",
+      "zh": "<div data-type=\"question-stem\">保龄球馆的一名员工观察每位顾客的第一球，并在一个班次内统计全中的次数。</div>",
+      "text_en": "An employee at a bowling alley watches each patron’s first ball and counts how many are strikes over the course of his shift.",
+      "text_zh": "保龄球馆的一名员工观察每位顾客的第一球，并在一个班次内统计全中的次数。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> best-of-5 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 五战三胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 51 % best-of-5 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 51 % 五战三胜制系列赛"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> best-of-7 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 七战四胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 51 % best-of-7 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 51 % 七战四胜制系列赛"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> best-of-15 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 十五战八胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 51 % best-of-15 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 51 % 十五战八胜制系列赛"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math>, best-of-31 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 三十一战十六胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 51 % , best-of-31 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 51 % 三十一战十六胜制系列赛"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math>, best-of-101 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 51\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>51</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 一百零一战五十一胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 51 % , best-of-101 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 51 % 一百零一战五十一胜制系列赛"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math>, best-of-5 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 五战三胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 60 % , best-of-5 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 60 % 五战三胜制系列赛"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math>, best-of-7 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 七战四胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 60 % , best-of-7 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 60 % 七战四胜制系列赛"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math>, best-of-15 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 十五战八胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 60 % , best-of-15 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 60 % 十五战八胜制系列赛"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math>, best-of-31 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 三十一战十六胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 60 % , best-of-31 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 60 % 三十一战十六胜制系列赛"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math>, best-of-101 series</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"P({\\text{Team A wins a single game against Team B}}) = 60\\% \">\n  <mi>P</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>Team A wins a single game against Team B</mtext>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>60</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math> 一百零一战五十一胜制系列赛</div>",
+      "text_en": "P ( Team A wins a single game against Team B ) = 60 % , best-of-101 series",
+      "text_zh": "P ( Team A wins a single game against Team B ) = 60 % 一百零一战五十一胜制系列赛"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Give the table of the PDF for flipping a fair coin 5 times and counting the heads. Do the calculations without using technology.</div>",
+      "zh": "<div data-type=\"question-stem\">给出抛均匀硬币 5 次并统计正面次数的 PDF 表。不使用技术工具进行计算。</div>",
+      "text_en": "Give the table of the PDF for flipping a fair coin 5 times and counting the heads. Do the calculations without using technology.",
+      "text_zh": "给出抛均匀硬币 5 次并统计正面次数的 PDF 表。不使用技术工具进行计算。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Give the table of the CDF for flipping a fair coin 5 times and counting the heads. Do the calculations without using technology.</div>",
+      "zh": "<div data-type=\"question-stem\">给出抛均匀硬币 5 次并统计正面次数的 CDF 表。不使用技术工具进行计算。</div>",
+      "text_en": "Give the table of the CDF for flipping a fair coin 5 times and counting the heads. Do the calculations without using technology.",
+      "text_zh": "给出抛均匀硬币 5 次并统计正面次数的 CDF 表。不使用技术工具进行计算。"
+    }
+  ]
+}

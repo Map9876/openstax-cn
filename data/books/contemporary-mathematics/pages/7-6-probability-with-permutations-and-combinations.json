@@ -1,0 +1,471 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "7-6-probability-with-permutations-and-combinations",
+  "title": {
+    "en": "7.6 Probability with Permutations and Combinations",
+    "zh": "7.6 用排列与组合计算概率"
+  },
+  "chapter": "",
+  "chapter_title": "7 Probability",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/7-6-probability-with-permutations-and-combinations",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-6-probability-with-permutations-and-combinations",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.6 Probability with Permutations and Combinations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.6 用排列与组合计算概率</span></h2>",
+      "text_en": " 7.6 Probability with Permutations and Combinations",
+      "text_zh": "7.6 用排列与组合计算概率"
+    },
+    {
+      "id": "page_ef695a74-50c5-41a2-b843-0499142ba4ec_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_ef695a74-50c5-41a2-b843-0499142ba4ec_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Probability with Permutations and Combinations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_ef695a74-50c5-41a2-b843-0499142ba4ec_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">用排列与组合计算概率</span></h2>",
+      "text_en": "7.6 Probability with Permutations and Combinations",
+      "text_zh": "7.6 用排列与组合计算概率"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A box of numbered bingo balls is sitting on a table.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A box of numbered bingo balls is sitting on a table.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2502a4bd010fd1ee85ff87784cbf39cf9d7ef9ac\" data-media-type=\"image/jpg\" alt=\"A box of numbered bingo balls is sitting on a table.\" width=\"433\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2502a4bd010fd1ee85ff87784cbf39cf9d7ef9ac\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.32</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Bingo and many lottery games depend on selecting one or more numbers at random from a list; often this is done by drawing numbered balls from a bin. (credit: “Redundant Bingo Balls” by Greg Clarke/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"桌上放着一盒编号的宾果球\">\n      <button type=\"button\" aria-label=\"放大查看图片：桌上放着一盒编号的宾果球\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2502a4bd010fd1ee85ff87784cbf39cf9d7ef9ac\" data-media-type=\"image/jpg\" alt=\"桌上放着一盒编号的宾果球\" width=\"433\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2502a4bd010fd1ee85ff87784cbf39cf9d7ef9ac\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.32</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\"> 宾果和许多彩票游戏都要从一串号码中随机选取一个或多个号码，通常是从容器中抽出带编号的球。（来源：Greg Clarke/Flickr 的“Redundant Bingo Balls”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.32 Bingo and many lottery games depend on selecting one or more numbers at random from a list; often this is done by drawing numbered balls from a bin. (credit: “Redundant Bingo Balls” by Greg Clarke/Flickr, CC BY 2.0)",
+      "text_zh": "图 7.32 宾果和许多彩票游戏都要从一串号码中随机选取一个或多个号码，通常是从容器中抽出带编号的球。（来源：Greg Clarke/Flickr 的“Redundant Bingo Balls”，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n      <li>Calculate probabilities with permutations.</li>\n      <li>Calculate probabilities with combinations.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n      <li>用排列计算概率。</li>\n      <li>用组合计算概率。</li></ol>",
+      "text_en": "Calculate probabilities with permutations. Calculate probabilities with combinations.",
+      "text_zh": "用排列计算概率。 用组合计算概率。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In our earlier discussion of theoretical probabilities, the first step we took was to write out the sample space for the experiment in question. For many experiments, that method just isn’t practical. For example, we might want to find the probability of drawing a particular 5-card poker hand. Since there are 52 cards in a deck and the order of cards doesn’t matter, the sample space for this experiment has <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>52</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub><mo>=</mo><mn>2,598,960</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>52</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub><mo>=</mo><mn>2,598,960</mn></mrow></annotation-xml></semantics></math></span> possible 5-card hands. Even if we had the patience and space to write them all out, sorting through the results to find the outcomes that fall in our event would be just as tedious.</p>",
+      "zh": "<p id=\"para-00002\">前面讨论理论概率时，第一步是把所考察实验的样本空间一一写出来。但对许多实验而言，这种做法并不现实。例如，我们想求抽到某一手特定 5 张扑克牌的概率。由于一副牌有 52 张且牌的顺序无关紧要，该实验的样本空间包含 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mrow><mn>52</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub><mo>=</mo><mn>2,598,960</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mrow><mn>52</mn></mrow></msub><msub><mi>C</mi><mn>5</mn></msub><mo>=</mo><mn>2,598,960</mn></mrow></annotation-xml></semantics></math></span> 种可能的 5 张手牌。即使我们有耐心也有空间把它们全部列出，再从中筛出属于所关心事件的结果也同样繁琐。</p>",
+      "text_en": "In our earlier discussion of theoretical probabilities, the first step we took was to write out the sample space for the experiment in question. For many experiments, that method just isn’t practical. For example, we might want to find the probability of drawing a particular 5-card poker hand. Since there are 52 cards in a deck and the order of cards doesn’t matter, the sample space for this experiment has 52 C 5 = 2,598,960 52 C 5 = 2,598,960 possible 5-card hands. Even if we had the patience and space to write them all out, sorting through the results to find the outcomes that fall in our event would be just as tedious.",
+      "text_zh": "前面讨论理论概率时，第一步是把所考察实验的样本空间一一写出来。但对许多实验而言，这种做法并不现实。例如，我们想求抽到某一手特定 5 张扑克牌的概率。由于一副牌有 52 张且牌的顺序无关紧要，该实验的样本空间包含 52 C 5 = 2,598,960 52 C 5 = 2,598,960 种可能的 5 张手牌。即使我们有耐心也有空间把它们全部列出，再从中筛出属于所关心事件的结果也同样繁琐。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Luckily, the formula for theoretical probabilities doesn’t require us to know every outcome in the sample space; we just need to know how many outcomes there are. In this section, we’ll apply the techniques we learned earlier in the chapter (<a href=\"7-1-the-multiplication-rule-for-counting\" aria-label=\"Go to The Multiplication Rule for Counting\" data-page-slug=\"7-1-the-multiplication-rule-for-counting\" data-page-uuid=\"b5e580f0-a790-41e0-a8b8-00aca1ad4932\" data-page-fragment=\"sect-00001\">The Multiplication Rule for Counting</a>, permutations, and combinations) to compute probabilities.</p>",
+      "zh": "<p id=\"para-00011\">幸运的是，理论概率公式并不要求我们知道样本空间中的每一个结果，只需知道结果总数即可。本节将运用本章前面学过的方法（<a href=\"7-1-the-multiplication-rule-for-counting\" aria-label=\"前往计数乘法法则\" data-page-slug=\"7-1-the-multiplication-rule-for-counting\" data-page-uuid=\"b5e580f0-a790-41e0-a8b8-00aca1ad4932\" data-page-fragment=\"sect-00001\">计数乘法法则</a>、排列与组合）来计算概率。</p>",
+      "text_en": "Luckily, the formula for theoretical probabilities doesn’t require us to know every outcome in the sample space; we just need to know how many outcomes there are. In this section, we’ll apply the techniques we learned earlier in the chapter ( The Multiplication Rule for Counting , permutations, and combinations) to compute probabilities.",
+      "text_zh": "幸运的是，理论概率公式并不要求我们知道样本空间中的每一个结果，只需知道结果总数即可。本节将运用本章前面学过的方法（ 计数乘法法则 、排列与组合）来计算概率。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Permutations to Compute Probabilities</h3>",
+      "zh": "<h3 data-type=\"title\">用排列计算概率</h3>",
+      "text_en": "Using Permutations to Compute Probabilities",
+      "text_zh": "用排列计算概率"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Recall that we can use permutations to count how many ways there are to put a number of items from a list in order. If we’re looking at an experiment whose sample space looks like an ordered list, then permutations can help us to find the right probabilities.</p>",
+      "zh": "<p id=\"para-00003\">回想一下，排列可用来计算把若干对象按顺序排列的方法数。若所考察实验的样本空间看起来是一个有序列表，排列就能帮我们求出相应的概率。</p>",
+      "text_en": "Recall that we can use permutations to count how many ways there are to put a number of items from a list in order. If we’re looking at an experiment whose sample space looks like an ordered list, then permutations can help us to find the right probabilities.",
+      "text_zh": "回想一下，排列可用来计算把若干对象按顺序排列的方法数。若所考察实验的样本空间看起来是一个有序列表，排列就能帮我们求出相应的概率。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Permutations to Compute Probabilities</h4>",
+      "zh": "<h4 data-type=\"title\">用排列计算概率</h4>",
+      "text_en": "Using Permutations to Compute Probabilities",
+      "text_zh": "用排列计算概率"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n      <li>In horse racing, an exacta bet is one where the player tries to predict the top two finishers in particular race in order. If there are 9 horses in a race, and a player decided to make an exacta bet at random, what is the probability that they win?</li>\n      <li>You are in a club with 10 people, 3 of whom are close friends of yours. If the officers of this club are chosen at random, what is the probability that you are named president and one of your friends is named vice president?</li>\n      <li>A bag contains slips of paper with letters written on them as follows: A, A, B, B, B, C, C, D, D, D, D, E. If you draw 3 slips, what is the probability that the letters will spell out (in order) the word BAD?</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n      <li>在赛马中，「精确前二」（exacta）投注要求玩家按先后顺序猜出某场比赛的前两名。若一场比赛有 9 匹马，玩家随机下一次精确前二注，中奖概率是多少？</li>\n      <li>你身处一个有 10 人的俱乐部，其中 3 人是你的密友。若俱乐部干部随机选出，你被选为会长、且你的一位朋友被选为副会长的概率是多少？</li>\n      <li>一个袋子里装有写着字母的纸条：A、A、B、B、B、C、C、D、D、D、D、E。若抽出 3 张，字母按顺序恰好拼出 BAD 的概率是多少？</li></ol>",
+      "text_en": "In horse racing, an exacta bet is one where the player tries to predict the top two finishers in particular race in order. If there are 9 horses in a race, and a player decided to make an exacta bet at random, what is the probability that they win? You are in a club with 10 people, 3 of whom are close friends of yours. If the officers of this club are chosen at random, what is the probability that you are named president and one of your friends is named vice president? A bag contains slips of paper with letters written on them as follows: A, A, B, B, B, C, C, D, D, D, D, E. If you draw 3 slips, what is the probability that the letters will spell out (in order) the word BAD?",
+      "text_zh": "在赛马中，「精确前二」（exacta）投注要求玩家按先后顺序猜出某场比赛的前两名。若一场比赛有 9 匹马，玩家随机下一次精确前二注，中奖概率是多少？ 你身处一个有 10 人的俱乐部，其中 3 人是你的密友。若俱乐部干部随机选出，你被选为会长、且你的一位朋友被选为副会长的概率是多少？ 一个袋子里装有写着字母的纸条：A、A、B、B、B、C、C、D、D、D、D、E。若抽出 3 张，字母按顺序恰好拼出 BAD 的概率是多少？"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Another bag of letters contains C, C, C, C, D, D, I, I, I, T, T, T, Y, Y, Y, Y. What is the probability that 4 letters chosen at random will spell, in order, CITY?</div>",
+      "zh": "<div data-type=\"question-stem\">另一袋字母有 C、C、C、C、D、D、I、I、I、T、T、T、Y、Y、Y、Y。随机选出 4 个字母，按顺序恰好拼出 CITY 的概率是多少？</div>",
+      "text_en": "Another bag of letters contains C, C, C, C, D, D, I, I, I, T, T, T, Y, Y, Y, Y. What is the probability that 4 letters chosen at random will spell, in order, CITY?",
+      "text_zh": "另一袋字母有 C、C、C、C、D、D、I、I、I、T、T、T、Y、Y、Y、Y。随机选出 4 个字母，按顺序恰好拼出 CITY 的概率是多少？"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Combinations to Computer Probabilities</h3>",
+      "zh": "<h3 data-type=\"title\">用组合计算概率</h3>",
+      "text_en": "Combinations to Computer Probabilities",
+      "text_zh": "用组合计算概率"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">If the sample space of our experiment is one in which order doesn’t matter, then we can use combinations to find the number of outcomes in that sample space.</p>",
+      "zh": "<p id=\"para-00005\">若实验的样本空间中顺序无关紧要，就可以用组合求出该样本空间中的结果数。</p>",
+      "text_en": "If the sample space of our experiment is one in which order doesn’t matter, then we can use combinations to find the number of outcomes in that sample space.",
+      "text_zh": "若实验的样本空间中顺序无关紧要，就可以用组合求出该样本空间中的结果数。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Combinations to Compute Probabilities</h4>",
+      "zh": "<h4 data-type=\"title\">用组合计算概率</h4>",
+      "text_en": "Using Combinations to Compute Probabilities",
+      "text_zh": "用组合计算概率"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n      <li>Palmetto Cash 5 is a game offered by the South Carolina Education Lottery. Players choose 5 numbers from the whole numbers between 1 and 38 (inclusive); the player wins the jackpot of $100,000 if the randomizer selects those numbers in any order. If you buy one ticket for this game, what is the probability that you win the top prize by choosing all 5 winning numbers?</li>\n      <li>There’s a second prize in the Palmetto Cash 5 game that a player wins if 4 of the player's 5 numbers are among the 5 winning numbers. What’s the probability of winning the second prize?</li>\n      <li><em data-effect=\"italics\">Scrabble</em> is a word-building board game. Players make hands of 7 letters by selecting tiles with single letters printed on them blindly from a bag (2 tiles have nothing printed on them; these blanks can stand for any letter). Players use the letters in their hands to spell out words on the board. Initially, there are 100 tiles in the bag. Of those, 44 are (or could be) vowels (9 As, 12 Es, 9 Is, 8 Os, 4 Us, and 2 blanks; we’ll treat Y as a consonant). What is the probability that your initial hand has no vowels?</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n      <li>Palmetto Cash 5 是南卡罗来纳州教育彩票推出的一款游戏。玩家从 1 到 38（含）的整数中选出 5 个数字；只要摇号机以任意顺序选出这些数字，玩家即赢得 10 万美元头奖。若买一张彩票，5 个号码全中的概率是多少？</li>\n      <li>Palmetto Cash 5 还设二等奖：玩家所选 5 个数字中有 4 个在 5 个中奖号码之内即可中奖。中二等奖的概率是多少？</li>\n      <li><em data-effect=\"italics\"><em data-effect=\"italics\">拼字游戏（Scrabble）</em></em>是一款拼词桌游。玩家从袋中盲抽印有单个字母的 牌块 组成 7 个字母的手牌（其中 2 块空白牌可代替任意字母），再用手牌在棋盘上拼出单词。袋中最初有 100 块牌，其中 44 块是（或可充当）元音（9 个 A、12 个 E、9 个 I、8 个 O、4 个 U 和 2 块空白；把 Y 视为辅音）。初始手牌没有元音的概率是多少？</li></ol>",
+      "text_en": "Palmetto Cash 5 is a game offered by the South Carolina Education Lottery. Players choose 5 numbers from the whole numbers between 1 and 38 (inclusive); the player wins the jackpot of $100,000 if the randomizer selects those numbers in any order. If you buy one ticket for this game, what is the probability that you win the top prize by choosing all 5 winning numbers? There’s a second prize in the Palmetto Cash 5 game that a player wins if 4 of the player's 5 numbers are among the 5 winning numbers. What’s the probability of winning the second prize? Scrabble is a word-building board game. Players make hands of 7 letters by selecting tiles with single letters printed on them blindly from a bag (2 tiles have nothing printed on them; these blanks can stand for any letter). Players use the letters in their hands to spell out words on the board. Initially, there are 100 tiles in the bag. Of those, 44 are (or could be) vowels (9 As, 12 Es, 9 Is, 8 Os, 4 Us, and 2 blanks; we’ll treat Y as a consonant). What is the probability that your initial hand has no vowels?",
+      "text_zh": "Palmetto Cash 5 是南卡罗来纳州教育彩票推出的一款游戏。玩家从 1 到 38（含）的整数中选出 5 个数字；只要摇号机以任意顺序选出这些数字，玩家即赢得 10 万美元头奖。若买一张彩票，5 个号码全中的概率是多少？ Palmetto Cash 5 还设二等奖：玩家所选 5 个数字中有 4 个在 5 个中奖号码之内即可中奖。中二等奖的概率是多少？ 拼字游戏（Scrabble） 是一款拼词桌游。玩家从袋中盲抽印有单个字母的 牌块 组成 7 个字母的手牌（其中 2 块空白牌可代替任意字母），再用手牌在棋盘上拼出单词。袋中最初有 100 块牌，其中 44 块是（或可充当）元音（9 个 A、12 个 E、9 个 I、8 个 O、4 个 U 和 2 块空白；把 Y 视为辅音）。初始手牌没有元音的概率是多少？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At a charity event with 58 people in attendance, 3 raffle winners are chosen. All receive the same prize, so order doesn’t matter. You are attending with 4 of your friends. What is the probability that at least one of you or your friends wins a raffle prize? Hint: Find the probability that none of you wins, and use the formula for complements.</div>",
+      "zh": "<div data-type=\"question-stem\">在一场有 58 人参加的慈善活动中，抽出 3 名抽奖获奖者。所有人获得相同奖品，因此顺序无关紧要。你和 4 位朋友一同参加。你们之中至少有一人中奖的概率是多少？提示：先求你们无人中奖的概率，再用对立事件公式。</div>",
+      "text_en": "At a charity event with 58 people in attendance, 3 raffle winners are chosen. All receive the same prize, so order doesn’t matter. You are attending with 4 of your friends. What is the probability that at least one of you or your friends wins a raffle prize? Hint: Find the probability that none of you wins, and use the formula for complements.",
+      "text_zh": "在一场有 58 人参加的慈善活动中，抽出 3 名抽奖获奖者。所有人获得相同奖品，因此顺序无关紧要。你和 4 位朋友一同参加。你们之中至少有一人中奖的概率是多少？提示：先求你们无人中奖的概率，再用对立事件公式。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If you draw a hand of 5 cards from a standard deck, what is the probability that 2 cards are  <math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> and 3 cards are <math alttext=\"♡\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♡</mo>\n  </mrow>\n</math>?</div>",
+      "zh": "<div data-type=\"question-stem\">若从一副标准牌中抽 5 张手牌，其中 2 张是 <math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> 而 3 张是 <math alttext=\"♡\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo>♡</mo>\n  </mrow>\n</math> 的概率是多少？</div>",
+      "text_en": "If you draw a hand of 5 cards from a standard deck, what is the probability that 2 cards are ♠ and 3 cards are ♡ ?",
+      "text_zh": "若从一副标准牌中抽 5 张手牌，其中 2 张是 ♠ 而 3 张是 ♡ 的概率是多少？"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that you draw (in order) the letters W-I-N?</div>",
+      "zh": "<div data-type=\"question-stem\">按顺序抽到字母 W-I-N 的概率是多少？</div>",
+      "text_en": "What is the probability that you draw (in order) the letters W-I-N?",
+      "text_zh": "按顺序抽到字母 W-I-N 的概率是多少？"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that you draw (in order) the letters W-I-S-E?</div>",
+      "zh": "<div data-type=\"question-stem\">按顺序抽到字母 W-I-S-E 的概率是多少？</div>",
+      "text_en": "What is the probability that you draw (in order) the letters W-I-S-E?",
+      "text_zh": "按顺序抽到字母 W-I-S-E 的概率是多少？"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that you draw (in order) the letters S-E-E-N?</div>",
+      "zh": "<div data-type=\"question-stem\">按顺序抽到字母 S-E-E-N 的概率是多少？</div>",
+      "text_en": "What is the probability that you draw (in order) the letters S-E-E-N?",
+      "text_zh": "按顺序抽到字母 S-E-E-N 的概率是多少？"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that you draw (in any order) the letters W-I-N?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序抽到字母 W-I-N 的概率是多少？</div>",
+      "text_en": "What is the probability that you draw (in any order) the letters W-I-N?",
+      "text_zh": "以任意顺序抽到字母 W-I-N 的概率是多少？"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that you draw (in any order) the letters W-I-S-E?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序抽到字母 W-I-S-E 的概率是多少？</div>",
+      "text_en": "What is the probability that you draw (in any order) the letters W-I-S-E?",
+      "text_zh": "以任意顺序抽到字母 W-I-S-E 的概率是多少？"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that you draw (in any order) the letters S-E-E-N?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序抽到字母 S-E-E-N 的概率是多少？</div>",
+      "text_en": "What is the probability that you draw (in any order) the letters S-E-E-N?",
+      "text_zh": "以任意顺序抽到字母 S-E-E-N 的概率是多少？"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 7.6 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">   &lt;span class=\"os-text\"&gt;7.6 节 习题&lt;/span&gt;</span></h3>",
+      "text_en": "Section 7.6 Exercises",
+      "text_zh": "&lt;span class=\"os-text\"&gt;7.6 节 习题&lt;/span&gt;"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that a player (not the dealer) is dealt an initial hand worth 21 points? This can only happen with an ace and a card worth 10 points (10, J, Q, or K).</div>",
+      "zh": "<div data-type=\"question-stem\">一名玩家（非庄家）拿到的初始手牌点数为 21 的概率是多少？这只能由一张 A 和一张 10 点的牌（10、J、Q 或 K）组成。</div>",
+      "text_en": "What is the probability that a player (not the dealer) is dealt an initial hand worth 21 points? This can only happen with an ace and a card worth 10 points (10, J, Q, or K).",
+      "text_zh": "一名玩家（非庄家）拿到的初始手牌点数为 21 的概率是多少？这只能由一张 A 和一张 10 点的牌（10、J、Q 或 K）组成。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that the dealer is dealt an initial hand worth 21 points, with an ace showing?</div>",
+      "zh": "<div data-type=\"question-stem\">庄家拿到的初始手牌点数为 21 且明牌为 A 的概率是多少？</div>",
+      "text_en": "What is the probability that the dealer is dealt an initial hand worth 21 points, with an ace showing?",
+      "text_zh": "庄家拿到的初始手牌点数为 21 且明牌为 A 的概率是多少？"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that a player is dealt 2 cards worth 10 points each?</div>",
+      "zh": "<div data-type=\"question-stem\">玩家拿到两张各值 10 点的牌的概率是多少？</div>",
+      "text_en": "What is the probability that a player is dealt 2 cards worth 10 points each?",
+      "text_zh": "玩家拿到两张各值 10 点的牌的概率是多少？"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that a player is dealt an initial hand with an 8 and a 3?</div>",
+      "zh": "<div data-type=\"question-stem\">玩家拿到的初始手牌为 8 和 3 的概率是多少？</div>",
+      "text_en": "What is the probability that a player is dealt an initial hand with an 8 and a 3?",
+      "text_zh": "玩家拿到的初始手牌为 8 和 3 的概率是多少？"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that a player is dealt an initial hand with two 8s?</div>",
+      "zh": "<div data-type=\"question-stem\">玩家拿到的初始手牌为两张 8 的概率是多少？</div>",
+      "text_en": "What is the probability that a player is dealt an initial hand with two 8s?",
+      "text_zh": "玩家拿到的初始手牌为两张 8 的概率是多少？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability that a player is dealt 2 <math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>?</div>",
+      "zh": "<div data-type=\"question-stem\">玩家拿到 2 张 <math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math> 的概率是多少？</div>",
+      "text_en": "What is the probability that a player is dealt 2 ♡ ?",
+      "text_zh": "玩家拿到 2 张 ♡ 的概率是多少？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In some versions of the game, a player wins automatically if they draw a hand of 5 cards that doesn’t go over 21 points. One way this can happen is if they draw 5 cards, all of which are A, 2, 3, or 4. What is the probability of drawing 5 cards from that collection?</div>",
+      "zh": "<div data-type=\"question-stem\">在游戏的某些变体中，若玩家抽到 5 张牌而总点数不超过 21 即自动获胜。一种情形是抽到的 5 张牌全为 A、2、3 或 4。从这组牌中抽出 5 张的概率是多少？</div>",
+      "text_en": "In some versions of the game, a player wins automatically if they draw a hand of 5 cards that doesn’t go over 21 points. One way this can happen is if they draw 5 cards, all of which are A, 2, 3, or 4. What is the probability of drawing 5 cards from that collection?",
+      "text_zh": "在游戏的某些变体中，若玩家抽到 5 张牌而总点数不超过 21 即自动获胜。一种情形是抽到的 5 张牌全为 A、2、3 或 4。从这组牌中抽出 5 张的概率是多少？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">6 horses</div>",
+      "zh": "<div data-type=\"question-stem\">6 匹马</div>",
+      "text_en": "6 horses",
+      "text_zh": "6 匹马"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">8 horses</div>",
+      "zh": "<div data-type=\"question-stem\">8 匹马</div>",
+      "text_en": "8 horses",
+      "text_zh": "8 匹马"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">10 horses</div>",
+      "zh": "<div data-type=\"question-stem\">10 匹马</div>",
+      "text_en": "10 horses",
+      "text_zh": "10 匹马"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing the letters E-A-R, in order?</div>",
+      "zh": "<div data-type=\"question-stem\">按顺序抽到字母 E-A-R 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing the letters E-A-R, in order?",
+      "text_zh": "按顺序抽到字母 E-A-R 的概率是多少？"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing the letters E-A-R, in any order?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序抽到字母 E-A-R 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing the letters E-A-R, in any order?",
+      "text_zh": "以任意顺序抽到字母 E-A-R 的概率是多少？"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing the letters S-E-A-L, in order?</div>",
+      "zh": "<div data-type=\"question-stem\">按顺序抽到字母 S-E-A-L 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing the letters S-E-A-L, in order?",
+      "text_zh": "按顺序抽到字母 S-E-A-L 的概率是多少？"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing the letters S-E-A-L, in any order?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序抽到字母 S-E-A-L 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing the letters S-E-A-L, in any order?",
+      "text_zh": "以任意顺序抽到字母 S-E-A-L 的概率是多少？"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing the letters L-A-S-S, in order?</div>",
+      "zh": "<div data-type=\"question-stem\">按顺序抽到字母 L-A-S-S 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing the letters L-A-S-S, in order?",
+      "text_zh": "按顺序抽到字母 L-A-S-S 的概率是多少？"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing the letters L-A-S-S, in any order?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序抽到字母 L-A-S-S 的概率是多少？</div>",
+      "text_en": "What is the probability of drawing the letters L-A-S-S, in any order?",
+      "text_zh": "以任意顺序抽到字母 L-A-S-S 的概率是多少？"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing 3 tiles that are all vowels?</div>",
+      "zh": "<div data-type=\"question-stem\">抽出的 3 块牌全为元音的概率是多少？</div>",
+      "text_en": "What is the probability of drawing 3 tiles that are all vowels?",
+      "text_zh": "抽出的 3 块牌全为元音的概率是多少？"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing 3 tiles that are all consonants?</div>",
+      "zh": "<div data-type=\"question-stem\">抽出的 3 块牌全为辅音的概率是多少？</div>",
+      "text_en": "What is the probability of drawing 3 tiles that are all consonants?",
+      "text_zh": "抽出的 3 块牌全为辅音的概率是多少？"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing 4 tiles in the pattern vowel-consonant-vowel-consonant, in order?</div>",
+      "zh": "<div data-type=\"question-stem\">按顺序抽出「元音-辅音-元音-辅音」4 块牌的概率是多少？</div>",
+      "text_en": "What is the probability of drawing 4 tiles in the pattern vowel-consonant-vowel-consonant, in order?",
+      "text_zh": "按顺序抽出「元音-辅音-元音-辅音」4 块牌的概率是多少？"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing 2 vowels and 2 consonants, in any order?</div>",
+      "zh": "<div data-type=\"question-stem\">以任意顺序抽出 2 个元音和 2 个辅音的概率是多少？</div>",
+      "text_en": "What is the probability of drawing 2 vowels and 2 consonants, in any order?",
+      "text_zh": "以任意顺序抽出 2 个元音和 2 个辅音的概率是多少？"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing at least 1 vowel when drawing four tiles? (Hint: use the Formula for Complements.)</div>",
+      "zh": "<div data-type=\"question-stem\">抽 4 块牌时至少抽到 1 个元音的概率是多少？（提示：用对立事件公式。）</div>",
+      "text_en": "What is the probability of drawing at least 1 vowel when drawing four tiles? (Hint: use the Formula for Complements.)",
+      "text_zh": "抽 4 块牌时至少抽到 1 个元音的概率是多少？（提示：用对立事件公式。）"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the probability of drawing at least 1 consonant when drawing four tiles?</div>",
+      "zh": "<div data-type=\"question-stem\">抽 4 块牌时至少抽到 1 个辅音的概率是多少？</div>",
+      "text_en": "What is the probability of drawing at least 1 consonant when drawing four tiles?",
+      "text_zh": "抽 4 块牌时至少抽到 1 个辅音的概率是多少？"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">All 6 cards are rooms.</div>",
+      "zh": "<div data-type=\"question-stem\">6 张牌全是房间牌。</div>",
+      "text_en": "All 6 cards are rooms.",
+      "text_zh": "6 张牌全是房间牌。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">5 cards are suspects (the sixth can be anything).</div>",
+      "zh": "<div data-type=\"question-stem\">5 张牌是嫌疑人牌（第 6 张任意）。</div>",
+      "text_en": "5 cards are suspects (the sixth can be anything).",
+      "text_zh": "5 张牌是嫌疑人牌（第 6 张任意）。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">None of the cards are rooms.</div>",
+      "zh": "<div data-type=\"question-stem\">没有一张是房间牌。</div>",
+      "text_en": "None of the cards are rooms.",
+      "text_zh": "没有一张是房间牌。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">None of the cards are suspects.</div>",
+      "zh": "<div data-type=\"question-stem\">没有一张是嫌疑人牌。</div>",
+      "text_en": "None of the cards are suspects.",
+      "text_zh": "没有一张是嫌疑人牌。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">3 cards are suspects and 3 are weapons.</div>",
+      "zh": "<div data-type=\"question-stem\">3 张是嫌疑人牌、3 张是武器牌。</div>",
+      "text_en": "3 cards are suspects and 3 are weapons.",
+      "text_zh": "3 张是嫌疑人牌、3 张是武器牌。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">There are 2 cards of each type.</div>",
+      "zh": "<div data-type=\"question-stem\">每种类型各有 2 张。</div>",
+      "text_en": "There are 2 cards of each type.",
+      "text_zh": "每种类型各有 2 张。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">There are 3 rooms, 2 suspects, and 1 weapon.</div>",
+      "zh": "<div data-type=\"question-stem\">3 张房间牌、2 张嫌疑人牌、1 张武器牌。</div>",
+      "text_en": "There are 3 rooms, 2 suspects, and 1 weapon.",
+      "text_zh": "3 张房间牌、2 张嫌疑人牌、1 张武器牌。"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">There are 4 rooms and 5 suspects.</div>",
+      "zh": "<div data-type=\"question-stem\">4 张房间牌、5 张嫌疑人牌。</div>",
+      "text_en": "There are 4 rooms and 5 suspects.",
+      "text_zh": "4 张房间牌、5 张嫌疑人牌。"
+    }
+  ]
+}
