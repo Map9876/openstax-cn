@@ -1,0 +1,463 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "3-2-algorithm-design-and-discovery",
+  "title": {
+    "en": "3.2 Algorithm Design and Discovery",
+    "zh": "3.2 算法设计与发现"
+  },
+  "chapter": "",
+  "chapter_title": "3 Data Structures and Algorithms",
+  "unit": "Problem Solving and Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/3-2-algorithm-design-and-discovery",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-3-2-algorithm-design-and-discovery",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.2 Algorithm Design and Discovery</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.2 算法设计与发现</span></h2>",
+      "text_en": " 3.2 Algorithm Design and Discovery",
+      "text_zh": "3.2 算法设计与发现"
+    },
+    {
+      "id": "page_1f09da28-3dd4-4967-9474-244dd4739c05_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_1f09da28-3dd4-4967-9474-244dd4739c05_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Algorithm Design and Discovery</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_1f09da28-3dd4-4967-9474-244dd4739c05_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">算法设计与发现</span></h2>",
+      "text_en": "3.2 Algorithm Design and Discovery",
+      "text_zh": "3.2 算法设计与发现"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Understand the approach to solving algorithmic problems</li>\n    <li>Explain how algorithm design patterns are used to solve new problems</li>\n    <li>Describe how algorithms are analyzed</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>理解求解算法类问题的思路</li><li>说明算法设计模式如何用于解决新问题</li><li>描述如何对算法进行分析</li></ul>",
+      "text_en": "Understand the approach to solving algorithmic problems Explain how algorithm design patterns are used to solve new problems Describe how algorithms are analyzed",
+      "text_zh": "理解求解算法类问题的思路 说明算法设计模式如何用于解决新问题 描述如何对算法进行分析"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Our introduction to data structures focused primarily on representing complex data. But computer scientists are also interested in designing algorithms for solving a wider variety of problems beyond storing and retrieving data. For example, they may want to plan a route between a start location and an end location on a map. Although every real-world problem is unique, computer scientists can use a general set of principles to design solutions without needing to develop new algorithms from scratch. Just like how many data structures can represent the same abstract data type, many different solutions exist to solve the same problem.</p>",
+      "zh": "<p id=\"para-00002\">前面关于数据结构的介绍主要聚焦于复杂数据的表示。但计算机科学家同样关注设计算法，以解决超出数据存储与检索范围的各类问题。例如，他们可能想规划地图上从起点到终点的路线。尽管每个现实问题都是独特的，计算机科学家仍可借助一套通用原则来设计解决方案，而不必每次都从零开始开发新算法。正如多种数据结构可以实现同一种抽象数据类型，同一个问题也存在多种不同的解法。</p>",
+      "text_en": "Our introduction to data structures focused primarily on representing complex data. But computer scientists are also interested in designing algorithms for solving a wider variety of problems beyond storing and retrieving data. For example, they may want to plan a route between a start location and an end location on a map. Although every real-world problem is unique, computer scientists can use a general set of principles to design solutions without needing to develop new algorithms from scratch. Just like how many data structures can represent the same abstract data type, many different solutions exist to solve the same problem.",
+      "text_zh": "前面关于数据结构的介绍主要聚焦于复杂数据的表示。但计算机科学家同样关注设计算法，以解决超出数据存储与检索范围的各类问题。例如，他们可能想规划地图上从起点到终点的路线。尽管每个现实问题都是独特的，计算机科学家仍可借助一套通用原则来设计解决方案，而不必每次都从零开始开发新算法。正如多种数据结构可以实现同一种抽象数据类型，同一个问题也存在多种不同的解法。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Algorithmic Problem Solving</h3>",
+      "zh": "<h3 data-type=\"title\">算法化问题求解</h3>",
+      "text_en": "Algorithmic Problem Solving",
+      "text_zh": "算法化问题求解"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">An algorithm is a sequence of precise instructions that takes any input and computes the corresponding output, while <span data-type=\"term\" id=\"term-00003\" group-by=\"a\">algorithmic problem-solving</span> refers to a particular set of approaches and methods for designing algorithms that draws on computing’s historical connections to the study of mathematical problem solving. Early computer scientists were influenced by mathematical formalism and mathematical problem solving. George Pólya’s 1945 book, <em data-effect=\"italics\">How to Solve It</em>, outlines a process for solving problems that begins with a formal understanding of the problem and ends with a solution to the problem. As an algorithm's input size is always finite, finding a solution to an algorithmic problem can always be accomplished by exhaustive search. Therefore, the goal of algorithmic problem-solving, as opposed to mathematical problem solving, is to find an “efficient” solution, either in terms of execution time (e.g., number of computer instructions) or space used (e.g., computer memory size). Consequently, the study of algorithmic problem-solving emphasizes the formal <span data-type=\"term\" id=\"term-00004\" group-by=\"p\">problem</span> or task, with specific input data and output data corresponding to each input. There are many other ways to solve problems with computers, but this mathematical approach remains the dominant approach in the field. Here are a few well-known problems in computer science that we will explore later in this chapter.</p>",
+      "zh": "<p id=\"para-00003\">算法是接收任意输入并计算相应输出的一系列精确指令，而<span data-type=\"term\" id=\"term-00003\" group-by=\"a\">算法化问题求解</span>指一套借鉴计算与数学问题求解历史联系的算法设计方法。早期计算机科学家受数学形式化与数学解题方法影响。乔治·波利亚（George Pólya）1945 年的著作《怎样解题》（<em data-effect=\"italics\">How to Solve It</em>）勾勒了从形式化理解问题开始、以求得问题解法结束的解题过程。由于算法的输入规模总是有限的，算法问题总可以通过穷举搜索找到解。因此，与数学解题相比，算法化问题求解的目标在于找到「高效」的解，要么在执行时间上（如计算机指令数），要么在占用空间上（如内存大小）。因此，算法化问题求解强调形式化的<span data-type=\"term\" id=\"term-00004\" group-by=\"p\">问题</span>或任务，每个输入都对应特定的输出数据。用计算机解决问题还有很多其他方式，但这种数学化方法仍是该领域的主导方法。下面列举本章后面将探讨的若干计算机科学经典问题。</p>",
+      "text_en": "An algorithm is a sequence of precise instructions that takes any input and computes the corresponding output, while algorithmic problem-solving refers to a particular set of approaches and methods for designing algorithms that draws on computing’s historical connections to the study of mathematical problem solving. Early computer scientists were influenced by mathematical formalism and mathematical problem solving. George Pólya’s 1945 book, How to Solve It , outlines a process for solving problems that begins with a formal understanding of the problem and ends with a solution to the problem. As an algorithm's input size is always finite, finding a solution to an algorithmic problem can always be accomplished by exhaustive search. Therefore, the goal of algorithmic problem-solving, as opposed to mathematical problem solving, is to find an “efficient” solution, either in terms of execution time (e.g., number of computer instructions) or space used (e.g., computer memory size). Consequently, the study of algorithmic problem-solving emphasizes the formal problem or task, with specific input data and output data corresponding to each input. There are many other ways to solve problems with computers, but this mathematical approach remains the dominant approach in the field. Here are a few well-known problems in computer science that we will explore later in this chapter.",
+      "text_zh": "算法是接收任意输入并计算相应输出的一系列精确指令，而 算法化问题求解 指一套借鉴计算与数学问题求解历史联系的算法设计方法。早期计算机科学家受数学形式化与数学解题方法影响。乔治·波利亚（George Pólya）1945 年的著作《怎样解题》（ How to Solve It ）勾勒了从形式化理解问题开始、以求得问题解法结束的解题过程。由于算法的输入规模总是有限的，算法问题总可以通过穷举搜索找到解。因此，与数学解题相比，算法化问题求解的目标在于找到「高效」的解，要么在执行时间上（如计算机指令数），要么在占用空间上（如内存大小）。因此，算法化问题求解强调形式化的 问题 或任务，每个输入都对应特定的输出数据。用计算机解决问题还有很多其他方式，但这种数学化方法仍是该领域的主导方法。下面列举本章后面将探讨的若干计算机科学经典问题。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">A <span data-type=\"term\" id=\"term-00005\" group-by=\"d\">data structure problem</span> is a computational problem involving the storage and retrieval of elements for implementing abstract data types such as lists, sets, maps, and priority queues. These include:</p>",
+      "zh": "<p id=\"para-00004\"><span data-type=\"term\" id=\"term-00005\" group-by=\"d\">数据结构问题</span>是为实现列表、集合、映射和优先队列等抽象数据类型而涉及元素存储与检索的计算问题。包括：</p>",
+      "text_en": "A data structure problem is a computational problem involving the storage and retrieval of elements for implementing abstract data types such as lists, sets, maps, and priority queues. These include:",
+      "text_zh": "数据结构问题 是为实现列表、集合、映射和优先队列等抽象数据类型而涉及元素存储与检索的计算问题。包括："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li><span data-type=\"term\" id=\"term-00006\" group-by=\"s\">searching</span>, or the problem of retrieving a target element from a collection of elements</li>\n    <li><span data-type=\"term\" id=\"term-00007\" group-by=\"s\">sorting</span>, or the problem of rearranging elements into a logical order</li>\n    <li><span data-type=\"term\" id=\"term-00008\" group-by=\"h\">hashing</span>, or the problem of assigning a meaningful integer index for each object</li></ul>",
+      "zh": "<ul id=\"list-00002\"><li><span data-type=\"term\" id=\"term-00006\" group-by=\"s\">查找</span>，即从元素集合中检索目标元素的问题</li><li><span data-type=\"term\" id=\"term-00007\" group-by=\"s\">排序</span>，即把元素重新排列为逻辑顺序的问题</li><li><span data-type=\"term\" id=\"term-00008\" group-by=\"h\">散列</span>，即为每个对象分配有意义的整数索引的问题</li></ul>",
+      "text_en": "searching , or the problem of retrieving a target element from a collection of elements sorting , or the problem of rearranging elements into a logical order hashing , or the problem of assigning a meaningful integer index for each object",
+      "text_zh": "查找 ，即从元素集合中检索目标元素的问题 排序 ，即把元素重新排列为逻辑顺序的问题 散列 ，即为每个对象分配有意义的整数索引的问题"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">A <span data-type=\"term\" id=\"term-00009\" group-by=\"g\">graph problem</span> is a computational problem involving graphs that represent relationships between data. These include:</p>",
+      "zh": "<p id=\"para-00005\"><span data-type=\"term\" id=\"term-00009\" group-by=\"g\">图问题</span>是涉及用图表示数据之间关系的计算问题。包括：</p>",
+      "text_en": "A graph problem is a computational problem involving graphs that represent relationships between data. These include:",
+      "text_zh": "图问题 是涉及用图表示数据之间关系的计算问题。包括："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li><span data-type=\"term\" id=\"term-00010\" group-by=\"t\">traversal</span>, or the problem of exploring all the vertices in a graph</li>\n    <li><span data-type=\"term\" id=\"term-00011\" group-by=\"m\">minimum spanning tree</span> is the problem of finding a lowest-cost way to connect all the vertices to each other</li>\n    <li><span data-type=\"term\" id=\"term-00012\" group-by=\"s\">shortest path</span> is the problem of finding the lowest-cost way to get from one vertex to another</li></ul>",
+      "zh": "<ul id=\"list-00003\"><li><span data-type=\"term\" id=\"term-00010\" group-by=\"t\">遍历</span>，即探索图中所有顶点的问题</li><li><span data-type=\"term\" id=\"term-00011\" group-by=\"m\">最小生成树</span>，即寻找以最低代价把全部顶点互相连接起来的问题</li><li><span data-type=\"term\" id=\"term-00012\" group-by=\"s\">最短路径</span>，即寻找从一个顶点到另一个顶点最低代价路径的问题</li></ul>",
+      "text_en": "traversal , or the problem of exploring all the vertices in a graph minimum spanning tree is the problem of finding a lowest-cost way to connect all the vertices to each other shortest path is the problem of finding the lowest-cost way to get from one vertex to another",
+      "text_zh": "遍历 ，即探索图中所有顶点的问题 最小生成树 ，即寻找以最低代价把全部顶点互相连接起来的问题 最短路径 ，即寻找从一个顶点到另一个顶点最低代价路径的问题"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">A <span data-type=\"term\" id=\"term-00013\" group-by=\"s\">string problem</span> is a computational problem involving text or information represented as a sequence of characters. Examples include:</p>",
+      "zh": "<p id=\"para-00006\"><span data-type=\"term\" id=\"term-00013\" group-by=\"s\">字符串问题</span>是涉及以字符序列表示的文本或信息的计算问题。例如：</p>",
+      "text_en": "A string problem is a computational problem involving text or information represented as a sequence of characters. Examples include:",
+      "text_zh": "字符串问题 是涉及以字符序列表示的文本或信息的计算问题。例如："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ul",
+      "en": "<ul id=\"list-00004\">\n    <li><span data-type=\"term\" id=\"term-00014\" group-by=\"m\">matching</span>, or the problem of searching for a text pattern within a document</li>\n    <li><span data-type=\"term\" id=\"term-00015\" group-by=\"c\">compression</span>, or the problem of representing information using less data storage</li>\n    <li><span data-type=\"term\" id=\"term-00016\" group-by=\"c\">cryptography</span>, or the problem of masking or obfuscating text to make it unintelligible</li></ul>",
+      "zh": "<ul id=\"list-00004\"><li><span data-type=\"term\" id=\"term-00014\" group-by=\"m\">匹配</span>，即在文档中搜索文本模式的问题</li><li><span data-type=\"term\" id=\"term-00015\" group-by=\"c\">压缩</span>，即用更少的数据存储空间表示信息的问题</li><li><span data-type=\"term\" id=\"term-00016\" group-by=\"c\">密码学</span>，即掩盖或混淆文本使其不可读的问题</li></ul>",
+      "text_en": "matching , or the problem of searching for a text pattern within a document compression , or the problem of representing information using less data storage cryptography , or the problem of masking or obfuscating text to make it unintelligible",
+      "text_zh": "匹配 ，即在文档中搜索文本模式的问题 压缩 ，即用更少的数据存储空间表示信息的问题 密码学 ，即掩盖或混淆文本使其不可读的问题"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Modeling</h4>",
+      "zh": "<h4 data-type=\"title\">建模</h4>",
+      "text_en": "Modeling",
+      "text_zh": "建模"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Computer scientists focus on defining a <span data-type=\"term\" id=\"term-00017\" group-by=\"p\">problem model</span>, often simply called a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"m\">model</span>, which is a simplified, abstract representation of more complex real-world problems. They apply the algorithmic problem-solving process mentioned previously to design algorithms when defining models. Algorithms model phenomena in the same way that data structures implement abstract data types such as lists, sets, maps, priority queues, and graphs. But unlike abstract data types, models are not necessarily purely abstract or mathematical concepts. Models are often linked to humans and social phenomena. A medical system might want to decide which drugs to administer to which patients, so the algorithm designer might decide to <em data-effect=\"italics\">model</em> patients as a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"c\">complex data</span> type consisting of age, sex, weight, or other physical characteristics. Because models represent <em data-effect=\"italics\">abstractions</em>, or simplifications of real phenomena, a model must emphasize some details over others. In the case of the medical system, the algorithm designer emphasized physical characteristics of people that were deemed important and chose to ignore other characteristics, such as political views, which were deemed less important for the model.</p>",
+      "zh": "<p id=\"para-00007\">计算机科学家着重定义<span data-type=\"term\" id=\"term-00017\" group-by=\"p\">问题模型</span>，通常简称<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"m\">模型</span>，即对更复杂的现实世界问题进行简化的抽象表示。在定义模型时，他们运用前述算法化问题求解过程来设计算法。算法对现象的建模，正如数据结构对列表、集合、映射、优先队列和图等抽象数据类型的实现一样。但与抽象数据类型不同，模型未必是纯粹的抽象或数学概念，它常常与人类和社会现象相关。医疗系统可能需要决定给哪些患者使用哪些药物，因此算法设计者可以把患者<em data-effect=\"italics\">建模</em>为由年龄、性别、体重或其他身体特征组成的<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"c\">复杂数据</span>类型。由于模型代表的是<em data-effect=\"italics\">抽象</em>，即对真实现象的简化，模型必须突出某些细节而忽略另一些细节。在医疗系统的例子中，算法设计者强调了被认为重要的身体特征，而选择忽略政治观点等被认为与模型关系不大的特征。</p>",
+      "text_en": "Computer scientists focus on defining a problem model , often simply called a model , which is a simplified, abstract representation of more complex real-world problems. They apply the algorithmic problem-solving process mentioned previously to design algorithms when defining models. Algorithms model phenomena in the same way that data structures implement abstract data types such as lists, sets, maps, priority queues, and graphs. But unlike abstract data types, models are not necessarily purely abstract or mathematical concepts. Models are often linked to humans and social phenomena. A medical system might want to decide which drugs to administer to which patients, so the algorithm designer might decide to model patients as a complex data type consisting of age, sex, weight, or other physical characteristics. Because models represent abstractions , or simplifications of real phenomena, a model must emphasize some details over others. In the case of the medical system, the algorithm designer emphasized physical characteristics of people that were deemed important and chose to ignore other characteristics, such as political views, which were deemed less important for the model.",
+      "text_zh": "计算机科学家着重定义 问题模型 ，通常简称 模型 ，即对更复杂的现实世界问题进行简化的抽象表示。在定义模型时，他们运用前述算法化问题求解过程来设计算法。算法对现象的建模，正如数据结构对列表、集合、映射、优先队列和图等抽象数据类型的实现一样。但与抽象数据类型不同，模型未必是纯粹的抽象或数学概念，它常常与人类和社会现象相关。医疗系统可能需要决定给哪些患者使用哪些药物，因此算法设计者可以把患者 建模 为由年龄、性别、体重或其他身体特征组成的 复杂数据 类型。由于模型代表的是 抽象 ，即对真实现象的简化，模型必须突出某些细节而忽略另一些细节。在医疗系统的例子中，算法设计者强调了被认为重要的身体特征，而选择忽略政治观点等被认为与模型关系不大的特征。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">If an algorithm is a solution to a problem, then the model is the frame through which the algorithm designer defines the rules and potential outcomes. Without models, algorithm designers would struggle with the infinite complexity and richness of the world. Imagine, for example, designing a medical system that models patients at the level of individual atoms. This model offers a detailed representation of each patient in the most physical or literal sense. But this model is impractical because we do not know how particular configurations and collections of atoms contribute to a person’s overall health. Compared to this atomic-scale model, our former model consisting of age, sex, weight, and other physical characteristics is more practical for designing algorithms, but necessarily involves erasing our individual humanity to draw certain conclusions.</p>",
+      "zh": "<p id=\"para-00008\">如果说算法是对问题的解法，那么模型就是算法设计者定义规则与可能结果的框架。没有模型，算法设计者将难以应对世界无穷的复杂性与丰富性。试想设计一个在单个原子层面建模患者的医疗系统：这种模型在最物理、最字面的意义上细致地表示每一位患者，却并不实用，因为我们并不知道特定原子的排列与组合如何决定一个人的整体健康。与这种原子尺度模型相比，前面由年龄、性别、体重及其他身体特征构成的模型更便于设计算法，但它必然要抹去个体人性的某些方面，才能得出特定结论。</p>",
+      "text_en": "If an algorithm is a solution to a problem, then the model is the frame through which the algorithm designer defines the rules and potential outcomes. Without models, algorithm designers would struggle with the infinite complexity and richness of the world. Imagine, for example, designing a medical system that models patients at the level of individual atoms. This model offers a detailed representation of each patient in the most physical or literal sense. But this model is impractical because we do not know how particular configurations and collections of atoms contribute to a person’s overall health. Compared to this atomic-scale model, our former model consisting of age, sex, weight, and other physical characteristics is more practical for designing algorithms, but necessarily involves erasing our individual humanity to draw certain conclusions.",
+      "text_zh": "如果说算法是对问题的解法，那么模型就是算法设计者定义规则与可能结果的框架。没有模型，算法设计者将难以应对世界无穷的复杂性与丰富性。试想设计一个在单个原子层面建模患者的医疗系统：这种模型在最物理、最字面的意义上细致地表示每一位患者，却并不实用，因为我们并不知道特定原子的排列与组合如何决定一个人的整体健康。与这种原子尺度模型相比，前面由年龄、性别、体重及其他身体特征构成的模型更便于设计算法，但它必然要抹去个体人性的某些方面，才能得出特定结论。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\" class=\"has-noteref\">In order to design algorithms, we need to be able to focus on relevant information rather than detailed representations of the real world. Further, computer science requires a philosophical mind to aid in problem solving. According to Brian Cantwell Smith, philosopher and cognitive and computer scientist, “Though this is not the place for metaphysics, it would not be too much to say that every act of conceptualization, analysis, or categorization, does a certain amount of violence to its subject matter, in order to get at the underlying regularities that group things together.”<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"3-2-algorithm-design-and-discovery#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 1\" data-type=\"footnote-link\">1</a></sup> Without performing this “violence,” there would be too many details to wade through to create a useful algorithm.</p>",
+      "zh": "<p id=\"para-00009\" class=\"has-noteref\">为了设计算法，我们需要能够聚焦相关信息，而不是对现实世界作事无巨细的表示。此外，计算机科学需要哲学思维来辅助问题解决。哲学家、认知与计算机科学家 Brian Cantwell Smith 指出：「虽然这里不是讨论形而上学的场合，但不妨说，每一次概念化、分析或分类行为，都会对其对象施加一定程度的『暴力』，以便把握将事物归为一类的底层规律。」<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"3-2-algorithm-design-and-discovery#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"前往 1\" data-type=\"footnote-link\">1</a></sup>若不施加这种「暴力」，待处理的细节将多到无法构建有用的算法。</p>",
+      "text_en": "In order to design algorithms, we need to be able to focus on relevant information rather than detailed representations of the real world. Further, computer science requires a philosophical mind to aid in problem solving. According to Brian Cantwell Smith, philosopher and cognitive and computer scientist, “Though this is not the place for metaphysics, it would not be too much to say that every act of conceptualization, analysis, or categorization, does a certain amount of violence to its subject matter, in order to get at the underlying regularities that group things together.” 1 Without performing this “violence,” there would be too many details to wade through to create a useful algorithm.",
+      "text_zh": "为了设计算法，我们需要能够聚焦相关信息，而不是对现实世界作事无巨细的表示。此外，计算机科学需要哲学思维来辅助问题解决。哲学家、认知与计算机科学家 Brian Cantwell Smith 指出：「虽然这里不是讨论形而上学的场合，但不妨说，每一次概念化、分析或分类行为，都会对其对象施加一定程度的『暴力』，以便把握将事物归为一类的底层规律。」 1 若不施加这种「暴力」，待处理的细节将多到无法构建有用的算法。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The relationship between algorithms, the software they empower, and the social outcomes they produce is currently the center of contested social and political debate. For example, all media platforms (e.g., Netflix, Hulu, and others) use some level of targeted advertising based on user preferences in order to recommend specific movies or shows to their users. Users may not want their information to be used in this way, but there must be some degree of compromise to make these platforms attractive and useful to people.</p>",
+      "zh": "<p id=\"para-00012\">算法、支撑它们的软件以及所产生的社会结果之间的关系，当前正是社会与政治争论的焦点。例如，所有媒体平台（如 Netflix、Hulu 等）都会依据用户偏好在不同程度上投放定向广告，以向用户推荐特定影片或节目。用户可能不希望自己的信息被这样使用，但为了让这些平台具有吸引力和实用性，就必须存在一定程度的妥协。</p>",
+      "text_en": "The relationship between algorithms, the software they empower, and the social outcomes they produce is currently the center of contested social and political debate. For example, all media platforms (e.g., Netflix, Hulu, and others) use some level of targeted advertising based on user preferences in order to recommend specific movies or shows to their users. Users may not want their information to be used in this way, but there must be some degree of compromise to make these platforms attractive and useful to people.",
+      "text_zh": "算法、支撑它们的软件以及所产生的社会结果之间的关系，当前正是社会与政治争论的焦点。例如，所有媒体平台（如 Netflix、Hulu 等）都会依据用户偏好在不同程度上投放定向广告，以向用户推荐特定影片或节目。用户可能不希望自己的信息被这样使用，但为了让这些平台具有吸引力和实用性，就必须存在一定程度的妥协。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">On the one hand, the technical definition of an <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"a\">algorithm</span> is that it represents complex processes as a sequence of precise instructions operating on data. This definition does not overtly suggest how algorithms encode social outcomes. On the other hand, computer programs are human-designed and socially engineered. Algorithm designers simplify complex real-world problems by removing details so that they can be modeled as computational problems. Because software encodes and automates human ideas with computers, software engineers wield immense power through their algorithms.</p>",
+      "zh": "<p id=\"para-00010\">一方面，<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"a\">算法</span>的技术定义是：把复杂过程表示为对数据操作的一系列精确指令。这个定义并没有直接说明算法如何编码社会结果。另一方面，计算机程序由人类设计并经过社会工程塑造。算法设计者通过删去细节来简化复杂的现实问题，使其可被建模为计算问题。由于软件用计算机编码并自动化了人类的观念，软件工程师借由算法掌握了巨大的权力。</p>",
+      "text_en": "On the one hand, the technical definition of an algorithm is that it represents complex processes as a sequence of precise instructions operating on data. This definition does not overtly suggest how algorithms encode social outcomes. On the other hand, computer programs are human-designed and socially engineered. Algorithm designers simplify complex real-world problems by removing details so that they can be modeled as computational problems. Because software encodes and automates human ideas with computers, software engineers wield immense power through their algorithms.",
+      "text_zh": "一方面， 算法 的技术定义是：把复杂过程表示为对数据操作的一系列精确指令。这个定义并没有直接说明算法如何编码社会结果。另一方面，计算机程序由人类设计并经过社会工程塑造。算法设计者通过删去细节来简化复杂的现实问题，使其可被建模为计算问题。由于软件用计算机编码并自动化了人类的观念，软件工程师借由算法掌握了巨大的权力。"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">To further complicate the matter, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"s\">software engineering</span> is often a restrictive and formal discipline. Problem modeling is constrained by the <span data-type=\"term\" id=\"term-00023\" group-by=\"m\">model of computation</span>, or the rules of the underlying computer that is ultimately responsible for executing the algorithm. Historically, computer science grew from its foundations in mathematics and formal logics, so algorithms were specialized to solve specific problems with a modest model of the underlying phenomena. This approach to <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"a\">algorithm design</span> solves certain types of problems so long as they can be reasonably reduced to models that operate on a modest number of variables—however many variables the algorithm designer can keep in mind. In the case of the medical system, the algorithm designer identified certain characteristics as particularly useful for computing a result.</p>",
+      "zh": "<p id=\"para-00013\">更复杂的是，<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"s\">软件工程</span>往往是一门带有约束且形式化的学科。问题建模受<span data-type=\"term\" id=\"term-00023\" group-by=\"m\">计算模型</span>——即最终负责执行算法的底层计算机器的规则——所限制。从历史上看，计算机科学生长于数学与形式逻辑的基础之上，因此算法专门适用于以适度的底层现象模型求解特定问题。这种<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"a\">算法设计</span>方法能解决某些类型的问题，前提是这些问题可以合理地归约为只操作少量变量的模型——变量数量以算法设计者能够掌握为限。在医疗系统的例子中，算法设计者挑出了若干特别有助于计算结果的特征。</p>",
+      "text_en": "To further complicate the matter, software engineering is often a restrictive and formal discipline. Problem modeling is constrained by the model of computation , or the rules of the underlying computer that is ultimately responsible for executing the algorithm. Historically, computer science grew from its foundations in mathematics and formal logics, so algorithms were specialized to solve specific problems with a modest model of the underlying phenomena. This approach to algorithm design solves certain types of problems so long as they can be reasonably reduced to models that operate on a modest number of variables—however many variables the algorithm designer can keep in mind. In the case of the medical system, the algorithm designer identified certain characteristics as particularly useful for computing a result.",
+      "text_zh": "更复杂的是， 软件工程 往往是一门带有约束且形式化的学科。问题建模受 计算模型 ——即最终负责执行算法的底层计算机器的规则——所限制。从历史上看，计算机科学生长于数学与形式逻辑的基础之上，因此算法专门适用于以适度的底层现象模型求解特定问题。这种 算法设计 方法能解决某些类型的问题，前提是这些问题可以合理地归约为只操作少量变量的模型——变量数量以算法设计者能够掌握为限。在医疗系统的例子中，算法设计者挑出了若干特别有助于计算结果的特征。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">But there are many other problems that defy this approach, particularly tasks that involve subtle and often unconscious use of human sensory and cognitive faculties. An example of this is <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"f\">facial recognition</span>. If asked to describe how we recognize a particular person’s face, an algorithm designer would be challenged to identify specific variables or combinations of variables that correspond to only a single person. The formal logic required to define an algorithm is strict and absolute, whereas our understanding human faces is defined by many subtle factors that are difficult for anyone to express using formal logic.</p>",
+      "zh": "<p id=\"para-00014\">但还有许多问题抗拒这种方法，尤其是涉及人类感官与认知能力微妙且常常无意识运用的任务。<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"f\">人脸识别</span>便是一例。如果请你描述如何认出某个人的脸，算法设计者将很难找出只对应这一个人的特定变量或变量组合。定义算法所需的形式逻辑严格而绝对，而我们对人脸的理解却由许多微妙因素构成，任何人都难以用形式逻辑加以表达。</p>",
+      "text_en": "But there are many other problems that defy this approach, particularly tasks that involve subtle and often unconscious use of human sensory and cognitive faculties. An example of this is facial recognition . If asked to describe how we recognize a particular person’s face, an algorithm designer would be challenged to identify specific variables or combinations of variables that correspond to only a single person. The formal logic required to define an algorithm is strict and absolute, whereas our understanding human faces is defined by many subtle factors that are difficult for anyone to express using formal logic.",
+      "text_zh": "但还有许多问题抗拒这种方法，尤其是涉及人类感官与认知能力微妙且常常无意识运用的任务。 人脸识别 便是一例。如果请你描述如何认出某个人的脸，算法设计者将很难找出只对应这一个人的特定变量或变量组合。定义算法所需的形式逻辑严格而绝对，而我们对人脸的理解却由许多微妙因素构成，任何人都难以用形式逻辑加以表达。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Machine Learning Algorithms</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">机器学习算法</span></h4>",
+      "text_en": "Machine Learning Algorithms",
+      "text_zh": "机器学习算法"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">A <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"m\">machine learning algorithm</span> addresses these kinds of problems by using an alternative model of computation, one that focuses on generalized algorithms designed to solve problems with a massive model of the underlying phenomena. Instead of attempting to identify a few key variables for facial recognition, for instance, machine learning algorithms can take as input a digital image represented as a rectangular grid of colored pixels. While each pixel in the image offers very little information about the person in mind, the facial features unique to each human arise from the arrangements and patterns of pixels that result from seeing many images of the same person.</p>",
+      "zh": "<p id=\"para-00015\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"m\">机器学习算法</span>通过另一种计算模型来处理这类问题：它侧重通用算法，以规模庞大的底层现象模型来求解问题。例如，机器学习算法不以找出人脸识别的几个关键变量为目标，而可以把一幅由彩色像素矩形网格表示的数字图像作为输入。图像中的单个像素几乎不提供关于此人的信息，但每个人独特的面部特征，来自观察同一人的大量图像后所呈现的像素排列与模式。</p>",
+      "text_en": "A machine learning algorithm addresses these kinds of problems by using an alternative model of computation, one that focuses on generalized algorithms designed to solve problems with a massive model of the underlying phenomena. Instead of attempting to identify a few key variables for facial recognition, for instance, machine learning algorithms can take as input a digital image represented as a rectangular grid of colored pixels. While each pixel in the image offers very little information about the person in mind, the facial features unique to each human arise from the arrangements and patterns of pixels that result from seeing many images of the same person.",
+      "text_zh": "机器学习算法 通过另一种计算模型来处理这类问题：它侧重通用算法，以规模庞大的底层现象模型来求解问题。例如，机器学习算法不以找出人脸识别的几个关键变量为目标，而可以把一幅由彩色像素矩形网格表示的数字图像作为输入。图像中的单个像素几乎不提供关于此人的信息，但每个人独特的面部特征，来自观察同一人的大量图像后所呈现的像素排列与模式。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Think about the way your Apple iPhone or Google Pixel phone may look at you when you try to access it and have facial recognition enabled. The algorithm is not going to try to match your face to a saved picture of you because it would not work all the time if you do not look exactly like you did in the picture. Rather, it uses machine learning to extract patterns out of a person's face and match them, making it possible to recognize people all the time even if they are wearing glasses but was not wearing them when they set up facial recognition on their phone. This method does seem to mimic the way humans recognize people, even if they have not seen them for decades.</p>",
+      "zh": "<p id=\"para-00011\">想一想，当你的 Apple iPhone 或 Google Pixel 手机开启人脸识别后，你试图解锁时它「看」你的方式。该算法并不会把你的脸与存好的照片直接匹配，因为如果你的样子与录入照片不完全一致，这种做法就行不通。相反，它利用机器学习从人的面部提取模式并进行匹配，从而即使人在设置人脸识别时没戴眼镜、后来戴上眼镜，也能持续识别。这种方法似乎确实模仿了人类辨认熟人的方式，哪怕几十年未见也能认出来。</p>",
+      "text_en": "Think about the way your Apple iPhone or Google Pixel phone may look at you when you try to access it and have facial recognition enabled. The algorithm is not going to try to match your face to a saved picture of you because it would not work all the time if you do not look exactly like you did in the picture. Rather, it uses machine learning to extract patterns out of a person's face and match them, making it possible to recognize people all the time even if they are wearing glasses but was not wearing them when they set up facial recognition on their phone. This method does seem to mimic the way humans recognize people, even if they have not seen them for decades.",
+      "text_zh": "想一想，当你的 Apple iPhone 或 Google Pixel 手机开启人脸识别后，你试图解锁时它「看」你的方式。该算法并不会把你的脸与存好的照片直接匹配，因为如果你的样子与录入照片不完全一致，这种做法就行不通。相反，它利用机器学习从人的面部提取模式并进行匹配，从而即使人在设置人脸识别时没戴眼镜、后来戴上眼镜，也能持续识别。这种方法似乎确实模仿了人类辨认熟人的方式，哪怕几十年未见也能认出来。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Search Algorithms</h4>",
+      "zh": "<h4 data-type=\"title\">查找算法</h4>",
+      "text_en": "Search Algorithms",
+      "text_zh": "查找算法"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">In computer science, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"s\">searching</span> is the problem of retrieving a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"t\">target</span> element from a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"c\">collection</span> that contains many elements. There are many ways to understand search algorithms; depending on the exact context of the problem and the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"i\">input</span> data, the expected <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00031\" group-by=\"o\">output</span> might differ. For example, suppose we want to find the target term in a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00032\" group-by=\"d\">dictionary</span> that contains thousands or millions of terms and their associated definitions. If we represent this dictionary as a list, the search algorithm would return the index of the term in the dictionary. If we represent this dictionary as a set, the search algorithm would return whether the target is in the dictionary. If we represent this dictionary as a map, the search algorithm would return the definition associated with the term. The dictionary data structure has implications on the output of the search algorithm. Algorithmic problem-solving tends to be iterative because we might sometime later realize that our data structures need to change. Changing the data structures, in turn, often also requires changing the algorithm design.</p>",
+      "zh": "<p id=\"para-00017\">在计算机科学中，<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"s\">查找</span>是从包含许多元素的<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"c\">集合</span>中检索<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"t\">目标</span>元素的问题。理解查找算法的方式很多；依据问题的具体情境与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"i\">输入</span>数据，预期的<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00031\" group-by=\"o\">输出</span>可能不同。例如，假设我们要在包含数千或数百万词条及其释义的<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00032\" group-by=\"d\">字典</span>中查找目标词。如果把字典表示为列表，查找算法返回该词在字典中的索引；如果表示为集合，查找算法返回目标是否存在于字典中；如果表示为映射，查找算法返回与该词关联的释义。字典所采用的数据结构会影响查找算法的输出。算法化问题求解往往是迭代的，因为我们之后可能意识到需要改变数据结构；而改变数据结构通常又要求调整算法设计。</p>",
+      "text_en": "In computer science, searching is the problem of retrieving a target element from a collection that contains many elements. There are many ways to understand search algorithms; depending on the exact context of the problem and the input data, the expected output might differ. For example, suppose we want to find the target term in a dictionary that contains thousands or millions of terms and their associated definitions. If we represent this dictionary as a list, the search algorithm would return the index of the term in the dictionary. If we represent this dictionary as a set, the search algorithm would return whether the target is in the dictionary. If we represent this dictionary as a map, the search algorithm would return the definition associated with the term. The dictionary data structure has implications on the output of the search algorithm. Algorithmic problem-solving tends to be iterative because we might sometime later realize that our data structures need to change. Changing the data structures, in turn, often also requires changing the algorithm design.",
+      "text_zh": "在计算机科学中， 查找 是从包含许多元素的 集合 中检索 目标 元素的问题。理解查找算法的方式很多；依据问题的具体情境与 输入 数据，预期的 输出 可能不同。例如，假设我们要在包含数千或数百万词条及其释义的 字典 中查找目标词。如果把字典表示为列表，查找算法返回该词在字典中的索引；如果表示为集合，查找算法返回目标是否存在于字典中；如果表示为映射，查找算法返回与该词关联的释义。字典所采用的数据结构会影响查找算法的输出。算法化问题求解往往是迭代的，因为我们之后可能意识到需要改变数据结构；而改变数据结构通常又要求调整算法设计。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">Despite these differences in output, the underlying <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"c\">canonical searching algorithm</span> can still follow the same general procedure. The two most well-known canonical searching algorithms are known as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00034\" group-by=\"s\">sequential search</span> and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00035\" group-by=\"b\">binary search</span>, which are conducted on linear data structures, such as array lists.</p>",
+      "zh": "<p id=\"para-00018\">尽管输出存在差异，底层的<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"c\">经典查找算法</span>仍可遵循相同的一般流程。最著名的两种经典查找算法是<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00034\" group-by=\"s\">顺序查找</span>与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00035\" group-by=\"b\">折半查找</span>，它们都在数组列表等线性数据结构上执行。</p>",
+      "text_en": "Despite these differences in output, the underlying canonical searching algorithm can still follow the same general procedure. The two most well-known canonical searching algorithms are known as sequential search and binary search , which are conducted on linear data structures, such as array lists.",
+      "text_zh": "尽管输出存在差异，底层的 经典查找算法 仍可遵循相同的一般流程。最著名的两种经典查找算法是 顺序查找 与 折半查找 ，它们都在数组列表等线性数据结构上执行。"
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li>Sequential search (<a href=\"3-2-algorithm-design-and-discovery#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 3.9\">Figure 3.9</a>). Open the dictionary to the first term. If that term happens to be the target, then great—we have found the target. If not, then repeat the process by reading the next term in the dictionary until we have checked all the terms in the dictionary.</li>\n    <li>Binary search (<a href=\"3-2-algorithm-design-and-discovery#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.10\">Figure 3.10</a>). Open the dictionary to a term in the middle of the dictionary. If that term happens to be the target, then great—we have found the target. If not, then determine whether the target comes before or after the term we just checked. If it comes before, then repeat the process except on the first half of the dictionary. Otherwise, repeat the process on the second half of the dictionary. Each time, we can ignore half of the remaining terms based on the place where we would <em data-effect=\"italics\">expect</em> to find the target in the dictionary.</li></ul>",
+      "zh": "<ul id=\"list-00005\">\n <li>顺序查找（<a href=\"3-2-algorithm-design-and-discovery#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 3.9\">图 3.9</a>）。把字典翻到第一个词条。如果该词恰好是目标，那么太好了——我们找到了目标。如果不是，就继续读字典中的下一个词条，重复此过程，直到检查完所有词条。</li>\n <li>折半查找（<a href=\"3-2-algorithm-design-and-discovery#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 3.10\">图 3.10</a>）。把字典翻到中间的一个词条。如果该词恰好是目标，那么太好了——我们找到了目标。如果不是，就判断目标排在刚检查的词条之前还是之后。若在之前，则在前半部分重复该过程；否则在后半部分重复该过程。每一次，我们都能依据<em data-effect=\"italics\">预期</em>找到目标的位置，排除剩余词条的一半。</li></ul>",
+      "text_en": "Sequential search ( Figure 3.9 ). Open the dictionary to the first term. If that term happens to be the target, then great—we have found the target. If not, then repeat the process by reading the next term in the dictionary until we have checked all the terms in the dictionary. Binary search ( Figure 3.10 ). Open the dictionary to a term in the middle of the dictionary. If that term happens to be the target, then great—we have found the target. If not, then determine whether the target comes before or after the term we just checked. If it comes before, then repeat the process except on the first half of the dictionary. Otherwise, repeat the process on the second half of the dictionary. Each time, we can ignore half of the remaining terms based on the place where we would expect to find the target in the dictionary.",
+      "text_zh": "顺序查找（ 图 3.9 ）。把字典翻到第一个词条。如果该词恰好是目标，那么太好了——我们找到了目标。如果不是，就继续读字典中的下一个词条，重复此过程，直到检查完所有词条。 折半查找（ 图 3.10 ）。把字典翻到中间的一个词条。如果该词恰好是目标，那么太好了——我们找到了目标。如果不是，就判断目标排在刚检查的词条之前还是之后。若在之前，则在前半部分重复该过程；否则在后半部分重复该过程。每一次，我们都能依据 预期 找到目标的位置，排除剩余词条的一半。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"“Target given: 47 Location wanted: 5.” Five tables include index cells labeled 1 to 11 in first row and data cells labeled 3, 5, 20, 36, 47, 52, 61, 77, 83, 90, 91 in second row. The first table label is “1,” “3 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 1, 3. The second table label is “2,” “5 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 2, 5. The third table label is “3,” “20 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 3, 20. The fourth table label is “4,” “36 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 4, 36. The fifth table label is “5,” “47 equals 47.” Column with 5 and 47 are boxed. An arrow points to the column of 5, 47.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of “Target given: 47 Location wanted: 5.” Five tables include index cells labeled 1 to 11 in first row and data cells labeled 3, 5, 20, 36, 47, 52, 61, 77, 83, 90, 91 in second row. The first table label is “1,” “3 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 1, 3. The second table label is “2,” “5 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 2, 5. The third table label is “3,” “20 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 3, 20. The fourth table label is “4,” “36 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 4, 36. The fifth table label is “5,” “47 equals 47.” Column with 5 and 47 are boxed. An arrow points to the column of 5, 47.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/84f1eb02a51a0d5ae2a38ad5cc5931826807b6f4\" data-media-type=\"image/jpeg\" alt=\"“Target given: 47 Location wanted: 5.” Five tables include index cells labeled 1 to 11 in first row and data cells labeled 3, 5, 20, 36, 47, 52, 61, 77, 83, 90, 91 in second row. The first table label is “1,” “3 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 1, 3. The second table label is “2,” “5 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 2, 5. The third table label is “3,” “20 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 3, 20. The fourth table label is “4,” “36 does not equal 47.” Column with 5 and 47 are boxed. An arrow points to the column of 4, 36. The fifth table label is “5,” “47 equals 47.” Column with 5 and 47 are boxed. An arrow points to the column of 5, 47.\" width=\"903\" height=\"844\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/84f1eb02a51a0d5ae2a38ad5cc5931826807b6f4\"></button>\n      </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.9</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A sequential search can find the number 47 in an array by checking each number in order. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：顺序查找通过依次检查数组中的每个数，可以找到数字 47。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：顺序查找通过依次检查数组中的每个数，可以找到数字 47。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/84f1eb02a51a0d5ae2a38ad5cc5931826807b6f4\" data-media-type=\"image/jpeg\" alt=\"示意图：顺序查找通过依次检查数组中的每个数，可以找到数字 47。\" width=\"903\" height=\"844\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/84f1eb02a51a0d5ae2a38ad5cc5931826807b6f4\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.9</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">顺序查找通过依次检查数组中的每个数，可以找到数字 47。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.9 A sequential search can find the number 47 in an array by checking each number in order. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.9 顺序查找通过依次检查数组中的每个数，可以找到数字 47。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"“Target given: 47 Location wanted: 5.”   Five tables include data cells labeled 1 to 11. The first table label is “6,” “52 is greater than 47.” The second row of cells: 3, 5, 20, 36, 47, 52, 61, 77, 83, 90, 91. Column with 5 and 47 is boxed. An arrow points to the column of 6, 52. The second table label is “4,” “36 is less than 47.” Column with 5 and 47 are boxed. An arrow points from column 6, 52 to column of 4, 36. The third table label is “5,” “47 equals 47.” Column with 5 and 47 are boxed. An arrow points from column 4,36 to column 5, 47.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of “Target given: 47 Location wanted: 5.”   Five tables include data cells labeled 1 to 11. The first table label is “6,” “52 is greater than 47.” The second row of cells: 3, 5, 20, 36, 47, 52, 61, 77, 83, 90, 91. Column with 5 and 47 is boxed. An arrow points to the column of 6, 52. The second table label is “4,” “36 is less than 47.” Column with 5 and 47 are boxed. An arrow points from column 6, 52 to column of 4, 36. The third table label is “5,” “47 equals 47.” Column with 5 and 47 are boxed. An arrow points from column 4,36 to column 5, 47.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5e30a237f3bb7d343dd04391f39108f3a32b8a7f\" data-media-type=\"image/jpeg\" alt=\"“Target given: 47 Location wanted: 5.”   Five tables include data cells labeled 1 to 11. The first table label is “6,” “52 is greater than 47.” The second row of cells: 3, 5, 20, 36, 47, 52, 61, 77, 83, 90, 91. Column with 5 and 47 is boxed. An arrow points to the column of 6, 52. The second table label is “4,” “36 is less than 47.” Column with 5 and 47 are boxed. An arrow points from column 6, 52 to column of 4, 36. The third table label is “5,” “47 equals 47.” Column with 5 and 47 are boxed. An arrow points from column 4,36 to column 5, 47.\" width=\"903\" height=\"530\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5e30a237f3bb7d343dd04391f39108f3a32b8a7f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A binary search can find the number 47 in an array by determining whether the desired number comes before or after a chosen number. It eliminates half of existing data points and then searches in the remaining half, repeating the pattern, until the number is found. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：折半查找通过判断目标数位于所选数字之前还是之后，可以在数组中找到数字 47。它排除一半现有数据点，再在剩余一半中查找，重复此过程直到找到该数。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：折半查找通过判断目标数位于所选数字之前还是之后，可以在数组中找到数字 47。它排除一半现有数据点，再在剩余一半中查找，重复此过程直到找到该数。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5e30a237f3bb7d343dd04391f39108f3a32b8a7f\" data-media-type=\"image/jpeg\" alt=\"示意图：折半查找通过判断目标数位于所选数字之前还是之后，可以在数组中找到数字 47。它排除一半现有数据点，再在剩余一半中查找，重复此过程直到找到该数。\" width=\"903\" height=\"530\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5e30a237f3bb7d343dd04391f39108f3a32b8a7f\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.10</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">折半查找通过判断目标数位于所选数字之前还是之后，可以在数组中找到数字 47。它排除一半现有数据点，再在剩余一半中查找，重复此过程直到找到该数。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.10 A binary search can find the number 47 in an array by determining whether the desired number comes before or after a chosen number. It eliminates half of existing data points and then searches in the remaining half, repeating the pattern, until the number is found. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.10 折半查找通过判断目标数位于所选数字之前还是之后，可以在数组中找到数字 47。它排除一半现有数据点，再在剩余一半中查找，重复此过程直到找到该数。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Algorithm Design Patterns</h3>",
+      "zh": "<h3 data-type=\"title\">算法设计模式</h3>",
+      "text_en": "Algorithm Design Patterns",
+      "text_zh": "算法设计模式"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">This case study of canonical search algorithms demonstrates some ideas about <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00036\" group-by=\"a\">algorithmic problem-solving</span>, such as how algorithm design involves iterative improvement (from sequential search to binary search). But this case study does not demonstrate how algorithms are designed in practice. Algorithm designers are occasionally inspired by real-world analogies and metaphors, such as relying on sorted order to divide a dictionary into two equal halves. More often, they depend on knowledge of an existing <span data-type=\"term\" id=\"term-00037\" group-by=\"a\">algorithm design pattern</span>, or a solution to a well-known computing problem, such as sorting and searching. Rather than develop wholly new ideas each time they face a new problem, algorithm designers instead apply one or more algorithm design patterns to solve new problems. By focusing on algorithm design patterns, programmers can solve a wide variety of problems without having to invent a new algorithm every time.</p>",
+      "zh": "<p id=\"para-00019\">这个关于经典查找算法的案例展示了<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00036\" group-by=\"a\">算法化问题求解</span>的若干思想，例如算法设计包含迭代改进（从顺序查找到折半查找）。但该案例并未展示实践中算法是如何设计的。算法设计者偶尔会从现实类比与隐喻中获得灵感，例如借助有序顺序把字典一分为二。更多时候，他们依赖已有的<span data-type=\"term\" id=\"term-00037\" group-by=\"a\">算法设计模式</span>知识，也就是针对排序、查找等知名计算问题的解法。面对新问题时，算法设计者不会每次都提出全新想法，而是应用一种或多种算法设计模式来解决新问题。借助算法设计模式，程序员能够解决大量问题，而不必每次都发明新算法。</p>",
+      "text_en": "This case study of canonical search algorithms demonstrates some ideas about algorithmic problem-solving , such as how algorithm design involves iterative improvement (from sequential search to binary search). But this case study does not demonstrate how algorithms are designed in practice. Algorithm designers are occasionally inspired by real-world analogies and metaphors, such as relying on sorted order to divide a dictionary into two equal halves. More often, they depend on knowledge of an existing algorithm design pattern , or a solution to a well-known computing problem, such as sorting and searching. Rather than develop wholly new ideas each time they face a new problem, algorithm designers instead apply one or more algorithm design patterns to solve new problems. By focusing on algorithm design patterns, programmers can solve a wide variety of problems without having to invent a new algorithm every time.",
+      "text_zh": "这个关于经典查找算法的案例展示了 算法化问题求解 的若干思想，例如算法设计包含迭代改进（从顺序查找到折半查找）。但该案例并未展示实践中算法是如何设计的。算法设计者偶尔会从现实类比与隐喻中获得灵感，例如借助有序顺序把字典一分为二。更多时候，他们依赖已有的 算法设计模式 知识，也就是针对排序、查找等知名计算问题的解法。面对新问题时，算法设计者不会每次都提出全新想法，而是应用一种或多种算法设计模式来解决新问题。借助算法设计模式，程序员能够解决大量问题，而不必每次都发明新算法。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">For example, suppose we want to design an <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00039\" group-by=\"a\">autocomplete</span> feature, which helps users as they type text into a program by offering word completions for a given prefix query. Algorithm designers begin by modeling the problem in terms of more familiar data types.</p>",
+      "zh": "<p id=\"para-00020\">例如，假设我们要设计一个<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00039\" group-by=\"a\">自动补全</span>功能：当用户在程序中键入文本时，根据给定的前缀查询提供词语补全建议。算法设计者首先用更熟悉的数据类型对问题建模。</p>",
+      "text_en": "For example, suppose we want to design an autocomplete feature, which helps users as they type text into a program by offering word completions for a given prefix query. Algorithm designers begin by modeling the problem in terms of more familiar data types.",
+      "text_zh": "例如，假设我们要设计一个 自动补全 功能：当用户在程序中键入文本时，根据给定的前缀查询提供词语补全建议。算法设计者首先用更熟悉的数据类型对问题建模。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\">\n    <li>The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"i\">input</span> is a prefix query, such as a string of letters that might represent the start of a word (e.g., “Sea”).</li>\n    <li>The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00041\" group-by=\"o\">output</span> is a list of matching terms (completion suggestions) for the prefix query.</li></ul>",
+      "zh": "<ul id=\"list-00006\">\n <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00040\" group-by=\"i\">输入</span>是前缀查询，如可能代表某个单词开头的字母串（例如「Sea」）。</li>\n <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00041\" group-by=\"o\">输出</span>是与该前缀查询匹配的词条列表（补全建议）。</li></ul>",
+      "text_en": "The input is a prefix query, such as a string of letters that might represent the start of a word (e.g., “Sea”). The output is a list of matching terms (completion suggestions) for the prefix query.",
+      "text_zh": "输入 是前缀查询，如可能代表某个单词开头的字母串（例如「Sea」）。 输出 是与该前缀查询匹配的词条列表（补全建议）。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">In addition to the input and output data, we assume that there is a list of potential terms that the algorithm will use to select the matching terms.</p>",
+      "zh": "<p id=\"para-00021\">除输入与输出数据外，我们假设还存在一个候选词条列表，算法将从中挑选匹配的词条。</p>",
+      "text_en": "In addition to the input and output data, we assume that there is a list of potential terms that the algorithm will use to select the matching terms.",
+      "text_zh": "除输入与输出数据外，我们假设还存在一个候选词条列表，算法将从中挑选匹配的词条。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">There are a few different ways we could go about solving this problem. One approach is to apply the sequential search design pattern to the list of possible words (<a href=\"3-2-algorithm-design-and-discovery#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 3.11\">Figure 3.11</a>). For each term in the list, we add it to the result if it matches the prefix query. Another approach is to first <em data-effect=\"italics\">sort</em> the list of potential terms and then apply two binary searches: the first binary search to find the first matching term and the second binary search to find the last matching term. The output list is all the terms between the first match and the last match.</p>",
+      "zh": "<p id=\"para-00022\">解决这个问题有几种不同方式。一种做法是对候选词列表应用顺序查找设计模式（<a href=\"3-2-algorithm-design-and-discovery#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 3.11\">图 3.11</a>）：对列表中的每个词条，若它匹配前缀查询，就加入结果。另一种做法是先对候选词列表<em data-effect=\"italics\">排序</em>，再执行两次折半查找：第一次找出第一个匹配的词条，第二次找出最后一个匹配的词条。输出列表就是第一个匹配项与最后一个匹配项之间的所有词条。</p>",
+      "text_en": "There are a few different ways we could go about solving this problem. One approach is to apply the sequential search design pattern to the list of possible words ( Figure 3.11 ). For each term in the list, we add it to the result if it matches the prefix query. Another approach is to first sort the list of potential terms and then apply two binary searches: the first binary search to find the first matching term and the second binary search to find the last matching term. The output list is all the terms between the first match and the last match.",
+      "text_zh": "解决这个问题有几种不同方式。一种做法是对候选词列表应用顺序查找设计模式（ 图 3.11 ）：对列表中的每个词条，若它匹配前缀查询，就加入结果。另一种做法是先对候选词列表 排序 ，再执行两次折半查找：第一次找出第一个匹配的词条，第二次找出最后一个匹配的词条。输出列表就是第一个匹配项与最后一个匹配项之间的所有词条。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"“Sequential Search” table with Index row cells: 0 to 8. Data row cells: San Diego, San Francisco, San Antonio, Seaside, Seattle, Springfield, Spokane, St. Paul, Syracuse. Connected arrows point down to columns 0, 1, 2, 3, 4, and 5. “Binary Search” table with same information. Arrow points down to 4. Downward arrow labeled First Binary Search connects column 0 with downward arrow labeled Second Binary Search and column 8.  Columns 2 and 3 are connected with downward arrow, columns 5 and 6 are connected with downward arrow, and columns 6 and 2 are connected with downward arrow.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of “Sequential Search” table with Index row cells: 0 to 8. Data row cells: San Diego, San Francisco, San Antonio, Seaside, Seattle, Springfield, Spokane, St. Paul, Syracuse. Connected arrows point down to columns 0, 1, 2, 3, 4, and 5. “Binary Search” table with same information. Arrow points down to 4. Downward arrow labeled First Binary Search connects column 0 with downward arrow labeled Second Binary Search and column 8.  Columns 2 and 3 are connected with downward arrow, columns 5 and 6 are connected with downward arrow, and columns 6 and 2 are connected with downward arrow.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7ee2c05f798a3067c2106184412f7e689ef221c8\" data-media-type=\"image/jpeg\" alt=\"“Sequential Search” table with Index row cells: 0 to 8. Data row cells: San Diego, San Francisco, San Antonio, Seaside, Seattle, Springfield, Spokane, St. Paul, Syracuse. Connected arrows point down to columns 0, 1, 2, 3, 4, and 5. “Binary Search” table with same information. Arrow points down to 4. Downward arrow labeled First Binary Search connects column 0 with downward arrow labeled Second Binary Search and column 8.  Columns 2 and 3 are connected with downward arrow, columns 5 and 6 are connected with downward arrow, and columns 6 and 2 are connected with downward arrow.\" width=\"1296\" height=\"573\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7ee2c05f798a3067c2106184412f7e689ef221c8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Sequential search needs to check every term to see if it matches the prefix “Sea,” whereas two binary searches can be used to find the start and end points of the matching terms in the list. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：顺序查找需要检查每个词条是否匹配前缀「Sea」，而两次折半查找可用于找出列表中匹配词条的起点与终点。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：顺序查找需要检查每个词条是否匹配前缀「Sea」，而两次折半查找可用于找出列表中匹配词条的起点与终点。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7ee2c05f798a3067c2106184412f7e689ef221c8\" data-media-type=\"image/jpeg\" alt=\"示意图：顺序查找需要检查每个词条是否匹配前缀「Sea」，而两次折半查找可用于找出列表中匹配词条的起点与终点。\" width=\"1296\" height=\"573\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7ee2c05f798a3067c2106184412f7e689ef221c8\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.11</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">顺序查找需要检查每个词条是否匹配前缀「Sea」，而两次折半查找可用于找出列表中匹配词条的起点与终点。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.11 Sequential search needs to check every term to see if it matches the prefix “Sea,” whereas two binary searches can be used to find the start and end points of the matching terms in the list. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.11 顺序查找需要检查每个词条是否匹配前缀「Sea」，而两次折半查找可用于找出列表中匹配词条的起点与终点。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Online Autocomplete Algorithms</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">在线自动补全算法</span></h4>",
+      "text_en": "Online Autocomplete Algorithms",
+      "text_zh": "在线自动补全算法"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">In <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00042\" group-by=\"o\">online mapping</span>, autocomplete might take the prefix <em data-effect=\"italics\">Sea</em> and automatically suggest the city <em data-effect=\"italics\">Seattle</em>. We know that search algorithms solve this problem by maintaining a sorted collection of place suggestions. But many online mapping applications allow users to change maps as the places change in the real world. How can we design the autocomplete feature to support real-world user changes? To apply the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"b\">binary search algorithm</span>, all place names must be stored in a sorted array-based list. So, every change will also need to maintain the sorted order.</p>",
+      "zh": "<p id=\"para-00023\">在<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00042\" group-by=\"o\">在线地图</span>中，自动补全可能接收前缀<em data-effect=\"italics\">Sea</em>并自动建议<em data-effect=\"italics\">Seattle（西雅图）</em>。我们知道查找算法通过维护有序的地点建议集合来解决该问题。但许多在线地图应用允许用户在现实世界地点发生变化时更新地图。如何设计自动补全功能以支持真实用户的修改？要应用<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"b\">折半查找算法</span>，所有地点名称都必须存储在按有序排列的数组型列表中，因此每次修改也都要维持其有序性。</p>",
+      "text_en": "In online mapping , autocomplete might take the prefix Sea and automatically suggest the city Seattle . We know that search algorithms solve this problem by maintaining a sorted collection of place suggestions. But many online mapping applications allow users to change maps as the places change in the real world. How can we design the autocomplete feature to support real-world user changes? To apply the binary search algorithm , all place names must be stored in a sorted array-based list. So, every change will also need to maintain the sorted order.",
+      "text_zh": "在 在线地图 中，自动补全可能接收前缀 Sea 并自动建议 Seattle（西雅图） 。我们知道查找算法通过维护有序的地点建议集合来解决该问题。但许多在线地图应用允许用户在现实世界地点发生变化时更新地图。如何设计自动补全功能以支持真实用户的修改？要应用 折半查找算法 ，所有地点名称都必须存储在按有序排列的数组型列表中，因此每次修改也都要维持其有序性。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Algorithm Analysis</h3>",
+      "zh": "<h3 data-type=\"title\">算法分析</h3>",
+      "text_en": "Algorithm Analysis",
+      "text_zh": "算法分析"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">Rather than rely on a direct analogy to our human experiences, these two algorithms for the autocomplete feature compose one or more algorithm design patterns to solve the problem. How do we know which approach might be more appropriate to use? One type of analysis is known as <span data-type=\"term\" id=\"term-00044\" group-by=\"a\">algorithm analysis</span>, which studies the outputs produced by an <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00045\" group-by=\"a\">algorithm</span> as well as how the algorithm produces those <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"o\">output</span>s. Those outputs are then evaluated for <span data-type=\"term\" id=\"term-00047\" group-by=\"c\">correctness</span>, which considers whether the outputs produced by an algorithm match the expected or desired results across the range of possible inputs. An algorithm is considered correct only if its computed outputs are consistent with all the expected outputs; otherwise, the algorithm is considered incorrect.</p>",
+      "zh": "<p id=\"para-00026\">这两种自动补全算法并非直接类比人类经验，而是组合一个或多个算法设计模式来解决问题。我们如何判断哪种方法更合适？一类分析称为<span data-type=\"term\" id=\"term-00044\" group-by=\"a\">算法分析</span>，它研究<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00045\" group-by=\"a\">算法</span>产生的输出，以及算法如何产生这些<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"o\">输出</span>。随后依据<span data-type=\"term\" id=\"term-00047\" group-by=\"c\">正确性</span>评估这些输出：即算法产生的输出在所有可能输入范围内是否与预期或期望结果一致。只有当算法计算出的输出与所有预期输出一致时，才认为该算法正确；否则即认为不正确。</p>",
+      "text_en": "Rather than rely on a direct analogy to our human experiences, these two algorithms for the autocomplete feature compose one or more algorithm design patterns to solve the problem. How do we know which approach might be more appropriate to use? One type of analysis is known as algorithm analysis , which studies the outputs produced by an algorithm as well as how the algorithm produces those output s. Those outputs are then evaluated for correctness , which considers whether the outputs produced by an algorithm match the expected or desired results across the range of possible inputs. An algorithm is considered correct only if its computed outputs are consistent with all the expected outputs; otherwise, the algorithm is considered incorrect.",
+      "text_zh": "这两种自动补全算法并非直接类比人类经验，而是组合一个或多个算法设计模式来解决问题。我们如何判断哪种方法更合适？一类分析称为 算法分析 ，它研究 算法 产生的输出，以及算法如何产生这些 输出 。随后依据 正确性 评估这些输出：即算法产生的输出在所有可能输入范围内是否与预期或期望结果一致。只有当算法计算出的输出与所有预期输出一致时，才认为该算法正确；否则即认为不正确。"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Although this definition might sound simple, verifying an algorithm for correctness is often quite difficult in practice, because algorithms are designed to generalize and automate complex processes. The most direct way to verify correctness is to check that the algorithm computes the correct output for <em data-effect=\"italics\">every</em> possible input. This is not only computationally difficult, but even potentially impossible to achieve, since some algorithms can accept an infinite range of inputs.</p>",
+      "zh": "<p id=\"para-00027\">尽管这个定义听起来简单，但在实践中验证算法的正确性往往相当困难，因为算法旨在泛化并自动化复杂过程。验证正确性最直接的方法，是检查算法对<em data-effect=\"italics\">每一个</em>可能的输入都计算出正确输出。这不仅在计算上困难，甚至可能无法实现，因为有些算法可以接受无限范围的输入。</p>",
+      "text_en": "Although this definition might sound simple, verifying an algorithm for correctness is often quite difficult in practice, because algorithms are designed to generalize and automate complex processes. The most direct way to verify correctness is to check that the algorithm computes the correct output for every possible input. This is not only computationally difficult, but even potentially impossible to achieve, since some algorithms can accept an infinite range of inputs.",
+      "text_zh": "尽管这个定义听起来简单，但在实践中验证算法的正确性往往相当困难，因为算法旨在泛化并自动化复杂过程。验证正确性最直接的方法，是检查算法对 每一个 可能的输入都计算出正确输出。这不仅在计算上困难，甚至可能无法实现，因为有些算法可以接受无限范围的输入。"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Verifying the correctness of an algorithm is difficult not only due to generality, but also due to ambiguity. Earlier, we saw how canonical searching algorithms may have different outputs according to the input collection type. What happens if the target term contains special characters or misspellings? Should the algorithm attempt to find the closest match? Some ambiguities can be resolved by being explicit about the expected output, but there are also cases where ambiguity simply cannot be resolved in a satisfactory way. If we decide to find the closest match to the target term, how does the algorithm handle cultural differences in interpretation? If humans do not agree on the expected output, but the algorithm <em data-effect=\"italics\">must</em> compute some output, what output does it then compute? Or, if we do not want our algorithms to compute a certain output, how does it recognize those situations?</p>",
+      "zh": "<p id=\"para-00028\">验证算法正确性之所以困难，不仅在于泛化性，还在于歧义性。前面我们看到，经典查找算法会依据输入集合类型的不同而产生不同输出。如果目标词包含特殊字符或拼写错误，会怎样？算法是否应尝试寻找最接近的匹配？有些歧义可以通过明确说明预期输出来消除，但也有些情形根本无法令人满意地消除歧义。如果我们决定寻找与目标词最接近的匹配，算法又如何处理不同文化在理解上的差异？如果人类对预期输出无法达成一致，而算法<em data-effect=\"italics\">必须</em>计算某个输出，它该输出什么？或者，如果我们不希望算法产生某种输出，它又该如何识别这些情形？</p>",
+      "text_en": "Verifying the correctness of an algorithm is difficult not only due to generality, but also due to ambiguity. Earlier, we saw how canonical searching algorithms may have different outputs according to the input collection type. What happens if the target term contains special characters or misspellings? Should the algorithm attempt to find the closest match? Some ambiguities can be resolved by being explicit about the expected output, but there are also cases where ambiguity simply cannot be resolved in a satisfactory way. If we decide to find the closest match to the target term, how does the algorithm handle cultural differences in interpretation? If humans do not agree on the expected output, but the algorithm must compute some output, what output does it then compute? Or, if we do not want our algorithms to compute a certain output, how does it recognize those situations?",
+      "text_zh": "验证算法正确性之所以困难，不仅在于泛化性，还在于歧义性。前面我们看到，经典查找算法会依据输入集合类型的不同而产生不同输出。如果目标词包含特殊字符或拼写错误，会怎样？算法是否应尝试寻找最接近的匹配？有些歧义可以通过明确说明预期输出来消除，但也有些情形根本无法令人满意地消除歧义。如果我们决定寻找与目标词最接近的匹配，算法又如何处理不同文化在理解上的差异？如果人类对预期输出无法达成一致，而算法 必须 计算某个输出，它该输出什么？或者，如果我们不希望算法产生某种输出，它又该如何识别这些情形？"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">Correctness primarily considers consistency between the algorithm and the model, rather than the algorithm and the real world. Our autocomplete model from earlier returned all word completions that matched the incomplete string of letters. But in practice, this output would likely be unusable: a user typing \"a\" would see a list of all words starting with the letter \"a.\" Since our model did not specify how to order the results, the user might get frustrated by the irrelevancy of many of the word completions. Suppose we remedy this issue by defining a relevancy metric: every time a user completes typing a word, increase that word’s relevancy for future autocompletion requests. But, as Safiya Noble showed in <em data-effect=\"italics\">Algorithms of Oppression</em>, determining relevance in this universalizing way can have undesirable social impacts. Perhaps due to relevancy metrics determined by popular vote, at one point, Google search autosuggestions included ideas like:</p>",
+      "zh": "<p id=\"para-00029\">正确性主要考量算法与模型之间的一致性，而非算法与现实世界之间的一致性。前面建立的自动补全模型会返回所有与不完整字母串匹配的补全词。但在实践中，这样的输出很可能无法使用：用户输入「a」就会看到所有以字母「a」开头的单词列表。由于模型没有规定结果如何排序，用户可能因大量不相关的补全建议而感到沮丧。假设我们通过定义相关性指标来补救：每当用户完成输入一个词，就提高该词在后续自动补全请求中的相关性。但正如 Safiya Noble 在《压迫的算法》（<em data-effect=\"italics\">Algorithms of Oppression</em>）中所揭示的，以这种普适化方式判定相关性可能产生不良社会影响。或许正是由于按大众投票确定的相关性指标，Google 搜索自动补全曾一度包含如下联想：</p>",
+      "text_en": "Correctness primarily considers consistency between the algorithm and the model, rather than the algorithm and the real world. Our autocomplete model from earlier returned all word completions that matched the incomplete string of letters. But in practice, this output would likely be unusable: a user typing \"a\" would see a list of all words starting with the letter \"a.\" Since our model did not specify how to order the results, the user might get frustrated by the irrelevancy of many of the word completions. Suppose we remedy this issue by defining a relevancy metric: every time a user completes typing a word, increase that word’s relevancy for future autocompletion requests. But, as Safiya Noble showed in Algorithms of Oppression , determining relevance in this universalizing way can have undesirable social impacts. Perhaps due to relevancy metrics determined by popular vote, at one point, Google search autosuggestions included ideas like:",
+      "text_zh": "正确性主要考量算法与模型之间的一致性，而非算法与现实世界之间的一致性。前面建立的自动补全模型会返回所有与不完整字母串匹配的补全词。但在实践中，这样的输出很可能无法使用：用户输入「a」就会看到所有以字母「a」开头的单词列表。由于模型没有规定结果如何排序，用户可能因大量不相关的补全建议而感到沮丧。假设我们通过定义相关性指标来补救：每当用户完成输入一个词，就提高该词在后续自动补全请求中的相关性。但正如 Safiya Noble 在《压迫的算法》（ Algorithms of Oppression ）中所揭示的，以这种普适化方式判定相关性可能产生不良社会影响。或许正是由于按大众投票确定的相关性指标，Google 搜索自动补全曾一度包含如下联想："
+    },
+    {
+      "id": "list-00007",
+      "tag": "ul",
+      "en": "<ul id=\"list-00007\">\n    <li>Women cannot: drive, be bishops, be trusted, speak in church</li>\n    <li>Women should not: have rights, vote, work, box</li>\n    <li>Women should: stay at home, be in the kitchen</li>\n    <li>Women need to: be put in their places, know their place, be controlled, be disciplined<sup id=\"footnote-ref2\" data-type=\"footnote-number\"><a href=\"3-2-algorithm-design-and-discovery#foot-00002\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 2\" data-type=\"footnote-link\">2</a></sup></li></ul>",
+      "zh": "<ul id=\"list-00007\">\n <li>女性不能：开车、担任主教、被信任、在教堂讲话</li>\n <li>女性不应：拥有权利、投票、工作、拳击</li>\n <li>女性应该：待在家里、待在厨房里</li>\n <li>女性需要：被摆正位置、认清自己的位置、被管控、被规训<sup id=\"footnote-ref2\" data-type=\"footnote-number\"><a href=\"3-2-algorithm-design-and-discovery#foot-00002\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"前往 2\" data-type=\"footnote-link\">2</a></sup></li></ul>",
+      "text_en": "Women cannot: drive, be bishops, be trusted, speak in church Women should not: have rights, vote, work, box Women should: stay at home, be in the kitchen Women need to: be put in their places, know their place, be controlled, be disciplined 2",
+      "text_zh": "女性不能：开车、担任主教、被信任、在教堂讲话 女性不应：拥有权利、投票、工作、拳击 女性应该：待在家里、待在厨房里 女性需要：被摆正位置、认清自己的位置、被管控、被规训 2"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Noble’s critique extends further to consider the intersection of social identities such as race and gender as they relate to the outputs of algorithms that support our daily life.</p>",
+      "zh": "<p id=\"para-00030\">Noble 的批评进一步延伸到种族与性别等社会身份的交织，以及它们与支撑我们日常生活的算法输出之间的关系。</p>",
+      "text_en": "Noble’s critique extends further to consider the intersection of social identities such as race and gender as they relate to the outputs of algorithms that support our daily life.",
+      "text_zh": "Noble 的批评进一步延伸到种族与性别等社会身份的交织，以及它们与支撑我们日常生活的算法输出之间的关系。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Searching for Identity</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">寻找身份</span></h4>",
+      "text_en": "Searching for Identity",
+      "text_zh": "寻找身份"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">As the amount of input data increases, computers often need more time or storage to execute algorithms. This condition is known as <span data-type=\"term\" id=\"term-00048\" group-by=\"c\">complexity</span>, which is based on the degree computational resources that an algorithm consumes during its execution in relation to the size of the input. More computational time also often means consuming more energy. Given the exponential explosion in demand for data and computation, designing efficient algorithms is not only of practical value but also existential value as computing contributes directly to global warming and resultant climate crises.</p>",
+      "zh": "<p id=\"para-00032\">随着输入数据量增加，计算机执行算法往往需要更多时间或存储空间。这种情形称为<span data-type=\"term\" id=\"term-00048\" group-by=\"c\">复杂度</span>，它衡量算法执行时相对于输入规模所消耗的计算资源程度。更多计算时间往往也意味着消耗更多能源。鉴于数据与计算需求呈指数级爆发，设计高效算法不仅具有实用价值，也具有生存意义，因为计算直接加剧了全球变暖及由此引发的气候危机。</p>",
+      "text_en": "As the amount of input data increases, computers often need more time or storage to execute algorithms. This condition is known as complexity , which is based on the degree computational resources that an algorithm consumes during its execution in relation to the size of the input. More computational time also often means consuming more energy. Given the exponential explosion in demand for data and computation, designing efficient algorithms is not only of practical value but also existential value as computing contributes directly to global warming and resultant climate crises.",
+      "text_zh": "随着输入数据量增加，计算机执行算法往往需要更多时间或存储空间。这种情形称为 复杂度 ，它衡量算法执行时相对于输入规模所消耗的计算资源程度。更多计算时间往往也意味着消耗更多能源。鉴于数据与计算需求呈指数级爆发，设计高效算法不仅具有实用价值，也具有生存意义，因为计算直接加剧了全球变暖及由此引发的气候危机。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Content Moderation</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">内容审核</span></h4>",
+      "text_en": "Content Moderation",
+      "text_zh": "内容审核"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Online social media platforms facilitate social relationships between users by allowing users to create and share content with each other. This user-generated content requires moderation, or methods for managing content shared between the platform users. Some researchers argue that <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00049\" group-by=\"c\">content moderation</span> defines a social network platform; in other words, content moderation policies determine exactly what content can be shared on the platform, which in turn defines the value of information. As social media platforms become increasingly prevalent, the information on these platforms plays an important role in influencing their users.</p>",
+      "zh": "<p id=\"para-00033\">在线社交媒体平台通过允许用户彼此创建和分享内容，促进用户之间的社会关系。这些用户生成的内容需要审核，即管理平台上用户之间共享内容的方法。有些研究者认为，<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00049\" group-by=\"c\">内容审核</span>定义了社交网络平台；换言之，内容审核政策决定了平台上究竟可以分享哪些内容，进而定义了信息的价值。随着社交媒体平台日益普及，平台上的信息在影响用户方面发挥着重要作用。</p>",
+      "text_en": "Online social media platforms facilitate social relationships between users by allowing users to create and share content with each other. This user-generated content requires moderation, or methods for managing content shared between the platform users. Some researchers argue that content moderation defines a social network platform; in other words, content moderation policies determine exactly what content can be shared on the platform, which in turn defines the value of information. As social media platforms become increasingly prevalent, the information on these platforms plays an important role in influencing their users.",
+      "text_zh": "在线社交媒体平台通过允许用户彼此创建和分享内容，促进用户之间的社会关系。这些用户生成的内容需要审核，即管理平台上用户之间共享内容的方法。有些研究者认为， 内容审核 定义了社交网络平台；换言之，内容审核政策决定了平台上究竟可以分享哪些内容，进而定义了信息的价值。随着社交媒体平台日益普及，平台上的信息在影响用户方面发挥着重要作用。"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">One approach for content moderation is to recruit human moderators to review toxic content, or content that is profane, abusive, or otherwise likely to make someone disengage. An algorithm could be developed to determine the toxicity of a piece of content, and the most toxic content could be added to a priority queue for priority moderation.</p>",
+      "zh": "<p id=\"para-00034\">一种内容审核做法是招募人工审核员审查有害内容，即那些粗俗、辱骂或可能使用户不愿继续参与的内容。也可以开发算法来判定某条内容的有害程度，再把有害程度最高的内容加入优先队列，优先审核。</p>",
+      "text_en": "One approach for content moderation is to recruit human moderators to review toxic content, or content that is profane, abusive, or otherwise likely to make someone disengage. An algorithm could be developed to determine the toxicity of a piece of content, and the most toxic content could be added to a priority queue for priority moderation.",
+      "text_zh": "一种内容审核做法是招募人工审核员审查有害内容，即那些粗俗、辱骂或可能使用户不愿继续参与的内容。也可以开发算法来判定某条内容的有害程度，再把有害程度最高的内容加入优先队列，优先审核。"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">What are the consequences of this approach? How does the definition of toxicity prioritize (or de-prioritize) certain content? Who does it benefit? Consider the positionality of the users that interact with the platform:</p>",
+      "zh": "<p id=\"para-00035\">这种做法会带来什么后果？「有害」的定义如何优先处理（或降低优先级）某些内容？它使谁受益？请考虑与平台互动的各类用户的立场：</p>",
+      "text_en": "What are the consequences of this approach? How does the definition of toxicity prioritize (or de-prioritize) certain content? Who does it benefit? Consider the positionality of the users that interact with the platform:",
+      "text_zh": "这种做法会带来什么后果？「有害」的定义如何优先处理（或降低优先级）某些内容？它使谁受益？请考虑与平台互动的各类用户的立场："
+    },
+    {
+      "id": "list-00008",
+      "tag": "ul",
+      "en": "<ul id=\"list-00008\">\n    <li>marginalized users of the platform, who may be further marginalized by this definition of toxicity.</li>\n    <li>content moderators, who are each reviewing several hundred pieces of the most toxic content for hours every day.</li>\n    <li>legal teams, who want to mitigate government regulations and legislation that are not aligned with corporate interests.</li>\n    <li>social media hackers, or users who want to leverage the way certain content is prioritized in order to deliberately shape public opinion.</li></ul>",
+      "zh": "<ul id=\"list-00008\">\n <li>平台上的边缘化用户，他们可能因这一「有害」定义而进一步被边缘化。</li>\n <li>内容审核员，他们每天要连续数小时逐条审阅数百条有害程度最高的内容。</li>\n <li>法务团队，他们希望减轻与企业利益不一致的政府监管与立法带来的影响。</li>\n <li>社交媒体操控者，即试图利用特定内容排序机制来刻意塑造舆论的用户。</li></ul>",
+      "text_en": "marginalized users of the platform, who may be further marginalized by this definition of toxicity. content moderators, who are each reviewing several hundred pieces of the most toxic content for hours every day. legal teams, who want to mitigate government regulations and legislation that are not aligned with corporate interests. social media hackers, or users who want to leverage the way certain content is prioritized in order to deliberately shape public opinion.",
+      "text_zh": "平台上的边缘化用户，他们可能因这一「有害」定义而进一步被边缘化。 内容审核员，他们每天要连续数小时逐条审阅数百条有害程度最高的内容。 法务团队，他们希望减轻与企业利益不一致的政府监管与立法带来的影响。 社交媒体操控者，即试图利用特定内容排序机制来刻意塑造舆论的用户。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"footnote-refs-title\">Footnotes</h3>",
+      "zh": "<h3 data-type=\"footnote-refs-title\">脚注</h3>",
+      "text_en": "Footnotes",
+      "text_zh": "脚注"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "ul",
+      "en": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">B. C. Smith, “The limits of correctness.” <em data-effect=\"italics\">ACM SIGCAS Comput. Soc.</em>, vol. 14, 15, no. 1, 2, 3, 4, pp. 18-26, Jan. 1985. <a href=\"https://doi.org/10.1145/379486.379512\" aria-label=\"Go to https://doi.org/10.1145/379486.379512\" data-bare-link=\"true\">https://doi.org/10.1145/379486.379512</a>.</span></li><li id=\"foot-00002\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">2</a><span data-type=\"footnote-ref-content\">S.U. Noble, <em data-effect=\"italics\">Algorithms of Oppression: How Search Engines Reinforce Racism</em>. NYU Press, 2018.</span></li></ul>",
+      "zh": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">B. C. Smith, “The limits of correctness.” <em data-effect=\"italics\">ACM SIGCAS Comput. Soc.</em>， vol. 14, 15, no. 1, 2, 3, 4, pp. 18-26, Jan. 1985. <a href=\"https://doi.org/10.1145/379486.379512\" aria-label=\"前往 https://doi.org/10.1145/379486.379512\" data-bare-link=\"true\">https://doi.org/10.1145/379486.379512</a>。</span></li><li id=\"foot-00002\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">2</a><span data-type=\"footnote-ref-content\">S.U. Noble, <em data-effect=\"italics\">Algorithms of Oppression: How Search Engines Reinforce Racism</em>。 NYU Press, 2018。</span></li></ul>",
+      "text_en": "1 B. C. Smith, “The limits of correctness.” ACM SIGCAS Comput. Soc. , vol. 14, 15, no. 1, 2, 3, 4, pp. 18-26, Jan. 1985. https://doi.org/10.1145/379486.379512 . 2 S.U. Noble, Algorithms of Oppression: How Search Engines Reinforce Racism . NYU Press, 2018.",
+      "text_zh": "1 B. C. Smith, “The limits of correctness.” ACM SIGCAS Comput. Soc. ， vol. 14, 15, no. 1, 2, 3, 4, pp. 18-26, Jan. 1985. https://doi.org/10.1145/379486.379512 。 2 S.U. Noble, Algorithms of Oppression: How Search Engines Reinforce Racism 。 NYU Press, 2018。"
+    }
+  ]
+}

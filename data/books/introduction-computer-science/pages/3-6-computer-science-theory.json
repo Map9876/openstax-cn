@@ -1,0 +1,247 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "3-6-computer-science-theory",
+  "title": {
+    "en": "3.6 Computer Science Theory",
+    "zh": "3.6 计算机科学理论"
+  },
+  "chapter": "",
+  "chapter_title": "3 Data Structures and Algorithms",
+  "unit": "Problem Solving and Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/3-6-computer-science-theory",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-3-6-computer-science-theory",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.6 Computer Science Theory</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.6 计算机科学理论</span></h2>",
+      "text_en": " 3.6 Computer Science Theory",
+      "text_zh": "3.6 计算机科学理论"
+    },
+    {
+      "id": "page_0ff6dc2c-ec92-4656-bde6-77289796964e_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_0ff6dc2c-ec92-4656-bde6-77289796964e_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Computer Science Theory</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_0ff6dc2c-ec92-4656-bde6-77289796964e_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">计算机科学理论</span></h2>",
+      "text_en": "3.6 Computer Science Theory",
+      "text_zh": "3.6 计算机科学理论"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Understand the models and limits of computing</li>\n    <li>Relate Turing machines to algorithms</li>\n    <li>Describe complexity classes</li>\n    <li>Interpret NP-completeness</li>\n    <li>Differentiate between P and NP</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>理解计算模型与计算极限</li><li>建立图灵机与算法之间的联系</li><li>描述复杂度类</li><li>解释 NP 完全性</li><li>区分 P 与 NP</li></ul>",
+      "text_en": "Understand the models and limits of computing Relate Turing machines to algorithms Describe complexity classes Interpret NP-completeness Differentiate between P and NP",
+      "text_zh": "理解计算模型与计算极限 建立图灵机与算法之间的联系 描述复杂度类 解释 NP 完全性 区分 P 与 NP"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Throughout this chapter, we have introduced several techniques and canonical case studies for the design and analysis of algorithms—oftentimes focusing on the ideas and details behind individual algorithms. But the study of algorithms is more than just the study of individual algorithms, algorithm design, or even algorithm analysis.</p>",
+      "zh": "<p id=\"para-00002\">本章迄今介绍了若干算法设计与分析技术以及经典案例，常常聚焦于单个算法背后的思想与细节。但对算法的研究不止于研究单个算法、算法设计，甚至也不止于算法分析。</p>",
+      "text_en": "Throughout this chapter, we have introduced several techniques and canonical case studies for the design and analysis of algorithms—oftentimes focusing on the ideas and details behind individual algorithms. But the study of algorithms is more than just the study of individual algorithms, algorithm design, or even algorithm analysis.",
+      "text_zh": "本章迄今介绍了若干算法设计与分析技术以及经典案例，常常聚焦于单个算法背后的思想与细节。但对算法的研究不止于研究单个算法、算法设计，甚至也不止于算法分析。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Models of Computation</h3>",
+      "zh": "<h3 data-type=\"title\">计算模型</h3>",
+      "text_en": "Models of Computation",
+      "text_zh": "计算模型"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Computers include basic algorithms for solving problems like adding, subtracting, or comparing two numbers. Computers, owing to their roots in calculators, are optimized to solve these problems; these basic algorithms are constant-time operations. What <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"p\">programming</span> offers is the ability to define our own algorithms that can be used to solve more complex problems, such as searching, sorting, and hashing. Unfortunately, these programmed algorithms are not as fast as basic operations. We have even seen certain problems deal with a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">combinatorial explosion</span> in the number of potential solutions. For many of these problems, the best-known algorithms do not do much better than brute-force, which takes exponential time.</p>",
+      "zh": "<p id=\"para-00003\">计算机内置了求解两数相加、相减或比较等基本问题的基础算法。由于源于计算器，计算机针对这些问题作了优化；这些基础算法都是常数时间操作。<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"p\">编程</span>带来的能力，是让我们定义自己的算法，以求解查找、排序、散列等更复杂的问题。遗憾的是，这些编程实现的算法不如基础运算快。我们甚至看到某些问题的潜在解数量会出现<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">组合爆炸</span>。对其中许多问题而言，已知最好的算法也只比蛮力法稍好，而蛮力法需要指数时间。</p>",
+      "text_en": "Computers include basic algorithms for solving problems like adding, subtracting, or comparing two numbers. Computers, owing to their roots in calculators, are optimized to solve these problems; these basic algorithms are constant-time operations. What programming offers is the ability to define our own algorithms that can be used to solve more complex problems, such as searching, sorting, and hashing. Unfortunately, these programmed algorithms are not as fast as basic operations. We have even seen certain problems deal with a combinatorial explosion in the number of potential solutions. For many of these problems, the best-known algorithms do not do much better than brute-force, which takes exponential time.",
+      "text_zh": "计算机内置了求解两数相加、相减或比较等基本问题的基础算法。由于源于计算器，计算机针对这些问题作了优化；这些基础算法都是常数时间操作。 编程 带来的能力，是让我们定义自己的算法，以求解查找、排序、散列等更复杂的问题。遗憾的是，这些编程实现的算法不如基础运算快。我们甚至看到某些问题的潜在解数量会出现 组合爆炸 。对其中许多问题而言，已知最好的算法也只比蛮力法稍好，而蛮力法需要指数时间。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">In the bigger picture, computer science engages the central question of how humans can encode intelligence. Our discussion of algorithm design grounded the activity in problem modeling, the process of encoding a complex real-world phenomenon or problem in a more abstract or simple form. How is problem modeling constrained by the model of computation, or the rules of the underlying computer that executes an algorithm? Why are certain problems challenging for computers to execute?</p>",
+      "zh": "<p id=\"para-00004\">从更宏观的视角看，计算机科学探讨的核心问题是：人类如何编码智能。前面关于算法设计的讨论把这一活动建立在问题建模之上，即以更抽象或更简单的形式编码复杂真实现象或问题。问题建模受到计算模型（即执行算法的底层计算机器的规则）怎样的约束？为什么某些问题对计算机而言执行起来颇具挑战？</p>",
+      "text_en": "In the bigger picture, computer science engages the central question of how humans can encode intelligence. Our discussion of algorithm design grounded the activity in problem modeling, the process of encoding a complex real-world phenomenon or problem in a more abstract or simple form. How is problem modeling constrained by the model of computation, or the rules of the underlying computer that executes an algorithm? Why are certain problems challenging for computers to execute?",
+      "text_zh": "从更宏观的视角看，计算机科学探讨的核心问题是：人类如何编码智能。前面关于算法设计的讨论把这一活动建立在问题建模之上，即以更抽象或更简单的形式编码复杂真实现象或问题。问题建模受到计算模型（即执行算法的底层计算机器的规则）怎样的约束？为什么某些问题对计算机而言执行起来颇具挑战？"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Turing Machines</h3>",
+      "zh": "<h3 data-type=\"title\">图灵机</h3>",
+      "text_en": "Turing Machines",
+      "text_zh": "图灵机"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">In the 1800s, Charles Babbage imagined a mechanical machine—the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"A\">Analytical Engine</span>—that could automatically calculate mathematical formulas. Ada Lovelace then extrapolated that the Analytical Engine could solve more general algorithms by using loops to repeat processes and variables to represent data. Lovelace’s vision of algorithms represented a synthesis between human intuition and mathematical reasoning. In the mid-1900s, Lovelace’s ideas inspired Alan Turing to imagine a more general notion of algorithms and machines that could run those algorithms. A <span data-type=\"term\" id=\"term-00009\" group-by=\"T\">Turing machine</span> is an abstract model of computation for executing any computer algorithm. A Turing machine describes computers in terms of three key ideas:</p>",
+      "zh": "<p id=\"para-00006\">19 世纪，Charles Babbage 设想了一台能自动计算数学公式的机械机器——<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"A\">分析机</span>。随后 Ada Lovelace 推断，分析机可通过循环重复过程、用变量表示数据，从而求解更一般的算法。Lovelace 关于算法的构想，体现了人类直觉与数学推理的综合。20 世纪中叶，Lovelace 的思想启发 Alan Turing 设想出更一般的算法概念以及能运行这些算法的机器。<span data-type=\"term\" id=\"term-00009\" group-by=\"T\">图灵机</span>是用于执行任何计算机算法的抽象计算模型。图灵机用三个关键要素描述计算机：</p>",
+      "text_en": "In the 1800s, Charles Babbage imagined a mechanical machine—the Analytical Engine —that could automatically calculate mathematical formulas. Ada Lovelace then extrapolated that the Analytical Engine could solve more general algorithms by using loops to repeat processes and variables to represent data. Lovelace’s vision of algorithms represented a synthesis between human intuition and mathematical reasoning. In the mid-1900s, Lovelace’s ideas inspired Alan Turing to imagine a more general notion of algorithms and machines that could run those algorithms. A Turing machine is an abstract model of computation for executing any computer algorithm. A Turing machine describes computers in terms of three key ideas:",
+      "text_zh": "19 世纪，Charles Babbage 设想了一台能自动计算数学公式的机械机器—— 分析机 。随后 Ada Lovelace 推断，分析机可通过循环重复过程、用变量表示数据，从而求解更一般的算法。Lovelace 关于算法的构想，体现了人类直觉与数学推理的综合。20 世纪中叶，Lovelace 的思想启发 Alan Turing 设想出更一般的算法概念以及能运行这些算法的机器。 图灵机 是用于执行任何计算机算法的抽象计算模型。图灵机用三个关键要素描述计算机："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\">\n    <li>a memory bank for storing data.</li>\n    <li>an instruction table, where each instruction can either:\n    <ol id=\"list-00003\" type=\"a\">\n    <li>store a value to the memory bank.</li>\n    <li>retrieve a value from the memory bank.</li>\n    <li>perform a basic operation on a value.</li>\n    <li>set which instruction will be executed next by modifying the program counter.</li>\n    </ol></li>\n    <li>a program counter that keeps track of the current instruction in the instruction table.</li></ol>",
+      "zh": "<ol id=\"list-00002\">\n <li>用于存储数据的存储器。</li>\n <li>一张指令表，其中每条指令可以：\n <ol id=\"list-00003\" type=\"a\">\n <li>把一个值存入存储器。</li>\n <li>从存储器取出一个值。</li>\n <li>对一个值执行基本运算。</li>\n <li>通过修改程序计数器，设定下一条要执行的指令。</li>\n </ol></li>\n <li>程序计数器，用于跟踪指令表中当前执行的指令。</li></ol>",
+      "text_en": "a memory bank for storing data. an instruction table, where each instruction can either: store a value to the memory bank. retrieve a value from the memory bank. perform a basic operation on a value. set which instruction will be executed next by modifying the program counter. a program counter that keeps track of the current instruction in the instruction table.",
+      "text_zh": "用于存储数据的存储器。 一张指令表，其中每条指令可以： 把一个值存入存储器。 从存储器取出一个值。 对一个值执行基本运算。 通过修改程序计数器，设定下一条要执行的指令。 程序计数器，用于跟踪指令表中当前执行的指令。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">A Turing machine executes a computer <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"a\">algorithm</span> by following each instruction specified by the program counter. An algorithm can use these basic operations to compute the sum of 1 and 1.</p>",
+      "zh": "<p id=\"para-00007\">图灵机按照程序计数器指定的每条指令来执行计算机<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"a\">算法</span>。算法可利用这些基本运算来计算 1 与 1 的和。</p>",
+      "text_en": "A Turing machine executes a computer algorithm by following each instruction specified by the program counter. An algorithm can use these basic operations to compute the sum of 1 and 1.",
+      "text_zh": "图灵机按照程序计数器指定的每条指令来执行计算机 算法 。算法可利用这些基本运算来计算 1 与 1 的和。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\">\n    <li>Store the value 1 to address A in the memory bank.</li>\n    <li>Store the value 1 to address B in the memory bank.</li>\n    <li>Add the values at addresses A and B and then store the result at address A.</li></ol>",
+      "zh": "<ol id=\"list-00004\">\n <li>把值 1 存入存储器的地址 A。</li>\n <li>把值 1 存入存储器的地址 B。</li>\n <li>把地址 A 与 B 中的值相加，并把结果存入地址 A。</li></ol>",
+      "text_en": "Store the value 1 to address A in the memory bank. Store the value 1 to address B in the memory bank. Add the values at addresses A and B and then store the result at address A.",
+      "text_zh": "把值 1 存入存储器的地址 A。 把值 1 存入存储器的地址 B。 把地址 A 与 B 中的值相加，并把结果存入地址 A。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">What makes computers useful is not just the fact that they can calculate numbers, but that they can encode logic in the instructions. Instead of just computing the sum of 1 and 1, this program continues adding 1 to a growing sum stored at address A.</p>",
+      "zh": "<p id=\"para-00008\">计算机之所以有用，不只是因为它们能算数，更因为它们能在指令中编码逻辑。下面这个程序不局限于计算 1 与 1 的和，而是不断把 1 加到地址 A 中不断增长的累加和上。</p>",
+      "text_en": "What makes computers useful is not just the fact that they can calculate numbers, but that they can encode logic in the instructions. Instead of just computing the sum of 1 and 1, this program continues adding 1 to a growing sum stored at address A.",
+      "text_zh": "计算机之所以有用，不只是因为它们能算数，更因为它们能在指令中编码逻辑。下面这个程序不局限于计算 1 与 1 的和，而是不断把 1 加到地址 A 中不断增长的累加和上。"
+    },
+    {
+      "id": "list-00005",
+      "tag": "ol",
+      "en": "<ol id=\"list-00005\">\n    <li>Store the value 1 to address A in the memory bank.</li>\n    <li>Store the value 1 to address B in the memory bank.</li>\n    <li>Add the values at addresses A and B and then store the result at address A.</li>\n    <li>Set the program counter to execute step 3 next.</li></ol>",
+      "zh": "<ol id=\"list-00005\">\n <li>把值 1 存入存储器的地址 A。</li>\n <li>把值 1 存入存储器的地址 B。</li>\n <li>把地址 A 与 B 中的值相加，并把结果存入地址 A。</li>\n <li>设置程序计数器，使下一步执行第 3 步。</li></ol>",
+      "text_en": "Store the value 1 to address A in the memory bank. Store the value 1 to address B in the memory bank. Add the values at addresses A and B and then store the result at address A. Set the program counter to execute step 3 next.",
+      "text_zh": "把值 1 存入存储器的地址 A。 把值 1 存入存储器的地址 B。 把地址 A 与 B 中的值相加，并把结果存入地址 A。 设置程序计数器，使下一步执行第 3 步。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Complexity Classes</h3>",
+      "zh": "<h3 data-type=\"title\">复杂度类</h3>",
+      "text_en": "Complexity Classes",
+      "text_zh": "复杂度类"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">One subfield of computer science is theoretical computer science, which studies models of computation, their application to algorithms, and the complexity of problems. The complexity of a problem is the complexity (in terms of time or memory resources required) of the most efficient algorithms for solving the problem. Theoretical computer scientists are interested in understanding the difficulty of a problem in terms of time complexity, space complexity, and some other complexity measures.</p>",
+      "zh": "<p id=\"para-00010\">计算机科学的一个子领域是理论计算机科学，它研究计算模型、这些模型在算法中的应用以及问题的复杂度。一个问题的复杂度，是指求解该问题的最高效算法所需复杂度（以时间或内存资源衡量）。理论计算机科学家关注从时间复杂度、空间复杂度及其他复杂度度量来理解问题的难度。</p>",
+      "text_en": "One subfield of computer science is theoretical computer science, which studies models of computation, their application to algorithms, and the complexity of problems. The complexity of a problem is the complexity (in terms of time or memory resources required) of the most efficient algorithms for solving the problem. Theoretical computer scientists are interested in understanding the difficulty of a problem in terms of time complexity, space complexity, and some other complexity measures.",
+      "text_zh": "计算机科学的一个子领域是理论计算机科学，它研究计算模型、这些模型在算法中的应用以及问题的复杂度。一个问题的复杂度，是指求解该问题的最高效算法所需复杂度（以时间或内存资源衡量）。理论计算机科学家关注从时间复杂度、空间复杂度及其他复杂度度量来理解问题的难度。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">In this chapter, we have focused on solving problems known to have polynomial time algorithms. Searching, sorting, hashing, traversal, minimum spanning trees, or shortest paths are all examples of problems in the <span data-type=\"term\" id=\"term-00012\" group-by=\"p\">polynomial (P) time complexity class</span> because they are all problems that have runtimes with a polynomial expression such as O(1), O(log <em data-effect=\"italics\">N</em>), O(<em data-effect=\"italics\">N</em>), O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>), O(<em data-effect=\"italics\">N</em><sup>2</sup>), O(<em data-effect=\"italics\">N</em><sup>3</sup>). In general, these problems are considered <span data-type=\"term\" id=\"term-00013\" group-by=\"t\">tractable</span> because computers can solve them in a reasonable amount of time. But there are many problems that are considered <span data-type=\"term\" id=\"term-00014\" group-by=\"i\">intractable</span> because they do not have efficient, polynomial-time algorithms.</p>",
+      "zh": "<p id=\"para-00011\">本章我们主要关注已知存在多项式时间算法的问题。查找、排序、散列、遍历、最小生成树与最短路径都属于<span data-type=\"term\" id=\"term-00012\" group-by=\"p\">多项式（P）时间复杂度类</span>，因为它们的运行时都可用多项式表达式表示，如 O(1)、O(log <em data-effect=\"italics\">N</em>)、O(<em data-effect=\"italics\">N</em>)、O(<em data-effect=\"italics\">N</em> log <em data-effect=\"italics\">N</em>)、O(<em data-effect=\"italics\">N</em><sup>2</sup>)、O(<em data-effect=\"italics\">N</em><sup>3</sup>)。一般而言，这些问题被认为是<span data-type=\"term\" id=\"term-00013\" group-by=\"t\">易处理的</span>，因为计算机能在合理时间内求解它们。但还有许多问题被认为是<span data-type=\"term\" id=\"term-00014\" group-by=\"i\">难处理的</span>，因为它们没有高效的多项式时间算法。</p>",
+      "text_en": "In this chapter, we have focused on solving problems known to have polynomial time algorithms. Searching, sorting, hashing, traversal, minimum spanning trees, or shortest paths are all examples of problems in the polynomial (P) time complexity class because they are all problems that have runtimes with a polynomial expression such as O(1), O(log N ), O( N ), O( N log N ), O( N 2 ), O( N 3 ). In general, these problems are considered tractable because computers can solve them in a reasonable amount of time. But there are many problems that are considered intractable because they do not have efficient, polynomial-time algorithms.",
+      "text_zh": "本章我们主要关注已知存在多项式时间算法的问题。查找、排序、散列、遍历、最小生成树与最短路径都属于 多项式（P）时间复杂度类 ，因为它们的运行时都可用多项式表达式表示，如 O(1)、O(log N )、O( N )、O( N log N )、O( N 2 )、O( N 3 )。一般而言，这些问题被认为是 易处理的 ，因为计算机能在合理时间内求解它们。但还有许多问题被认为是 难处理的 ，因为它们没有高效的多项式时间算法。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The <span data-type=\"term\" id=\"term-00015\" group-by=\"n\">nondeterministic polynomial (NP) time complexity class</span> refers to all problems that can be solved in polynomial time by a nondeterministic algorithm. A <span data-type=\"term\" id=\"term-00016\" group-by=\"n\">nondeterministic algorithm</span> is a special kind of Turing machine, which at each step can nondeterministically choose which instruction to execute, and is considered to successfully find a solution if any combination of these nondeterministic choices eventually lead to a correct solution. In other words, in contrast to a deterministic algorithm, such as a greedy algorithm, which must repeatedly apply a simple rule to deterministically select the next element in a solution, a nondeterministic algorithm is able to simultaneously explore all the possible choices. We do not yet have computers that can execute nondeterministic algorithms, but if we did, then we would be able to efficiently solve any combinatorial problem by relying on the special power of nondeterminism.</p>",
+      "zh": "<p id=\"para-00012\"><span data-type=\"term\" id=\"term-00015\" group-by=\"n\">非确定性多项式（NP）时间复杂度类</span>指所有能被非确定性算法在多项式时间内求解的问题。<span data-type=\"term\" id=\"term-00016\" group-by=\"n\">非确定性算法</span>是一类特殊的图灵机：在每一步它都能非确定性地选择要执行的指令；只要这些非确定性选择的某种组合最终导向正确解，就认为该算法成功找到解。换言之，与贪心算法等必须反复应用简单规则来确定性挑选解中下一个元素的确定性算法相比，非确定性算法能同时探索所有可能选择。我们尚未造出能执行非确定性算法的计算机，但如果拥有这种机器，就能借助非确定性的特殊能力高效求解任意组合问题。</p>",
+      "text_en": "The nondeterministic polynomial (NP) time complexity class refers to all problems that can be solved in polynomial time by a nondeterministic algorithm. A nondeterministic algorithm is a special kind of Turing machine, which at each step can nondeterministically choose which instruction to execute, and is considered to successfully find a solution if any combination of these nondeterministic choices eventually lead to a correct solution. In other words, in contrast to a deterministic algorithm, such as a greedy algorithm, which must repeatedly apply a simple rule to deterministically select the next element in a solution, a nondeterministic algorithm is able to simultaneously explore all the possible choices. We do not yet have computers that can execute nondeterministic algorithms, but if we did, then we would be able to efficiently solve any combinatorial problem by relying on the special power of nondeterminism.",
+      "text_zh": "非确定性多项式（NP）时间复杂度类 指所有能被非确定性算法在多项式时间内求解的问题。 非确定性算法 是一类特殊的图灵机：在每一步它都能非确定性地选择要执行的指令；只要这些非确定性选择的某种组合最终导向正确解，就认为该算法成功找到解。换言之，与贪心算法等必须反复应用简单规则来确定性挑选解中下一个元素的确定性算法相比，非确定性算法能同时探索所有可能选择。我们尚未造出能执行非确定性算法的计算机，但如果拥有这种机器，就能借助非确定性的特殊能力高效求解任意组合问题。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">NP-complete Problems</h3>",
+      "zh": "<h3 data-type=\"title\">NP 完全问题</h3>",
+      "text_en": "NP-complete Problems",
+      "text_zh": "NP 完全问题"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\"><span data-type=\"term\" id=\"term-00017\" group-by=\"N\">NP-complete</span> refers to all the hardest NP problems—the combinatorial problems for which we do not have deterministic polynomial-time algorithms. More precisely, a problem <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"P\">PI</span> is said to be NP-complete if PI is in NP and for every problem in NP, there is a reduction that reduces the problem to PI. For example, a <span data-type=\"term\" id=\"term-00019\" group-by=\"l\">longest path</span>, or the problem of finding the highest-cost way to get from one vertex to another without repeating vertices, is an NP-complete problem opposite to shortest paths (<a href=\"3-6-computer-science-theory#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 3.32\">Figure 3.32</a>). What makes longest paths so much harder to solve than shortest paths? For one, there is no underlying structure to the solution that we can use to repeatedly apply a simple rule as in a greedy algorithm. With the shortest paths problem, we could rely on the <em data-effect=\"italics\">shortest paths tree</em> to inform the solution. But in longest paths, the goal is to <em data-effect=\"italics\">wander</em> around the graph. The longest path between any two vertices will probably involve traversing as many edges as possible to maximize distance, visiting many vertices along the way. For some graphs, the longest paths might even visit all the vertices in the graph. In this situation, the longest paths do not form a tree and instead involve ordering all the vertices in the graph for each longest path. Identifying the correct longest path then requires listing out all the possible paths in the graph—a combinatorial explosion in the combinations of edges and vertices that can be selected to form a solution.</p>",
+      "zh": "<p id=\"para-00014\"><span data-type=\"term\" id=\"term-00017\" group-by=\"N\">NP 完全</span>指所有最难的 NP 问题——即那些我们没有确定性多项式时间算法的组合问题。更精确地说，若问题 <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"P\">PI</span> 属于 NP，且对 NP 中的每一个问题都存在一个归约把它归约到 PI，则称 PI 是 NP 完全的。例如，<span data-type=\"term\" id=\"term-00019\" group-by=\"l\">最长路径</span>（即在不重复顶点的前提下，寻找从一个顶点到另一个顶点成本最高的路径）就是与最短路径相对的 NP 完全问题（<a href=\"3-6-computer-science-theory#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 3.32\">图 3.32</a>）。为什么最长路径比最短路径难解得多？原因之一是，它的解缺乏可供像贪心算法那样反复套用简单规则的结构。求解最短路径时，我们可以依靠<em data-effect=\"italics\">最短路径树</em>来指导解法；但在最长路径中，目标是在图里<em data-effect=\"italics\">徘徊游走</em>。任意两点间的最长路径很可能要尽可能多地经过边以使距离最大，沿途访问许多顶点。对某些图而言，最长路径甚至会访问图中所有顶点。此时最长路径并不构成一棵树，而是需要为每条最长路径排列图中所有顶点的顺序。要找出正确的最长路径，就必须列出图中所有可能路径——即可被选来构成解的边与顶点组合发生组合爆炸。</p>",
+      "text_en": "NP-complete refers to all the hardest NP problems—the combinatorial problems for which we do not have deterministic polynomial-time algorithms. More precisely, a problem PI is said to be NP-complete if PI is in NP and for every problem in NP, there is a reduction that reduces the problem to PI. For example, a longest path , or the problem of finding the highest-cost way to get from one vertex to another without repeating vertices, is an NP-complete problem opposite to shortest paths ( Figure 3.32 ). What makes longest paths so much harder to solve than shortest paths? For one, there is no underlying structure to the solution that we can use to repeatedly apply a simple rule as in a greedy algorithm. With the shortest paths problem, we could rely on the shortest paths tree to inform the solution. But in longest paths, the goal is to wander around the graph. The longest path between any two vertices will probably involve traversing as many edges as possible to maximize distance, visiting many vertices along the way. For some graphs, the longest paths might even visit all the vertices in the graph. In this situation, the longest paths do not form a tree and instead involve ordering all the vertices in the graph for each longest path. Identifying the correct longest path then requires listing out all the possible paths in the graph—a combinatorial explosion in the combinations of edges and vertices that can be selected to form a solution.",
+      "text_zh": "NP 完全 指所有最难的 NP 问题——即那些我们没有确定性多项式时间算法的组合问题。更精确地说，若问题 PI 属于 NP，且对 NP 中的每一个问题都存在一个归约把它归约到 PI，则称 PI 是 NP 完全的。例如， 最长路径 （即在不重复顶点的前提下，寻找从一个顶点到另一个顶点成本最高的路径）就是与最短路径相对的 NP 完全问题（ 图 3.32 ）。为什么最长路径比最短路径难解得多？原因之一是，它的解缺乏可供像贪心算法那样反复套用简单规则的结构。求解最短路径时，我们可以依靠 最短路径树 来指导解法；但在最长路径中，目标是在图里 徘徊游走 。任意两点间的最长路径很可能要尽可能多地经过边以使距离最大，沿途访问许多顶点。对某些图而言，最长路径甚至会访问图中所有顶点。此时最长路径并不构成一棵树，而是需要为每条最长路径排列图中所有顶点的顺序。要找出正确的最长路径，就必须列出图中所有可能路径——即可被选来构成解的边与顶点组合发生组合爆炸。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Longest path graph displayed. 0 at top, branches out to 1, 2, 3 (with an extra red arrow pointing to 3). 1 branches to 4 (then, 9, then 10), and 6 with a 5 unattached in the middle. 2 does not branch to anything and 3 branches out to 7 (then to 11, which branches to 12, 13, and 14). 8 does not branch out. Right facing arrow leads to second graph with same numbers, but path of 0, 3, 7, 11, 14 is highlighted with arrow displayed from 14 to 11. Right facing arrow leads to third graph with same numbers, but path of 0, 1, 4, 9, 10 and 0, 3, 7, 11, 14.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Longest path graph displayed. 0 at top, branches out to 1, 2, 3 (with an extra red arrow pointing to 3). 1 branches to 4 (then, 9, then 10), and 6 with a 5 unattached in the middle. 2 does not branch to anything and 3 branches out to 7 (then to 11, which branches to 12, 13, and 14). 8 does not branch out. Right facing arrow leads to second graph with same numbers, but path of 0, 3, 7, 11, 14 is highlighted with arrow displayed from 14 to 11. Right facing arrow leads to third graph with same numbers, but path of 0, 1, 4, 9, 10 and 0, 3, 7, 11, 14.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4b57c209e743ecf63163ea64d111d52405cb7098\" data-media-type=\"image/jpeg\" alt=\"Longest path graph displayed. 0 at top, branches out to 1, 2, 3 (with an extra red arrow pointing to 3). 1 branches to 4 (then, 9, then 10), and 6 with a 5 unattached in the middle. 2 does not branch to anything and 3 branches out to 7 (then to 11, which branches to 12, 13, and 14). 8 does not branch out. Right facing arrow leads to second graph with same numbers, but path of 0, 3, 7, 11, 14 is highlighted with arrow displayed from 14 to 11. Right facing arrow leads to third graph with same numbers, but path of 0, 1, 4, 9, 10 and 0, 3, 7, 11, 14.\" width=\"1248\" height=\"361\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4b57c209e743ecf63163ea64d111d52405cb7098\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.32</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The longest path in a graph maximizes the distance, which often (but not always) involves visiting many vertices along the way. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：图中的最长路径使距离最大化，这通常（但不总是）需要沿途访问许多顶点。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：图中的最长路径使距离最大化，这通常（但不总是）需要沿途访问许多顶点。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4b57c209e743ecf63163ea64d111d52405cb7098\" data-media-type=\"image/jpeg\" alt=\"示意图：图中的最长路径使距离最大化，这通常（但不总是）需要沿途访问许多顶点。\" width=\"1248\" height=\"361\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4b57c209e743ecf63163ea64d111d52405cb7098\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.32</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">图中的最长路径使距离最大化，这通常（但不总是）需要沿途访问许多顶点。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.32 The longest path in a graph maximizes the distance, which often (but not always) involves visiting many vertices along the way. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.32 图中的最长路径使距离最大化，这通常（但不总是）需要沿途访问许多顶点。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Related to the problem of longest paths is the <span data-type=\"term\" id=\"term-00020\" group-by=\"t\">traveling salesperson problem (TSP)</span>, which is the problem of, given the path cost of every pair of vertices, finding the lowest-cost <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"t\">tour</span>, or path from a start vertex visiting every vertex in the graph once including a return to the start vertex. Compared to the TSP, which is finding the lowest-cost tour, the longest paths problem is like finding the highest-cost tour. What makes both these problems difficult is that we do not have a simple rule for selecting the next element to include in the solution. Unless we have the special power of nondeterminism, it is hard to tell from the beginning which edge is the right one to include in the final solution. Applying a simple rule like, “Select the edge with the lowest cost,” might not necessarily lead to the overall lowest-cost tour. Even though this simple rule worked for the problem of minimum spanning trees, the additional restriction of a tour rather than a tree makes the TSP a much harder problem to solve efficiently. Although we have efficient algorithms for shortest paths, we do not have efficient algorithms for the shortest tour (TSP).</p>",
+      "zh": "<p id=\"para-00015\">与最长路径相关的是<span data-type=\"term\" id=\"term-00020\" group-by=\"t\">旅行商问题（TSP）</span>：给定每一对顶点之间的路径成本，寻找成本最低的<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"t\">巡回路线</span>，即从起点出发访问图中每个顶点一次并返回起点的路径。与寻找最低成本巡回路线的 TSP 相比，最长路径问题类似寻找最高成本的巡回路线。这两个问题的难点在于，我们没有一个简单规则来挑选下一个纳入解的元素。除非拥有非确定性的特殊能力，否则很难从一开始就判断哪条边应纳入最终解。套用「选择成本最低的边」这类简单规则未必能得到整体成本最低的巡回路线。即便这条简单规则在最小生成树问题上奏效，但「巡回路线」而非「树」这一额外限制，使 TSP 成为很难高效求解的问题。虽然我们有求解最短路径的高效算法，却没有求解最短巡回路线（TSP）的高效算法。</p>",
+      "text_en": "Related to the problem of longest paths is the traveling salesperson problem (TSP) , which is the problem of, given the path cost of every pair of vertices, finding the lowest-cost tour , or path from a start vertex visiting every vertex in the graph once including a return to the start vertex. Compared to the TSP, which is finding the lowest-cost tour, the longest paths problem is like finding the highest-cost tour. What makes both these problems difficult is that we do not have a simple rule for selecting the next element to include in the solution. Unless we have the special power of nondeterminism, it is hard to tell from the beginning which edge is the right one to include in the final solution. Applying a simple rule like, “Select the edge with the lowest cost,” might not necessarily lead to the overall lowest-cost tour. Even though this simple rule worked for the problem of minimum spanning trees, the additional restriction of a tour rather than a tree makes the TSP a much harder problem to solve efficiently. Although we have efficient algorithms for shortest paths, we do not have efficient algorithms for the shortest tour (TSP).",
+      "text_zh": "与最长路径相关的是 旅行商问题（TSP） ：给定每一对顶点之间的路径成本，寻找成本最低的 巡回路线 ，即从起点出发访问图中每个顶点一次并返回起点的路径。与寻找最低成本巡回路线的 TSP 相比，最长路径问题类似寻找最高成本的巡回路线。这两个问题的难点在于，我们没有一个简单规则来挑选下一个纳入解的元素。除非拥有非确定性的特殊能力，否则很难从一开始就判断哪条边应纳入最终解。套用「选择成本最低的边」这类简单规则未必能得到整体成本最低的巡回路线。即便这条简单规则在最小生成树问题上奏效，但「巡回路线」而非「树」这一额外限制，使 TSP 成为很难高效求解的问题。虽然我们有求解最短路径的高效算法，却没有求解最短巡回路线（TSP）的高效算法。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Delivery Logistics</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">配送物流</span></h4>",
+      "text_en": "Delivery Logistics",
+      "text_zh": "配送物流"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">How do we know if a problem is NP-complete? Earlier, we introduced reduction as an algorithm paradigm that is not only useful for solving problems, but also for relating the difficulty of problems. A <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"r\">reduction</span> from a difficult problem A to another problem B proves that B is as difficult as A. It turns out that all NP-complete problems can be reduced to all the others, so an algorithm for solving <em data-effect=\"italics\">any</em> NP-complete problem solves <em data-effect=\"italics\">every</em> NP-complete problem.</p>",
+      "zh": "<p id=\"para-00017\">我们如何判断一个问题是否 NP 完全？前面介绍的归约是一种算法范式，它不仅有助于求解问题，也有助于比较问题之间的难度。从难题 A 到另一问题 B 的一个<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"r\">归约</span>证明了 B 至少与 A 一样难。事实证明，所有 NP 完全问题都可以互相归约，因此，求解<em data-effect=\"italics\">任意一个</em> NP 完全问题的算法也就求解了<em data-effect=\"italics\">所有</em> NP 完全问题。</p>",
+      "text_en": "How do we know if a problem is NP-complete? Earlier, we introduced reduction as an algorithm paradigm that is not only useful for solving problems, but also for relating the difficulty of problems. A reduction from a difficult problem A to another problem B proves that B is as difficult as A. It turns out that all NP-complete problems can be reduced to all the others, so an algorithm for solving any NP-complete problem solves every NP-complete problem.",
+      "text_zh": "我们如何判断一个问题是否 NP 完全？前面介绍的归约是一种算法范式，它不仅有助于求解问题，也有助于比较问题之间的难度。从难题 A 到另一问题 B 的一个 归约 证明了 B 至少与 A 一样难。事实证明，所有 NP 完全问题都可以互相归约，因此，求解 任意一个 NP 完全问题的算法也就求解了 所有 NP 完全问题。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">P versus NP</h3>",
+      "zh": "<h3 data-type=\"title\">P 与 NP 之争</h3>",
+      "text_en": "P versus NP",
+      "text_zh": "P 与 NP 之争"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Longest paths and TSP are just two among thousands of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"N\">NP-complete</span> problems for which we do not have efficient algorithms. The question of P versus NP asks whether it is possible to design a deterministic polynomial-time algorithm for solving any—and therefore all—of NP-complete problems. There are two possible answers to the question of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"P\">P</span> versus <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"N\">NP</span>:</p>",
+      "zh": "<p id=\"para-00019\">最长路径与 TSP 只是数千个<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"N\">NP 完全</span>问题中的两个，对它们我们尚无高效算法。P 与 NP 问题追问的是：是否有可能为任意一个（从而是所有）NP 完全问题设计出确定性多项式时间算法。<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"P\">P</span> 与 <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"N\">NP</span> 问题有两种可能的答案：</p>",
+      "text_en": "Longest paths and TSP are just two among thousands of NP-complete problems for which we do not have efficient algorithms. The question of P versus NP asks whether it is possible to design a deterministic polynomial-time algorithm for solving any—and therefore all—of NP-complete problems. There are two possible answers to the question of P versus NP :",
+      "text_zh": "最长路径与 TSP 只是数千个 NP 完全 问题中的两个，对它们我们尚无高效算法。P 与 NP 问题追问的是：是否有可能为任意一个（从而是所有）NP 完全问题设计出确定性多项式时间算法。 P 与 NP 问题有两种可能的答案："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\">\n    <li>If P = NP, then there is a deterministic polynomial-time algorithm for solving all NP-complete problems.</li>\n    <li>If P ≠ NP, then there are NP-complete problems that cannot be solved with a deterministic polynomial-time algorithm.</li></ul>",
+      "zh": "<ul id=\"list-00006\">\n <li>若 P = NP，则存在求解所有 NP 完全问题的确定性多项式时间算法。</li>\n <li>若 P ≠ NP，则存在无法用确定性多项式时间算法求解的 NP 完全问题。</li></ul>",
+      "text_en": "If P = NP, then there is a deterministic polynomial-time algorithm for solving all NP-complete problems. If P ≠ NP, then there are NP-complete problems that cannot be solved with a deterministic polynomial-time algorithm.",
+      "text_zh": "若 P = NP，则存在求解所有 NP 完全问题的确定性多项式时间算法。 若 P ≠ NP，则存在无法用确定性多项式时间算法求解的 NP 完全问题。"
+    }
+  ]
+}

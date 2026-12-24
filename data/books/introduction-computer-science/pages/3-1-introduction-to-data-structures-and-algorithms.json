@@ -1,0 +1,471 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "3-1-introduction-to-data-structures-and-algorithms",
+  "title": {
+    "en": "3.1 Introduction to Data Structures and Algorithms",
+    "zh": "3.1 数据结构与算法导论"
+  },
+  "chapter": "",
+  "chapter_title": "3 Data Structures and Algorithms",
+  "unit": "Problem Solving and Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/3-1-introduction-to-data-structures-and-algorithms",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-3-1-introduction-to-data-structures-and-algorithms",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.1 Introduction to Data Structures and Algorithms</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.1 数据结构与算法导论</span></h2>",
+      "text_en": " 3.1 Introduction to Data Structures and Algorithms",
+      "text_zh": "3.1 数据结构与算法导论"
+    },
+    {
+      "id": "page_e8bc2004-f3d7-4718-9784-6b5d6edf766f_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_e8bc2004-f3d7-4718-9784-6b5d6edf766f_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Introduction to Data Structures and Algorithms</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_e8bc2004-f3d7-4718-9784-6b5d6edf766f_titlecreatedbycookbook\" data-rex-keep=\"true\"><span data-type=\"\" itemprop=\"\" class=\"os-text\">3.1 数据结构与算法导论</span></h2>",
+      "text_en": "3.1 Introduction to Data Structures and Algorithms",
+      "text_zh": "3.1 数据结构与算法导论"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Understand the difference between algorithms and programs</li>\n    <li>Relate data structures and abstract data types</li>\n    <li>Select the data structure that is appropriate to solve a given problem practically</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>理解算法与程序的区别</li><li>说明数据结构与抽象数据类型之间的关系</li><li>针对给定问题，选择在实践中适用的数据结构</li></ul>",
+      "text_en": "Understand the difference between algorithms and programs Relate data structures and abstract data types Select the data structure that is appropriate to solve a given problem practically",
+      "text_zh": "理解算法与程序的区别 说明数据结构与抽象数据类型之间的关系 针对给定问题，选择在实践中适用的数据结构"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Computer science is the study of computers and computational systems that involve data representation and process automation. Owing to their historical roots as calculators, computers can easily represent numerical data. Calculators rely on algorithms to add, subtract, multiply, and divide numbers. But what about more complex data? How do computers represent complex objects like graphs, images, videos, or sentences? What complications arise when we represent or process data in certain ways? These are some of the foundational questions that computer scientists and programmers focus on when designing software and applications that we use to solve problems.</p>",
+      "zh": "<p id=\"para-00002\">计算机科学是研究计算机及涉及数据表示、数据处理与数据存储的计算系统的学科。要设计有效的计算解决方案，既要理解数据如何被组织和表示，也要理解如何操作这些数据来解决问题。本节介绍数据结构与算法这两项核心基础，它们共同构成高效计算问题求解的支柱。</p>",
+      "text_en": "Computer science is the study of computers and computational systems that involve data representation and process automation. Owing to their historical roots as calculators, computers can easily represent numerical data. Calculators rely on algorithms to add, subtract, multiply, and divide numbers. But what about more complex data? How do computers represent complex objects like graphs, images, videos, or sentences? What complications arise when we represent or process data in certain ways? These are some of the foundational questions that computer scientists and programmers focus on when designing software and applications that we use to solve problems.",
+      "text_zh": "计算机科学是研究计算机及涉及数据表示、数据处理与数据存储的计算系统的学科。要设计有效的计算解决方案，既要理解数据如何被组织和表示，也要理解如何操作这些数据来解决问题。本节介绍数据结构与算法这两项核心基础，它们共同构成高效计算问题求解的支柱。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">A <span data-type=\"term\" id=\"term-00005\" group-by=\"d\">data type</span> determines how computers process data by defining the possible values for data and the possible functionality or operations on that data. For example, the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"i\">integer data type</span> is defined as values from a certain range of positive or negative whole numbers with functionality including addition, subtraction, multiplication, and division. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"s\">string data type</span> is defined as a sequence of characters where each character can be a letter, digit, punctuation, or space, with functionalities that include adding or deleting a character from a string, concatenating strings, and comparing two strings based, for example, on their alphabetical order.</p>",
+      "zh": "<p id=\"para-00003\">数据类型通过定义数据可取的值以及可对数据执行的操作，决定计算机如何处理数据。例如，整数类型允许算术运算，而字符串类型支持拼接与子串检索等操作。简单数据类型（如整数、实数、布尔值和字符）构成更复杂数据表示的基础。</p>",
+      "text_en": "A data type determines how computers process data by defining the possible values for data and the possible functionality or operations on that data. For example, the integer data type is defined as values from a certain range of positive or negative whole numbers with functionality including addition, subtraction, multiplication, and division. The string data type is defined as a sequence of characters where each character can be a letter, digit, punctuation, or space, with functionalities that include adding or deleting a character from a string, concatenating strings, and comparing two strings based, for example, on their alphabetical order.",
+      "text_zh": "数据类型通过定义数据可取的值以及可对数据执行的操作，决定计算机如何处理数据。例如，整数类型允许算术运算，而字符串类型支持拼接与子串检索等操作。简单数据类型（如整数、实数、布尔值和字符）构成更复杂数据表示的基础。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Data types like strings are an example of <span data-type=\"term\" id=\"term-00008\" group-by=\"a\">abstraction</span>, the process of simplifying a concept in order to represent it in a computer. The string data type takes a complex concept like a sentence and represents it in terms of more basic data that a computer can work with. When a computer compares two strings, it is really comparing the individual numerical character codes (see <a href=\"5-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 5 Hardware Realizations of Algorithms: Computer Systems Design\" data-page-slug=\"5-introduction\" data-page-uuid=\"17d9a8ce-13e3-4a31-83f7-58ef56f25790\" data-page-fragment=\"\">Chapter 5 Hardware Realizations of Algorithms: Computer Systems Design</a>) corresponding to each pair of characters within the two strings.</p>",
+      "zh": "<p id=\"para-00004\">像字符串这样的数据类型是<span data-type=\"term\" id=\"term-00004\" group-by=\"a\">抽象</span>的一个例子：抽象是在保留必要细节的前提下简化概念或系统的过程。字符串把字符序列表示为一个整体，使我们可以把句子或文本当作单个值来处理，而不必直接面对底层的内存字节。</p>",
+      "text_en": "Data types like strings are an example of abstraction , the process of simplifying a concept in order to represent it in a computer. The string data type takes a complex concept like a sentence and represents it in terms of more basic data that a computer can work with. When a computer compares two strings, it is really comparing the individual numerical character codes (see Chapter 5 Hardware Realizations of Algorithms: Computer Systems Design ) corresponding to each pair of characters within the two strings.",
+      "text_zh": "像字符串这样的数据类型是 抽象 的一个例子：抽象是在保留必要细节的前提下简化概念或系统的过程。字符串把字符序列表示为一个整体，使我们可以把句子或文本当作单个值来处理，而不必直接面对底层的内存字节。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">In this section, we will learn how to solve problems by choosing abstractions for complex data. We will see that just as our data grows more complex, so do our algorithms.</p>",
+      "zh": "<p id=\"para-00005\">在本节中，我们将学习如何为复杂数据选择合适的抽象来解决问题。我们将考察抽象数据类型、常见数据结构以及算法与程序之间的关系，并了解如何根据实际约束选择适当的表示方式。</p>",
+      "text_en": "In this section, we will learn how to solve problems by choosing abstractions for complex data. We will see that just as our data grows more complex, so do our algorithms.",
+      "text_zh": "在本节中，我们将学习如何为复杂数据选择合适的抽象来解决问题。我们将考察抽象数据类型、常见数据结构以及算法与程序之间的关系，并了解如何根据实际约束选择适当的表示方式。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Introduction to Algorithms</h3>",
+      "zh": "<h3 data-type=\"title\">算法导论</h3>",
+      "text_en": "Introduction to Algorithms",
+      "text_zh": "算法导论"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">An algorithm is a sequence of precise instructions that operate on data. We can think of recipes, plans, or instructions from our daily lives as examples of algorithms. Computers can only execute a finite pre-defined set of instructions exactly as instructed, which is why programming can feel like such a different way of communicating as compared to our natural human languages. A <span data-type=\"term\" id=\"term-00010\" group-by=\"p\">program</span> is an implementation (realization) of an algorithm written in a formal programming language.</p>",
+      "zh": "<p id=\"para-00006\"><span data-type=\"term\" id=\"term-00005\" group-by=\"a\">算法</span>是对数据进行操作的一系列精确指令。我们可以把食谱、乐谱和装配说明都看作算法：它们把输入（原料、音符、零件）按明确步骤转化为期望的输出（菜肴、演奏、成品）。在计算中，算法必须足够精确，能够由计算机机械地执行。</p>",
+      "text_en": "An algorithm is a sequence of precise instructions that operate on data. We can think of recipes, plans, or instructions from our daily lives as examples of algorithms. Computers can only execute a finite pre-defined set of instructions exactly as instructed, which is why programming can feel like such a different way of communicating as compared to our natural human languages. A program is an implementation (realization) of an algorithm written in a formal programming language.",
+      "text_zh": "算法 是对数据进行操作的一系列精确指令。我们可以把食谱、乐谱和装配说明都看作算法：它们把输入（原料、音符、零件）按明确步骤转化为期望的输出（菜肴、演奏、成品）。在计算中，算法必须足够精确，能够由计算机机械地执行。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Although each programming language is different from all the others, there are still common ideas across all of them. Knowing just a few of these common ideas enables computer scientists to address a wide variety of problems without having to start from scratch every single time. For example, the abstraction of string data enables programmers to write programs that operate on human-readable letters, digits, punctuation, or spaces without having to determine how to delve into each of these concepts. Programming languages allow us to define abstractions for representing ideas in a computer (see <a href=\"4-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages\" data-page-slug=\"4-introduction\" data-page-uuid=\"fdbf96bc-fbca-4605-b2b6-97356f00bb01\" data-page-fragment=\"\">Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages</a> for more).</p>",
+      "zh": "<p id=\"para-00007\">尽管每种编程语言彼此不同，但跨语言仍有共同的思想：数据以变量和数据结构表示，指令以顺序、条件分支和循环组织，计算通过函数调用与组合来完成。算法是独立于具体语言的解决方案逻辑，而<span data-type=\"term\" id=\"term-00006\" group-by=\"p\">程序</span>则是用某种编程语言对算法的具体实现，通常还需考虑运行环境、输入/输出和错误处理等实际细节。</p>",
+      "text_en": "Although each programming language is different from all the others, there are still common ideas across all of them. Knowing just a few of these common ideas enables computer scientists to address a wide variety of problems without having to start from scratch every single time. For example, the abstraction of string data enables programmers to write programs that operate on human-readable letters, digits, punctuation, or spaces without having to determine how to delve into each of these concepts. Programming languages allow us to define abstractions for representing ideas in a computer (see Chapter 4 Linguistic Realization of Algorithms: Low-Level Programming Languages for more).",
+      "text_zh": "尽管每种编程语言彼此不同，但跨语言仍有共同的思想：数据以变量和数据结构表示，指令以顺序、条件分支和循环组织，计算通过函数调用与组合来完成。算法是独立于具体语言的解决方案逻辑，而 程序 则是用某种编程语言对算法的具体实现，通常还需考虑运行环境、输入/输出和错误处理等实际细节。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Understanding Data Structures</h3>",
+      "zh": "<h3 data-type=\"title\">理解数据结构</h3>",
+      "text_en": "Understanding Data Structures",
+      "text_zh": "理解数据结构"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">For many real-world problems, the ability to design an algorithm depends on how the data is represented. A <span data-type=\"term\" id=\"term-00012\" group-by=\"d\">data structure</span> is a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"c\">complex data</span> type with two equally important parts:</p>",
+      "zh": "<p id=\"para-00009\">对许多现实问题而言，设计算法的能力取决于数据如何表示。数据结构的选择会影响操作的快慢、所需内存以及实现的复杂度。<span data-type=\"term\" id=\"term-00013\" group-by=\"d\">数据结构</span>由两部分组成：</p>",
+      "text_en": "For many real-world problems, the ability to design an algorithm depends on how the data is represented. A data structure is a complex data type with two equally important parts:",
+      "text_zh": "对许多现实问题而言，设计算法的能力取决于数据如何表示。数据结构的选择会影响操作的快慢、所需内存以及实现的复杂度。 数据结构 由两部分组成："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\">\n    <li>a specific <span data-type=\"term\" id=\"term-00014\" group-by=\"r\">representation</span> or way of organizing a collection of more than one <span data-type=\"term\" id=\"term-00015\" group-by=\"e\">element</span>, which is an individual value or data point, and</li>\n    <li>a specific <span data-type=\"term\" id=\"term-00016\" group-by=\"f\">functionality</span> or operations such as adding, retrieving, and removing elements.</li></ol>",
+      "zh": "<ol id=\"list-00002\"><li>特定的<span data-type=\"term\" id=\"term-00014\" group-by=\"r\">表示</span>，即组织多个<span data-type=\"term\" id=\"term-00015\" group-by=\"e\">元素</span>集合的方式；元素是一个独立的值或数据点；以及</li><li>特定的<span data-type=\"term\" id=\"term-00016\" group-by=\"f\">功能</span>，即添加、检索和删除元素等操作。</li></ol>",
+      "text_en": "a specific representation or way of organizing a collection of more than one element , which is an individual value or data point, and a specific functionality or operations such as adding, retrieving, and removing elements.",
+      "text_zh": "特定的 表示 ，即组织多个 元素 集合的方式；元素是一个独立的值或数据点；以及 特定的 功能 ，即添加、检索和删除元素等操作。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">In our previous example, a string is a data structure for representing sentences as a sequence of characters. It has specific functionality such as character insertion or deletion, string concatenation, and string comparison.</p>",
+      "zh": "<p id=\"para-00010\">在前面的例子中，字符串是一种把句子表示为字符序列的数据结构。它同时规定了表示（字符按顺序排列）和功能（求长度、取子串、拼接等）。</p>",
+      "text_en": "In our previous example, a string is a data structure for representing sentences as a sequence of characters. It has specific functionality such as character insertion or deletion, string concatenation, and string comparison.",
+      "text_zh": "在前面的例子中，字符串是一种把句子表示为字符序列的数据结构。它同时规定了表示（字符按顺序排列）和功能（求长度、取子串、拼接等）。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Although the values for complex data are often diverse, computer scientists have designed data structures so that they can be reused for other problems. For example, rather than designing a specialized data structure for sentences in every human language, we often use a single, universal string data structure to represent sentences, including characters from different languages in the same sentence. (We will later see some drawbacks of generalizing assumptions in the design of data structures and algorithms.) In addition, computers take time to execute algorithms, so computer scientists are concerned about efficiency in terms of how long an algorithm takes to compute a result.</p>",
+      "zh": "<p id=\"para-00011\">尽管复杂数据的值往往各不相同，计算机科学家仍设计出可复用的通用数据结构，以高效支持常见操作。与此密切相关的是<span data-type=\"term\" id=\"term-00017\" group-by=\"a\">抽象数据类型</span>（ADT）：它只规定数据的值集合与允许的操作，而不规定具体如何实现。</p>",
+      "text_en": "Although the values for complex data are often diverse, computer scientists have designed data structures so that they can be reused for other problems. For example, rather than designing a specialized data structure for sentences in every human language, we often use a single, universal string data structure to represent sentences, including characters from different languages in the same sentence. (We will later see some drawbacks of generalizing assumptions in the design of data structures and algorithms.) In addition, computers take time to execute algorithms, so computer scientists are concerned about efficiency in terms of how long an algorithm takes to compute a result.",
+      "text_zh": "尽管复杂数据的值往往各不相同，计算机科学家仍设计出可复用的通用数据结构，以高效支持常见操作。与此密切相关的是 抽象数据类型 （ADT）：它只规定数据的值集合与允许的操作，而不规定具体如何实现。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Among the different types of universal data structures, computer scientists have found it helpful to categorize data structures according to their functionality without considering their specific representation. An <span data-type=\"term\" id=\"term-00017\" group-by=\"a\">abstract data type (ADT)</span> consists of all data structures that share common functionality but differ in specific representation.</p>",
+      "zh": "<p id=\"para-00012\">在各种通用数据结构中，计算机科学家发现按元素之间的关系来分类很有帮助：线性结构（如列表）、层次结构（如树）以及网络结构（如图），并据此选择适合问题的抽象数据类型。</p>",
+      "text_en": "Among the different types of universal data structures, computer scientists have found it helpful to categorize data structures according to their functionality without considering their specific representation. An abstract data type (ADT) consists of all data structures that share common functionality but differ in specific representation.",
+      "text_zh": "在各种通用数据结构中，计算机科学家发现按元素之间的关系来分类很有帮助：线性结构（如列表）、层次结构（如树）以及网络结构（如图），并据此选择适合问题的抽象数据类型。"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Common abstract data types for complex data follow, and list and set types are shown in <a href=\"3-1-introduction-to-data-structures-and-algorithms#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 3.2\">Figure 3.2</a>. We will discuss each abstract data type in more detail together with their data structure implementations.</p>",
+      "zh": "<p id=\"para-00013\">下面是复杂数据常见的抽象数据类型，图 3.2 展示了列表与集合类型。</p>",
+      "text_en": "Common abstract data types for complex data follow, and list and set types are shown in Figure 3.2 . We will discuss each abstract data type in more detail together with their data structure implementations.",
+      "text_zh": "下面是复杂数据常见的抽象数据类型，图 3.2 展示了列表与集合类型。"
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>A <span data-type=\"term\" id=\"term-00018\" group-by=\"l\">list</span> represents an ordered sequence of elements and allows adding, retrieving, and removing elements from any position in the list. Lists are indexed because they allow access to elements by referring to the element's <span data-type=\"term\" id=\"term-00019\" group-by=\"i\">index</span>, which is the position or address for an element in the list. For example, a list can be used to represent a to-do list, where each item in the list is the next task to be completed in chronological order.</li>\n    <li>A <span data-type=\"term\" id=\"term-00020\" group-by=\"s\">set</span> represents an unordered collection of unique elements and allows adding, retrieving, and removing elements from the set. Sets typically offer less functionality than lists, but this reduction in functionality allows for more efficient data structure representations. For example, a set can be used to represent the names of all the places that you want to visit in the future.</li>\n    <li>A <span data-type=\"term\" id=\"term-00021\" group-by=\"m\">map</span> represents unordered associations between key-value pairs of elements, where each key can only appear once in the map. A map is also known as a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"d\">dictionary</span> since each term (key) has an associated definition (value). Maps are often used in combination with other data structures. For example, a map can be used to represent a travel wish list: each place that you want to visit in the future can be associated with the list of things that you want to do when you arrive at a given place.</li>\n    <li>A <span data-type=\"term\" id=\"term-00023\" group-by=\"p\">priority queue</span> represents a collection of elements where each element has an associated priority value. In addition to adding elements, priority queues focus on retrieving and removing the element with the highest priority. For example, a priority queue can be used to represent inpatient processing at a hospital emergency room: the patients with more urgent need for care may be prioritized and dealt with first.</li>\n    <li>A <span data-type=\"term\" id=\"term-00024\" group-by=\"g\">graph</span> represents binary relations among a collection of entities. More specifically, the entities are represented as vertices in the graph, and a directed or undirected edge is added between two vertices to represent the presence or absence of a certain relation. For example, a friendship graph can be used to represent the friendship relations between people, in which case an undirected edge is added between two persons if they are friends. Graphs allow operations such as adding vertices and edges, removing vertices and edges, and retrieving all edges adjacent to a given vertex.</li></ul>",
+      "zh": "<ul id=\"list-00003\">\n <li><span data-type=\"term\" id=\"term-00018\" group-by=\"l\">列表</span>表示元素的有序序列，允许在列表的任意位置添加、检索和删除元素。列表带有<span data-type=\"term\" id=\"term-00019\" group-by=\"i\">索引</span>，即元素在列表中的位置或地址，因此可以通过索引访问元素。例如，列表可以表示待办事项清单，其中每一项都是按时间顺序待完成的任务。</li>\n <li><span data-type=\"term\" id=\"term-00020\" group-by=\"s\">集合</span>表示由互不相同的元素组成的无序集合，允许向集合中添加、检索和删除元素。集合提供的功能通常少于列表，但这种功能上的简化使得数据结构表示更加高效。例如，集合可用来表示你将来想访问的所有地点的名称。</li>\n <li><span data-type=\"term\" id=\"term-00021\" group-by=\"m\">映射</span>表示键值元素对之间的无序关联，其中每个键在映射中只能出现一次。映射也称为<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"d\">字典</span>，因为每个词项（键）都有一个关联的定义（值）。映射常与其他数据结构组合使用。例如，映射可表示旅行愿望清单：每个想去的地点都可关联到达该地后想做的事情的列表。</li>\n <li><span data-type=\"term\" id=\"term-00023\" group-by=\"p\">优先队列</span>表示每个元素都带有优先级值的元素集合。除添加元素外，优先队列着重于检索并移除优先级最高的元素。例如，优先队列可用于表示医院急诊部的住院分诊：护理需求更紧迫的患者会被优先处理。</li>\n <li><span data-type=\"term\" id=\"term-00024\" group-by=\"g\">图</span>表示一组实体之间的二元关系。更具体地说，实体表示为图中的顶点，在两个顶点之间添加有向或无向边，以表示某种关系的存在。例如，友谊图可表示人与人之间的友谊关系：若两人是朋友，就在两人之间添加一条无向边。图支持添加与删除顶点和边、检索与给定顶点相邻的所有边等操作。</li></ul>",
+      "text_en": "A list represents an ordered sequence of elements and allows adding, retrieving, and removing elements from any position in the list. Lists are indexed because they allow access to elements by referring to the element's index , which is the position or address for an element in the list. For example, a list can be used to represent a to-do list, where each item in the list is the next task to be completed in chronological order. A set represents an unordered collection of unique elements and allows adding, retrieving, and removing elements from the set. Sets typically offer less functionality than lists, but this reduction in functionality allows for more efficient data structure representations. For example, a set can be used to represent the names of all the places that you want to visit in the future. A map represents unordered associations between key-value pairs of elements, where each key can only appear once in the map. A map is also known as a dictionary since each term (key) has an associated definition (value). Maps are often used in combination with other data structures. For example, a map can be used to represent a travel wish list: each place that you want to visit in the future can be associated with the list of things that you want to do when you arrive at a given place. A priority queue represents a collection of elements where each element has an associated priority value. In addition to adding elements, priority queues focus on retrieving and removing the element with the highest priority. For example, a priority queue can be used to represent inpatient processing at a hospital emergency room: the patients with more urgent need for care may be prioritized and dealt with first. A graph represents binary relations among a collection of entities. More specifically, the entities are represented as vertices in the graph, and a directed or undirected edge is added between two vertices to represent the presence or absence of a certain relation. For example, a friendship graph can be used to represent the friendship relations between people, in which case an undirected edge is added between two persons if they are friends. Graphs allow operations such as adding vertices and edges, removing vertices and edges, and retrieving all edges adjacent to a given vertex.",
+      "text_zh": "列表 表示元素的有序序列，允许在列表的任意位置添加、检索和删除元素。列表带有 索引 ，即元素在列表中的位置或地址，因此可以通过索引访问元素。例如，列表可以表示待办事项清单，其中每一项都是按时间顺序待完成的任务。 集合 表示由互不相同的元素组成的无序集合，允许向集合中添加、检索和删除元素。集合提供的功能通常少于列表，但这种功能上的简化使得数据结构表示更加高效。例如，集合可用来表示你将来想访问的所有地点的名称。 映射 表示键值元素对之间的无序关联，其中每个键在映射中只能出现一次。映射也称为 字典 ，因为每个词项（键）都有一个关联的定义（值）。映射常与其他数据结构组合使用。例如，映射可表示旅行愿望清单：每个想去的地点都可关联到达该地后想做的事情的列表。 优先队列 表示每个元素都带有优先级值的元素集合。除添加元素外，优先队列着重于检索并移除优先级最高的元素。例如，优先队列可用于表示医院急诊部的住院分诊：护理需求更紧迫的患者会被优先处理。 图 表示一组实体之间的二元关系。更具体地说，实体表示为图中的顶点，在两个顶点之间添加有向或无向边，以表示某种关系的存在。例如，友谊图可表示人与人之间的友谊关系：若两人是朋友，就在两人之间添加一条无向边。图支持添加与删除顶点和边、检索与给定顶点相邻的所有边等操作。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table labeled List has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 45, 62, 69, 79, 90, and 98. A table labeled Set has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 98, 45, 69, 79, 65, 90. Another table labeled Set has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: DC, Alabama, California, Wyoming, New York, Florida, Texas, Arizona.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A table labeled List has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 45, 62, 69, 79, 90, and 98. A table labeled Set has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 98, 45, 69, 79, 65, 90. Another table labeled Set has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: DC, Alabama, California, Wyoming, New York, Florida, Texas, Arizona.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/813263ba074c4f7ca2c8bf30d201b50d86bf934f\" data-media-type=\"image/jpeg\" alt=\"A table labeled List has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 45, 62, 69, 79, 90, and 98. A table labeled Set has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 98, 45, 69, 79, 65, 90. Another table labeled Set has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: DC, Alabama, California, Wyoming, New York, Florida, Texas, Arizona.\" width=\"1160\" height=\"416\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/813263ba074c4f7ca2c8bf30d201b50d86bf934f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.2</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Lists and sets are common abstract data types used to represent complex data and can be in the form of integers or string data. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：列表和集合是用于表示复杂数据的常见抽象数据类型，其元素可以是整数或字符串数据。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：列表和集合是用于表示复杂数据的常见抽象数据类型，其元素可以是整数或字符串数据。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/813263ba074c4f7ca2c8bf30d201b50d86bf934f\" data-media-type=\"image/jpeg\" alt=\"示意图：列表和集合是用于表示复杂数据的常见抽象数据类型，其元素可以是整数或字符串数据。\" width=\"1160\" height=\"416\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/813263ba074c4f7ca2c8bf30d201b50d86bf934f\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.2</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">列表和集合是用于表示复杂数据的常见抽象数据类型，其元素可以是整数或字符串数据。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.2 Lists and sets are common abstract data types used to represent complex data and can be in the form of integers or string data. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.2 列表和集合是用于表示复杂数据的常见抽象数据类型，其元素可以是整数或字符串数据。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Selecting a Data Structure</h3>",
+      "zh": "<h3 data-type=\"title\">选择数据结构</h3>",
+      "text_en": "Selecting a Data Structure",
+      "text_zh": "选择数据结构"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">Since <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"d\">data representation</span> is a fundamental task in designing <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"a\">algorithm</span>s that solve problems, how do we select <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"d\">data structure</span>s for a particular problem? Computer scientists apply a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"t\">top-down approach</span>.</p>",
+      "zh": "<p id=\"para-00014\">由于数据表示是设计问题求解算法的基础任务，面对给定问题，我们该如何选择数据结构呢？通常可以遵循两个步骤：</p>",
+      "text_en": "Since data representation is a fundamental task in designing algorithm s that solve problems, how do we select data structure s for a particular problem? Computer scientists apply a top-down approach .",
+      "text_zh": "由于数据表示是设计问题求解算法的基础任务，面对给定问题，我们该如何选择数据结构呢？通常可以遵循两个步骤："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\">\n    <li>Select an appropriate abstract data type by analyzing the problem to determine the necessary functionality and operations.</li>\n    <li>Select an appropriate data structure by quantifying the resource constraints (usually program running time) for each operation.</li></ol>",
+      "zh": "<ol id=\"list-00004\"><li>通过分析问题确定所需的功能与操作，选择合适的抽象数据类型。</li><li>量化每项操作的资源约束（通常是程序运行时间），选择合适的数据结构。</li></ol>",
+      "text_en": "Select an appropriate abstract data type by analyzing the problem to determine the necessary functionality and operations. Select an appropriate data structure by quantifying the resource constraints (usually program running time) for each operation.",
+      "text_zh": "通过分析问题确定所需的功能与操作，选择合适的抽象数据类型。 量化每项操作的资源约束（通常是程序运行时间），选择合适的数据结构。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">The primary concern is the data and the operations to be performed on them. Thinking back to simple data types like numbers, we focused on addition, subtraction, multiplication, and division as the basic operations. Likewise, to represent complex data types, we also focus on the operations that will most directly support our algorithms. After deciding on an abstract data type, we then choose a particular data structure that implements the abstract data type.</p>",
+      "zh": "<p id=\"para-00015\">首要关注点是数据以及要对数据执行的操作。回想简单的数据类型：如果只需要存储一个数值，整数或浮点数就足够了；如果需要保存按位置访问的有序项目，则列表更合适；若只关心成员资格而去重，则集合更高效。</p>",
+      "text_en": "The primary concern is the data and the operations to be performed on them. Thinking back to simple data types like numbers, we focused on addition, subtraction, multiplication, and division as the basic operations. Likewise, to represent complex data types, we also focus on the operations that will most directly support our algorithms. After deciding on an abstract data type, we then choose a particular data structure that implements the abstract data type.",
+      "text_zh": "首要关注点是数据以及要对数据执行的操作。回想简单的数据类型：如果只需要存储一个数值，整数或浮点数就足够了；如果需要保存按位置访问的有序项目，则列表更合适；若只关心成员资格而去重，则集合更高效。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Linear Data Structures</h4>",
+      "zh": "<h4 data-type=\"title\">线性数据结构</h4>",
+      "text_en": "Linear Data Structures",
+      "text_zh": "线性数据结构"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">If a problem can be solved with an ordered sequence of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"e\">element</span>s (e.g., numbers, payroll records, or text messages), the simplest approach might be to store them in a list. Some problems require that actions be performed in a strict chronological order, such as processing items in the order that they arrive or in the reverse order. In these situations, a <span data-type=\"term\" id=\"term-00030\" group-by=\"l\">linear data structure</span>, which is a category of data structures where elements are ordered in a line, is appropriate. There are two possible implementations for the list abstract data type. The first, an <span data-type=\"term\" id=\"term-00031\" group-by=\"a\">array list</span> (<a href=\"3-1-introduction-to-data-structures-and-algorithms#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.3\">Figure 3.3</a>), is a data structure that stores list elements next to each other in memory. The other is a <span data-type=\"term\" id=\"term-00032\" group-by=\"l\">linked list</span> (<a href=\"3-1-introduction-to-data-structures-and-algorithms#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 3.4\">Figure 3.4</a>), which is a list data structure that does not necessarily store list elements next to each other, but instead works by maintaining, for each element, a link to the next element in the list. Both array lists and linked lists are linear data structures because their elements are organized in a line, one after the other. An advantage of array lists is that they allow (random) access to every element in the list in a single step. This is in sharp contrast with linked lists, which only supports “sequential access.” On the other hand, linked lists support fast insertion and deletion operations, which array lists do not.</p>",
+      "zh": "<p id=\"para-00016\">如果问题可以用元素的<span data-type=\"term\" id=\"term-00027\" group-by=\"o\">有序</span>序列（例如数字、工资记录或学生名单）来解决，那么线性数据结构往往是自然的选择。<span data-type=\"term\" id=\"term-00028\" group-by=\"a\">数组列表</span>把元素按列表顺序连续存放在内存中，因此可以通过索引在常数时间内直接访问任意位置的元素，但在中间插入或删除元素需要移动后续元素。<span data-type=\"term\" id=\"term-00029\" group-by=\"l\">链表</span>则为每个元素保存指向下一个元素的链接，插入与删除只需调整链接，但按位置访问必须从头沿链逐个查找。两者都支持列表抽象数据类型，只是在时间与空间开销上各有取舍。</p>",
+      "text_en": "If a problem can be solved with an ordered sequence of element s (e.g., numbers, payroll records, or text messages), the simplest approach might be to store them in a list. Some problems require that actions be performed in a strict chronological order, such as processing items in the order that they arrive or in the reverse order. In these situations, a linear data structure , which is a category of data structures where elements are ordered in a line, is appropriate. There are two possible implementations for the list abstract data type. The first, an array list ( Figure 3.3 ), is a data structure that stores list elements next to each other in memory. The other is a linked list ( Figure 3.4 ), which is a list data structure that does not necessarily store list elements next to each other, but instead works by maintaining, for each element, a link to the next element in the list. Both array lists and linked lists are linear data structures because their elements are organized in a line, one after the other. An advantage of array lists is that they allow (random) access to every element in the list in a single step. This is in sharp contrast with linked lists, which only supports “sequential access.” On the other hand, linked lists support fast insertion and deletion operations, which array lists do not.",
+      "text_zh": "如果问题可以用元素的 有序 序列（例如数字、工资记录或学生名单）来解决，那么线性数据结构往往是自然的选择。 数组列表 把元素按列表顺序连续存放在内存中，因此可以通过索引在常数时间内直接访问任意位置的元素，但在中间插入或删除元素需要移动后续元素。 链表 则为每个元素保存指向下一个元素的链接，插入与删除只需调整链接，但按位置访问必须从头沿链逐个查找。两者都支持列表抽象数据类型，只是在时间与空间开销上各有取舍。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 45, 62, 69, 79, 90, and 98.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A table has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 45, 62, 69, 79, 90, and 98.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/514c88810a13c81d2f34bbeeee70d552b3318cf7\" data-media-type=\"image/jpeg\" alt=\"A table has an index row with cells containing the numbers 0 through 7. The Data row has the following cells: 22, 39, 45, 62, 69, 79, 90, and 98.\" width=\"1159\" height=\"142\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/514c88810a13c81d2f34bbeeee70d552b3318cf7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.3</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">An array list stores elements next to each other in memory in the exact list order. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：数组列表按列表的精确顺序把元素相邻存放在内存中。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：数组列表按列表的精确顺序把元素相邻存放在内存中。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/514c88810a13c81d2f34bbeeee70d552b3318cf7\" data-media-type=\"image/jpeg\" alt=\"示意图：数组列表按列表的精确顺序把元素相邻存放在内存中。\" width=\"1159\" height=\"142\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/514c88810a13c81d2f34bbeeee70d552b3318cf7\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.3</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">数组列表按列表的精确顺序把元素相邻存放在内存中。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.3 An array list stores elements next to each other in memory in the exact list order. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.3 数组列表按列表的精确顺序把元素相邻存放在内存中。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Four sets of Index and Data are connected with rightward facing arrows: The first set is 1 and 112; the second set is 2 and 222; the third set is 3 and 332; the fourth set is 4 and 002. An arrow comes from the fourth set and points to the first set.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Four sets of Index and Data are connected with rightward facing arrows: The first set is 1 and 112; the second set is 2 and 222; the third set is 3 and 332; the fourth set is 4 and 002. An arrow comes from the fourth set and points to the first set.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3dfd9f3f2c1e504210307d88636e0f39efbbfb74\" data-media-type=\"image/jpeg\" alt=\"Four sets of Index and Data are connected with rightward facing arrows: The first set is 1 and 112; the second set is 2 and 222; the third set is 3 and 332; the fourth set is 4 and 002. An arrow comes from the fourth set and points to the first set.\" width=\"817\" height=\"154\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3dfd9f3f2c1e504210307d88636e0f39efbbfb74\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.4</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A linked list maintains a link for each element to the next element in the list. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：链表为每个元素保存指向列表中下一个元素的链接。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：链表为每个元素保存指向列表中下一个元素的链接。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3dfd9f3f2c1e504210307d88636e0f39efbbfb74\" data-media-type=\"image/jpeg\" alt=\"示意图：链表为每个元素保存指向列表中下一个元素的链接。\" width=\"817\" height=\"154\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3dfd9f3f2c1e504210307d88636e0f39efbbfb74\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.4</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">链表为每个元素保存指向列表中下一个元素的链接。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.4 A linked list maintains a link for each element to the next element in the list. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.4 链表为每个元素保存指向列表中下一个元素的链接。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Earlier, we introduced sets as offering less functionality than lists. Both array lists and linked lists can also implement the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00034\" group-by=\"s\">set</span> abstract data type. Sets differ from lists in two ways: sets are unordered—so elements are not assigned specific positions—and sets only consist of unique elements. In addition to implementing sets, linear data structures can also implement the map, priority queue, and graph abstract data types. If linear data structures can cover such a wide range of abstract data types, why learn other data structures? In theory, any complex data can be represented with an array list or a linked list, although it may not be optimal, as we will explain further.</p>",
+      "zh": "<p id=\"para-00017\">前面我们介绍过，集合提供的功能少于列表。数组列表和链表同样可以实现<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00034\" group-by=\"s\">集合</span>抽象数据类型。集合与列表有两点不同：集合是无序的，元素没有固定位置；集合只包含互不相同的元素。除集合外，线性数据结构还可以实现映射、优先队列和图等抽象数据类型。既然线性数据结构能覆盖如此广泛的抽象数据类型，为什么还要学习其他数据结构呢？理论上，任何复杂数据都可以用数组列表或链表表示，但正如我们将进一步说明的，这种表示未必高效。</p>",
+      "text_en": "Earlier, we introduced sets as offering less functionality than lists. Both array lists and linked lists can also implement the set abstract data type. Sets differ from lists in two ways: sets are unordered—so elements are not assigned specific positions—and sets only consist of unique elements. In addition to implementing sets, linear data structures can also implement the map, priority queue, and graph abstract data types. If linear data structures can cover such a wide range of abstract data types, why learn other data structures? In theory, any complex data can be represented with an array list or a linked list, although it may not be optimal, as we will explain further.",
+      "text_zh": "前面我们介绍过，集合提供的功能少于列表。数组列表和链表同样可以实现 集合 抽象数据类型。集合与列表有两点不同：集合是无序的，元素没有固定位置；集合只包含互不相同的元素。除集合外，线性数据结构还可以实现映射、优先队列和图等抽象数据类型。既然线性数据结构能覆盖如此广泛的抽象数据类型，为什么还要学习其他数据结构呢？理论上，任何复杂数据都可以用数组列表或链表表示，但正如我们将进一步说明的，这种表示未必高效。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Tree Data Structures</h4>",
+      "zh": "<h4 data-type=\"title\">树形数据结构</h4>",
+      "text_en": "Tree Data Structures",
+      "text_zh": "树形数据结构"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">A <span data-type=\"term\" id=\"term-00035\" group-by=\"t\">tree</span> is a hierarchical data structure. While there are many kinds of tree data structures, all of them share the same basic organizing structure: a <span data-type=\"term\" id=\"term-00036\" group-by=\"n\">node</span> represents an element in a tree or graph. A node may or may not have a descendant. A <span data-type=\"term\" id=\"term-00037\" group-by=\"c\">child node</span> is a descendant of another node. Often, the primary node is referred to as the “<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00038\" group-by=\"p\">parent node</span>.” Trees maintain a hierarchy through parent-child relationships, which repeat from the <span data-type=\"term\" id=\"term-00039\" group-by=\"r\">root node</span> at the top of the tree down to each <span data-type=\"term\" id=\"term-00040\" group-by=\"l\">leaf node</span>, which is at the bottom of the tree and has no children. The height of a tree corresponds to the depth of the hierarchy of descendants. <a href=\"3-1-introduction-to-data-structures-and-algorithms#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 3.5\">Figure 3.5</a> illustrates the structure and elements of a tree.</p>",
+      "zh": "<p id=\"para-00019\"><span data-type=\"term\" id=\"term-00033\" group-by=\"t\">树</span>是一种层次化的数据结构。树形数据结构种类繁多，但它们都有一个共同特征：由<span data-type=\"term\" id=\"term-00034\" group-by=\"n\">节点</span>组成，其中存在一个根节点，每个节点可以有零个或多个后代子节点，除根节点外每个节点都有唯一的父节点。没有子节点的节点称为叶节点。</p>",
+      "text_en": "A tree is a hierarchical data structure. While there are many kinds of tree data structures, all of them share the same basic organizing structure: a node represents an element in a tree or graph. A node may or may not have a descendant. A child node is a descendant of another node. Often, the primary node is referred to as the “ parent node .” Trees maintain a hierarchy through parent-child relationships, which repeat from the root node at the top of the tree down to each leaf node , which is at the bottom of the tree and has no children. The height of a tree corresponds to the depth of the hierarchy of descendants. Figure 3.5 illustrates the structure and elements of a tree.",
+      "text_zh": "树 是一种层次化的数据结构。树形数据结构种类繁多，但它们都有一个共同特征：由 节点 组成，其中存在一个根节点，每个节点可以有零个或多个后代子节点，除根节点外每个节点都有唯一的父节点。没有子节点的节点称为叶节点。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"From top to bottom of the diagram: Root or Parent branches into Child A and Child B. Child A branches into Child AA and Child AB. Child AA branches into Child AAA, and Child AB branches into Child ABA. Child B branches into Child BA, which branches into Child BAA and Child BAB.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of From top to bottom of the diagram: Root or Parent branches into Child A and Child B. Child A branches into Child AA and Child AB. Child AA branches into Child AAA, and Child AB branches into Child ABA. Child B branches into Child BA, which branches into Child BAA and Child BAB.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d5575ec12bfe6108e811c5770bc4254f2a58853c\" data-media-type=\"image/jpeg\" alt=\"From top to bottom of the diagram: Root or Parent branches into Child A and Child B. Child A branches into Child AA and Child AB. Child AA branches into Child AAA, and Child AB branches into Child ABA. Child B branches into Child BA, which branches into Child BAA and Child BAB.\" width=\"703\" height=\"541\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d5575ec12bfe6108e811c5770bc4254f2a58853c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.5</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A tree is a hierarchical data structure with nodes where each node can have zero or more descendant child nodes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：树是一种层次化的数据结构，由节点组成，每个节点可以有零个或多个后代子节点。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：树是一种层次化的数据结构，由节点组成，每个节点可以有零个或多个后代子节点。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d5575ec12bfe6108e811c5770bc4254f2a58853c\" data-media-type=\"image/jpeg\" alt=\"示意图：树是一种层次化的数据结构，由节点组成，每个节点可以有零个或多个后代子节点。\" width=\"703\" height=\"541\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d5575ec12bfe6108e811c5770bc4254f2a58853c\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.5</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">树是一种层次化的数据结构，由节点组成，每个节点可以有零个或多个后代子节点。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.5 A tree is a hierarchical data structure with nodes where each node can have zero or more descendant child nodes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.5 树是一种层次化的数据结构，由节点组成，每个节点可以有零个或多个后代子节点。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">A <span data-type=\"term\" id=\"term-00041\" group-by=\"b\">binary search tree</span> is a kind of tree data structure often used to implement sets and maps with the <span data-type=\"term\" id=\"term-00042\" group-by=\"b\">binary tree property</span>, which requires that each node can have either zero, one, or two children, and the <span data-type=\"term\" id=\"term-00043\" group-by=\"s\">search tree property</span>, which requires that elements in the tree are organized least-to-greatest from left-to-right. In other words, the values of all the elements of the left subtree of a node have a lesser value than that of the node. Similarly, the values of all the elements of the right subtree of a node have a greater value than that of the node. The search tree property suggests that when elements are read left-to-right in a search tree, we will get the elements in sorted order. For numbers, we can compare and sort numbers by their numeric values. For more complex data like words or sentences, we can compare and sort them in dictionary order. Binary search trees use these intrinsic properties of data to organize elements in a searchable hierarchy (<a href=\"3-1-introduction-to-data-structures-and-algorithms#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 3.6\">Figure 3.6</a>).</p>",
+      "zh": "<p id=\"para-00020\"><span data-type=\"term\" id=\"term-00035\" group-by=\"b\">二叉搜索树</span>是一种常用于实现集合与映射的树形数据结构，它满足二叉搜索树性质：对每个节点，其左子树中的所有元素都小于该节点的元素，右子树中的所有元素都大于该节点的元素。这样，查找、插入和删除操作可以沿着从根到叶的路径进行，而不必扫描整个集合。</p>",
+      "text_en": "A binary search tree is a kind of tree data structure often used to implement sets and maps with the binary tree property , which requires that each node can have either zero, one, or two children, and the search tree property , which requires that elements in the tree are organized least-to-greatest from left-to-right. In other words, the values of all the elements of the left subtree of a node have a lesser value than that of the node. Similarly, the values of all the elements of the right subtree of a node have a greater value than that of the node. The search tree property suggests that when elements are read left-to-right in a search tree, we will get the elements in sorted order. For numbers, we can compare and sort numbers by their numeric values. For more complex data like words or sentences, we can compare and sort them in dictionary order. Binary search trees use these intrinsic properties of data to organize elements in a searchable hierarchy ( Figure 3.6 ).",
+      "text_zh": "二叉搜索树 是一种常用于实现集合与映射的树形数据结构，它满足二叉搜索树性质：对每个节点，其左子树中的所有元素都小于该节点的元素，右子树中的所有元素都大于该节点的元素。这样，查找、插入和删除操作可以沿着从根到叶的路径进行，而不必扫描整个集合。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A diagram has letters connected to each other. At the top, the letter D branches into B and F. Letter B branches into A and C. Letter F branches into E and G.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A diagram has letters connected to each other. At the top, the letter D branches into B and F. Letter B branches into A and C. Letter F branches into E and G.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1caf62c87cbc9b41c42436222ee0e721738ea1ae\" data-media-type=\"image/jpeg\" alt=\"A diagram has letters connected to each other. At the top, the letter D branches into B and F. Letter B branches into A and C. Letter F branches into E and G.\" width=\"448\" height=\"240\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1caf62c87cbc9b41c42436222ee0e721738ea1ae\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.6</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A binary search tree organizes elements least to greatest from left to right. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：二叉搜索树从左到右按从小到大的顺序组织元素。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：二叉搜索树从左到右按从小到大的顺序组织元素。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1caf62c87cbc9b41c42436222ee0e721738ea1ae\" data-media-type=\"image/jpeg\" alt=\"示意图：二叉搜索树从左到右按从小到大的顺序组织元素。\" width=\"448\" height=\"240\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1caf62c87cbc9b41c42436222ee0e721738ea1ae\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.6</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">二叉搜索树从左到右按从小到大的顺序组织元素。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.6 A binary search tree organizes elements least to greatest from left to right. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.6 二叉搜索树从左到右按从小到大的顺序组织元素。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">The tree illustrated satisfies the binary tree property based on the natural alphabetical order between letters since the elements in the tree are organized least to greatest from left to right. In other words, for a given list of letters (A, B, C, D, E, F, G), start at the middle of the list of letters with D (the root node) then pick B as the left sub-node of D which is at the middle of the list of letters (A, B, C) that is on the right of D and pick F as the right sub-node of D, which is at the middle of the list letters (E, F, G) that is on the left of D. Finally, organize the remaining letters under sub-nodes B and F to ensure that they are least-to-greatest from the left to right.</p>",
+      "zh": "<p id=\"para-00021\">图中所示的树满足基于字母自然顺序的二叉树性质：任一节点左侧的字母都按字母序小于该节点，右侧的字母都大于该节点。例如，从根 D 出发，要查找字母 G，只需沿 D → F → G 的路径，而不需要检查其他分支。</p>",
+      "text_en": "The tree illustrated satisfies the binary tree property based on the natural alphabetical order between letters since the elements in the tree are organized least to greatest from left to right. In other words, for a given list of letters (A, B, C, D, E, F, G), start at the middle of the list of letters with D (the root node) then pick B as the left sub-node of D which is at the middle of the list of letters (A, B, C) that is on the right of D and pick F as the right sub-node of D, which is at the middle of the list letters (E, F, G) that is on the left of D. Finally, organize the remaining letters under sub-nodes B and F to ensure that they are least-to-greatest from the left to right.",
+      "text_zh": "图中所示的树满足基于字母自然顺序的二叉树性质：任一节点左侧的字母都按字母序小于该节点，右侧的字母都大于该节点。例如，从根 D 出发，要查找字母 G，只需沿 D → F → G 的路径，而不需要检查其他分支。"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">Binary search trees are not as effective as we have described. The dictionary example represents a best-case scenario for binary search trees. We can only rule out half of the remaining elements each time if the binary search tree is <span data-type=\"term\" id=\"term-00044\" group-by=\"p\">perfectly balanced</span>, which means that for every node in the binary search tree, its left and right subtrees contain the same number of elements. This is a strong requirement, since the order in which elements are added to a binary search tree determines the shape of the tree. In other words, binary search trees can easily become unbalanced. It is possible for a binary search tree to look exactly like a linked list, in which each node contains either zero children or one child, which is no more efficient than a linear data structure.</p>",
+      "zh": "<p id=\"para-00023\">二叉搜索树并不总是像上面描述的那样高效。以字典为例，如果按字母顺序依次插入单词，树会退化成一条链，树高与元素个数成正比，查找时间也随之退化为线性。因此，保持树的平衡十分重要。</p>",
+      "text_en": "Binary search trees are not as effective as we have described. The dictionary example represents a best-case scenario for binary search trees. We can only rule out half of the remaining elements each time if the binary search tree is perfectly balanced , which means that for every node in the binary search tree, its left and right subtrees contain the same number of elements. This is a strong requirement, since the order in which elements are added to a binary search tree determines the shape of the tree. In other words, binary search trees can easily become unbalanced. It is possible for a binary search tree to look exactly like a linked list, in which each node contains either zero children or one child, which is no more efficient than a linear data structure.",
+      "text_zh": "二叉搜索树并不总是像上面描述的那样高效。以字典为例，如果按字母顺序依次插入单词，树会退化成一条链，树高与元素个数成正比，查找时间也随之退化为线性。因此，保持树的平衡十分重要。"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">An <span data-type=\"term\" id=\"term-00045\" group-by=\"A\">AVL tree</span> (named after its inventors, Adelson-Velsky and Landis) is a balanced binary search tree data structure often used to implement sets or maps with one additional tree property: the <span data-type=\"term\" id=\"term-00046\" group-by=\"A\">AVL tree property</span>, which requires the left and right subtrees to be balanced at every node of the tree. AVL trees are just one among many “self-balancing” binary search trees. A <span data-type=\"term\" id=\"term-00047\" group-by=\"b\">balanced binary search tree</span> introduces additional properties that ensure that the tree reorganizes elements to maintain balance (<a href=\"3-1-introduction-to-data-structures-and-algorithms#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 3.7\">Figure 3.7</a>).</p>",
+      "zh": "<p id=\"para-00024\"><span data-type=\"term\" id=\"term-00040\" group-by=\"A\">AVL 树</span>（以其发明者 Adelson-Velsky 与 Landis 命名）是一种平衡的二叉搜索树：对任一节点，其左子树与右子树的高度差最多为 1。插入或删除元素后，AVL 树通过<span data-type=\"term\" id=\"term-00041\" group-by=\"r\">旋转</span>局部调整节点，以恢复平衡，从而保证树高始终为对数级，查找、插入与删除都能在对数时间内完成。</p>",
+      "text_en": "An AVL tree (named after its inventors, Adelson-Velsky and Landis) is a balanced binary search tree data structure often used to implement sets or maps with one additional tree property: the AVL tree property , which requires the left and right subtrees to be balanced at every node of the tree. AVL trees are just one among many “self-balancing” binary search trees. A balanced binary search tree introduces additional properties that ensure that the tree reorganizes elements to maintain balance ( Figure 3.7 ).",
+      "text_zh": "AVL 树 （以其发明者 Adelson-Velsky 与 Landis 命名）是一种平衡的二叉搜索树：对任一节点，其左子树与右子树的高度差最多为 1。插入或删除元素后，AVL 树通过 旋转 局部调整节点，以恢复平衡，从而保证树高始终为对数级，查找、插入与删除都能在对数时间内完成。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"AVL trees are connected to each other by right facing arrows, starting with 1. Then 1 on top branching into 2; 1 on top branching into 2 then branching into 3; 2 on top branching into 1 and 3, 2 on top branching into 1 and 3 (then 4); 2 on top branching into 1 and 3 (then 4, then 5); two on top branching into 1 and 4 (then 3 and 5); two on top branching into 1 and 4 (then 3 and five (then 6)); and 4 on top branching into 2 (then 1 and 3) and 5 (then 6).\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of AVL trees are connected to each other by right facing arrows, starting with 1. Then 1 on top branching into 2; 1 on top branching into 2 then branching into 3; 2 on top branching into 1 and 3, 2 on top branching into 1 and 3 (then 4); 2 on top branching into 1 and 3 (then 4, then 5); two on top branching into 1 and 4 (then 3 and 5); two on top branching into 1 and 4 (then 3 and five (then 6)); and 4 on top branching into 2 (then 1 and 3) and 5 (then 6).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/715938ccdfc7171c9eb5ce8aa8467eca129e91ce\" data-media-type=\"image/jpeg\" alt=\"AVL trees are connected to each other by right facing arrows, starting with 1. Then 1 on top branching into 2; 1 on top branching into 2 then branching into 3; 2 on top branching into 1 and 3, 2 on top branching into 1 and 3 (then 4); 2 on top branching into 1 and 3 (then 4, then 5); two on top branching into 1 and 4 (then 3 and 5); two on top branching into 1 and 4 (then 3 and five (then 6)); and 4 on top branching into 2 (then 1 and 3) and 5 (then 6).\" width=\"1278\" height=\"724\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/715938ccdfc7171c9eb5ce8aa8467eca129e91ce\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.7</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">An AVL tree rotates nodes in a binary search tree to maintain balance. This sequence of steps illustrates the insertion of numbers 1, 2, 3, 4, 5, 6 into an initially empty AVL tree. (The steps in which rotation occurs are represented by the solid black arrows.) (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：AVL 树通过旋转二叉搜索树中的节点来维持平衡。这一步骤序列展示了把数字 1、2、3、4、5、6 依次插入初始为空的 AVL 树的过程。（发生旋转的步骤以黑色实线箭头表示。）\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：AVL 树通过旋转二叉搜索树中的节点来维持平衡。这一步骤序列展示了把数字 1、2、3、4、5、6 依次插入初始为空的 AVL 树的过程。（发生旋转的步骤以黑色实线箭头表示。）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/715938ccdfc7171c9eb5ce8aa8467eca129e91ce\" data-media-type=\"image/jpeg\" alt=\"示意图：AVL 树通过旋转二叉搜索树中的节点来维持平衡。这一步骤序列展示了把数字 1、2、3、4、5、6 依次插入初始为空的 AVL 树的过程。（发生旋转的步骤以黑色实线箭头表示。）\" width=\"1278\" height=\"724\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/715938ccdfc7171c9eb5ce8aa8467eca129e91ce\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.7</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">AVL 树通过旋转二叉搜索树中的节点来维持平衡。这一步骤序列展示了把数字 1、2、3、4、5、6 依次插入初始为空的 AVL 树的过程。（发生旋转的步骤以黑色实线箭头表示。）（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.7 An AVL tree rotates nodes in a binary search tree to maintain balance. This sequence of steps illustrates the insertion of numbers 1, 2, 3, 4, 5, 6 into an initially empty AVL tree. (The steps in which rotation occurs are represented by the solid black arrows.) (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.7 AVL 树通过旋转二叉搜索树中的节点来维持平衡。这一步骤序列展示了把数字 1、2、3、4、5、6 依次插入初始为空的 AVL 树的过程。（发生旋转的步骤以黑色实线箭头表示。）（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">Priority queues focus on retrieving and removing the highest-priority elements first, adding an <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00049\" group-by=\"e\">element</span> to a priority queue also involves specifying an associated priority value that is used to determine which elements are served next. For example, patients in an emergency room might be served according to the severity of their health concerns rather than according to arrival time. A <span data-type=\"term\" id=\"term-00050\" group-by=\"b\">binary heap</span> is a type of binary tree data structure that is also the most common implementation for the priority queue abstract data type (<a href=\"3-1-introduction-to-data-structures-and-algorithms#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 3.8\">Figure 3.8</a>). A binary heap is not a search tree, but rather a hybrid data structure between a binary tree and an array list. Data is stored as an array list in memory, but the binary heap helps visualize data in the same way that a binary tree does, which makes it easier to understand how data are stored and manipulated. Binary heaps organize elements according to the <span data-type=\"term\" id=\"term-00051\" group-by=\"h\">heap property</span>, which requires that the priority value of each node in the heap is greater than or equal to the priority values of its children. The heap property suggests that the highest-priority element will always be the root node where it is efficient to access.</p>",
+      "zh": "<p id=\"para-00026\"><span data-type=\"term\" id=\"term-00044\" group-by=\"p\">优先队列</span>专注于优先检索并移除最高优先级的元素，同时也支持添加元素。实现优先队列的一种常见方式是<span data-type=\"term\" id=\"term-00045\" group-by=\"b\">二叉堆</span>：它是一棵完全二叉树，满足堆性质——每个节点的优先级值都大于或等于其子节点的优先级值。因此，最高优先级元素总位于根节点，可在常数时间内读取；插入与删除最高优先级元素则沿树向上或向下调整，耗时为对数级。</p>",
+      "text_en": "Priority queues focus on retrieving and removing the highest-priority elements first, adding an element to a priority queue also involves specifying an associated priority value that is used to determine which elements are served next. For example, patients in an emergency room might be served according to the severity of their health concerns rather than according to arrival time. A binary heap is a type of binary tree data structure that is also the most common implementation for the priority queue abstract data type ( Figure 3.8 ). A binary heap is not a search tree, but rather a hybrid data structure between a binary tree and an array list. Data is stored as an array list in memory, but the binary heap helps visualize data in the same way that a binary tree does, which makes it easier to understand how data are stored and manipulated. Binary heaps organize elements according to the heap property , which requires that the priority value of each node in the heap is greater than or equal to the priority values of its children. The heap property suggests that the highest-priority element will always be the root node where it is efficient to access.",
+      "text_zh": "优先队列 专注于优先检索并移除最高优先级的元素，同时也支持添加元素。实现优先队列的一种常见方式是 二叉堆 ：它是一棵完全二叉树，满足堆性质——每个节点的优先级值都大于或等于其子节点的优先级值。因此，最高优先级元素总位于根节点，可在常数时间内读取；插入与删除最高优先级元素则沿树向上或向下调整，耗时为对数级。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"The number 30 branches into 20 and 6. 20 branches into 7 and 9. 6 branches into 5. A table has an index row with cells containing numbers 0 to 5. Data row displays cells with: 30, 20, 6, 7, 9, 5.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The number 30 branches into 20 and 6. 20 branches into 7 and 9. 6 branches into 5. A table has an index row with cells containing numbers 0 to 5. Data row displays cells with: 30, 20, 6, 7, 9, 5.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/82d124b2eea84966a58279112e6d37292dfae1f0\" data-media-type=\"image/jpeg\" alt=\"The number 30 branches into 20 and 6. 20 branches into 7 and 9. 6 branches into 5. A table has an index row with cells containing numbers 0 to 5. Data row displays cells with: 30, 20, 6, 7, 9, 5.\" width=\"888\" height=\"405\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/82d124b2eea84966a58279112e6d37292dfae1f0\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.8</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A binary heap is the most common implementation of the priority queue abstract data type. The priority value of each node in the binary heap is greater than or equal to the priority values of the children. Note that the value stored in the root node of the right subtree can be smaller than the value stored in any node in the left subtree, while not violating the heap property. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"示意图：二叉堆是优先队列抽象数据类型最常见的实现方式。二叉堆中每个节点的优先级值都大于或等于其子节点的优先级值。注意，右子树根节点存储的值可以小于左子树中任一节点存储的值，这并不违反堆性质。\">\n <button type=\"button\" aria-label=\"点击放大图片：示意图：二叉堆是优先队列抽象数据类型最常见的实现方式。二叉堆中每个节点的优先级值都大于或等于其子节点的优先级值。注意，右子树根节点存储的值可以小于左子树中任一节点存储的值，这并不违反堆性质。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/82d124b2eea84966a58279112e6d37292dfae1f0\" data-media-type=\"image/jpeg\" alt=\"示意图：二叉堆是优先队列抽象数据类型最常见的实现方式。二叉堆中每个节点的优先级值都大于或等于其子节点的优先级值。注意，右子树根节点存储的值可以小于左子树中任一节点存储的值，这并不违反堆性质。\" width=\"888\" height=\"405\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/82d124b2eea84966a58279112e6d37292dfae1f0\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.8</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">二叉堆是优先队列抽象数据类型最常见的实现方式。二叉堆中每个节点的优先级值都大于或等于其子节点的优先级值。注意，右子树根节点存储的值可以小于左子树中任一节点存储的值，这并不违反堆性质。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.8 A binary heap is the most common implementation of the priority queue abstract data type. The priority value of each node in the binary heap is greater than or equal to the priority values of the children. Note that the value stored in the root node of the right subtree can be smaller than the value stored in any node in the left subtree, while not violating the heap property. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 3.8 二叉堆是优先队列抽象数据类型最常见的实现方式。二叉堆中每个节点的优先级值都大于或等于其子节点的优先级值。注意，右子树根节点存储的值可以小于左子树中任一节点存储的值，这并不违反堆性质。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Tracking Earthquakes</span></h4>",
+      "zh": "<h4 data-type=\"title\">追踪地震</h4>",
+      "text_en": "Tracking Earthquakes",
+      "text_zh": "追踪地震"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Earthquakes, hurricanes, tsunamis, and other natural disasters occur regularly, and often demand an international response. How do we track natural disasters and identify the most affected areas in order to coordinate relief and support efforts? In the United States, the U.S. Geological Survey (USGS) is responsible for reporting earthquakes using thousands of earthquake sensors. However, that still leaves many places without earthquake sensors. Outside the United States, sensor technology may be less robust or inaccessible.</p>",
+      "zh": "<p id=\"para-00027\">地震、飓风、海啸等自然灾害经常发生，往往需要迅速协调应急响应。假设要设计一个系统来记录并查询地震事件：若按时间顺序存储事件、按震级优先处理最强烈的地震，就需要同时兼顾按序检索和按优先级取出。可为事件建立列表以按时间浏览，再维护一个以震级为优先级的二叉堆，以便快速获得最强震事件；若还需按地区查询，则可配合映射把地区关联到相应的事件集合。</p>",
+      "text_en": "Earthquakes, hurricanes, tsunamis, and other natural disasters occur regularly, and often demand an international response. How do we track natural disasters and identify the most affected areas in order to coordinate relief and support efforts? In the United States, the U.S. Geological Survey (USGS) is responsible for reporting earthquakes using thousands of earthquake sensors. However, that still leaves many places without earthquake sensors. Outside the United States, sensor technology may be less robust or inaccessible.",
+      "text_zh": "地震、飓风、海啸等自然灾害经常发生，往往需要迅速协调应急响应。假设要设计一个系统来记录并查询地震事件：若按时间顺序存储事件、按震级优先处理最强烈的地震，就需要同时兼顾按序检索和按优先级取出。可为事件建立列表以按时间浏览，再维护一个以震级为优先级的二叉堆，以便快速获得最强震事件；若还需按地区查询，则可配合映射把地区关联到相应的事件集合。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Graph Data Structures</h4>",
+      "zh": "<h4 data-type=\"title\">图数据结构</h4>",
+      "text_en": "Graph Data Structures",
+      "text_zh": "图数据结构"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">Both binary search trees and binary heap data structures represent more efficient ways to implement sets, maps, and priority queues by organizing data according to their intrinsic properties. In both cases, the properties of data enable efficient addition, retrieval, and removal of elements.</p>",
+      "zh": "<p id=\"para-00029\">二叉搜索树与二叉堆都是实现抽象数据类型（集合、映射与优先队列）的更高效方式，但它们的组织方式仍以层次为主。当问题中的关系不局限于父子层次时，图提供了更通用的模型。</p>",
+      "text_en": "Both binary search trees and binary heap data structures represent more efficient ways to implement sets, maps, and priority queues by organizing data according to their intrinsic properties. In both cases, the properties of data enable efficient addition, retrieval, and removal of elements.",
+      "text_zh": "二叉搜索树与二叉堆都是实现抽象数据类型（集合、映射与优先队列）的更高效方式，但它们的组织方式仍以层次为主。当问题中的关系不局限于父子层次时，图提供了更通用的模型。"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Graphs are a different kind of abstract data type. Rather than focusing on addition, retrieval, and removal, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00052\" group-by=\"g\">graph</span>s focus on explicitly modeling the relationships between elements. Graphs afford access not only to elements, but also to relationships between elements.</p>",
+      "zh": "<p id=\"para-00030\"><span data-type=\"term\" id=\"term-00050\" group-by=\"g\">图</span>是另一种抽象数据类型。它不把重点放在单一元素集合的添加、检索与删除上，而是放在元素之间的关系上。图由顶点集合和连接顶点对的边集合组成。</p>",
+      "text_en": "Graphs are a different kind of abstract data type. Rather than focusing on addition, retrieval, and removal, graph s focus on explicitly modeling the relationships between elements. Graphs afford access not only to elements, but also to relationships between elements.",
+      "text_zh": "图 是另一种抽象数据类型。它不把重点放在单一元素集合的添加、检索与删除上，而是放在元素之间的关系上。图由顶点集合和连接顶点对的边集合组成。"
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li>A <span data-type=\"term\" id=\"term-00053\" group-by=\"v\">vertex</span> represents an element in a graph or a special type of it, such as a tree.</li>\n    <li>An <span data-type=\"term\" id=\"term-00054\" group-by=\"e\">edge</span> is the relationship between vertices or nodes. Optionally, edges can have associated weights. In a graph abstract data type, the relationships between two vertices connected by an edge are considered <span data-type=\"term\" id=\"term-00055\" group-by=\"a\">adjacent</span>.</li></ul>",
+      "zh": "<ul id=\"list-00005\"><li><span data-type=\"term\" id=\"term-00053\" group-by=\"v\">顶点</span>表示图中的一个元素，或该元素的一种特殊类型（如树）。</li><li><span data-type=\"term\" id=\"term-00054\" group-by=\"e\">边</span>是顶点或节点之间的关系。边可以带有权重。在图抽象数据类型中，由一条边连接的两个顶点之间的关系称为<span data-type=\"term\" id=\"term-00055\" group-by=\"a\">相邻</span>。</li></ul>",
+      "text_en": "A vertex represents an element in a graph or a special type of it, such as a tree. An edge is the relationship between vertices or nodes. Optionally, edges can have associated weights. In a graph abstract data type, the relationships between two vertices connected by an edge are considered adjacent .",
+      "text_zh": "顶点 表示图中的一个元素，或该元素的一种特殊类型（如树）。 边 是顶点或节点之间的关系。边可以带有权重。在图抽象数据类型中，由一条边连接的两个顶点之间的关系称为 相邻 。"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">In computer networks such as the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00056\" group-by=\"I\">Internet</span>, graphs can represent individual network <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00057\" group-by=\"r\">router</span>s as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00058\" group-by=\"n\">node</span>s with <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00059\" group-by=\"d\">data packet</span>s flowing between directly connected routers along edges. Even though not every router is directly connected to every other router, the router at the current node can analyze an incoming data packet to determine which edge it should travel through next. By repeating this process, a data packet can travel from a router on the Internet to another router on the Internet even though the two routers are not directly adjacent to each other.</p>",
+      "zh": "<p id=\"para-00032\">在诸如<span data-type=\"term\" id=\"term-00056\" group-by=\"I\">互联网</span>这样的计算机网络中，图可以把各个网络<span data-type=\"term\" id=\"term-00057\" group-by=\"r\">路由器</span>表示为节点，把路由器之间的通信链路表示为边。路径查找与最短路径计算都建立在这种图表示之上。</p>",
+      "text_en": "In computer networks such as the Internet , graphs can represent individual network router s as node s with data packet s flowing between directly connected routers along edges. Even though not every router is directly connected to every other router, the router at the current node can analyze an incoming data packet to determine which edge it should travel through next. By repeating this process, a data packet can travel from a router on the Internet to another router on the Internet even though the two routers are not directly adjacent to each other.",
+      "text_zh": "在诸如 互联网 这样的计算机网络中，图可以把各个网络 路由器 表示为节点，把路由器之间的通信链路表示为边。路径查找与最短路径计算都建立在这种图表示之上。"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Graphs are unique in that they can directly represent a wide variety of real-world problems, such as the following:</p>",
+      "zh": "<p id=\"para-00033\">图的独特之处在于它能直接表示多种多样的现实问题，例如交通网络、依赖关系、社交关系以及网页链接结构。</p>",
+      "text_en": "Graphs are unique in that they can directly represent a wide variety of real-world problems, such as the following:",
+      "text_zh": "图的独特之处在于它能直接表示多种多样的现实问题，例如交通网络、依赖关系、社交关系以及网页链接结构。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\">\n    <li>A <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"s\">social network</span>, where each vertex is a person, and each edge is a friendship.</li>\n    <li>The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"W\">Web</span>, where each vertex is a webpage, and each edge is a link.</li>\n    <li>A campus <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00062\" group-by=\"m\">map</span>, where each vertex is a building, and each edge is a footpath.</li>\n    <li>A course prerequisite diagram, where each vertex is a course, and each edge is a prerequisite.</li></ul>",
+      "zh": "<ul id=\"list-00006\"><li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"s\">社交网络</span>：每个顶点是一个人，每条边是一段友谊关系。</li><li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"W\">万维网</span>：每个顶点是一个网页，每条边是一个超链接。</li><li>校园<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00062\" group-by=\"m\">地图</span>：每个顶点是一栋建筑，每条边是一条步行道。</li><li>课程先修关系图：每个顶点是一门课程，每条边是一门先修要求。</li></ul>",
+      "text_en": "A social network , where each vertex is a person, and each edge is a friendship. The Web , where each vertex is a webpage, and each edge is a link. A campus map , where each vertex is a building, and each edge is a footpath. A course prerequisite diagram, where each vertex is a course, and each edge is a prerequisite.",
+      "text_zh": "社交网络 ：每个顶点是一个人，每条边是一段友谊关系。 万维网 ：每个顶点是一个网页，每条边是一个超链接。 校园 地图 ：每个顶点是一栋建筑，每条边是一条步行道。 课程先修关系图：每个顶点是一门课程，每条边是一门先修要求。"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">Unlike the list, set, map, and priority queue abstract data types, which have relatively standardized functionality focusing on the addition, retrieval, and removal of elements, the graph abstract data type is much less standardized. Typically, graph algorithm designers will create their own graph data type to represent a problem. The corresponding graph problem can then be represented using or adapting a standard graph algorithm. Unlike programming with other abstract data types, much of the hard work of solving a problem with a graph occurs when programmers decide what the vertices and edges represent, and which graph algorithm would be appropriate to solve the problem. They also must consider the consequences of how they represent the problem.</p>",
+      "zh": "<p id=\"para-00034\">与列表、集合、映射和优先队列这些操作相对标准化的抽象数据类型不同，图的操作与具体问题密切相关，常见的包括遍历所有顶点、寻找两个顶点之间的路径、求最小生成树以及计算最短路径等。</p>",
+      "text_en": "Unlike the list, set, map, and priority queue abstract data types, which have relatively standardized functionality focusing on the addition, retrieval, and removal of elements, the graph abstract data type is much less standardized. Typically, graph algorithm designers will create their own graph data type to represent a problem. The corresponding graph problem can then be represented using or adapting a standard graph algorithm. Unlike programming with other abstract data types, much of the hard work of solving a problem with a graph occurs when programmers decide what the vertices and edges represent, and which graph algorithm would be appropriate to solve the problem. They also must consider the consequences of how they represent the problem.",
+      "text_zh": "与列表、集合、映射和优先队列这些操作相对标准化的抽象数据类型不同，图的操作与具体问题密切相关，常见的包括遍历所有顶点、寻找两个顶点之间的路径、求最小生成树以及计算最短路径等。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Contact Tracing</span></h4>",
+      "zh": "<h4 data-type=\"title\">接触者追踪</h4>",
+      "text_en": "Contact Tracing",
+      "text_zh": "接触者追踪"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Epidemiology is the study of how infectious diseases spread across the world. Within epidemiology, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00063\" group-by=\"c\">contact tracing</span> attempts to identify confirmed cases of disease and limit its spread by tracing contacted people and isolating them from further spreading the disease.</p>",
+      "zh": "<p id=\"para-00035\">流行病学研究传染病如何在人群中传播。在这一领域中，<span data-type=\"term\" id=\"term-00065\" group-by=\"c\">接触者追踪</span>旨在找出与感染者有过接触的人，以遏制疫情扩散。</p>",
+      "text_en": "Epidemiology is the study of how infectious diseases spread across the world. Within epidemiology, contact tracing attempts to identify confirmed cases of disease and limit its spread by tracing contacted people and isolating them from further spreading the disease.",
+      "text_zh": "流行病学研究传染病如何在人群中传播。在这一领域中， 接触者追踪 旨在找出与感染者有过接触的人，以遏制疫情扩散。"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">Graph data structures can help epidemiologists manage the data and people involved in contact tracing. Imagine a graph where each vertex in a tracing graph represents a person, and each edge between two people represents a possible contact. When a person receives a positive test result for contracting the disease, healthcare professionals can identify all the people that they’ve been in contact with by tracing through the graph.</p>",
+      "zh": "<p id=\"para-00036\">图数据结构可以帮助流行病学家管理接触者追踪所涉及的数据与人员：把每个人表示为顶点，把人与人之间的接触表示为边，就能通过图遍历迅速找出与感染者直接或间接接触的人群，并评估传播链条。</p>",
+      "text_en": "Graph data structures can help epidemiologists manage the data and people involved in contact tracing. Imagine a graph where each vertex in a tracing graph represents a person, and each edge between two people represents a possible contact. When a person receives a positive test result for contracting the disease, healthcare professionals can identify all the people that they’ve been in contact with by tracing through the graph.",
+      "text_zh": "图数据结构可以帮助流行病学家管理接触者追踪所涉及的数据与人员：把每个人表示为顶点，把人与人之间的接触表示为边，就能通过图遍历迅速找出与感染者直接或间接接触的人群，并评估传播链条。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Complex Data</h4>",
+      "zh": "<h4 data-type=\"title\">复杂数据</h4>",
+      "text_en": "Complex Data",
+      "text_zh": "复杂数据"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">Now that we have seen several data structure implementations for abstract data, let us consider how these data structures are used in practice. Recall that we compared calculators whose algorithms operated on numbers with the idea of a computer whose algorithms operated on complex data. Data structures can be used to represent complex data by modeling hierarchy and relationships.</p>",
+      "zh": "<p id=\"para-00038\">在了解了抽象数据的几种数据结构实现之后，让我们考虑如何表示更加复杂的现实数据。复杂数据通常由多个字段组合而成，而字段本身又可能是列表、集合或映射。</p>",
+      "text_en": "Now that we have seen several data structure implementations for abstract data, let us consider how these data structures are used in practice. Recall that we compared calculators whose algorithms operated on numbers with the idea of a computer whose algorithms operated on complex data. Data structures can be used to represent complex data by modeling hierarchy and relationships.",
+      "text_zh": "在了解了抽象数据的几种数据结构实现之后，让我们考虑如何表示更加复杂的现实数据。复杂数据通常由多个字段组合而成，而字段本身又可能是列表、集合或映射。"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">We might represent an online retail store as a map associating each item with details such as an image, a brief description, price, and the number of items in stock. This map makes some online storefront features easier to implement than others. Given an item, this map makes it easy to retrieve the details associated with that item. On the other hand, it is not so easy to sort items by price, sort items by popularity, or search for an item by keywords in its description. All these features could be implemented with additional data structures. We can combine multiple data structures together to implement these features. In computer science, we use database systems (see <a href=\"8-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 8 Data Management\" data-page-slug=\"8-introduction\" data-page-uuid=\"97b911d8-7463-482f-96dc-98c1404cc7ca\" data-page-fragment=\"\">Chapter 8 Data Management</a>) that work behind the scenes in many applications to manage these data structures and facilitate long-term storage and access to large amounts of data.</p>",
+      "zh": "<p id=\"para-00039\">例如，可以把一家在线零售商店表示为一个映射，将每件商品与图像、描述、价格、库存数量及用户评论等细节关联起来；评论本身又可以是列表，每条评论包含作者、评分与文本。通过组合列表、集合、映射、优先队列与图等抽象数据类型，我们能为几乎任何复杂问题建立清晰而高效的数据模型。</p>",
+      "text_en": "We might represent an online retail store as a map associating each item with details such as an image, a brief description, price, and the number of items in stock. This map makes some online storefront features easier to implement than others. Given an item, this map makes it easy to retrieve the details associated with that item. On the other hand, it is not so easy to sort items by price, sort items by popularity, or search for an item by keywords in its description. All these features could be implemented with additional data structures. We can combine multiple data structures together to implement these features. In computer science, we use database systems (see Chapter 8 Data Management ) that work behind the scenes in many applications to manage these data structures and facilitate long-term storage and access to large amounts of data.",
+      "text_zh": "例如，可以把一家在线零售商店表示为一个映射，将每件商品与图像、描述、价格、库存数量及用户评论等细节关联起来；评论本身又可以是列表，每条评论包含作者、评分与文本。通过组合列表、集合、映射、优先队列与图等抽象数据类型，我们能为几乎任何复杂问题建立清晰而高效的数据模型。"
+    }
+  ]
+}
