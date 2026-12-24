@@ -1,0 +1,687 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "4-4-addition-and-subtraction-in-base-systems",
+  "title": {
+    "en": "4.4 Addition and Subtraction in Base Systems",
+    "zh": "4.4 不同进制下的加减法"
+  },
+  "chapter": "",
+  "chapter_title": "4 Number Representation and Calculation",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/4-4-addition-and-subtraction-in-base-systems",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-4-4-addition-and-subtraction-in-base-systems",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.4 Addition and Subtraction in Base Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.4 不同进制下的加减法</span></h2>",
+      "text_en": " 4.4 Addition and Subtraction in Base Systems",
+      "text_zh": "4.4 不同进制下的加减法"
+    },
+    {
+      "id": "page_f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">4.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Addition and Subtraction in Base Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b_titlecreatedbycookbook\" data-rex-keep=\"true\"><span data-type=\"\" itemprop=\"\" class=\"os-text\">4.4 不同进制下的加减法</span></h2>",
+      "text_en": "4.4 Addition and Subtraction in Base Systems",
+      "text_zh": "4.4 不同进制下的加减法"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A person holding a magnifying glass is observing binary code.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of A person holding a magnifying glass is observing binary code.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6ab85723bd965e08e4727ced2cda1377151008c9\" data-media-type=\"image/jpg\" alt=\"A person holding a magnifying glass is observing binary code.\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6ab85723bd965e08e4727ced2cda1377151008c9\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.5</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">All information in computers is represented by 0's and 1's, including quantity, which means computers use Base 2 for arithmetic. (credit: modification of work “Magnifying glass and binary code” by Marco Verch Professional Photographer/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"一人手持放大镜观察二进制代码。\">\n  <button type=\"button\" aria-label=\"放大查看图片：A person holding a magnifying glass is observing binary code.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6ab85723bd965e08e4727ced2cda1377151008c9\" data-media-type=\"image/jpg\" alt=\"一人手持放大镜观察二进制代码。\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6ab85723bd965e08e4727ced2cda1377151008c9\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">4.5</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 4.5 计算机中的所有信息都由 0 和 1 表示，数量也不例外，这意味着计算机用二进制进行算术运算。（来源：改编自 Marco Verch Professional Photographer/Flickr 的作品《放大镜与二进制代码》，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 4.5 All information in computers is represented by 0's and 1's, including quantity, which means computers use Base 2 for arithmetic. (credit: modification of work “Magnifying glass and binary code” by Marco Verch Professional Photographer/Flickr, CC BY 2.0)",
+      "text_zh": "图 4.5 图 4.5 计算机中的所有信息都由 0 和 1 表示，数量也不例外，这意味着计算机用二进制进行算术运算。（来源：改编自 Marco Verch Professional Photographer/Flickr 的作品《放大镜与二进制代码》，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n  <li>Add and subtract in bases 2–9 and 12.</li>\n  <li>Identify errors in adding and subtracting in bases 2–9 and 12.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>在 2～9 进制及十二进制下进行加减法。</li><li>找出 2～9 进制及十二进制加减法中的错误。</li></ol>",
+      "text_en": "Add and subtract in bases 2–9 and 12. Identify errors in adding and subtracting in bases 2–9 and 12.",
+      "text_zh": "在 2～9 进制及十二进制下进行加减法。 找出 2～9 进制及十二进制加减法中的错误。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Once we decide on a system for counting, we need to establish rules for combining the numbers we’re using. This begins with the rules for addition and subtraction. We are familiar with base 10 arithmetic, such as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn></mrow></annotation-xml></semantics></math></span> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></annotation-xml></semantics></math></span>. How does that change if we instead use a different base? A larger base? A smaller one? In particular, computers use base 2 for all number representation. When your calculator adds or subtracts, multiplies or divides, it uses base 2. This is because the circuitry recognizes only two things, high current and low current, which means the system is uses only has two symbols. Which is what base 2 is.</p>",
+      "zh": "<p id=\"para-00002\">一旦确定了计数系统，就需要建立组合所用数字的规则，这从加减法规则开始。我们熟悉十进制算术，例如 <math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn></mrow></annotation-xml></semantics></math> 或 <math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></annotation-xml></semantics></math>。若改用其他进制，更大的进制或更小的进制，这些会怎样变化？特别是，计算机用二进制表示所有数字。当计算器做加减乘除时，它使用的是二进制，因为其电路只识别高电流和低电流两种状态，这意味着系统只用两个符号，这正是二进制。</p>",
+      "text_en": "Once we decide on a system for counting, we need to establish rules for combining the numbers we’re using. This begins with the rules for addition and subtraction. We are familiar with base 10 arithmetic, such as 2 + 5 = 7 2 + 5 = 7 or 3 × 5 = 15 3 × 5 = 15 . How does that change if we instead use a different base? A larger base? A smaller one? In particular, computers use base 2 for all number representation. When your calculator adds or subtracts, multiplies or divides, it uses base 2. This is because the circuitry recognizes only two things, high current and low current, which means the system is uses only has two symbols. Which is what base 2 is.",
+      "text_zh": "一旦确定了计数系统，就需要建立组合所用数字的规则，这从加减法规则开始。我们熟悉十进制算术，例如 2 + 5 = 7 2 + 5 = 7 或 3 × 5 = 15 3 × 5 = 15 。若改用其他进制，更大的进制或更小的进制，这些会怎样变化？特别是，计算机用二进制表示所有数字。当计算器做加减乘除时，它使用的是二进制，因为其电路只识别高电流和低电流两种状态，这意味着系统只用两个符号，这正是二进制。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In this section, we use addition and subtraction in bases other than 10 by referencing the processes of base 10, but applied to a new base system.</p>",
+      "zh": "<p id=\"para-00003\">本节通过参照十进制的过程，并将其应用于新的进制系统，来学习十进制以外的加减法。</p>",
+      "text_en": "In this section, we use addition and subtraction in bases other than 10 by referencing the processes of base 10, but applied to a new base system.",
+      "text_zh": "本节通过参照十进制的过程，并将其应用于新的进制系统，来学习十进制以外的加减法。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Addition in Bases Other Than Base 10</h3>",
+      "zh": "<h3 data-type=\"title\">十进制以外的加法</h3>",
+      "text_en": "Addition in Bases Other Than Base 10",
+      "text_zh": "十进制以外的加法"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Now that we understand what it means for numbers to be expressed in a base other than 10, we can look at arithmetic using other bases, starting with addition. When you think back to when you first learned addition, it is very likely you learned the addition table. Once you knew the addition table, you moved on to addition of numbers with more than one digit. The same process holds for addition in other bases. We begin with an addition table, and then move on to adding numbers with two or more digits.</p>",
+      "zh": "<p id=\"para-00004\">既然我们已理解用十进制以外的进制表示数的含义，就可以考察其他进制下的算术，先从加法开始。回想最初学加法时，很可能先学了加法表。掌握加法表后，才进而学习多位数的加法。其他进制下的加法也是同样的过程：先有加法表，再计算两位或多位数的加法。</p>",
+      "text_en": "Now that we understand what it means for numbers to be expressed in a base other than 10, we can look at arithmetic using other bases, starting with addition. When you think back to when you first learned addition, it is very likely you learned the addition table. Once you knew the addition table, you moved on to addition of numbers with more than one digit. The same process holds for addition in other bases. We begin with an addition table, and then move on to adding numbers with two or more digits.",
+      "text_zh": "既然我们已理解用十进制以外的进制表示数的含义，就可以考察其他进制下的算术，先从加法开始。回想最初学加法时，很可能先学了加法表。掌握加法表后，才进而学习多位数的加法。其他进制下的加法也是同样的过程：先有加法表，再计算两位或多位数的加法。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">We worked with base 6 earlier, and have the numbers in base 6 up to 100<sub>6</sub>. Using that table of values, we can create the base 6 addition table.</p>",
+      "zh": "<p id=\"para-00005\">前面我们处理过六进制，并列出了直到 100<sub>6</sub> 的六进制数。利用该数值表，就能构造六进制加法表。</p>",
+      "text_en": "We worked with base 6 earlier, and have the numbers in base 6 up to 100 6 . Using that table of values, we can create the base 6 addition table.",
+      "text_zh": "前面我们处理过六进制，并列出了直到 100 6 的六进制数。利用该数值表，就能构造六进制加法表。"
+    },
+    {
+      "id": "para-00094",
+      "tag": "p",
+      "en": "<p id=\"para-00094\">Here’s the beginning of the base 6 addition table:</p>",
+      "zh": "<p id=\"para-00094\">六进制加法表的开头如下：</p>",
+      "text_en": "Here’s the beginning of the base 6 addition table:",
+      "text_zh": "六进制加法表的开头如下："
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Many of the cells are not filled out. The ones filled in are values that never get past 5, which is the largest legal symbol in base 6, so they are acceptable symbols. But what do we do with 5 + 3 in base 6? We can’t represent the answer as “8” since “8” is not a symbol available to us. Let’s go back to the list of numbers we have for base 6.</p>",
+      "zh": "<p id=\"para-00006\">表中许多格子尚未填入。已填的都是不超过 5 的值，而 5 是六进制中最大的合法符号，因此它们都可接受。但在六进制中 5 + 3 该怎么办？我们不能把答案写成“8”，因为“8”不是可用的符号。让我们回到前面列出的六进制数表。</p>",
+      "text_en": "Many of the cells are not filled out. The ones filled in are values that never get past 5, which is the largest legal symbol in base 6, so they are acceptable symbols. But what do we do with 5 + 3 in base 6? We can’t represent the answer as “8” since “8” is not a symbol available to us. Let’s go back to the list of numbers we have for base 6.",
+      "text_zh": "表中许多格子尚未填入。已填的都是不超过 5 的值，而 5 是六进制中最大的合法符号，因此它们都可接受。但在六进制中 5 + 3 该怎么办？我们不能把答案写成“8”，因为“8”不是可用的符号。让我们回到前面列出的六进制数表。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">So, what is 5 + 1 equal to in base 6? Well, start at the 5, and jump ahead one step. You land on 10.</p>",
+      "zh": "<p id=\"para-00007\">那么，六进制中 5 + 1 等于多少？从 5 出发向前跳一步，落在 10 上。</p>",
+      "text_en": "So, what is 5 + 1 equal to in base 6? Well, start at the 5, and jump ahead one step. You land on 10.",
+      "text_zh": "那么，六进制中 5 + 1 等于多少？从 5 出发向前跳一步，落在 10 上。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">This means that, in base 6, 5 + 1 = 10.</p>",
+      "zh": "<p id=\"para-00008\">这意味着在六进制中，5 + 1 = 10。</p>",
+      "text_en": "This means that, in base 6, 5 + 1 = 10.",
+      "text_zh": "这意味着在六进制中，5 + 1 = 10。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">So, what is 5 + 2 in base 6? Well, 5 + 2 = 5 + 1 + 1, so 10 + 1…jump one more space and you land on 11. So, 5 + 2 = 11 in base 6.</p>",
+      "zh": "<p id=\"para-00009\">那么六进制中 5 + 2 是多少？由于 5 + 2 = 5 + 1 + 1，先到 10 + 1，再跳一格落在 11 上。所以六进制中 5 + 2 = 11。</p>",
+      "text_en": "So, what is 5 + 2 in base 6? Well, 5 + 2 = 5 + 1 + 1, so 10 + 1…jump one more space and you land on 11. So, 5 + 2 = 11 in base 6.",
+      "text_zh": "那么六进制中 5 + 2 是多少？由于 5 + 2 = 5 + 1 + 1，先到 10 + 1，再跳一格落在 11 上。所以六进制中 5 + 2 = 11。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">And so it goes. Using that process, stepping one more along the list, we can fill in the remainder of the base 6 addition table (<a href=\"4-4-addition-and-subtraction-in-base-systems#table-00006\" class=\"autogenerated-content\" aria-label=\"View Table 4.4\">Table 4.4</a>).</p>",
+      "zh": "<p id=\"para-00010\">依此类推。按这个过程沿数表再前进一步，就能填出六进制加法表的其余部分（<a href=\"4-4-addition-and-subtraction-in-base-systems#table-00006\" class=\"autogenerated-content\" aria-label=\"查看表 4.4\">表 4.4</a>）。</p>",
+      "text_en": "And so it goes. Using that process, stepping one more along the list, we can fill in the remainder of the base 6 addition table ( Table 4.4 ).",
+      "text_zh": "依此类推。按这个过程沿数表再前进一步，就能填出六进制加法表的其余部分（ 表 4.4 ）。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "table",
+      "en": "<table data-summary=\" \" data-id=\"table-00006\"><colgroup><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"></colgroup><tbody>\n  <tr>\n  <td>+</td>\n  <td>0</td>\n  <td>1</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  </tr>\n  <tr>\n  <td>0</td>\n  <td>0</td>\n  <td>1</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  </tr>\n  <tr>\n  <td>1</td>\n  <td>1</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  </tr>\n  <tr>\n  <td>2</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  </tr>\n  <tr>\n  <td>3</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  <td><strong>12</strong></td>\n  </tr>\n  <tr>\n  <td>4</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  <td><strong>12</strong></td>\n  <td><strong>13</strong></td>\n  </tr>\n  <tr>\n  <td>5</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  <td><strong>12</strong></td>\n  <td><strong>13</strong></td>\n  <td><strong>14</strong></td>\n  </tr>\n  </tbody>",
+      "zh": "<table data-summary=\" \" data-id=\"table-00006\"><colgroup><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"></colgroup><tbody>\n  <tr>\n  <td>+</td>\n  <td>0</td>\n  <td>1</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  </tr>\n  <tr>\n  <td>0</td>\n  <td>0</td>\n  <td>1</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  </tr>\n  <tr>\n  <td>1</td>\n  <td>1</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  </tr>\n  <tr>\n  <td>2</td>\n  <td>2</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  </tr>\n  <tr>\n  <td>3</td>\n  <td>3</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  <td><strong>12</strong></td>\n  </tr>\n  <tr>\n  <td>4</td>\n  <td>4</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  <td><strong>12</strong></td>\n  <td><strong>13</strong></td>\n  </tr>\n  <tr>\n  <td>5</td>\n  <td>5</td>\n  <td><strong>10</strong></td>\n  <td><strong>11</strong></td>\n  <td><strong>12</strong></td>\n  <td><strong>13</strong></td>\n  <td><strong>14</strong></td>\n  </tr>\n  </tbody>",
+      "text_en": "+ 0 1 2 3 4 5 0 0 1 2 3 4 5 1 1 2 3 4 5 10 2 2 3 4 5 10 11 3 3 4 5 10 11 12 4 4 5 10 11 12 13 5 5 10 11 12 13 14",
+      "text_zh": "+ 0 1 2 3 4 5 0 0 1 2 3 4 5 1 1 2 3 4 5 10 2 2 3 4 5 10 11 3 3 4 5 10 11 12 4 4 5 10 11 12 13 5 5 10 11 12 13 14"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">With this table, and with our understanding of “carrying the one,” we can then use the addition table to do addition in base 6 for numbers with two or more digits, using the same processes you learned for addition when you did it by hand.</p>",
+      "zh": "<p id=\"para-00011\">有了这张表，再加上对“进位 1”的理解，就可以用加法表按笔算加法的同样步骤，做六进制下两位或多位数的加法。</p>",
+      "text_en": "With this table, and with our understanding of “carrying the one,” we can then use the addition table to do addition in base 6 for numbers with two or more digits, using the same processes you learned for addition when you did it by hand.",
+      "text_zh": "有了这张表，再加上对“进位 1”的理解，就可以用加法表按笔算加法的同样步骤，做六进制下两位或多位数的加法。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Adding in Base 6</h4>",
+      "zh": "<h4 data-type=\"title\">六进制加法</h4>",
+      "text_en": "Adding in Base 6",
+      "text_zh": "六进制加法"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating an Addition Table for a Base Lower Than 10</h4>",
+      "zh": "<h4 data-type=\"title\">构造低于 10 的进制的加法表</h4>",
+      "text_en": "Creating an Addition Table for a Base Lower Than 10",
+      "text_zh": "构造低于 10 的进制的加法表"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n  <li>Create the addition table for base 7.</li>\n  <li>Create the addition table for base 2.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\"><li>构造七进制的加法表。</li><li>构造二进制的加法表。</li></ol>",
+      "text_en": "Create the addition table for base 7. Create the addition table for base 2.",
+      "text_zh": "构造七进制的加法表。 构造二进制的加法表。"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">To summarize the creation of the addition tables for a given base, do the following.</p>",
+      "zh": "<p id=\"para-00024\">总结给定进制的加法表构造步骤如下。</p>",
+      "text_en": "To summarize the creation of the addition tables for a given base, do the following.",
+      "text_zh": "总结给定进制的加法表构造步骤如下。"
+    },
+    {
+      "id": "para-00095",
+      "tag": "p",
+      "en": "<p id=\"para-00095\"><strong>Step 1:</strong> Set up the table.</p>",
+      "zh": "<p id=\"para-00095\"><strong>第 1 步：</strong>建立表格。</p>",
+      "text_en": "Step 1: Set up the table.",
+      "text_zh": "第 1 步： 建立表格。"
+    },
+    {
+      "id": "para-00096",
+      "tag": "p",
+      "en": "<p id=\"para-00096\"><strong>Step 2:</strong> Fill in all the additions that use the “legal” symbols for the base. The diagonal that goes from upper left to lower right that is immediately next to the filled boxes all get the value 10, regardless of base.</p>",
+      "zh": "<p id=\"para-00096\"><strong>第 2 步：</strong>填入所有使用该进制“合法”符号的加法。紧挨已填格子、从左上到右下的那条对角线，无论何种进制，都填 10。</p>",
+      "text_en": "Step 2: Fill in all the additions that use the “legal” symbols for the base. The diagonal that goes from upper left to lower right that is immediately next to the filled boxes all get the value 10, regardless of base.",
+      "text_zh": "第 2 步： 填入所有使用该进制“合法”符号的加法。紧挨已填格子、从左上到右下的那条对角线，无论何种进制，都填 10。"
+    },
+    {
+      "id": "para-00097",
+      "tag": "p",
+      "en": "<p id=\"para-00097\"><strong>Step 3:</strong> Enter the values that are in the “teens.” This can all be done on one table without creating multiple copies of previously done work.</p>",
+      "zh": "<p id=\"para-00097\"><strong>第 3 步：</strong>填入“十几”的值。这些都可在同一张表上完成，无需重复抄写前面已做的工作。</p>",
+      "text_en": "Step 3: Enter the values that are in the “teens.” This can all be done on one table without creating multiple copies of previously done work.",
+      "text_zh": "第 3 步： 填入“十几”的值。这些都可在同一张表上完成，无需重复抄写前面已做的工作。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Adding in Base 7</h4>",
+      "zh": "<h4 data-type=\"title\">七进制加法</h4>",
+      "text_en": "Adding in Base 7",
+      "text_zh": "七进制加法"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">As seen previously, when performing addition in another base, set up the problem exactly as you would for addition in base 10. At each step, check the addition table for the base. As in base 10 addition, move right to left, adding down the columns using the rules in the addition table. When necessary and just as in base 10, be sure to carry the 1.</p>",
+      "zh": "<p id=\"para-00032\">如前所述，在其他进制下做加法时，算式布局与十进制加法完全相同。每一步都查该进制的加法表。与十进制加法一样，从右向左按列相加，使用加法表中的规则；必要时也像十进制一样进位 1。</p>",
+      "text_en": "As seen previously, when performing addition in another base, set up the problem exactly as you would for addition in base 10. At each step, check the addition table for the base. As in base 10 addition, move right to left, adding down the columns using the rules in the addition table. When necessary and just as in base 10, be sure to carry the 1.",
+      "text_zh": "如前所述，在其他进制下做加法时，算式布局与十进制加法完全相同。每一步都查该进制的加法表。与十进制加法一样，从右向左按列相加，使用加法表中的规则；必要时也像十进制一样进位 1。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating an Addition Table for a Base Higher Than 10</h4>",
+      "zh": "<h4 data-type=\"title\">构造高于 10 的进制的加法表</h4>",
+      "text_en": "Creating an Addition Table for a Base Higher Than 10",
+      "text_zh": "构造高于 10 的进制的加法表"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Create the addition table for base 14.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造十四进制的加法表。</div>",
+      "text_en": "Create the addition table for base 14.",
+      "text_zh": "构造十四进制的加法表。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Adding in Base 12</h4>",
+      "zh": "<h4 data-type=\"title\">十二进制加法</h4>",
+      "text_en": "Adding in Base 12",
+      "text_zh": "十二进制加法"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Adding in Base 2</h4>",
+      "zh": "<h4 data-type=\"title\">二进制加法</h4>",
+      "text_en": "Adding in Base 2",
+      "text_zh": "二进制加法"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Subtraction in Bases Other Than Base 10</h3>",
+      "zh": "<h3 data-type=\"title\">十进制以外的减法</h3>",
+      "text_en": "Subtraction in Bases Other Than Base 10",
+      "text_zh": "十进制以外的减法"
+    },
+    {
+      "id": "para-00050",
+      "tag": "p",
+      "en": "<p id=\"para-00050\"><span data-type=\"term\" id=\"term-00001\" group-by=\"S\">Subtraction in bases</span> other than base 10 follow the same processes as base 10 subtraction, but, as with addition, using the addition table for the base.</p>",
+      "zh": "<p id=\"para-00050\">十进制以外的<span data-type=\"term\" id=\"term-00001\" group-by=\"S\">进制减法</span>遵循与十进制减法相同的步骤，但与加法一样，需要使用该进制的加法表。</p>",
+      "text_en": "Subtraction in bases other than base 10 follow the same processes as base 10 subtraction, but, as with addition, using the addition table for the base.",
+      "text_zh": "十进制以外的 进制减法 遵循与十进制减法相同的步骤，但与加法一样，需要使用该进制的加法表。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Subtracting in Base 6</h4>",
+      "zh": "<h4 data-type=\"title\">六进制减法</h4>",
+      "text_en": "Subtracting in Base 6",
+      "text_zh": "六进制减法"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Subtracting in Base 12</h4>",
+      "zh": "<h4 data-type=\"title\">十二进制减法</h4>",
+      "text_en": "Subtracting in Base 12",
+      "text_zh": "十二进制减法"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Errors When Adding and Subtracting in Bases Other Than Base 10</h3>",
+      "zh": "<h3 data-type=\"title\">十进制以外加减法中的错误</h3>",
+      "text_en": "Errors When Adding and Subtracting in Bases Other Than Base 10",
+      "text_zh": "十进制以外加减法中的错误"
+    },
+    {
+      "id": "para-00066",
+      "tag": "p",
+      "en": "<p id=\"para-00066\">Errors when computing in bases other than 10 often involve applying base 10 rules or symbols to an arithmetic problem in a base other than base 10. The first type of error is using a symbol that is not in the symbol set for the base. For instance, if a 9 shows up when working in base 7, you know an error has happened because 9 is not a legal symbol in base 7.</p>",
+      "zh": "<p id=\"para-00066\">在十以外的进制中计算时，错误往往来自把十进制规则或符号套用到非十进制的算术题上。第一类错误是使用了不属于该进制符号集的符号。例如，七进制运算中若出现 9，就知道出了错，因为 9 不是七进制的合法符号。</p>",
+      "text_en": "Errors when computing in bases other than 10 often involve applying base 10 rules or symbols to an arithmetic problem in a base other than base 10. The first type of error is using a symbol that is not in the symbol set for the base. For instance, if a 9 shows up when working in base 7, you know an error has happened because 9 is not a legal symbol in base 7.",
+      "text_zh": "在十以外的进制中计算时，错误往往来自把十进制规则或符号套用到非十进制的算术题上。第一类错误是使用了不属于该进制符号集的符号。例如，七进制运算中若出现 9，就知道出了错，因为 9 不是七进制的合法符号。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying an Illegal Symbol in Arithmetic in a Base Other Than Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">找出非十进制算术中的非法符号</h4>",
+      "text_en": "Identifying an Illegal Symbol in Arithmetic in a Base Other Than Base 10",
+      "text_zh": "找出非十进制算术中的非法符号"
+    },
+    {
+      "id": "para-00067",
+      "tag": "p",
+      "en": "<p id=\"para-00067\">Explain the error in the following calculation:</p>",
+      "zh": "<p id=\"para-00067\">说明下列计算中的错误：</p>",
+      "text_en": "Explain the error in the following calculation:",
+      "text_zh": "说明下列计算中的错误："
+    },
+    {
+      "id": "para-00070",
+      "tag": "p",
+      "en": "<p id=\"para-00070\">The second type of error is using a base 10 rule when the numbers are not in base 10. For instance, if you are working in base 13, then 9<sub>13</sub> + 9<sub>13</sub> is not 18<sub>13</sub>, even though 18 is the correct answer in base 10.</p>",
+      "zh": "<p id=\"para-00070\">第二类错误是在数字并非十进制时套用了十进制规则。例如，在十三进制下，9<sub>13</sub> + 9<sub>13</sub> 并不是 18<sub>13</sub>，尽管 18 是十进制下的正确答案。</p>",
+      "text_en": "The second type of error is using a base 10 rule when the numbers are not in base 10. For instance, if you are working in base 13, then 9 13 + 9 13 is not 18 13 , even though 18 is the correct answer in base 10.",
+      "text_zh": "第二类错误是在数字并非十进制时套用了十进制规则。例如，在十三进制下，9 13 + 9 13 并不是 18 13 ，尽管 18 是十进制下的正确答案。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying an Arithmetic Error in a Base Other Than Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">找出非十进制算术中的错误</h4>",
+      "text_en": "Identifying an Arithmetic Error in a Base Other Than Base 10",
+      "text_zh": "找出非十进制算术中的错误"
+    },
+    {
+      "id": "para-00071",
+      "tag": "p",
+      "en": "<p id=\"para-00071\">Explain the error in the following calculation, and correct the error:</p>",
+      "zh": "<p id=\"para-00071\">说明下列计算中的错误，并改正：</p>",
+      "text_en": "Explain the error in the following calculation, and correct the error:",
+      "text_zh": "说明下列计算中的错误，并改正："
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the addition table for base 8.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n确定八进制的加法表。</div>",
+      "text_en": "Determine the addition table for base 8.",
+      "text_zh": "确定八进制的加法表。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How do you know an error has occurred in a base 8 addition question if the answer obtained was 28<sub>8</sub>?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n若八进制加法题的答案为 28<sub>8</sub>，如何知道出了错？</div>",
+      "text_en": "How do you know an error has occurred in a base 8 addition question if the answer obtained was 28 8 ?",
+      "text_zh": "若八进制加法题的答案为 28 8 ，如何知道出了错？"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is one common error made in calculating in base 14?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n在十四进制下计算时，一种常见错误是什么？</div>",
+      "text_en": "What is one common error made in calculating in base 14?",
+      "text_zh": "在十四进制下计算时，一种常见错误是什么？"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 4.4 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">4.4 节练习</span></h3>",
+      "text_en": "Section 4.4 Exercises",
+      "text_zh": "4.4 节练习"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 5</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造五进制的加法表。</div>",
+      "text_en": "base 5",
+      "text_zh": "构造五进制的加法表。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 3</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造三进制的加法表。</div>",
+      "text_en": "base 3",
+      "text_zh": "构造三进制的加法表。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 16 (Hint: Use the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F.)</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造十六进制的加法表（提示：使用数字 0、1、2、3、4、5、6、7、8、9、A、B、C、D、E、F）。</div>",
+      "text_en": "base 16 (Hint: Use the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F.)",
+      "text_zh": "构造十六进制的加法表（提示：使用数字 0、1、2、3、4、5、6、7、8、9、A、B、C、D、E、F）。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 2</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造二进制的加法表。</div>",
+      "text_en": "base 2",
+      "text_zh": "构造二进制的加法表。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">4<sub>6</sub> + 3<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">4<sub>6</sub> + 3<sub>6</sub></div>",
+      "text_en": "4 6 + 3 6",
+      "text_zh": "4 6 + 3 6"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">14<sub>6</sub> + 25<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">14<sub>6</sub> + 25<sub>6</sub></div>",
+      "text_en": "14 6 + 25 6",
+      "text_zh": "14 6 + 25 6"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">31<sub>6</sub> + 3<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">31<sub>6</sub> + 3<sub>6</sub></div>",
+      "text_en": "31 6 + 3 6",
+      "text_zh": "31 6 + 3 6"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">43<sub>6</sub> + 34<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">43<sub>6</sub> + 34<sub>6</sub></div>",
+      "text_en": "43 6 + 34 6",
+      "text_zh": "43 6 + 34 6"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">532<sub>6</sub> + 23<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">532<sub>6</sub> + 23<sub>6</sub></div>",
+      "text_en": "532 6 + 23 6",
+      "text_zh": "532 6 + 23 6"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">254<sub>6</sub> + 143<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">254<sub>6</sub> + 143<sub>6</sub></div>",
+      "text_en": "254 6 + 143 6",
+      "text_zh": "254 6 + 143 6"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">20<sub>6</sub> − 3<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">20<sub>6</sub> − 3<sub>6</sub></div>",
+      "text_en": "20 6 − 3 6",
+      "text_zh": "20 6 − 3 6"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">23<sub>6</sub> − 5<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">23<sub>6</sub> − 5<sub>6</sub></div>",
+      "text_en": "23 6 − 5 6",
+      "text_zh": "23 6 − 5 6"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">5<sub>12</sub> + 6<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">5<sub>12</sub> + 6<sub>12</sub></div>",
+      "text_en": "5 12 + 6 12",
+      "text_zh": "5 12 + 6 12"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">3<sub>12</sub> + A<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">3<sub>12</sub> + A<sub>12</sub></div>",
+      "text_en": "3 12 + A 12",
+      "text_zh": "3 12 + A 12"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">34<sub>12</sub> + 7<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">34<sub>12</sub> + 7<sub>12</sub></div>",
+      "text_en": "34 12 + 7 12",
+      "text_zh": "34 12 + 7 12"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">76<sub>12</sub> + B<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">76<sub>12</sub> + B<sub>12</sub></div>",
+      "text_en": "76 12 + B 12",
+      "text_zh": "76 12 + B 12"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">59<sub>12</sub> + 1A<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">59<sub>12</sub> + 1A<sub>12</sub></div>",
+      "text_en": "59 12 + 1A 12",
+      "text_zh": "59 12 + 1A 12"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A1<sub>12</sub> + 36<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">A1<sub>12</sub> + 36<sub>12</sub></div>",
+      "text_en": "A1 12 + 36 12",
+      "text_zh": "A1 12 + 36 12"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">53<sub>12</sub> − 9<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">53<sub>12</sub> − 9<sub>12</sub></div>",
+      "text_en": "53 12 − 9 12",
+      "text_zh": "53 12 − 9 12"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">2B<sub>12</sub> − 7<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">2B<sub>12</sub> − 7<sub>12</sub></div>",
+      "text_en": "2B 12 − 7 12",
+      "text_zh": "2B 12 − 7 12"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain two ways to detect an error in arithmetic in bases other than base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明检出非十进制算术错误的两种办法。</div>",
+      "text_en": "Explain two ways to detect an error in arithmetic in bases other than base 10.",
+      "text_zh": "说明检出非十进制算术错误的两种办法。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain the error in the following calculation: 28<sub>13</sub> + 47<sub>13</sub> = 75<sub>13</sub>.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：28<sub>13</sub> + 47<sub>13</sub> = 75<sub>13</sub>。</div>",
+      "text_en": "Explain the error in the following calculation: 28 13 + 47 13 = 75 13 .",
+      "text_zh": "说明下列计算中的错误：28 13 + 47 13 = 75 13 。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain the error in the following calculation: 36<sub>7</sub> + 23<sub>7</sub> = 59<sub>7</sub>.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：36<sub>7</sub> + 23<sub>7</sub> = 59<sub>7</sub>。</div>",
+      "text_en": "Explain the error in the following calculation: 36 7 + 23 7 = 59 7 .",
+      "text_zh": "说明下列计算中的错误：36 7 + 23 7 = 59 7 。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 10 addition, there are 100 addition rules plus a rule for carrying a 1. How many addition rules are there for base 6?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十进制加法有 100 条加法规则，另有一条进位 1 的规则。六进制加法有多少条规则？</div>",
+      "text_en": "In base 10 addition, there are 100 addition rules plus a rule for carrying a 1. How many addition rules are there for base 6?",
+      "text_zh": "十进制加法有 100 条加法规则，另有一条进位 1 的规则。六进制加法有多少条规则？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 10 addition, there are 100 addition rules plus a rule for carrying a 1. How many addition rules are there for base 14?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十进制加法有 100 条加法规则，另有一条进位 1 的规则。十四进制加法有多少条规则？</div>",
+      "text_en": "In base 10 addition, there are 100 addition rules plus a rule for carrying a 1. How many addition rules are there for base 14?",
+      "text_zh": "十进制加法有 100 条加法规则，另有一条进位 1 的规则。十四进制加法有多少条规则？"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 10 addition, there are 100 addition rules plus a rule for carrying a 1. How many addition rules are there for base 2?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十进制加法有 100 条加法规则，另有一条进位 1 的规则。二进制加法有多少条规则？</div>",
+      "text_en": "In base 10 addition, there are 100 addition rules plus a rule for carrying a 1. How many addition rules are there for base 2?",
+      "text_zh": "十进制加法有 100 条加法规则，另有一条进位 1 的规则。二进制加法有多少条规则？"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">101<sub>2</sub> + 111<sub>2</sub></div>",
+      "zh": "<div data-type=\"question-stem\">101<sub>2</sub> + 111<sub>2</sub></div>",
+      "text_en": "101 2 + 111 2",
+      "text_zh": "101 2 + 111 2"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">1011<sub>2</sub> + 10011<sub>2</sub></div>",
+      "zh": "<div data-type=\"question-stem\">1011<sub>2</sub> + 10011<sub>2</sub></div>",
+      "text_en": "1011 2 + 10011 2",
+      "text_zh": "1011 2 + 10011 2"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">11111<sub>2</sub> + 11111<sub>2</sub></div>",
+      "zh": "<div data-type=\"question-stem\">11111<sub>2</sub> + 11111<sub>2</sub></div>",
+      "text_en": "11111 2 + 11111 2",
+      "text_zh": "11111 2 + 11111 2"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">1010101<sub>2</sub> + 1010101<sub>2</sub></div>",
+      "zh": "<div data-type=\"question-stem\">1010101<sub>2</sub> + 1010101<sub>2</sub></div>",
+      "text_en": "1010101 2 + 1010101 2",
+      "text_zh": "1010101 2 + 1010101 2"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">29<sub>16</sub> + 38<sub>16</sub></div>",
+      "zh": "<div data-type=\"question-stem\">29<sub>16</sub> + 38<sub>16</sub></div>",
+      "text_en": "29 16 + 38 16",
+      "text_zh": "29 16 + 38 16"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">4D<sub>16</sub> + 89<sub>16</sub></div>",
+      "zh": "<div data-type=\"question-stem\">4D<sub>16</sub> + 89<sub>16</sub></div>",
+      "text_en": "4D 16 + 89 16",
+      "text_zh": "4D 16 + 89 16"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">927<sub>16</sub> + 438<sub>16</sub></div>",
+      "zh": "<div data-type=\"question-stem\">927<sub>16</sub> + 438<sub>16</sub></div>",
+      "text_en": "927 16 + 438 16",
+      "text_zh": "927 16 + 438 16"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">BFA<sub>16</sub> − 78E<sub>16</sub></div>",
+      "zh": "<div data-type=\"question-stem\">BFA<sub>16</sub> − 78E<sub>16</sub></div>",
+      "text_en": "BFA 16 − 78E 16",
+      "text_zh": "BFA 16 − 78E 16"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{43_5} + {32_5} = {75_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>43</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>+</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>32</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>75</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：<math alttext=\"{43_5} + {32_5} = {75_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>43</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>+</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>32</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>75</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "43 5 + 32 5 = 75 5",
+      "text_zh": "说明下列计算中的错误： 43 5 + 32 5 = 75 5 。"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{15_{14}} + {19_{14}} = {34_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>15</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>+</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>19</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>34</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：<math alttext=\"{15_{14}} + {19_{14}} = {34_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>15</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>+</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>19</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>34</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "15 14 + 19 14 = 34 14",
+      "text_zh": "说明下列计算中的错误： 15 14 + 19 14 = 34 14 。"
+    }
+  ]
+}

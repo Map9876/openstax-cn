@@ -1,0 +1,1167 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "4-3-converting-with-base-systems",
+  "title": {
+    "en": "4.3 Converting with Base Systems",
+    "zh": "4.3 不同进制间的转换"
+  },
+  "chapter": "",
+  "chapter_title": "4 Number Representation and Calculation",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/4-3-converting-with-base-systems",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-4-3-converting-with-base-systems",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.3 Converting with Base Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.3 不同进制间的转换</span></h2>",
+      "text_en": " 4.3 Converting with Base Systems",
+      "text_zh": "4.3 不同进制间的转换"
+    },
+    {
+      "id": "page_de9bb9b0-9922-4cd0-a1e3-2e4b349ce971_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_de9bb9b0-9922-4cd0-a1e3-2e4b349ce971_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">4.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Converting with Base Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_de9bb9b0-9922-4cd0-a1e3-2e4b349ce971_titlecreatedbycookbook\" data-rex-keep=\"true\"><span data-type=\"\" itemprop=\"\" class=\"os-text\">4.3 不同进制间的转换</span></h2>",
+      "text_en": "4.3 Converting with Base Systems",
+      "text_zh": "4.3 不同进制间的转换"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A digital screen displays binary code.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A digital screen displays binary code.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/977685138d13bf2887b3bd0cfa08ceb658cd409e\" data-media-type=\"image/jpg\" alt=\"A digital screen displays binary code.\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/977685138d13bf2887b3bd0cfa08ceb658cd409e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.4</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Computers use Base 2, which only uses 0's and 1's, to represent quantity. (credit: modification of work “IMAG0933” by yvanhou/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"数字屏幕显示二进制代码。\">\n    <button type=\"button\" aria-label=\"放大查看图片：A digital screen displays binary code.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/977685138d13bf2887b3bd0cfa08ceb658cd409e\" data-media-type=\"image/jpg\" alt=\"数字屏幕显示二进制代码。\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/977685138d13bf2887b3bd0cfa08ceb658cd409e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">4.4</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 4.4 计算机使用只含 0 和 1 的二进制来表示数量。（来源：改编自 yvanhou/Flickr 的作品《IMAG0933》，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 4.4 Computers use Base 2, which only uses 0's and 1's, to represent quantity. (credit: modification of work “IMAG0933” by yvanhou/Flickr, CC BY 2.0)",
+      "text_zh": "图 4.4 图 4.4 计算机使用只含 0 和 1 的二进制来表示数量。（来源：改编自 yvanhou/Flickr 的作品《IMAG0933》，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Convert another base to base 10.</li>\n    <li>Write numbers in different base systems.</li>\n    <li>Convert base 10 to other bases.</li>\n    <li>Determine errors in converting between bases.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>把其他进制转换为十进制。</li><li>用不同进制写出数。</li><li>把十进制转换为其他进制。</li><li>找出进制转换中的错误。</li></ol>",
+      "text_en": "Convert another base to base 10. Write numbers in different base systems. Convert base 10 to other bases. Determine errors in converting between bases.",
+      "text_zh": "把其他进制转换为十进制。 用不同进制写出数。 把十进制转换为其他进制。 找出进制转换中的错误。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In our system of numbers, we use base 10, but using base 10 was not a given within other systems. There were other systems that used bases other than 10, as we saw with the Mayans and the Babylonians. The base 10 system comes down to grouping objects in sets of 10, but grouping in sets of 10 only happens if the culture values grouping by that many. We feel 10 is natural because we have 10 fingers. There are other systems using other grouping values, such as 4 or 20.</p>",
+      "zh": "<p id=\"para-00002\">在我们的记数系统中使用十进制，但其他系统并非必然使用十进制。正如前面看到的玛雅系统和巴比伦系统，还有些系统使用十以外的底数。十进制来自把物体按 10 个一组分组，而只有某个文化重视按这个数目分组，才会出现这样的分组。我们觉得 10 很自然，是因为我们有 10 根手指。也有其他系统采用别的分组数，例如 4 或 20。</p>",
+      "text_en": "In our system of numbers, we use base 10, but using base 10 was not a given within other systems. There were other systems that used bases other than 10, as we saw with the Mayans and the Babylonians. The base 10 system comes down to grouping objects in sets of 10, but grouping in sets of 10 only happens if the culture values grouping by that many. We feel 10 is natural because we have 10 fingers. There are other systems using other grouping values, such as 4 or 20.",
+      "text_zh": "在我们的记数系统中使用十进制，但其他系统并非必然使用十进制。正如前面看到的玛雅系统和巴比伦系统，还有些系统使用十以外的底数。十进制来自把物体按 10 个一组分组，而只有某个文化重视按这个数目分组，才会出现这样的分组。我们觉得 10 很自然，是因为我们有 10 根手指。也有其他系统采用别的分组数，例如 4 或 20。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">One good reason for examining other bases is to remind ourselves how we had to learn arithmetic when we were young, memorizing rules for our base 10 system. We had to learn why those arithmetic rules made sense, such as why <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></annotation-xml></semantics></math></span>. Another good reason for learning other base systems is due to computers; their circuitry instead uses base 2.</p>",
+      "zh": "<p id=\"para-00003\">考察其他进制的一个好理由，是回想我们小时候如何学习算术、记住十进制的规则：我们得弄懂这些算术规则为何合理，例如为何 <math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow></annotation-xml></semantics></math>、为何 <math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></annotation-xml></semantics></math>。学习其他进制的另一个好理由是计算机：它们的电路采用二进制。</p>",
+      "text_en": "One good reason for examining other bases is to remind ourselves how we had to learn arithmetic when we were young, memorizing rules for our base 10 system. We had to learn why those arithmetic rules made sense, such as why 1 + 1 = 2 1 + 1 = 2 and 1 + 2 = 3 1 + 2 = 3 . Another good reason for learning other base systems is due to computers; their circuitry instead uses base 2.",
+      "text_zh": "考察其他进制的一个好理由，是回想我们小时候如何学习算术、记住十进制的规则：我们得弄懂这些算术规则为何合理，例如为何 1 + 1 = 2 1 + 1 = 2 、为何 1 + 2 = 3 1 + 2 = 3 。学习其他进制的另一个好理由是计算机：它们的电路采用二进制。"
+    },
+    {
+      "id": "para-00122",
+      "tag": "p",
+      "en": "<p id=\"para-00122\">In this section, we explore other base systems and how to convert between them.</p>",
+      "zh": "<p id=\"para-00122\">本节探讨其他进制系统，以及它们之间如何转换。</p>",
+      "text_en": "In this section, we explore other base systems and how to convert between them.",
+      "text_zh": "本节探讨其他进制系统，以及它们之间如何转换。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Conversion of Another Base into Base 10 and Other Bases</h3>",
+      "zh": "<h3 data-type=\"title\">把其他进制转换为十进制及其他进制</h3>",
+      "text_en": "Conversion of Another Base into Base 10 and Other Bases",
+      "text_zh": "把其他进制转换为十进制及其他进制"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">We saw in <a href=\"4-1-hindu-arabic-positional-system\" aria-label=\"Go to Hindu-Arabic Positional System\" data-page-slug=\"4-1-hindu-arabic-positional-system\" data-page-uuid=\"c0ee35ee-fd76-454b-8da8-1691a1fe7de1\" data-page-fragment=\"sect-00001\">Hindu-Arabic Positional System</a> that our Hindu-Arabic system uses <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">base 10</span>, which is a system using place values of digits that depend on powers of 10 (or, are based on powers of 10). We’ve already worked with bases other than base 10: The Babylonian system was base 60, while the Mayan system was base 20.</p>",
+      "zh": "<p id=\"para-00004\">我们在<a href=\"4-1-hindu-arabic-positional-system\" aria-label=\"前往印度-阿拉伯位值制\" data-page-slug=\"4-1-hindu-arabic-positional-system\" data-page-uuid=\"c0ee35ee-fd76-454b-8da8-1691a1fe7de1\" data-page-fragment=\"sect-00001\">印度-阿拉伯位值制</a>中看到，印度-阿拉伯系统使用<span data-type=\"term\" id=\"term-00001\" group-by=\"b\">十进制</span>，即各位数字的位值依赖 10 的幂（或以 10 的幂为基础）。我们已经接触过十以外的进制：巴比伦系统是六十进制，玛雅系统是二十进制。</p>",
+      "text_en": "We saw in Hindu-Arabic Positional System that our Hindu-Arabic system uses base 10 , which is a system using place values of digits that depend on powers of 10 (or, are based on powers of 10). We’ve already worked with bases other than base 10: The Babylonian system was base 60, while the Mayan system was base 20.",
+      "text_zh": "我们在 印度-阿拉伯位值制 中看到，印度-阿拉伯系统使用 十进制 ，即各位数字的位值依赖 10 的幂（或以 10 的幂为基础）。我们已经接触过十以外的进制：巴比伦系统是六十进制，玛雅系统是二十进制。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">To explore how our base 10 system is used, answer the following question: What’s the following quantity: 4,572? You probably said four thousand five hundred seventy-two (no, there is no “and” between hundred and seventy). But why do you think that 4 means four thousand? A very young person when learning their numbers might say that’s a four five seven and two. But you added the context of thousands to the four. Why?</p>",
+      "zh": "<p id=\"para-00005\">为探究十进制如何运作，请回答：数量 4,572 是多少？你大概会说“四千五百七十二”。但为什么你认为 4 表示四千？刚学数数的小孩可能会把它读成“四、五、七、二”。但你给 4 加上了“千”的语境，为什么？</p>",
+      "text_en": "To explore how our base 10 system is used, answer the following question: What’s the following quantity: 4,572? You probably said four thousand five hundred seventy-two (no, there is no “and” between hundred and seventy). But why do you think that 4 means four thousand? A very young person when learning their numbers might say that’s a four five seven and two. But you added the context of thousands to the four. Why?",
+      "text_zh": "为探究十进制如何运作，请回答：数量 4,572 是多少？你大概会说“四千五百七十二”。但为什么你认为 4 表示四千？刚学数数的小孩可能会把它读成“四、五、七、二”。但你给 4 加上了“千”的语境，为什么？"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Place value, that’s why. You learned early on that where the numeral was gave it different meanings. Ten thousands, thousands, hundreds, tens, and ones. So, you translate that symbol string (4,572) into “four thousand five hundred seventy-two.” As we saw in <a href=\"4-1-hindu-arabic-positional-system\" aria-label=\"Go to Hindu-Arabic Positional System\" data-page-slug=\"4-1-hindu-arabic-positional-system\" data-page-uuid=\"c0ee35ee-fd76-454b-8da8-1691a1fe7de1\" data-page-fragment=\"sect-00001\">Hindu-Arabic Positional System</a>, expanding a Hindu-Arabic number involved writing the number using each digit times its appropriate power of 10. So, we could write 4,572 as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>3</mn></msup><mo>+</mo><mn>5</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>1</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>0</mn></msup><mo>=</mo><mn>4</mn><mo>×</mo><mn>1000</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>100</mn><mo>+</mo><mn>7</mn><mo>×</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>3</mn></msup><mo>+</mo><mn>5</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>1</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>0</mn></msup><mo>=</mo><mn>4</mn><mo>×</mo><mn>1000</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>100</mn><mo>+</mo><mn>7</mn><mo>×</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00006\">是位值的缘故。你很早就知道，数字符号所在的位置赋予它不同的含义：万位、千位、百位、十位、个位。于是你把符号串（4,572）译为“四千五百七十二”，即 <math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>3</mn></msup><mo>+</mo><mn>5</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>1</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>0</mn></msup><mo>=</mo><mn>4</mn><mo>×</mo><mn>1000</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>100</mn><mo>+</mo><mn>7</mn><mo>×</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>3</mn></msup><mo>+</mo><mn>5</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>1</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>0</mn></msup><mo>=</mo><mn>4</mn><mo>×</mo><mn>1000</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>100</mn><mo>+</mo><mn>7</mn><mo>×</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow></annotation-xml></semantics></math>。正如我们在<a href=\"4-1-hindu-arabic-positional-system\" aria-label=\"前往印度-阿拉伯位值制\" data-page-slug=\"4-1-hindu-arabic-positional-system\" data-page-uuid=\"c0ee35ee-fd76-454b-8da8-1691a1fe7de1\" data-page-fragment=\"sect-00001\">印度-阿拉伯位值制</a>中所见，展开印度-阿拉伯数就是把每位数字乘以对应的 10 的幂。因此可把 4,572 写成该展开式。</p>",
+      "text_en": "Place value, that’s why. You learned early on that where the numeral was gave it different meanings. Ten thousands, thousands, hundreds, tens, and ones. So, you translate that symbol string (4,572) into “four thousand five hundred seventy-two.” As we saw in Hindu-Arabic Positional System , expanding a Hindu-Arabic number involved writing the number using each digit times its appropriate power of 10. So, we could write 4,572 as 4 × 10 3 + 5 × 10 2 + 7 × 10 1 + 2 × 10 0 = 4 × 1000 + 5 × 100 + 7 × 10 + 2 × 1 4 × 10 3 + 5 × 10 2 + 7 × 10 1 + 2 × 10 0 = 4 × 1000 + 5 × 100 + 7 × 10 + 2 × 1 .",
+      "text_zh": "是位值的缘故。你很早就知道，数字符号所在的位置赋予它不同的含义：万位、千位、百位、十位、个位。于是你把符号串（4,572）译为“四千五百七十二”，即 4 × 10 3 + 5 × 10 2 + 7 × 10 1 + 2 × 10 0 = 4 × 1000 + 5 × 100 + 7 × 10 + 2 × 1 4 × 10 3 + 5 × 10 2 + 7 × 10 1 + 2 × 10 0 = 4 × 1000 + 5 × 100 + 7 × 10 + 2 × 1 。正如我们在 印度-阿拉伯位值制 中所见，展开印度-阿拉伯数就是把每位数字乘以对应的 10 的幂。因此可把 4,572 写成该展开式。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">One possible reason we use base 10 is that we have 10 fingers, and in the cultures where the Hindu-Arabic system developed, that became the standard. Other cultures may have used other ways of organizing numbers, perhaps using 20 by including toes, or using 60 because 60 has many divisors. Mathematically though, base 10 is an awkward base to work in since 10 has limited divisors. But we think it is easy and simple because that’s what we’ve been taught to use.</p>",
+      "zh": "<p id=\"para-00007\">我们使用十进制的一个可能原因是人有 10 根手指，在印度-阿拉伯系统发源的文化中，这成了标准。其他文化可能用别的方式组织数字，例如把脚趾算进去用 20，或用 60，因为 60 的约数很多。不过从数学上看，十进制用起来较为笨拙，因为 10 的约数有限。只是我们从小被教着用它，才觉得它简便。</p>",
+      "text_en": "One possible reason we use base 10 is that we have 10 fingers, and in the cultures where the Hindu-Arabic system developed, that became the standard. Other cultures may have used other ways of organizing numbers, perhaps using 20 by including toes, or using 60 because 60 has many divisors. Mathematically though, base 10 is an awkward base to work in since 10 has limited divisors. But we think it is easy and simple because that’s what we’ve been taught to use.",
+      "text_zh": "我们使用十进制的一个可能原因是人有 10 根手指，在印度-阿拉伯系统发源的文化中，这成了标准。其他文化可能用别的方式组织数字，例如把脚趾算进去用 20，或用 60，因为 60 的约数很多。不过从数学上看，十进制用起来较为笨拙，因为 10 的约数有限。只是我们从小被教着用它，才觉得它简便。"
+    },
+    {
+      "id": "para-00124",
+      "tag": "p",
+      "en": "<p id=\"para-00124\">Using a base 10 system means we need 10 symbols to make our numbering system work: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.</p>",
+      "zh": "<p id=\"para-00124\">使用十进制意味着需要 10 个符号才能让记数系统运作：0、1、2、3、4、5、6、7、8、9。</p>",
+      "text_en": "Using a base 10 system means we need 10 symbols to make our numbering system work: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+      "text_zh": "使用十进制意味着需要 10 个符号才能让记数系统运作：0、1、2、3、4、5、6、7、8、9。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Now imagine that we all only had 6 fingers instead of 10 and our counting system was based on those 6 fingers. We would be counting in groups of 6, not groups of 10. How would this change how we work with quantity?</p>",
+      "zh": "<p id=\"para-00008\">现在设想我们不是有 10 根手指，而是都只有 6 根，计数系统也以这 6 根手指为基础。那我们就会按 6 个一组而非 10 个一组来计数。这会怎样改变我们处理数量的方式？</p>",
+      "text_en": "Now imagine that we all only had 6 fingers instead of 10 and our counting system was based on those 6 fingers. We would be counting in groups of 6, not groups of 10. How would this change how we work with quantity?",
+      "text_zh": "现在设想我们不是有 10 根手指，而是都只有 6 根，计数系统也以这 6 根手指为基础。那我们就会按 6 个一组而非 10 个一组来计数。这会怎样改变我们处理数量的方式？"
+    },
+    {
+      "id": "para-00125",
+      "tag": "p",
+      "en": "<p id=\"para-00125\">First, we’d need only six symbols. Let’s use 0, 1, 2, 3, 4, 5. Second, our place values would be based on powers of 6, not powers of 10. For instance, the number 3,024 in base 6 would be <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup></mrow></annotation-xml></semantics></math></span>.\n    That is how you can translate a base 6 number into a base 10 number. When we calculate that expression we get <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup><mo>=</mo><mn>3</mn><mo>×</mo><mn>216</mn><mo>+</mo><mn>0</mn><mo>×</mo><mn>36</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>6</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>648</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>664</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup><mo>=</mo><mn>3</mn><mo>×</mo><mn>216</mn><mo>+</mo><mn>0</mn><mo>×</mo><mn>36</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>6</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>648</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>664</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00125\">首先，我们只需要六个符号：0、1、2、3、4、5。其次，位值以 6 的幂而非 10 的幂为基础。例如，六进制中的数 3,024 写成 <math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup></mrow></annotation-xml></semantics></math>，这就是把六进制数换算为十进制数的方法；计算该表达式 <math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup><mo>=</mo><mn>3</mn><mo>×</mo><mn>216</mn><mo>+</mo><mn>0</mn><mo>×</mo><mn>36</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>6</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>648</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>664</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>×</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>1</mn></msup><mo>+</mo><mn>4</mn><mo>×</mo><msup><mn>6</mn><mn>0</mn></msup><mo>=</mo><mn>3</mn><mo>×</mo><mn>216</mn><mo>+</mo><mn>0</mn><mo>×</mo><mn>36</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>6</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>648</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>664</mn></mrow></annotation-xml></semantics></math> 就得到 664。</p>",
+      "text_en": "First, we’d need only six symbols. Let’s use 0, 1, 2, 3, 4, 5. Second, our place values would be based on powers of 6, not powers of 10. For instance, the number 3,024 in base 6 would be 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 . That is how you can translate a base 6 number into a base 10 number. When we calculate that expression we get 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 = 3 × 216 + 0 × 36 + 2 × 6 + 4 × 1 = 648 + 0 + 12 + 4 = 664 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 = 3 × 216 + 0 × 36 + 2 × 6 + 4 × 1 = 648 + 0 + 12 + 4 = 664 .",
+      "text_zh": "首先，我们只需要六个符号：0、1、2、3、4、5。其次，位值以 6 的幂而非 10 的幂为基础。例如，六进制中的数 3,024 写成 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 ，这就是把六进制数换算为十进制数的方法；计算该表达式 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 = 3 × 216 + 0 × 36 + 2 × 6 + 4 × 1 = 648 + 0 + 12 + 4 = 664 3 × 6 3 + 0 × 6 2 + 2 × 6 1 + 4 × 6 0 = 3 × 216 + 0 × 36 + 2 × 6 + 4 × 1 = 648 + 0 + 12 + 4 = 664 就得到 664。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">This means the base 6 number 3,024 is equal to the base 10 number 664.</p>",
+      "zh": "<p id=\"para-00009\">这意味着六进制数 3,024 等于十进制数 664。</p>",
+      "text_en": "This means the base 6 number 3,024 is equal to the base 10 number 664.",
+      "text_zh": "这意味着六进制数 3,024 等于十进制数 664。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">From now on, if we are using a base 6 number, we will follow it with the subscript 6, like the following: 3,024<sub>6</sub> means the number is in base 6.</p>",
+      "zh": "<p id=\"para-00010\">从现在起，若使用六进制数，就在其后加下标 6，例如：3,024<sub>6</sub> 表示该数是六进制数。</p>",
+      "text_en": "From now on, if we are using a base 6 number, we will follow it with the subscript 6, like the following: 3,024 6 means the number is in base 6.",
+      "text_zh": "从现在起，若使用六进制数，就在其后加下标 6，例如：3,024 6 表示该数是六进制数。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">A base 10 number gets no subscript (it’s the standard). So, 3,024 is a base 10 number. A base 13 number would be 4,672<sub>13</sub>.</p>",
+      "zh": "<p id=\"para-00011\">十进制数不加下标（它是标准）。所以 3,024 是十进制数，而十三进制数写作 4,672<sub>13</sub>。</p>",
+      "text_en": "A base 10 number gets no subscript (it’s the standard). So, 3,024 is a base 10 number. A base 13 number would be 4,672 13 .",
+      "text_zh": "十进制数不加下标（它是标准）。所以 3,024 是十进制数，而十三进制数写作 4,672 13 。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">So, a base 6 system uses only the symbols 0, 1, 2, 3, 4, and 5. Also, the place values use powers of 6. However, we still don’t know how to count in base 6. In order to do so, we’d have to know how to represent the quantities larger than five in base 6. Let’s review how our base 10 system works by counting from 0 to 100, which shows how larger values are represented.</p>",
+      "zh": "<p id=\"para-00012\">因此，六进制系统只使用符号 0、1、2、3、4、5，位值则采用 6 的幂。不过我们还不知道如何用六进制计数。为此，必须知道如何表示大于 5 的数量。我们先回顾十进制如何运作：从 0 数到 100，看看较大的值是如何表示的。</p>",
+      "text_en": "So, a base 6 system uses only the symbols 0, 1, 2, 3, 4, and 5. Also, the place values use powers of 6. However, we still don’t know how to count in base 6. In order to do so, we’d have to know how to represent the quantities larger than five in base 6. Let’s review how our base 10 system works by counting from 0 to 100, which shows how larger values are represented.",
+      "text_zh": "因此，六进制系统只使用符号 0、1、2、3、4、5，位值则采用 6 的幂。不过我们还不知道如何用六进制计数。为此，必须知道如何表示大于 5 的数量。我们先回顾十进制如何运作：从 0 数到 100，看看较大的值是如何表示的。"
+    },
+    {
+      "id": "para-00129",
+      "tag": "p",
+      "en": "<p id=\"para-00129\">In writing the base 10 numbers, you start with these first 10 values:</p>",
+      "zh": "<p id=\"para-00129\">写十进制数时，先写出最初的 10 个值：</p>",
+      "text_en": "In writing the base 10 numbers, you start with these first 10 values:",
+      "text_zh": "写十进制数时，先写出最初的 10 个值："
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">But you’ve run out of symbols. So, we use two digits:</p>",
+      "zh": "<p id=\"para-00013\">但符号用完了。于是我们使用两位数：</p>",
+      "text_en": "But you’ve run out of symbols. So, we use two digits:",
+      "text_zh": "但符号用完了。于是我们使用两位数："
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">The 1 out front means you’ve run out of digits one time.</p>",
+      "zh": "<p id=\"para-00014\">前面的 1 表示数字已经用完一次。</p>",
+      "text_en": "The 1 out front means you’ve run out of digits one time.",
+      "text_zh": "前面的 1 表示数字已经用完一次。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">But now you’ve run out twice. Continuing with those numbers gives:</p>",
+      "zh": "<p id=\"para-00015\">但现在数字用完了两次。继续写下去就是：</p>",
+      "text_en": "But now you’ve run out twice. Continuing with those numbers gives:",
+      "text_zh": "但现在数字用完了两次。继续写下去就是："
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">And so on,</p>",
+      "zh": "<p id=\"para-00016\">依此类推，</p>",
+      "text_en": "And so on,",
+      "text_zh": "依此类推，"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Eventually, you hit the 90s,</p>",
+      "zh": "<p id=\"para-00017\">最终数到 90 多，</p>",
+      "text_en": "Eventually, you hit the 90s,",
+      "text_zh": "最终数到 90 多，"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">And you’ve run out of the digits again! So, we say we’ve run out of digits in the tens place one time, hence:</p>",
+      "zh": "<p id=\"para-00018\">数字又一次用完了！于是我们说十位上的数字用完了一次，因此：</p>",
+      "text_en": "And you’ve run out of the digits again! So, we say we’ve run out of digits in the tens place one time, hence:",
+      "text_zh": "数字又一次用完了！于是我们说十位上的数字用完了一次，因此："
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">That’s the pattern we use in base 10. We write out the symbols until we’ve used all the symbols, then add a digit in front that counts how many times we’ve used the digits. Knowing the numbers, or being able to count higher and higher, is necessary to understand how all the arithmetic works, as it all goes back to counting.</p>",
+      "zh": "<p id=\"para-00019\">这就是十进制使用的模式：写完所有符号后，在前面添一位数字，记录这些符号已用完多少次。认识这些数、能够越数越大，是理解全部算术如何运作的基础，因为一切终究要回到计数。</p>",
+      "text_en": "That’s the pattern we use in base 10. We write out the symbols until we’ve used all the symbols, then add a digit in front that counts how many times we’ve used the digits. Knowing the numbers, or being able to count higher and higher, is necessary to understand how all the arithmetic works, as it all goes back to counting.",
+      "text_zh": "这就是十进制使用的模式：写完所有符号后，在前面添一位数字，记录这些符号已用完多少次。认识这些数、能够越数越大，是理解全部算术如何运作的基础，因为一切终究要回到计数。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">The counting pattern is the same for any other base, including base 6. So, let’s start:</p>",
+      "zh": "<p id=\"para-00020\">计数模式对任何其他进制都一样，包括六进制。让我们开始：</p>",
+      "text_en": "The counting pattern is the same for any other base, including base 6. So, let’s start:",
+      "text_zh": "计数模式对任何其他进制都一样，包括六进制。让我们开始："
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">But we’ve run out of symbols! Just like in base 10, we use a second digit, where the first digit will tell us we’ve run out of symbols one time.</p>",
+      "zh": "<p id=\"para-00021\">但符号用完了！与十进制一样，我们使用第二位数字，其中第一位告诉我们符号用完了一次。</p>",
+      "text_en": "But we’ve run out of symbols! Just like in base 10, we use a second digit, where the first digit will tell us we’ve run out of symbols one time.",
+      "text_zh": "但符号用完了！与十进制一样，我们使用第二位数字，其中第一位告诉我们符号用完了一次。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">And we use the same pattern:</p>",
+      "zh": "<p id=\"para-00022\">并按同样的模式继续：</p>",
+      "text_en": "And we use the same pattern:",
+      "text_zh": "并按同样的模式继续："
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">But we’ve run out of symbols for that front digit. So, we indicate it the same way as in base 10…by adding a third digit in front, indicating we’ve run out of symbols once in the second place:</p>",
+      "zh": "<p id=\"para-00023\">但前面那一位的符号也用完了。于是用与十进制相同的方式处理……在前面再加第三位数字，表示第二位上的符号用完了一次：</p>",
+      "text_en": "But we’ve run out of symbols for that front digit. So, we indicate it the same way as in base 10…by adding a third digit in front, indicating we’ve run out of symbols once in the second place:",
+      "text_zh": "但前面那一位的符号也用完了。于是用与十进制相同的方式处理……在前面再加第三位数字，表示第二位上的符号用完了一次："
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">The symbol pattern is the same, but truncated. We only use the six symbols. So that is how we represent base 6. Being able to write out these numbers is important when working with addition in the base.</p>",
+      "zh": "<p id=\"para-00024\">符号模式相同，只是被截短：我们只使用那六个符号。这就是六进制的表示方法。在该进制下做加法时，能够写出这些数很重要。</p>",
+      "text_en": "The symbol pattern is the same, but truncated. We only use the six symbols. So that is how we represent base 6. Being able to write out these numbers is important when working with addition in the base.",
+      "text_zh": "符号模式相同，只是被截短：我们只使用那六个符号。这就是六进制的表示方法。在该进制下做加法时，能够写出这些数很重要。"
+    },
+    {
+      "id": "para-00161",
+      "tag": "p",
+      "en": "<p id=\"para-00161\">When using a base larger than 10, though, we need more symbols. Instead of creating new symbols, we use capital letters, with A representing the digit for \"10,\" B representing the digit for \"11,\" and so on.</p>",
+      "zh": "<p id=\"para-00161\">不过，当使用大于 10 的进制时，需要更多符号。我们不另造新符号，而是用大写字母：A 表示“10”这一数位，B 表示“11”，依此类推。</p>",
+      "text_en": "When using a base larger than 10, though, we need more symbols. Instead of creating new symbols, we use capital letters, with A representing the digit for \"10,\" B representing the digit for \"11,\" and so on.",
+      "text_zh": "不过，当使用大于 10 的进制时，需要更多符号。我们不另造新符号，而是用大写字母：A 表示“10”这一数位，B 表示“11”，依此类推。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining Digits of a Base with Less Than 10 Digits</h4>",
+      "zh": "<h4 data-type=\"title\">确定少于 10 个数位的进制所用数字</h4>",
+      "text_en": "Determining Digits of a Base with Less Than 10 Digits",
+      "text_zh": "确定少于 10 个数位的进制所用数字"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What are the digits for base 4?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n四进制使用哪些数字？</div>",
+      "text_en": "What are the digits for base 4?",
+      "text_zh": "四进制使用哪些数字？"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining Digits of a Base with More Than 10 Digits</h4>",
+      "zh": "<h4 data-type=\"title\">确定多于 10 个数位的进制所用数字</h4>",
+      "text_en": "Determining Digits of a Base with More Than 10 Digits",
+      "text_zh": "确定多于 10 个数位的进制所用数字"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What are the digits used for base 12?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十二进制使用哪些数字？</div>",
+      "text_en": "What are the digits used for base 12?",
+      "text_zh": "十二进制使用哪些数字？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Using Base 12</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">使用十二进制</span></h4>",
+      "text_en": "Using Base 12",
+      "text_zh": "使用十二进制"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from One Base into Another</h4>",
+      "zh": "<h4 data-type=\"title\">从一种进制转换到另一种进制</h4>",
+      "text_en": "Converting from One Base into Another",
+      "text_zh": "从一种进制转换到另一种进制"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 421<sub>6</sub> into base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 421<sub>6</sub> 转换为十进制。</div>",
+      "text_en": "Convert 421 6 into base 10.",
+      "text_zh": "把 421 6 转换为十进制。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Base 14 to Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">从十四进制转换为十进制</h4>",
+      "text_en": "Converting from Base 14 to Base 10",
+      "text_zh": "从十四进制转换为十进制"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert A3C<sub>14</sub> into base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 A3C<sub>14</sub> 转换为十进制。</div>",
+      "text_en": "Convert A3C 14 into base 10.",
+      "text_zh": "把 A3C 14 转换为十进制。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Base 12 to Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">从十二进制转换为十进制</h4>",
+      "text_en": "Converting from Base 12 to Base 10",
+      "text_zh": "从十二进制转换为十进制"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 5AB<sub>12</sub> into base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 5AB<sub>12</sub> 转换为十进制。</div>",
+      "text_en": "Convert 5AB 12 into base 10.",
+      "text_zh": "把 5AB 12 转换为十进制。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Base 2 to Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">从二进制转换为十进制</h4>",
+      "text_en": "Converting from Base 2 to Base 10",
+      "text_zh": "从二进制转换为十进制"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 11011<sub>2</sub> into base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 11011<sub>2</sub> 转换为十进制。</div>",
+      "text_en": "Convert 11011 2 into base 10.",
+      "text_zh": "把 11011 2 转换为十进制。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Before Napoleon</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">拿破仑之前</span></h4>",
+      "text_en": "Before Napoleon",
+      "text_zh": "拿破仑之前"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Writing Numbers in Base Systems Other Than Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">用十进制以外的进制写数</h4>",
+      "text_en": "Writing Numbers in Base Systems Other Than Base 10",
+      "text_zh": "用十进制以外的进制写数"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Writing Numbers in Bases with More Than 10 Symbols</h4>",
+      "zh": "<h4 data-type=\"title\">用多于 10 个符号的进制写数</h4>",
+      "text_en": "Writing Numbers in Bases with More Than 10 Symbols",
+      "text_zh": "用多于 10 个符号的进制写数"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Write the numbers of base 12 up to 100<sub>4</sub>.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n写出十二进制中直到 100<sub>4</sub> 的数。</div>",
+      "text_en": "Write the numbers of base 12 up to 100 4 .",
+      "text_zh": "写出十二进制中直到 100 4 的数。"
+    },
+    {
+      "id": "para-00057",
+      "tag": "p",
+      "en": "<p id=\"para-00057\">Base 2 is important in the digital age, as it is the system used by computers. It is the simplest base to work with, but has the drawback that the numbers in base 2 may use many, many digits. In <a href=\"4-4-addition-and-subtraction-in-base-systems\" aria-label=\"Go to Addition and Subtraction in Base Systems\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"sect-00001\">Addition and Subtraction in Base Systems</a> and <a href=\"4-5-multiplication-and-division-in-base-systems\" aria-label=\"Go to Multiplication and Division in Base Systems\" data-page-slug=\"4-5-multiplication-and-division-in-base-systems\" data-page-uuid=\"ae53c519-30c8-484d-8eb1-9759b3d67790\" data-page-fragment=\"sect-00001\">Multiplication and Division in Base Systems</a>, we will look at base 2 in each situation.</p>",
+      "zh": "<p id=\"para-00057\">二进制在数字时代十分重要，因为它是计算机使用的系统。它也是运算最简单的进制，但缺点是二进制数可能要用非常多位数字。在<a href=\"4-4-addition-and-subtraction-in-base-systems\" aria-label=\"前往不同进制下的加减法\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"sect-00001\">不同进制下的加减法</a>和<a href=\"4-5-multiplication-and-division-in-base-systems\" aria-label=\"前往不同进制下的乘除法\" data-page-slug=\"4-5-multiplication-and-division-in-base-systems\" data-page-uuid=\"ae53c519-30c8-484d-8eb1-9759b3d67790\" data-page-fragment=\"sect-00001\">不同进制下的乘除法</a>中，我们将分别考察二进制在这些情形下的运用。</p>",
+      "text_en": "Base 2 is important in the digital age, as it is the system used by computers. It is the simplest base to work with, but has the drawback that the numbers in base 2 may use many, many digits. In Addition and Subtraction in Base Systems and Multiplication and Division in Base Systems , we will look at base 2 in each situation.",
+      "text_zh": "二进制在数字时代十分重要，因为它是计算机使用的系统。它也是运算最简单的进制，但缺点是二进制数可能要用非常多位数字。在 不同进制下的加减法 和 不同进制下的乘除法 中，我们将分别考察二进制在这些情形下的运用。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Writing Numbers in Base 2</h4>",
+      "zh": "<h4 data-type=\"title\">用二进制写数</h4>",
+      "text_en": "Writing Numbers in Base 2",
+      "text_zh": "用二进制写数"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Write the numbers in base 3 up to 100<sub>3</sub>.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n写出三进制中直到 100<sub>3</sub> 的数。</div>",
+      "text_en": "Write the numbers in base 3 up to 100 3 .",
+      "text_zh": "写出三进制中直到 100 3 的数。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Early Hawaiian Numeration System</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">早期夏威夷记数系统</span></h4>",
+      "text_en": "Early Hawaiian Numeration System",
+      "text_zh": "早期夏威夷记数系统"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Conversion of Base 10 into Another Base</h3>",
+      "zh": "<h3 data-type=\"title\">把十进制转换为其他进制</h3>",
+      "text_en": "Conversion of Base 10 into Another Base",
+      "text_zh": "把十进制转换为其他进制"
+    },
+    {
+      "id": "para-00061",
+      "tag": "p",
+      "en": "<p id=\"para-00061\">Converting from base 10 into another base uses repeated division, recording the <span data-type=\"term\" id=\"term-00002\" group-by=\"r\">remainder</span> at each step. Then, the number in the new base is the remainder starting from the last remainder found. To be accurate in what we’re saying, we need to remind ourselves of some terminology associated with division. When integers are divided, the one being divided is the <span data-type=\"term\" id=\"term-00003\" group-by=\"d\">dividend</span>, and the one that is dividing the dividend is the <span data-type=\"term\" id=\"term-00004\" group-by=\"d\">divisor</span>. The <span data-type=\"term\" id=\"term-00005\" group-by=\"q\">quotient</span> is the largest natural number that can be multiplied by the divisor where the product is less than the dividend.</p>",
+      "zh": "<p id=\"para-00061\">把十进制转换为其他进制使用反复除法，每一步记录<span data-type=\"term\" id=\"term-00002\" group-by=\"r\">余数</span>。然后，新进制下的数是从最后得到的余数开始依次排列。为准确表述，需要回顾除法相关术语：整数相除时，被除的那个数是<span data-type=\"term\" id=\"term-00003\" group-by=\"d\">被除数</span>，去除被除数的数是<span data-type=\"term\" id=\"term-00004\" group-by=\"d\">除数</span>；<span data-type=\"term\" id=\"term-00005\" group-by=\"q\">商</span>是可与除数相乘而乘积仍小于被除数的最大自然数。</p>",
+      "text_en": "Converting from base 10 into another base uses repeated division, recording the remainder at each step. Then, the number in the new base is the remainder starting from the last remainder found. To be accurate in what we’re saying, we need to remind ourselves of some terminology associated with division. When integers are divided, the one being divided is the dividend , and the one that is dividing the dividend is the divisor . The quotient is the largest natural number that can be multiplied by the divisor where the product is less than the dividend.",
+      "text_zh": "把十进制转换为其他进制使用反复除法，每一步记录 余数 。然后，新进制下的数是从最后得到的余数开始依次排列。为准确表述，需要回顾除法相关术语：整数相除时，被除的那个数是 被除数 ，去除被除数的数是 除数 ； 商 是可与除数相乘而乘积仍小于被除数的最大自然数。"
+    },
+    {
+      "id": "para-00153",
+      "tag": "p",
+      "en": "<p id=\"para-00153\">When the integer <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> is divided by the integer <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span>, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> is called the <strong>dividend</strong> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span> is the <strong>divisor.</strong></p>",
+      "zh": "<p id=\"para-00153\">当整数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 除以整数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span> 时，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 称为<strong>被除数</strong>，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span> 称为<strong>除数。</strong></p>",
+      "text_en": "When the integer n n is divided by the integer d d , n n is called the dividend and d d is the divisor.",
+      "text_zh": "当整数 n n 除以整数 d d 时， n n 称为 被除数 ， d d 称为 除数。"
+    },
+    {
+      "id": "para-00062",
+      "tag": "p",
+      "en": "<p id=\"para-00062\">To convert a base 10 number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> into base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span>, we divide <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span>, recording the remainder. Then we divide the quotient from that step by the base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span>, and record the remainder again. We continue this process until the quotient is 0. Then, the base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span> number has digits that start with the last remainder and use each remainder in reverse order.</p>",
+      "zh": "<p id=\"para-00062\">要把十进制数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 转换为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span> 进制，我们用 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 除以 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span>，记录余数；再用该步所得商除以 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span>，再次记录余数。如此反复，直到商为 0。于是，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>d</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>d</mi></annotation-xml></semantics></math></span> 进制数的各位从最后一个余数开始，按相反顺序取用各次余数。</p>",
+      "text_en": "To convert a base 10 number n n into base d d , we divide n n by d d , recording the remainder. Then we divide the quotient from that step by the base d d , and record the remainder again. We continue this process until the quotient is 0. Then, the base d d number has digits that start with the last remainder and use each remainder in reverse order.",
+      "text_zh": "要把十进制数 n n 转换为 d d 进制，我们用 n n 除以 d d ，记录余数；再用该步所得商除以 d d ，再次记录余数。如此反复，直到商为 0。于是， d d 进制数的各位从最后一个余数开始，按相反顺序取用各次余数。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Base 10 into a Lower Base</h4>",
+      "zh": "<h4 data-type=\"title\">从十进制转换为较低的进制</h4>",
+      "text_en": "Converting from Base 10 into a Lower Base",
+      "text_zh": "从十进制转换为较低的进制"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 693 to base 7.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 693 转换为七进制。</div>",
+      "text_en": "Convert 693 to base 7.",
+      "text_zh": "把 693 转换为七进制。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Base 10 into a Higher Base</h4>",
+      "zh": "<h4 data-type=\"title\">从十进制转换为较高的进制</h4>",
+      "text_en": "Converting from Base 10 into a Higher Base",
+      "text_zh": "从十进制转换为较高的进制"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 9,275 to base 12.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 9,275 转换为十二进制。</div>",
+      "text_en": "Convert 9,275 to base 12.",
+      "text_zh": "把 9,275 转换为十二进制。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Base 10 into Base 2</h4>",
+      "zh": "<h4 data-type=\"title\">从十进制转换为二进制</h4>",
+      "text_en": "Converting from Base 10 into Base 2",
+      "text_zh": "从十进制转换为二进制"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 137 to base 2.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 137 转换为二进制。</div>",
+      "text_en": "Convert 137 to base 2.",
+      "text_zh": "把 137 转换为二进制。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Converting from Hindu-Arabic Numbers to Mayan Numbers</h3>",
+      "zh": "<h3 data-type=\"title\">从印度-阿拉伯数转换为玛雅数</h3>",
+      "text_en": "Converting from Hindu-Arabic Numbers to Mayan Numbers",
+      "text_zh": "从印度-阿拉伯数转换为玛雅数"
+    },
+    {
+      "id": "para-00085",
+      "tag": "p",
+      "en": "<p id=\"para-00085\">To convert from a Hindu-Arabic number to a Mayan number involves two distinct processes. First, the number must be converted to base 20, using the process described and demonstrated previously. Next, that base 20 number has to be written using Mayan numerals. For reference, the Mayan numerals and their values are below.</p>",
+      "zh": "<p id=\"para-00085\">把印度-阿拉伯数转换为玛雅数包含两个不同过程。首先，按前面描述并演示的方法把该数转换为二十进制。然后，把该二十进制数用玛雅数字符号写出。作为参考，玛雅数字及其数值如下。</p>",
+      "text_en": "To convert from a Hindu-Arabic number to a Mayan number involves two distinct processes. First, the number must be converted to base 20, using the process described and demonstrated previously. Next, that base 20 number has to be written using Mayan numerals. For reference, the Mayan numerals and their values are below.",
+      "text_zh": "把印度-阿拉伯数转换为玛雅数包含两个不同过程。首先，按前面描述并演示的方法把该数转换为二十进制。然后，把该二十进制数用玛雅数字符号写出。作为参考，玛雅数字及其数值如下。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Base 10 into the Mayan System</h4>",
+      "zh": "<h4 data-type=\"title\">从十进制转换为玛雅系统</h4>",
+      "text_en": "Converting from Base 10 into the Mayan System",
+      "text_zh": "从十进制转换为玛雅系统"
+    },
+    {
+      "id": "para-00086",
+      "tag": "p",
+      "en": "<p id=\"para-00086\">Convert the following into Mayan numbers.</p>",
+      "zh": "<p id=\"para-00086\">将下列各数转换为玛雅数。</p>",
+      "text_en": "Convert the following into Mayan numbers.",
+      "text_zh": "将下列各数转换为玛雅数。"
+    },
+    {
+      "id": "list-00010",
+      "tag": "ol",
+      "en": "<ol id=\"list-00010\" type=\"1\">\n    <li>51</li>\n    <li>653</li></ol>",
+      "zh": "<ol id=\"list-00010\" type=\"1\">\n    <li>51</li>\n    <li>653</li></ol>",
+      "text_en": "51 653",
+      "text_zh": "51 653"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Other Languages, Other Bases</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">其他语言，其他进制</span></h4>",
+      "text_en": "Other Languages, Other Bases",
+      "text_zh": "其他语言，其他进制"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Errors in Converting Between Bases</h3>",
+      "zh": "<h3 data-type=\"title\">进制转换中的错误</h3>",
+      "text_en": "Errors in Converting Between Bases",
+      "text_zh": "进制转换中的错误"
+    },
+    {
+      "id": "para-00090",
+      "tag": "p",
+      "en": "<p id=\"para-00090\">There are some common errors that are made when converting between bases. Often, it comes down to using an “illegal” symbol in the new base.</p>",
+      "zh": "<p id=\"para-00090\">进制转换中会出现一些常见错误，往往归结为在新进制中使用了“非法”符号。</p>",
+      "text_en": "There are some common errors that are made when converting between bases. Often, it comes down to using an “illegal” symbol in the new base.",
+      "text_zh": "进制转换中会出现一些常见错误，往往归结为在新进制中使用了“非法”符号。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Detecting an Illegal Symbol When Converting Between Bases</h4>",
+      "zh": "<h4 data-type=\"title\">检出进制转换中的非法符号</h4>",
+      "text_en": "Detecting an Illegal Symbol When Converting Between Bases",
+      "text_zh": "检出进制转换中的非法符号"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A base 10 number is converted to base 4 and the result was 3702<sub>4</sub>. Was an error committed? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把一个十进制数转换为四进制，结果是 3702<sub>4</sub>。是否出了错？你如何判断？</div>",
+      "text_en": "A base 10 number is converted to base 4 and the result was 3702 4 . Was an error committed? How do you know?",
+      "text_zh": "把一个十进制数转换为四进制，结果是 3702 4 。是否出了错？你如何判断？"
+    },
+    {
+      "id": "para-00094",
+      "tag": "p",
+      "en": "<p id=\"para-00094\">When converting from base 10 to another base, an illegal symbol will be used if a mistake was made in the division process used to find the number in the new base. Since the digits are based on the remainders, any remainder that is an illegal symbol would indicate an error.</p>",
+      "zh": "<p id=\"para-00094\">从十进制转换为其他进制时，若求新进制数的除法过程出错，就会出现非法符号。由于各位数字来自余数，任何作为非法符号的余数都表明出现了错误。</p>",
+      "text_en": "When converting from base 10 to another base, an illegal symbol will be used if a mistake was made in the division process used to find the number in the new base. Since the digits are based on the remainders, any remainder that is an illegal symbol would indicate an error.",
+      "text_zh": "从十进制转换为其他进制时，若求新进制数的除法过程出错，就会出现非法符号。由于各位数字来自余数，任何作为非法符号的余数都表明出现了错误。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Detecting an Error in Division When Converting Between Bases</h4>",
+      "zh": "<h4 data-type=\"title\">检出进制转换中的除法错误</h4>",
+      "text_en": "Detecting an Error in Division When Converting Between Bases",
+      "text_zh": "检出进制转换中的除法错误"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When changing from base 10 to base 6, the division process resulted in the following remainders: 5, 0, 0, 10. Was an error committed? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n从十进制转换为六进制时，除法过程得到的余数依次为：5、0、0、10。是否出了错？你如何判断？</div>",
+      "text_en": "When changing from base 10 to base 6, the division process resulted in the following remainders: 5, 0, 0, 10. Was an error committed? How do you know?",
+      "text_zh": "从十进制转换为六进制时，除法过程得到的余数依次为：5、0、0、10。是否出了错？你如何判断？"
+    },
+    {
+      "id": "para-00098",
+      "tag": "p",
+      "en": "<p id=\"para-00098\">Another possible way to detect an error in converting between bases is to count the number of digits. When converting from a higher base to a lower base, the number of digits cannot get smaller. Similarly, when converting from a lower base to a higher base, the number of digits cannot get bigger. So, if a base 10 number is converted to a base 3 number, the number of digits in the new base 3 numbers cannot be less than the number of digits in the base 10 number. Similarly, if a base 7 number is converted to base 10, the number of digits in the base 10 number cannot be more than the number of digits in the original base 7 number.</p>",
+      "zh": "<p id=\"para-00098\">检出进制转换错误的另一种方法是数位数。从较高进制转换到较低进制时，位数不会减少；同样，从较低进制转换到较高进制时，位数不会增加。因此，若把十进制数转换为三进制数，新三进制数的位数不能少于原十进制数的位数。同样，若把七进制数转换为十进制数，十进制数的位数不能多于原七进制数的位数。</p>",
+      "text_en": "Another possible way to detect an error in converting between bases is to count the number of digits. When converting from a higher base to a lower base, the number of digits cannot get smaller. Similarly, when converting from a lower base to a higher base, the number of digits cannot get bigger. So, if a base 10 number is converted to a base 3 number, the number of digits in the new base 3 numbers cannot be less than the number of digits in the base 10 number. Similarly, if a base 7 number is converted to base 10, the number of digits in the base 10 number cannot be more than the number of digits in the original base 7 number.",
+      "text_zh": "检出进制转换错误的另一种方法是数位数。从较高进制转换到较低进制时，位数不会减少；同样，从较低进制转换到较高进制时，位数不会增加。因此，若把十进制数转换为三进制数，新三进制数的位数不能少于原十进制数的位数。同样，若把七进制数转换为十进制数，十进制数的位数不能多于原七进制数的位数。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Detecting an Error in Number of Digits When Converting Between Bases</h4>",
+      "zh": "<h4 data-type=\"title\">检出进制转换中位数的错误</h4>",
+      "text_en": "Detecting an Error in Number of Digits When Converting Between Bases",
+      "text_zh": "检出进制转换中位数的错误"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A six-digit base 12 number is converted into a base 10 number. The base 10 number has five digits. Was an error committed? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把一个六位十二进制数转换为十进制数，所得十进制数有五位。是否出了错？你如何判断？</div>",
+      "text_en": "A six-digit base 12 number is converted into a base 10 number. The base 10 number has five digits. Was an error committed? How do you know?",
+      "text_zh": "把一个六位十二进制数转换为十进制数，所得十进制数有五位。是否出了错？你如何判断？"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 25, how many symbols would be necessary?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n在二十五进制中，需要多少个符号？</div>",
+      "text_en": "In base 25, how many symbols would be necessary?",
+      "text_zh": "在二十五进制中，需要多少个符号？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 18, what would the place value of the 4 be in the number 348<sub>18</sub> be?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n在十八进制中，数 348<sub>18</sub> 里 4 的位值是多少？</div>",
+      "text_en": "In base 18, what would the place value of the 4 be in the number 348 18 be?",
+      "text_zh": "在十八进制中，数 348 18 里 4 的位值是多少？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 2304<sub>5</sub> into base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 2304<sub>5</sub> 转换为十进制。</div>",
+      "text_en": "Convert 2304 5 into base 10.",
+      "text_zh": "把 2304 5 转换为十进制。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When counting in base 9, what number would follow 38<sub>9</sub>?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n按九进制计数时，38<sub>9</sub> 之后是哪个数？</div>",
+      "text_en": "When counting in base 9, what number would follow 38 9 ?",
+      "text_zh": "按九进制计数时，38 9 之后是哪个数？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert 329 into base 8.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 329 转换为八进制。</div>",
+      "text_en": "Convert 329 into base 8.",
+      "text_zh": "把 329 转换为八进制。"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert ABC<sub>14</sub> into base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 ABC<sub>14</sub> 转换为十进制。</div>",
+      "text_en": "Convert ABC 14 into base 10.",
+      "text_zh": "把 ABC 14 转换为十进制。"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How do you know a mistake was made when converting from base 10 to base 4 and the result is 152<sub>4</sub>?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把十进制数转换为四进制得到 152<sub>4</sub>，如何知道出了错？</div>",
+      "text_en": "How do you know a mistake was made when converting from base 10 to base 4 and the result is 152 4 ?",
+      "text_zh": "把十进制数转换为四进制得到 152 4 ，如何知道出了错？"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 4.3 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">4.3 节练习</span></h3>",
+      "text_en": "Section 4.3 Exercises",
+      "text_zh": "4.3 节练习"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What does it mean when we say a number is written in base 7?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说一个数是用七进制写出的，是什么意思？</div>",
+      "text_en": "What does it mean when we say a number is written in base 7?",
+      "text_zh": "说一个数是用七进制写出的，是什么意思？"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What does it mean when we say a number is written in base 12?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说一个数是用十二进制写出的，是什么意思？</div>",
+      "text_en": "What does it mean when we say a number is written in base 12?",
+      "text_zh": "说一个数是用十二进制写出的，是什么意思？"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many symbols are there in a base 3 system? What are they?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n三进制系统有多少个符号？分别是什么？</div>",
+      "text_en": "How many symbols are there in a base 3 system? What are they?",
+      "text_zh": "三进制系统有多少个符号？分别是什么？"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many symbols are there in a base 15 system? What are they?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十五进制系统有多少个符号？分别是什么？</div>",
+      "text_en": "How many symbols are there in a base 15 system? What are they?",
+      "text_zh": "十五进制系统有多少个符号？分别是什么？"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">List the numbers, up to 100, in the base 5 system.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n列出五进制中直到 100 的数。</div>",
+      "text_en": "List the numbers, up to 100, in the base 5 system.",
+      "text_zh": "列出五进制中直到 100 的数。"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">List the numbers, up to 100, in the base 2 system.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n列出二进制中直到 100 的数。</div>",
+      "text_en": "List the numbers, up to 100, in the base 2 system.",
+      "text_zh": "列出二进制中直到 100 的数。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">14<sub>5</sub></div>",
+      "zh": "<div data-type=\"question-stem\">14<sub>5</sub></div>",
+      "text_en": "14 5",
+      "text_zh": "14 5"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">21<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">21<sub>6</sub></div>",
+      "text_en": "21 6",
+      "text_zh": "21 6"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">12<sub>3</sub></div>",
+      "zh": "<div data-type=\"question-stem\">12<sub>3</sub></div>",
+      "text_en": "12 3",
+      "text_zh": "12 3"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">34<sub>5</sub></div>",
+      "zh": "<div data-type=\"question-stem\">34<sub>5</sub></div>",
+      "text_en": "34 5",
+      "text_zh": "34 5"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">14<sub>8</sub></div>",
+      "zh": "<div data-type=\"question-stem\">14<sub>8</sub></div>",
+      "text_en": "14 8",
+      "text_zh": "14 8"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">78<sub>9</sub></div>",
+      "zh": "<div data-type=\"question-stem\">78<sub>9</sub></div>",
+      "text_en": "78 9",
+      "text_zh": "78 9"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">3B<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">3B<sub>12</sub></div>",
+      "text_en": "3B 12",
+      "text_zh": "3B 12"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">241<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">241<sub>6</sub></div>",
+      "text_en": "241 6",
+      "text_zh": "241 6"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">101<sub>2</sub></div>",
+      "zh": "<div data-type=\"question-stem\">101<sub>2</sub></div>",
+      "text_en": "101 2",
+      "text_zh": "101 2"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">4A7<sub>14</sub></div>",
+      "zh": "<div data-type=\"question-stem\">4A7<sub>14</sub></div>",
+      "text_en": "4A7 14",
+      "text_zh": "4A7 14"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">804<sub>9</sub></div>",
+      "zh": "<div data-type=\"question-stem\">804<sub>9</sub></div>",
+      "text_en": "804 9",
+      "text_zh": "804 9"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">101001<sub>2</sub></div>",
+      "zh": "<div data-type=\"question-stem\">101001<sub>2</sub></div>",
+      "text_en": "101001 2",
+      "text_zh": "101001 2"
+    },
+    {
+      "id": "blk-00133",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">3223<sub>6</sub></div>",
+      "zh": "<div data-type=\"question-stem\">3223<sub>6</sub></div>",
+      "text_en": "3223 6",
+      "text_zh": "3223 6"
+    },
+    {
+      "id": "blk-00135",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">1436<sub>7</sub></div>",
+      "zh": "<div data-type=\"question-stem\">1436<sub>7</sub></div>",
+      "text_en": "1436 7",
+      "text_zh": "1436 7"
+    },
+    {
+      "id": "blk-00137",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">8A0BD<sub>15</sub></div>",
+      "zh": "<div data-type=\"question-stem\">8A0BD<sub>15</sub></div>",
+      "text_en": "8A0BD 15",
+      "text_zh": "8A0BD 15"
+    },
+    {
+      "id": "blk-00139",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">110202<sub>3</sub></div>",
+      "zh": "<div data-type=\"question-stem\">110202<sub>3</sub></div>",
+      "text_en": "110202 3",
+      "text_zh": "110202 3"
+    },
+    {
+      "id": "blk-00141",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">100A4<sub>12</sub></div>",
+      "zh": "<div data-type=\"question-stem\">100A4<sub>12</sub></div>",
+      "text_en": "100A4 12",
+      "text_zh": "100A4 12"
+    },
+    {
+      "id": "blk-00143",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">1010000101<sub>2</sub></div>",
+      "zh": "<div data-type=\"question-stem\">1010000101<sub>2</sub></div>",
+      "text_en": "1010000101 2",
+      "text_zh": "1010000101 2"
+    },
+    {
+      "id": "blk-00145",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">12 into base 4</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 12 转换为四进制</div>",
+      "text_en": "12 into base 4",
+      "text_zh": "把 12 转换为四进制"
+    },
+    {
+      "id": "blk-00147",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">25 into base 2</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 25 转换为二进制</div>",
+      "text_en": "25 into base 2",
+      "text_zh": "把 25 转换为二进制"
+    },
+    {
+      "id": "blk-00149",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">43 into base 12</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 43 转换为十二进制</div>",
+      "text_en": "43 into base 12",
+      "text_zh": "把 43 转换为十二进制"
+    },
+    {
+      "id": "blk-00151",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">153 into base 5</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 153 转换为五进制</div>",
+      "text_en": "153 into base 5",
+      "text_zh": "把 153 转换为五进制"
+    },
+    {
+      "id": "blk-00153",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">203 into base 2</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 203 转换为二进制</div>",
+      "text_en": "203 into base 2",
+      "text_zh": "把 203 转换为二进制"
+    },
+    {
+      "id": "blk-00155",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">431 into base 4</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 431 转换为四进制</div>",
+      "text_en": "431 into base 4",
+      "text_zh": "把 431 转换为四进制"
+    },
+    {
+      "id": "blk-00157",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">543 into base 12</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 543 转换为十二进制</div>",
+      "text_en": "543 into base 12",
+      "text_zh": "把 543 转换为十二进制"
+    },
+    {
+      "id": "blk-00159",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">1,023 into base 2</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 1,023 转换为二进制</div>",
+      "text_en": "1,023 into base 2",
+      "text_zh": "把 1,023 转换为二进制"
+    },
+    {
+      "id": "blk-00161",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">2,876 into base 4</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 2,876 转换为四进制</div>",
+      "text_en": "2,876 into base 4",
+      "text_zh": "把 2,876 转换为四进制"
+    },
+    {
+      "id": "blk-00163",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">1,765 into base 5</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 1,765 转换为五进制</div>",
+      "text_en": "1,765 into base 5",
+      "text_zh": "把 1,765 转换为五进制"
+    },
+    {
+      "id": "blk-00165",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">1,993 into base 7</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 1,993 转换为七进制</div>",
+      "text_en": "1,993 into base 7",
+      "text_zh": "把 1,993 转换为七进制"
+    },
+    {
+      "id": "blk-00167",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">2,000 into base 2</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 2,000 转换为二进制</div>",
+      "text_en": "2,000 into base 2",
+      "text_zh": "把 2,000 转换为二进制"
+    },
+    {
+      "id": "blk-00169",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">4,368 into base 12</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 4,368 转换为十二进制</div>",
+      "text_en": "4,368 into base 12",
+      "text_zh": "把 4,368 转换为十二进制"
+    },
+    {
+      "id": "blk-00171",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">12,562 into base 16 (Hint: Base 16 uses the symbols 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F.)</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 12,562 转换为十六进制（提示：十六进制使用符号 1、2、3、4、5、6、7、8、9、A、B、C、D、E、F。）</div>",
+      "text_en": "12,562 into base 16 (Hint: Base 16 uses the symbols 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F.)",
+      "text_zh": "把 12,562 转换为十六进制（提示：十六进制使用符号 1、2、3、4、5、6、7、8、9、A、B、C、D、E、F。）"
+    },
+    {
+      "id": "blk-00173",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When  converting from base 10 to base 6, a student finds the following remainders: 3, 1, 3, 6. How do you know that a mistake was made?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n从十进制转换为六进制时，某学生得到余数：3、1、3、6。如何知道出了错？</div>",
+      "text_en": "When converting from base 10 to base 6, a student finds the following remainders: 3, 1, 3, 6. How do you know that a mistake was made?",
+      "text_zh": "从十进制转换为六进制时，某学生得到余数：3、1、3、6。如何知道出了错？"
+    },
+    {
+      "id": "blk-00175",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When  converting from base 10 to base 4, a student finds the following remainders: 0, 0, 3, 7, 2. How do you know a mistake was made?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n从十进制转换为四进制时，某学生得到余数：0、0、3、7、2。如何知道出了错？</div>",
+      "text_en": "When converting from base 10 to base 4, a student finds the following remainders: 0, 0, 3, 7, 2. How do you know a mistake was made?",
+      "text_zh": "从十进制转换为四进制时，某学生得到余数：0、0、3、7、2。如何知道出了错？"
+    },
+    {
+      "id": "blk-00177",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose  a base 12 number is converted into a base 10 number, and one of the digits is A. Was an error committed? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把一个十二进制数转换为十进制数，其中一位数字是 A。是否出了错？你如何判断？</div>",
+      "text_en": "Suppose a base 12 number is converted into a base 10 number, and one of the digits is A. Was an error committed? How do you know?",
+      "text_zh": "把一个十二进制数转换为十进制数，其中一位数字是 A。是否出了错？你如何判断？"
+    },
+    {
+      "id": "blk-00179",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose  a base 10 number is converted into a base 5 number and one of the digits is 6. Was an error committed? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把一个十进制数转换为五进制数，其中一位数字是 6。是否出了错？你如何判断？</div>",
+      "text_en": "Suppose a base 10 number is converted into a base 5 number and one of the digits is 6. Was an error committed? How do you know?",
+      "text_zh": "把一个十进制数转换为五进制数，其中一位数字是 6。是否出了错？你如何判断？"
+    },
+    {
+      "id": "blk-00181",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose  a base 2 number is converted into a base 10 number, and the base 10 number has more digits that the base 2 number. Was an error committed? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把一个二进制数转换为十进制数，所得十进制数比原二进制数位数更多。是否出了错？你如何判断？</div>",
+      "text_en": "Suppose a base 2 number is converted into a base 10 number, and the base 10 number has more digits that the base 2 number. Was an error committed? How do you know?",
+      "text_zh": "把一个二进制数转换为十进制数，所得十进制数比原二进制数位数更多。是否出了错？你如何判断？"
+    },
+    {
+      "id": "blk-00183",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose  a base 16 number is converted to base 2, and the base 2 number has fewer digits than the base 16 number. Was an error committed? How do you know?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把一个十六进制数转换为二进制数，所得二进制数比原十六进制数位数更少。是否出了错？你如何判断？</div>",
+      "text_en": "Suppose a base 16 number is converted to base 2, and the base 2 number has fewer digits than the base 16 number. Was an error committed? How do you know?",
+      "text_zh": "把一个十六进制数转换为二进制数，所得二进制数比原十六进制数位数更少。是否出了错？你如何判断？"
+    },
+    {
+      "id": "blk-00185",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">25</div>",
+      "zh": "<div data-type=\"question-stem\">25</div>",
+      "text_en": "25",
+      "text_zh": "25"
+    },
+    {
+      "id": "blk-00187",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">71</div>",
+      "zh": "<div data-type=\"question-stem\">71</div>",
+      "text_en": "71",
+      "text_zh": "71"
+    },
+    {
+      "id": "blk-00189",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">400</div>",
+      "zh": "<div data-type=\"question-stem\">400</div>",
+      "text_en": "400",
+      "text_zh": "400"
+    },
+    {
+      "id": "blk-00191",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">723</div>",
+      "zh": "<div data-type=\"question-stem\">723</div>",
+      "text_en": "723",
+      "text_zh": "723"
+    },
+    {
+      "id": "para-00118",
+      "tag": "p",
+      "en": "<p id=\"para-00118\">The Babylonian system used base 60. To convert from Hindu Arabic numbers into Babylonian numbers, the process for converting from base 10 to a different base would be done first. Then, the results found in the conversion process would be changed to Babylonian numerals. This process is similar to the one for Mayan numbers.</p>",
+      "zh": "<p id=\"para-00118\">巴比伦系统使用六十进制。要把印度-阿拉伯数转换为巴比伦数，先按从十进制转换到其他进制的过程进行；然后，把转换过程中得到的结果改写为巴比伦数字符号。该过程与玛雅数的转换类似。</p>",
+      "text_en": "The Babylonian system used base 60. To convert from Hindu Arabic numbers into Babylonian numbers, the process for converting from base 10 to a different base would be done first. Then, the results found in the conversion process would be changed to Babylonian numerals. This process is similar to the one for Mayan numbers.",
+      "text_zh": "巴比伦系统使用六十进制。要把印度-阿拉伯数转换为巴比伦数，先按从十进制转换到其他进制的过程进行；然后，把转换过程中得到的结果改写为巴比伦数字符号。该过程与玛雅数的转换类似。"
+    },
+    {
+      "id": "blk-00193",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">67</div>",
+      "zh": "<div data-type=\"question-stem\">67</div>",
+      "text_en": "67",
+      "text_zh": "67"
+    },
+    {
+      "id": "blk-00195",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">135</div>",
+      "zh": "<div data-type=\"question-stem\">135</div>",
+      "text_en": "135",
+      "text_zh": "135"
+    },
+    {
+      "id": "blk-00197",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">781</div>",
+      "zh": "<div data-type=\"question-stem\">781</div>",
+      "text_en": "781",
+      "text_zh": "781"
+    },
+    {
+      "id": "blk-00199",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">10,952</div>",
+      "zh": "<div data-type=\"question-stem\">10,952</div>",
+      "text_en": "10,952",
+      "text_zh": "10,952"
+    }
+  ]
+}

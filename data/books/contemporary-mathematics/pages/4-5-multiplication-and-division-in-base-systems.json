@@ -1,0 +1,759 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "4-5-multiplication-and-division-in-base-systems",
+  "title": {
+    "en": "4.5 Multiplication and Division in Base Systems",
+    "zh": "4.5 不同进制下的乘除法"
+  },
+  "chapter": "",
+  "chapter_title": "4 Number Representation and Calculation",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/4-5-multiplication-and-division-in-base-systems",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-4-5-multiplication-and-division-in-base-systems",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.5 Multiplication and Division in Base Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.5 不同进制下的乘除法</span></h2>",
+      "text_en": " 4.5 Multiplication and Division in Base Systems",
+      "text_zh": "4.5 不同进制下的乘除法"
+    },
+    {
+      "id": "page_ae53c519-30c8-484d-8eb1-9759b3d67790_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_ae53c519-30c8-484d-8eb1-9759b3d67790_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">4.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Multiplication and Division in Base Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_ae53c519-30c8-484d-8eb1-9759b3d67790_titlecreatedbycookbook\" data-rex-keep=\"true\"><span data-type=\"\" itemprop=\"\" class=\"os-text\">4.5 不同进制下的乘除法</span></h2>",
+      "text_en": "4.5 Multiplication and Division in Base Systems",
+      "text_zh": "4.5 不同进制下的乘除法"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A woman is solving an equation on a white board.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A woman is solving an equation on a white board.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/64fbdad273a8ea9b7a6e14ec4624717b720c8869\" data-media-type=\"image/jpg\" alt=\"A woman is solving an equation on a white board.\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/64fbdad273a8ea9b7a6e14ec4624717b720c8869\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.6</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The processes for multiplication and division are the same for arithmetic in any bases. (credit: modification of work “NCTR Intern Claire Boyle” by Danny Tucker/U.S. Food and Drug Administration, Public Domain)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"一位女士在白板上解题。\">\n    <button type=\"button\" aria-label=\"放大查看图片：A woman is solving an equation on a white board.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/64fbdad273a8ea9b7a6e14ec4624717b720c8869\" data-media-type=\"image/jpg\" alt=\"一位女士在白板上解题。\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/64fbdad273a8ea9b7a6e14ec4624717b720c8869\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">4.6</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 4.6 任何进制下的乘法与除法运算过程都是相同的。（来源：改编自 Danny Tucker／美国食品药品监督管理局的作品《NCTR 实习生 Claire Boyle》，公有领域）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 4.6 The processes for multiplication and division are the same for arithmetic in any bases. (credit: modification of work “NCTR Intern Claire Boyle” by Danny Tucker/U.S. Food and Drug Administration, Public Domain)",
+      "text_zh": "图 4.6 图 4.6 任何进制下的乘法与除法运算过程都是相同的。（来源：改编自 Danny Tucker／美国食品药品监督管理局的作品《NCTR 实习生 Claire Boyle》，公有领域）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Multiply and divide in bases other than 10.</li>\n    <li>Identify errors in multiplying and dividing in bases other than 10.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>在十以外的进制下进行乘除法。</li><li>找出十以外进制乘除法中的错误。</li></ol>",
+      "text_en": "Multiply and divide in bases other than 10. Identify errors in multiplying and dividing in bases other than 10.",
+      "text_zh": "在十以外的进制下进行乘除法。 找出十以外进制乘除法中的错误。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Just as in <a href=\"4-4-addition-and-subtraction-in-base-systems\" aria-label=\"Go to Addition and Subtraction in Base Systems\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"sect-00001\">Addition and Subtraction in Base Systems</a>, once we decide on a system for counting, we need to establish rules for combining the numbers we’re using. This includes the rules for multiplication and division. We are familiar with those operations in base 10. How do they change if we instead use a different base? A larger base? A smaller one?</p>",
+      "zh": "<p id=\"para-00002\">正如<a href=\"4-4-addition-and-subtraction-in-base-systems\" aria-label=\"前往不同进制下的加减法\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"sect-00001\">不同进制下的加减法</a>中所说，一旦确定了计数系统，就需要建立组合所用数字的规则，包括乘法和除法规则。我们熟悉十进制下的这些运算。若改用其他进制，更大的或更小的进制，它们会怎样变化？</p>",
+      "text_en": "Just as in Addition and Subtraction in Base Systems , once we decide on a system for counting, we need to establish rules for combining the numbers we’re using. This includes the rules for multiplication and division. We are familiar with those operations in base 10. How do they change if we instead use a different base? A larger base? A smaller one?",
+      "text_zh": "正如 不同进制下的加减法 中所说，一旦确定了计数系统，就需要建立组合所用数字的规则，包括乘法和除法规则。我们熟悉十进制下的这些运算。若改用其他进制，更大的或更小的进制，它们会怎样变化？"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In this section, we use <span data-type=\"term\" id=\"term-00001\" group-by=\"m\">multiplication and division in bases</span> other than 10 by referencing the processes of base 10, but applied to a new base system.</p>",
+      "zh": "<p id=\"para-00003\">本节通过参照十进制的过程，并将其应用于新的进制系统，来学习十以外的<span data-type=\"term\" id=\"term-00001\" group-by=\"m\">进制乘除法</span>。</p>",
+      "text_en": "In this section, we use multiplication and division in bases other than 10 by referencing the processes of base 10, but applied to a new base system.",
+      "text_zh": "本节通过参照十进制的过程，并将其应用于新的进制系统，来学习十以外的 进制乘除法 。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Multiplication in Bases Other Than 10</h3>",
+      "zh": "<h3 data-type=\"title\">十进制以外的乘法</h3>",
+      "text_en": "Multiplication in Bases Other Than 10",
+      "text_zh": "十进制以外的乘法"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Multiplication is a way of representing repeated additions, regardless of what base is being used. However, different bases have different addition rules. In order to create the multiplication tables for a base other than 10, we need to rely on addition and the addition table for the base. So let’s look at multiplication in base 6.</p>",
+      "zh": "<p id=\"para-00004\">无论使用何种进制，乘法都是表示重复加法的一种方法。但不同进制有不同的加法规则。要构造十以外进制的乘法表，需要依赖该进制的加法与加法表。下面来看六进制下的乘法。</p>",
+      "text_en": "Multiplication is a way of representing repeated additions, regardless of what base is being used. However, different bases have different addition rules. In order to create the multiplication tables for a base other than 10, we need to rely on addition and the addition table for the base. So let’s look at multiplication in base 6.",
+      "text_zh": "无论使用何种进制，乘法都是表示重复加法的一种方法。但不同进制有不同的加法规则。要构造十以外进制的乘法表，需要依赖该进制的加法与加法表。下面来看六进制下的乘法。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Multiplication still has the same meaning as it does in base 10, in that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>4</mn><mo>×</mo><mn>6</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>4</mn><mo>×</mo><mn>6</mn></annotation-xml></semantics></math></span> is 4 added to itself six times, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>4</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>4</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00005\">乘法的含义与十进制中相同：<math display=\"inline\"><semantics><mrow><mn>4</mn><mo>×</mo><mn>6</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>4</mn><mo>×</mo><mn>6</mn></annotation-xml></semantics></math> 是 <math display=\"inline\"><semantics><mrow><mn>4</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>4</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn></annotation-xml></semantics></math> 自身相加 6 次，即把 4 连加 6 次。</p>",
+      "text_en": "Multiplication still has the same meaning as it does in base 10, in that 4 × 6 4 × 6 is 4 added to itself six times, 4 × 6 = 4 + 4 + 4 + 4 + 4 + 4 4 × 6 = 4 + 4 + 4 + 4 + 4 + 4 .",
+      "text_zh": "乘法的含义与十进制中相同： 4 × 6 4 × 6 是 4 × 6 = 4 + 4 + 4 + 4 + 4 + 4 4 × 6 = 4 + 4 + 4 + 4 + 4 + 4 自身相加 6 次，即把 4 连加 6 次。"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">So, let’s apply that to base 6. It should be clear that 0 multiplied by anything, regardless of base, will give 0, and that 1 multiplied by anything, regardless of base, will be the value of “anything.”</p>",
+      "zh": "<p id=\"para-00006\">现在把它应用到六进制。显然，无论何种进制，0 乘以任何数都得 0，1 乘以任何数都等于那个数本身。</p>",
+      "text_en": "So, let’s apply that to base 6. It should be clear that 0 multiplied by anything, regardless of base, will give 0, and that 1 multiplied by anything, regardless of base, will be the value of “anything.”",
+      "text_zh": "现在把它应用到六进制。显然，无论何种进制，0 乘以任何数都得 0，1 乘以任何数都等于那个数本身。"
+    },
+    {
+      "id": "para-00155",
+      "tag": "p",
+      "en": "<p id=\"para-00155\"><strong>Step 1:</strong> So, we start with the table below:</p>",
+      "zh": "<p id=\"para-00155\"><strong>第 1 步：</strong>先从下表开始：</p>",
+      "text_en": "Step 1: So, we start with the table below:",
+      "text_zh": "第 1 步： 先从下表开始："
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\"><strong>Step 2:</strong> Notice <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></annotation-xml></semantics></math></span> is there. But we didn’t hit a problematic number there (4 works fine in both base 10 and base 6). But what is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow></annotation-xml></semantics></math></span>? If we use the repeated addition concept, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>2</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>2</mn></mrow></annotation-xml></semantics></math></span>. According to the base 6 addition table (<a href=\"4-4-addition-and-subtraction-in-base-systems\" class=\"autogenerated-content\" aria-label=\"View Table 4.4\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"table-00006\">Table 4.4</a>), <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></annotation-xml></semantics></math></span>. So, we add that to our table:</p>",
+      "zh": "<p id=\"para-00007\"><strong>第 2 步：</strong>注意 <math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></annotation-xml></semantics></math> 已在表中，这里没有遇到有问题的数（4 在十进制和六进制下都合法）。但 <math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow></annotation-xml></semantics></math> 是多少？按重复加法的概念，<math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>2</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>2</mn></mrow></annotation-xml></semantics></math>。根据六进制加法表（<a href=\"4-4-addition-and-subtraction-in-base-systems\" class=\"autogenerated-content\" aria-label=\"查看表 4.4\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"table-00006\">表 4.4</a>），<math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></annotation-xml></semantics></math>。于是把它填入表中：</p>",
+      "text_en": "Step 2: Notice 2 × 2 = 4 2 × 2 = 4 is there. But we didn’t hit a problematic number there (4 works fine in both base 10 and base 6). But what is 2 × 3 2 × 3 ? If we use the repeated addition concept, 2 × 3 = 2 + 2 + 2 = 4 + 2 2 × 3 = 2 + 2 + 2 = 4 + 2 . According to the base 6 addition table ( Table 4.4 ), 4 + 2 = 10 4 + 2 = 10 . So, we add that to our table:",
+      "text_zh": "第 2 步： 注意 2 × 2 = 4 2 × 2 = 4 已在表中，这里没有遇到有问题的数（4 在十进制和六进制下都合法）。但 2 × 3 2 × 3 是多少？按重复加法的概念， 2 × 3 = 2 + 2 + 2 = 4 + 2 2 × 3 = 2 + 2 + 2 = 4 + 2 。根据六进制加法表（ 表 4.4 ）， 4 + 2 = 10 4 + 2 = 10 。于是把它填入表中："
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\"><strong>Step 3:</strong> Next, we need to fill in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>4</mn></mrow></annotation-xml></semantics></math></span>. Using repeated addition, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn></mrow></annotation-xml></semantics></math></span> (if we use our base 6 addition rules). So, we add that to our table:</p>",
+      "zh": "<p id=\"para-00008\"><strong>第 3 步：</strong>接下来需要填 <math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>4</mn></mrow></annotation-xml></semantics></math>。用重复加法，<math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn></mrow></annotation-xml></semantics></math>（按六进制加法规则）。于是把它填入表中：</p>",
+      "text_en": "Step 3: Next, we need to fill in 2 × 4 2 × 4 . Using repeated addition, 2 × 4 = 2 + 2 + 2 + 2 = 10 + 2 = 12 2 × 4 = 2 + 2 + 2 + 2 = 10 + 2 = 12 (if we use our base 6 addition rules). So, we add that to our table:",
+      "text_zh": "第 3 步： 接下来需要填 2 × 4 2 × 4 。用重复加法， 2 × 4 = 2 + 2 + 2 + 2 = 10 + 2 = 12 2 × 4 = 2 + 2 + 2 + 2 = 10 + 2 = 12 （按六进制加法规则）。于是把它填入表中："
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\"><strong>Step 4:</strong> Finally, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>14</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>14</mn></mrow></annotation-xml></semantics></math></span>. And so we add that to our table:</p>",
+      "zh": "<p id=\"para-00009\"><strong>第 4 步：</strong>最后，<math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>14</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>14</mn></mrow></annotation-xml></semantics></math>。于是把它填入表中：</p>",
+      "text_en": "Step 4: Finally, 2 × 5 = 2 + 2 + 2 + 2 + 2 = 12 + 2 = 14 2 × 5 = 2 + 2 + 2 + 2 + 2 = 12 + 2 = 14 . And so we add that to our table:",
+      "text_zh": "第 4 步： 最后， 2 × 5 = 2 + 2 + 2 + 2 + 2 = 12 + 2 = 14 2 × 5 = 2 + 2 + 2 + 2 + 2 = 12 + 2 = 14 。于是把它填入表中："
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\"><strong>Step 5:</strong> A similar analysis will give us the remainder of the entries. Here is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>×</mo><mn>5</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>×</mo><mn>5</mn></mrow></annotation-xml></semantics></math></span> demonstrated: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>24</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>32</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>24</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>32</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00010\"><strong>第 5 步：</strong>类似的分析可得到其余各项。以 <math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>×</mo><mn>5</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>×</mo><mn>5</mn></mrow></annotation-xml></semantics></math> 为例：<math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>24</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>32</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>×</mo><mn>5</mn><mo> </mo><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>24</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>32</mn></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "Step 5: A similar analysis will give us the remainder of the entries. Here is 4 × 5 4 × 5 demonstrated: 4 × 5 = 4 + 4 + 4 + 4 + 4 = 12 + 12 + 4 = 24 + 4 = 32 4 × 5 = 4 + 4 + 4 + 4 + 4 = 12 + 12 + 4 = 24 + 4 = 32 .",
+      "text_zh": "第 5 步： 类似的分析可得到其余各项。以 4 × 5 4 × 5 为例： 4 × 5 = 4 + 4 + 4 + 4 + 4 = 12 + 12 + 4 = 24 + 4 = 32 4 × 5 = 4 + 4 + 4 + 4 + 4 = 12 + 12 + 4 = 24 + 4 = 32 。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">This is done by using the addition rules from <a href=\"4-4-addition-and-subtraction-in-base-systems\" aria-label=\"Go to Addition and Subtraction in Base Systems\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"sect-00001\">Addition and Subtraction in Base Systems</a>, namely that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></annotation-xml></semantics></math></span>, and then applying the addition processes we’ve always known, but with the base 6 table (<a href=\"4-4-addition-and-subtraction-in-base-systems\" class=\"autogenerated-content\" aria-label=\"View Table 4.4\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"table-00006\">Table 4.4</a>). In the end, our multiplication table is as follows:</p>",
+      "zh": "<p id=\"para-00011\">这里用的是<a href=\"4-4-addition-and-subtraction-in-base-systems\" aria-label=\"前往不同进制下的加减法\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"sect-00001\">不同进制下的加减法</a>中的加法规则，即 <math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></annotation-xml></semantics></math>，再按我们一贯熟悉的加法步骤、但使用六进制加法表（<a href=\"4-4-addition-and-subtraction-in-base-systems\" class=\"autogenerated-content\" aria-label=\"查看表 4.4\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"table-00006\">表 4.4</a>）来计算。最终乘法表如下：</p>",
+      "text_en": "This is done by using the addition rules from Addition and Subtraction in Base Systems , namely that 4 + 4 = 12 4 + 4 = 12 , and then applying the addition processes we’ve always known, but with the base 6 table ( Table 4.4 ). In the end, our multiplication table is as follows:",
+      "text_zh": "这里用的是 不同进制下的加减法 中的加法规则，即 4 + 4 = 12 4 + 4 = 12 ，再按我们一贯熟悉的加法步骤、但使用六进制加法表（ 表 4.4 ）来计算。最终乘法表如下："
+    },
+    {
+      "id": "blk-00005",
+      "tag": "table",
+      "en": "<table data-summary=\" \" data-id=\"table-00005\"><colgroup><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"></colgroup><tbody>\n    <tr>\n    <td>*</td>\n    <td>0</td>\n    <td>1</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n    <td>5</td>\n    </tr>\n    <tr>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    </tr>\n    <tr>\n    <td>1</td>\n    <td>0</td>\n    <td>1</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n    <td>5</td>\n    </tr>\n    <tr>\n    <td>2</td>\n    <td>0</td>\n    <td>2</td>\n    <td>4</td>\n    <td>10</td>\n    <td>12</td>\n    <td>14</td>\n    </tr>\n    <tr>\n    <td>3</td>\n    <td>0</td>\n    <td>3</td>\n    <td>10</td>\n    <td>13</td>\n    <td>20</td>\n    <td>23</td>\n    </tr>\n    <tr>\n    <td>4</td>\n    <td>0</td>\n    <td>4</td>\n    <td>12</td>\n    <td>20</td>\n    <td>24</td>\n    <td>32</td>\n    </tr>\n    <tr>\n    <td>5</td>\n    <td>0</td>\n    <td>5</td>\n    <td>14</td>\n    <td>23</td>\n    <td>32</td>\n    <td>41</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-summary=\" \" data-id=\"table-00005\"><colgroup><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"></colgroup><tbody>\n    <tr>\n    <td>*</td>\n    <td>0</td>\n    <td>1</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n    <td>5</td>\n    </tr>\n    <tr>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    </tr>\n    <tr>\n    <td>1</td>\n    <td>0</td>\n    <td>1</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n    <td>5</td>\n    </tr>\n    <tr>\n    <td>2</td>\n    <td>0</td>\n    <td>2</td>\n    <td>4</td>\n    <td>10</td>\n    <td>12</td>\n    <td>14</td>\n    </tr>\n    <tr>\n    <td>3</td>\n    <td>0</td>\n    <td>3</td>\n    <td>10</td>\n    <td>13</td>\n    <td>20</td>\n    <td>23</td>\n    </tr>\n    <tr>\n    <td>4</td>\n    <td>0</td>\n    <td>4</td>\n    <td>12</td>\n    <td>20</td>\n    <td>24</td>\n    <td>32</td>\n    </tr>\n    <tr>\n    <td>5</td>\n    <td>0</td>\n    <td>5</td>\n    <td>14</td>\n    <td>23</td>\n    <td>32</td>\n    <td>41</td>\n    </tr>\n    </tbody>",
+      "text_en": "* 0 1 2 3 4 5 0 0 0 0 0 0 0 1 0 1 2 3 4 5 2 0 2 4 10 12 14 3 0 3 10 13 20 23 4 0 4 12 20 24 32 5 0 5 14 23 32 41",
+      "text_zh": "* 0 1 2 3 4 5 0 0 0 0 0 0 0 1 0 1 2 3 4 5 2 0 2 4 10 12 14 3 0 3 10 13 20 23 4 0 4 12 20 24 32 5 0 5 14 23 32 41"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Notice anything about that bottom line? Is that similar to what happens in base 10?</p>",
+      "zh": "<p id=\"para-00012\">注意最下面一行有什么特点？这与十进制中的情形相似吗？</p>",
+      "text_en": "Notice anything about that bottom line? Is that similar to what happens in base 10?",
+      "text_zh": "注意最下面一行有什么特点？这与十进制中的情形相似吗？"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">To summarize the creation of a multiplication in a base other than base 10, you need the addition table of the base with which you are working. Create the table, and calculate the entries of the multiplication table by performing repeated addition in that base. The table needs to be drawn only the one time.</p>",
+      "zh": "<p id=\"para-00013\">总结十以外进制的乘法表构造：需要所用进制的加法表。建立表格后，在该进制下进行重复加法，算出乘法表各项。这张表只需画一次即可。</p>",
+      "text_en": "To summarize the creation of a multiplication in a base other than base 10, you need the addition table of the base with which you are working. Create the table, and calculate the entries of the multiplication table by performing repeated addition in that base. The table needs to be drawn only the one time.",
+      "text_zh": "总结十以外进制的乘法表构造：需要所用进制的加法表。建立表格后，在该进制下进行重复加法，算出乘法表各项。这张表只需画一次即可。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating a Multiplication Table for a Base Lower Than 10</h4>",
+      "zh": "<h4 data-type=\"title\">构造低于 10 的进制的乘法表</h4>",
+      "text_en": "Creating a Multiplication Table for a Base Lower Than 10",
+      "text_zh": "构造低于 10 的进制的乘法表"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Create the multiplication table for base 4.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造四进制的乘法表。</div>",
+      "text_en": "Create the multiplication table for base 4.",
+      "text_zh": "构造四进制的乘法表。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating a Multiplication Table for a Base Higher Than 10</h4>",
+      "zh": "<h4 data-type=\"title\">构造高于 10 的进制的乘法表</h4>",
+      "text_en": "Creating a Multiplication Table for a Base Higher Than 10",
+      "text_zh": "构造高于 10 的进制的乘法表"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Create the multiplication table for base 14.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造十四进制的乘法表。</div>",
+      "text_en": "Create the multiplication table for base 14.",
+      "text_zh": "构造十四进制的乘法表。"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">The multiplication table in base 2 below is as minimal as the addition table in the solution for <a href=\"4-4-addition-and-subtraction-in-base-systems\" class=\"autogenerated-content\" aria-label=\"View Table 4.6\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"table-00014\">Table 4.6</a>. Since the product of 1 with anything is itself, the following multiplication table is found.</p>",
+      "zh": "<p id=\"para-00026\">下面的二进制乘法表与<a href=\"4-4-addition-and-subtraction-in-base-systems\" class=\"autogenerated-content\" aria-label=\"查看表 4.6\" data-page-slug=\"4-4-addition-and-subtraction-in-base-systems\" data-page-uuid=\"f98f5ac2-e51d-43ba-853a-5a3d14ea5a6b\" data-page-fragment=\"table-00014\">表 4.6</a>解答中的加法表一样简洁。由于 1 乘以任何数都是其本身，因此得到如下乘法表。</p>",
+      "text_en": "The multiplication table in base 2 below is as minimal as the addition table in the solution for Table 4.6 . Since the product of 1 with anything is itself, the following multiplication table is found.",
+      "text_zh": "下面的二进制乘法表与 表 4.6 解答中的加法表一样简洁。由于 1 乘以任何数都是其本身，因此得到如下乘法表。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "table",
+      "en": "<table data-summary=\" \" data-id=\"table-00012\"><colgroup><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"></colgroup><tbody>\n    <tr>\n    <td>*</td>\n    <td>0</td>\n    <td>1</td>\n    </tr>\n    <tr>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    </tr>\n    <tr>\n    <td>1</td>\n    <td>0</td>\n    <td>1</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-summary=\" \" data-id=\"table-00012\"><colgroup><col data-width=\"1pt\"><col data-width=\"1pt\"><col data-width=\"1pt\"></colgroup><tbody>\n    <tr>\n    <td>*</td>\n    <td>0</td>\n    <td>1</td>\n    </tr>\n    <tr>\n    <td>0</td>\n    <td>0</td>\n    <td>0</td>\n    </tr>\n    <tr>\n    <td>1</td>\n    <td>0</td>\n    <td>1</td>\n    </tr>\n    </tbody>",
+      "text_en": "* 0 1 0 0 0 1 0 1",
+      "text_zh": "* 0 1 0 0 0 1 0 1"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">As with the addition table, we can use the multiplication tables and the addition tables to perform multiplication of two numbers in bases other than base 10. The process is the same, with the same carry rules and placeholder rules.</p>",
+      "zh": "<p id=\"para-00027\">与加法表一样，我们可以利用乘法表和加法表，在十以外的进制下完成两个数的乘法。过程相同，进位规则和占位规则也相同。</p>",
+      "text_en": "As with the addition table, we can use the multiplication tables and the addition tables to perform multiplication of two numbers in bases other than base 10. The process is the same, with the same carry rules and placeholder rules.",
+      "text_zh": "与加法表一样，我们可以利用乘法表和加法表，在十以外的进制下完成两个数的乘法。过程相同，进位规则和占位规则也相同。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Multiplying in a Base Lower Than 10</h4>",
+      "zh": "<h4 data-type=\"title\">低于 10 的进制下的乘法</h4>",
+      "text_en": "Multiplying in a Base Lower Than 10",
+      "text_zh": "低于 10 的进制下的乘法"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><msub><mrow><mn>45</mn></mrow><mn>6</mn></msub><mo>×</mo><msub><mrow><mn>24</mn></mrow><mn>6</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow><mn>45</mn></mrow><mn>6</mn></msub><mo>×</mo><msub><mrow><mn>24</mn></mrow><mn>6</mn></msub></mrow></annotation-xml></semantics></math>.</li>\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><msub><mrow><mn>101</mn></mrow><mn>2</mn></msub><mo>×</mo><msub><mrow><mn>110</mn></mrow><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow><mn>101</mn></mrow><mn>2</mn></msub><mo>×</mo><msub><mrow><mn>110</mn></mrow><mn>2</mn></msub></mrow></annotation-xml></semantics></math>.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><msub><mrow><mn>45</mn></mrow><mn>6</mn></msub><mo>×</mo><msub><mrow><mn>24</mn></mrow><mn>6</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow><mn>45</mn></mrow><mn>6</mn></msub><mo>×</mo><msub><mrow><mn>24</mn></mrow><mn>6</mn></msub></mrow></annotation-xml></semantics></math>.</li>\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><msub><mrow><mn>101</mn></mrow><mn>2</mn></msub><mo>×</mo><msub><mrow><mn>110</mn></mrow><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow><mn>101</mn></mrow><mn>2</mn></msub><mo>×</mo><msub><mrow><mn>110</mn></mrow><mn>2</mn></msub></mrow></annotation-xml></semantics></math>.</li></ol>",
+      "text_en": "Calculate 45 6 × 24 6 45 6 × 24 6 . Calculate 101 2 × 110 2 101 2 × 110 2 .",
+      "text_zh": "Calculate 45 6 × 24 6 45 6 × 24 6 . Calculate 101 2 × 110 2 101 2 × 110 2 ."
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">Summarizing the process of multiplying two numbers in different bases, the multiplication table is referenced. Using that table, the multiplication is carried out in the same manner as it is in base 10. The addition rules for the base will also be referenced when carrying a 1 or when adding the results for each digit’s multiplication line.</p>",
+      "zh": "<p id=\"para-00039\">总结不同进制下两数相乘的过程：查乘法表，按与十进制相同的方式进行计算。进位 1 或把各数位乘积行相加时，还要查该进制的加法规则。</p>",
+      "text_en": "Summarizing the process of multiplying two numbers in different bases, the multiplication table is referenced. Using that table, the multiplication is carried out in the same manner as it is in base 10. The addition rules for the base will also be referenced when carrying a 1 or when adding the results for each digit’s multiplication line.",
+      "text_zh": "总结不同进制下两数相乘的过程：查乘法表，按与十进制相同的方式进行计算。进位 1 或把各数位乘积行相加时，还要查该进制的加法规则。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Multiplying in a Base Higher Than 10</h4>",
+      "zh": "<h4 data-type=\"title\">高于 10 的进制下的乘法</h4>",
+      "text_en": "Multiplying in a Base Higher Than 10",
+      "text_zh": "高于 10 的进制下的乘法"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Division in Bases Other Than 10</h3>",
+      "zh": "<h3 data-type=\"title\">十进制以外的除法</h3>",
+      "text_en": "Division in Bases Other Than 10",
+      "text_zh": "十进制以外的除法"
+    },
+    {
+      "id": "para-00049",
+      "tag": "p",
+      "en": "<p id=\"para-00049\">Just as with the other operations, <span data-type=\"term\" id=\"term-00002\" group-by=\"d\">division in a base</span> other than 10, the process of division in a base other than 10 is the same as the process when working in base 10. For instance, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>72</mn><mo>÷</mo><mn>9</mn><mo>=</mo><mn>8</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>72</mn><mo>÷</mo><mn>9</mn><mo>=</mo><mn>8</mn></mrow></annotation-xml></semantics></math></span> because, we know that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>9</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>72</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>9</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>72</mn></mrow></annotation-xml></semantics></math></span>. So, for many division problems, we are simply looking to the multiplication table to identify the appropriate multiplication rule.</p>",
+      "zh": "<p id=\"para-00049\">与其他运算一样，<span data-type=\"term\" id=\"term-00002\" group-by=\"d\">非十进制下的除法</span>过程与十进制除法相同。例如 <math display=\"inline\"><semantics><mrow><mrow><mn>72</mn><mo>÷</mo><mn>9</mn><mo>=</mo><mn>8</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>72</mn><mo>÷</mo><mn>9</mn><mo>=</mo><mn>8</mn></mrow></annotation-xml></semantics></math>，因为 <math display=\"inline\"><semantics><mrow><mrow><mn>9</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>72</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>9</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>72</mn></mrow></annotation-xml></semantics></math>。因此，很多除法题只需查乘法表，找出相应的乘法规则即可。</p>",
+      "text_en": "Just as with the other operations, division in a base other than 10, the process of division in a base other than 10 is the same as the process when working in base 10. For instance, 72 ÷ 9 = 8 72 ÷ 9 = 8 because, we know that 9 × 8 = 72 9 × 8 = 72 . So, for many division problems, we are simply looking to the multiplication table to identify the appropriate multiplication rule.",
+      "text_zh": "与其他运算一样， 非十进制下的除法 过程与十进制除法相同。例如 72 ÷ 9 = 8 72 ÷ 9 = 8 ，因为 9 × 8 = 72 9 × 8 = 72 。因此，很多除法题只需查乘法表，找出相应的乘法规则即可。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Dividing with a Base Other Than 10</h4>",
+      "zh": "<h4 data-type=\"title\">非十进制下的除法</h4>",
+      "text_en": "Dividing with a Base Other Than 10",
+      "text_zh": "非十进制下的除法"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><msub><mrow><mn>14</mn></mrow><mn>6</mn></msub><mo>÷</mo><msub><mn>5</mn><mn>6</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow><mn>14</mn></mrow><mn>6</mn></msub><mo>÷</mo><msub><mn>5</mn><mn>6</mn></msub></mrow></annotation-xml></semantics></math>.</li>\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><mn>5</mn><msub><mi mathvariant=\"normal\">A</mi><mrow><mn>12</mn></mrow></msub><mo>÷</mo><msub><mn>7</mn><mrow><mn>12</mn></mrow></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>5</mn><msub><mi mathvariant=\"normal\">A</mi><mrow><mn>12</mn></mrow></msub><mo>÷</mo><msub><mn>7</mn><mrow><mn>12</mn></mrow></msub></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><msub><mrow><mn>14</mn></mrow><mn>6</mn></msub><mo>÷</mo><msub><mn>5</mn><mn>6</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow><mn>14</mn></mrow><mn>6</mn></msub><mo>÷</mo><msub><mn>5</mn><mn>6</mn></msub></mrow></annotation-xml></semantics></math>.</li>\n    <li>Calculate <math display=\"inline\"><semantics><mrow><mrow><mn>5</mn><msub><mi mathvariant=\"normal\">A</mi><mrow><mn>12</mn></mrow></msub><mo>÷</mo><msub><mn>7</mn><mrow><mn>12</mn></mrow></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>5</mn><msub><mi mathvariant=\"normal\">A</mi><mrow><mn>12</mn></mrow></msub><mo>÷</mo><msub><mn>7</mn><mrow><mn>12</mn></mrow></msub></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "Calculate 14 6 ÷ 5 6 14 6 ÷ 5 6 . Calculate 5 A 12 ÷ 7 12 5 A 12 ÷ 7 12",
+      "text_zh": "Calculate 14 6 ÷ 5 6 14 6 ÷ 5 6 . Calculate 5 A 12 ÷ 7 12 5 A 12 ÷ 7 12"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calculate <math alttext=\"{10_6} \\div {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>10</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">计算 <math alttext=\"{10_6} \\div {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>10</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "Calculate 10 6 ÷ 3 6",
+      "text_zh": "计算 10 6 ÷ 3 6"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calculate <math alttext=\"{50_{12}} \\div {{\\text{A}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>50</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 <math alttext=\"{50_{12}} \\div {{\\text{A}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>50</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Calculate 50 12 ÷ A 12 .",
+      "text_zh": "计算 50 12 ÷ A 12 。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Errors in Multiplying and Dividing in Bases Other Than Base 10</h3>",
+      "zh": "<h3 data-type=\"title\">十进制以外乘除法中的错误</h3>",
+      "text_en": "Errors in Multiplying and Dividing in Bases Other Than Base 10",
+      "text_zh": "十进制以外乘除法中的错误"
+    },
+    {
+      "id": "para-00051",
+      "tag": "p",
+      "en": "<p id=\"para-00051\">The types of errors encountered when multiplying and dividing in bases other than base 10 are the same as when adding and subtracting. They often involve applying base 10 rules or symbols to an arithmetic problem in a base other than base 10. The first type of error is using a symbol that is not in the symbol set for the base.</p>",
+      "zh": "<p id=\"para-00051\">十以外进制乘除法中遇到的错误类型与加减法相同，常把十进制规则或符号套用到非十进制的算术题上。第一类错误是使用了不属于该进制符号集的符号。</p>",
+      "text_en": "The types of errors encountered when multiplying and dividing in bases other than base 10 are the same as when adding and subtracting. They often involve applying base 10 rules or symbols to an arithmetic problem in a base other than base 10. The first type of error is using a symbol that is not in the symbol set for the base.",
+      "text_zh": "十以外进制乘除法中遇到的错误类型与加减法相同，常把十进制规则或符号套用到非十进制的算术题上。第一类错误是使用了不属于该进制符号集的符号。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying an Illegal Symbol in a Base Other Than Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">找出非十进制中的非法符号</h4>",
+      "text_en": "Identifying an Illegal Symbol in a Base Other Than Base 10",
+      "text_zh": "找出非十进制中的非法符号"
+    },
+    {
+      "id": "para-00052",
+      "tag": "p",
+      "en": "<p id=\"para-00052\">Explain the error in the following calculation, and determine the correct answer:</p>",
+      "zh": "<p id=\"para-00052\">说明下列计算中的错误，并求出正确答案：</p>",
+      "text_en": "Explain the error in the following calculation, and determine the correct answer:",
+      "text_zh": "说明下列计算中的错误，并求出正确答案："
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain the error in the following calculation and determine the correct answer:\n<math alttext=\"{13_4} × {21_4} = {54_4}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>13</mn>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n  <mo>×</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>21</mn>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>54</mn>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误，并求出正确答案：<br>\n<math alttext=\"{13_4} × {21_4} = {54_4}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>13</mn>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n  <mo>×</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>21</mn>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>54</mn>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "Explain the error in the following calculation and determine the correct answer: 13 4 × 21 4 = 54 4",
+      "text_zh": "说明下列计算中的错误，并求出正确答案： 13 4 × 21 4 = 54 4"
+    },
+    {
+      "id": "para-00055",
+      "tag": "p",
+      "en": "<p id=\"para-00055\">The second type of error is using a base 10 rule when the numbers are not in base 10. For instance, in base 17, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mn>6</mn><mrow><mn>17</mn></mrow></msub><mo>×</mo><msub><mn>9</mn><mrow><mn>17</mn></mrow></msub><mo>=</mo><msub><mrow><mn>54</mn></mrow><mrow><mn>17</mn></mrow></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mn>6</mn><mrow><mn>17</mn></mrow></msub><mo>×</mo><msub><mn>9</mn><mrow><mn>17</mn></mrow></msub><mo>=</mo><msub><mrow><mn>54</mn></mrow><mrow><mn>17</mn></mrow></msub></mrow></annotation-xml></semantics></math></span> would be incorrect, even though in base 10, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>6</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>54</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>6</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>54</mn></mrow></annotation-xml></semantics></math></span>. That rule doesn’t apply in base 17.</p>",
+      "zh": "<p id=\"para-00055\">第二类错误是在数字并非十进制时套用十进制规则。例如，在十七进制中，<math display=\"inline\"><semantics><mrow><mrow><msub><mn>6</mn><mrow><mn>17</mn></mrow></msub><mo>×</mo><msub><mn>9</mn><mrow><mn>17</mn></mrow></msub><mo>=</mo><msub><mrow><mn>54</mn></mrow><mrow><mn>17</mn></mrow></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mn>6</mn><mrow><mn>17</mn></mrow></msub><mo>×</mo><msub><mn>9</mn><mrow><mn>17</mn></mrow></msub><mo>=</mo><msub><mrow><mn>54</mn></mrow><mrow><mn>17</mn></mrow></msub></mrow></annotation-xml></semantics></math> 是错误的，尽管十进制下 <math display=\"inline\"><semantics><mrow><mrow><mn>6</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>54</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>6</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>54</mn></mrow></annotation-xml></semantics></math>。该规则在十七进制中不适用。</p>",
+      "text_en": "The second type of error is using a base 10 rule when the numbers are not in base 10. For instance, in base 17, 6 17 × 9 17 = 54 17 6 17 × 9 17 = 54 17 would be incorrect, even though in base 10, 6 × 9 = 54 6 × 9 = 54 . That rule doesn’t apply in base 17.",
+      "text_zh": "第二类错误是在数字并非十进制时套用十进制规则。例如，在十七进制中， 6 17 × 9 17 = 54 17 6 17 × 9 17 = 54 17 是错误的，尽管十进制下 6 × 9 = 54 6 × 9 = 54 。该规则在十七进制中不适用。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying an Error in Arithmetic in a Base Other Than Base 10</h4>",
+      "zh": "<h4 data-type=\"title\">找出非十进制算术中的错误</h4>",
+      "text_en": "Identifying an Error in Arithmetic in a Base Other Than Base 10",
+      "text_zh": "找出非十进制算术中的错误"
+    },
+    {
+      "id": "para-00056",
+      "tag": "p",
+      "en": "<p id=\"para-00056\">Explain the error in the following calculation. Determine the correct answer:</p>",
+      "zh": "<p id=\"para-00056\">说明下列计算中的错误，并求出正确答案：</p>",
+      "text_en": "Explain the error in the following calculation. Determine the correct answer:",
+      "text_zh": "说明下列计算中的错误，并求出正确答案："
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain the error in the following calculation. Determine the correct answer:\n<math alttext=\"{49_{14}} \\times {9_{14}} = {441_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>49</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>9</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>441</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误，并求出正确答案：<br>\n<math alttext=\"{49_{14}} \\times {9_{14}} = {441_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>49</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>9</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>441</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "Explain the error in the following calculation. Determine the correct answer: 49 14 × 9 14 = 441 14",
+      "text_zh": "说明下列计算中的错误，并求出正确答案： 49 14 × 9 14 = 441 14"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">To create the multiplication table for a given base, what should be used?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n要构造给定进制的乘法表，应使用什么？</div>",
+      "text_en": "To create the multiplication table for a given base, what should be used?",
+      "text_zh": "要构造给定进制的乘法表，应使用什么？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What are the differences between multiplying in base 10 and multiplying in a different base?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十进制乘法与不同进制下的乘法有何区别？</div>",
+      "text_en": "What are the differences between multiplying in base 10 and multiplying in a different base?",
+      "text_zh": "十进制乘法与不同进制下的乘法有何区别？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When dividing in a base other than base 10, what table is referenced?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n在十以外的进制下做除法时，要查哪张表？</div>",
+      "text_en": "When dividing in a base other than base 10, what table is referenced?",
+      "text_zh": "在十以外的进制下做除法时，要查哪张表？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute <math alttext=\"{32_{14}} \\div {4_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>32</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>4</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n计算 <math alttext=\"{32_{14}} \\div {4_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>32</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>4</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Compute 32 14 ÷ 4 14 .",
+      "text_zh": "计算 32 14 ÷ 4 14 。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How do you know an error has occurred in a base 5 multiplication question if the answer obtained was 28<sub>5</sub>?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n若五进制乘法题的答案为 28<sub>5</sub>，如何知道出了错？</div>",
+      "text_en": "How do you know an error has occurred in a base 5 multiplication question if the answer obtained was 28 5 ?",
+      "text_zh": "若五进制乘法题的答案为 28 5 ，如何知道出了错？"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What are two common ways to determine an error is committed when computing in s base other than base 10?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n在十以外的进制下计算时，判断出错的两种常见方法是什么？</div>",
+      "text_en": "What are two common ways to determine an error is committed when computing in s base other than base 10?",
+      "text_zh": "在十以外的进制下计算时，判断出错的两种常见方法是什么？"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 4.5 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">4.5 节练习</span></h3>",
+      "text_en": "Section 4.5 Exercises",
+      "text_zh": "4.5 节练习"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 5</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造五进制的乘法表。</div>",
+      "text_en": "base 5",
+      "text_zh": "构造五进制的乘法表。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 3</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造三进制的乘法表。</div>",
+      "text_en": "base 3",
+      "text_zh": "构造三进制的乘法表。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 16 (Hint: Use the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F.)</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造十六进制的乘法表（提示：使用数字 0、1、2、3、4、5、6、7、8、9、A、B、C、D、E、F）。</div>",
+      "text_en": "base 16 (Hint: Use the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F.)",
+      "text_zh": "构造十六进制的乘法表（提示：使用数字 0、1、2、3、4、5、6、7、8、9、A、B、C、D、E、F）。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">base 2</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n构造二进制的乘法表。</div>",
+      "text_en": "base 2",
+      "text_zh": "构造二进制的乘法表。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{4_6} \\times {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>4</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{4_6} \\times {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>4</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "4 6 × 3 6",
+      "text_zh": "4 6 × 3 6"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{14_6} \\times {5_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>14</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{14_6} \\times {5_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>14</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "14 6 × 5 6",
+      "text_zh": "14 6 × 5 6"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{31_6} \\times {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>31</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{31_6} \\times {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>31</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "31 6 × 3 6",
+      "text_zh": "31 6 × 3 6"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{43_6} \\times {34_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>43</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>34</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{43_6} \\times {34_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>43</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>34</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "43 6 × 34 6",
+      "text_zh": "43 6 × 34 6"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{532_6} \\times {23_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>532</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>23</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{532_6} \\times {23_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>532</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>23</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "532 6 × 23 6",
+      "text_zh": "532 6 × 23 6"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{254_6} \\times {143_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>254</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>143</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{254_6} \\times {143_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>254</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>143</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "254 6 × 143 6",
+      "text_zh": "254 6 × 143 6"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{20_6} \\div {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>20</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{20_6} \\div {3_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>20</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "20 6 ÷ 3 6",
+      "text_zh": "20 6 ÷ 3 6"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{23_5} \\div {5_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>23</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{23_5} \\div {5_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>23</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "23 5 ÷ 5 6",
+      "text_zh": "23 5 ÷ 5 6"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{5_{12}} \\times {6_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>6</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{5_{12}} \\times {6_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>6</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "5 12 × 6 12",
+      "text_zh": "5 12 × 6 12"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{3_{12}} \\times {{\\text{A}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{3_{12}} \\times {{\\text{A}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>3</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "3 12 × A 12",
+      "text_zh": "3 12 × A 12"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{34_{12}} \\times {7_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>34</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>7</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{34_{12}} \\times {7_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>34</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>7</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "34 12 × 7 12",
+      "text_zh": "34 12 × 7 12"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{76_{12}} \\times {{\\text{B}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>76</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>B</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{76_{12}} \\times {{\\text{B}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>76</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>B</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "76 12 × B 12",
+      "text_zh": "76 12 × B 12"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{59_{12}} \\times 1{{\\text{A}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>59</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mn>1</mn>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{59_{12}} \\times 1{{\\text{A}}_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>59</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mn>1</mn>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "59 12 × 1 A 12",
+      "text_zh": "59 12 × 1 A 12"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{\\text{A}}{1_{12}} \\times {36_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>A</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>36</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{\\text{A}}{1_{12}} \\times {36_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>A</mtext>\n  </mrow>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>36</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "A 1 12 × 36 12",
+      "text_zh": "A 1 12 × 36 12"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{53_{12}} \\div {9_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>53</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>9</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{53_{12}} \\div {9_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>53</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>9</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "53 12 ÷ 9 12",
+      "text_zh": "53 12 ÷ 9 12"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"2{{\\text{B}}_{12}} \\div {7_{12}}\">\n  <mn>2</mn>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>B</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>7</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"2{{\\text{B}}_{12}} \\div {7_{12}}\">\n  <mn>2</mn>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>B</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>7</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "2 B 12 ÷ 7 12",
+      "text_zh": "2 B 12 ÷ 7 12"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain two ways to detect an error in arithmetic in bases other than base 10.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明检出非十进制算术错误的两种办法。</div>",
+      "text_en": "Explain two ways to detect an error in arithmetic in bases other than base 10.",
+      "text_zh": "说明检出非十进制算术错误的两种办法。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain the error in the following calculation: <math alttext=\"{15_{12}} \\times {7_{12}} = {105_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>15</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>7</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>105</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：<math alttext=\"{15_{12}} \\times {7_{12}} = {105_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>15</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>7</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>105</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Explain the error in the following calculation: 15 12 × 7 12 = 105 12",
+      "text_zh": "说明下列计算中的错误： 15 12 × 7 12 = 105 12 。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain the error in the following calculation: <math alttext=\"{45_8} \\times {6_8} = {94_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>45</mn>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>6</mn>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>94</mn>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：<math alttext=\"{45_8} \\times {6_8} = {94_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>45</mn>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>6</mn>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>94</mn>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Explain the error in the following calculation: 45 8 × 6 8 = 94 8 .",
+      "text_zh": "说明下列计算中的错误： 45 8 × 6 8 = 94 8 。"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 10 multiplication, there are 100 multiplication rules plus a rule for carrying a number. How many multiplication rules are there for base 6?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十进制乘法有 100 条乘法规则，另有一条进位规则。六进制乘法有多少条规则？</div>",
+      "text_en": "In base 10 multiplication, there are 100 multiplication rules plus a rule for carrying a number. How many multiplication rules are there for base 6?",
+      "text_zh": "十进制乘法有 100 条乘法规则，另有一条进位规则。六进制乘法有多少条规则？"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 10 multiplication, there are 100 multiplication rules plus a rule for carrying a number. How many multiplication rules are there for base 14?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十进制乘法有 100 条乘法规则，另有一条进位规则。十四进制乘法有多少条规则？</div>",
+      "text_en": "In base 10 multiplication, there are 100 multiplication rules plus a rule for carrying a number. How many multiplication rules are there for base 14?",
+      "text_zh": "十进制乘法有 100 条乘法规则，另有一条进位规则。十四进制乘法有多少条规则？"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In base 10 multiplication, there are 100 multiplication rules plus a rule for carrying a number. How many multiplication rules are there for base 2?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n十进制乘法有 100 条乘法规则，另有一条进位规则。二进制乘法有多少条规则？</div>",
+      "text_en": "In base 10 multiplication, there are 100 multiplication rules plus a rule for carrying a number. How many multiplication rules are there for base 2?",
+      "text_zh": "十进制乘法有 100 条乘法规则，另有一条进位规则。二进制乘法有多少条规则？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider the answers from Exercise 24 and Exercise 26. Which base do you think would be more efficient: base 10, base 6, or base 2?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n结合第 24 题与第 26 题的答案，你认为哪种进制效率更高：十进制、六进制还是二进制？</div>",
+      "text_en": "Consider the answers from Exercise 24 and Exercise 26. Which base do you think would be more efficient: base 10, base 6, or base 2?",
+      "text_zh": "结合第 24 题与第 26 题的答案，你认为哪种进制效率更高：十进制、六进制还是二进制？"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{11_2} \\times {11_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>11</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>11</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{11_2} \\times {11_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>11</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>11</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "11 2 × 11 2",
+      "text_zh": "11 2 × 11 2"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{101_2} \\times {10_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>101</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>10</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{101_2} \\times {10_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>101</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>10</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "101 2 × 10 2",
+      "text_zh": "101 2 × 10 2"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{11011_2} \\times {1011_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>11011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{11011_2} \\times {1011_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>11011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "11011 2 × 1011 2",
+      "text_zh": "11011 2 × 1011 2"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{1011_2} \\times {1010101_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1010101</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{1011_2} \\times {1010101_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1010101</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "1011 2 × 1010101 2",
+      "text_zh": "1011 2 × 1010101 2"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Convert <math alttext=\"{1011_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math> and <math alttext=\"{1010101_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1010101</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math> to base 10. Then multiply those base 10 numbers. Next, convert the answer you got for Exercise 31 to base 10. Do these numbers match?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n把 <math alttext=\"{1011_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1011</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math> 和 <math alttext=\"{1010101_2}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>1010101</mn>\n      <mn>2</mn>\n    </msub>\n  </mrow>\n</math> 转换为十进制，再相乘这两个十进制数。接着把第 31 题的答案转换为十进制。这些数是否一致？</div>",
+      "text_en": "Convert 1011 2 and 1010101 2 to base 10. Then multiply those base 10 numbers. Next, convert the answer you got for Exercise 31 to base 10. Do these numbers match?",
+      "text_zh": "把 1011 2 和 1010101 2 转换为十进制，再相乘这两个十进制数。接着把第 31 题的答案转换为十进制。这些数是否一致？"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{19_{16}} \\times {5_{16}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>19</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{19_{16}} \\times {5_{16}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>19</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "19 16 × 5 16",
+      "text_zh": "19 16 × 5 16"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"3{{\\text{B}}_{16}} \\times {{\\text{A}}_{16}}\">\n  <mn>3</mn>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>B</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"3{{\\text{B}}_{16}} \\times {{\\text{A}}_{16}}\">\n  <mn>3</mn>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>B</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>A</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "3 B 16 × A 16",
+      "text_zh": "3 B 16 × A 16"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{25_{16}} \\times {16_{16}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>25</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>16</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{25_{16}} \\times {16_{16}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>25</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>16</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "25 16 × 16 16",
+      "text_zh": "25 16 × 16 16"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{{\\text{C}}_{16}} \\div {4_{16}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>C</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>4</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"{{\\text{C}}_{16}} \\div {4_{16}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>C</mtext>\n      </mrow>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>÷<!-- &#247; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>4</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>16</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "C 16 ÷ 4 16",
+      "text_zh": "C 16 ÷ 4 16"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{43_5} \\times {32_5} = {126_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>43</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>32</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>126</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：<math alttext=\"{43_5} \\times {32_5} = {126_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>43</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>32</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>126</mn>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "43 5 × 32 5 = 126 5",
+      "text_zh": "说明下列计算中的错误： 43 5 × 32 5 = 126 5 。"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"{5_{14}} \\times {9_{14}} = {45_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>9</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>45</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n说明下列计算中的错误：<math alttext=\"{5_{14}} \\times {9_{14}} = {45_{14}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>5</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>×<!-- &#215; --></mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>9</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mn>45</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>14</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "5 14 × 9 14 = 45 14",
+      "text_zh": "说明下列计算中的错误： 5 14 × 9 14 = 45 14 。"
+    }
+  ]
+}
