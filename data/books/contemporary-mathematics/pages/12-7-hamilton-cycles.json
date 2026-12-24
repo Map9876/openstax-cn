@@ -1,0 +1,711 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "12-7-hamilton-cycles",
+  "title": {
+    "en": "12.7 Hamilton Cycles",
+    "zh": "12.7 哈密顿圈"
+  },
+  "chapter": "",
+  "chapter_title": "12 Graph Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/12-7-hamilton-cycles",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-12-7-hamilton-cycles",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.7 Hamilton Cycles</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.7 哈密顿圈</span></h2>",
+      "text_en": " 12.7 Hamilton Cycles",
+      "text_zh": "12.7 哈密顿圈"
+    },
+    {
+      "id": "page_326f21f4-0eaf-4ac7-8de9-22a71b149308_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_326f21f4-0eaf-4ac7-8de9-22a71b149308_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Hamilton Cycles</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_326f21f4-0eaf-4ac7-8de9-22a71b149308_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">哈密顿圈</span></h2>",
+      "text_en": "12.7 Hamilton Cycles",
+      "text_zh": "12.7 哈密顿圈"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A 3D model of an icosahedron.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A 3D model of an icosahedron.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/12cacfbd51c01de4906b16ea40ce397e8e1f69ee\" data-media-type=\"image/jpg\" alt=\"A 3D model of an icosahedron.\" width=\"800\" height=\"600\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/12cacfbd51c01de4906b16ea40ce397e8e1f69ee\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.155</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The symmetries of an icosahedron, with 30 edges, 20 faces, and 12 vertices, can be analyzed using graph theory. (credit: \"Really big icosahedron\" by Clayton Shonkwiler/Wikimedia, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"二十面体的三维模型。\">\n    <button type=\"button\" aria-label=\"点击放大图像：二十面体的三维模型。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/12cacfbd51c01de4906b16ea40ce397e8e1f69ee\" data-media-type=\"image/jpg\" alt=\"二十面体的三维模型。\" width=\"800\" height=\"600\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/12cacfbd51c01de4906b16ea40ce397e8e1f69ee\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.155</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">二十面体有 30 条棱、20 个面和 12 个顶点，其对称性可用图论分析。（来源：“Really big icosahedron”，Clayton Shonkwiler/Wikimedia，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.155 The symmetries of an icosahedron, with 30 edges, 20 faces, and 12 vertices, can be analyzed using graph theory. (credit: \"Really big icosahedron\" by Clayton Shonkwiler/Wikimedia, CC BY 2.0)",
+      "text_zh": "图 12.155 二十面体有 30 条棱、20 个面和 12 个顶点，其对称性可用图论分析。（来源：“Really big icosahedron”，Clayton Shonkwiler/Wikimedia，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Describe and identify Hamilton cycles.</li>\n    <li>Compute the number of Hamilton cycles in a complete graph.</li>\n    <li>Apply and evaluate weighted graphs.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    <li>描述并识别哈密顿圈。</li>\n    <li>计算完全图中哈密顿圈的个数。</li>\n    <li>应用并评估赋权图。</li></ol>",
+      "text_en": "Describe and identify Hamilton cycles. Compute the number of Hamilton cycles in a complete graph. Apply and evaluate weighted graphs.",
+      "text_zh": "描述并识别哈密顿圈。 计算完全图中哈密顿圈的个数。 应用并评估赋权图。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In <a href=\"12-5-euler-circuits\" aria-label=\"Go to Euler Circuits\" data-page-slug=\"12-5-euler-circuits\" data-page-uuid=\"9c8c0bf6-458e-4fa5-87dc-94bee753c6d2\" data-page-fragment=\"sect-00001\">Euler Circuits</a> and <a href=\"12-6-euler-trails\" aria-label=\"Go to Euler Trails\" data-page-slug=\"12-6-euler-trails\" data-page-uuid=\"c333dfa4-3c6d-4797-9af1-eef814231f09\" data-page-fragment=\"sect-00001\">Euler Trails</a>, we looked for circuits and paths that visited each <em data-effect=\"italics\">edge</em> of a graph exactly once. In this section, we will look for circuits that visit each <em data-effect=\"italics\">vertex</em> exactly once. Like many concepts in graph theory, the idea of a circuit that visits each vertex once was inspired by games and puzzles. As early as the 9th century, Indian and Islamic intellectuals wondered whether it was possible for a knight to visit every space on a chess board of a given size, which is equivalent to visiting every vertex of a graph that represents the chess board.</p>",
+      "zh": "<p id=\"para-00002\">在<a href=\"12-5-euler-circuits\" aria-label=\"前往 欧拉回路\" data-page-slug=\"12-5-euler-circuits\" data-page-uuid=\"9c8c0bf6-458e-4fa5-87dc-94bee753c6d2\" data-page-fragment=\"sect-00001\">欧拉回路</a>与<a href=\"12-6-euler-trails\" aria-label=\"前往 欧拉迹\" data-page-slug=\"12-6-euler-trails\" data-page-uuid=\"c333dfa4-3c6d-4797-9af1-eef814231f09\" data-page-fragment=\"sect-00001\">欧拉迹</a>中，我们寻找的是恰好经过图中每条<em data-effect=\"italics\">边</em>一次的回路或迹。本节则要寻找恰好经过每个<em data-effect=\"italics\">顶点</em>一次的回路。与图论中许多概念一样，“经过每个顶点一次的回路”这一想法也源于游戏与谜题。早在 9 世纪，印度和伊斯兰学者就思考过：骑士能否走遍给定大小棋盘上的每一格？这等价于访问表示棋盘的图中的每一个顶点。</p>",
+      "text_en": "In Euler Circuits and Euler Trails , we looked for circuits and paths that visited each edge of a graph exactly once. In this section, we will look for circuits that visit each vertex exactly once. Like many concepts in graph theory, the idea of a circuit that visits each vertex once was inspired by games and puzzles. As early as the 9th century, Indian and Islamic intellectuals wondered whether it was possible for a knight to visit every space on a chess board of a given size, which is equivalent to visiting every vertex of a graph that represents the chess board.",
+      "text_zh": "在 欧拉回路 与 欧拉迹 中，我们寻找的是恰好经过图中每条 边 一次的回路或迹。本节则要寻找恰好经过每个 顶点 一次的回路。与图论中许多概念一样，“经过每个顶点一次的回路”这一想法也源于游戏与谜题。早在 9 世纪，印度和伊斯兰学者就思考过：骑士能否走遍给定大小棋盘上的每一格？这等价于访问表示棋盘的图中的每一个顶点。"
+    },
+    {
+      "id": "para-00067",
+      "tag": "p",
+      "en": "<p id=\"para-00067\">In 1857, a mathematician named William Rowan Hamilton invented a puzzle in which players were asked to find a route along the edges of a dodecahedron (see <a href=\"12-7-hamilton-cycles#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.156\">Figure 12.156</a>), which visited every vertex exactly once. Let’s explore how graph theory provides insight into these games as well as practical applications such as the Traveling Salesperson Problem.</p>",
+      "zh": "<p id=\"para-00067\">1857 年，数学家威廉·罗恩·哈密顿发明了一道谜题，要求玩家沿十二面体的棱（见 <a href=\"12-7-hamilton-cycles#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 12.156\">图 12.156</a>）找出一条恰好经过每个顶点一次的路径。下面探讨图论如何为这类游戏以及旅行推销员问题等实际应用提供洞察。</p>",
+      "text_en": "In 1857, a mathematician named William Rowan Hamilton invented a puzzle in which players were asked to find a route along the edges of a dodecahedron (see Figure 12.156 ), which visited every vertex exactly once. Let’s explore how graph theory provides insight into these games as well as practical applications such as the Traveling Salesperson Problem.",
+      "text_zh": "1857 年，数学家威廉·罗恩·哈密顿发明了一道谜题，要求玩家沿十二面体的棱（见 图 12.156 ）找出一条恰好经过每个顶点一次的路径。下面探讨图论如何为这类游戏以及旅行推销员问题等实际应用提供洞察。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A 3D illustration of a truncated icosahedron, a polyhedron with pentagonal and hexagonal faces, rendered in shades of gray and blue.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A 3D illustration of a truncated icosahedron, a polyhedron with pentagonal and hexagonal faces, rendered in shades of gray and blue.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5e476bc552fd9d6db7ff0044197d8ee97040a0f4\" data-media-type=\"image/png\" alt=\"A 3D illustration of a truncated icosahedron, a polyhedron with pentagonal and hexagonal faces, rendered in shades of gray and blue.\" width=\"404\" height=\"397\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5e476bc552fd9d6db7ff0044197d8ee97040a0f4\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.156</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A Dodecahedron</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"截角二十面体的三维示意图，是由五边形和六边形面组成的多面体，以灰蓝色渲染。\">\n    <button type=\"button\" aria-label=\"点击放大图像：截角二十面体的三维示意图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5e476bc552fd9d6db7ff0044197d8ee97040a0f4\" data-media-type=\"image/png\" alt=\"截角二十面体的三维示意图。\" width=\"404\" height=\"397\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5e476bc552fd9d6db7ff0044197d8ee97040a0f4\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.156</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">十二面体</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.156 A Dodecahedron",
+      "text_zh": "图 12.156 十二面体"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Hamilton’s Puzzle</h3>",
+      "zh": "<h3 data-type=\"title\">哈密顿的谜题</h3>",
+      "text_en": "Hamilton’s Puzzle",
+      "text_zh": "哈密顿的谜题"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Before we look at the solution to Hamilton's puzzle, let’s review some vocabulary we used in <a href=\"12-7-hamilton-cycles#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.157\">Figure 12.157</a>. It will be helpful to remember that directed cycle is a type of circuit that doesn’t repeat any edges or vertices.</p>",
+      "zh": "<p id=\"para-00003\">在看哈密顿谜题的解法之前，先回顾 <a href=\"12-7-hamilton-cycles#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 12.157\">图 12.157</a> 中的术语。记住：有向圈是不重复任何边或顶点的一类回路，这会很有帮助。</p>",
+      "text_en": "Before we look at the solution to Hamilton's puzzle, let’s review some vocabulary we used in Figure 12.157 . It will be helpful to remember that directed cycle is a type of circuit that doesn’t repeat any edges or vertices.",
+      "text_zh": "在看哈密顿谜题的解法之前，先回顾 图 12.157 中的术语。记住：有向圈是不重复任何边或顶点的一类回路，这会很有帮助。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three concentric ovals represent directed cycles, circuits, and closed walks. The first (inner) oval labeled directed cycles (closed paths) reads, no repeated edges or vertices. The second oval labeled circuits (closed talks) reads, no repeated edges. The third oval is labeled closed walks.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three concentric ovals represent directed cycles, circuits, and closed walks. The first (inner) oval labeled directed cycles (closed paths) reads, no repeated edges or vertices. The second oval labeled circuits (closed talks) reads, no repeated edges. The third oval is labeled closed walks.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/167bd138f3c6843c01667b90acdc430a8155a8e7\" data-media-type=\"image/png\" alt=\"Three concentric ovals represent directed cycles, circuits, and closed walks. The first (inner) oval labeled directed cycles (closed paths) reads, no repeated edges or vertices. The second oval labeled circuits (closed talks) reads, no repeated edges. The third oval is labeled closed walks.\" width=\"904\" height=\"622\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/167bd138f3c6843c01667b90acdc430a8155a8e7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.157</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Closed Walks, Circuits, and Directed Cycles</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三个同心椭圆表示有向圈、回路和闭游走。最内层标为有向圈（闭路），不重复边或顶点；中层标为回路（闭迹），不重复边；最外层标为闭游走。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三个同心椭圆表示有向圈、回路和闭游走。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/167bd138f3c6843c01667b90acdc430a8155a8e7\" data-media-type=\"image/png\" alt=\"三个同心椭圆表示有向圈、回路和闭游走。\" width=\"904\" height=\"622\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/167bd138f3c6843c01667b90acdc430a8155a8e7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.157</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">闭游走、回路与有向圈</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.157 Closed Walks, Circuits, and Directed Cycles",
+      "text_zh": "图 12.157 闭游走、回路与有向圈"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">The goal of Hamilton's puzzle was to find a route along the edges of the dodecahedron, which visits each vertex exactly once. A dodecahedron is a three-dimensional space figure with faces that are all pentagons as we saw in <a href=\"12-7-hamilton-cycles#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.156\">Figure 12.156</a>.</p>",
+      "zh": "<p id=\"para-00004\">哈密顿谜题的目标是在十二面体的棱上找出一条恰好经过每个顶点一次的路径。如 <a href=\"12-7-hamilton-cycles#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 12.156\">图 12.156</a> 所示，十二面体是每个面均为五边形的三维立体图形。</p>",
+      "text_en": "The goal of Hamilton's puzzle was to find a route along the edges of the dodecahedron, which visits each vertex exactly once. A dodecahedron is a three-dimensional space figure with faces that are all pentagons as we saw in Figure 12.156 .",
+      "text_zh": "哈密顿谜题的目标是在十二面体的棱上找出一条恰好经过每个顶点一次的路径。如 图 12.156 所示，十二面体是每个面均为五边形的三维立体图形。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Since it is easier to visualize two dimensions rather than three, we will flatten out the dodecahedron and look at the edges and vertices on a flat surface. Graph <em data-effect=\"italics\">A</em> in <a href=\"12-7-hamilton-cycles#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 12.158\">Figure 12.158</a> shows a two-dimensional graph of the edges and vertices, and Graph <em data-effect=\"italics\">B</em> shows an untangled version of Graph <em data-effect=\"italics\">A</em> in which no edges are crossing. Graph <em data-effect=\"italics\">B</em> in <a href=\"12-7-hamilton-cycles#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 12.158\">Figure 12.158</a> is very similar to the design of the game board that Hamilton invented for his puzzle.</p>",
+      "zh": "<p id=\"para-00005\">由于想象二维比三维更容易，我们把十二面体摊平，观察平面上的边与顶点。<a href=\"12-7-hamilton-cycles#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 12.158\">图 12.158</a> 中的图 <em data-effect=\"italics\">A</em> 是边与顶点的二维图，图 <em data-effect=\"italics\">B</em> 则是将图 <em data-effect=\"italics\">A</em> 解开交缠、使边互不相交后的版本。图 <em data-effect=\"italics\">B</em> 与哈密顿为谜题设计的棋盘非常相似。</p>",
+      "text_en": "Since it is easier to visualize two dimensions rather than three, we will flatten out the dodecahedron and look at the edges and vertices on a flat surface. Graph A in Figure 12.158 shows a two-dimensional graph of the edges and vertices, and Graph B shows an untangled version of Graph A in which no edges are crossing. Graph B in Figure 12.158 is very similar to the design of the game board that Hamilton invented for his puzzle.",
+      "text_zh": "由于想象二维比三维更容易，我们把十二面体摊平，观察平面上的边与顶点。 图 12.158 中的图 A 是边与顶点的二维图，图 B 则是将图 A 解开交缠、使边互不相交后的版本。图 B 与哈密顿为谜题设计的棋盘非常相似。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <div class=\"os-table\" id=\"table-00003\"><table class=\"unnumbered\" data-summary=\" \" data-id=\"table-00003\" role=\"presentation\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00012\"><figure class=\"unnumbered\" data-id=\"fig-00012\">\n    <span data-type=\"media\" data-alt=\"Two graphs are labeled graph A and graph B. Graph A highlights the edges of a dodecahedron. Graph B highlights the vertices of a dodecahedron.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs are labeled graph A and graph B. Graph A highlights the edges of a dodecahedron. Graph B highlights the vertices of a dodecahedron.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/696d798ccf85c2fed6a9ea89f992e60373c9a246\" data-media-type=\"image/png\" alt=\"Two graphs are labeled graph A and graph B. Graph A highlights the edges of a dodecahedron. Graph B highlights the vertices of a dodecahedron.\" width=\"480\" height=\"568\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/696d798ccf85c2fed6a9ea89f992e60373c9a246\"></button>\n    </span>\n    </figure></div>\n    </td>\n    <td><div class=\"os-figure\" id=\"fig-00025\"><figure class=\"unnumbered\" data-id=\"fig-00025\">\n    <span data-type=\"media\" data-alt=\"Two figures. The first figure is a 2 D view of a dodecahedron. The edges are highlighted. The second figure is a 3 D view of a dodecahedron. The edges in the front face are highlighted.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two figures. The first figure is a 2 D view of a dodecahedron. The edges are highlighted. The second figure is a 3 D view of a dodecahedron. The edges in the front face are highlighted.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/200d5c972448b0ed738daf9e4ddb17ec9b18d8a4\" data-media-type=\"image/png\" alt=\"Two figures. The first figure is a 2 D view of a dodecahedron. The edges are highlighted. The second figure is a 3 D view of a dodecahedron. The edges in the front face are highlighted.\" width=\"84\" height=\"17\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/200d5c972448b0ed738daf9e4ddb17ec9b18d8a4\"></button>\n    </span>\n    </figure></div> Untangle graph</td>\n    <td><div class=\"os-figure\" id=\"fig-00026\"><figure class=\"unnumbered\" data-id=\"fig-00026\">\n    <span data-type=\"media\" data-alt=\"Two graphs are labeled graph A and graph B. Graph A highlights the edges of a dodecahedron. Graph B highlights the vertices of a dodecahedron.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs are labeled graph A and graph B. Graph A highlights the edges of a dodecahedron. Graph B highlights the vertices of a dodecahedron.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c3a61a6078d28a6f1301709932508bec29f32af4\" data-media-type=\"image/png\" alt=\"Two graphs are labeled graph A and graph B. Graph A highlights the edges of a dodecahedron. Graph B highlights the vertices of a dodecahedron.\" width=\"509\" height=\"560\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c3a61a6078d28a6f1301709932508bec29f32af4\"></button>\n    </span>\n    </figure></div></td>\n    </tr>\n    </tbody></table></div>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.158</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of Edges and Vertices of Dodecahedron</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <div class=\"os-table\" id=\"table-00003\"><table class=\"unnumbered\" data-summary=\" \" data-id=\"table-00003\" role=\"presentation\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00012\"><figure class=\"unnumbered\" data-id=\"fig-00012\">\n    <span data-type=\"media\" data-alt=\"两个图，标为图 A 与图 B。图 A 突出十二面体的边，图 B 突出十二面体的顶点。\">\n    <button type=\"button\" aria-label=\"点击放大图像：两个图，标为图 A 与图 B，分别突出十二面体的边与顶点。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/696d798ccf85c2fed6a9ea89f992e60373c9a246\" data-media-type=\"image/png\" alt=\"两个图，标为图 A 与图 B，分别突出十二面体的边与顶点。\" width=\"480\" height=\"568\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/696d798ccf85c2fed6a9ea89f992e60373c9a246\"></button>\n    </span>\n    </figure></div>\n    </td>\n    <td><div class=\"os-figure\" id=\"fig-00025\"><figure class=\"unnumbered\" data-id=\"fig-00025\">\n    <span data-type=\"media\" data-alt=\"两幅图：第一幅是十二面体的二维视图并突出边，第二幅是三维视图并突出前面上的边。\">\n    <button type=\"button\" aria-label=\"点击放大图像：十二面体的二维与三维视图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/200d5c972448b0ed738daf9e4ddb17ec9b18d8a4\" data-media-type=\"image/png\" alt=\"十二面体的二维与三维视图。\" width=\"84\" height=\"17\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/200d5c972448b0ed738daf9e4ddb17ec9b18d8a4\"></button>\n    </span>\n    </figure></div> 解开交缠</td>\n    <td><div class=\"os-figure\" id=\"fig-00026\"><figure class=\"unnumbered\" data-id=\"fig-00026\">\n    <span data-type=\"media\" data-alt=\"两个图，标为图 A 与图 B。图 A 突出十二面体的边，图 B 突出十二面体的顶点。\">\n    <button type=\"button\" aria-label=\"点击放大图像：两个图，标为图 A 与图 B，分别突出十二面体的边与顶点。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c3a61a6078d28a6f1301709932508bec29f32af4\" data-media-type=\"image/png\" alt=\"两个图，标为图 A 与图 B，分别突出十二面体的边与顶点。\" width=\"509\" height=\"560\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c3a61a6078d28a6f1301709932508bec29f32af4\"></button>\n    </span>\n    </figure></div></td>\n    </tr>\n    </tbody></table></div>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.158</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">十二面体的边与顶点图</span>\n</figcaption></figure></div>",
+      "text_en": "Untangle graph Figure 12.158 Graph of Edges and Vertices of Dodecahedron",
+      "text_zh": "解开交缠 图 12.158 十二面体的边与顶点图"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">We can see that this is a planar graph because it can be “untangled.” In order to solve Hamilton’s puzzle, we need to find a circuit that visits every vertex once. A solution is shown in <a href=\"12-7-hamilton-cycles#fig-00027\" class=\"autogenerated-content\" aria-label=\"View Figure 12.159\">Figure 12.159</a>.</p>",
+      "zh": "<p id=\"para-00006\">可见这是一个平面图，因为它可以被“解开交缠”。为解决哈密顿谜题，需要找出一条恰好访问每个顶点一次的回路，其一个解见 <a href=\"12-7-hamilton-cycles#fig-00027\" class=\"autogenerated-content\" aria-label=\"查看图 12.159\">图 12.159</a>。</p>",
+      "text_en": "We can see that this is a planar graph because it can be “untangled.” In order to solve Hamilton’s puzzle, we need to find a circuit that visits every vertex once. A solution is shown in Figure 12.159 .",
+      "text_zh": "可见这是一个平面图，因为它可以被“解开交缠”。为解决哈密顿谜题，需要找出一条恰好访问每个顶点一次的回路，其一个解见 图 12.159 。"
+    },
+    {
+      "id": "fig-00027",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00027\"><figure data-id=\"fig-00027\" class=\"ui-has-child-figcaption\">\n    <div class=\"os-table\" id=\"table-00004\"><table class=\"unnumbered\" data-summary=\" \" data-id=\"table-00004\" role=\"presentation\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00028\"><figure class=\"unnumbered\" data-id=\"fig-00028\">\n    <span data-type=\"media\" data-alt=\"A 2 D view of a dodecahedron. The edges are highlighted.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A 2 D view of a dodecahedron. The edges are highlighted.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e489b6c8a7d5b96b38e1571e138900f1fbe827ac\" data-media-type=\"image/png\" alt=\"A 2 D view of a dodecahedron. The edges are highlighted.\" width=\"495\" height=\"472\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e489b6c8a7d5b96b38e1571e138900f1fbe827ac\"></button>\n    </span>\n    </figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00029\"><figure class=\"unnumbered\" data-id=\"fig-00029\">\n    <span data-type=\"media\" data-alt=\"An arrow pointing to the right.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An arrow pointing to the right.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b36627abc014561d8d54b569c2e8d229ccad0b93\" data-media-type=\"image/png\" alt=\"An arrow pointing to the right.\" width=\"84\" height=\"18\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b36627abc014561d8d54b569c2e8d229ccad0b93\"></button>\n    </span>\n    </figure></div> In three Dimensions</td>\n    <td>&gt;<div class=\"os-figure\" id=\"fig-00030\"><figure class=\"unnumbered\" data-id=\"fig-00030\">\n    <span data-type=\"media\" data-alt=\"Two figures. The first figure is a 2 D view of a dodecahedron. The edges are highlighted. The second figure is a 3 D view of a dodecahedron. The edges in the front face are highlighted.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two figures. The first figure is a 2 D view of a dodecahedron. The edges are highlighted. The second figure is a 3 D view of a dodecahedron. The edges in the front face are highlighted.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cb9aa8c72acae5a68cf74e543d2f6abac94df261\" data-media-type=\"image/png\" alt=\"Two figures. The first figure is a 2 D view of a dodecahedron. The edges are highlighted. The second figure is a 3 D view of a dodecahedron. The edges in the front face are highlighted.\" width=\"512\" height=\"468\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cb9aa8c72acae5a68cf74e543d2f6abac94df261\"></button>\n    </span>\n    </figure></div></td>\n    </tr>\n    </tbody></table></div>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.159</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A Solution to Hamilton’s Puzzle</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00027\"><figure data-id=\"fig-00027\" class=\"ui-has-child-figcaption\">\n    <div class=\"os-table\" id=\"table-00004\"><table class=\"unnumbered\" data-summary=\" \" data-id=\"table-00004\" role=\"presentation\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00028\"><figure class=\"unnumbered\" data-id=\"fig-00028\">\n    <span data-type=\"media\" data-alt=\"十二面体的二维视图，棱被高亮。\">\n    <button type=\"button\" aria-label=\"点击放大图像：十二面体的二维视图，棱被高亮。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e489b6c8a7d5b96b38e1571e138900f1fbe827ac\" data-media-type=\"image/png\" alt=\"十二面体的二维视图，棱被高亮。\" width=\"495\" height=\"472\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e489b6c8a7d5b96b38e1571e138900f1fbe827ac\"></button>\n    </span>\n    </figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00029\"><figure class=\"unnumbered\" data-id=\"fig-00029\">\n    <span data-type=\"media\" data-alt=\"指向右方的箭头。\">\n    <button type=\"button\" aria-label=\"点击放大图像：指向右方的箭头。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b36627abc014561d8d54b569c2e8d229ccad0b93\" data-media-type=\"image/png\" alt=\"指向右方的箭头。\" width=\"84\" height=\"18\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b36627abc014561d8d54b569c2e8d229ccad0b93\"></button>\n    </span>\n    </figure></div> 三维视图</td>\n    <td>&gt;<div class=\"os-figure\" id=\"fig-00030\"><figure class=\"unnumbered\" data-id=\"fig-00030\">\n    <span data-type=\"media\" data-alt=\"两幅图：第一幅为十二面体二维视图并高亮棱，第二幅为三维视图并高亮前面上的棱。\">\n    <button type=\"button\" aria-label=\"点击放大图像：十二面体的二维与三维视图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cb9aa8c72acae5a68cf74e543d2f6abac94df261\" data-media-type=\"image/png\" alt=\"十二面体的二维与三维视图。\" width=\"512\" height=\"468\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cb9aa8c72acae5a68cf74e543d2f6abac94df261\"></button>\n    </span>\n    </figure></div></td>\n    </tr>\n    </tbody></table></div>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.159</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">哈密顿谜题的一个解</span>\n</figcaption></figure></div>",
+      "text_en": "In three Dimensions &gt; Figure 12.159 A Solution to Hamilton’s Puzzle",
+      "text_zh": "三维视图 &gt; 图 12.159 哈密顿谜题的一个解"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">A circuit that doesn’t repeat any vertices, like the one in <a href=\"12-7-hamilton-cycles#fig-00027\" class=\"autogenerated-content\" aria-label=\"View Figure 12.159\">Figure 12.159</a>, is called a directed cycle. So, we can most accurately say that Hamilton’s puzzle asks us to find a directed cycle that visits every vertex in a graph exactly once. Because Hamilton created and solved this puzzle, these special circuits were named <span data-type=\"term\" id=\"term-00001\" group-by=\"H\">Hamilton cycles</span>, or <span data-type=\"term\" id=\"term-00002\" group-by=\"H\">Hamilton circuits</span>.</p>",
+      "zh": "<p id=\"para-00007\">像 <a href=\"12-7-hamilton-cycles#fig-00027\" class=\"autogenerated-content\" aria-label=\"查看图 12.159\">图 12.159</a> 中不重复任何顶点的回路称为有向圈。因此，更准确地说，哈密顿谜题要求我们找出一个恰好访问图中每个顶点一次的有向圈。由于哈密顿提出并解决了这道谜题，这类特殊回路被命名为<span data-type=\"term\" id=\"term-00001\" group-by=\"H\">哈密顿圈</span>或<span data-type=\"term\" id=\"term-00002\" group-by=\"H\">哈密顿回路</span>。</p>",
+      "text_en": "A circuit that doesn’t repeat any vertices, like the one in Figure 12.159 , is called a directed cycle. So, we can most accurately say that Hamilton’s puzzle asks us to find a directed cycle that visits every vertex in a graph exactly once. Because Hamilton created and solved this puzzle, these special circuits were named Hamilton cycles , or Hamilton circuits .",
+      "text_zh": "像 图 12.159 中不重复任何顶点的回路称为有向圈。因此，更准确地说，哈密顿谜题要求我们找出一个恰好访问图中每个顶点一次的有向圈。由于哈密顿提出并解决了这道谜题，这类特殊回路被命名为 哈密顿圈 或 哈密顿回路 。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Icosian Game</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">二十面体游戏</span></h4>",
+      "text_en": "Icosian Game",
+      "text_zh": "二十面体游戏"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Hamilton Cycles vs. Euler Circuits</h3>",
+      "zh": "<h3 data-type=\"title\">哈密顿圈与欧拉回路</h3>",
+      "text_en": "Hamilton Cycles vs. Euler Circuits",
+      "text_zh": "哈密顿圈与欧拉回路"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Let’s practice naming and identifying Hamilton cycles, as well as distinguishing them from Euler circuits. It is important to remember that Euler circuits visit all edges without repetition, while Hamilton cycles visit all vertices without repetition. Hamilton cycles are named by their vertices just like all circuits. An example is given in <a href=\"12-7-hamilton-cycles#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.160\">Figure 12.160</a>.</p>",
+      "zh": "<p id=\"para-00008\">下面练习命名和识别哈密顿圈，并区分它与欧拉回路。重要的是要记住：欧拉回路不重复地访问所有边，而哈密顿圈不重复地访问所有顶点。与所有回路一样，哈密顿圈也用其顶点命名。<a href=\"12-7-hamilton-cycles#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 12.160\">图 12.160</a> 给出一个例子。</p>",
+      "text_en": "Let’s practice naming and identifying Hamilton cycles, as well as distinguishing them from Euler circuits. It is important to remember that Euler circuits visit all edges without repetition, while Hamilton cycles visit all vertices without repetition. Hamilton cycles are named by their vertices just like all circuits. An example is given in Figure 12.160 .",
+      "text_zh": "下面练习命名和识别哈密顿圈，并区分它与欧拉回路。重要的是要记住：欧拉回路不重复地访问所有边，而哈密顿圈不重复地访问所有顶点。与所有回路一样，哈密顿圈也用其顶点命名。 图 12.160 给出一个例子。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs. The first graph, graph Z has four vertices: a, b, c, and d. The edges connect a b, b c, c d, d a, and a c. The second graph directed edges from a to b, b to c, c to d, and d to a. A dashed line connects a to c.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs. The first graph, graph Z has four vertices: a, b, c, and d. The edges connect a b, b c, c d, d a, and a c. The second graph directed edges from a to b, b to c, c to d, and d to a. A dashed line connects a to c.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/147c12d974b76d15fbb20cd98329b230c8e7c3e2\" data-media-type=\"image/png\" alt=\"Two graphs. The first graph, graph Z has four vertices: a, b, c, and d. The edges connect a b, b c, c d, d a, and a c. The second graph directed edges from a to b, b to c, c to d, and d to a. A dashed line connects a to c.\" width=\"674\" height=\"362\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/147c12d974b76d15fbb20cd98329b230c8e7c3e2\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.160</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Hamilton Cycle in Graph <em data-effect=\"italics\">Z</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"两个图。第一个图 Z 有四个顶点 a、b、c、d，边为 a b、b c、c d、d a、a c。第二个图的有向边为 a→b、b→c、c→d、d→a，虚线连接 a 与 c。\">\n    <button type=\"button\" aria-label=\"点击放大图像：两个图，展示图 Z 中的一条哈密顿圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/147c12d974b76d15fbb20cd98329b230c8e7c3e2\" data-media-type=\"image/png\" alt=\"两个图，展示图 Z 中的一条哈密顿圈。\" width=\"674\" height=\"362\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/147c12d974b76d15fbb20cd98329b230c8e7c3e2\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.160</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">Z</em> 中的哈密顿圈</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.160 Hamilton Cycle in Graph Z",
+      "text_zh": "图 12.160 图 Z 中的哈密顿圈"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Notice that the Hamilton cycle <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> for Graph <em data-effect=\"italics\">Z</em> in <a href=\"12-7-hamilton-cycles#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.160\">Figure 12.160</a> is NOT an Euler circuit, because it does not visit edge <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi mathvariant=\"italic\">ac</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi mathvariant=\"italic\">ac</mi></annotation-xml></semantics></math></span>. Some Hamilton cycles are also Euler circuits while some are not, and some Euler circuits are Hamilton cycles while some are not.</p>",
+      "zh": "<p id=\"para-00009\">注意，<a href=\"12-7-hamilton-cycles#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 12.160\">图 12.160</a> 中图 <em data-effect=\"italics\">Z</em> 的哈密顿圈 <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> 并<strong>不是</strong>欧拉回路，因为它没有经过边 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi mathvariant=\"italic\">ac</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi mathvariant=\"italic\">ac</mi></annotation-xml></semantics></math></span>。有些哈密顿圈也是欧拉回路，有些则不是；同样，有些欧拉回路是哈密顿圈，有些则不是。</p>",
+      "text_en": "Notice that the Hamilton cycle a → b → c → d for Graph Z in Figure 12.160 is NOT an Euler circuit, because it does not visit edge ac ac . Some Hamilton cycles are also Euler circuits while some are not, and some Euler circuits are Hamilton cycles while some are not.",
+      "text_zh": "注意， 图 12.160 中图 Z 的哈密顿圈 a → b → c → d 并 不是 欧拉回路，因为它没有经过边 ac ac 。有些哈密顿圈也是欧拉回路，有些则不是；同样，有些欧拉回路是哈密顿圈，有些则不是。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Differentiating between Hamilton Cycles or Euler Circuits</h4>",
+      "zh": "<h4 data-type=\"title\">区分哈密顿圈与欧拉回路</h4>",
+      "text_en": "Differentiating between Hamilton Cycles or Euler Circuits",
+      "text_zh": "区分哈密顿圈与欧拉回路"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Use <a href=\"12-7-hamilton-cycles#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 12.161\">Figure 12.161</a> to determine whether the given circuit is a Hamilton cycle, an Euler circuit, both, or neither.</p>",
+      "zh": "<p id=\"para-00011\">利用 <a href=\"12-7-hamilton-cycles#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 12.161\">图 12.161</a> 判断给定回路是哈密顿圈、欧拉回路、两者都是，还是两者都不是。</p>",
+      "text_en": "Use Figure 12.161 to determine whether the given circuit is a Hamilton cycle, an Euler circuit, both, or neither.",
+      "text_zh": "利用 图 12.161 判断给定回路是哈密顿圈、欧拉回路、两者都是，还是两者都不是。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph Q has two overlapping quadrilaterals. The vertices of the outer quadrilateral are a, c, h, and f. The vertices of the inner quadrilateral are d, b, e, and g. The vertex, d rests on the edge a f. The vertex, b rests on the edge a c. The vertex, e rests on the edge c h. The vertex, g rests on the edge hf. \">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph Q has two overlapping quadrilaterals. The vertices of the outer quadrilateral are a, c, h, and f. The vertices of the inner quadrilateral are d, b, e, and g. The vertex, d rests on the edge a f. The vertex, b rests on the edge a c. The vertex, e rests on the edge c h. The vertex, g rests on the edge hf. \" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7128e5b2ab0938d0118f50b625bc2eeb9eb419af\" data-media-type=\"image/png\" alt=\"Graph Q has two overlapping quadrilaterals. The vertices of the outer quadrilateral are a, c, h, and f. The vertices of the inner quadrilateral are d, b, e, and g. The vertex, d rests on the edge a f. The vertex, b rests on the edge a c. The vertex, e rests on the edge c h. The vertex, g rests on the edge hf. \" width=\"556\" height=\"569\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7128e5b2ab0938d0118f50b625bc2eeb9eb419af\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.161</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">Q</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 Q 有两个重叠的四边形。外四边形顶点为 a、c、h、f，内四边形顶点为 d、b、e、g；d 在边 a f 上，b 在边 a c 上，e 在边 c h 上，g 在边 h f 上。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 Q 有两个重叠的四边形。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7128e5b2ab0938d0118f50b625bc2eeb9eb419af\" data-media-type=\"image/png\" alt=\"图 Q 有两个重叠的四边形。\" width=\"556\" height=\"569\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7128e5b2ab0938d0118f50b625bc2eeb9eb419af\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.161</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">Q</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.161 Graph Q",
+      "text_zh": "图 12.161 图 Q"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></li>\n    <li><em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">g</em></li>\n    <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></li>\n    <li><em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">g</em></li>\n    <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></li></ol>",
+      "text_en": "a → b → c → e → h → g → f → d → a g → e → h → g → f → d → a → b → d → g a → b → c → e → h → g → f → d → b → e → g → d → a",
+      "text_zh": "a → b → c → e → h → g → f → d → a g → e → h → g → f → d → a → b → d → g a → b → c → e → h → g → f → d → b → e → g → d → a"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">Notice that the graph is a cycle. A cycle will always be Eulerian because all vertices are degree 2. Moreover, any circuit in the graph will always be both an Euler circuit and a Hamilton cycle. It is not always as easy to determine if a graph has a Hamilton cycle as it is to see that it has an Euler circuit, but there is a large group of graphs that we know will always have Hamilton cycles, the complete graphs. Since all vertices in a complete graph are adjacent, we can always find a directed cycle that visits all the vertices. For example, look at the directed six-cycle, <em data-effect=\"italics\">n</em> → <em data-effect=\"italics\">o</em> → <em data-effect=\"italics\">p</em> → <em data-effect=\"italics\">q</em> → <em data-effect=\"italics\">r</em> → <em data-effect=\"italics\">s</em>, in the complete graph with six vertices in <a href=\"12-7-hamilton-cycles#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 12.162\">Figure 12.162</a>.</p>",
+      "zh": "<p id=\"para-00014\">注意该图本身是一个圈。圈总是欧拉图，因为所有顶点度数均为 2；而且图中任何回路都既是欧拉回路又是哈密顿圈。判断一个图是否有哈密顿圈，并不总像判断它是否有欧拉回路那么容易，但有一大类图我们确知必有哈密顿圈，那就是完全图。由于完全图中任意两顶点均邻接，总能找到一个访问所有顶点的有向圈。例如，看 <a href=\"12-7-hamilton-cycles#fig-00006\" class=\"autogenerated-content\" aria-label=\"查看图 12.162\">图 12.162</a> 中六顶点完全图里的有向六圈 <em data-effect=\"italics\">n</em> → <em data-effect=\"italics\">o</em> → <em data-effect=\"italics\">p</em> → <em data-effect=\"italics\">q</em> → <em data-effect=\"italics\">r</em> → <em data-effect=\"italics\">s</em>。</p>",
+      "text_en": "Notice that the graph is a cycle. A cycle will always be Eulerian because all vertices are degree 2. Moreover, any circuit in the graph will always be both an Euler circuit and a Hamilton cycle. It is not always as easy to determine if a graph has a Hamilton cycle as it is to see that it has an Euler circuit, but there is a large group of graphs that we know will always have Hamilton cycles, the complete graphs. Since all vertices in a complete graph are adjacent, we can always find a directed cycle that visits all the vertices. For example, look at the directed six-cycle, n → o → p → q → r → s , in the complete graph with six vertices in Figure 12.162 .",
+      "text_zh": "注意该图本身是一个圈。圈总是欧拉图，因为所有顶点度数均为 2；而且图中任何回路都既是欧拉回路又是哈密顿圈。判断一个图是否有哈密顿圈，并不总像判断它是否有欧拉回路那么容易，但有一大类图我们确知必有哈密顿圈，那就是完全图。由于完全图中任意两顶点均邻接，总能找到一个访问所有顶点的有向圈。例如，看 图 12.162 中六顶点完全图里的有向六圈 n → o → p → q → r → s 。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A directed graph has six vertices: o, p, q, r, s, and n. All the vertices are interconnected. Directed arrows flow from o to p, p to q, q to r, r to s, s to n, and n to o.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A directed graph has six vertices: o, p, q, r, s, and n. All the vertices are interconnected. Directed arrows flow from o to p, p to q, q to r, r to s, s to n, and n to o.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7ad71f6ff1a147c316bb3461baa9340633e19600\" data-media-type=\"image/png\" alt=\"A directed graph has six vertices: o, p, q, r, s, and n. All the vertices are interconnected. Directed arrows flow from o to p, p to q, q to r, r to s, s to n, and n to o.\" width=\"436\" height=\"407\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7ad71f6ff1a147c316bb3461baa9340633e19600\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.162</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Directed Cycle in Complete Graph</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"一个有六个顶点 o、p、q、r、s、n 的有向图，所有顶点互相连接，有向箭头依次为 o→p→q→r→s→n→o。\">\n    <button type=\"button\" aria-label=\"点击放大图像：完全图中的有向圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7ad71f6ff1a147c316bb3461baa9340633e19600\" data-media-type=\"image/png\" alt=\"完全图中的有向圈。\" width=\"436\" height=\"407\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7ad71f6ff1a147c316bb3461baa9340633e19600\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.162</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">完全图中的有向圈</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.162 Directed Cycle in Complete Graph",
+      "text_zh": "图 12.162 完全图中的有向圈"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Factorials</h3>",
+      "zh": "<h3 data-type=\"title\">阶乘</h3>",
+      "text_en": "Factorials",
+      "text_zh": "阶乘"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">In many areas of mathematics, we must calculate products like <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>11</mn><mo>⋅</mo><mn>10</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>11</mn><mo>⋅</mo><mn>10</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>, products that involve multiplying all the counting numbers from a particular number down to 1. Imagine that the product happened to be all the numbers from 100 down to 1. That’s a lot of writing! Instead of writing all of that out, mathematicians came up with a shorthand notation. For example, instead of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>, we write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>7</mn><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>7</mn><mo>!</mo></mrow></annotation-xml></semantics></math></span>, which is read “7 <span data-type=\"term\" id=\"term-00003\" group-by=\"f\">factorial</span>.” In other words, the product of all the counting numbers from <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> down to 1 is called <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> factorial and it is written <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00016\">数学许多领域都需要计算类似 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> 或 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>11</mn><mo>⋅</mo><mn>10</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>11</mn><mo>⋅</mo><mn>10</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> 的乘积，即从某个数一直乘到 1 的所有正整数之积。试想乘积是从 100 一直乘到 1，那得写多长！数学家为此发明了简写记号。例如，不写 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>，而写成 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>7</mn><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>7</mn><mo>!</mo></mrow></annotation-xml></semantics></math></span>，读作“7 的<span data-type=\"term\" id=\"term-00003\" group-by=\"f\">阶乘</span>”。换言之，从 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 到 1 的所有正整数之积称为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 的阶乘，记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "In many areas of mathematics, we must calculate products like 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 or 11 ⋅ 10 ⋅ 9 ⋅ 8 ⋅ 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 11 ⋅ 10 ⋅ 9 ⋅ 8 ⋅ 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 , products that involve multiplying all the counting numbers from a particular number down to 1. Imagine that the product happened to be all the numbers from 100 down to 1. That’s a lot of writing! Instead of writing all of that out, mathematicians came up with a shorthand notation. For example, instead of 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 , we write 7 ! 7 ! , which is read “7 factorial .” In other words, the product of all the counting numbers from n n down to 1 is called n n factorial and it is written n ! n !",
+      "text_zh": "数学许多领域都需要计算类似 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 或 11 ⋅ 10 ⋅ 9 ⋅ 8 ⋅ 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 11 ⋅ 10 ⋅ 9 ⋅ 8 ⋅ 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 的乘积，即从某个数一直乘到 1 的所有正整数之积。试想乘积是从 100 一直乘到 1，那得写多长！数学家为此发明了简写记号。例如，不写 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 7 ⋅ 6 ⋅ 5 ⋅ 4 ⋅ 3 ⋅ 2 ⋅ 1 ，而写成 7 ! 7 ! ，读作“7 的 阶乘 ”。换言之，从 n n 到 1 的所有正整数之积称为 n n 的阶乘，记作 n ! n ! 。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Evaluating Factorials</h4>",
+      "zh": "<h4 data-type=\"title\">计算阶乘</h4>",
+      "text_en": "Evaluating Factorials",
+      "text_zh": "计算阶乘"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Evaluate <math alttext=\"n!\">\n  <mi>n</mi>\n  <mo>!</mo>\n</math> and <math alttext=\"(n - 1)!\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>n</mi>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>1</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mo>!</mo>\n</math> for <math alttext=\"n = 6\">\n  <mi>n</mi>\n  <mo>=</mo>\n  <mn>6</mn>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">当 <math alttext=\"n = 6\">\n  <mi>n</mi>\n  <mo>=</mo>\n  <mn>6</mn>\n</math> 时，求 <math alttext=\"n!\">\n  <mi>n</mi>\n  <mo>!</mo>\n</math> 与 <math alttext=\"(n - 1)!\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>n</mi>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>1</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mo>!</mo>\n</math> 的值。</div>",
+      "text_en": "Evaluate n ! and ( n − 1 ) ! for n = 6 .",
+      "text_zh": "当 n = 6 时，求 n ! 与 ( n − 1 ) ! 的值。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">A common use for factorials is counting the number of ways to arrange objects. Suppose that there were three students, Aryana, Byron, and Carlos, who wanted to line up in a row. How many arrangements are possible? There are six possibilities: ABC, ACB, BAC, BCA, CAB, or CBA. Notice that there were three students being arranged, and the number of possible arrangements is three.</p>",
+      "zh": "<p id=\"para-00020\">阶乘的一个常见用途是计算排列物体的方式数。假设有三位学生 Aryana、Byron 和 Carlos 想排成一排，共有多少种排法？有 6 种：ABC、ACB、BAC、BCA、CAB 或 CBA。注意，排列的是 3 位学生，可能的排列数为 3 的阶乘。</p>",
+      "text_en": "A common use for factorials is counting the number of ways to arrange objects. Suppose that there were three students, Aryana, Byron, and Carlos, who wanted to line up in a row. How many arrangements are possible? There are six possibilities: ABC, ACB, BAC, BCA, CAB, or CBA. Notice that there were three students being arranged, and the number of possible arrangements is three.",
+      "text_zh": "阶乘的一个常见用途是计算排列物体的方式数。假设有三位学生 Aryana、Byron 和 Carlos 想排成一排，共有多少种排法？有 6 种：ABC、ACB、BAC、BCA、CAB 或 CBA。注意，排列的是 3 位学生，可能的排列数为 3 的阶乘。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Counting Arrangements of Letters</h4>",
+      "zh": "<h4 data-type=\"title\">计算字母的排列数</h4>",
+      "text_en": "Counting Arrangements of Letters",
+      "text_zh": "计算字母的排列数"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the number of ways to arrange the letters v, w, x, y, and z.</div>",
+      "zh": "<div data-type=\"question-stem\">求排列字母 v、w、x、y、z 的方式数。</div>",
+      "text_en": "Find the number of ways to arrange the letters v, w, x, y, and z.",
+      "text_zh": "求排列字母 v、w、x、y、z 的方式数。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Counting Hamilton Cycles in Complete Graphs</h3>",
+      "zh": "<h3 data-type=\"title\">计算完全图中的哈密顿圈数</h3>",
+      "text_en": "Counting Hamilton Cycles in Complete Graphs",
+      "text_zh": "计算完全图中的哈密顿圈数"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Now, let’s get back to answering the question of how many Hamilton cycles are in a complete graph. In <a href=\"12-7-hamilton-cycles#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 12.8\">Table 12.8</a>, we have drawn all the four cycles in a complete graph with four vertices. Remember, cycles can be named starting with any vertex in the cycle, but we will name them starting with vertex <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>a</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>a</mi></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00025\">现在回到“完全图中有多少个哈密顿圈”的问题。<a href=\"12-7-hamilton-cycles#table-00001\" class=\"autogenerated-content\" aria-label=\"查看表 12.8\">表 12.8</a> 画出了四顶点完全图中的全部 4 圈。记住，圈可以从任一顶点开始命名，这里统一从顶点 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>a</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>a</mi></annotation-xml></semantics></math></span> 开始命名。</p>",
+      "text_en": "Now, let’s get back to answering the question of how many Hamilton cycles are in a complete graph. In Table 12.8 , we have drawn all the four cycles in a complete graph with four vertices. Remember, cycles can be named starting with any vertex in the cycle, but we will name them starting with vertex a a .",
+      "text_zh": "现在回到“完全图中有多少个哈密顿圈”的问题。 表 12.8 画出了四顶点完全图中的全部 4 圈。记住，圈可以从任一顶点开始命名，这里统一从顶点 a a 开始命名。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "table",
+      "en": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00001\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">Complete Graph</th>\n    <th scope=\"col\">Cycle</th>\n    <th scope=\"col\">Cycle</th>\n    <th scope=\"col\">Cycle</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00008\"><figure class=\"unnumbered\" data-id=\"fig-00008\">\n    <span data-type=\"media\" data-alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\" data-media-type=\"image/png\" alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00009\"><figure class=\"unnumbered\" data-id=\"fig-00009\">\n    <span data-type=\"media\" data-alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\" data-media-type=\"image/png\" alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00010\"><figure class=\"unnumbered\" data-id=\"fig-00010\">\n    <span data-type=\"media\" data-alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\" data-media-type=\"image/png\" alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00011\"><figure class=\"unnumbered\" data-id=\"fig-00011\">\n    <span data-type=\"media\" data-alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\" data-media-type=\"image/png\" alt=\"A graph with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\"></button>\n    </span></figure></div></td>\n    </tr>\n    <tr>\n    <td><strong>Cycle Name Clockwise</strong></td>\n    <td><em data-effect=\"italics\"> (a, b, c, d) </em></td>\n    <td><em data-effect=\"italics\">(a, b, d, c)</em></td>\n    <td><em data-effect=\"italics\"> (a, c, b, d) </em></td>\n    </tr>\n    <tr>\n    <td><strong>Cycle Name Counterclockwise</strong></td>\n    <td><em data-effect=\"italics\">(a, d, c, b)</em></td>\n    <td><em data-effect=\"italics\">(a, c, d, b)</em></td>\n    <td><em data-effect=\"italics\">(a, d, b, c)</em></td>\n    </tr>\n    </tbody>",
+      "zh": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00001\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">完全图</th>\n    <th scope=\"col\">圈</th>\n    <th scope=\"col\">圈</th>\n    <th scope=\"col\">圈</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00008\"><figure class=\"unnumbered\" data-id=\"fig-00008\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的完全图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的完全图。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00009\"><figure class=\"unnumbered\" data-id=\"fig-00009\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a c 与 b d 用虚线表示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点完全图，边 a c 与 b d 用虚线表示。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\" data-media-type=\"image/png\" alt=\"四顶点完全图，边 a c 与 b d 用虚线表示。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00010\"><figure class=\"unnumbered\" data-id=\"fig-00010\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a d 与 b c 用虚线表示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点完全图，边 a d 与 b c 用虚线表示。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\" data-media-type=\"image/png\" alt=\"四顶点完全图，边 a d 与 b c 用虚线表示。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00011\"><figure class=\"unnumbered\" data-id=\"fig-00011\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a b 与 d c 用虚线表示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点完全图，边 a b 与 d c 用虚线表示。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\" data-media-type=\"image/png\" alt=\"四顶点完全图，边 a b 与 d c 用虚线表示。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\"></button>\n    </span></figure></div></td>\n    </tr>\n    <tr>\n    <td><strong>顺时针圈名</strong></td>\n    <td><em data-effect=\"italics\"> (a, b, c, d) </em></td>\n    <td><em data-effect=\"italics\">(a, b, d, c)</em></td>\n    <td><em data-effect=\"italics\"> (a, c, b, d) </em></td>\n    </tr>\n    <tr>\n    <td><strong>逆时针圈名</strong></td>\n    <td><em data-effect=\"italics\">(a, d, c, b)</em></td>\n    <td><em data-effect=\"italics\">(a, c, d, b)</em></td>\n    <td><em data-effect=\"italics\">(a, d, b, c)</em></td>\n    </tr>\n    </tbody>",
+      "text_en": "Complete Graph Cycle Cycle Cycle Cycle Name Clockwise (a, b, c, d) (a, b, d, c) (a, c, b, d) Cycle Name Counterclockwise (a, d, c, b) (a, c, d, b) (a, d, b, c)",
+      "text_zh": "完全图 圈 圈 圈 顺时针圈名 (a, b, c, d) (a, b, d, c) (a, c, b, d) 逆时针圈名 (a, d, c, b) (a, c, d, b) (a, d, b, c)"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\"><a href=\"12-7-hamilton-cycles#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 12.8\">Table 12.8</a> shows that there are three unique four-cycles in a complete graph with four vertices. Notice that there were two ways to name each cycle, one reading the vertices in a clockwise direction and one reading the vertices in a counterclockwise direction. This is important to us because we are interested in Hamilton cycles, which are <em data-effect=\"italics\">directed</em> cycles. Although the cycles <em data-effect=\"italics\">(a, b, c, d)</em> and <em data-effect=\"italics\">(a, d, c, b)</em> are the same cycle, the directed cycles, <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> and <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em>, which travel the same route in reverse order are considered different directed cycles, as shown in <a href=\"12-7-hamilton-cycles#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 12.9\">Table 12.9</a>.</p>",
+      "zh": "<p id=\"para-00026\"><a href=\"12-7-hamilton-cycles#table-00001\" class=\"autogenerated-content\" aria-label=\"查看表 12.8\">表 12.8</a> 表明四顶点完全图中有 3 个不同的四圈。注意每个圈有两种命名方式：顺时针读与逆时针读。这点对我们很重要，因为我们关心的是哈密顿圈，它们是<em data-effect=\"italics\">有向</em>圈。虽然圈 <em data-effect=\"italics\">(a, b, c, d)</em> 与 <em data-effect=\"italics\">(a, d, c, b)</em> 是同一个圈，但按相反顺序走过同一路线得到的有向圈 <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> 与 <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em> 被视为不同的有向圈，如 <a href=\"12-7-hamilton-cycles#table-00002\" class=\"autogenerated-content\" aria-label=\"查看表 12.9\">表 12.9</a> 所示。</p>",
+      "text_en": "Table 12.8 shows that there are three unique four-cycles in a complete graph with four vertices. Notice that there were two ways to name each cycle, one reading the vertices in a clockwise direction and one reading the vertices in a counterclockwise direction. This is important to us because we are interested in Hamilton cycles, which are directed cycles. Although the cycles (a, b, c, d) and (a, d, c, b) are the same cycle, the directed cycles, a → b → c → d → a and a → d → c → b → a , which travel the same route in reverse order are considered different directed cycles, as shown in Table 12.9 .",
+      "text_zh": "表 12.8 表明四顶点完全图中有 3 个不同的四圈。注意每个圈有两种命名方式：顺时针读与逆时针读。这点对我们很重要，因为我们关心的是哈密顿圈，它们是 有向 圈。虽然圈 (a, b, c, d) 与 (a, d, c, b) 是同一个圈，但按相反顺序走过同一路线得到的有向圈 a → b → c → d → a 与 a → d → c → b → a 被视为不同的有向圈，如 表 12.9 所示。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "table",
+      "en": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00002\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">Complete Graph</th>\n    <th scope=\"col\">Cycle</th>\n    <th scope=\"col\">Cycle</th>\n    <th scope=\"col\">Cycle</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00013\"><figure class=\"unnumbered\" data-id=\"fig-00013\">\n    <span data-type=\"media\" data-alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\" data-media-type=\"image/png\" alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00014\"><figure class=\"unnumbered\" data-id=\"fig-00014\">\n    <span data-type=\"media\" data-alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\" data-media-type=\"image/png\" alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00015\"><figure class=\"unnumbered\" data-id=\"fig-00015\">\n    <span data-type=\"media\" data-alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\" data-media-type=\"image/png\" alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00016\"><figure class=\"unnumbered\" data-id=\"fig-00016\">\n    <span data-type=\"media\" data-alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\" data-media-type=\"image/png\" alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\"></button>\n    </span></figure></div></td>\n    </tr>\n    <tr>\n    <td><strong>Clockwise Hamilton Cycle</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00017\"><figure class=\"unnumbered\" data-id=\"fig-00017\">\n    <span data-type=\"media\" data-alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\" data-media-type=\"image/png\" alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\"></button>\n    </span></figure></div>\n    <p id=\"para-00028\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00018\"><figure class=\"unnumbered\" data-id=\"fig-00018\">\n    <span data-type=\"media\" data-alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\" data-media-type=\"image/png\" alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\"></button>\n    </span></figure></div>\n    <p id=\"para-00030\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00019\"><figure class=\"unnumbered\" data-id=\"fig-00019\">\n    <span data-type=\"media\" data-alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines. The edges flow from a to d, d to b, b to c, c, and c to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines. The edges flow from a to d, d to b, b to c, c, and c to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\" data-media-type=\"image/png\" alt=\"A grah with four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines. The edges flow from a to d, d to b, b to c, c, and c to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\"></button>\n    </span></figure></div>\n    <p id=\"para-00032\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    <tr>\n    <td><strong>Counter-clockwise Hamilton Cycle</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00020\"><figure class=\"unnumbered\" data-id=\"fig-00020\">\n    <span data-type=\"media\" data-alt=\"In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this eighth graph, the edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this eighth graph, the edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\" data-media-type=\"image/png\" alt=\"In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this eighth graph, the edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\"></button>\n    </span></figure></div>\n    <p id=\"para-00034\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00021\"><figure class=\"unnumbered\" data-id=\"fig-00021\">\n    <span data-type=\"media\" data-alt=\"In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this ninth graph, the edges, a d, and b c are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this ninth graph, the edges, a d, and b c are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\" data-media-type=\"image/png\" alt=\"In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this ninth graph, the edges, a d, and b c are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\"></button>\n    </span></figure></div>\n    <p id=\"para-00036\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00022\"><figure class=\"unnumbered\" data-id=\"fig-00022\">\n    <span data-type=\"media\" data-alt=\"In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this tenth graph, the edges, a b, and d c are in dashed lines. The edges flow from a to d, d to b, b to c, c, and c to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this tenth graph, the edges, a b, and d c are in dashed lines. The edges flow from a to d, d to b, b to c, c, and c to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\" data-media-type=\"image/png\" alt=\"In this graph, four vertices, a, b, c, and d are present. Edges connect a b, b c, c d, d a, a c, and b d. In this tenth graph, the edges, a b, and d c are in dashed lines. The edges flow from a to d, d to b, b to c, c, and c to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\"></button>\n    </span></figure></div>\n    <p id=\"para-00038\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    </tbody>",
+      "zh": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00002\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">完全图</th>\n    <th scope=\"col\">圈</th>\n    <th scope=\"col\">圈</th>\n    <th scope=\"col\">圈</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00013\"><figure class=\"unnumbered\" data-id=\"fig-00013\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00014\"><figure class=\"unnumbered\" data-id=\"fig-00014\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a c 与 b d 用虚线表示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：边 a c 与 b d 用虚线表示的四顶点图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\" data-media-type=\"image/png\" alt=\"边 a c 与 b d 用虚线表示的四顶点图。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00015\"><figure class=\"unnumbered\" data-id=\"fig-00015\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a d 与 b c 用虚线表示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：边 a d 与 b c 用虚线表示的四顶点图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\" data-media-type=\"image/png\" alt=\"边 a d 与 b c 用虚线表示的四顶点图。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00016\"><figure class=\"unnumbered\" data-id=\"fig-00016\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a b 与 d c 用虚线表示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：边 a b 与 d c 用虚线表示的四顶点图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\" data-media-type=\"image/png\" alt=\"边 a b 与 d c 用虚线表示的四顶点图。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\"></button>\n    </span></figure></div></td>\n    </tr>\n    <tr>\n    <td><strong>顺时针哈密顿圈</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00017\"><figure class=\"unnumbered\" data-id=\"fig-00017\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a c 与 b d 为虚线，有向边依次为 a→d、d→c、c→b、b→a。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点图上的有向圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\" data-media-type=\"image/png\" alt=\"四顶点图上的有向圈。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\"></button>\n    </span></figure></div>\n    <p id=\"para-00028\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00018\"><figure class=\"unnumbered\" data-id=\"fig-00018\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a d 与 b c 为虚线，有向边依次为 a→c、c→d、d→b、b→a。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点图上的有向圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\" data-media-type=\"image/png\" alt=\"四顶点图上的有向圈。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\"></button>\n    </span></figure></div>\n    <p id=\"para-00030\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00019\"><figure class=\"unnumbered\" data-id=\"fig-00019\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a b 与 d c 为虚线，有向边依次为 a→d、d→b、b→c、c→a。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点图上的有向圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\" data-media-type=\"image/png\" alt=\"四顶点图上的有向圈。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\"></button>\n    </span></figure></div>\n    <p id=\"para-00032\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    <tr>\n    <td><strong>逆时针哈密顿圈</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00020\"><figure class=\"unnumbered\" data-id=\"fig-00020\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a c 与 b d 为虚线，有向边依次为 a→d、d→c、c→b、b→a。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点图上的有向圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\" data-media-type=\"image/png\" alt=\"四顶点图上的有向圈。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\"></button>\n    </span></figure></div>\n    <p id=\"para-00034\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00021\"><figure class=\"unnumbered\" data-id=\"fig-00021\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a d 与 b c 为虚线，有向边依次为 a→c、c→d、d→b、b→a。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点图上的有向圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\" data-media-type=\"image/png\" alt=\"四顶点图上的有向圈。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\"></button>\n    </span></figure></div>\n    <p id=\"para-00036\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00022\"><figure class=\"unnumbered\" data-id=\"fig-00022\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a b 与 d c 为虚线，有向边依次为 a→d、d→b、b→c、c→a。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四顶点图上的有向圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\" data-media-type=\"image/png\" alt=\"四顶点图上的有向圈。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\"></button>\n    </span></figure></div>\n    <p id=\"para-00038\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    </tbody>",
+      "text_en": "Complete Graph Cycle Cycle Cycle Clockwise Hamilton Cycle a → b → c → d → a a → b → d → c → a a → c → b → d → a Counter-clockwise Hamilton Cycle a → d → c → b → a a → c → d → b → a a → d → b → c → a",
+      "text_zh": "完全图 圈 圈 圈 顺时针哈密顿圈 a → b → c → d → a a → b → d → c → a a → c → b → d → a 逆时针哈密顿圈 a → d → c → b → a a → c → d → b → a a → d → b → c → a"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">The six directed four-cycles in <a href=\"12-7-hamilton-cycles#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 12.9\">Table 12.9</a> are the only distinct Hamilton cycles in a complete graph with four vertices. Six is also the number of ways to arrange the three letters b, c, and d. (Do you see why?) The number of ways to arrange three letters is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>6</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>6</mn></mrow></annotation-xml></semantics></math></span>. Similarly, the number of Hamilton cycles in a graph with five vertices is the number of ways to arrange four letters, which is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>!</mo><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>24</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>!</mo><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>24</mn></mrow></annotation-xml></semantics></math></span>. In general, to find the number of Hamilton cycles in a graph, we take one less than the number of vertices and find its factorial.</p>",
+      "zh": "<p id=\"para-00039\"><a href=\"12-7-hamilton-cycles#table-00002\" class=\"autogenerated-content\" aria-label=\"查看表 12.9\">表 12.9</a> 中的 6 个有向四圈，就是四顶点完全图中全部不同的哈密顿圈。6 也是排列 b、c、d 三个字母的方式数（看出原因了吗？）。排列 3 个字母的方式数为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>6</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>6</mn></mrow></annotation-xml></semantics></math></span>。类似地，五顶点图中的哈密顿圈数等于排列 4 个字母的方式数，即 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>!</mo><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>24</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>!</mo><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>24</mn></mrow></annotation-xml></semantics></math></span>。一般地，求一个 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 顶点完全图中的哈密顿圈数，只需取顶点数减 1 再求其阶乘。</p>",
+      "text_en": "The six directed four-cycles in Table 12.9 are the only distinct Hamilton cycles in a complete graph with four vertices. Six is also the number of ways to arrange the three letters b, c, and d. (Do you see why?) The number of ways to arrange three letters is 3 ! = 3 ⋅ 2 ⋅ 1 = 6 3 ! = 3 ⋅ 2 ⋅ 1 = 6 . Similarly, the number of Hamilton cycles in a graph with five vertices is the number of ways to arrange four letters, which is 4 ! = 4 ⋅ 3 ⋅ 2 ⋅ 1 = 24 4 ! = 4 ⋅ 3 ⋅ 2 ⋅ 1 = 24 . In general, to find the number of Hamilton cycles in a graph, we take one less than the number of vertices and find its factorial.",
+      "text_zh": "表 12.9 中的 6 个有向四圈，就是四顶点完全图中全部不同的哈密顿圈。6 也是排列 b、c、d 三个字母的方式数（看出原因了吗？）。排列 3 个字母的方式数为 3 ! = 3 ⋅ 2 ⋅ 1 = 6 3 ! = 3 ⋅ 2 ⋅ 1 = 6 。类似地，五顶点图中的哈密顿圈数等于排列 4 个字母的方式数，即 4 ! = 4 ⋅ 3 ⋅ 2 ⋅ 1 = 24 4 ! = 4 ⋅ 3 ⋅ 2 ⋅ 1 = 24 。一般地，求一个 n n 顶点完全图中的哈密顿圈数，只需取顶点数减 1 再求其阶乘。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Counting Hamilton Cycles in a Complete Graph</h4>",
+      "zh": "<h4 data-type=\"title\">计算完全图中的哈密顿圈数</h4>",
+      "text_en": "Counting Hamilton Cycles in a Complete Graph",
+      "text_zh": "计算完全图中的哈密顿圈数"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">How many Hamilton cycles are in the complete graph in <a href=\"12-7-hamilton-cycles#fig-00023\" class=\"autogenerated-content\" aria-label=\"View Figure 12.163\">Figure 12.163</a>?</p>",
+      "zh": "<p id=\"para-00041\"><a href=\"12-7-hamilton-cycles#fig-00023\" class=\"autogenerated-content\" aria-label=\"查看图 12.163\">图 12.163</a> 中的完全图有多少个哈密顿圈？</p>",
+      "text_en": "How many Hamilton cycles are in the complete graph in Figure 12.163 ?",
+      "text_zh": "图 12.163 中的完全图有多少个哈密顿圈？"
+    },
+    {
+      "id": "fig-00023",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00023\"><figure data-id=\"fig-00023\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph L has five vertices: m, n, o, p, and q. All vertices are interconnected.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph L has five vertices: m, n, o, p, and q. All vertices are interconnected.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/53c4f14ddcdd8721f96a5c0fb5d75e0079eec07b\" data-media-type=\"image/png\" alt=\"Graph L has five vertices: m, n, o, p, and q. All vertices are interconnected.\" width=\"400\" height=\"373\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/53c4f14ddcdd8721f96a5c0fb5d75e0079eec07b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.163</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Complete Graph <em data-effect=\"italics\">L</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00023\"><figure data-id=\"fig-00023\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 L 有五个顶点 m、n、o、p、q，所有顶点彼此相连。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 L 有五个顶点且两两相连。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/53c4f14ddcdd8721f96a5c0fb5d75e0079eec07b\" data-media-type=\"image/png\" alt=\"图 L 有五个顶点且两两相连。\" width=\"400\" height=\"373\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/53c4f14ddcdd8721f96a5c0fb5d75e0079eec07b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.163</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">完全图 <em data-effect=\"italics\">L</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.163 Complete Graph L",
+      "text_zh": "图 12.163 完全图 L"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Weighted Graphs</h3>",
+      "zh": "<h3 data-type=\"title\">赋权图</h3>",
+      "text_en": "Weighted Graphs",
+      "text_zh": "赋权图"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">Suppose that an officer in the U.S. Air Force who is stationed at Vandenberg Air Force base must drive to visit three other California Air Force bases before returning to Vandenberg. The officer needs to visit each base once. The vertices in the graph in <a href=\"12-7-hamilton-cycles#fig-00024\" class=\"autogenerated-content\" aria-label=\"View Figure 12.164\">Figure 12.164</a> represent the four U.S. Air Force bases, Vandenberg, Edwards, Los Angeles, and Beale. The edges are labeled to with the driving distance between each pair of cities.</p>",
+      "zh": "<p id=\"para-00044\">假设一位驻扎在范登堡空军基地的美国空军军官必须开车访问加利福尼亚州另外三处空军基地，然后返回范登堡，每处基地恰好访问一次。<a href=\"12-7-hamilton-cycles#fig-00024\" class=\"autogenerated-content\" aria-label=\"查看图 12.164\">图 12.164</a> 中的顶点代表这四处基地：范登堡、爱德华兹、洛杉矶和比尔；边上标出了每对城市之间的行车距离。</p>",
+      "text_en": "Suppose that an officer in the U.S. Air Force who is stationed at Vandenberg Air Force base must drive to visit three other California Air Force bases before returning to Vandenberg. The officer needs to visit each base once. The vertices in the graph in Figure 12.164 represent the four U.S. Air Force bases, Vandenberg, Edwards, Los Angeles, and Beale. The edges are labeled to with the driving distance between each pair of cities.",
+      "text_zh": "假设一位驻扎在范登堡空军基地的美国空军军官必须开车访问加利福尼亚州另外三处空军基地，然后返回范登堡，每处基地恰好访问一次。 图 12.164 中的顶点代表这四处基地：范登堡、爱德华兹、洛杉矶和比尔；边上标出了每对城市之间的行车距离。"
+    },
+    {
+      "id": "fig-00024",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00024\"><figure data-id=\"fig-00024\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the four California air force bases. The graph has four vertices: E, B, V, and L. The edge, E B is labeld 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the four California air force bases. The graph has four vertices: E, B, V, and L. The edge, E B is labeld 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\" data-media-type=\"image/png\" alt=\"A graph represents the four California air force bases. The graph has four vertices: E, B, V, and L. The edge, E B is labeld 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles.\" width=\"623\" height=\"488\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.164</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of Four California Air Force Bases</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00024\"><figure data-id=\"fig-00024\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示加州四处空军基地的图，顶点为 E、B、V、L，各边标注英里数：E B 410、B V 396、V L 159、L E 106、L B 439、E V 207。\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示加州四处空军基地及相互距离的赋权图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\" data-media-type=\"image/png\" alt=\"表示加州四处空军基地及相互距离的赋权图。\" width=\"623\" height=\"488\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.164</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">加州四处空军基地图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.164 Graph of Four California Air Force Bases",
+      "text_zh": "图 12.164 加州四处空军基地图"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\">The graph in <a href=\"12-7-hamilton-cycles#fig-00024\" class=\"autogenerated-content\" aria-label=\"View Figure 12.164\">Figure 12.164</a> is called a <span data-type=\"term\" id=\"term-00004\" group-by=\"w\">weighted graph</span>, because each edge has been assigned a value or weight. The weights can represent quantities such as time, distance, money, or any quantity associated with the adjacent vertices joined by the edges. The <span data-type=\"term\" id=\"term-00005\" group-by=\"t\">total weight</span> of any walk, trail, or path is the sum of the weights of the edges it visits.</p>",
+      "zh": "<p id=\"para-00045\"><a href=\"12-7-hamilton-cycles#fig-00024\" class=\"autogenerated-content\" aria-label=\"查看图 12.164\">图 12.164</a> 称为<span data-type=\"term\" id=\"term-00004\" group-by=\"w\">赋权图</span>，因为每条边都被赋予了一个数值或权重。权重可以表示时间、距离、金钱，或与边所连接的相邻顶点相关的任何量。任意游走、迹或路的<span data-type=\"term\" id=\"term-00005\" group-by=\"t\">总权重</span>是其经过各边权重之和。</p>",
+      "text_en": "The graph in Figure 12.164 is called a weighted graph , because each edge has been assigned a value or weight. The weights can represent quantities such as time, distance, money, or any quantity associated with the adjacent vertices joined by the edges. The total weight of any walk, trail, or path is the sum of the weights of the edges it visits.",
+      "text_zh": "图 12.164 称为 赋权图 ，因为每条边都被赋予了一个数值或权重。权重可以表示时间、距离、金钱，或与边所连接的相邻顶点相关的任何量。任意游走、迹或路的 总权重 是其经过各边权重之和。"
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">Notice that the officer’s trip can be represented as a Hamilton cycle, because each of the four vertices in the graph is visited exactly once.</p>",
+      "zh": "<p id=\"para-00046\">注意，这位军官的行程可表示为一个哈密顿圈，因为图中四个顶点各恰好访问一次。</p>",
+      "text_en": "Notice that the officer’s trip can be represented as a Hamilton cycle, because each of the four vertices in the graph is visited exactly once.",
+      "text_zh": "注意，这位军官的行程可表示为一个哈密顿圈，因为图中四个顶点各恰好访问一次。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding Hamilton Cycles of Lowest Weight</h4>",
+      "zh": "<h4 data-type=\"title\">求权重最小的哈密顿圈</h4>",
+      "text_en": "Finding Hamilton Cycles of Lowest Weight",
+      "text_zh": "求权重最小的哈密顿圈"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\">Use <a href=\"12-7-hamilton-cycles#fig-00024\" class=\"autogenerated-content\" aria-label=\"View Figure 12.164\">Figure 12.164</a> and the given Hamilton cycles to answer the following questions.</p>",
+      "zh": "<p id=\"para-00047\">利用 <a href=\"12-7-hamilton-cycles#fig-00024\" class=\"autogenerated-content\" aria-label=\"查看图 12.164\">图 12.164</a> 和给定的哈密顿圈回答下列问题。</p>",
+      "text_en": "Use Figure 12.164 and the given Hamilton cycles to answer the following questions.",
+      "text_zh": "利用 图 12.164 和给定的哈密顿圈回答下列问题。"
+    },
+    {
+      "id": "para-00069",
+      "tag": "p",
+      "en": "<p id=\"para-00069\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">V</em></p>",
+      "zh": "<p id=\"para-00069\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">V</em></p>",
+      "text_en": "V → L → E → B → V",
+      "text_zh": "V → L → E → B → V"
+    },
+    {
+      "id": "para-00070",
+      "tag": "p",
+      "en": "<p id=\"para-00070\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">V</em></p>",
+      "zh": "<p id=\"para-00070\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">V</em></p>",
+      "text_en": "V → L → B → E → V",
+      "text_zh": "V → L → B → E → V"
+    },
+    {
+      "id": "para-00071",
+      "tag": "p",
+      "en": "<p id=\"para-00071\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">V</em></p>",
+      "zh": "<p id=\"para-00071\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">V</em></p>",
+      "text_en": "V → E → L → B → V",
+      "text_zh": "V → E → L → B → V"
+    },
+    {
+      "id": "para-00072",
+      "tag": "p",
+      "en": "<p id=\"para-00072\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">V</em></p>",
+      "zh": "<p id=\"para-00072\"><em data-effect=\"italics\">V</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">V</em></p>",
+      "text_en": "V → B → E → L → V",
+      "text_zh": "V → B → E → L → V"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>Which of the Hamilton cycles (directed cycles) lie on the same cycle (undirected cycle) in the graph?</li>\n    <li>Find the total weight of each cycle.</li>\n    <li>Of the four, which of the Hamilton cycles describes the shortest trip for the officer? Describe the route.</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n    <li>上述哈密顿圈（有向圈）中，哪些位于图中的同一个圈（无向圈）上？</li>\n    <li>求每个圈的总权重。</li>\n    <li>这四个哈密顿圈中，哪一个对应军官最短的行程？描述该路线。</li></ol>",
+      "text_en": "Which of the Hamilton cycles (directed cycles) lie on the same cycle (undirected cycle) in the graph? Find the total weight of each cycle. Of the four, which of the Hamilton cycles describes the shortest trip for the officer? Describe the route.",
+      "text_zh": "上述哈密顿圈（有向圈）中，哪些位于图中的同一个圈（无向圈）上？ 求每个圈的总权重。 这四个哈密顿圈中，哪一个对应军官最短的行程？描述该路线。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A Hamilton cycle is a circuit that visits each ___________ exactly once.</div>",
+      "zh": "<div data-type=\"question-stem\">哈密顿圈是恰好访问每个___________一次的回路。</div>",
+      "text_en": "A Hamilton cycle is a circuit that visits each ___________ exactly once.",
+      "text_zh": "哈密顿圈是恰好访问每个___________一次的回路。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A __________ graph with <math alttext=\"n \\geq 3\">\n  <mi>n</mi>\n  <mo>≥<!-- &#8805; --></mo>\n  <mn>3</mn>\n</math> vertices has <math alttext=\"\\left( {n - 1} \\right)!\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n</math> Hamilton cycles.</div>",
+      "zh": "<div data-type=\"question-stem\">一个有 <math alttext=\"n geq 3\">\n  <mi>n</mi>\n  <mo>≥<!-- &#8805; --></mo>\n  <mn>3</mn>\n</math> 个顶点的__________图有 <math alttext=\"\\left( {n - 1} \\right)!\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n</math> 个哈密顿圈。</div>",
+      "text_en": "A __________ graph with n ≥ 3 vertices has ( n − 1 ) ! Hamilton cycles.",
+      "text_zh": "一个有 n ≥ 3 个顶点的__________图有 ( n − 1 ) ! 个哈密顿圈。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A Hamilton cycle ________ a circuit.</div>",
+      "zh": "<div data-type=\"question-stem\">哈密顿圈________回路。</div>",
+      "text_en": "A Hamilton cycle ________ a circuit.",
+      "text_zh": "哈密顿圈________回路。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A Hamilton cycle that visits every edge ________ an Euler circuit.</div>",
+      "zh": "<div data-type=\"question-stem\">经过每条边的哈密顿圈________欧拉回路。</div>",
+      "text_en": "A Hamilton cycle that visits every edge ________ an Euler circuit.",
+      "text_zh": "经过每条边的哈密顿圈________欧拉回路。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A Hamilton cycle ________ different from a Hamilton circuit.</div>",
+      "zh": "<div data-type=\"question-stem\">哈密顿圈与哈密顿回路________不同。</div>",
+      "text_en": "A Hamilton cycle ________ different from a Hamilton circuit.",
+      "text_zh": "哈密顿圈与哈密顿回路________不同。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">An Euler circuit that visits every vertex ________ a Hamilton cycle.</div>",
+      "zh": "<div data-type=\"question-stem\">经过每个顶点的欧拉回路________哈密顿圈。</div>",
+      "text_en": "An Euler circuit that visits every vertex ________ a Hamilton cycle.",
+      "text_zh": "经过每个顶点的欧拉回路________哈密顿圈。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The total weight of a trail _______ the sum of the weights of the edges visited by the trail.</div>",
+      "zh": "<div data-type=\"question-stem\">一条迹的总权重_______该迹所经过各边权重之和。</div>",
+      "text_en": "The total weight of a trail _______ the sum of the weights of the edges visited by the trail.",
+      "text_zh": "一条迹的总权重_______该迹所经过各边权重之和。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A weighted graph _______ always a complete graph.</div>",
+      "zh": "<div data-type=\"question-stem\">赋权图_______一定是完全图。</div>",
+      "text_en": "A weighted graph _______ always a complete graph.",
+      "text_zh": "赋权图_______一定是完全图。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The number of ways to arrange n objects _______ <math alttext=\"\\left( {n - 1} \\right)!\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">排列 n 个对象的方式数_______ <math alttext=\"\\left( {n - 1} \\right)!\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n</math></div>",
+      "text_en": "The number of ways to arrange n objects _______ ( n − 1 ) !",
+      "text_zh": "排列 n 个对象的方式数_______ ( n − 1 ) !"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Every cycle ____ a circuit.</div>",
+      "zh": "<div data-type=\"question-stem\">每个圈____回路。</div>",
+      "text_en": "Every cycle ____ a circuit.",
+      "text_zh": "每个圈____回路。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 12.7 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 12.7 节 练习</span></h3>",
+      "text_en": "Section 12.7 Exercises",
+      "text_zh": "第 12.7 节 练习"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the results of Exercises 9–16 to make an observation about which tends to involve a longer sequence of vertices, Hamilton cycles or Euler circuits. Explain why you think this is.</div>",
+      "zh": "<div data-type=\"question-stem\">利用练习 9–16 的结果，观察哈密顿圈与欧拉回路中哪一个往往涉及更长的顶点序列，并解释原因。</div>",
+      "text_en": "Use the results of Exercises 9–16 to make an observation about which tends to involve a longer sequence of vertices, Hamilton cycles or Euler circuits. Explain why you think this is.",
+      "text_zh": "利用练习 9–16 的结果，观察哈密顿圈与欧拉回路中哪一个往往涉及更长的顶点序列，并解释原因。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"n!,\\,{n} = 10\">\n  <mi>n</mi>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>10</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"n!,,{n} = 10\">\n  <mi>n</mi>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>10</mn>\n</math></div>",
+      "text_en": "n ! , n = 10",
+      "text_zh": "n ! , n = 10"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"n!,\\,{n} = 11\">\n  <mi>n</mi>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"n!,,{n} = 11\">\n  <mi>n</mi>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math></div>",
+      "text_en": "n ! , n = 11",
+      "text_zh": "n ! , n = 11"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {n - 1} \\right)!,\\,{n} = 10\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>10</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {n - 1} \\right)!,,{n} = 10\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>10</mn>\n</math></div>",
+      "text_en": "( n − 1 ) ! , n = 10",
+      "text_zh": "( n − 1 ) ! , n = 10"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {n - 1} \\right)!,\\,{n} = 11\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {n - 1} \\right)!,,{n} = 11\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>n</mi>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>!</mo>\n  <mo>,</mo>\n  <mspace width=\"thinmathspace\"></mspace>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>n</mi>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math></div>",
+      "text_en": "( n − 1 ) ! , n = 11",
+      "text_zh": "( n − 1 ) ! , n = 11"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">have</div>",
+      "zh": "<div data-type=\"question-stem\">有</div>",
+      "text_en": "have",
+      "text_zh": "有"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">teamwork</div>",
+      "zh": "<div data-type=\"question-stem\">团队合作</div>",
+      "text_en": "teamwork",
+      "text_zh": "团队合作"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">anime</div>",
+      "zh": "<div data-type=\"question-stem\">动漫</div>",
+      "text_en": "anime",
+      "text_zh": "动漫"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">making</div>",
+      "zh": "<div data-type=\"question-stem\">制作</div>",
+      "text_en": "making",
+      "text_zh": "制作"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">12 vertices</div>",
+      "zh": "<div data-type=\"question-stem\">12 个顶点</div>",
+      "text_en": "12 vertices",
+      "text_zh": "12 个顶点"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">13 vertices</div>",
+      "zh": "<div data-type=\"question-stem\">13 个顶点</div>",
+      "text_en": "13 vertices",
+      "text_zh": "13 个顶点"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">9 vertices</div>",
+      "zh": "<div data-type=\"question-stem\">9 个顶点</div>",
+      "text_en": "9 vertices",
+      "text_zh": "9 个顶点"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">8 vertices</div>",
+      "zh": "<div data-type=\"question-stem\">8 个顶点</div>",
+      "text_en": "8 vertices",
+      "text_zh": "8 个顶点"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"x\">\n  <mi>x</mi>\n</math> vertices</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"x\">\n  <mi>x</mi>\n</math> 个顶点</div>",
+      "text_en": "x vertices",
+      "text_zh": "x 个顶点"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"5! = 120\">\n  <mn>5</mn>\n  <mo>!</mo>\n  <mo>=</mo>\n  <mn>120</mn>\n</math> Hamilton cycles</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"5! = 120\">\n  <mn>5</mn>\n  <mo>!</mo>\n  <mo>=</mo>\n  <mn>120</mn>\n</math> 个哈密顿圈</div>",
+      "text_en": "5 ! = 120 Hamilton cycles",
+      "text_zh": "5 ! = 120 个哈密顿圈"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"6! = 720\">\n  <mn>6</mn>\n  <mo>!</mo>\n  <mo>=</mo>\n  <mn>720</mn>\n</math> Hamilton cycles</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"6! = 720\">\n  <mn>6</mn>\n  <mo>!</mo>\n  <mo>=</mo>\n  <mn>720</mn>\n</math> 个哈密顿圈</div>",
+      "text_en": "6 ! = 720 Hamilton cycles",
+      "text_zh": "6 ! = 720 个哈密顿圈"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"7! = 5040\">\n  <mn>7</mn>\n  <mo>!</mo>\n  <mo>=</mo>\n  <mn>5040</mn>\n</math> Hamilton cycles</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"7! = 5040\">\n  <mn>7</mn>\n  <mo>!</mo>\n  <mo>=</mo>\n  <mn>5040</mn>\n</math> 个哈密顿圈</div>",
+      "text_en": "7 ! = 5040 Hamilton cycles",
+      "text_zh": "7 ! = 5040 个哈密顿圈"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"x!\">\n  <mi>x</mi>\n  <mo>!</mo>\n</math> Hamilton cycles</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"x!\">\n  <mi>x</mi>\n  <mo>!</mo>\n</math> 个哈密顿圈</div>",
+      "text_en": "x ! Hamilton cycles",
+      "text_zh": "x ! 个哈密顿圈"
+    }
+  ]
+}

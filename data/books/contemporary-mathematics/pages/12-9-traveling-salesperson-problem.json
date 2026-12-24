@@ -1,0 +1,1055 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "12-9-traveling-salesperson-problem",
+  "title": {
+    "en": "12.9 Traveling Salesperson Problem",
+    "zh": "12.9 旅行推销员问题"
+  },
+  "chapter": "",
+  "chapter_title": "12 Graph Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/12-9-traveling-salesperson-problem",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-12-9-traveling-salesperson-problem",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.9 Traveling Salesperson Problem</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.9 旅行推销员问题</span></h2>",
+      "text_en": " 12.9 Traveling Salesperson Problem",
+      "text_zh": "12.9 旅行推销员问题"
+    },
+    {
+      "id": "page_d9b00371-a3a1-4568-9b4b-7110a7c8c96f_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_d9b00371-a3a1-4568-9b4b-7110a7c8c96f_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.9</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Traveling Salesperson Problem</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_d9b00371-a3a1-4568-9b4b-7110a7c8c96f_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.9</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">旅行推销员问题</span></h2>",
+      "text_en": "12.9 Traveling Salesperson Problem",
+      "text_zh": "12.9 旅行推销员问题"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three doors are shown side-by-side.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three doors are shown side-by-side.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f84faf7cd69c2655c35045bdbc0cf5ecb1ca403f\" data-media-type=\"image/jpg\" alt=\"Three doors are shown side-by-side.\" width=\"800\" height=\"595\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f84faf7cd69c2655c35045bdbc0cf5ecb1ca403f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.186</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Each door on the route of a traveling salesperson can be represented as a vertex on a graph. (credit: \"Three in a row, Heriot Row\" by Jason Mason/Flickr, CC BY 2.1)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三扇门并排展示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三扇门并排展示。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f84faf7cd69c2655c35045bdbc0cf5ecb1ca403f\" data-media-type=\"image/jpg\" alt=\"三扇门并排展示。\" width=\"800\" height=\"595\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f84faf7cd69c2655c35045bdbc0cf5ecb1ca403f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.186</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">推销员路线上的每扇门都可表示为图中的一个顶点。（来源：“Three in a row, Heriot Row”，Jason Mason/Flickr，CC BY 2.1）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.186 Each door on the route of a traveling salesperson can be represented as a vertex on a graph. (credit: \"Three in a row, Heriot Row\" by Jason Mason/Flickr, CC BY 2.1)",
+      "text_zh": "图 12.186 推销员路线上的每扇门都可表示为图中的一个顶点。（来源：“Three in a row, Heriot Row”，Jason Mason/Flickr，CC BY 2.1）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Distinguish between brute force algorithms and greedy algorithms.</li>\n    <li>List all distinct Hamilton cycles of a complete graph.</li>\n    <li>Apply brute force method to solve traveling salesperson applications.</li>\n    <li>Apply nearest neighbor method to solve traveling salesperson applications.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    <li>区分暴力算法与贪心算法。</li>\n    <li>列出完全图的全部不同哈密顿圈。</li>\n    <li>应用暴力法求解旅行推销员问题。</li>\n    <li>应用最近邻法求解旅行推销员问题。</li></ol>",
+      "text_en": "Distinguish between brute force algorithms and greedy algorithms. List all distinct Hamilton cycles of a complete graph. Apply brute force method to solve traveling salesperson applications. Apply nearest neighbor method to solve traveling salesperson applications.",
+      "text_zh": "区分暴力算法与贪心算法。 列出完全图的全部不同哈密顿圈。 应用暴力法求解旅行推销员问题。 应用最近邻法求解旅行推销员问题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">We looked at Hamilton cycles and paths in the previous sections <a href=\"12-7-hamilton-cycles\" aria-label=\"Go to Hamilton Cycles\" data-page-slug=\"12-7-hamilton-cycles\" data-page-uuid=\"326f21f4-0eaf-4ac7-8de9-22a71b149308\" data-page-fragment=\"sect-00001\">Hamilton Cycles</a> and <a href=\"12-8-hamilton-paths\" aria-label=\"Go to Hamilton Paths\" data-page-slug=\"12-8-hamilton-paths\" data-page-uuid=\"8be2bfc6-8069-470f-9ef6-819504fcd54a\" data-page-fragment=\"sect-00001\">Hamilton Paths</a>. In this section, we will analyze Hamilton cycles in complete weighted graphs to find the shortest route to visit a number of locations and return to the starting point. Besides the many routing applications in which we need the shortest distance, there are also applications in which we search for the route that is least expensive or takes the least time. Here are a few less common applications that you can read about on <a href=\"https://openstax.org/r/University_of_Waterloo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to a website set up by the mathematics department at the University of Waterloo in Ontario, Canada:\">a website set up by the mathematics department at the University of Waterloo in Ontario, Canada:</a></p>",
+      "zh": "<p id=\"para-00002\">前两节<a href=\"12-7-hamilton-cycles\" aria-label=\"前往 哈密顿圈\" data-page-slug=\"12-7-hamilton-cycles\" data-page-uuid=\"326f21f4-0eaf-4ac7-8de9-22a71b149308\" data-page-fragment=\"sect-00001\">哈密顿圈</a>和<a href=\"12-8-hamilton-paths\" aria-label=\"前往 哈密顿路\" data-page-slug=\"12-8-hamilton-paths\" data-page-uuid=\"8be2bfc6-8069-470f-9ef6-819504fcd54a\" data-page-fragment=\"sect-00001\">哈密顿路</a>中，我们研究了哈密顿圈与路。本节分析完全赋权图中的哈密顿圈，以找出访问若干地点并返回起点的最短路线。除了需要最短距离的众多路径应用外，还有寻找费用最低或耗时最少路线的应用。<a href=\"https://openstax.org/r/University_of_Waterloo\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"前往加拿大安大略省滑铁卢大学数学系建立的网站：\">加拿大安大略省滑铁卢大学数学系建立的网站</a>上还介绍了一些较少见的应用：</p>",
+      "text_en": "We looked at Hamilton cycles and paths in the previous sections Hamilton Cycles and Hamilton Paths . In this section, we will analyze Hamilton cycles in complete weighted graphs to find the shortest route to visit a number of locations and return to the starting point. Besides the many routing applications in which we need the shortest distance, there are also applications in which we search for the route that is least expensive or takes the least time. Here are a few less common applications that you can read about on a website set up by the mathematics department at the University of Waterloo in Ontario, Canada:",
+      "text_zh": "前两节 哈密顿圈 和 哈密顿路 中，我们研究了哈密顿圈与路。本节分析完全赋权图中的哈密顿圈，以找出访问若干地点并返回起点的最短路线。除了需要最短距离的众多路径应用外，还有寻找费用最低或耗时最少路线的应用。 加拿大安大略省滑铁卢大学数学系建立的网站 上还介绍了一些较少见的应用："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\" data-bullet-style=\"bulleted\">\n    <li>Design of fiber optic networks</li>\n    <li>Minimizing fuel expenses for repositioning satellites</li>\n    <li>Development of semi-conductors for microchips</li>\n    <li>A technique for mapping mammalian chromosomes in genome sequencing</li></ul>",
+      "zh": "<ul id=\"list-00002\" data-bullet-style=\"bulleted\">\n    <li>光纤网络设计</li>\n    <li>最小化卫星重新定位的燃料开支</li>\n    <li>微芯片半导体的研发</li>\n    <li>基因组测序中绘制哺乳动物染色体图谱的技术</li></ul>",
+      "text_en": "Design of fiber optic networks Minimizing fuel expenses for repositioning satellites Development of semi-conductors for microchips A technique for mapping mammalian chromosomes in genome sequencing",
+      "text_zh": "光纤网络设计 最小化卫星重新定位的燃料开支 微芯片半导体的研发 基因组测序中绘制哺乳动物染色体图谱的技术"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Before we look at approaches to solving applications like these, let's discuss the two types of algorithms we will use.</p>",
+      "zh": "<p id=\"para-00003\">在讨论这类应用的解法之前，先说明将要使用的两类算法。</p>",
+      "text_en": "Before we look at approaches to solving applications like these, let's discuss the two types of algorithms we will use.",
+      "text_zh": "在讨论这类应用的解法之前，先说明将要使用的两类算法。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Brute Force and Greedy Algorithms</h3>",
+      "zh": "<h3 data-type=\"title\">暴力算法与贪心算法</h3>",
+      "text_en": "Brute Force and Greedy Algorithms",
+      "text_zh": "暴力算法与贪心算法"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">An algorithm is a sequence of steps that can be used to solve a particular problem. We have solved many problems in this chapter, and the procedures that we used were different types of algorithms. In this section, we will use two common types of algorithms, a <span data-type=\"term\" id=\"term-00001\" group-by=\"b\">brute force algorithm</span> and a <span data-type=\"term\" id=\"term-00002\" group-by=\"g\">greedy algorithm</span>. A brute force algorithm begins by listing every possible solution and applying each one until the best solution is found. A greedy algorithm approaches a problem in stages, making the apparent best choice at each stage, then linking the choices together into an overall solution which may or may not be the best solution.</p>",
+      "zh": "<p id=\"para-00004\">算法是为解决某一特定问题而执行的一系列步骤。本章已解决许多问题，所用步骤就是不同类型的算法。本节使用两种常见算法：<span data-type=\"term\" id=\"term-00001\" group-by=\"b\">暴力算法</span>与<span data-type=\"term\" id=\"term-00002\" group-by=\"g\">贪心算法</span>。暴力算法先列出所有可能的解，再逐一检验，直到找到最佳解。贪心算法分阶段处理问题，在每一阶段做出看似最好的选择，然后把各阶段选择连成整体解；这个解可能是、也可能不是最佳解。</p>",
+      "text_en": "An algorithm is a sequence of steps that can be used to solve a particular problem. We have solved many problems in this chapter, and the procedures that we used were different types of algorithms. In this section, we will use two common types of algorithms, a brute force algorithm and a greedy algorithm . A brute force algorithm begins by listing every possible solution and applying each one until the best solution is found. A greedy algorithm approaches a problem in stages, making the apparent best choice at each stage, then linking the choices together into an overall solution which may or may not be the best solution.",
+      "text_zh": "算法是为解决某一特定问题而执行的一系列步骤。本章已解决许多问题，所用步骤就是不同类型的算法。本节使用两种常见算法： 暴力算法 与 贪心算法 。暴力算法先列出所有可能的解，再逐一检验，直到找到最佳解。贪心算法分阶段处理问题，在每一阶段做出看似最好的选择，然后把各阶段选择连成整体解；这个解可能是、也可能不是最佳解。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">To understand the difference between these two algorithms, consider the tree diagram in <a href=\"12-9-traveling-salesperson-problem#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.187\">Figure 12.187</a>. Suppose we want to find the path from left to right with the largest total sum. For example, branch A in the tree diagram has a sum of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00005\">为理解两者的差别，看 <a href=\"12-9-traveling-salesperson-problem#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 12.187\">图 12.187</a> 中的树形图。假设要找出从左到右总和最大的路径。例如，分支 A 的总和为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "To understand the difference between these two algorithms, consider the tree diagram in Figure 12.187 . Suppose we want to find the path from left to right with the largest total sum. For example, branch A in the tree diagram has a sum of 10 + 2 + 11 + 13 = 36 10 + 2 + 11 + 13 = 36 .",
+      "text_zh": "为理解两者的差别，看 图 12.187 中的树形图。假设要找出从左到右总和最大的路径。例如，分支 A 的总和为 10 + 2 + 11 + 13 = 36 10 + 2 + 11 + 13 = 36 。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 15 vertices. The vertices are labeled 1 to 15. 10 branches into 2 and 7. 2 branches into 11 and 15. 11 branches into 13 and 8. 15 branches into 1 and 6. 7 branches into 3 and 4. 3 branches into 20 and 14. 4 branches into 11 and 5. 13, 8, 1, 6, 20, 14, 11, and 5 are labeled A to H.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 15 vertices. The vertices are labeled 1 to 15. 10 branches into 2 and 7. 2 branches into 11 and 15. 11 branches into 13 and 8. 15 branches into 1 and 6. 7 branches into 3 and 4. 3 branches into 20 and 14. 4 branches into 11 and 5. 13, 8, 1, 6, 20, 14, 11, and 5 are labeled A to H.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b91547de72b8453722fe3fd6ad962a7656e4fb6b\" data-media-type=\"image/png\" alt=\"A graph has 15 vertices. The vertices are labeled 1 to 15. 10 branches into 2 and 7. 2 branches into 11 and 15. 11 branches into 13 and 8. 15 branches into 1 and 6. 7 branches into 3 and 4. 3 branches into 20 and 14. 4 branches into 11 and 5. 13, 8, 1, 6, 20, 14, 11, and 5 are labeled A to H.\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b91547de72b8453722fe3fd6ad962a7656e4fb6b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.187</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Points Along Different Paths</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"一个含 15 个顶点的树形图，顶点标为 1 至 15，从 10 分出 2 和 7，逐层分支，末端标为 A 至 H。\">\n    <button type=\"button\" aria-label=\"点击放大图像：一个含 15 个顶点的树形图，顶点标为 1 至 15，从 10 分出 2 和 7，逐层分支，末端标为 A 至 H。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b91547de72b8453722fe3fd6ad962a7656e4fb6b\" data-media-type=\"image/png\" alt=\"一个含 15 个顶点的树形图，顶点标为 1 至 15，从 10 分出 2 和 7，逐层分支，末端标为 A 至 H。\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b91547de72b8453722fe3fd6ad962a7656e4fb6b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.187</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">不同路径上的数值</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.187 Points Along Different Paths",
+      "text_zh": "图 12.187 不同路径上的数值"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">To be certain that you pick the branch with greatest sum, you could list each sum from each of the different branches:</p>",
+      "zh": "<p id=\"para-00006\">要确定所选分支的总和最大，可以列出各条不同分支的总和：</p>",
+      "text_en": "To be certain that you pick the branch with greatest sum, you could list each sum from each of the different branches:",
+      "text_zh": "要确定所选分支的总和最大，可以列出各条不同分支的总和："
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\"><em data-effect=\"italics\">A</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00007\"><em data-effect=\"italics\">A</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "A : 10 + 2 + 11 + 13 = 36 10 + 2 + 11 + 13 = 36",
+      "text_zh": "A : 10 + 2 + 11 + 13 = 36 10 + 2 + 11 + 13 = 36"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\"><em data-effect=\"italics\">B</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>31</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>31</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00031\"><em data-effect=\"italics\">B</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>31</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>31</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "B : 10 + 2 + 11 + 8 = 31 10 + 2 + 11 + 8 = 31",
+      "text_zh": "B : 10 + 2 + 11 + 8 = 31 10 + 2 + 11 + 8 = 31"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\"><em data-effect=\"italics\">C</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>28</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>28</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00032\"><em data-effect=\"italics\">C</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>28</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>28</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "C : 10 + 2 + 15 + 1 = 28 10 + 2 + 15 + 1 = 28",
+      "text_zh": "C : 10 + 2 + 15 + 1 = 28 10 + 2 + 15 + 1 = 28"
+    },
+    {
+      "id": "para-00096",
+      "tag": "p",
+      "en": "<p id=\"para-00096\"><em data-effect=\"italics\">D</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>33</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>33</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00096\"><em data-effect=\"italics\">D</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>33</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>33</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "D : 10 + 2 + 15 + 6 = 33 10 + 2 + 15 + 6 = 33",
+      "text_zh": "D : 10 + 2 + 15 + 6 = 33 10 + 2 + 15 + 6 = 33"
+    },
+    {
+      "id": "para-00097",
+      "tag": "p",
+      "en": "<p id=\"para-00097\"><em data-effect=\"italics\">E</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00097\"><em data-effect=\"italics\">E</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "E : 10 + 7 + 3 + 20 = 40 10 + 7 + 3 + 20 = 40",
+      "text_zh": "E : 10 + 7 + 3 + 20 = 40 10 + 7 + 3 + 20 = 40"
+    },
+    {
+      "id": "para-00098",
+      "tag": "p",
+      "en": "<p id=\"para-00098\"><em data-effect=\"italics\">F</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>34</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>34</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00098\"><em data-effect=\"italics\">F</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>34</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>34</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "F : 10 + 7 + 3 + 14 = 34 10 + 7 + 3 + 14 = 34",
+      "text_zh": "F : 10 + 7 + 3 + 14 = 34 10 + 7 + 3 + 14 = 34"
+    },
+    {
+      "id": "para-00099",
+      "tag": "p",
+      "en": "<p id=\"para-00099\"><em data-effect=\"italics\">G</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>32</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>32</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00099\"><em data-effect=\"italics\">G</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>32</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>32</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "G : 10 + 7 + 4 + 11 = 32 10 + 7 + 4 + 11 = 32",
+      "text_zh": "G : 10 + 7 + 4 + 11 = 32 10 + 7 + 4 + 11 = 32"
+    },
+    {
+      "id": "para-00100",
+      "tag": "p",
+      "en": "<p id=\"para-00100\"><em data-effect=\"italics\">H</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>26</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>26</mn></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00100\"><em data-effect=\"italics\">H</em>: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>26</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>26</mn></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "H : 10 + 7 + 4 + 5 = 26 10 + 7 + 4 + 5 = 26",
+      "text_zh": "H : 10 + 7 + 4 + 5 = 26 10 + 7 + 4 + 5 = 26"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Then we know with certainty that branch <em data-effect=\"italics\">E</em> has the greatest sum.</p>",
+      "zh": "<p id=\"para-00008\">于是可以确定分支 <em data-effect=\"italics\">E</em> 的总和最大。</p>",
+      "text_en": "Then we know with certainty that branch E has the greatest sum.",
+      "text_zh": "于是可以确定分支 E 的总和最大。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 15 vertices. The vertices are labeled 1 to 15. 10 branches into 2 and 7. 2 branches into 11 and 15. 11 branches into 13 and 8. 15 branches into 1 and 6. 7 branches into 3 and 4. 3 branches into 20 and 14. 4 branches into 11 and 5. 13, 8, 1, 6, 20, 14, 11, and 5 are labeled A to H. The edges 10 to 7, 7 to 3, and 3 to 20 are highlighted. An arrow from E points to 20.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 15 vertices. The vertices are labeled 1 to 15. 10 branches into 2 and 7. 2 branches into 11 and 15. 11 branches into 13 and 8. 15 branches into 1 and 6. 7 branches into 3 and 4. 3 branches into 20 and 14. 4 branches into 11 and 5. 13, 8, 1, 6, 20, 14, 11, and 5 are labeled A to H. The edges 10 to 7, 7 to 3, and 3 to 20 are highlighted. An arrow from E points to 20.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/914f5a9a4a62df9e583c7240d9a0cd218cce22ea\" data-media-type=\"image/png\" alt=\"A graph has 15 vertices. The vertices are labeled 1 to 15. 10 branches into 2 and 7. 2 branches into 11 and 15. 11 branches into 13 and 8. 15 branches into 1 and 6. 7 branches into 3 and 4. 3 branches into 20 and 14. 4 branches into 11 and 5. 13, 8, 1, 6, 20, 14, 11, and 5 are labeled A to H. The edges 10 to 7, 7 to 3, and 3 to 20 are highlighted. An arrow from E points to 20.\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/914f5a9a4a62df9e583c7240d9a0cd218cce22ea\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.188</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Branch <em data-effect=\"italics\">E</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"一个含 15 个顶点的树形图，顶点标为 1 至 15，从 10 分出 2 和 7，逐层分支，末端标为 A 至 H。 The edges 10 to 7, 7 to 3, and 3 to 20 are highlighted. An arrow from E points to 20.\">\n    <button type=\"button\" aria-label=\"点击放大图像：一个含 15 个顶点的树形图，顶点标为 1 至 15，从 10 分出 2 和 7，逐层分支，末端标为 A 至 H。 The edges 10 to 7, 7 to 3, and 3 to 20 are highlighted. An arrow from E points to 20.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/914f5a9a4a62df9e583c7240d9a0cd218cce22ea\" data-media-type=\"image/png\" alt=\"一个含 15 个顶点的树形图，顶点标为 1 至 15，从 10 分出 2 和 7，逐层分支，末端标为 A 至 H。 The edges 10 to 7, 7 to 3, and 3 to 20 are highlighted. An arrow from E points to 20.\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/914f5a9a4a62df9e583c7240d9a0cd218cce22ea\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.188</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">分支 <em data-effect=\"italics\">E</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.188 Branch E",
+      "text_zh": "图 12.188 分支 E"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Now suppose that you wanted to find the branch with the highest value, but you only were shown the tree diagram in phases, one step at a time.</p>",
+      "zh": "<p id=\"para-00009\">现在假设你想找出值最大的分支，但树形图只分阶段、一次展示一步。</p>",
+      "text_en": "Now suppose that you wanted to find the branch with the highest value, but you only were shown the tree diagram in phases, one step at a time.",
+      "text_zh": "现在假设你想找出值最大的分支，但树形图只分阶段、一次展示一步。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 3 vertices. The vertices are labeled 10, 2, and 7. 10 branches into 2 and 7. The edge, 10 to 7 is highlighted.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 3 vertices. The vertices are labeled 10, 2, and 7. 10 branches into 2 and 7. The edge, 10 to 7 is highlighted.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1656dbab8586e4336fbae6e43a85e4e33bc944bf\" data-media-type=\"image/png\" alt=\"A graph has 3 vertices. The vertices are labeled 10, 2, and 7. 10 branches into 2 and 7. The edge, 10 to 7 is highlighted.\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1656dbab8586e4336fbae6e43a85e4e33bc944bf\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.189</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Tree Diagram Phase 1</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"树形图第一阶段：10 分出 2 和 7，10 到 7 的边被高亮。\">\n    <button type=\"button\" aria-label=\"点击放大图像：树形图第一阶段：10 分出 2 和 7，10 到 7 的边被高亮。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1656dbab8586e4336fbae6e43a85e4e33bc944bf\" data-media-type=\"image/png\" alt=\"树形图第一阶段：10 分出 2 和 7，10 到 7 的边被高亮。\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1656dbab8586e4336fbae6e43a85e4e33bc944bf\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.189</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">树形图阶段 1</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.189 Tree Diagram Phase 1",
+      "text_zh": "图 12.189 树形图阶段 1"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">After phase 1, you would have chosen the branch with 10 and 7. So far, you are following the same branch. Let’s look at the next phase.</p>",
+      "zh": "<p id=\"para-00010\">阶段 1 之后，你会选择含 10 和 7 的分支，目前与暴力法走的是同一条分支。看下一阶段。</p>",
+      "text_en": "After phase 1, you would have chosen the branch with 10 and 7. So far, you are following the same branch. Let’s look at the next phase.",
+      "text_zh": "阶段 1 之后，你会选择含 10 和 7 的分支，目前与暴力法走的是同一条分支。看下一阶段。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 5 vertices. The vertices are labeled 10, 2, 7, 3, and 4. 10 branches into 2 and 7. 7 branches into 3 and 4. The edges, 10 to 7 and 7 to 4 are highlighted.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 5 vertices. The vertices are labeled 10, 2, 7, 3, and 4. 10 branches into 2 and 7. 7 branches into 3 and 4. The edges, 10 to 7 and 7 to 4 are highlighted.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/321178ac10c2d98d779eacef75a4bd820fc94e66\" data-media-type=\"image/png\" alt=\"A graph has 5 vertices. The vertices are labeled 10, 2, 7, 3, and 4. 10 branches into 2 and 7. 7 branches into 3 and 4. The edges, 10 to 7 and 7 to 4 are highlighted.\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/321178ac10c2d98d779eacef75a4bd820fc94e66\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.190</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Tree Diagram Phase 2</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"树形图第二阶段：10→7 与 7→4 的边被高亮。\">\n    <button type=\"button\" aria-label=\"点击放大图像：树形图第二阶段：10→7 与 7→4 的边被高亮。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/321178ac10c2d98d779eacef75a4bd820fc94e66\" data-media-type=\"image/png\" alt=\"树形图第二阶段：10→7 与 7→4 的边被高亮。\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/321178ac10c2d98d779eacef75a4bd820fc94e66\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.190</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">树形图阶段 2</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.190 Tree Diagram Phase 2",
+      "text_zh": "图 12.190 树形图阶段 2"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">After phase 2, based on the information you have, you will choose the branch with 10, 7 and 4. Now, you are following a different branch than before, but it is the best choice based on the information you have. Let’s look at the last phase.</p>",
+      "zh": "<p id=\"para-00011\">阶段 2 之后，依据已有信息，你会选择含 10、7、4 的分支。现在走的是与之前不同的分支，但这是根据已有信息做出的最佳选择。看最后一个阶段。</p>",
+      "text_en": "After phase 2, based on the information you have, you will choose the branch with 10, 7 and 4. Now, you are following a different branch than before, but it is the best choice based on the information you have. Let’s look at the last phase.",
+      "text_zh": "阶段 2 之后，依据已有信息，你会选择含 10、7、4 的分支。现在走的是与之前不同的分支，但这是根据已有信息做出的最佳选择。看最后一个阶段。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 7 vertices. The vertices are labeled 10, 2, 7, 3, 4, 11, and 15. 10 branches into 2 and 7. 7 branches into 3 and 4. 4 branches into 11 and 5. The edges, 10 to 7, 7 to 4, and 4 to 11 are highlighted. 11 and 5 are labeled G and H.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 7 vertices. The vertices are labeled 10, 2, 7, 3, 4, 11, and 15. 10 branches into 2 and 7. 7 branches into 3 and 4. 4 branches into 11 and 5. The edges, 10 to 7, 7 to 4, and 4 to 11 are highlighted. 11 and 5 are labeled G and H.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d88a94df858c181c76684039f666a2778eb5f277\" data-media-type=\"image/png\" alt=\"A graph has 7 vertices. The vertices are labeled 10, 2, 7, 3, 4, 11, and 15. 10 branches into 2 and 7. 7 branches into 3 and 4. 4 branches into 11 and 5. The edges, 10 to 7, 7 to 4, and 4 to 11 are highlighted. 11 and 5 are labeled G and H.\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d88a94df858c181c76684039f666a2778eb5f277\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.191</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Tree Diagram Phase 3</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"树形图第三阶段：10→7→4→11 的边被高亮，末端标为 G 与 H。\">\n    <button type=\"button\" aria-label=\"点击放大图像：树形图第三阶段：10→7→4→11 的边被高亮，末端标为 G 与 H。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d88a94df858c181c76684039f666a2778eb5f277\" data-media-type=\"image/png\" alt=\"树形图第三阶段：10→7→4→11 的边被高亮，末端标为 G 与 H。\" width=\"557\" height=\"743\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d88a94df858c181c76684039f666a2778eb5f277\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.191</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">树形图阶段 3</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.191 Tree Diagram Phase 3",
+      "text_zh": "图 12.191 树形图阶段 3"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">After phase 3, you will choose branch <em data-effect=\"italics\">G</em> which has a sum of 32.</p>",
+      "zh": "<p id=\"para-00012\">阶段 3 之后，你会选择分支 <em data-effect=\"italics\">G</em>，其总和为 32。</p>",
+      "text_en": "After phase 3, you will choose branch G which has a sum of 32.",
+      "text_zh": "阶段 3 之后，你会选择分支 G ，其总和为 32。"
+    },
+    {
+      "id": "para-00095",
+      "tag": "p",
+      "en": "<p id=\"para-00095\">The process of adding the values on each branch and selecting the highest sum is an example of a brute force algorithm because all options were explored in detail. The process of choosing the branch in phases, based on the best choice at each phase is a greedy algorithm. Although a brute force algorithm gives us the ideal solution, it can take a very long time to implement. Imagine a tree diagram with thousands or even millions of branches. It might not be possible to check all the sums. A greedy algorithm, on the other hand, can be completed in a relatively short time, and generally leads to good solutions, but not necessarily the ideal solution.</p>",
+      "zh": "<p id=\"para-00095\">把每条分支上的数值相加并选出最大和的过程是暴力算法，因为详细考察了所有选项。而分阶段根据每阶段最佳选择来挑选分支的过程是贪心算法。暴力算法虽然给出理想解，但实施可能非常耗时。试想一棵有数千甚至数百万条分支的树形图，逐一核对所有总和可能根本不可行。贪心算法则能在较短时间内完成，通常给出不错的解，但不一定是理想解。</p>",
+      "text_en": "The process of adding the values on each branch and selecting the highest sum is an example of a brute force algorithm because all options were explored in detail. The process of choosing the branch in phases, based on the best choice at each phase is a greedy algorithm. Although a brute force algorithm gives us the ideal solution, it can take a very long time to implement. Imagine a tree diagram with thousands or even millions of branches. It might not be possible to check all the sums. A greedy algorithm, on the other hand, can be completed in a relatively short time, and generally leads to good solutions, but not necessarily the ideal solution.",
+      "text_zh": "把每条分支上的数值相加并选出最大和的过程是暴力算法，因为详细考察了所有选项。而分阶段根据每阶段最佳选择来挑选分支的过程是贪心算法。暴力算法虽然给出理想解，但实施可能非常耗时。试想一棵有数千甚至数百万条分支的树形图，逐一核对所有总和可能根本不可行。贪心算法则能在较短时间内完成，通常给出不错的解，但不一定是理想解。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Distinguishing between Brute Force and Greedy Algorithms</h4>",
+      "zh": "<h4 data-type=\"title\">区分暴力算法与贪心算法</h4>",
+      "text_en": "Distinguishing between Brute Force and Greedy Algorithms",
+      "text_zh": "区分暴力算法与贪心算法"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">A cashier rings up a sale for $4.63 cents in U.S. currency. The customer pays with a $5 bill. The cashier would like to give the customer $0.37 in change using the fewest coins possible. The coins that can be used are quarters ($0.25), dimes ($0.10), nickels ($0.05), and pennies ($0.01). The cashier starts by selecting the coin of highest value less than or equal to $0.37, which is a quarter. This leaves <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>0.37</mn><mo>−</mo><mtext>$</mtext><mn>0.25</mn><mo>=</mo><mtext>$</mtext><mn>0.12</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>0.37</mn><mo>−</mo><mtext>$</mtext><mn>0.25</mn><mo>=</mo><mtext>$</mtext><mn>0.12</mn></mrow></annotation-xml></semantics></math></span>. The cashier selects the coin of highest value less than or equal to $0.12, which is a dime. This leaves <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>0.12</mn><mo>−</mo><mtext>$</mtext><mn>0.10</mn><mo>=</mo><mtext>$</mtext><mn>0.02</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>0.12</mn><mo>−</mo><mtext>$</mtext><mn>0.10</mn><mo>=</mo><mtext>$</mtext><mn>0.02</mn></mrow></annotation-xml></semantics></math></span>. The cashier selects the coin of highest value less than or equal to $0.02, which is a penny. This leaves <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>0.02</mn><mo>−</mo><mtext>$</mtext><mn>0.01</mn><mo>=</mo><mtext>$</mtext><mn>0.01</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>0.02</mn><mo>−</mo><mtext>$</mtext><mn>0.01</mn><mo>=</mo><mtext>$</mtext><mn>0.01</mn></mrow></annotation-xml></semantics></math></span>. The cashier selects the coin of highest value less than or equal to $0.01, which is a penny. This leaves no remainder. The cashier used one quarter, one dime, and two pennies, which is four coins. Use this information to answer the following questions.</p>",
+      "zh": "<p id=\"para-00013\">收银员为一笔 4.63 美元的交易找零，顾客付了 5 美元。收银员希望用最少的硬币找出 0.37 美元，可用硬币有 25 美分（quarter）、10 美分（dime）、5 美分（nickel）和 1 美分（penny）。收银员先选不超过 0.37 美元的最大面值硬币，即 25 美分，余 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>0.37</mn><mo>−</mo><mtext>$</mtext><mn>0.25</mn><mo>=</mo><mtext>$</mtext><mn>0.12</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>0.37</mn><mo>−</mo><mtext>$</mtext><mn>0.25</mn><mo>=</mo><mtext>$</mtext><mn>0.12</mn></mrow></annotation-xml></semantics></math></span>；再选不超过 0.12 美元的最大面值硬币，即 10 美分，余 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>0.12</mn><mo>−</mo><mtext>$</mtext><mn>0.10</mn><mo>=</mo><mtext>$</mtext><mn>0.02</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>0.12</mn><mo>−</mo><mtext>$</mtext><mn>0.10</mn><mo>=</mo><mtext>$</mtext><mn>0.02</mn></mrow></annotation-xml></semantics></math></span>；再选不超过 0.02 美元的最大面值硬币，即 1 美分，余 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>0.02</mn><mo>−</mo><mtext>$</mtext><mn>0.01</mn><mo>=</mo><mtext>$</mtext><mn>0.01</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>0.02</mn><mo>−</mo><mtext>$</mtext><mn>0.01</mn><mo>=</mo><mtext>$</mtext><mn>0.01</mn></mrow></annotation-xml></semantics></math></span>；最后再选 1 美分，余数为零。共用了 1 枚 25 美分、1 枚 10 美分和 2 枚 1 美分，即 4 枚硬币。利用这些信息回答下列问题。</p>",
+      "text_en": "A cashier rings up a sale for $4.63 cents in U.S. currency. The customer pays with a $5 bill. The cashier would like to give the customer $0.37 in change using the fewest coins possible. The coins that can be used are quarters ($0.25), dimes ($0.10), nickels ($0.05), and pennies ($0.01). The cashier starts by selecting the coin of highest value less than or equal to $0.37, which is a quarter. This leaves $ 0.37 − $ 0.25 = $ 0.12 $ 0.37 − $ 0.25 = $ 0.12 . The cashier selects the coin of highest value less than or equal to $0.12, which is a dime. This leaves $ 0.12 − $ 0.10 = $ 0.02 $ 0.12 − $ 0.10 = $ 0.02 . The cashier selects the coin of highest value less than or equal to $0.02, which is a penny. This leaves $ 0.02 − $ 0.01 = $ 0.01 $ 0.02 − $ 0.01 = $ 0.01 . The cashier selects the coin of highest value less than or equal to $0.01, which is a penny. This leaves no remainder. The cashier used one quarter, one dime, and two pennies, which is four coins. Use this information to answer the following questions.",
+      "text_zh": "收银员为一笔 4.63 美元的交易找零，顾客付了 5 美元。收银员希望用最少的硬币找出 0.37 美元，可用硬币有 25 美分（quarter）、10 美分（dime）、5 美分（nickel）和 1 美分（penny）。收银员先选不超过 0.37 美元的最大面值硬币，即 25 美分，余 $ 0.37 − $ 0.25 = $ 0.12 $ 0.37 − $ 0.25 = $ 0.12 ；再选不超过 0.12 美元的最大面值硬币，即 10 美分，余 $ 0.12 − $ 0.10 = $ 0.02 $ 0.12 − $ 0.10 = $ 0.02 ；再选不超过 0.02 美元的最大面值硬币，即 1 美分，余 $ 0.02 − $ 0.01 = $ 0.01 $ 0.02 − $ 0.01 = $ 0.01 ；最后再选 1 美分，余数为零。共用了 1 枚 25 美分、1 枚 10 美分和 2 枚 1 美分，即 4 枚硬币。利用这些信息回答下列问题。"
+    },
+    {
+      "id": "list-00003",
+      "tag": "ol",
+      "en": "<ol id=\"list-00003\" type=\"1\">\n    <li>Is the cashier’s approach an example of a greedy algorithm or a brute force algorithm? Explain how you know.</li>\n    <li>The cashier’s solution is the best solution. In other words, four is the fewest number of coins possible. Is this consistent with the results of an algorithm of this kind? Explain your reasoning.</li></ol>",
+      "zh": "<ol id=\"list-00003\" type=\"1\">\n    <li>收银员的方法是贪心算法还是暴力算法的例子？说明判断依据。</li>\n    <li>收银员的解是最佳解，即 4 枚是最少的硬币数。这与这类算法的结果一致吗？请说明理由。</li></ol>",
+      "text_en": "Is the cashier’s approach an example of a greedy algorithm or a brute force algorithm? Explain how you know. The cashier’s solution is the best solution. In other words, four is the fewest number of coins possible. Is this consistent with the results of an algorithm of this kind? Explain your reasoning.",
+      "text_zh": "收银员的方法是贪心算法还是暴力算法的例子？说明判断依据。 收银员的解是最佳解，即 4 枚是最少的硬币数。这与这类算法的结果一致吗？请说明理由。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that you lost the combination to a combination lock that consisted of three digits, and each was selected from the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, or 9. You desperately need to open the lock without breaking it. You decide to check all possible combinations methodically, 000, then 001, then 002, and so on until you find the right combination. Is this an example of a brute force algorithm or a greedy algorithm?</div>",
+      "zh": "<div data-type=\"question-stem\">假设你忘了三位密码锁的密码，每位都从数字 0、1、2、3、4、5、6、7、8、9 中选，而你急需在不破坏锁的情况下打开它。你决定有条理地逐一检查所有可能组合：000、001、002……直到找到正确密码。这是暴力算法还是贪心算法的例子？</div>",
+      "text_en": "Suppose that you lost the combination to a combination lock that consisted of three digits, and each was selected from the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, or 9. You desperately need to open the lock without breaking it. You decide to check all possible combinations methodically, 000, then 001, then 002, and so on until you find the right combination. Is this an example of a brute force algorithm or a greedy algorithm?",
+      "text_zh": "假设你忘了三位密码锁的密码，每位都从数字 0、1、2、3、4、5、6、7、8、9 中选，而你急需在不破坏锁的情况下打开它。你决定有条理地逐一检查所有可能组合：000、001、002……直到找到正确密码。这是暴力算法还是贪心算法的例子？"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Traveling Salesperson Problem</h3>",
+      "zh": "<h3 data-type=\"title\">旅行推销员问题</h3>",
+      "text_en": "The Traveling Salesperson Problem",
+      "text_zh": "旅行推销员问题"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Now let’s focus our attention on the graph theory application known as the <span data-type=\"term\" id=\"term-00003\" group-by=\"t\">traveling salesperson problem (TSP)</span> in which we must find the shortest route to visit a number of locations and return to the starting point.</p>",
+      "zh": "<p id=\"para-00015\">现在聚焦图论中著名的<span data-type=\"term\" id=\"term-00003\" group-by=\"t\">旅行推销员问题（TSP）</span>：找出访问若干地点并返回起点的最短路线。</p>",
+      "text_en": "Now let’s focus our attention on the graph theory application known as the traveling salesperson problem (TSP) in which we must find the shortest route to visit a number of locations and return to the starting point.",
+      "text_zh": "现在聚焦图论中著名的 旅行推销员问题（TSP） ：找出访问若干地点并返回起点的最短路线。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Recall from <a href=\"12-7-hamilton-cycles\" aria-label=\"Go to Hamilton Cycles\" data-page-slug=\"12-7-hamilton-cycles\" data-page-uuid=\"326f21f4-0eaf-4ac7-8de9-22a71b149308\" data-page-fragment=\"sect-00001\">Hamilton Cycles</a>, the officer in the U.S. Air Force who is stationed at Vandenberg Air Force base and must drive to visit three other California Air Force bases before returning to Vandenberg. The officer needed to visit each base once. We looked at the weighted graph in <a href=\"12-9-traveling-salesperson-problem#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 12.192\">Figure 12.192</a> representing the four U.S. Air Force bases: Vandenberg, Edwards, Los Angeles, and Beal and the distances between them.</p>",
+      "zh": "<p id=\"para-00016\">回顾<a href=\"12-7-hamilton-cycles\" aria-label=\"前往 哈密顿圈\" data-page-slug=\"12-7-hamilton-cycles\" data-page-uuid=\"326f21f4-0eaf-4ac7-8de9-22a71b149308\" data-page-fragment=\"sect-00001\">哈密顿圈</a>中那位驻扎在范登堡空军基地的美国空军军官，他需要开车访问加州另外三处空军基地后返回范登堡，且每处基地恰好访问一次。我们看过 <a href=\"12-9-traveling-salesperson-problem#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 12.192\">图 12.192</a> 中表示范登堡、爱德华兹、洛杉矶和比尔四处基地及其距离的赋权图。</p>",
+      "text_en": "Recall from Hamilton Cycles , the officer in the U.S. Air Force who is stationed at Vandenberg Air Force base and must drive to visit three other California Air Force bases before returning to Vandenberg. The officer needed to visit each base once. We looked at the weighted graph in Figure 12.192 representing the four U.S. Air Force bases: Vandenberg, Edwards, Los Angeles, and Beal and the distances between them.",
+      "text_zh": "回顾 哈密顿圈 中那位驻扎在范登堡空军基地的美国空军军官，他需要开车访问加州另外三处空军基地后返回范登堡，且每处基地恰好访问一次。我们看过 图 12.192 中表示范登堡、爱德华兹、洛杉矶和比尔四处基地及其距离的赋权图。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the four California air force bases. The graph has four vertices: E, B, V, and L. The edge, E B is labeld 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the four California air force bases. The graph has four vertices: E, B, V, and L. The edge, E B is labeld 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\" data-media-type=\"image/png\" alt=\"A graph represents the four California air force bases. The graph has four vertices: E, B, V, and L. The edge, E B is labeld 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles.\" width=\"623\" height=\"488\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.192</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of Four California Air Force Bases</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示加州四处空军基地的赋权图，顶点为 E、B、V、L，边分别标注 E B 410 英里、B V 396 英里、V L 159 英里、L E 106 英里、L B 439 英里、E V 207 英里。\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示加州四处空军基地的赋权图，顶点为 E、B、V、L，边分别标注 E B 410 英里、B V 396 英里、V L 159 英里、L E 106 英里、L B 439 英里、E V 207 英里。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\" data-media-type=\"image/png\" alt=\"表示加州四处空军基地的赋权图，顶点为 E、B、V、L，边分别标注 E B 410 英里、B V 396 英里、V L 159 英里、L E 106 英里、L B 439 英里、E V 207 英里。\" width=\"623\" height=\"488\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3142608528c268222eb5eac4db31a06515edbbef\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.192</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">加州四处空军基地图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.192 Graph of Four California Air Force Bases",
+      "text_zh": "图 12.192 加州四处空军基地图"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Any route that visits each base and returns to the start would be a Hamilton cycle on the graph. If the officer wants to travel the shortest distance, this will correspond to a Hamilton cycle of lowest weight. We saw in <a href=\"12-9-traveling-salesperson-problem#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 12.11\">Table 12.11</a> that there are six distinct Hamilton cycles (directed cycles) in a complete graph with four vertices, but some lie on the same cycle (undirected cycle) in the graph.</p>",
+      "zh": "<p id=\"para-00017\">任何访问各处并返回起点的路线都是图上的哈密顿圈。若军官希望路程最短，就对应权重最小的哈密顿圈。我们在 <a href=\"12-9-traveling-salesperson-problem#table-00001\" class=\"autogenerated-content\" aria-label=\"查看表 12.11\">表 12.11</a> 中看到，四顶点完全图有 6 个不同的哈密顿圈（有向圈），但其中一些位于同一个无向圈上。</p>",
+      "text_en": "Any route that visits each base and returns to the start would be a Hamilton cycle on the graph. If the officer wants to travel the shortest distance, this will correspond to a Hamilton cycle of lowest weight. We saw in Table 12.11 that there are six distinct Hamilton cycles (directed cycles) in a complete graph with four vertices, but some lie on the same cycle (undirected cycle) in the graph.",
+      "text_zh": "任何访问各处并返回起点的路线都是图上的哈密顿圈。若军官希望路程最短，就对应权重最小的哈密顿圈。我们在 表 12.11 中看到，四顶点完全图有 6 个不同的哈密顿圈（有向圈），但其中一些位于同一个无向圈上。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "table",
+      "en": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00001\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">Complete Graph</th>\n    <th scope=\"col\">Cycle</th>\n    <th scope=\"col\">Cycle</th>\n    <th scope=\"col\">Cycle</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00009\"><figure class=\"unnumbered\" data-id=\"fig-00009\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00010\"><figure class=\"unnumbered\" data-id=\"fig-00010\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d.  Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d.  Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d.  Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00011\"><figure class=\"unnumbered\" data-id=\"fig-00011\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and b c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00012\"><figure class=\"unnumbered\" data-id=\"fig-00012\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and d c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\"></button>\n    </span></figure></div></td>\n    </tr>\n    <tr>\n    <td><strong>Clockwise Hamilton Cycle</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00013\"><figure class=\"unnumbered\" data-id=\"fig-00013\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed arrows flow from a to b, b to c, c to d, and d to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed arrows flow from a to b, b to c, c to d, and d to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed arrows flow from a to b, b to c, c to d, and d to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\"></button>\n    </span></figure></div>\n    <p id=\"para-00019\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00014\"><figure class=\"unnumbered\" data-id=\"fig-00014\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, ad, and bc are in dashed lines. Directed edges flow from a to b, b to d, d to c, and c to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, ad, and bc are in dashed lines. Directed edges flow from a to b, b to d, d to c, and c to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, ad, and bc are in dashed lines. Directed edges flow from a to b, b to d, d to c, and c to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\"></button>\n    </span></figure></div>\n    <p id=\"para-00021\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00015\"><figure class=\"unnumbered\" data-id=\"fig-00015\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and dc are in dashed lines. Directed edges flow from a to c, c to b, b to d, and d to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and dc are in dashed lines. Directed edges flow from a to c, c to b, b to d, and d to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and dc are in dashed lines. Directed edges flow from a to c, c to b, b to d, and d to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\"></button>\n    </span></figure></div>\n    <p id=\"para-00023\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    <tr>\n    <td><strong>Counterclockwise Hamilton Cycle</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00016\"><figure class=\"unnumbered\" data-id=\"fig-00016\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\"></button>\n    </span></figure></div>\n    <p id=\"para-00025\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00017\"><figure class=\"unnumbered\" data-id=\"fig-00017\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and bc are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and bc are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a d, and bc are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\"></button>\n    </span></figure></div>\n    <p id=\"para-00027\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00018\"><figure class=\"unnumbered\" data-id=\"fig-00018\">\n    <span data-type=\"media\" data-alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and dc are in dashed lines. The edges flow from a to d, d to b, b to c, and c to a.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and dc are in dashed lines. The edges flow from a to d, d to b, b to c, and c to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\" data-media-type=\"image/png\" alt=\"A graph has four vertices, a, b, c, and d. Edges connect a b, b c, c d, d a, a c, and b d. The edges, a b, and dc are in dashed lines. The edges flow from a to d, d to b, b to c, and c to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\"></button>\n    </span></figure></div>\n    <p id=\"para-00029\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    </tbody>",
+      "zh": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00001\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">完全图</th>\n    <th scope=\"col\">圈</th>\n    <th scope=\"col\">圈</th>\n    <th scope=\"col\">圈</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td><div class=\"os-figure\" id=\"fig-00009\"><figure class=\"unnumbered\" data-id=\"fig-00009\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/adae98454d3a116d39a7256e2d6b6df80b42a5a0\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00010\"><figure class=\"unnumbered\" data-id=\"fig-00010\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边 a c 与 b d 用虚线表示。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边 a c 与 b d 用虚线表示。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边 a c 与 b d 用虚线表示。\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ada6bb5823fee53d2d3047cb7020e18bd02c5a5\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00011\"><figure class=\"unnumbered\" data-id=\"fig-00011\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a d, and b c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a d, and b c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a d, and b c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/73fb87a576586fc2c8b52f36cb30bcebcfda521f\"></button>\n    </span></figure></div></td>\n    <td><div class=\"os-figure\" id=\"fig-00012\"><figure class=\"unnumbered\" data-id=\"fig-00012\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and d c are in dashed lines.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and d c are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and d c are in dashed lines.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6d6ab130cf923b2bbf5f04ff9006fb23f346ac07\"></button>\n    </span></figure></div></td>\n    </tr>\n    <tr>\n    <td><strong>顺时针哈密顿圈</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00013\"><figure class=\"unnumbered\" data-id=\"fig-00013\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a c, and b d are in dashed lines. Directed arrows flow from a to b, b to c, c to d, and d to a.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a c, and b d are in dashed lines. Directed arrows flow from a to b, b to c, c to d, and d to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a c, and b d are in dashed lines. Directed arrows flow from a to b, b to c, c to d, and d to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1ad6edb87240175d4b7ae3d6fa663243a914d2f3\"></button>\n    </span></figure></div>\n    <p id=\"para-00019\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00014\"><figure class=\"unnumbered\" data-id=\"fig-00014\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, ad, and bc are in dashed lines. Directed edges flow from a to b, b to d, d to c, and c to a.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, ad, and bc are in dashed lines. Directed edges flow from a to b, b to d, d to c, and c to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, ad, and bc are in dashed lines. Directed edges flow from a to b, b to d, d to c, and c to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/818041b6f3eefd0f1e5b7fc21900e8ce90453e05\"></button>\n    </span></figure></div>\n    <p id=\"para-00021\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00015\"><figure class=\"unnumbered\" data-id=\"fig-00015\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and dc are in dashed lines. Directed edges flow from a to c, c to b, b to d, and d to a.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and dc are in dashed lines. Directed edges flow from a to c, c to b, b to d, and d to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and dc are in dashed lines. Directed edges flow from a to c, c to b, b to d, and d to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/92b6b3751667ca093687a018de82e012b353d290\"></button>\n    </span></figure></div>\n    <p id=\"para-00023\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    <tr>\n    <td><strong>逆时针哈密顿圈</strong></td>\n    <td><div class=\"os-figure\" id=\"fig-00016\"><figure class=\"unnumbered\" data-id=\"fig-00016\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a c, and b d are in dashed lines. Directed edges flow from a to d, d to c, c to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fcfe669c5e6dc64c4c7465b870a19d8521e8517b\"></button>\n    </span></figure></div>\n    <p id=\"para-00025\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00017\"><figure class=\"unnumbered\" data-id=\"fig-00017\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a d, and bc are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a d, and bc are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a d, and bc are in dashed lines. The directed edges flow from a to c, c to d, d to b, and b to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/70d1b68744861e0393da73fe13383d96083411ea\"></button>\n    </span></figure></div>\n    <p id=\"para-00027\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em></p></td>\n    <td><div class=\"os-figure\" id=\"fig-00018\"><figure class=\"unnumbered\" data-id=\"fig-00018\">\n    <span data-type=\"media\" data-alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and dc are in dashed lines. The edges flow from a to d, d to b, b to c, and c to a.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and dc are in dashed lines. The edges flow from a to d, d to b, b to c, and c to a.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\" data-media-type=\"image/png\" alt=\"含四个顶点 a、b、c、d 的图，边为 a b、b c、c d、d a、a c、b d。 The edges, a b, and dc are in dashed lines. The edges flow from a to d, d to b, b to c, and c to a.\" width=\"290\" height=\"295\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/89013a47651a239269fb63ea6be19bfb18f27a02\"></button>\n    </span></figure></div>\n    <p id=\"para-00029\"><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">a</em></p></td>\n    </tr>\n    </tbody>",
+      "text_en": "Complete Graph Cycle Cycle Cycle Clockwise Hamilton Cycle a → b → c → d → a a → b → d → c → a a → c → b → d → a Counterclockwise Hamilton Cycle a → d → c → b → a a → c → d → b → a a → d → b → c → a",
+      "text_zh": "完全图 圈 圈 圈 顺时针哈密顿圈 a → b → c → d → a a → b → d → c → a a → c → b → d → a 逆时针哈密顿圈 a → d → c → b → a a → c → d → b → a a → d → b → c → a"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Since the distance between bases is the same in either direction, it does not matter if the officer travels clockwise or counterclockwise. So, there are really only three possible distances as shown in <a href=\"12-9-traveling-salesperson-problem#fig-00019\" class=\"autogenerated-content\" aria-label=\"View Figure 12.193\">Figure 12.193</a>.</p>",
+      "zh": "<p id=\"para-00030\">由于基地间距离与方向无关，军官顺时针或逆时针出行没有差别。因此实际上只有三种可能距离，如 <a href=\"12-9-traveling-salesperson-problem#fig-00019\" class=\"autogenerated-content\" aria-label=\"查看图 12.193\">图 12.193</a> 所示。</p>",
+      "text_en": "Since the distance between bases is the same in either direction, it does not matter if the officer travels clockwise or counterclockwise. So, there are really only three possible distances as shown in Figure 12.193 .",
+      "text_zh": "由于基地间距离与方向无关，军官顺时针或逆时针出行没有差别。因此实际上只有三种可能距离，如 图 12.193 所示。"
+    },
+    {
+      "id": "fig-00019",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00019\"><figure data-id=\"fig-00019\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three graphs represent the four California air force bases. Each graph has four vertices: E, B, V, and L. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. In the first graph, the edges, E V, and L B are in dashed lines. In the second graph, the edges, E L and B V are in dashed lines. In the third graph, the edges, E B and L V are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs represent the four California air force bases. Each graph has four vertices: E, B, V, and L. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. In the first graph, the edges, E V, and L B are in dashed lines. In the second graph, the edges, E L and B V are in dashed lines. In the third graph, the edges, E B and L V are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/80a22d9d01c87e5229a539d795d2d876f528883a\" data-media-type=\"image/png\" alt=\"Three graphs represent the four California air force bases. Each graph has four vertices: E, B, V, and L. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. In the first graph, the edges, E V, and L B are in dashed lines. In the second graph, the edges, E L and B V are in dashed lines. In the third graph, the edges, E B and L V are in dashed lines.\" width=\"622\" height=\"669\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/80a22d9d01c87e5229a539d795d2d876f528883a\"></button>\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs represent the four California air force bases. Each graph has four vertices: E, B, V, and L. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. In the first graph, the edges, E V, and L B are in dashed lines. In the second graph, the edges, E L and B V are in dashed lines. In the third graph, the edges, E B and L V are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0333f78e1b5bd40ba76ce23cb7bd980def40470d\" data-media-type=\"image/png\" alt=\"Three graphs represent the four California air force bases. Each graph has four vertices: E, B, V, and L. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. In the first graph, the edges, E V, and L B are in dashed lines. In the second graph, the edges, E L and B V are in dashed lines. In the third graph, the edges, E B and L V are in dashed lines.\" width=\"625\" height=\"667\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0333f78e1b5bd40ba76ce23cb7bd980def40470d\"></button>\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs represent the four California air force bases. Each graph has four vertices: E, B, V, and L. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. In the first graph, the edges, E V, and L B are in dashed lines. In the second graph, the edges, E L and B V are in dashed lines. In the third graph, the edges, E B and L V are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/16f26022f8448a12cf484aec7646628447b5e1ac\" data-media-type=\"image/png\" alt=\"Three graphs represent the four California air force bases. Each graph has four vertices: E, B, V, and L. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. In the first graph, the edges, E V, and L B are in dashed lines. In the second graph, the edges, E L and B V are in dashed lines. In the third graph, the edges, E B and L V are in dashed lines.\" width=\"622\" height=\"669\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/16f26022f8448a12cf484aec7646628447b5e1ac\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.193</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Three Possible Distances</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00019\"><figure data-id=\"fig-00019\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三幅加州四处空军基地图，分别用虚线排除不同的两条边，以展示三种可能的行程距离。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三幅加州四处空军基地图，分别用虚线排除不同的两条边，以展示三种可能的行程距离。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/80a22d9d01c87e5229a539d795d2d876f528883a\" data-media-type=\"image/png\" alt=\"三幅加州四处空军基地图，分别用虚线排除不同的两条边，以展示三种可能的行程距离。\" width=\"622\" height=\"669\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/80a22d9d01c87e5229a539d795d2d876f528883a\"></button>\n    <button type=\"button\" aria-label=\"点击放大图像：三幅加州四处空军基地图，分别用虚线排除不同的两条边，以展示三种可能的行程距离。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0333f78e1b5bd40ba76ce23cb7bd980def40470d\" data-media-type=\"image/png\" alt=\"三幅加州四处空军基地图，分别用虚线排除不同的两条边，以展示三种可能的行程距离。\" width=\"625\" height=\"667\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0333f78e1b5bd40ba76ce23cb7bd980def40470d\"></button>\n    <button type=\"button\" aria-label=\"点击放大图像：三幅加州四处空军基地图，分别用虚线排除不同的两条边，以展示三种可能的行程距离。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/16f26022f8448a12cf484aec7646628447b5e1ac\" data-media-type=\"image/png\" alt=\"三幅加州四处空军基地图，分别用虚线排除不同的两条边，以展示三种可能的行程距离。\" width=\"622\" height=\"669\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/16f26022f8448a12cf484aec7646628447b5e1ac\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.193</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">三种可能的距离</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.193 Three Possible Distances",
+      "text_zh": "图 12.193 三种可能的距离"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">The possible distances are:</p>",
+      "zh": "<p id=\"para-00033\">可能的距离为：</p>",
+      "text_en": "The possible distances are:",
+      "text_zh": "可能的距离为："
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding Weights of All Hamilton Cycles in Complete Graphs</h3>",
+      "zh": "<h3 data-type=\"title\">求完全图中所有哈密顿圈的权重</h3>",
+      "text_en": "Finding Weights of All Hamilton Cycles in Complete Graphs",
+      "text_zh": "求完全图中所有哈密顿圈的权重"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Notice that we listed all of the Hamilton cycles and found their weights when we solved the TSP about the officer from Vandenberg. This is a skill you will need to practice. To make sure you don't miss any, you can calculate the number of possible Hamilton cycles in a complete graph. It is also helpful to know that half of the directed cycles in a complete graph are the same cycle in reverse direction, so, you only have to calculate half the number of possible weights, and the rest are duplicates.</p>",
+      "zh": "<p id=\"para-00035\">注意，在解决范登堡军官的旅行推销员问题时，我们列出了所有哈密顿圈并求出其权重。这是需要练习的技能。为确保不遗漏，可以计算完全图中可能的哈密顿圈数。此外，知道完全图中有一半有向圈只是另一半的反向走法也很有帮助，因此只需计算一半可能的权重，其余都是重复的。</p>",
+      "text_en": "Notice that we listed all of the Hamilton cycles and found their weights when we solved the TSP about the officer from Vandenberg. This is a skill you will need to practice. To make sure you don't miss any, you can calculate the number of possible Hamilton cycles in a complete graph. It is also helpful to know that half of the directed cycles in a complete graph are the same cycle in reverse direction, so, you only have to calculate half the number of possible weights, and the rest are duplicates.",
+      "text_zh": "注意，在解决范登堡军官的旅行推销员问题时，我们列出了所有哈密顿圈并求出其权重。这是需要练习的技能。为确保不遗漏，可以计算完全图中可能的哈密顿圈数。此外，知道完全图中有一半有向圈只是另一半的反向走法也很有帮助，因此只需计算一半可能的权重，其余都是重复的。"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">In a complete graph with <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> vertices,</p>",
+      "zh": "<p id=\"para-00036\">在含 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个顶点的完全图中，</p>",
+      "text_en": "In a complete graph with n n vertices,",
+      "text_zh": "在含 n n 个顶点的完全图中，"
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li>The number of distinct Hamilton cycles is <math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></annotation-xml></semantics></math>.</li>\n    <li>There are at most <math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></annotation-xml></semantics></math> different weights of Hamilton cycles.</li></ul>",
+      "zh": "<ul id=\"list-00005\">\n    <li>不同哈密顿圈的个数为 <math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></annotation-xml></semantics></math>。</li>\n    <li>哈密顿圈权重的不同取值至多有 <math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></annotation-xml></semantics></math> 种。</li></ul>",
+      "text_en": "The number of distinct Hamilton cycles is ( n − 1 ) ! ( n − 1 ) ! . There are at most ( n − 1 ) ! 2 ( n − 1 ) ! 2 different weights of Hamilton cycles.",
+      "text_zh": "不同哈密顿圈的个数为 ( n − 1 ) ! ( n − 1 ) ! 。 哈密顿圈权重的不同取值至多有 ( n − 1 ) ! 2 ( n − 1 ) ! 2 种。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating Possible Weights of Hamilton Cycles</h4>",
+      "zh": "<h4 data-type=\"title\">计算哈密顿圈可能的权重数</h4>",
+      "text_en": "Calculating Possible Weights of Hamilton Cycles",
+      "text_zh": "计算哈密顿圈可能的权重数"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">Suppose you have a complete weighted graph with vertices <em data-effect=\"italics\">N, M, O</em>, and <em data-effect=\"italics\">P</em>.</p>",
+      "zh": "<p id=\"para-00038\">假设有一个完全赋权图，顶点为 <em data-effect=\"italics\">N、M、O</em> 和 <em data-effect=\"italics\">P</em>。</p>",
+      "text_en": "Suppose you have a complete weighted graph with vertices N, M, O , and P .",
+      "text_zh": "假设有一个完全赋权图，顶点为 N、M、O 和 P 。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n    <li>Use the formula <math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></annotation-xml></semantics></math> to calculate the number of distinct Hamilton cycles in the graph.</li>\n    <li>Use the formula <math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></annotation-xml></semantics></math> to calculate the greatest number of different weights possible for the Hamilton cycles.</li>\n    <li>Are all of the distinct Hamilton cycles listed here? How do you know?<span data-type=\"newline\"><br></span>\n    Cycle 1: <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    Cycle 2: <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    Cycle 3: <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    Cycle 4: <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    Cycle 5: <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    Cycle 6: <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">N</em></li>\n    <li>Which pairs of cycles must have the same weights? How do you know?</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n    <li>用公式 <math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>!</mo></mrow></annotation-xml></semantics></math> 计算图中不同哈密顿圈的个数。</li>\n    <li>用公式 <math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>!</mo></mrow><mn>2</mn></mfrac></mrow></annotation-xml></semantics></math> 计算哈密顿圈权重可能的不同取值的最多个数。</li>\n    <li>这里是否列出了全部不同的哈密顿圈？你如何知道？<span data-type=\"newline\"><br></span>\n    圈 1：<em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    圈 2：<em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    圈 3：<em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    圈 4：<em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    圈 5：<em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">N</em><span data-type=\"newline\"><br></span>\n    圈 6：<em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">N</em></li>\n    <li>哪些圈对的权重必然相同？你如何知道？</li></ol>",
+      "text_en": "Use the formula ( n − 1 ) ! ( n − 1 ) ! to calculate the number of distinct Hamilton cycles in the graph. Use the formula ( n − 1 ) ! 2 ( n − 1 ) ! 2 to calculate the greatest number of different weights possible for the Hamilton cycles. Are all of the distinct Hamilton cycles listed here? How do you know? Cycle 1: N → M → O → P → N Cycle 2: N → M → P → O → N Cycle 3: N → O → M → P → N Cycle 4: N → O → P → M → N Cycle 5: N → P → M → O → N Cycle 6: N → P → O → M → N Which pairs of cycles must have the same weights? How do you know?",
+      "text_zh": "用公式 ( n − 1 ) ! ( n − 1 ) ! 计算图中不同哈密顿圈的个数。 用公式 ( n − 1 ) ! 2 ( n − 1 ) ! 2 计算哈密顿圈权重可能的不同取值的最多个数。 这里是否列出了全部不同的哈密顿圈？你如何知道？ 圈 1： N → M → O → P → N 圈 2： N → M → P → O → N 圈 3： N → O → M → P → N 圈 4： N → O → P → M → N 圈 5： N → P → M → O → N 圈 6： N → P → O → M → N 哪些圈对的权重必然相同？你如何知道？"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Brute Force Method</h3>",
+      "zh": "<h3 data-type=\"title\">暴力法</h3>",
+      "text_en": "The Brute Force Method",
+      "text_zh": "暴力法"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">The method we have been using to find a Hamilton cycle of least weight in a complete graph is a brute force algorithm, so it is called the <span data-type=\"term\" id=\"term-00004\" group-by=\"b\">brute force method</span>. The steps in the brute force method are:</p>",
+      "zh": "<p id=\"para-00041\">我们一直用来在完全图中寻找权重最小哈密顿圈的方法属于暴力算法，因此称为<span data-type=\"term\" id=\"term-00004\" group-by=\"b\">暴力法</span>。暴力法的步骤如下：</p>",
+      "text_en": "The method we have been using to find a Hamilton cycle of least weight in a complete graph is a brute force algorithm, so it is called the brute force method . The steps in the brute force method are:",
+      "text_zh": "我们一直用来在完全图中寻找权重最小哈密顿圈的方法属于暴力算法，因此称为 暴力法 。暴力法的步骤如下："
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\"><strong>Step 1:</strong> Calculate the number of distinct Hamilton cycles and the number of possible weights.</p>",
+      "zh": "<p id=\"para-00042\"><strong>第 1 步：</strong>计算不同哈密顿圈的个数和可能的权重数。</p>",
+      "text_en": "Step 1: Calculate the number of distinct Hamilton cycles and the number of possible weights.",
+      "text_zh": "第 1 步： 计算不同哈密顿圈的个数和可能的权重数。"
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\"><strong>Step 2:</strong> List all possible Hamilton cycles.</p>",
+      "zh": "<p id=\"para-00043\"><strong>第 2 步：</strong>列出所有可能的哈密顿圈。</p>",
+      "text_en": "Step 2: List all possible Hamilton cycles.",
+      "text_zh": "第 2 步： 列出所有可能的哈密顿圈。"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\"><strong>Step 3:</strong> Find the weight of each cycle.</p>",
+      "zh": "<p id=\"para-00044\"><strong>第 3 步：</strong>求每个圈的权重。</p>",
+      "text_en": "Step 3: Find the weight of each cycle.",
+      "text_zh": "第 3 步： 求每个圈的权重。"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\"><strong>Step 4:</strong> Identify the Hamilton cycle of lowest weight.</p>",
+      "zh": "<p id=\"para-00045\"><strong>第 4 步：</strong>找出权重最小的哈密顿圈。</p>",
+      "text_en": "Step 4: Identify the Hamilton cycle of lowest weight.",
+      "text_zh": "第 4 步： 找出权重最小的哈密顿圈。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Applying the Brute Force Method</h4>",
+      "zh": "<h4 data-type=\"title\">应用暴力法</h4>",
+      "text_en": "Applying the Brute Force Method",
+      "text_zh": "应用暴力法"
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">On the next assignment, the air force officer must leave from Travis Air Force base, visit Beal, Edwards, and Vandenberg Air Force bases each exactly once and return to Travis Air Force base. There is no need to visit Los Angeles Air Force base. Use <a href=\"12-9-traveling-salesperson-problem#fig-00022\" class=\"autogenerated-content\" aria-label=\"View Figure 12.194\">Figure 12.194</a> to find the shortest route.</p>",
+      "zh": "<p id=\"para-00046\">下一次出差中，这位空军军官必须从特拉维斯空军基地出发，恰好访问比尔、爱德华兹和范登堡空军基地各一次，再返回特拉维斯，无需访问洛杉矶空军基地。利用 <a href=\"12-9-traveling-salesperson-problem#fig-00022\" class=\"autogenerated-content\" aria-label=\"查看图 12.194\">图 12.194</a> 找出最短路线。</p>",
+      "text_en": "On the next assignment, the air force officer must leave from Travis Air Force base, visit Beal, Edwards, and Vandenberg Air Force bases each exactly once and return to Travis Air Force base. There is no need to visit Los Angeles Air Force base. Use Figure 12.194 to find the shortest route.",
+      "text_zh": "下一次出差中，这位空军军官必须从特拉维斯空军基地出发，恰好访问比尔、爱德华兹和范登堡空军基地各一次，再返回特拉维斯，无需访问洛杉矶空军基地。利用 图 12.194 找出最短路线。"
+    },
+    {
+      "id": "fig-00022",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00022\"><figure data-id=\"fig-00022\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the five California air force bases. The graph has five vertices: E, B, V, L, and T. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. The edge, E T is labeled 370 miles. The edge, L T is labeled 396 miles. The edge, B T is labeled 84 miles. The edge, V T is labeled 396 miles.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the five California air force bases. The graph has five vertices: E, B, V, L, and T. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. The edge, E T is labeled 370 miles. The edge, L T is labeled 396 miles. The edge, B T is labeled 84 miles. The edge, V T is labeled 396 miles.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8a7604466687c749f7927aab053c2e6077e34c7b\" data-media-type=\"image/png\" alt=\"A graph represents the five California air force bases. The graph has five vertices: E, B, V, L, and T. The edge, E B is labeled 410 miles. The edge, B V is labeled 396 miles. The edge, V L is labeled 159 miles. The edge, L E is labeled 106 miles. The edge, L B is labeled 439 miles. The edge, E V is labeled 207 miles. The edge, E T is labeled 370 miles. The edge, L T is labeled 396 miles. The edge, B T is labeled 84 miles. The edge, V T is labeled 396 miles.\" width=\"757\" height=\"511\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8a7604466687c749f7927aab053c2e6077e34c7b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.194</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Distances between Five California Air Force Bases</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00022\"><figure data-id=\"fig-00022\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示加州五处空军基地的赋权图，顶点为 E、B、V、L、T，各边标注英里数。\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示加州五处空军基地的赋权图，顶点为 E、B、V、L、T，各边标注英里数。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8a7604466687c749f7927aab053c2e6077e34c7b\" data-media-type=\"image/png\" alt=\"表示加州五处空军基地的赋权图，顶点为 E、B、V、L、T，各边标注英里数。\" width=\"757\" height=\"511\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8a7604466687c749f7927aab053c2e6077e34c7b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.194</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">加州五处空军基地间的距离</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.194 Distances between Five California Air Force Bases",
+      "text_zh": "图 12.194 加州五处空军基地间的距离"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that the Air Force officer needed to leave from Travis Air Force base, visit each of Beal, Edwards, and Los Angeles Air Force bases exactly once and return to Travis. Use Figure 12.278 to find the shortest route.</div>",
+      "zh": "<div data-type=\"question-stem\">假设这位空军军官需要从特拉维斯空军基地出发，恰好访问比尔、爱德华兹和洛杉矶空军基地各一次后返回特拉维斯。利用图 12.278 找出最短路线。</div>",
+      "text_en": "Suppose that the Air Force officer needed to leave from Travis Air Force base, visit each of Beal, Edwards, and Los Angeles Air Force bases exactly once and return to Travis. Use Figure 12.278 to find the shortest route.",
+      "text_zh": "假设这位空军军官需要从特拉维斯空军基地出发，恰好访问比尔、爱德华兹和洛杉矶空军基地各一次后返回特拉维斯。利用图 12.278 找出最短路线。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Nearest Neighbor Method</h3>",
+      "zh": "<h3 data-type=\"title\">最近邻法</h3>",
+      "text_en": "The Nearest Neighbor Method",
+      "text_zh": "最近邻法"
+    },
+    {
+      "id": "para-00055",
+      "tag": "p",
+      "en": "<p id=\"para-00055\">When the brute force method is impractical for solving a traveling salesperson problem, an alternative is a greedy algorithm known as the <span data-type=\"term\" id=\"term-00005\" group-by=\"n\">nearest neighbor method</span>, which always visit the closest or least costly place first. This method finds a Hamilton cycle of relatively low weight in a complete graph in which, at each phase, the next vertex is chosen by comparing the edges between the current vertex and the remaining vertices to find the lowest weight. Since the nearest neighbor method is a greedy algorithm, it usually doesn’t give the best solution, but it usually gives a solution that is \"good enough.\" Most importantly, the number of steps will be the number of vertices. That’s right! A problem with 10 vertices requires 10 steps, not 362,880. Let’s look at an example to see how it works.</p>",
+      "zh": "<p id=\"para-00055\">当暴力法不适用于求解旅行推销员问题时，可以使用一种称为<span data-type=\"term\" id=\"term-00005\" group-by=\"n\">最近邻法</span>的贪心算法，它总是先访问最近或费用最低的地点。该方法在完全图中寻找权重相对较低的哈密顿圈：每一阶段都比较当前顶点与其余顶点之间的边，选取权重最小的那条。由于最近邻法是贪心算法，它通常不给最佳解，但一般能给出“足够好”的解。最重要的是，所需步数等于顶点数。没错！10 个顶点的问题只需 10 步，而不是 362,880 步。看一个例子来了解其做法。</p>",
+      "text_en": "When the brute force method is impractical for solving a traveling salesperson problem, an alternative is a greedy algorithm known as the nearest neighbor method , which always visit the closest or least costly place first. This method finds a Hamilton cycle of relatively low weight in a complete graph in which, at each phase, the next vertex is chosen by comparing the edges between the current vertex and the remaining vertices to find the lowest weight. Since the nearest neighbor method is a greedy algorithm, it usually doesn’t give the best solution, but it usually gives a solution that is \"good enough.\" Most importantly, the number of steps will be the number of vertices. That’s right! A problem with 10 vertices requires 10 steps, not 362,880. Let’s look at an example to see how it works.",
+      "text_zh": "当暴力法不适用于求解旅行推销员问题时，可以使用一种称为 最近邻法 的贪心算法，它总是先访问最近或费用最低的地点。该方法在完全图中寻找权重相对较低的哈密顿圈：每一阶段都比较当前顶点与其余顶点之间的边，选取权重最小的那条。由于最近邻法是贪心算法，它通常不给最佳解，但一般能给出“足够好”的解。最重要的是，所需步数等于顶点数。没错！10 个顶点的问题只需 10 步，而不是 362,880 步。看一个例子来了解其做法。"
+    },
+    {
+      "id": "para-00056",
+      "tag": "p",
+      "en": "<p id=\"para-00056\">Suppose that a candidate for governor wants to hold rallies around the state. They plan to leave their home in city <em data-effect=\"italics\">A</em>, visit cities <em data-effect=\"italics\">B, C, D, E</em>, and <em data-effect=\"italics\">F</em> each once, and return home. The airfare between cities is indicated in the graph in <a href=\"12-9-traveling-salesperson-problem#fig-00024\" class=\"autogenerated-content\" aria-label=\"View Figure 12.196\">Figure 12.196</a>.</p>",
+      "zh": "<p id=\"para-00056\">假设一位州长候选人要在全州举行集会，计划从 <em data-effect=\"italics\">A</em> 市的家出发，访问 <em data-effect=\"italics\">B、C、D、E</em> 和 <em data-effect=\"italics\">F</em> 市各一次后回家。城市间的机票价格如 <a href=\"12-9-traveling-salesperson-problem#fig-00024\" class=\"autogenerated-content\" aria-label=\"查看图 12.196\">图 12.196</a> 所示。</p>",
+      "text_en": "Suppose that a candidate for governor wants to hold rallies around the state. They plan to leave their home in city A , visit cities B, C, D, E , and F each once, and return home. The airfare between cities is indicated in the graph in Figure 12.196 .",
+      "text_zh": "假设一位州长候选人要在全州举行集会，计划从 A 市的家出发，访问 B、C、D、E 和 F 市各一次后回家。城市间的机票价格如 图 12.196 所示。"
+    },
+    {
+      "id": "fig-00024",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00024\"><figure data-id=\"fig-00024\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/31cc925747178dec73225711363c0a5ea1891bf9\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars.\" width=\"716\" height=\"694\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/31cc925747178dec73225711363c0a5ea1891bf9\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.196</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Airfares between Cities <em data-effect=\"italics\">A, B, C, D, E</em>, and <em data-effect=\"italics\">F</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00024\"><figure data-id=\"fig-00024\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/31cc925747178dec73225711363c0a5ea1891bf9\" data-media-type=\"image/png\" alt=\"表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。\" width=\"716\" height=\"694\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/31cc925747178dec73225711363c0a5ea1891bf9\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.196</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">城市 <em data-effect=\"italics\">A、B、C、D、E</em> 与 <em data-effect=\"italics\">F</em> 间的机票价格</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.196 Airfares between Cities A, B, C, D, E , and F",
+      "text_zh": "图 12.196 城市 A、B、C、D、E 与 F 间的机票价格"
+    },
+    {
+      "id": "para-00057",
+      "tag": "p",
+      "en": "<p id=\"para-00057\">Let’s help the candidate keep costs of travel down by applying the nearest neighbor method to find a Hamilton cycle that has a reasonably low weight. Begin by marking starting vertex as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> for \"visited 1st.\" Then to compare the weights of the edges between <em data-effect=\"italics\">A</em> and vertices adjacent to <em data-effect=\"italics\">A</em>: $250, $210, $300, $200, and $100 as shown in <a href=\"12-9-traveling-salesperson-problem#fig-00025\" class=\"autogenerated-content\" aria-label=\"View Figure 12.197\">Figure 12.197</a>. The lowest of these is $100, which is the edge between <em data-effect=\"italics\">A</em> and <em data-effect=\"italics\">F</em>.</p>",
+      "zh": "<p id=\"para-00057\">我们用最近邻法帮候选人控制差旅费，找出权重较低的哈密顿圈。先把起点标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>（表示“第 1 个访问”），再比较 <em data-effect=\"italics\">A</em> 与其邻接顶点之间边的权重：250、210、300、200 和 100 美元，如 <a href=\"12-9-traveling-salesperson-problem#fig-00025\" class=\"autogenerated-content\" aria-label=\"查看图 12.197\">图 12.197</a> 所示。其中最小的是 100 美元，即 <em data-effect=\"italics\">A</em> 与 <em data-effect=\"italics\">F</em> 之间的边。</p>",
+      "text_en": "Let’s help the candidate keep costs of travel down by applying the nearest neighbor method to find a Hamilton cycle that has a reasonably low weight. Begin by marking starting vertex as V 1 V 1 for \"visited 1st.\" Then to compare the weights of the edges between A and vertices adjacent to A : $250, $210, $300, $200, and $100 as shown in Figure 12.197 . The lowest of these is $100, which is the edge between A and F .",
+      "text_zh": "我们用最近邻法帮候选人控制差旅费，找出权重较低的哈密顿圈。先把起点标为 V 1 V 1 （表示“第 1 个访问”），再比较 A 与其邻接顶点之间边的权重：250、210、300、200 和 100 美元，如 图 12.197 所示。其中最小的是 100 美元，即 A 与 F 之间的边。"
+    },
+    {
+      "id": "fig-00025",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00025\"><figure data-id=\"fig-00025\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars. The edges from A are in dashed lines. A is labeled V 1.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars. The edges from A are in dashed lines. A is labeled V 1.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/141b0aa30c9bc337f96f3c22adad05d7ab78556c\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars. The edges from A are in dashed lines. A is labeled V 1.\" width=\"715\" height=\"725\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/141b0aa30c9bc337f96f3c22adad05d7ab78556c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.197</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Finding the Second Vertex</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00025\"><figure data-id=\"fig-00025\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。 The edges from A are in dashed lines. A is labeled V 1.\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。 The edges from A are in dashed lines. A is labeled V 1.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/141b0aa30c9bc337f96f3c22adad05d7ab78556c\" data-media-type=\"image/png\" alt=\"表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。 The edges from A are in dashed lines. A is labeled V 1.\" width=\"715\" height=\"725\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/141b0aa30c9bc337f96f3c22adad05d7ab78556c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.197</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">确定第二个顶点</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.197 Finding the Second Vertex",
+      "text_zh": "图 12.197 确定第二个顶点"
+    },
+    {
+      "id": "para-00058",
+      "tag": "p",
+      "en": "<p id=\"para-00058\">Mark <em data-effect=\"italics\">F</em> as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span> for \"visited 2nd\" then compare the weights of the edges between <em data-effect=\"italics\">F</em> and the remaining vertices adjacent to <em data-effect=\"italics\">F</em>: $170, $330, $150 and $350 as shown in <a href=\"12-9-traveling-salesperson-problem#fig-00026\" class=\"autogenerated-content\" aria-label=\"View Figure 12.198\">Figure 12.198</a>. The lowest of these is $150, which is the edge between <em data-effect=\"italics\">F</em> and <em data-effect=\"italics\">D</em>.</p>",
+      "zh": "<p id=\"para-00058\">把 <em data-effect=\"italics\">F</em> 标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>2</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>2</mn></msub></mrow></annotation-xml></semantics></math></span>（“第 2 个访问”），再比较 <em data-effect=\"italics\">F</em> 与其余邻接顶点之间边的权重：170、330、150 和 350 美元，如 <a href=\"12-9-traveling-salesperson-problem#fig-00026\" class=\"autogenerated-content\" aria-label=\"查看图 12.198\">图 12.198</a> 所示。其中最小的是 150 美元，即 <em data-effect=\"italics\">F</em> 与 <em data-effect=\"italics\">D</em> 之间的边。</p>",
+      "text_en": "Mark F as V 2 V 2 for \"visited 2nd\" then compare the weights of the edges between F and the remaining vertices adjacent to F : $170, $330, $150 and $350 as shown in Figure 12.198 . The lowest of these is $150, which is the edge between F and D .",
+      "text_zh": "把 F 标为 V 2 V 2 （“第 2 个访问”），再比较 F 与其余邻接顶点之间边的权重：170、330、150 和 350 美元，如 图 12.198 所示。其中最小的是 150 美元，即 F 与 D 之间的边。"
+    },
+    {
+      "id": "fig-00026",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00026\"><figure data-id=\"fig-00026\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars. The edges from F are in dashed lines. A is labeled V 1. F is labeled V 2.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars. The edges from F are in dashed lines. A is labeled V 1. F is labeled V 2.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/25ffcb20ed5618728f02c9b215db58902e7ad6cf\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars. The edges from F are in dashed lines. A is labeled V 1. F is labeled V 2.\" width=\"715\" height=\"741\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/25ffcb20ed5618728f02c9b215db58902e7ad6cf\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.198</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Finding the Third Vertex</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00026\"><figure data-id=\"fig-00026\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。 The edges from F are in dashed lines. A is labeled V 1. F is labeled V 2.\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。 The edges from F are in dashed lines. A is labeled V 1. F is labeled V 2.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/25ffcb20ed5618728f02c9b215db58902e7ad6cf\" data-media-type=\"image/png\" alt=\"表示六座城市间机票价格的赋权图，顶点为 A、B、C、D、E、F，各边标注美元金额；A 到 B、C、D、E、F 分别为 250、210、300、200、100 美元，B 到 C、D、E、F 分别为 220、120、160、170 美元，C 到 D、E、F 分别为 310、180、330 美元，D 到 E、F 分别为 270、150 美元，E 到 F 为 350 美元。 The edges from F are in dashed lines. A is labeled V 1. F is labeled V 2.\" width=\"715\" height=\"741\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/25ffcb20ed5618728f02c9b215db58902e7ad6cf\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.198</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">确定第三个顶点</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.198 Finding the Third Vertex",
+      "text_zh": "图 12.198 确定第三个顶点"
+    },
+    {
+      "id": "para-00059",
+      "tag": "p",
+      "en": "<p id=\"para-00059\">Mark <em data-effect=\"italics\">D</em> as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math></span> for \"visited 3rd.\" Next, compare the weights of the edges between <em data-effect=\"italics\">D</em> and the remaining vertices adjacent to <em data-effect=\"italics\">D</em>: $120, $310, and $270 as shown in <a href=\"12-9-traveling-salesperson-problem#fig-00027\" class=\"autogenerated-content\" aria-label=\"View Figure 12.199\">Figure 12.199</a>. The lowest of these is $120, which is the edge between <em data-effect=\"italics\">D</em> and <em data-effect=\"italics\">B</em>.</p>",
+      "zh": "<p id=\"para-00059\">把 <em data-effect=\"italics\">D</em> 标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>3</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>3</mn></msub></mrow></annotation-xml></semantics></math></span>（“第 3 个访问”）。接着比较 <em data-effect=\"italics\">D</em> 与其余邻接顶点之间边的权重：120、310 和 270 美元，如 <a href=\"12-9-traveling-salesperson-problem#fig-00027\" class=\"autogenerated-content\" aria-label=\"查看图 12.199\">图 12.199</a> 所示。其中最小的是 120 美元，即 <em data-effect=\"italics\">D</em> 与 <em data-effect=\"italics\">B</em> 之间的边。</p>",
+      "text_en": "Mark D as V 3 V 3 for \"visited 3rd.\" Next, compare the weights of the edges between D and the remaining vertices adjacent to D : $120, $310, and $270 as shown in Figure 12.199 . The lowest of these is $120, which is the edge between D and B .",
+      "text_zh": "把 D 标为 V 3 V 3 （“第 3 个访问”）。接着比较 D 与其余邻接顶点之间边的权重：120、310 和 270 美元，如 图 12.199 所示。其中最小的是 120 美元，即 D 与 B 之间的边。"
+    },
+    {
+      "id": "fig-00027",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00027\"><figure data-id=\"fig-00027\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. The edges, B D, C D, and D E are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. The edges, B D, C D, and D E are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/146b467c21672f29084264421eacd97fdafb2d28\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. The edges, B D, C D, and D E are in dashed lines.\" width=\"716\" height=\"769\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/146b467c21672f29084264421eacd97fdafb2d28\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.199</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Finding the Fourth Vertex</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00027\"><figure data-id=\"fig-00027\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. The edges, B D, C D, and D E are in dashed lines.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. The edges, B D, C D, and D E are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/146b467c21672f29084264421eacd97fdafb2d28\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. The edges, B D, C D, and D E are in dashed lines.\" width=\"716\" height=\"769\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/146b467c21672f29084264421eacd97fdafb2d28\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.199</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">确定第四个顶点</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.199 Finding the Fourth Vertex",
+      "text_zh": "图 12.199 确定第四个顶点"
+    },
+    {
+      "id": "para-00060",
+      "tag": "p",
+      "en": "<p id=\"para-00060\">So, mark <em data-effect=\"italics\">B</em> as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>4</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>4</mn></msub></mrow></annotation-xml></semantics></math></span> for \"visited 4th.\" Finally, compare the weights of the edges between <em data-effect=\"italics\">B</em> and the remaining vertices adjacent to <em data-effect=\"italics\">B</em>: $160 and $220 as shown in <a href=\"12-9-traveling-salesperson-problem#fig-00028\" class=\"autogenerated-content\" aria-label=\"View Figure 12.200\">Figure 12.200</a>. The lower amount is $160, which is the edge between <em data-effect=\"italics\">B</em> and <em data-effect=\"italics\">E</em>.</p>",
+      "zh": "<p id=\"para-00060\">于是把 <em data-effect=\"italics\">B</em> 标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>4</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>4</mn></msub></mrow></annotation-xml></semantics></math></span>（“第 4 个访问”）。最后比较 <em data-effect=\"italics\">B</em> 与其余邻接顶点之间边的权重：160 和 220 美元，如 <a href=\"12-9-traveling-salesperson-problem#fig-00028\" class=\"autogenerated-content\" aria-label=\"查看图 12.200\">图 12.200</a> 所示。较低的是 160 美元，即 <em data-effect=\"italics\">B</em> 与 <em data-effect=\"italics\">E</em> 之间的边。</p>",
+      "text_en": "So, mark B as V 4 V 4 for \"visited 4th.\" Finally, compare the weights of the edges between B and the remaining vertices adjacent to B : $160 and $220 as shown in Figure 12.200 . The lower amount is $160, which is the edge between B and E .",
+      "text_zh": "于是把 B 标为 V 4 V 4 （“第 4 个访问”）。最后比较 B 与其余邻接顶点之间边的权重：160 和 220 美元，如 图 12.200 所示。较低的是 160 美元，即 B 与 E 之间的边。"
+    },
+    {
+      "id": "fig-00028",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00028\"><figure data-id=\"fig-00028\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. The edges, B E and B C are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. The edges, B E and B C are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6c1610608563df98cd2275f6c7b26bd5aa02c8f0\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. The edges, B E and B C are in dashed lines.\" width=\"715\" height=\"769\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6c1610608563df98cd2275f6c7b26bd5aa02c8f0\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.200</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Finding the Fifth Vertex</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00028\"><figure data-id=\"fig-00028\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. The edges, B E and B C are in dashed lines.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. The edges, B E and B C are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6c1610608563df98cd2275f6c7b26bd5aa02c8f0\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. The edges, B E and B C are in dashed lines.\" width=\"715\" height=\"769\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6c1610608563df98cd2275f6c7b26bd5aa02c8f0\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.200</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">确定第五个顶点</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.200 Finding the Fifth Vertex",
+      "text_zh": "图 12.200 确定第五个顶点"
+    },
+    {
+      "id": "para-00061",
+      "tag": "p",
+      "en": "<p id=\"para-00061\">Now you can mark <em data-effect=\"italics\">E</em> as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>5</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>5</mn></msub></mrow></annotation-xml></semantics></math></span> and mark the only remaining vertex, which is <em data-effect=\"italics\">C</em>, as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>6</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>6</mn></msub></mrow></annotation-xml></semantics></math></span>. This is shown in <a href=\"12-9-traveling-salesperson-problem#fig-00029\" class=\"autogenerated-content\" aria-label=\"View Figure 12.201\">Figure 12.201</a>. Make a note of the weight of the edge from <em data-effect=\"italics\">E</em> to <em data-effect=\"italics\">C</em>, which is $180, and from <em data-effect=\"italics\">C</em> back to <em data-effect=\"italics\">A</em>, which is $210.</p>",
+      "zh": "<p id=\"para-00061\">现在把 <em data-effect=\"italics\">E</em> 标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>5</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>5</mn></msub></mrow></annotation-xml></semantics></math></span>，把唯一剩下的顶点 <em data-effect=\"italics\">C</em> 标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>6</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>6</mn></msub></mrow></annotation-xml></semantics></math></span>，如 <a href=\"12-9-traveling-salesperson-problem#fig-00029\" class=\"autogenerated-content\" aria-label=\"查看图 12.201\">图 12.201</a> 所示。记下 <em data-effect=\"italics\">E</em> 到 <em data-effect=\"italics\">C</em> 的边权 180 美元，以及 <em data-effect=\"italics\">C</em> 返回 <em data-effect=\"italics\">A</em> 的边权 210 美元。</p>",
+      "text_en": "Now you can mark E as V 5 V 5 and mark the only remaining vertex, which is C , as V 6 V 6 . This is shown in Figure 12.201 . Make a note of the weight of the edge from E to C , which is $180, and from C back to A , which is $210.",
+      "text_zh": "现在把 E 标为 V 5 V 5 ，把唯一剩下的顶点 C 标为 V 6 V 6 ，如 图 12.201 所示。记下 E 到 C 的边权 180 美元，以及 C 返回 A 的边权 210 美元。"
+    },
+    {
+      "id": "fig-00029",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00029\"><figure data-id=\"fig-00029\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. E is labeled V 5. C is labeled V 6. The edges, A C, and E C are in dashed lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. E is labeled V 5. C is labeled V 6. The edges, A C, and E C are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/727eb43512c10bf7dbd65c0dc4d5b8a98e8f8ab8\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. E is labeled V 5. C is labeled V 6. The edges, A C, and E C are in dashed lines.\" width=\"718\" height=\"769\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/727eb43512c10bf7dbd65c0dc4d5b8a98e8f8ab8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.201</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Finding the Sixth Vertex</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00029\"><figure data-id=\"fig-00029\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. E is labeled V 5. C is labeled V 6. The edges, A C, and E C are in dashed lines.\">\n    <button type=\"button\" aria-label=\"点击放大图像：A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. E is labeled V 5. C is labeled V 6. The edges, A C, and E C are in dashed lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/727eb43512c10bf7dbd65c0dc4d5b8a98e8f8ab8\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. A is labeled V 1. F is labeled V 2. D is labeled V 3. B is labeled V 4. E is labeled V 5. C is labeled V 6. The edges, A C, and E C are in dashed lines.\" width=\"718\" height=\"769\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/727eb43512c10bf7dbd65c0dc4d5b8a98e8f8ab8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.201</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">确定第六个顶点</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.201 Finding the Sixth Vertex",
+      "text_zh": "图 12.201 确定第六个顶点"
+    },
+    {
+      "id": "para-00062",
+      "tag": "p",
+      "en": "<p id=\"para-00062\">The Hamilton cycle we found is <em data-effect=\"italics\">A</em> → <em data-effect=\"italics\">F</em> → <em data-effect=\"italics\">D</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">C</em> → <em data-effect=\"italics\">A</em>. The weight of the circuit is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>100</mn><mo>+</mo><mtext>$</mtext><mn>150</mn><mo>+</mo><mtext>$</mtext><mn>120</mn><mo>+</mo><mtext>$</mtext><mn>160</mn><mo>+</mo><mtext>$</mtext><mn>180</mn><mo>+</mo><mtext>$</mtext><mn>210</mn><mo>=</mo><mtext>$</mtext><mn>920</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>100</mn><mo>+</mo><mtext>$</mtext><mn>150</mn><mo>+</mo><mtext>$</mtext><mn>120</mn><mo>+</mo><mtext>$</mtext><mn>160</mn><mo>+</mo><mtext>$</mtext><mn>180</mn><mo>+</mo><mtext>$</mtext><mn>210</mn><mo>=</mo><mtext>$</mtext><mn>920</mn></mrow></annotation-xml></semantics></math></span>. This may or may not be the route with the lowest cost, but there is a good chance it is very close since the weights are most of the lowest weights on the graph and we found it in six steps instead of finding 120 different Hamilton cycles and calculating 60 weights. Let’s summarize the procedure that we used.</p>",
+      "zh": "<p id=\"para-00062\">我们找到的哈密顿圈是 <em data-effect=\"italics\">A</em> → <em data-effect=\"italics\">F</em> → <em data-effect=\"italics\">D</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">C</em> → <em data-effect=\"italics\">A</em>，其权重为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>100</mn><mo>+</mo><mtext>$</mtext><mn>150</mn><mo>+</mo><mtext>$</mtext><mn>120</mn><mo>+</mo><mtext>$</mtext><mn>160</mn><mo>+</mo><mtext>$</mtext><mn>180</mn><mo>+</mo><mtext>$</mtext><mn>210</mn><mo>=</mo><mtext>$</mtext><mn>920</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>100</mn><mo>+</mo><mtext>$</mtext><mn>150</mn><mo>+</mo><mtext>$</mtext><mn>120</mn><mo>+</mo><mtext>$</mtext><mn>160</mn><mo>+</mo><mtext>$</mtext><mn>180</mn><mo>+</mo><mtext>$</mtext><mn>210</mn><mo>=</mo><mtext>$</mtext><mn>920</mn></mrow></annotation-xml></semantics></math></span>。它不一定是费用最低的路线，但很可能非常接近，因为所用边大多是图中权重最小的边，而且我们只用了 6 步，不必枚举 120 个不同哈密顿圈并计算 60 个权重。下面总结所用步骤。</p>",
+      "text_en": "The Hamilton cycle we found is A → F → D → B → E → C → A . The weight of the circuit is $ 100 + $ 150 + $ 120 + $ 160 + $ 180 + $ 210 = $ 920 $ 100 + $ 150 + $ 120 + $ 160 + $ 180 + $ 210 = $ 920 . This may or may not be the route with the lowest cost, but there is a good chance it is very close since the weights are most of the lowest weights on the graph and we found it in six steps instead of finding 120 different Hamilton cycles and calculating 60 weights. Let’s summarize the procedure that we used.",
+      "text_zh": "我们找到的哈密顿圈是 A → F → D → B → E → C → A ，其权重为 $ 100 + $ 150 + $ 120 + $ 160 + $ 180 + $ 210 = $ 920 $ 100 + $ 150 + $ 120 + $ 160 + $ 180 + $ 210 = $ 920 。它不一定是费用最低的路线，但很可能非常接近，因为所用边大多是图中权重最小的边，而且我们只用了 6 步，不必枚举 120 个不同哈密顿圈并计算 60 个权重。下面总结所用步骤。"
+    },
+    {
+      "id": "para-00063",
+      "tag": "p",
+      "en": "<p id=\"para-00063\"><strong>Step 1:</strong> Select the starting vertex and label <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> for \"visited 1st.\" Identify the edge of lowest weight between <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> and the remaining vertices.</p>",
+      "zh": "<p id=\"para-00063\"><strong>第 1 步：</strong>选定起点并标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>（“第 1 个访问”），找出 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span> 与其余顶点之间权重最小的边。</p>",
+      "text_en": "Step 1: Select the starting vertex and label V 1 V 1 for \"visited 1st.\" Identify the edge of lowest weight between V 1 V 1 and the remaining vertices.",
+      "text_zh": "第 1 步： 选定起点并标为 V 1 V 1 （“第 1 个访问”），找出 V 1 V 1 与其余顶点之间权重最小的边。"
+    },
+    {
+      "id": "para-00064",
+      "tag": "p",
+      "en": "<p id=\"para-00064\"><strong>Step 2:</strong> Label the vertex at the end of the edge of lowest weight that you found in previous step as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></annotation-xml></semantics></math></span> where the subscript n indicates the order the vertex is visited. Identify the edge of lowest weight between <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></annotation-xml></semantics></math></span> and the vertices that remain to be visited.</p>",
+      "zh": "<p id=\"para-00064\"><strong>第 2 步：</strong>把上一步找到的最小权重边另一端顶点标为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></annotation-xml></semantics></math></span>，下标 n 表示访问顺序；再找出 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow></annotation-xml></semantics></math></span> 与尚未访问顶点之间权重最小的边。</p>",
+      "text_en": "Step 2: Label the vertex at the end of the edge of lowest weight that you found in previous step as V n V n where the subscript n indicates the order the vertex is visited. Identify the edge of lowest weight between V n V n and the vertices that remain to be visited.",
+      "text_zh": "第 2 步： 把上一步找到的最小权重边另一端顶点标为 V n V n ，下标 n 表示访问顺序；再找出 V n V n 与尚未访问顶点之间权重最小的边。"
+    },
+    {
+      "id": "para-00065",
+      "tag": "p",
+      "en": "<p id=\"para-00065\"><strong>Step 3:</strong> If vertices remain that have not been visited, repeat Step 2. Otherwise, a Hamilton cycle of low weight is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>→</mo><msub><mi>V</mi><mn>2</mn></msub><mo>→</mo><mo>⋯</mo><mo>→</mo><msub><mi>V</mi><mi>n</mi></msub><mo>→</mo><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>→</mo><msub><mi>V</mi><mn>2</mn></msub><mo>→</mo><mo>⋯</mo><mo>→</mo><msub><mi>V</mi><mi>n</mi></msub><mo>→</mo><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00065\"><strong>第 3 步：</strong>若仍有未访问顶点，重复第 2 步；否则，一条权重较低的哈密顿圈为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>→</mo><msub><mi>V</mi><mn>2</mn></msub><mo>→</mo><mo>⋯</mo><mo>→</mo><msub><mi>V</mi><mi>n</mi></msub><mo>→</mo><msub><mi>V</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>→</mo><msub><mi>V</mi><mn>2</mn></msub><mo>→</mo><mo>⋯</mo><mo>→</mo><msub><mi>V</mi><mi>n</mi></msub><mo>→</mo><msub><mi>V</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "Step 3: If vertices remain that have not been visited, repeat Step 2. Otherwise, a Hamilton cycle of low weight is V 1 → V 2 → ⋯ → V n → V 1 V 1 → V 2 → ⋯ → V n → V 1 .",
+      "text_zh": "第 3 步： 若仍有未访问顶点，重复第 2 步；否则，一条权重较低的哈密顿圈为 V 1 → V 2 → ⋯ → V n → V 1 V 1 → V 2 → ⋯ → V n → V 1 。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Nearest Neighbor Method</h4>",
+      "zh": "<h4 data-type=\"title\">使用最近邻法</h4>",
+      "text_en": "Using the Nearest Neighbor Method",
+      "text_zh": "使用最近邻法"
+    },
+    {
+      "id": "para-00066",
+      "tag": "p",
+      "en": "<p id=\"para-00066\">Suppose that the candidate for governor wants to hold rallies around the state but time before the election is very limited. They would like to leave their home in city <em data-effect=\"italics\">A</em>, visit cities <em data-effect=\"italics\">B</em>, <em data-effect=\"italics\">C</em>, <em data-effect=\"italics\">D</em>, <em data-effect=\"italics\">E</em>, and <em data-effect=\"italics\">F</em> each once, and return home. The airfare between cities is not as important as the time of travel, which is indicated in <a href=\"12-9-traveling-salesperson-problem#fig-00030\" class=\"autogenerated-content\" aria-label=\"View Figure 12.202\">Figure 12.202</a>. Use the nearest neighbor method to find a route with relatively low travel time. What is the total travel time of the route that you found?</p>",
+      "zh": "<p id=\"para-00066\">假设这位州长候选人仍想全州巡回集会，但选前时间非常有限。计划从 <em data-effect=\"italics\">A</em> 市的家出发，访问 <em data-effect=\"italics\">B、C、D、E</em> 和 <em data-effect=\"italics\">F</em> 市各一次后回家。此时机票价格不如旅行时间重要，时间见 <a href=\"12-9-traveling-salesperson-problem#fig-00030\" class=\"autogenerated-content\" aria-label=\"查看图 12.202\">图 12.202</a>。用最近邻法找出旅行时间较短的路线，并求该路线的总旅行时间。</p>",
+      "text_en": "Suppose that the candidate for governor wants to hold rallies around the state but time before the election is very limited. They would like to leave their home in city A , visit cities B , C , D , E , and F each once, and return home. The airfare between cities is not as important as the time of travel, which is indicated in Figure 12.202 . Use the nearest neighbor method to find a route with relatively low travel time. What is the total travel time of the route that you found?",
+      "text_zh": "假设这位州长候选人仍想全州巡回集会，但选前时间非常有限。计划从 A 市的家出发，访问 B、C、D、E 和 F 市各一次后回家。此时机票价格不如旅行时间重要，时间见 图 12.202 。用最近邻法找出旅行时间较短的路线，并求该路线的总旅行时间。"
+    },
+    {
+      "id": "fig-00030",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00030\"><figure data-id=\"fig-00030\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 120 minutes, 140 minutes, 85 minutes, 90 minutes, and 180 minutes. Edges from B leading to C, D, E, and F are labeled 100 minutes, 80 minutes, 95 minutes, and 110 minutes. Edges from C to D, E, and F are labeled 220 minutes, 200 minutes, and 75 minutes. Edges from D to E and F are labeled 130 minutes and 70 minutes. An edge from E to F is labeled 210 minutes.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 120 minutes, 140 minutes, 85 minutes, 90 minutes, and 180 minutes. Edges from B leading to C, D, E, and F are labeled 100 minutes, 80 minutes, 95 minutes, and 110 minutes. Edges from C to D, E, and F are labeled 220 minutes, 200 minutes, and 75 minutes. Edges from D to E and F are labeled 130 minutes and 70 minutes. An edge from E to F is labeled 210 minutes.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/01a5c51800e3917695ffb97ae17d8b4bde5b2402\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 120 minutes, 140 minutes, 85 minutes, 90 minutes, and 180 minutes. Edges from B leading to C, D, E, and F are labeled 100 minutes, 80 minutes, 95 minutes, and 110 minutes. Edges from C to D, E, and F are labeled 220 minutes, 200 minutes, and 75 minutes. Edges from D to E and F are labeled 130 minutes and 70 minutes. An edge from E to F is labeled 210 minutes.\" width=\"725\" height=\"715\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/01a5c51800e3917695ffb97ae17d8b4bde5b2402\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.202</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Travel Times between Cities <em data-effect=\"italics\">A, B, C, D, E</em> and <em data-effect=\"italics\">F</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00030\"><figure data-id=\"fig-00030\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示六座城市间旅行时间的赋权图，顶点为 A、B、C、D、E、F，各边标注分钟数。\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示六座城市间旅行时间的赋权图，顶点为 A、B、C、D、E、F，各边标注分钟数。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/01a5c51800e3917695ffb97ae17d8b4bde5b2402\" data-media-type=\"image/png\" alt=\"表示六座城市间旅行时间的赋权图，顶点为 A、B、C、D、E、F，各边标注分钟数。\" width=\"725\" height=\"715\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/01a5c51800e3917695ffb97ae17d8b4bde5b2402\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.202</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">城市 <em data-effect=\"italics\">A、B、C、D、E</em> 与 <em data-effect=\"italics\">F</em> 间的旅行时间</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.202 Travel Times between Cities A, B, C, D, E and F",
+      "text_zh": "图 12.202 城市 A、B、C、D、E 与 F 间的旅行时间"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the nearest neighbor method to find a Hamilton cycle of relatively low weight beginning and ending at vertex <i>D</i> in Figure 12.202 and find its total weight. Give your answer in hours and minutes.</div>",
+      "zh": "<div data-type=\"question-stem\">利用最近邻法，在图 12.202 中找出以顶点 <i>D</i> 为起点和终点、权重较低的哈密顿圈，并求其总权重。答案请以小时和分钟表示。</div>",
+      "text_en": "Use the nearest neighbor method to find a Hamilton cycle of relatively low weight beginning and ending at vertex D in Figure 12.202 and find its total weight. Give your answer in hours and minutes.",
+      "text_zh": "利用最近邻法，在图 12.202 中找出以顶点 D 为起点和终点、权重较低的哈密顿圈，并求其总权重。答案请以小时和分钟表示。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The advantage of a greedy algorithm is that it is more efficient.</div>",
+      "zh": "<div data-type=\"question-stem\">贪心算法的优点是效率更高。</div>",
+      "text_en": "The advantage of a greedy algorithm is that it is more efficient.",
+      "text_zh": "贪心算法的优点是效率更高。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The disadvantage of a brute force algorithm is that it does not always give the ideal solution.</div>",
+      "zh": "<div data-type=\"question-stem\">暴力算法的缺点是并不总能给出理想解。</div>",
+      "text_en": "The disadvantage of a brute force algorithm is that it does not always give the ideal solution.",
+      "text_zh": "暴力算法的缺点是并不总能给出理想解。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The nearest neighbor method is an example of a brute force algorithm.</div>",
+      "zh": "<div data-type=\"question-stem\">最近邻法是暴力算法的一个例子。</div>",
+      "text_en": "The nearest neighbor method is an example of a brute force algorithm.",
+      "text_zh": "最近邻法是暴力算法的一个例子。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The brute force method is an example of a greedy algorithm.</div>",
+      "zh": "<div data-type=\"question-stem\">暴力法是贪心算法的一个例子。</div>",
+      "text_en": "The brute force method is an example of a greedy algorithm.",
+      "text_zh": "暴力法是贪心算法的一个例子。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The brute force method is used to find a Hamilton cycle of least weight in a complete graph.</div>",
+      "zh": "<div data-type=\"question-stem\">暴力法用于在完全图中寻找权重最小的哈密顿圈。</div>",
+      "text_en": "The brute force method is used to find a Hamilton cycle of least weight in a complete graph.",
+      "text_zh": "暴力法用于在完全图中寻找权重最小的哈密顿圈。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The nearest neighbor method is used to find the ideal solution to the traveling salesperson problem.</div>",
+      "zh": "<div data-type=\"question-stem\">最近邻法用于求旅行推销员问题的理想解。</div>",
+      "text_en": "The nearest neighbor method is used to find the ideal solution to the traveling salesperson problem.",
+      "text_zh": "最近邻法用于求旅行推销员问题的理想解。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The traveling salesman problem involves finding the shortest route to travel between two points.</div>",
+      "zh": "<div data-type=\"question-stem\">旅行推销员问题涉及求两点之间旅行的最短路线。</div>",
+      "text_en": "The traveling salesman problem involves finding the shortest route to travel between two points.",
+      "text_zh": "旅行推销员问题涉及求两点之间旅行的最短路线。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The traveling salesman problem can be represented as finding a Hamilton cycle of least weight on a weighted graph.</div>",
+      "zh": "<div data-type=\"question-stem\">旅行推销员问题可表示为在赋权图中求权重最小的哈密顿圈。</div>",
+      "text_en": "The traveling salesman problem can be represented as finding a Hamilton cycle of least weight on a weighted graph.",
+      "text_zh": "旅行推销员问题可表示为在赋权图中求权重最小的哈密顿圈。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">There is always more than one Hamilton cycle of least weight, a given Hamilton cycle and the reverse of that Hamilton cycle.</div>",
+      "zh": "<div data-type=\"question-stem\">权重最小的哈密顿圈总不止一个：某个哈密顿圈及其反向圈。</div>",
+      "text_en": "There is always more than one Hamilton cycle of least weight, a given Hamilton cycle and the reverse of that Hamilton cycle.",
+      "text_zh": "权重最小的哈密顿圈总不止一个：某个哈密顿圈及其反向圈。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The greatest possible number of distinct weights for the Hamilton cycles of a complete graph with <math alttext=\"n\">\n  <mi>n</mi>\n</math> vertices is (<math alttext=\"n\">\n  <mi>n</mi>\n</math>-1)!</div>",
+      "zh": "<div data-type=\"question-stem\">含 <math alttext=\"n\">\n  <mi>n</mi>\n</math> 个顶点的完全图，其哈密顿圈权重的不同取值最多为 (<math alttext=\"n\">\n  <mi>n</mi>\n</math>−1)!</div>",
+      "text_en": "The greatest possible number of distinct weights for the Hamilton cycles of a complete graph with n vertices is ( n -1)!",
+      "text_zh": "含 n 个顶点的完全图，其哈密顿圈权重的不同取值最多为 ( n −1)!"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 12.9 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 12.9 节 练习</span></h3>",
+      "text_en": "Section 12.9 Exercises",
+      "text_zh": "第 12.9 节 练习"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The algorithm for creating graph colorings in the section Navigating Graphs involved coloring the vertex of highest degree first, coloring as many other vertices as possible each color from highest to lowest degree, then repeating this process for the remaining vertices.</div>",
+      "zh": "<div data-type=\"question-stem\">“遍历图”一节中构造图着色的算法是：先给度数最高的顶点着色，再从高到低按度数给尽可能多的其他顶点着同一种颜色，然后对剩余顶点重复此过程。</div>",
+      "text_en": "The algorithm for creating graph colorings in the section Navigating Graphs involved coloring the vertex of highest degree first, coloring as many other vertices as possible each color from highest to lowest degree, then repeating this process for the remaining vertices.",
+      "text_zh": "“遍历图”一节中构造图着色的算法是：先给度数最高的顶点着色，再从高到低按度数给尽可能多的其他顶点着同一种颜色，然后对剩余顶点重复此过程。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Pallets of goods are to be transported on 10 flatbed trucks which have weight limits. To determine which goods will be shipped together, all the possible ways to divide the goods into 10 groups is listed and the total weight of each group is calculated.</div>",
+      "zh": "<div data-type=\"question-stem\">一批货物要用 10 辆有载重限制的平板卡车运输。为确定哪些货物一起装车，列出把货物分成 10 组的所有可能方式，并计算每组的总重量。</div>",
+      "text_en": "Pallets of goods are to be transported on 10 flatbed trucks which have weight limits. To determine which goods will be shipped together, all the possible ways to divide the goods into 10 groups is listed and the total weight of each group is calculated.",
+      "text_zh": "一批货物要用 10 辆有载重限制的平板卡车运输。为确定哪些货物一起装车，列出把货物分成 10 组的所有可能方式，并计算每组的总重量。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A wedding planner is creating a seating arrangement for the reception dinner. The couple has provided a list of which guests must be seated together. The wedding planner prefers to use the fewest tables possible so that there is more space to mingle at the reception. The planner creates a list of all possible seating arrangements and selects one that meets these criteria.</div>",
+      "zh": "<div data-type=\"question-stem\">婚礼策划师正在为婚宴安排座位。新人提供了必须同桌的宾客名单。策划师希望使用尽可能少的桌数，以便婚宴上有更多空间交流。策划师列出所有可能的座位安排并选出符合这些条件的方案。</div>",
+      "text_en": "A wedding planner is creating a seating arrangement for the reception dinner. The couple has provided a list of which guests must be seated together. The wedding planner prefers to use the fewest tables possible so that there is more space to mingle at the reception. The planner creates a list of all possible seating arrangements and selects one that meets these criteria.",
+      "text_zh": "婚礼策划师正在为婚宴安排座位。新人提供了必须同桌的宾客名单。策划师希望使用尽可能少的桌数，以便婚宴上有更多空间交流。策划师列出所有可能的座位安排并选出符合这些条件的方案。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Packages must be loaded into freight cars to be transported by train. It is preferred to use the fewest freight cars possible to keep the costs down. As each freight car is packed, the package with the largest girth that will fit in the freight car is loaded and this is repeated until the freight car can hold no more packages. When a freight car can hold no more packages, the next freight car is loaded.</div>",
+      "zh": "<div data-type=\"question-stem\">包裹必须装入货运车厢以铁路运输。为降低成本，希望使用尽可能少的车厢。每装一节车厢时，都选取能装进该车厢且周长最大的包裹，重复此过程直到车厢再也装不下包裹；然后再装下一节车厢。</div>",
+      "text_en": "Packages must be loaded into freight cars to be transported by train. It is preferred to use the fewest freight cars possible to keep the costs down. As each freight car is packed, the package with the largest girth that will fit in the freight car is loaded and this is repeated until the freight car can hold no more packages. When a freight car can hold no more packages, the next freight car is loaded.",
+      "text_zh": "包裹必须装入货运车厢以铁路运输。为降低成本，希望使用尽可能少的车厢。每装一节车厢时，都选取能装进该车厢且周长最大的包裹，重复此过程直到车厢再也装不下包裹；然后再装下一节车厢。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph <i>A</i>, vertex <i>a</i></div>",
+      "zh": "<div data-type=\"question-stem\">图 <i>A</i>，顶点 <i>a</i></div>",
+      "text_en": "Graph A , vertex a",
+      "text_zh": "图 A ，顶点 a"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph <i>B</i>, vertex <i>e</i></div>",
+      "zh": "<div data-type=\"question-stem\">图 <i>B</i>，顶点 <i>e</i></div>",
+      "text_en": "Graph B , vertex e",
+      "text_zh": "图 B ，顶点 e"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph <i>C</i>, vertex <i>k</i></div>",
+      "zh": "<div data-type=\"question-stem\">图 <i>C</i>，顶点 <i>k</i></div>",
+      "text_en": "Graph C , vertex k",
+      "text_zh": "图 C ，顶点 k"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph <i>D</i>, vertex <i>o</i></div>",
+      "zh": "<div data-type=\"question-stem\">图 <i>D</i>，顶点 <i>o</i></div>",
+      "text_en": "Graph D , vertex o",
+      "text_zh": "图 D ，顶点 o"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <i>U, V, W, X</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, V, W, X</i></div>",
+      "text_en": "U, V, W, X",
+      "text_zh": "U, V, W, X"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, W, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, W, Y, Z</i></div>",
+      "text_en": "U, W, Y, Z",
+      "text_zh": "U, W, Y, Z"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, X, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, X, Y, Z</i></div>",
+      "text_en": "U, X, Y, Z",
+      "text_zh": "U, X, Y, Z"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, V, W, X, Y</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, V, W, X, Y</i></div>",
+      "text_en": "U, V, W, X, Y",
+      "text_zh": "U, V, W, X, Y"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, W, X, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, W, X, Y, Z</i></div>",
+      "text_en": "U, W, X, Y, Z",
+      "text_zh": "U, W, X, Y, Z"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, V, W, X, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, V, W, X, Y, Z</i></div>",
+      "text_en": "U, V, W, X, Y, Z",
+      "text_zh": "U, V, W, X, Y, Z"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, V, W, X</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, V, W, X</i></div>",
+      "text_en": "U, V, W, X",
+      "text_zh": "U, V, W, X"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, W, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, W, Y, Z</i></div>",
+      "text_en": "U, W, Y, Z",
+      "text_zh": "U, W, Y, Z"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, X, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, X, Y, Z</i></div>",
+      "text_en": "U, X, Y, Z",
+      "text_zh": "U, X, Y, Z"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>U, V, W, X, Y</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, V, W, X, Y</i></div>",
+      "text_en": "U, V, W, X, Y",
+      "text_zh": "U, V, W, X, Y"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <i>U, W, X, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\"><i>U, W, X, Y, Z</i></div>",
+      "text_en": "U, W, X, Y, Z",
+      "text_zh": "U, W, X, Y, Z"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Exercises 32 and 38: <i>U, W, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\">练习 32 与 38：<i>U, W, Y, Z</i></div>",
+      "text_en": "Exercises 32 and 38: U, W, Y, Z",
+      "text_zh": "练习 32 与 38： U, W, Y, Z"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Exercises 31 and 37: <i>U, V, W, X</i></div>",
+      "zh": "<div data-type=\"question-stem\">练习 31 与 37：<i>U, V, W, X</i></div>",
+      "text_en": "Exercises 31 and 37: U, V, W, X",
+      "text_zh": "练习 31 与 37： U, V, W, X"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Exercises 34 and 40: <i>U, V, W, X, Y</i></div>",
+      "zh": "<div data-type=\"question-stem\">练习 34 与 40：<i>U, V, W, X, Y</i></div>",
+      "text_en": "Exercises 34 and 40: U, V, W, X, Y",
+      "text_zh": "练习 34 与 40： U, V, W, X, Y"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Exercises 35 and 41: <i>U, W, X, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\">练习 35 与 41：<i>U, W, X, Y, Z</i></div>",
+      "text_en": "Exercises 35 and 41: U, W, X, Y, Z",
+      "text_zh": "练习 35 与 41： U, W, X, Y, Z"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Exercises 33 and 39: <i>U, X, Y, Z</i></div>",
+      "zh": "<div data-type=\"question-stem\">练习 33 与 39：<i>U, X, Y, Z</i></div>",
+      "text_en": "Exercises 33 and 39: U, X, Y, Z",
+      "text_zh": "练习 33 与 39： U, X, Y, Z"
+    }
+  ]
+}

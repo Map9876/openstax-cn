@@ -1,0 +1,543 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "12-6-euler-trails",
+  "title": {
+    "en": "12.6 Euler Trails",
+    "zh": "12.6 欧拉迹"
+  },
+  "chapter": "",
+  "chapter_title": "12 Graph Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/12-6-euler-trails",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-12-6-euler-trails",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.6 Euler Trails</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.6 欧拉迹</span></h2>",
+      "text_en": " 12.6 Euler Trails",
+      "text_zh": "12.6 欧拉迹"
+    },
+    {
+      "id": "page_c333dfa4-3c6d-4797-9af1-eef814231f09_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_c333dfa4-3c6d-4797-9af1-eef814231f09_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Euler Trails</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_c333dfa4-3c6d-4797-9af1-eef814231f09_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">欧拉迹</span></h2>",
+      "text_en": "12.6 Euler Trails",
+      "text_zh": "12.6 欧拉迹"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A map of the United States shows the Pony Express mail route. The route began in St. Joseph, Missouri and traveled through Fort Kearney, Nebraska; Julesburg, Colorado; Fort Laramie, Wyoming; Fort Bridger, Wyoming; Salt Lake City, Utah; Fort Ruby, Nevada; Carson City, Nevada; and San Francisco, California.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of A map of the United States shows the Pony Express mail route. The route began in St. Joseph, Missouri and traveled through Fort Kearney, Nebraska; Julesburg, Colorado; Fort Laramie, Wyoming; Fort Bridger, Wyoming; Salt Lake City, Utah; Fort Ruby, Nevada; Carson City, Nevada; and San Francisco, California.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b1a5899983a2c16a3fa374a824141ff0f5ead40c\" data-media-type=\"image/jpg\" alt=\"A map of the United States shows the Pony Express mail route. The route began in St. Joseph, Missouri and traveled through Fort Kearney, Nebraska; Julesburg, Colorado; Fort Laramie, Wyoming; Fort Bridger, Wyoming; Salt Lake City, Utah; Fort Ruby, Nevada; Carson City, Nevada; and San Francisco, California.\" width=\"890\" height=\"600\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b1a5899983a2c16a3fa374a824141ff0f5ead40c\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.131</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The Pony Express mail route spanned from California to Missouri. (credit: “Map of Pony Express” by Nathan Hughes Hamiltonh/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"美国地图显示了小马快递的邮路。路线从密苏里州圣约瑟夫出发，途经内布拉斯加州基尔尼堡、科罗拉多州朱尔斯堡、怀俄明州拉勒米堡、怀俄明州布里杰堡、犹他州盐湖城、内华达州鲁比堡、内华达州卡森城，抵达加利福尼亚州旧金山。\">\n  <button type=\"button\" aria-label=\"点击放大图像：美国地图显示了小马快递的邮路。路线从密苏里州圣约瑟夫出发，途经内布拉斯加州基尔尼堡、科罗拉多州朱尔斯堡、怀俄明州拉勒米堡、怀俄明州布里杰堡、犹他州盐湖城、内华达州鲁比堡、内华达州卡森城，抵达加利福尼亚州旧金山。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b1a5899983a2c16a3fa374a824141ff0f5ead40c\" data-media-type=\"image/jpg\" alt=\"美国地图显示了小马快递的邮路。路线从密苏里州圣约瑟夫出发，途经内布拉斯加州基尔尼堡、科罗拉多州朱尔斯堡、怀俄明州拉勒米堡、怀俄明州布里杰堡、犹他州盐湖城、内华达州鲁比堡、内华达州卡森城，抵达加利福尼亚州旧金山。\" width=\"890\" height=\"600\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b1a5899983a2c16a3fa374a824141ff0f5ead40c\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.131</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">小马快递邮路横跨加利福尼亚至密苏里。（来源：“Map of Pony Express”，Nathan Hughes Hamiltonh/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.131 The Pony Express mail route spanned from California to Missouri. (credit: “Map of Pony Express” by Nathan Hughes Hamiltonh/Flickr, CC BY 2.0)",
+      "text_zh": "图 12.131 小马快递邮路横跨加利福尼亚至密苏里。（来源：“Map of Pony Express”，Nathan Hughes Hamiltonh/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n  <li>Describe and identify Euler trails.</li>\n  <li>Solve applications using Euler trails theorem.</li>\n  <li>Identify bridges in a graph.</li>\n  <li>Apply Fleury’s algorithm.</li>\n  <li>Evaluate Euler trails in real-world applications.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>描述并识别欧拉迹。</li><li>运用欧拉迹定理解决应用问题。</li><li>识别图中的桥。</li><li>应用弗勒里算法。</li><li>在现实应用中评估欧拉迹。</li></ol>",
+      "text_en": "Describe and identify Euler trails. Solve applications using Euler trails theorem. Identify bridges in a graph. Apply Fleury’s algorithm. Evaluate Euler trails in real-world applications.",
+      "text_zh": "描述并识别欧拉迹。 运用欧拉迹定理解决应用问题。 识别图中的桥。 应用弗勒里算法。 在现实应用中评估欧拉迹。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">We used Euler circuits to help us solve problems in which we needed a route that started and ended at the same place. In many applications, it is not necessary for the route to end where it began. In other words, we may not be looking at circuits, but trails, like the old Pony Express trail that led from Sacramento, California in the west to St. Joseph, Missouri in the east, never backtracking.</p>",
+      "zh": "<p id=\"para-00002\">我们曾用欧拉回路来解决需要起点与终点相同的问题。但在许多应用中，路线不必在出发地结束。换句话说，我们要找的可能不是回路，而是迹，就像古老的小马快递路线，从西部的加利福尼亚州萨克拉门托一路到东部的密苏里州圣约瑟夫，途中从不折返。</p>",
+      "text_en": "We used Euler circuits to help us solve problems in which we needed a route that started and ended at the same place. In many applications, it is not necessary for the route to end where it began. In other words, we may not be looking at circuits, but trails, like the old Pony Express trail that led from Sacramento, California in the west to St. Joseph, Missouri in the east, never backtracking.",
+      "text_zh": "我们曾用欧拉回路来解决需要起点与终点相同的问题。但在许多应用中，路线不必在出发地结束。换句话说，我们要找的可能不是回路，而是迹，就像古老的小马快递路线，从西部的加利福尼亚州萨克拉门托一路到东部的密苏里州圣约瑟夫，途中从不折返。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Euler Trails</h3>",
+      "zh": "<h3 data-type=\"title\">欧拉迹</h3>",
+      "text_en": "Euler Trails",
+      "text_zh": "欧拉迹"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">If we need a trail that visits every edge in a graph, this would be called an <span data-type=\"term\" id=\"term-00001\" group-by=\"E\">Euler trail</span>. Since trails are walks that do not repeat edges, an Euler trail visits every edge exactly once.</p>",
+      "zh": "<p id=\"para-00003\">如果需要一条经过图中每条边的迹，则称为<span data-type=\"term\" id=\"term-00001\" group-by=\"E\">欧拉迹</span>。由于迹是不重复边的游走，欧拉迹恰好经过每条边一次。</p>",
+      "text_en": "If we need a trail that visits every edge in a graph, this would be called an Euler trail . Since trails are walks that do not repeat edges, an Euler trail visits every edge exactly once.",
+      "text_zh": "如果需要一条经过图中每条边的迹，则称为 欧拉迹 。由于迹是不重复边的游走，欧拉迹恰好经过每条边一次。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Recognizing Euler Trails</h4>",
+      "zh": "<h4 data-type=\"title\">识别欧拉迹</h4>",
+      "text_en": "Recognizing Euler Trails",
+      "text_zh": "识别欧拉迹"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Use <a href=\"12-6-euler-trails#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.132\">Figure 12.132</a> to determine if each series of vertices represents a trail, an Euler trail, both, or neither. Explain your reasoning.</p>",
+      "zh": "<p id=\"para-00004\">利用 <a href=\"12-6-euler-trails#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 12.132\">图 12.132</a> 判断下列每组顶点序列是迹、欧拉迹、两者都是，还是两者都不是，并说明理由。</p>",
+      "text_en": "Use Figure 12.132 to determine if each series of vertices represents a trail, an Euler trail, both, or neither. Explain your reasoning.",
+      "text_zh": "利用 图 12.132 判断下列每组顶点序列是迹、欧拉迹、两者都是，还是两者都不是，并说明理由。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Graph H has 7 vertices labeled a to g. The edges connect a b, a d, b e, e d, d c, c f, f g, d g, and g e.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Graph H has 7 vertices labeled a to g. The edges connect a b, a d, b e, e d, d c, c f, f g, d g, and g e.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7ff10eb1bd4a61ab97313d620eaa30a071124c21\" data-media-type=\"image/png\" alt=\"Graph H has 7 vertices labeled a to g. The edges connect a b, a d, b e, e d, d c, c f, f g, d g, and g e.\" width=\"193\" height=\"253\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7ff10eb1bd4a61ab97313d620eaa30a071124c21\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.132</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">H</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"图 H 有 7 个顶点，标记为 a 至 g。边为 a b、a d、b e、e d、d c、c f、f g、d g 和 g e。\">\n  <button type=\"button\" aria-label=\"点击放大图像：图 H 有 7 个顶点，标记为 a 至 g。边为 a b、a d、b e、e d、d c、c f、f g、d g 和 g e。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7ff10eb1bd4a61ab97313d620eaa30a071124c21\" data-media-type=\"image/png\" alt=\"图 H 有 7 个顶点，标记为 a 至 g。边为 a b、a d、b e、e d、d c、c f、f g、d g 和 g e。\" width=\"193\" height=\"253\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7ff10eb1bd4a61ab97313d620eaa30a071124c21\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.132</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">H</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.132 Graph H",
+      "text_zh": "图 12.132 图 H"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n  <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em></li>\n  <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">g</em></li>\n  <li><em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">e</em></li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\"><li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em></li><li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">g</em></li><li><em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">e</em></li></ol>",
+      "text_en": "a → b → e → g → f → c → d → e a → b → e → g → f → c → d → e → b → a → d → g g → d → a → b → e → d → c → f → g → e",
+      "text_zh": "a → b → e → g → f → c → d → e a → b → e → g → f → c → d → e → b → a → d → g g → d → a → b → e → d → c → f → g → e"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Five Rooms Puzzle</h3>",
+      "zh": "<h3 data-type=\"title\">五室谜题</h3>",
+      "text_en": "The Five Rooms Puzzle",
+      "text_zh": "五室谜题"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Just as Euler determined that only graphs with vertices of even degree have Euler circuits, he also realized that the only vertices of odd degree in a graph with an Euler trail are the starting and ending vertices. For example, in <a href=\"12-6-euler-trails#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.132\">Figure 12.132</a>, Graph <em data-effect=\"italics\">H</em> has exactly two vertices of odd degree, vertex <em data-effect=\"italics\">g</em> and vertex <em data-effect=\"italics\">e</em>. Notice the Euler trail we saw in Excercise 3 of <a href=\"12-6-euler-trails#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 12.29\">Example 12.29</a> began at vertex <em data-effect=\"italics\">g</em> and ended at vertex <em data-effect=\"italics\">e</em>.</p>",
+      "zh": "<p id=\"para-00006\">正如欧拉判定只有所有顶点度数为偶数的图才有欧拉回路一样，他也意识到：有欧拉迹的图中，度数为奇数的顶点只能是起点和终点。例如，在 <a href=\"12-6-euler-trails#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 12.132\">图 12.132</a> 中，图 <em data-effect=\"italics\">H</em> 恰有两个奇数度顶点：<em data-effect=\"italics\">g</em> 与 <em data-effect=\"italics\">e</em>。注意，<a href=\"12-6-euler-trails#exam-00001\" class=\"autogenerated-content\" aria-label=\"前往例 12.29\">例 12.29</a> 练习 3 中的欧拉迹正是从顶点 <em data-effect=\"italics\">g</em> 出发、到顶点 <em data-effect=\"italics\">e</em> 结束。</p>",
+      "text_en": "Just as Euler determined that only graphs with vertices of even degree have Euler circuits, he also realized that the only vertices of odd degree in a graph with an Euler trail are the starting and ending vertices. For example, in Figure 12.132 , Graph H has exactly two vertices of odd degree, vertex g and vertex e . Notice the Euler trail we saw in Excercise 3 of Example 12.29 began at vertex g and ended at vertex e .",
+      "text_zh": "正如欧拉判定只有所有顶点度数为偶数的图才有欧拉回路一样，他也意识到：有欧拉迹的图中，度数为奇数的顶点只能是起点和终点。例如，在 图 12.132 中，图 H 恰有两个奇数度顶点： g 与 e 。注意， 例 12.29 练习 3 中的欧拉迹正是从顶点 g 出发、到顶点 e 结束。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">This is consistent with what we learned about vertices off odd degree when we were studying Euler circuits. We saw that a vertex of odd degree couldn't exist in an Euler circuit as depicted in <a href=\"12-6-euler-trails#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.133\">Figure 12.133</a>. If it was a starting vertex, at some point we would leave the vertex and not be able to return without repeating an edge. If it was not a starting vertex, at some point we would return and not be able to leave without repeating an edge. Since the starting and ending vertices in an Euler trail are not the same, the start is a vertex we want to leave without returning, and the end is a vertex we want to return to and never leave. Those two vertices must have odd degree, but the others cannot.</p>",
+      "zh": "<p id=\"para-00007\">这与我们学习欧拉回路时对奇数度顶点的认识一致。如 <a href=\"12-6-euler-trails#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 12.133\">图 12.133</a> 所示，欧拉回路中不可能存在奇数度顶点。若它是起点，那么某个时刻我们离开该顶点后，若不重复边就无法再回来；若它不是起点，那么某个时刻我们回到该顶点后，若不重复边就无法再离开。由于欧拉迹的起点与终点不同，起点是只离开而不返回的顶点，终点是只返回而不再离开的顶点。因此这两个顶点必须是奇数度，其余顶点则不能是奇数度。</p>",
+      "text_en": "This is consistent with what we learned about vertices off odd degree when we were studying Euler circuits. We saw that a vertex of odd degree couldn't exist in an Euler circuit as depicted in Figure 12.133 . If it was a starting vertex, at some point we would leave the vertex and not be able to return without repeating an edge. If it was not a starting vertex, at some point we would return and not be able to leave without repeating an edge. Since the starting and ending vertices in an Euler trail are not the same, the start is a vertex we want to leave without returning, and the end is a vertex we want to return to and never leave. Those two vertices must have odd degree, but the others cannot.",
+      "text_zh": "这与我们学习欧拉回路时对奇数度顶点的认识一致。如 图 12.133 所示，欧拉回路中不可能存在奇数度顶点。若它是起点，那么某个时刻我们离开该顶点后，若不重复边就无法再回来；若它不是起点，那么某个时刻我们回到该顶点后，若不重复边就无法再离开。由于欧拉迹的起点与终点不同，起点是只离开而不返回的顶点，终点是只返回而不再离开的顶点。因此这两个顶点必须是奇数度，其余顶点则不能是奇数度。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Two illustrations. The first illustration shows a vertex, 3. Two arrows point to it and an arrow points away from it. The second illustration shows a vertex, 3. Two arrows point away from it and an arrow points to it.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Two illustrations. The first illustration shows a vertex, 3. Two arrows point to it and an arrow points away from it. The second illustration shows a vertex, 3. Two arrows point away from it and an arrow points to it.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dd5001b5192996617449ebd6516e39649a1c2d3c\" data-media-type=\"image/png\" alt=\"Two illustrations. The first illustration shows a vertex, 3. Two arrows point to it and an arrow points away from it. The second illustration shows a vertex, 3. Two arrows point away from it and an arrow points to it.\" width=\"996\" height=\"575\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dd5001b5192996617449ebd6516e39649a1c2d3c\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.133</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A Vertex of Degree 3</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"两幅示意图。第一幅显示一个度数为 3 的顶点，两支箭头指向它、一支箭头离开它。第二幅显示一个度数为 3 的顶点，两支箭头离开它、一支箭头指向它。\">\n  <button type=\"button\" aria-label=\"点击放大图像：两幅示意图。第一幅显示一个度数为 3 的顶点，两支箭头指向它、一支箭头离开它。第二幅显示一个度数为 3 的顶点，两支箭头离开它、一支箭头指向它。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dd5001b5192996617449ebd6516e39649a1c2d3c\" data-media-type=\"image/png\" alt=\"两幅示意图。第一幅显示一个度数为 3 的顶点，两支箭头指向它、一支箭头离开它。第二幅显示一个度数为 3 的顶点，两支箭头离开它、一支箭头指向它。\" width=\"996\" height=\"575\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dd5001b5192996617449ebd6516e39649a1c2d3c\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.133</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">度数为 3 的顶点</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.133 A Vertex of Degree 3",
+      "text_zh": "图 12.133 度数为 3 的顶点"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Let’s use the Euler trail theorem to solve a puzzle so you can amaze your friends! This puzzle is called the “Five Rooms Puzzle.” Suppose that you were in a house with five rooms and the exterior. There is a doorway in every shared wall between any two rooms and between any room and the exterior as shown in <a href=\"12-6-euler-trails#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.134\">Figure 12.134</a>. Could you find a route through the house that passes through each doorway exactly once?</p>",
+      "zh": "<p id=\"para-00008\">让我们用欧拉迹定理来解一道谜题，好让朋友们大吃一惊！这道题叫“五室谜题”。假设你在一栋有五个房间和室外的房子里，每两间房共用的墙上、以及每间房与室外共用的墙上都有一扇门，如 <a href=\"12-6-euler-trails#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 12.134\">图 12.134</a> 所示。你能找到一条穿过房子、恰好经过每扇门一次的路径吗？</p>",
+      "text_en": "Let’s use the Euler trail theorem to solve a puzzle so you can amaze your friends! This puzzle is called the “Five Rooms Puzzle.” Suppose that you were in a house with five rooms and the exterior. There is a doorway in every shared wall between any two rooms and between any room and the exterior as shown in Figure 12.134 . Could you find a route through the house that passes through each doorway exactly once?",
+      "text_zh": "让我们用欧拉迹定理来解一道谜题，好让朋友们大吃一惊！这道题叫“五室谜题”。假设你在一栋有五个房间和室外的房子里，每两间房共用的墙上、以及每间房与室外共用的墙上都有一扇门，如 图 12.134 所示。你能找到一条穿过房子、恰好经过每扇门一次的路径吗？"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"An illustration shows five rooms in a rectangle labeled f. The rooms are labeled a to e.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of An illustration shows five rooms in a rectangle labeled f. The rooms are labeled a to e.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8e18f19c68fa9eec374bee30c1f643b2d2cd877c\" data-media-type=\"image/png\" alt=\"An illustration shows five rooms in a rectangle labeled f. The rooms are labeled a to e.\" width=\"795\" height=\"363\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8e18f19c68fa9eec374bee30c1f643b2d2cd877c\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.134</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Five Rooms Puzzle</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"示意图显示矩形中标为 f 的室外区域内有五个房间，房间分别标为 a 至 e。\">\n  <button type=\"button\" aria-label=\"点击放大图像：示意图显示矩形中标为 f 的室外区域内有五个房间，房间分别标为 a 至 e。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8e18f19c68fa9eec374bee30c1f643b2d2cd877c\" data-media-type=\"image/png\" alt=\"示意图显示矩形中标为 f 的室外区域内有五个房间，房间分别标为 a 至 e。\" width=\"795\" height=\"363\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8e18f19c68fa9eec374bee30c1f643b2d2cd877c\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.134</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">五室谜题</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.134 Five Rooms Puzzle",
+      "text_zh": "图 12.134 五室谜题"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Let’s represent the puzzle with a graph in which vertices are rooms (or the exterior) and an edge indicates a door between two rooms as shown in <a href=\"12-6-euler-trails#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 12.135\">Figure 12.135</a>.</p>",
+      "zh": "<p id=\"para-00009\">用图来表示这个谜题：顶点表示房间（或室外），边表示连接两间房的门，如 <a href=\"12-6-euler-trails#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 12.135\">图 12.135</a> 所示。</p>",
+      "text_en": "Let’s represent the puzzle with a graph in which vertices are rooms (or the exterior) and an edge indicates a door between two rooms as shown in Figure 12.135 .",
+      "text_zh": "用图来表示这个谜题：顶点表示房间（或室外），边表示连接两间房的门，如 图 12.135 所示。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"An illustration shows five rooms in a rectangle labeled f. An arrow from the illustration points to a graph with six vertices. In the illustration, the rooms are labeled a to e. The vertices are a to f. Edges interconnect all the vertices. In the graph, the vertices are labeled a to f. edges connect a b, a d, b d, b e, a c, c d, d e, c d, c f, d f, d e, and e f. Double curved edges connect a to f and b to f. Curved edges connect c to f and f to e.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of An illustration shows five rooms in a rectangle labeled f. An arrow from the illustration points to a graph with six vertices. In the illustration, the rooms are labeled a to e. The vertices are a to f. Edges interconnect all the vertices. In the graph, the vertices are labeled a to f. edges connect a b, a d, b d, b e, a c, c d, d e, c d, c f, d f, d e, and e f. Double curved edges connect a to f and b to f. Curved edges connect c to f and f to e.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0552f12bcdb58ad951a8748ee02c18671a57c71e\" data-media-type=\"image/png\" alt=\"An illustration shows five rooms in a rectangle labeled f. An arrow from the illustration points to a graph with six vertices. In the illustration, the rooms are labeled a to e. The vertices are a to f. Edges interconnect all the vertices. In the graph, the vertices are labeled a to f. edges connect a b, a d, b d, b e, a c, c d, d e, c d, c f, d f, d e, and e f. Double curved edges connect a to f and b to f. Curved edges connect c to f and f to e.\" width=\"1301\" height=\"363\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0552f12bcdb58ad951a8748ee02c18671a57c71e\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.135</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of Five Rooms Puzzle</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"示意图显示矩形中标为 f 的室外区域内有五个房间，箭头指向一个有六个顶点的图。房间标为 a 至 e，顶点标为 a 至 f，各顶点间有多条边相连：a b、a d、b d、b e、a c、c d、d e、c f、d f、e f；a 与 f、b 与 f 之间为双曲边，c 与 f、f 与 e 之间为曲边。\">\n  <button type=\"button\" aria-label=\"点击放大图像：示意图显示矩形中标为 f 的室外区域内有五个房间，箭头指向一个有六个顶点的图。房间标为 a 至 e，顶点标为 a 至 f，各顶点间有多条边相连。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0552f12bcdb58ad951a8748ee02c18671a57c71e\" data-media-type=\"image/png\" alt=\"示意图显示矩形中标为 f 的室外区域内有五个房间，箭头指向一个有六个顶点的图。房间标为 a 至 e，顶点标为 a 至 f，各顶点间有多条边相连。\" width=\"1301\" height=\"363\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0552f12bcdb58ad951a8748ee02c18671a57c71e\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.135</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">五室谜题对应的图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.135 Graph of Five Rooms Puzzle",
+      "text_zh": "图 12.135 五室谜题对应的图"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">To pass through each doorway exactly once means that we cross every edge in the graph exactly once. Since we have not been asked to start and end at the same position, but to visit each edge exactly once, we are looking for an Euler trail. Let’s check the degrees of the vertices.</p>",
+      "zh": "<p id=\"para-00010\">恰好经过每扇门一次，意味着恰好经过图中每条边一次。由于题目并未要求起点与终点相同，只要求每条边恰好经过一次，我们要找的是欧拉迹。先检查各顶点的度数。</p>",
+      "text_en": "To pass through each doorway exactly once means that we cross every edge in the graph exactly once. Since we have not been asked to start and end at the same position, but to visit each edge exactly once, we are looking for an Euler trail. Let’s check the degrees of the vertices.",
+      "text_zh": "恰好经过每扇门一次，意味着恰好经过图中每条边一次。由于题目并未要求起点与终点相同，只要求每条边恰好经过一次，我们要找的是欧拉迹。先检查各顶点的度数。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A graph has six vertices a to f and their degrees are 5, 5, 4, 5, 4, and 9. Edges connect a b, a d, b d, b e, a c, c d, d e, c d, c f, d f, d e, and e f. Double curved edges connect a to f and b to f. Curved edges connect c to f and f to e.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of A graph has six vertices a to f and their degrees are 5, 5, 4, 5, 4, and 9. Edges connect a b, a d, b d, b e, a c, c d, d e, c d, c f, d f, d e, and e f. Double curved edges connect a to f and b to f. Curved edges connect c to f and f to e.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c15011c87df1cd4a4633d51cf29fe3cc04c6b6c8\" data-media-type=\"image/png\" alt=\"A graph has six vertices a to f and their degrees are 5, 5, 4, 5, 4, and 9. Edges connect a b, a d, b d, b e, a c, c d, d e, c d, c f, d f, d e, and e f. Double curved edges connect a to f and b to f. Curved edges connect c to f and f to e.\" width=\"361\" height=\"395\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c15011c87df1cd4a4633d51cf29fe3cc04c6b6c8\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.136</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Degrees of Vertices in Five Rooms Puzzle</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"一个含六个顶点 a 至 f 的图，各顶点度数依次为 5、5、4、5、4、9。边为 a b、a d、b d、b e、a c、c d、d e、c f、d f、e f；a 与 f、b 与 f 之间为双曲边，c 与 f、f 与 e 之间为曲边。\">\n  <button type=\"button\" aria-label=\"点击放大图像：一个含六个顶点 a 至 f 的图，各顶点度数依次为 5、5、4、5、4、9。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c15011c87df1cd4a4633d51cf29fe3cc04c6b6c8\" data-media-type=\"image/png\" alt=\"一个含六个顶点 a 至 f 的图，各顶点度数依次为 5、5、4、5、4、9。\" width=\"361\" height=\"395\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c15011c87df1cd4a4633d51cf29fe3cc04c6b6c8\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.136</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">五室谜题中各顶点的度数</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.136 Degrees of Vertices in Five Rooms Puzzle",
+      "text_zh": "图 12.136 五室谜题中各顶点的度数"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Bridges and Local Bridges</h3>",
+      "zh": "<h3 data-type=\"title\">桥与局部桥</h3>",
+      "text_en": "Bridges and Local Bridges",
+      "text_zh": "桥与局部桥"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Now that we know which graphs have Euler trails, let’s work on a method to find them. The method we will use involves identifying <span data-type=\"term\" id=\"term-00002\" group-by=\"b\">bridges</span> in our graphs. A bridge is an edge which, if removed, increases the number of components in a graph. Bridges are often referred to as cut-edges. In <a href=\"12-6-euler-trails#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 12.137\">Figure 12.137</a>, there are several examples of bridges. Notice that an edge that is not part of a cycle is always a bridge, and an edge that is part of a cycle is never a bridge.</p>",
+      "zh": "<p id=\"para-00012\">既然已知哪些图有欧拉迹，下面来学习求欧拉迹的方法。该方法需要找出图中的<span data-type=\"term\" id=\"term-00002\" group-by=\"b\">桥</span>。桥是指这样一条边：若将其移除，图中连通分支的数目会增加。桥也常称为割边。在 <a href=\"12-6-euler-trails#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 12.137\">图 12.137</a> 中有若干桥的例子。注意，不属于任何圈的边一定是桥，而属于某个圈的边一定不是桥。</p>",
+      "text_en": "Now that we know which graphs have Euler trails, let’s work on a method to find them. The method we will use involves identifying bridges in our graphs. A bridge is an edge which, if removed, increases the number of components in a graph. Bridges are often referred to as cut-edges. In Figure 12.137 , there are several examples of bridges. Notice that an edge that is not part of a cycle is always a bridge, and an edge that is part of a cycle is never a bridge.",
+      "text_zh": "既然已知哪些图有欧拉迹，下面来学习求欧拉迹的方法。该方法需要找出图中的 桥 。桥是指这样一条边：若将其移除，图中连通分支的数目会增加。桥也常称为割边。在 图 12.137 中有若干桥的例子。注意，不属于任何圈的边一定是桥，而属于某个圈的边一定不是桥。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A graph has two triangles and one square. The first triangle has vertices, a, b, and c. The second triangle has vertices, g, k, and j. The square has the vertices, e, f, h, and i. An edge connects e and i. The bridges connect b f, c g, and d g.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of A graph has two triangles and one square. The first triangle has vertices, a, b, and c. The second triangle has vertices, g, k, and j. The square has the vertices, e, f, h, and i. An edge connects e and i. The bridges connect b f, c g, and d g.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/13ae47aba367647a2df3143fe4105b17dad84165\" data-media-type=\"image/png\" alt=\"A graph has two triangles and one square. The first triangle has vertices, a, b, and c. The second triangle has vertices, g, k, and j. The square has the vertices, e, f, h, and i. An edge connects e and i. The bridges connect b f, c g, and d g.\" width=\"349\" height=\"358\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/13ae47aba367647a2df3143fe4105b17dad84165\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.137</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph with Bridges</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"一个含两个三角形和一个正方形的图。第一个三角形顶点为 a、b、c，第二个三角形顶点为 g、k、j，正方形顶点为 e、f、h、i，另有边连接 e 与 i。桥为 b f、c g 和 d g。\">\n  <button type=\"button\" aria-label=\"点击放大图像：一个含两个三角形和一个正方形的图，桥为 b f、c g 和 d g。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/13ae47aba367647a2df3143fe4105b17dad84165\" data-media-type=\"image/png\" alt=\"一个含两个三角形和一个正方形的图，桥为 b f、c g 和 d g。\" width=\"349\" height=\"358\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/13ae47aba367647a2df3143fe4105b17dad84165\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.137</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">含桥的图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.137 Graph with Bridges",
+      "text_zh": "图 12.137 含桥的图"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Edges <em data-effect=\"italics\">bf</em>, <em data-effect=\"italics\">cg</em>, and <em data-effect=\"italics\">dg</em> are “bridges”</p>",
+      "zh": "<p id=\"para-00013\">边 <em data-effect=\"italics\">bf</em>、<em data-effect=\"italics\">cg</em> 和 <em data-effect=\"italics\">dg</em> 是“桥”</p>",
+      "text_en": "Edges bf , cg , and dg are “bridges”",
+      "text_zh": "边 bf 、 cg 和 dg 是“桥”"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">The graph in <a href=\"12-6-euler-trails#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 12.137\">Figure 12.137</a> is connected, which means it has exactly one component. Each time we remove one of the bridges from the graph the number of components increases by one as shown in <a href=\"12-6-euler-trails#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 12.138\">Figure 12.138</a>. If we remove all three, the resulting graph in <a href=\"12-6-euler-trails#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 12.138\">Figure 12.138</a> has four components.</p>",
+      "zh": "<p id=\"para-00014\"><a href=\"12-6-euler-trails#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 12.137\">图 12.137</a> 是连通图，即恰有一个连通分支。每移除一条桥，连通分支数就增加 1，如 <a href=\"12-6-euler-trails#fig-00008\" class=\"autogenerated-content\" aria-label=\"查看图 12.138\">图 12.138</a> 所示。若把这三条桥全部移除，所得图有四个连通分支。</p>",
+      "text_en": "The graph in Figure 12.137 is connected, which means it has exactly one component. Each time we remove one of the bridges from the graph the number of components increases by one as shown in Figure 12.138 . If we remove all three, the resulting graph in Figure 12.138 has four components.",
+      "text_zh": "图 12.137 是连通图，即恰有一个连通分支。每移除一条桥，连通分支数就增加 1，如 图 12.138 所示。若把这三条桥全部移除，所得图有四个连通分支。"
+    },
+    {
+      "id": "fig-00008",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Four graphs. The first graph has two triangles and a square. The first triangle has vertices, a, b, and c. The second triangle has vertices, g, k, and j. The square has the vertices, e, f, h, and i. An edge connects e and i. The bridges connect b f, c g, and d g. The second graph is the same. The square is separated. The third graph shows the square and the triangles separated. The second triangle is connected to the vertex, d. In the fourth graph, the triangles, square, and the d vertex are separated.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Four graphs. The first graph has two triangles and a square. The first triangle has vertices, a, b, and c. The second triangle has vertices, g, k, and j. The square has the vertices, e, f, h, and i. An edge connects e and i. The bridges connect b f, c g, and d g. The second graph is the same. The square is separated. The third graph shows the square and the triangles separated. The second triangle is connected to the vertex, d. In the fourth graph, the triangles, square, and the d vertex are separated.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a599e02556247eaafb704b747b66f6a1c3647b38\" data-media-type=\"image/png\" alt=\"Four graphs. The first graph has two triangles and a square. The first triangle has vertices, a, b, and c. The second triangle has vertices, g, k, and j. The square has the vertices, e, f, h, and i. An edge connects e and i. The bridges connect b f, c g, and d g. The second graph is the same. The square is separated. The third graph shows the square and the triangles separated. The second triangle is connected to the vertex, d. In the fourth graph, the triangles, square, and the d vertex are separated.\" width=\"1804\" height=\"541\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a599e02556247eaafb704b747b66f6a1c3647b38\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.138</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Removing a Bridge Increases Number of Components</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"四个图。第一个含两个三角形和一个正方形，桥为 b f、c g、d g。第二个图正方形被分离。第三个图正方形与三角形分离，第二个三角形仍与顶点 d 相连。第四个图中三角形、正方形与顶点 d 彼此分离。\">\n  <button type=\"button\" aria-label=\"点击放大图像：四个图，依次展示移除一条、两条、三条桥后连通分支数增加的过程。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a599e02556247eaafb704b747b66f6a1c3647b38\" data-media-type=\"image/png\" alt=\"四个图，依次展示移除一条、两条、三条桥后连通分支数增加的过程。\" width=\"1804\" height=\"541\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a599e02556247eaafb704b747b66f6a1c3647b38\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.138</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">移除桥会增加连通分支数</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.138 Removing a Bridge Increases Number of Components",
+      "text_zh": "图 12.138 移除桥会增加连通分支数"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">In sociology, bridges are a key part of social network analysis. Sociologists study two kinds of bridges: local bridges and regular bridges. Regular bridges are defined the same in sociology as in graph theory, but they are unusual when studying a large social network because it is very unlikely a group of individuals in a large social network has only one link to the rest of the network. On the other hand, a <span data-type=\"term\" id=\"term-00003\" group-by=\"l\">local bridge</span> occurs much more frequently. A local bridge is a friendship between two individuals who have no other friends in common. If they lose touch, there is no single individual who can pass information between them. In graph theory, a <span data-type=\"term\" id=\"term-00004\" group-by=\"l\">local bridge</span> is an edge between two vertices, which, when removed, increases the length of the shortest path between its vertices to more than two edges. In <a href=\"12-6-euler-trails#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 12.139\">Figure 12.139</a>, a local bridge between vertices <em data-effect=\"italics\">b</em> and <em data-effect=\"italics\">e</em> has been removed. As a result, the shortest path between <em data-effect=\"italics\">b</em> and <em data-effect=\"italics\">e</em> is <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">i</em> → <em data-effect=\"italics\">j</em> → <em data-effect=\"italics\">k</em> → <em data-effect=\"italics\">e</em>, which is four edges. On the other hand, if edge <em data-effect=\"italics\">ab</em> were removed, then there are still paths between <em data-effect=\"italics\">a</em> and <em data-effect=\"italics\">b</em> that cover only two edges, like <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">i</em> → <em data-effect=\"italics\">b</em>.</p>",
+      "zh": "<p id=\"para-00015\">在社会学中，桥是社会网络分析的关键概念。社会学家研究两种桥：局部桥和普通桥。普通桥在社会学中的定义与图论相同，但在研究大型社会网络时较少见，因为一大群人几乎不可能只与网络其余部分有一条联系。相反，<span data-type=\"term\" id=\"term-00003\" group-by=\"l\">局部桥</span>常见得多。局部桥指两个人之间的友谊，而他们没有其他共同朋友。一旦失去联系，就没有某一个人能在两人之间传递信息。在图论中，<span data-type=\"term\" id=\"term-00004\" group-by=\"l\">局部桥</span>是指这样一条边：移除它后，其两端顶点间最短路径的长度超过 2 条边。在 <a href=\"12-6-euler-trails#fig-00009\" class=\"autogenerated-content\" aria-label=\"查看图 12.139\">图 12.139</a> 中，顶点 <em data-effect=\"italics\">b</em> 与 <em data-effect=\"italics\">e</em> 之间的局部桥被移除了，于是二者之间的最短路径为 <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">i</em> → <em data-effect=\"italics\">j</em> → <em data-effect=\"italics\">k</em> → <em data-effect=\"italics\">e</em>，共 4 条边。另一方面，若移除边 <em data-effect=\"italics\">ab</em>，<em data-effect=\"italics\">a</em> 与 <em data-effect=\"italics\">b</em> 之间仍有只含 2 条边的路，如 <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">i</em> → <em data-effect=\"italics\">b</em>。</p>",
+      "text_en": "In sociology, bridges are a key part of social network analysis. Sociologists study two kinds of bridges: local bridges and regular bridges. Regular bridges are defined the same in sociology as in graph theory, but they are unusual when studying a large social network because it is very unlikely a group of individuals in a large social network has only one link to the rest of the network. On the other hand, a local bridge occurs much more frequently. A local bridge is a friendship between two individuals who have no other friends in common. If they lose touch, there is no single individual who can pass information between them. In graph theory, a local bridge is an edge between two vertices, which, when removed, increases the length of the shortest path between its vertices to more than two edges. In Figure 12.139 , a local bridge between vertices b and e has been removed. As a result, the shortest path between b and e is b → i → j → k → e , which is four edges. On the other hand, if edge ab were removed, then there are still paths between a and b that cover only two edges, like a → i → b .",
+      "text_zh": "在社会学中，桥是社会网络分析的关键概念。社会学家研究两种桥：局部桥和普通桥。普通桥在社会学中的定义与图论相同，但在研究大型社会网络时较少见，因为一大群人几乎不可能只与网络其余部分有一条联系。相反， 局部桥 常见得多。局部桥指两个人之间的友谊，而他们没有其他共同朋友。一旦失去联系，就没有某一个人能在两人之间传递信息。在图论中， 局部桥 是指这样一条边：移除它后，其两端顶点间最短路径的长度超过 2 条边。在 图 12.139 中，顶点 b 与 e 之间的局部桥被移除了，于是二者之间的最短路径为 b → i → j → k → e ，共 4 条边。另一方面，若移除边 ab ， a 与 b 之间仍有只含 2 条边的路，如 a → i → b 。"
+    },
+    {
+      "id": "fig-00009",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Two graphs. The first graph shows a triangle, i a b resting on a square, a b d e, and another triangle, k e f resting on a square, e f g h. The squares have diagonal lines. Edges connect i j and j k. A bridge connects b e. The second graph shows a triangle, i a b resting on a square, a b d e, and another triangle, k e f resting on a square, e f g h. The squares have diagonal lines. Bridges connect i j and j k.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs. The first graph shows a triangle, i a b resting on a square, a b d e, and another triangle, k e f resting on a square, e f g h. The squares have diagonal lines. Edges connect i j and j k. A bridge connects b e. The second graph shows a triangle, i a b resting on a square, a b d e, and another triangle, k e f resting on a square, e f g h. The squares have diagonal lines. Bridges connect i j and j k.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/122e6fc5dbe956f545dbd44556021a39536696df\" data-media-type=\"image/png\" alt=\"Two graphs. The first graph shows a triangle, i a b resting on a square, a b d e, and another triangle, k e f resting on a square, e f g h. The squares have diagonal lines. Edges connect i j and j k. A bridge connects b e. The second graph shows a triangle, i a b resting on a square, a b d e, and another triangle, k e f resting on a square, e f g h. The squares have diagonal lines. Bridges connect i j and j k.\" width=\"872\" height=\"275\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/122e6fc5dbe956f545dbd44556021a39536696df\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.139</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Removing a Local Bridge</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"两个图。左图中三角形 i a b 位于正方形 a b d e 上，三角形 k e f 位于正方形 e f g h 上，正方形带对角线，边连接 i j 与 j k，b e 为桥。右图中 b e 已移除，i j 与 j k 成为桥。\">\n  <button type=\"button\" aria-label=\"点击放大图像：两个图，展示移除 b e 这条局部桥后，i j 与 j k 成为桥。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/122e6fc5dbe956f545dbd44556021a39536696df\" data-media-type=\"image/png\" alt=\"两个图，展示移除 b e 这条局部桥后，i j 与 j k 成为桥。\" width=\"872\" height=\"275\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/122e6fc5dbe956f545dbd44556021a39536696df\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.139</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">移除局部桥</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.139 Removing a Local Bridge",
+      "text_zh": "图 12.139 移除局部桥"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">The significance of a local bridge in sociology is that it is the shortest communication route between two groups of people. If the local bridge is removed, the flow of information from one group to another becomes more difficult. Let’s say that vertex <em data-effect=\"italics\">b</em> is Brielle and vertex <em data-effect=\"italics\">e</em> is Ella. Now, Brielle is less likely to hear about things like job opportunities that Ella may know about. This is likely to impact Brielle as well as the friends of Brielle.</p>",
+      "zh": "<p id=\"para-00017\">局部桥在社会学中的意义在于：它是两群人之间最短的沟通渠道。若局部桥被移除，信息从一群人流向另一群人就会变得更困难。设顶点 <em data-effect=\"italics\">b</em> 是布里埃尔，顶点 <em data-effect=\"italics\">e</em> 是艾拉。那么布里埃尔就不太可能听说艾拉知道的工作机会等消息，这不仅会影响布里埃尔，也会影响她的朋友们。</p>",
+      "text_en": "The significance of a local bridge in sociology is that it is the shortest communication route between two groups of people. If the local bridge is removed, the flow of information from one group to another becomes more difficult. Let’s say that vertex b is Brielle and vertex e is Ella. Now, Brielle is less likely to hear about things like job opportunities that Ella may know about. This is likely to impact Brielle as well as the friends of Brielle.",
+      "text_zh": "局部桥在社会学中的意义在于：它是两群人之间最短的沟通渠道。若局部桥被移除，信息从一群人流向另一群人就会变得更困难。设顶点 b 是布里埃尔，顶点 e 是艾拉。那么布里埃尔就不太可能听说艾拉知道的工作机会等消息，这不仅会影响布里埃尔，也会影响她的朋友们。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Bridges and Local Bridges</h4>",
+      "zh": "<h4 data-type=\"title\">识别桥与局部桥</h4>",
+      "text_en": "Identifying Bridges and Local Bridges",
+      "text_zh": "识别桥与局部桥"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">Use the graph of a social network in <a href=\"12-6-euler-trails#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 12.140\">Figure 12.140</a> to answer each question.</p>",
+      "zh": "<p id=\"para-00018\">利用 <a href=\"12-6-euler-trails#fig-00010\" class=\"autogenerated-content\" aria-label=\"查看图 12.140\">图 12.140</a> 中的社会网络图回答下列问题。</p>",
+      "text_en": "Use the graph of a social network in Figure 12.140 to answer each question.",
+      "text_zh": "利用 图 12.140 中的社会网络图回答下列问题。"
+    },
+    {
+      "id": "fig-00010",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A graph with 23 vertices. The edges are as follows: a b, b c, h i, a d, b e, c e, h g, d e, e f, f g, d n, f j, f k, g k, j k, k u, j o, n m, m o, n p, n q, m q, q o, o r, u v, u w, u x, p q, q r, v w, w x, p s, q t, and s t.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of A graph with 23 vertices. The edges are as follows: a b, b c, h i, a d, b e, c e, h g, d e, e f, f g, d n, f j, f k, g k, j k, k u, j o, n m, m o, n p, n q, m q, q o, o r, u v, u w, u x, p q, q r, v w, w x, p s, q t, and s t.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/841f5c04d9d6116e1e1a54589ad3ab2fbc8e3347\" data-media-type=\"image/png\" alt=\"A graph with 23 vertices. The edges are as follows: a b, b c, h i, a d, b e, c e, h g, d e, e f, f g, d n, f j, f k, g k, j k, k u, j o, n m, m o, n p, n q, m q, q o, o r, u v, u w, u x, p q, q r, v w, w x, p s, q t, and s t.\" width=\"636\" height=\"447\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/841f5c04d9d6116e1e1a54589ad3ab2fbc8e3347\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.140</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of a Social Network</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"一个有 23 个顶点的图，边为 a b、b c、h i、a d、b e、c e、h g、d e、e f、f g、d n、f j、f k、g k、j k、k u、j o、n m、m o、n p、n q、m q、q o、o r、u v、u w、u x、p q、q r、v w、w x、p s、q t 和 s t。\">\n  <button type=\"button\" aria-label=\"点击放大图像：一个有 23 个顶点的社会网络图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/841f5c04d9d6116e1e1a54589ad3ab2fbc8e3347\" data-media-type=\"image/png\" alt=\"一个有 23 个顶点的社会网络图。\" width=\"636\" height=\"447\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/841f5c04d9d6116e1e1a54589ad3ab2fbc8e3347\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.140</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">社会网络图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.140 Graph of a Social Network",
+      "text_zh": "图 12.140 社会网络图"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n  <li>Identify any bridges.</li>\n  <li>If all bridges were removed, how many components would there be in the resulting graph?</li>\n  <li>Identify one local bridge.</li>\n  <li>For the local bridge you identified in part 3, identify the shortest path between the vertices of the local bridge if the local bridge were removed.</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\"><li>找出所有的桥。</li><li>若把所有桥都移除，所得图中有多少个连通分支？</li><li>找出一条局部桥。</li><li>对第 3 小题找出的局部桥，若将其移除，求它两端顶点间的最短路径。</li></ol>",
+      "text_en": "Identify any bridges. If all bridges were removed, how many components would there be in the resulting graph? Identify one local bridge. For the local bridge you identified in part 3, identify the shortest path between the vertices of the local bridge if the local bridge were removed.",
+      "text_zh": "找出所有的桥。 若把所有桥都移除，所得图中有多少个连通分支？ 找出一条局部桥。 对第 3 小题找出的局部桥，若将其移除，求它两端顶点间的最短路径。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many bridges and local bridges are in a complete graph with three or more vertices? Explain your reasoning.</div>",
+      "zh": "<div data-type=\"question-stem\">一个有 3 个或更多顶点的完全图中有多少条桥和局部桥？请说明理由。</div>",
+      "text_en": "How many bridges and local bridges are in a complete graph with three or more vertices? Explain your reasoning.",
+      "text_zh": "一个有 3 个或更多顶点的完全图中有多少条桥和局部桥？请说明理由。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding an Euler Trail with Fleury’s Algorithm</h3>",
+      "zh": "<h3 data-type=\"title\">用弗勒里算法求欧拉迹</h3>",
+      "text_en": "Finding an Euler Trail with Fleury’s Algorithm",
+      "text_zh": "用弗勒里算法求欧拉迹"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Now that we are familiar with bridges, we can use a technique called <span data-type=\"term\" id=\"term-00005\" group-by=\"F\">Fleury’s algorithm</span>, which is a series of steps, or algorithm, used to find an Euler trail in any graph that has exactly two vertices of odd degree.</p>",
+      "zh": "<p id=\"para-00020\">熟悉了桥之后，就可以使用一种称为<span data-type=\"term\" id=\"term-00005\" group-by=\"F\">弗勒里算法</span>的技术；它是一系列步骤（即算法），用于在恰有两个奇数度顶点的图中找出欧拉迹。</p>",
+      "text_en": "Now that we are familiar with bridges, we can use a technique called Fleury’s algorithm , which is a series of steps, or algorithm, used to find an Euler trail in any graph that has exactly two vertices of odd degree.",
+      "text_zh": "熟悉了桥之后，就可以使用一种称为 弗勒里算法 的技术；它是一系列步骤（即算法），用于在恰有两个奇数度顶点的图中找出欧拉迹。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">Here are the steps involved in applying Fleury’s algorithm.</p>",
+      "zh": "<p id=\"para-00021\">应用弗勒里算法的步骤如下。</p>",
+      "text_en": "Here are the steps involved in applying Fleury’s algorithm.",
+      "text_zh": "应用弗勒里算法的步骤如下。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\"><strong>Step 1:</strong> Begin at either of the two vertices of odd degree.</p>",
+      "zh": "<p id=\"para-00022\"><strong>第 1 步：</strong>从两个奇数度顶点中的任意一个出发。</p>",
+      "text_en": "Step 1: Begin at either of the two vertices of odd degree.",
+      "text_zh": "第 1 步： 从两个奇数度顶点中的任意一个出发。"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\"><strong>Step 2:</strong> Remove an edge between the vertex and any adjacent vertex that is NOT a bridge, unless there is no other choice, making a note of the edge you removed. Repeat this step until all edges are removed.</p>",
+      "zh": "<p id=\"para-00023\"><strong>第 2 步：</strong>在当前顶点与任一相邻顶点之间，移除一条<strong>不是</strong>桥的边（除非别无选择），并记下所移除的边。重复此步，直到所有边都被移除。</p>",
+      "text_en": "Step 2: Remove an edge between the vertex and any adjacent vertex that is NOT a bridge, unless there is no other choice, making a note of the edge you removed. Repeat this step until all edges are removed.",
+      "text_zh": "第 2 步： 在当前顶点与任一相邻顶点之间，移除一条 不是 桥的边（除非别无选择），并记下所移除的边。重复此步，直到所有边都被移除。"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\"><strong>Step 3:</strong> Write out the Euler trail using the sequence of vertices and edges that you found. For example, if you removed <em data-effect=\"italics\">ab, bc, cd, de</em>, and <em data-effect=\"italics\">ef</em>, in that order, then the Euler trail is <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">f</em>.</p>",
+      "zh": "<p id=\"para-00024\"><strong>第 3 步：</strong>按所找到的顶点与边的顺序写出欧拉迹。例如，若依次移除 <em data-effect=\"italics\">ab、bc、cd、de</em> 和 <em data-effect=\"italics\">ef</em>，则欧拉迹为 <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">f</em>。</p>",
+      "text_en": "Step 3: Write out the Euler trail using the sequence of vertices and edges that you found. For example, if you removed ab, bc, cd, de , and ef , in that order, then the Euler trail is a → b → c → d → e → f .",
+      "text_zh": "第 3 步： 按所找到的顶点与边的顺序写出欧拉迹。例如，若依次移除 ab、bc、cd、de 和 ef ，则欧拉迹为 a → b → c → d → e → f 。"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\"><a href=\"12-6-euler-trails#fig-00012\" class=\"autogenerated-content\" aria-label=\"View Figure 12.142\">Figure 12.142</a> shows the steps to find an Euler trail in a graph using Fleury’s algorithm.</p>",
+      "zh": "<p id=\"para-00025\"><a href=\"12-6-euler-trails#fig-00012\" class=\"autogenerated-content\" aria-label=\"查看图 12.142\">图 12.142</a> 展示了用弗勒里算法在图中寻找欧拉迹的步骤。</p>",
+      "text_en": "Figure 12.142 shows the steps to find an Euler trail in a graph using Fleury’s algorithm.",
+      "text_zh": "图 12.142 展示了用弗勒里算法在图中寻找欧拉迹的步骤。"
+    },
+    {
+      "id": "fig-00012",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Eight graphs. Each graph has six vertices: t, u, v, w, x, and y. In the first graph, the edges are t u, u w, w y, y x, x v, v t, and v w. Text reads, start at odd degree. Choose direction. The edges flowing from t to u, v, and w are highlighted in blue. The second graph is the same as that of the first, with the edge, tv in dashed lines and labeled remove tv. The edges flowing from v to w and x are in blue. Text reads, then choose the direction. The third graph shows edges, t u, u w, w y, y x, x v, and v w. The edge, v w is in dashed lines and labeled remove v w. The edges from w to t and u are in blue and labeled then choose the direction. The edge from w to y is shown in red and labeled no. The fourth graph shows the edges, t u, u w, w y, y x, x v, and t w. The edge, w u is in dashed lines, and remove w u. The edge from w to y is in red and labeled do not remove bridge wy. The edge from u to t is in blue. The fifth graph shows the edge, t u, t w, w y, y x, and x v. The edge, u t is in dashed lines and labeled remove u t. The edge from t to w is in blue. The sixth graph shows the edge, t w, w y, y z, and x v. The edge, t w is in dashed lines and labeled remove t w. The edge from w to y is in blue. The seventh graph shows the edges, w y, y z, and x v. The edge, w y is in dashed lines and labeled remove w y. The edge from y to x is in blue. The eighth graph shows the edges, y x, and x v. The edge, y x is in dashed lines and labeled remove y x then x v. The edge from x to v is in blue.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Eight graphs. Each graph has six vertices: t, u, v, w, x, and y. In the first graph, the edges are t u, u w, w y, y x, x v, v t, and v w. Text reads, start at odd degree. Choose direction. The edges flowing from t to u, v, and w are highlighted in blue. The second graph is the same as that of the first, with the edge, tv in dashed lines and labeled remove tv. The edges flowing from v to w and x are in blue. Text reads, then choose the direction. The third graph shows edges, t u, u w, w y, y x, x v, and v w. The edge, v w is in dashed lines and labeled remove v w. The edges from w to t and u are in blue and labeled then choose the direction. The edge from w to y is shown in red and labeled no. The fourth graph shows the edges, t u, u w, w y, y x, x v, and t w. The edge, w u is in dashed lines, and remove w u. The edge from w to y is in red and labeled do not remove bridge wy. The edge from u to t is in blue. The fifth graph shows the edge, t u, t w, w y, y x, and x v. The edge, u t is in dashed lines and labeled remove u t. The edge from t to w is in blue. The sixth graph shows the edge, t w, w y, y z, and x v. The edge, t w is in dashed lines and labeled remove t w. The edge from w to y is in blue. The seventh graph shows the edges, w y, y z, and x v. The edge, w y is in dashed lines and labeled remove w y. The edge from y to x is in blue. The eighth graph shows the edges, y x, and x v. The edge, y x is in dashed lines and labeled remove y x then x v. The edge from x to v is in blue.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/9c4ae41a17e5006e76089a4713f14c9db59d75ad\" data-media-type=\"image/png\" alt=\"Eight graphs. Each graph has six vertices: t, u, v, w, x, and y. In the first graph, the edges are t u, u w, w y, y x, x v, v t, and v w. Text reads, start at odd degree. Choose direction. The edges flowing from t to u, v, and w are highlighted in blue. The second graph is the same as that of the first, with the edge, tv in dashed lines and labeled remove tv. The edges flowing from v to w and x are in blue. Text reads, then choose the direction. The third graph shows edges, t u, u w, w y, y x, x v, and v w. The edge, v w is in dashed lines and labeled remove v w. The edges from w to t and u are in blue and labeled then choose the direction. The edge from w to y is shown in red and labeled no. The fourth graph shows the edges, t u, u w, w y, y x, x v, and t w. The edge, w u is in dashed lines, and remove w u. The edge from w to y is in red and labeled do not remove bridge wy. The edge from u to t is in blue. The fifth graph shows the edge, t u, t w, w y, y x, and x v. The edge, u t is in dashed lines and labeled remove u t. The edge from t to w is in blue. The sixth graph shows the edge, t w, w y, y z, and x v. The edge, t w is in dashed lines and labeled remove t w. The edge from w to y is in blue. The seventh graph shows the edges, w y, y z, and x v. The edge, w y is in dashed lines and labeled remove w y. The edge from y to x is in blue. The eighth graph shows the edges, y x, and x v. The edge, y x is in dashed lines and labeled remove y x then x v. The edge from x to v is in blue.\" width=\"1196\" height=\"885\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/9c4ae41a17e5006e76089a4713f14c9db59d75ad\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.142</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Using Fleury’s Algorithm To Find Euler Trail</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"八个图，每个都有顶点 t、u、v、w、x、y。依次演示从奇数度顶点出发，避开桥、逐条移除边的过程，最终得到欧拉迹。\">\n  <button type=\"button\" aria-label=\"点击放大图像：八个图，依次演示用弗勒里算法避开桥并逐条移除边的过程。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/9c4ae41a17e5006e76089a4713f14c9db59d75ad\" data-media-type=\"image/png\" alt=\"八个图，依次演示用弗勒里算法避开桥并逐条移除边的过程。\" width=\"1196\" height=\"885\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/9c4ae41a17e5006e76089a4713f14c9db59d75ad\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.142</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">用弗勒里算法求欧拉迹</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.142 Using Fleury’s Algorithm To Find Euler Trail",
+      "text_zh": "图 12.142 用弗勒里算法求欧拉迹"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">The Euler trail that was found in <a href=\"12-6-euler-trails#fig-00012\" class=\"autogenerated-content\" aria-label=\"View Figure 12.142\">Figure 12.142</a> is <em data-effect=\"italics\">t</em> → <em data-effect=\"italics\">v</em> → <em data-effect=\"italics\">w</em> → <em data-effect=\"italics\">u</em> → <em data-effect=\"italics\">t</em> → <em data-effect=\"italics\">w</em> → <em data-effect=\"italics\">y</em> → <em data-effect=\"italics\">x</em> → <em data-effect=\"italics\">v</em>.</p>",
+      "zh": "<p id=\"para-00026\">在 <a href=\"12-6-euler-trails#fig-00012\" class=\"autogenerated-content\" aria-label=\"查看图 12.142\">图 12.142</a> 中找到的欧拉迹为 <em data-effect=\"italics\">t</em> → <em data-effect=\"italics\">v</em> → <em data-effect=\"italics\">w</em> → <em data-effect=\"italics\">u</em> → <em data-effect=\"italics\">t</em> → <em data-effect=\"italics\">w</em> → <em data-effect=\"italics\">y</em> → <em data-effect=\"italics\">x</em> → <em data-effect=\"italics\">v</em>。</p>",
+      "text_en": "The Euler trail that was found in Figure 12.142 is t → v → w → u → t → w → y → x → v .",
+      "text_zh": "在 图 12.142 中找到的欧拉迹为 t → v → w → u → t → w → y → x → v 。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding an Euler Trail with Fleury’s Algorithm</h4>",
+      "zh": "<h4 data-type=\"title\">用弗勒里算法求欧拉迹</h4>",
+      "text_en": "Finding an Euler Trail with Fleury’s Algorithm",
+      "text_zh": "用弗勒里算法求欧拉迹"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Use Fleury’s Algorithm to find an Euler trail for Graph <em data-effect=\"italics\">J</em> in <a href=\"12-6-euler-trails#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 12.143\">Figure 12.143</a>.</p>",
+      "zh": "<p id=\"para-00027\">用弗勒里算法求 <a href=\"12-6-euler-trails#fig-00013\" class=\"autogenerated-content\" aria-label=\"查看图 12.143\">图 12.143</a> 中图 <em data-effect=\"italics\">J</em> 的一条欧拉迹。</p>",
+      "text_en": "Use Fleury’s Algorithm to find an Euler trail for Graph J in Figure 12.143 .",
+      "text_zh": "用弗勒里算法求 图 12.143 中图 J 的一条欧拉迹。"
+    },
+    {
+      "id": "fig-00013",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Graph J has 9 vertices: a, b, c, d, e, f, g, h, and i. Edges connect a b, b d, d c, c a, b c, b f, e f, f g, g i, I h, and h e.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Graph J has 9 vertices: a, b, c, d, e, f, g, h, and i. Edges connect a b, b d, d c, c a, b c, b f, e f, f g, g i, I h, and h e.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c563c9631491265a494c1d5e353c5dd0ada4fd34\" data-media-type=\"image/png\" alt=\"Graph J has 9 vertices: a, b, c, d, e, f, g, h, and i. Edges connect a b, b d, d c, c a, b c, b f, e f, f g, g i, I h, and h e.\" width=\"585\" height=\"277\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c563c9631491265a494c1d5e353c5dd0ada4fd34\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.143</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">J</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"图 J 有 9 个顶点 a 至 i，边为 a b、b d、d c、c a、b c、b f、e f、f g、g i、i h 和 h e。\">\n  <button type=\"button\" aria-label=\"点击放大图像：图 J 有 9 个顶点 a 至 i 及其相连边。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c563c9631491265a494c1d5e353c5dd0ada4fd34\" data-media-type=\"image/png\" alt=\"图 J 有 9 个顶点 a 至 i 及其相连边。\" width=\"585\" height=\"277\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c563c9631491265a494c1d5e353c5dd0ada4fd34\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.143</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">J</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.143 Graph J",
+      "text_zh": "图 12.143 图 J"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">In the previous section, we found Euler circuits using an algorithm that involved joining circuits together into one large circuit. You can also use Fleury’s algorithm to find Euler circuits in any graph with vertices of all even degree. In that case, you can start at any vertex that you would like to use.</p>",
+      "zh": "<p id=\"para-00036\">上一节中，我们用把若干回路合并为一个大回路的算法求出了欧拉回路。也可以用弗勒里算法在所有顶点度数均为偶数的图中求欧拉回路，此时可从任意想用的顶点出发。</p>",
+      "text_en": "In the previous section, we found Euler circuits using an algorithm that involved joining circuits together into one large circuit. You can also use Fleury’s algorithm to find Euler circuits in any graph with vertices of all even degree. In that case, you can start at any vertex that you would like to use.",
+      "text_zh": "上一节中，我们用把若干回路合并为一个大回路的算法求出了欧拉回路。也可以用弗勒里算法在所有顶点度数均为偶数的图中求欧拉回路，此时可从任意想用的顶点出发。"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\"><strong>Step 1:</strong> Begin at any vertex.</p>",
+      "zh": "<p id=\"para-00037\"><strong>第 1 步：</strong>从任意顶点出发。</p>",
+      "text_en": "Step 1: Begin at any vertex.",
+      "text_zh": "第 1 步： 从任意顶点出发。"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\"><strong>Step 2:</strong> Remove an edge between the vertex and any adjacent vertex that is NOT a bridge, unless there is no other choice, making a note of the edge you removed. Repeat this step until all edges are removed.</p>",
+      "zh": "<p id=\"para-00038\"><strong>第 2 步：</strong>在当前顶点与任一相邻顶点之间，移除一条<strong>不是</strong>桥的边（除非别无选择），并记下所移除的边。重复此步，直到所有边都被移除。</p>",
+      "text_en": "Step 2: Remove an edge between the vertex and any adjacent vertex that is NOT a bridge, unless there is no other choice, making a note of the edge you removed. Repeat this step until all edges are removed.",
+      "text_zh": "第 2 步： 在当前顶点与任一相邻顶点之间，移除一条 不是 桥的边（除非别无选择），并记下所移除的边。重复此步，直到所有边都被移除。"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\"><strong>Step 3:</strong> Write out the Euler circuit using the sequence of vertices and edges that you found. For example, if you removed <em data-effect=\"italics\">ab, bc, cd, de</em>, and <em data-effect=\"italics\">ea</em>, in that order, then the Euler circuit is <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">a</em>.</p>",
+      "zh": "<p id=\"para-00039\"><strong>第 3 步：</strong>按所找到的顶点与边的顺序写出欧拉回路。例如，若依次移除 <em data-effect=\"italics\">ab、bc、cd、de</em> 和 <em data-effect=\"italics\">ea</em>，则欧拉回路为 <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">a</em>。</p>",
+      "text_en": "Step 3: Write out the Euler circuit using the sequence of vertices and edges that you found. For example, if you removed ab, bc, cd, de , and ea , in that order, then the Euler circuit is a → b → c → d → e → a .",
+      "text_zh": "第 3 步： 按所找到的顶点与边的顺序写出欧拉回路。例如，若依次移除 ab、bc、cd、de 和 ea ，则欧拉回路为 a → b → c → d → e → a 。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding an Euler Circuit or Euler Trail Using Fleury’s Algorithm</h4>",
+      "zh": "<h4 data-type=\"title\">用弗勒里算法求欧拉回路或欧拉迹</h4>",
+      "text_en": "Finding an Euler Circuit or Euler Trail Using Fleury’s Algorithm",
+      "text_zh": "用弗勒里算法求欧拉回路或欧拉迹"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">Use Fleury’s algorithm to find either an Euler circuit or Euler trail in Graph <em data-effect=\"italics\">G</em> in <a href=\"12-6-euler-trails#fig-00017\" class=\"autogenerated-content\" aria-label=\"View Figure 12.147\">Figure 12.147</a>.</p>",
+      "zh": "<p id=\"para-00041\">用弗勒里算法求 <a href=\"12-6-euler-trails#fig-00017\" class=\"autogenerated-content\" aria-label=\"查看图 12.147\">图 12.147</a> 中图 <em data-effect=\"italics\">G</em> 的欧拉回路或欧拉迹。</p>",
+      "text_en": "Use Fleury’s algorithm to find either an Euler circuit or Euler trail in Graph G in Figure 12.147 .",
+      "text_zh": "用弗勒里算法求 图 12.147 中图 G 的欧拉回路或欧拉迹。"
+    },
+    {
+      "id": "fig-00017",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00017\"><figure data-id=\"fig-00017\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Graph G has three quadrilaterals. The vertices of the first quadrilateral are b, d, e, and c. The vertices of the second quadrilateral are i, h, j, and k. The vertices of the third quadrilateral are n, m, o, and p. Other edges connect c to d, d to i, i to j, j to n, and n to o. A curved edge connects c and o.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Graph G has three quadrilaterals. The vertices of the first quadrilateral are b, d, e, and c. The vertices of the second quadrilateral are i, h, j, and k. The vertices of the third quadrilateral are n, m, o, and p. Other edges connect c to d, d to i, i to j, j to n, and n to o. A curved edge connects c and o.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c49fb757e30de744f3321e24e20d3dd450c5321e\" data-media-type=\"image/png\" alt=\"Graph G has three quadrilaterals. The vertices of the first quadrilateral are b, d, e, and c. The vertices of the second quadrilateral are i, h, j, and k. The vertices of the third quadrilateral are n, m, o, and p. Other edges connect c to d, d to i, i to j, j to n, and n to o. A curved edge connects c and o.\" width=\"611\" height=\"362\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c49fb757e30de744f3321e24e20d3dd450c5321e\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.147</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">G</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00017\"><figure data-id=\"fig-00017\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"图 G 含三个四边形：第一个顶点为 b、d、e、c；第二个为 i、h、j、k；第三个为 n、m、o、p。另有边连接 c d、d i、i j、j n、n o，以及一条曲边连接 c 与 o。\">\n  <button type=\"button\" aria-label=\"点击放大图像：图 G 含三个四边形及若干连接边。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c49fb757e30de744f3321e24e20d3dd450c5321e\" data-media-type=\"image/png\" alt=\"图 G 含三个四边形及若干连接边。\" width=\"611\" height=\"362\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c49fb757e30de744f3321e24e20d3dd450c5321e\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.147</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">G</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.147 Graph G",
+      "text_zh": "图 12.147 图 G"
+    },
+    {
+      "id": "para-00054",
+      "tag": "p",
+      "en": "<p id=\"para-00054\">We have discussed a lot of subtle concepts in this section. Let’s make sure we are all on the same page. Work with a partner to explain why each of the following facts about bridges are true. Support your explanations with definitions and graphs.</p>",
+      "zh": "<p id=\"para-00054\">本节讨论了不少细微概念。为确保理解一致，请与同伴合作，解释下列关于桥的结论为何成立，并用定义和图示支持你的解释。</p>",
+      "text_en": "We have discussed a lot of subtle concepts in this section. Let’s make sure we are all on the same page. Work with a partner to explain why each of the following facts about bridges are true. Support your explanations with definitions and graphs.",
+      "text_zh": "本节讨论了不少细微概念。为确保理解一致，请与同伴合作，解释下列关于桥的结论为何成立，并用定义和图示支持你的解释。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n  <li>When a bridge is removed from a graph, the number of components increases.</li>\n  <li>A bridge is never part of a circuit.</li>\n  <li>An edge that is part of a triangle is never a local bridge.</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\"><li>从图中移除一条桥时，连通分支数会增加。</li><li>桥绝不会是回路的一部分。</li><li>属于三角形的边绝不可能是局部桥。</li></ol>",
+      "text_en": "When a bridge is removed from a graph, the number of components increases. A bridge is never part of a circuit. An edge that is part of a triangle is never a local bridge.",
+      "text_zh": "从图中移除一条桥时，连通分支数会增加。 桥绝不会是回路的一部分。 属于三角形的边绝不可能是局部桥。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">An Euler trail is a trail that visits each ___________ exactly once.</div>",
+      "zh": "<div data-type=\"question-stem\">欧拉迹是恰好经过每条___________一次的迹。</div>",
+      "text_en": "An Euler trail is a trail that visits each ___________ exactly once.",
+      "text_zh": "欧拉迹是恰好经过每条___________一次的迹。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">__________ algorithm is a procedure for finding an Euler trail or circuit.</div>",
+      "zh": "<div data-type=\"question-stem\">__________算法是求欧拉迹或欧拉回路的一种步骤。</div>",
+      "text_en": "__________ algorithm is a procedure for finding an Euler trail or circuit.",
+      "text_zh": "__________算法是求欧拉迹或欧拉回路的一种步骤。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">An Euler _____ always begins and ends at the same vertex, but an Euler _____ does not.</div>",
+      "zh": "<div data-type=\"question-stem\">欧拉_____总是起止于同一顶点，而欧拉_____则不然。</div>",
+      "text_en": "An Euler _____ always begins and ends at the same vertex, but an Euler _____ does not.",
+      "text_zh": "欧拉_____总是起止于同一顶点，而欧拉_____则不然。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When a bridge is removed from a graph, the number of ________ is increased by one.</div>",
+      "zh": "<div data-type=\"question-stem\">从图中移除一条桥时，________的数量会增加 1。</div>",
+      "text_en": "When a bridge is removed from a graph, the number of ________ is increased by one.",
+      "text_zh": "从图中移除一条桥时，________的数量会增加 1。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When a __________ is removed from a graph, the shortest path between its vertices will be greater than two.</div>",
+      "zh": "<div data-type=\"question-stem\">从图中移除一条__________后，其两端顶点间的最短路径长度将大于 2。</div>",
+      "text_en": "When a __________ is removed from a graph, the shortest path between its vertices will be greater than two.",
+      "text_zh": "从图中移除一条__________后，其两端顶点间的最短路径长度将大于 2。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When using Fleury’s algorithm to find an Euler trail, never remove a _________ unless it is the only option.</div>",
+      "zh": "<div data-type=\"question-stem\">用弗勒里算法求欧拉迹时，除非别无选择，绝不要移除_________。</div>",
+      "text_en": "When using Fleury’s algorithm to find an Euler trail, never remove a _________ unless it is the only option.",
+      "text_zh": "用弗勒里算法求欧拉迹时，除非别无选择，绝不要移除_________。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 12.6 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 12.6 节 练习</span></h3>",
+      "text_en": "Section 12.6 Exercises",
+      "text_zh": "第 12.6 节 练习"
+    }
+  ]
+}

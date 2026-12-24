@@ -1,0 +1,887 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "12-10-trees",
+  "title": {
+    "en": "12.10 Trees",
+    "zh": "12.10 树"
+  },
+  "chapter": "",
+  "chapter_title": "12 Graph Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/12-10-trees",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-12-10-trees",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.10 Trees</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.10 树</span></h2>",
+      "text_en": " 12.10 Trees",
+      "text_zh": "12.10 树"
+    },
+    {
+      "id": "page_2606813f-260c-4610-a668-7d4de5b8b236_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_2606813f-260c-4610-a668-7d4de5b8b236_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.10</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Trees</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_2606813f-260c-4610-a668-7d4de5b8b236_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.10</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">树</span></h2>",
+      "text_en": "12.10 Trees",
+      "text_zh": "12.10 树"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A row of trees with no leaves.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A row of trees with no leaves.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6b6c5940ef1eacb6c82f4a6e42f5efc44ad3a939\" data-media-type=\"image/jpg\" alt=\"A row of trees with no leaves.\" width=\"800\" height=\"450\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6b6c5940ef1eacb6c82f4a6e42f5efc44ad3a939\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.203</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In graph theory, graphs known as trees have structures in common with live trees. (credit: “Row of trees in Roslev” by AKA CJ/Flickr, Public Domain)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"一排没有叶子的树。\">\n    <button type=\"button\" aria-label=\"点击放大图像：一排没有叶子的树。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6b6c5940ef1eacb6c82f4a6e42f5efc44ad3a939\" data-media-type=\"image/jpg\" alt=\"一排没有叶子的树。\" width=\"800\" height=\"450\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6b6c5940ef1eacb6c82f4a6e42f5efc44ad3a939\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.203</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图论中称为“树”的图与真实的树有相似的结构。（来源：“Row of trees in Roslev”，AKA CJ/Flickr，公有领域）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.203 In graph theory, graphs known as trees have structures in common with live trees. (credit: “Row of trees in Roslev” by AKA CJ/Flickr, Public Domain)",
+      "text_zh": "图 12.203 图论中称为“树”的图与真实的树有相似的结构。（来源：“Row of trees in Roslev”，AKA CJ/Flickr，公有领域）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Describe and identify trees.</li>\n    <li>Determine a spanning tree for a connected graph.</li>\n    <li>Find the minimum spanning tree for a weighted graph.</li>\n    <li>Solve application problems involving trees.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    <li>描述并识别树。</li>\n    <li>确定连通图的生成树。</li>\n    <li>求赋权图的最小生成树。</li>\n    <li>求解涉及树的应用问题。</li></ol>",
+      "text_en": "Describe and identify trees. Determine a spanning tree for a connected graph. Find the minimum spanning tree for a weighted graph. Solve application problems involving trees.",
+      "text_zh": "描述并识别树。 确定连通图的生成树。 求赋权图的最小生成树。 求解涉及树的应用问题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">We saved the best for last! In this last section, we will discuss arguably the most fun kinds of graphs, trees. Have you every researched your family tree? Family trees are a perfect example of the kind of trees we study in graph theory. One of the characteristics of a family tree graph is that it never loops back around, because no one is their own grandparent!</p>",
+      "zh": "<p id=\"para-00002\">我们把最有趣的留到最后！在这最后一节，讨论可以说是最有趣的图——树。你研究过自己的家谱吗？家谱正是图论中所研究的树的一个绝佳例子。家谱图的一个特点是绝不会绕回自身，因为没有人是自己的祖父母！</p>",
+      "text_en": "We saved the best for last! In this last section, we will discuss arguably the most fun kinds of graphs, trees. Have you every researched your family tree? Family trees are a perfect example of the kind of trees we study in graph theory. One of the characteristics of a family tree graph is that it never loops back around, because no one is their own grandparent!",
+      "text_zh": "我们把最有趣的留到最后！在这最后一节，讨论可以说是最有趣的图——树。你研究过自己的家谱吗？家谱正是图论中所研究的树的一个绝佳例子。家谱图的一个特点是绝不会绕回自身，因为没有人是自己的祖父母！"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">What Is A Tree?</h3>",
+      "zh": "<h3 data-type=\"title\">什么是树？</h3>",
+      "text_en": "What Is A Tree?",
+      "text_zh": "什么是树？"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Whether we are talking about a family tree or a tree in a forest, none of the branches ever loops back around and rejoins the trunk. This means that a <span data-type=\"term\" id=\"term-00001\" group-by=\"t\">tree</span> has no cyclic subgraphs, or is <span data-type=\"term\" id=\"term-00002\" group-by=\"a\">acyclic</span>. A tree also has only one component. So, a tree is a connected acyclic graph. Here are some graphs that have the same characteristic. Each of the graphs in <a href=\"12-10-trees#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.204\">Figure 12.204</a> is a tree.</p>",
+      "zh": "<p id=\"para-00003\">无论是家谱还是森林中的树，任何枝条都不会绕回并重新连到树干上。这意味着<span data-type=\"term\" id=\"term-00001\" group-by=\"t\">树</span>没有圈状子图，即是<span data-type=\"term\" id=\"term-00002\" group-by=\"a\">无环的</span>。树也只有一个连通分支。因此，树是连通无环图。<a href=\"12-10-trees#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 12.204\">图 12.204</a> 中的每个图都是树。</p>",
+      "text_en": "Whether we are talking about a family tree or a tree in a forest, none of the branches ever loops back around and rejoins the trunk. This means that a tree has no cyclic subgraphs, or is acyclic . A tree also has only one component. So, a tree is a connected acyclic graph. Here are some graphs that have the same characteristic. Each of the graphs in Figure 12.204 is a tree.",
+      "text_zh": "无论是家谱还是森林中的树，任何枝条都不会绕回并重新连到树干上。这意味着 树 没有圈状子图，即是 无环的 。树也只有一个连通分支。因此，树是连通无环图。 图 12.204 中的每个图都是树。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/711ac5c1868183ac4f990e2fe80ef559ee66d866\" data-media-type=\"image/png\" alt=\"Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z.\" width=\"1055\" height=\"773\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/711ac5c1868183ac4f990e2fe80ef559ee66d866\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.204</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graphs <em data-effect=\"italics\">T</em>, <em data-effect=\"italics\">P</em>, and <em data-effect=\"italics\">S</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三个图：图 T 有 15 个顶点，边为 a b、b c、c d、c i、i j、j k、k o、d e、d l、e n、e m、b f、f g、g h；图 P 有 6 个顶点，边为 t s、s r、r q、q p、p o；图 S 有 7 个顶点，边为 u t、u v、u w、u x、u y、u z。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三个图：图 T 有 15 个顶点，边为 a b、b c、c d、c i、i j、j k、k o、d e、d l、e n、e m、b f、f g、g h；图 P 有 6 个顶点，边为 t s、s r、r q、q p、p o；图 S 有 7 个顶点，边为 u t、u v、u w、u x、u y、u z。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/711ac5c1868183ac4f990e2fe80ef559ee66d866\" data-media-type=\"image/png\" alt=\"三个图：图 T 有 15 个顶点，边为 a b、b c、c d、c i、i j、j k、k o、d e、d l、e n、e m、b f、f g、g h；图 P 有 6 个顶点，边为 t s、s r、r q、q p、p o；图 S 有 7 个顶点，边为 u t、u v、u w、u x、u y、u z。\" width=\"1055\" height=\"773\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/711ac5c1868183ac4f990e2fe80ef559ee66d866\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.204</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">T</em>、<em data-effect=\"italics\">P</em> 与 <em data-effect=\"italics\">S</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.204 Graphs T , P , and S",
+      "text_zh": "图 12.204 图 T 、 P 与 S"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Let’s practice determining whether a graph is a tree. To do this, check if a graph is connected and has no cycles.</p>",
+      "zh": "<p id=\"para-00004\">下面练习判断一个图是否为树：检查它是否连通且没有圈。</p>",
+      "text_en": "Let’s practice determining whether a graph is a tree. To do this, check if a graph is connected and has no cycles.",
+      "text_zh": "下面练习判断一个图是否为树：检查它是否连通且没有圈。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Trees</h4>",
+      "zh": "<h4 data-type=\"title\">识别树</h4>",
+      "text_en": "Identifying Trees",
+      "text_zh": "识别树"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Identify any trees in <a href=\"12-10-trees#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.205\">Figure 12.205</a>. If a graph is not a tree, explain how you know.</p>",
+      "zh": "<p id=\"para-00005\">找出 <a href=\"12-10-trees#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 12.205\">图 12.205</a> 中所有是树的图；若某图不是树，说明原因。</p>",
+      "text_en": "Identify any trees in Figure 12.205 . If a graph is not a tree, explain how you know.",
+      "text_zh": "找出 图 12.205 中所有是树的图；若某图不是树，说明原因。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three graphs. Graph M has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs. Graph M has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c407c3e940d1a72f79e6192dd68612bed2dfb5d8\" data-media-type=\"image/png\" alt=\"Three graphs. Graph M has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o.\" width=\"1126\" height=\"450\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c407c3e940d1a72f79e6192dd68612bed2dfb5d8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.205</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graphs <em data-effect=\"italics\">M</em>, <em data-effect=\"italics\">N</em>, and <em data-effect=\"italics\">P</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三个图：图 M 有 7 个顶点，边为 a b、b f、f g、f c、b c、b d、d e；图 N 有 6 个顶点，边为 i j、i h、l k、l m，其中 i j 与 l k 相交；图 P 有 6 个顶点，边为 s t、s r、r q、q p、p o。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三个图：图 M 有 7 个顶点，边为 a b、b f、f g、f c、b c、b d、d e；图 N 有 6 个顶点，边为 i j、i h、l k、l m，其中 i j 与 l k 相交；图 P 有 6 个顶点，边为 s t、s r、r q、q p、p o。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c407c3e940d1a72f79e6192dd68612bed2dfb5d8\" data-media-type=\"image/png\" alt=\"三个图：图 M 有 7 个顶点，边为 a b、b f、f g、f c、b c、b d、d e；图 N 有 6 个顶点，边为 i j、i h、l k、l m，其中 i j 与 l k 相交；图 P 有 6 个顶点，边为 s t、s r、r q、q p、p o。\" width=\"1126\" height=\"450\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c407c3e940d1a72f79e6192dd68612bed2dfb5d8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.205</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">M</em>、<em data-effect=\"italics\">N</em> 与 <em data-effect=\"italics\">P</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.205 Graphs M , N , and P",
+      "text_zh": "图 12.205 图 M 、 N 与 P"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Types of Trees</h3>",
+      "zh": "<h3 data-type=\"title\">树的种类</h3>",
+      "text_en": "Types of Trees",
+      "text_zh": "树的种类"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Mathematicians have had a lot of fun naming graphs that are trees or that contain trees. For example, the graph in <a href=\"12-10-trees#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.206\">Figure 12.206</a> is not a tree, but it contains two components, one containing vertices <em data-effect=\"italics\">a</em> through <em data-effect=\"italics\">d</em>, and the other containing vertices <em data-effect=\"italics\">e</em> through <em data-effect=\"italics\">g</em>, each of which would be a tree on its own. This type of structure is called a <span data-type=\"term\" id=\"term-00003\" group-by=\"f\">forest</span>. There are also interesting names for trees with certain characteristics.</p>",
+      "zh": "<p id=\"para-00007\">数学家给树状或含树的图起了许多有趣的名字。例如，<a href=\"12-10-trees#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 12.206\">图 12.206</a> 中的图不是树，但它有两个连通分支：一个含顶点 <em data-effect=\"italics\">a</em> 至 <em data-effect=\"italics\">d</em>，另一个含顶点 <em data-effect=\"italics\">e</em> 至 <em data-effect=\"italics\">g</em>，每个分支单独看都是一棵树。这种结构称为<span data-type=\"term\" id=\"term-00003\" group-by=\"f\">森林</span>。具有特定性质的树也有有趣的名字。</p>",
+      "text_en": "Mathematicians have had a lot of fun naming graphs that are trees or that contain trees. For example, the graph in Figure 12.206 is not a tree, but it contains two components, one containing vertices a through d , and the other containing vertices e through g , each of which would be a tree on its own. This type of structure is called a forest . There are also interesting names for trees with certain characteristics.",
+      "text_zh": "数学家给树状或含树的图起了许多有趣的名字。例如， 图 12.206 中的图不是树，但它有两个连通分支：一个含顶点 a 至 d ，另一个含顶点 e 至 g ，每个分支单独看都是一棵树。这种结构称为 森林 。具有特定性质的树也有有趣的名字。"
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\" data-bullet-style=\"bulleted\">\n    <li>A <strong>path graph or linear graph </strong> is a tree graph that has exactly two vertices of degree 1 such that the only other vertices form a single path between them, which means that it can be drawn as a straight line.</li>\n    <li>A <strong>star tree</strong> is a tree that has exactly one vertex of degree greater than 1 called a <strong>root,</strong> and all other vertices are adjacent to it.</li>\n    <li>A <strong>starlike tree</strong> is a tree that has a single <strong>root </strong> and several paths attached to it.</li>\n    <li>A <strong>caterpillar tree</strong> is a tree that has a central path that can have vertices of any degree, with each vertex not on the central path being adjacent to a vertex on the central path and having a degree of one.</li>\n    <li>A <strong>lobster tree</strong> is a tree that has a central path that can have vertices of any degree, with paths consisting of either one or two edges attached to the central path.</li></ul>",
+      "zh": "<ul id=\"list-00003\" data-bullet-style=\"bulleted\">\n    <li><strong>路图或线性图</strong>是恰有两个度数为 1 的顶点的树，其余顶点在这两点之间构成唯一一条路，即可画成一条直线。</li>\n    <li><strong>星形树</strong>是恰有一个度数大于 1 的顶点（称为<strong>根</strong>）、其余顶点均与根邻接的树。</li>\n    <li><strong>类星形树</strong>是有一个<strong>根</strong>并连着若干条路的树。</li>\n    <li><strong>毛毛虫树</strong>是有一条中心路、中心路上的顶点度数任意，而不在中心路上的每个顶点都与中心路上某顶点邻接且度数为 1 的树。</li>\n    <li><strong>龙虾树</strong>是有一条中心路、中心路上的顶点度数任意，并连有若干条长度为 1 或 2 条边的路的树。</li></ul>",
+      "text_en": "A path graph or linear graph is a tree graph that has exactly two vertices of degree 1 such that the only other vertices form a single path between them, which means that it can be drawn as a straight line. A star tree is a tree that has exactly one vertex of degree greater than 1 called a root, and all other vertices are adjacent to it. A starlike tree is a tree that has a single root and several paths attached to it. A caterpillar tree is a tree that has a central path that can have vertices of any degree, with each vertex not on the central path being adjacent to a vertex on the central path and having a degree of one. A lobster tree is a tree that has a central path that can have vertices of any degree, with paths consisting of either one or two edges attached to the central path.",
+      "text_zh": "路图或线性图 是恰有两个度数为 1 的顶点的树，其余顶点在这两点之间构成唯一一条路，即可画成一条直线。 星形树 是恰有一个度数大于 1 的顶点（称为 根 ）、其余顶点均与根邻接的树。 类星形树 是有一个 根 并连着若干条路的树。 毛毛虫树 是有一条中心路、中心路上的顶点度数任意，而不在中心路上的每个顶点都与中心路上某顶点邻接且度数为 1 的树。 龙虾树 是有一条中心路、中心路上的顶点度数任意，并连有若干条长度为 1 或 2 条边的路的树。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Examples of each of these types of structures are given in <a href=\"12-10-trees#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 12.207\">Figure 12.207</a>.</p>",
+      "zh": "<p id=\"para-00008\"><a href=\"12-10-trees#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 12.207\">图 12.207</a> 给出了上述各类结构的例子。</p>",
+      "text_en": "Examples of each of these types of structures are given in Figure 12.207 .",
+      "text_zh": "图 12.207 给出了上述各类结构的例子。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph F has 8 vertices. The vertices are labeled a to h. Edges connect b a, b d, b c, f e, f h, and f g.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph F has 8 vertices. The vertices are labeled a to h. Edges connect b a, b d, b c, f e, f h, and f g.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0987d95e691a84a4f3dde1e8ee6e1fbf077cdc0c\" data-media-type=\"image/png\" alt=\"Graph F has 8 vertices. The vertices are labeled a to h. Edges connect b a, b d, b c, f e, f h, and f g.\" width=\"693\" height=\"335\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0987d95e691a84a4f3dde1e8ee6e1fbf077cdc0c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.206</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Forest Graph F</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 F 有 8 个顶点 a 至 h，边为 b a、b d、b c、f e、f h、f g。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 F 有 8 个顶点 a 至 h，边为 b a、b d、b c、f e、f h、f g。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0987d95e691a84a4f3dde1e8ee6e1fbf077cdc0c\" data-media-type=\"image/png\" alt=\"图 F 有 8 个顶点 a 至 h，边为 b a、b d、b c、f e、f h、f g。\" width=\"693\" height=\"335\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0987d95e691a84a4f3dde1e8ee6e1fbf077cdc0c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.206</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">森林图 <em data-effect=\"italics\">F</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.206 Forest Graph F",
+      "text_zh": "图 12.206 森林图 F"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Six graphs. Graph S has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Six graphs. Graph S has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8b9a30b6d79eb001097c7c47d337f2dc5f680155\" data-media-type=\"image/png\" alt=\"Six graphs. Graph S has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\" width=\"1082\" height=\"476\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8b9a30b6d79eb001097c7c47d337f2dc5f680155\"></button>\n    <button type=\"button\" aria-label=\"Click to enlarge image of Six graphs. Graph S has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/defc5f8b891a20b0bb76221a415a582b49f47b95\" data-media-type=\"image/png\" alt=\"Six graphs. Graph S has 7 vertices. The edges are a b, b f, f g, f c, b c, b d, and d e. Graph N has 6 vertices. The edges are I j, I h, l k, and l m. The edges, I j, and l k intersect each other. Graph P has 6 vertices. The edges are s t, s r, r q, q p, and p o. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\" width=\"1615\" height=\"1041\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/defc5f8b891a20b0bb76221a415a582b49f47b95\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.207</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Six Types of Trees</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"六个特殊类型的树：图 S、N、P、Z、C、L。\">\n    <button type=\"button\" aria-label=\"点击放大图像：六个特殊类型的树：图 S、N、P、Z、C、L。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8b9a30b6d79eb001097c7c47d337f2dc5f680155\" data-media-type=\"image/png\" alt=\"六个特殊类型的树：图 S、N、P、Z、C、L。\" width=\"1082\" height=\"476\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8b9a30b6d79eb001097c7c47d337f2dc5f680155\"></button>\n    <button type=\"button\" aria-label=\"点击放大图像：六个特殊类型的树：图 S、N、P、Z、C、L。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/defc5f8b891a20b0bb76221a415a582b49f47b95\" data-media-type=\"image/png\" alt=\"六个特殊类型的树：图 S、N、P、Z、C、L。\" width=\"1615\" height=\"1041\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/defc5f8b891a20b0bb76221a415a582b49f47b95\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.207</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">六种树</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.207 Six Types of Trees",
+      "text_zh": "图 12.207 六种树"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Types of Trees</h4>",
+      "zh": "<h4 data-type=\"title\">识别树的种类</h4>",
+      "text_en": "Identifying Types of Trees",
+      "text_zh": "识别树的种类"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Each graph in <a href=\"12-10-trees#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 12.208\">Figure 12.208</a> is one of the special types of trees we have been discussing. Identify the type of tree.</p>",
+      "zh": "<p id=\"para-00009\"><a href=\"12-10-trees#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 12.208\">图 12.208</a> 中每个图都是讨论过的特殊树之一，请指出其类型。</p>",
+      "text_en": "Each graph in Figure 12.208 is one of the special types of trees we have been discussing. Identify the type of tree.",
+      "text_zh": "图 12.208 中每个图都是讨论过的特殊树之一，请指出其类型。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs. Graph U has 17 vertices. The edges are o q, o p, o l, l n, l k, l m, l i, I j, I f, f g, f h, f d, d e, f b, b c, and b a. Graph V hs 6 vertices. The edges are r s, s t, t u, u v, and v w. The edges, s t and u v intersect.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs. Graph U has 17 vertices. The edges are o q, o p, o l, l n, l k, l m, l i, I j, I f, f g, f h, f d, d e, f b, b c, and b a. Graph V hs 6 vertices. The edges are r s, s t, t u, u v, and v w. The edges, s t and u v intersect.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f59f470bed3ea3639efc4e29b148119d40013a5a\" data-media-type=\"image/png\" alt=\"Two graphs. Graph U has 17 vertices. The edges are o q, o p, o l, l n, l k, l m, l i, I j, I f, f g, f h, f d, d e, f b, b c, and b a. Graph V hs 6 vertices. The edges are r s, s t, t u, u v, and v w. The edges, s t and u v intersect.\" width=\"939\" height=\"458\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f59f470bed3ea3639efc4e29b148119d40013a5a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.208</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graphs <em data-effect=\"italics\">U</em> and <em data-effect=\"italics\">V</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"两个图：图 U 有 17 个顶点，边为 o q、o p、o l、l n、l k、l m、l i、i j、i f、f g、f h、f d、d e、f b、b c、b a；图 V 有 6 个顶点，边为 r s、s t、t u、u v、v w，其中 s t 与 u v 相交。\">\n    <button type=\"button\" aria-label=\"点击放大图像：两个图：图 U 有 17 个顶点，边为 o q、o p、o l、l n、l k、l m、l i、i j、i f、f g、f h、f d、d e、f b、b c、b a；图 V 有 6 个顶点，边为 r s、s t、t u、u v、v w，其中 s t 与 u v 相交。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f59f470bed3ea3639efc4e29b148119d40013a5a\" data-media-type=\"image/png\" alt=\"两个图：图 U 有 17 个顶点，边为 o q、o p、o l、l n、l k、l m、l i、i j、i f、f g、f h、f d、d e、f b、b c、b a；图 V 有 6 个顶点，边为 r s、s t、t u、u v、v w，其中 s t 与 u v 相交。\" width=\"939\" height=\"458\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f59f470bed3ea3639efc4e29b148119d40013a5a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.208</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">U</em> 与 <em data-effect=\"italics\">V</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.208 Graphs U and V",
+      "text_zh": "图 12.208 图 U 与 V"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Star tree?</div>",
+      "zh": "<div data-type=\"question-stem\">星形树？</div>",
+      "text_en": "Star tree?",
+      "text_zh": "星形树？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Caterpillar tree?</div>",
+      "zh": "<div data-type=\"question-stem\">毛毛虫树？</div>",
+      "text_en": "Caterpillar tree?",
+      "text_zh": "毛毛虫树？"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Path graph?</div>",
+      "zh": "<div data-type=\"question-stem\">路图？</div>",
+      "text_en": "Path graph?",
+      "text_zh": "路图？"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Characteristics of Trees</h3>",
+      "zh": "<h3 data-type=\"title\">树的性质</h3>",
+      "text_en": "Characteristics of Trees",
+      "text_zh": "树的性质"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">As we study trees, it is helpful to be familiar with some of their characteristics. For example, if you add an edge to a tree graph between any two existing vertices, you will create a cycle, and the resulting graph is no longer a tree. Some examples are shown in <a href=\"12-10-trees#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 12.209\">Figure 12.209</a>. Adding edge <em data-effect=\"italics\">bj</em> to Graph <em data-effect=\"italics\">T</em> creates cycle (<em data-effect=\"italics\">b</em>, <em data-effect=\"italics\">c</em>, <em data-effect=\"italics\">i</em>, <em data-effect=\"italics\">j</em>). Adding edge <em data-effect=\"italics\">rt</em> to Graph <em data-effect=\"italics\">P</em> creates cycle (<em data-effect=\"italics\">r</em>, <em data-effect=\"italics\">s</em>, <em data-effect=\"italics\">t</em>). Adding edge <em data-effect=\"italics\">tv</em> to Graph <em data-effect=\"italics\">S</em> creates cycle (<em data-effect=\"italics\">t</em>, <em data-effect=\"italics\">u</em>, <em data-effect=\"italics\">v</em>).</p>",
+      "zh": "<p id=\"para-00013\">学习树时，熟悉其若干性质很有帮助。例如，若在树图中任意两个已有顶点之间添加一条边，就会产生一个圈，所得图不再是树。<a href=\"12-10-trees#fig-00008\" class=\"autogenerated-content\" aria-label=\"查看图 12.209\">图 12.209</a> 给出了几个例子：给图 <em data-effect=\"italics\">T</em> 添加边 <em data-effect=\"italics\">bj</em> 产生圈 (<em data-effect=\"italics\">b</em>, <em data-effect=\"italics\">c</em>, <em data-effect=\"italics\">i</em>, <em data-effect=\"italics\">j</em>)；给图 <em data-effect=\"italics\">P</em> 添加边 <em data-effect=\"italics\">rt</em> 产生圈 (<em data-effect=\"italics\">r</em>, <em data-effect=\"italics\">s</em>, <em data-effect=\"italics\">t</em>)；给图 <em data-effect=\"italics\">S</em> 添加边 <em data-effect=\"italics\">tv</em> 产生圈 (<em data-effect=\"italics\">t</em>, <em data-effect=\"italics\">u</em>, <em data-effect=\"italics\">v</em>)。</p>",
+      "text_en": "As we study trees, it is helpful to be familiar with some of their characteristics. For example, if you add an edge to a tree graph between any two existing vertices, you will create a cycle, and the resulting graph is no longer a tree. Some examples are shown in Figure 12.209 . Adding edge bj to Graph T creates cycle ( b , c , i , j ). Adding edge rt to Graph P creates cycle ( r , s , t ). Adding edge tv to Graph S creates cycle ( t , u , v ).",
+      "text_zh": "学习树时，熟悉其若干性质很有帮助。例如，若在树图中任意两个已有顶点之间添加一条边，就会产生一个圈，所得图不再是树。 图 12.209 给出了几个例子：给图 T 添加边 bj 产生圈 ( b , c , i , j )；给图 P 添加边 rt 产生圈 ( r , s , t )；给图 S 添加边 tv 产生圈 ( t , u , v )。"
+    },
+    {
+      "id": "fig-00008",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. The edges, c i, and i j are in blue. A dashed edge connects b and j. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. The edges, t s, and s r are in blue. A dashed edge connects t and r. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. The edges, u t, and u v are in blue. A dashed edge connects t and v.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. The edges, c i, and i j are in blue. A dashed edge connects b and j. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. The edges, t s, and s r are in blue. A dashed edge connects t and r. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. The edges, u t, and u v are in blue. A dashed edge connects t and v.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a1552234b1163b5ba1c8c13f70957ecca3d8d1a1\" data-media-type=\"image/png\" alt=\"Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. The edges, c i, and i j are in blue. A dashed edge connects b and j. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. The edges, t s, and s r are in blue. A dashed edge connects t and r. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. The edges, u t, and u v are in blue. A dashed edge connects t and v.\" width=\"1087\" height=\"770\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a1552234b1163b5ba1c8c13f70957ecca3d8d1a1\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.209</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Adding Edges to Trees</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三个图中分别以虚线添加边 b j、t r、t v，蓝色边与虚线边构成圈。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三个图中分别以虚线添加边 b j、t r、t v，蓝色边与虚线边构成圈。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a1552234b1163b5ba1c8c13f70957ecca3d8d1a1\" data-media-type=\"image/png\" alt=\"三个图中分别以虚线添加边 b j、t r、t v，蓝色边与虚线边构成圈。\" width=\"1087\" height=\"770\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a1552234b1163b5ba1c8c13f70957ecca3d8d1a1\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.209</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">向树中添加边</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.209 Adding Edges to Trees",
+      "text_zh": "图 12.209 向树中添加边"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">It is also true that removing an edge from a tree graph will increase the number of components and the graph will no longer be connected. In fact, you can see in <a href=\"12-10-trees#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 12.210\">Figure 12.210</a> that removing one or more edges can create a forest. Removing edge <em data-effect=\"italics\">qr</em> from Graph <em data-effect=\"italics\">P</em> creates a graph with two components, one with vertices <em data-effect=\"italics\">o, p</em> and <em data-effect=\"italics\">q</em>, and the other with vertices <em data-effect=\"italics\">r, s</em>, and <em data-effect=\"italics\">t</em>. Removing edge <em data-effect=\"italics\">uw</em> from Graph <em data-effect=\"italics\">S</em> creates two components, one with just vertex <em data-effect=\"italics\">w</em> and the other with the rest of the vertices. When two edges were removed from Graph <em data-effect=\"italics\">T</em>, edge <em data-effect=\"italics\">bf</em> and edge <em data-effect=\"italics\">cd</em>, creates a graph with three components as shown in <a href=\"12-10-trees#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 12.210\">Figure 12.210</a>.</p>",
+      "zh": "<p id=\"para-00014\">同样，从树图中移除一条边会增加连通分支数，使图不再连通。事实上，从 <a href=\"12-10-trees#fig-00009\" class=\"autogenerated-content\" aria-label=\"查看图 12.210\">图 12.210</a> 可见，移除一条或多条边会得到森林。从图 <em data-effect=\"italics\">P</em> 移除边 <em data-effect=\"italics\">qr</em> 得到含两个连通分支的图：一个含顶点 <em data-effect=\"italics\">o, p</em> 和 <em data-effect=\"italics\">q</em>，另一个含顶点 <em data-effect=\"italics\">r, s</em> 和 <em data-effect=\"italics\">t</em>。从图 <em data-effect=\"italics\">S</em> 移除边 <em data-effect=\"italics\">uw</em> 得到两个分支：一个仅含顶点 <em data-effect=\"italics\">w</em>，另一个含其余顶点。从图 <em data-effect=\"italics\">T</em> 移除边 <em data-effect=\"italics\">bf</em> 和 <em data-effect=\"italics\">cd</em> 后，得到一个含三个连通分支的图，如 <a href=\"12-10-trees#fig-00009\" class=\"autogenerated-content\" aria-label=\"查看图 12.210\">图 12.210</a> 所示。</p>",
+      "text_en": "It is also true that removing an edge from a tree graph will increase the number of components and the graph will no longer be connected. In fact, you can see in Figure 12.210 that removing one or more edges can create a forest. Removing edge qr from Graph P creates a graph with two components, one with vertices o, p and q , and the other with vertices r, s , and t . Removing edge uw from Graph S creates two components, one with just vertex w and the other with the rest of the vertices. When two edges were removed from Graph T , edge bf and edge cd , creates a graph with three components as shown in Figure 12.210 .",
+      "text_zh": "同样，从树图中移除一条边会增加连通分支数，使图不再连通。事实上，从 图 12.210 可见，移除一条或多条边会得到森林。从图 P 移除边 qr 得到含两个连通分支的图：一个含顶点 o, p 和 q ，另一个含顶点 r, s 和 t 。从图 S 移除边 uw 得到两个分支：一个仅含顶点 w ，另一个含其余顶点。从图 T 移除边 bf 和 cd 后，得到一个含三个连通分支的图，如 图 12.210 所示。"
+    },
+    {
+      "id": "fig-00009",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. The edges, d c, and b f are in dashed lines. The graph is separated into three blocks. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. The edge, q r is in dashed lines. The graph is separated into two blocks. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. The edge, u w is in dashed lines. The graph is separated into two blocks.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. The edges, d c, and b f are in dashed lines. The graph is separated into three blocks. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. The edge, q r is in dashed lines. The graph is separated into two blocks. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. The edge, u w is in dashed lines. The graph is separated into two blocks.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5dac55cc783aeca977c296d5f4130029627040d\" data-media-type=\"image/png\" alt=\"Three graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. The edges, d c, and b f are in dashed lines. The graph is separated into three blocks. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. The edge, q r is in dashed lines. The graph is separated into two blocks. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. The edge, u w is in dashed lines. The graph is separated into two blocks.\" width=\"1149\" height=\"778\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5dac55cc783aeca977c296d5f4130029627040d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.210</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Removing Edges from Trees</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三个图，分别以虚线移除边 d c 与 b f、q r、u w，产生多个连通分支。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三个图，分别以虚线移除边 d c 与 b f、q r、u w，产生多个连通分支。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5dac55cc783aeca977c296d5f4130029627040d\" data-media-type=\"image/png\" alt=\"三个图，分别以虚线移除边 d c 与 b f、q r、u w，产生多个连通分支。\" width=\"1149\" height=\"778\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5dac55cc783aeca977c296d5f4130029627040d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.210</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">从树中移除边</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.210 Removing Edges from Trees",
+      "text_zh": "图 12.210 从树中移除边"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">A very useful characteristic of tree graphs is that the number of edges is always one less than the number of vertices. In fact, any connected graph in which the number of edges is one less than the number of vertices is guaranteed to be a tree. Some examples are given in <a href=\"12-10-trees#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 12.211\">Figure 12.211</a>.</p>",
+      "zh": "<p id=\"para-00015\">树图一个非常有用的性质是：边数总比顶点数少 1。事实上，任何边数比顶点数少 1 的连通图都必定是树。<a href=\"12-10-trees#fig-00010\" class=\"autogenerated-content\" aria-label=\"查看图 12.211\">图 12.211</a> 给出了几个例子。</p>",
+      "text_en": "A very useful characteristic of tree graphs is that the number of edges is always one less than the number of vertices. In fact, any connected graph in which the number of edges is one less than the number of vertices is guaranteed to be a tree. Some examples are given in Figure 12.211 .",
+      "text_zh": "树图一个非常有用的性质是：边数总比顶点数少 1。事实上，任何边数比顶点数少 1 的连通图都必定是树。 图 12.211 给出了几个例子。"
+    },
+    {
+      "id": "fig-00010",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Six graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Six graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/55792d16a33bcf48a9c82fda993f824089e9bb18\" data-media-type=\"image/png\" alt=\"Six graphs. Graph T has 15 vertices. The edges are as follows: a b, b c, c d, c i, i j, j k, k o, d e, d l, e n, e m, b f, f g, and g h. Graph P has 6 vertices. The edges are as follows: t s, s r, r q, q p, and p o. Graph S has 7 vertices. The edges are as follows: u t, u v, u w, u x, u y, and u z. Graph Z has 12 vertices. The edges are a b, a c, a d, a e, a f, a g, a h, h i, c j, e k, and k l. Graph C has 14 vertices. The edges are m n, n z, n o, o r, o p, o x, o y, p y, p x, p s, p t, p u, p q, p v, and p w. Graph L has 26 vertices. The edges are f q, f t, f s, f e, e o, e p, p z, e d, d m, m v, d n, n y, d c, c k, k u, c l, l k, c b, b i, i t, b j, j w, b a, b g, and b h.\" width=\"1942\" height=\"918\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/55792d16a33bcf48a9c82fda993f824089e9bb18\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.211</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Number of Vertices and Edges in Trees vs. Other Graphs</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"六个树的例子：图 T、P、S、Z、C、L，边数均比顶点数少 1。\">\n    <button type=\"button\" aria-label=\"点击放大图像：六个树的例子：图 T、P、S、Z、C、L，边数均比顶点数少 1。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/55792d16a33bcf48a9c82fda993f824089e9bb18\" data-media-type=\"image/png\" alt=\"六个树的例子：图 T、P、S、Z、C、L，边数均比顶点数少 1。\" width=\"1942\" height=\"918\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/55792d16a33bcf48a9c82fda993f824089e9bb18\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.211</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">树与其他图的顶点数和边数对比</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.211 Number of Vertices and Edges in Trees vs. Other Graphs",
+      "text_zh": "图 12.211 树与其他图的顶点数和边数对比"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">The number of edges in a tree graph with <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> vertices is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00016\">含 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个顶点的树图，其边数为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "The number of edges in a tree graph with n n vertices is n − 1 n − 1 .",
+      "text_zh": "含 n n 个顶点的树图，其边数为 n − 1 n − 1 。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Exploring Characteristics of Trees</h4>",
+      "zh": "<h4 data-type=\"title\">探究树的性质</h4>",
+      "text_en": "Exploring Characteristics of Trees",
+      "text_zh": "探究树的性质"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">Use Graphs <em data-effect=\"italics\">I</em> and <em data-effect=\"italics\">J</em> in <a href=\"12-10-trees#fig-00011\" class=\"autogenerated-content\" aria-label=\"View Figure 12.212\">Figure 12.212</a> to answer each question.</p>",
+      "zh": "<p id=\"para-00018\">利用 <a href=\"12-10-trees#fig-00011\" class=\"autogenerated-content\" aria-label=\"查看图 12.212\">图 12.212</a> 中的图 <em data-effect=\"italics\">I</em> 与图 <em data-effect=\"italics\">J</em> 回答下列问题。</p>",
+      "text_en": "Use Graphs I and J in Figure 12.212 to answer each question.",
+      "text_zh": "利用 图 12.212 中的图 I 与图 J 回答下列问题。"
+    },
+    {
+      "id": "fig-00011",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00011\"><figure data-id=\"fig-00011\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs. Graph I has six vertices: a, b, c, d, e, and f. Edges connect a b, b c, b e, d e, and e f. Graph J has seven vertices: g h, i, j, k, l, and m. Edges connect g h, h i, j h, j l, k l, and l m.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs. Graph I has six vertices: a, b, c, d, e, and f. Edges connect a b, b c, b e, d e, and e f. Graph J has seven vertices: g h, i, j, k, l, and m. Edges connect g h, h i, j h, j l, k l, and l m.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/97b7bdaa0084581ac613a1195bbed9b6f1c09428\" data-media-type=\"image/png\" alt=\"Two graphs. Graph I has six vertices: a, b, c, d, e, and f. Edges connect a b, b c, b e, d e, and e f. Graph J has seven vertices: g h, i, j, k, l, and m. Edges connect g h, h i, j h, j l, k l, and l m.\" width=\"556\" height=\"286\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/97b7bdaa0084581ac613a1195bbed9b6f1c09428\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.212</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graphs <em data-effect=\"italics\">I</em> and <em data-effect=\"italics\">J</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00011\"><figure data-id=\"fig-00011\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"两个图：图 I 有 6 个顶点 a 至 f，边为 a b、b c、b e、d e、e f；图 J 有 7 个顶点 g 至 m，边为 g h、h i、j h、j l、k l、l m。\">\n    <button type=\"button\" aria-label=\"点击放大图像：两个图：图 I 有 6 个顶点 a 至 f，边为 a b、b c、b e、d e、e f；图 J 有 7 个顶点 g 至 m，边为 g h、h i、j h、j l、k l、l m。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/97b7bdaa0084581ac613a1195bbed9b6f1c09428\" data-media-type=\"image/png\" alt=\"两个图：图 I 有 6 个顶点 a 至 f，边为 a b、b c、b e、d e、e f；图 J 有 7 个顶点 g 至 m，边为 g h、h i、j h、j l、k l、l m。\" width=\"556\" height=\"286\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/97b7bdaa0084581ac613a1195bbed9b6f1c09428\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.212</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">I</em> 与 <em data-effect=\"italics\">J</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.212 Graphs I and J",
+      "text_zh": "图 12.212 图 I 与 J"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>Which vertices are in each of the components that remain when edge <em data-effect=\"italics\">be</em> is removed from Graph <em data-effect=\"italics\">I</em>?</li>\n    <li>Determine the number of edges and the number of vertices in Graph <em data-effect=\"italics\">J</em>. Explain how this confirms that Graph <em data-effect=\"italics\">J</em> is a tree.</li>\n    <li>What kind of cycle is created if edge <em data-effect=\"italics\">im</em> is added to Graph <em data-effect=\"italics\">J</em>?</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n    <li>从图 <em data-effect=\"italics\">I</em> 中移除边 <em data-effect=\"italics\">be</em> 后，剩下的各连通分支包含哪些顶点？</li>\n    <li>求图 <em data-effect=\"italics\">J</em> 的边数和顶点数，并说明这如何证实图 <em data-effect=\"italics\">J</em> 是树。</li>\n    <li>若给图 <em data-effect=\"italics\">J</em> 添加边 <em data-effect=\"italics\">im</em>，会形成什么样的圈？</li></ol>",
+      "text_en": "Which vertices are in each of the components that remain when edge be is removed from Graph I ? Determine the number of edges and the number of vertices in Graph J . Explain how this confirms that Graph J is a tree. What kind of cycle is created if edge im is added to Graph J ?",
+      "text_zh": "从图 I 中移除边 be 后，剩下的各连通分支包含哪些顶点？ 求图 J 的边数和顶点数，并说明这如何证实图 J 是树。 若给图 J 添加边 im ，会形成什么样的圈？"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which vertices are in each of the components that remain when edge <i>jl</i> is removed from Graph <i>J</i>?</div>",
+      "zh": "<div data-type=\"question-stem\">从图 <i>J</i> 中移除边 <i>jl</i> 后，剩下的各连通分支包含哪些顶点？</div>",
+      "text_en": "Which vertices are in each of the components that remain when edge jl is removed from Graph J ?",
+      "text_zh": "从图 J 中移除边 jl 后，剩下的各连通分支包含哪些顶点？"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the number of edges and the number of vertices in Graph <i>I</i>. Explain how this confirms that Graph <i>I</i> is a tree.</div>",
+      "zh": "<div data-type=\"question-stem\">求图 <i>I</i> 的边数和顶点数，并说明这如何证实图 <i>I</i> 是树。</div>",
+      "text_en": "Determine the number of edges and the number of vertices in Graph I . Explain how this confirms that Graph I is a tree.",
+      "text_zh": "求图 I 的边数和顶点数，并说明这如何证实图 I 是树。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What kind of cycle is created if edge <i>cf</i> is added to Graph <i>I</i>?</div>",
+      "zh": "<div data-type=\"question-stem\">若给图 <i>I</i> 添加边 <i>cf</i>，会形成什么样的圈？</div>",
+      "text_en": "What kind of cycle is created if edge cf is added to Graph I ?",
+      "text_zh": "若给图 I 添加边 cf ，会形成什么样的圈？"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Graph Theory in the Movies</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">电影中的图论</span></h4>",
+      "text_en": "Graph Theory in the Movies",
+      "text_zh": "电影中的图论"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Spanning Trees</h3>",
+      "zh": "<h3 data-type=\"title\">生成树</h3>",
+      "text_en": "Spanning Trees",
+      "text_zh": "生成树"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Suppose that you planned to set up your own computer network with four devices. One option is to use a “mesh topology” like the one in <a href=\"12-10-trees#fig-00012\" class=\"autogenerated-content\" aria-label=\"View Figure 12.213\">Figure 12.213</a>, in which each device is connected directly to every other device in the network.</p>",
+      "zh": "<p id=\"para-00022\">假设你要用 4 台设备组建自己的计算机网络。一种选择是采用 <a href=\"12-10-trees#fig-00012\" class=\"autogenerated-content\" aria-label=\"查看图 12.213\">图 12.213</a> 中的“网状拓扑”，即每台设备都直接连到网络中的其他每台设备。</p>",
+      "text_en": "Suppose that you planned to set up your own computer network with four devices. One option is to use a “mesh topology” like the one in Figure 12.213 , in which each device is connected directly to every other device in the network.",
+      "text_zh": "假设你要用 4 台设备组建自己的计算机网络。一种选择是采用 图 12.213 中的“网状拓扑”，即每台设备都直接连到网络中的其他每台设备。"
+    },
+    {
+      "id": "fig-00012",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Four illustrations represent the common network configurations. The first illustration represents mesh topology. Six computers are interconnected. The second illustration represents a ring topology. Five computers are connected in a ring. The third illustration represents star topology. A computer at the center is connected to five computers surrounding it. The fourth illustration represents tree topology. Two branches arise from a horizontal bus. Each branch has a computer at the center connected to five computers surrounding it.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Four illustrations represent the common network configurations. The first illustration represents mesh topology. Six computers are interconnected. The second illustration represents a ring topology. Five computers are connected in a ring. The third illustration represents star topology. A computer at the center is connected to five computers surrounding it. The fourth illustration represents tree topology. Two branches arise from a horizontal bus. Each branch has a computer at the center connected to five computers surrounding it.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ec13207ec7f93cef6f1ed4d631faaaa235f9d7e3\" data-media-type=\"image/png\" alt=\"Four illustrations represent the common network configurations. The first illustration represents mesh topology. Six computers are interconnected. The second illustration represents a ring topology. Five computers are connected in a ring. The third illustration represents star topology. A computer at the center is connected to five computers surrounding it. The fourth illustration represents tree topology. Two branches arise from a horizontal bus. Each branch has a computer at the center connected to five computers surrounding it.\" width=\"1345\" height=\"1027\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ec13207ec7f93cef6f1ed4d631faaaa235f9d7e3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.213</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Common Network Configurations</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"四种常见网络拓扑：网状拓扑、环型拓扑、星型拓扑和树型拓扑。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四种常见网络拓扑：网状拓扑、环型拓扑、星型拓扑和树型拓扑。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ec13207ec7f93cef6f1ed4d631faaaa235f9d7e3\" data-media-type=\"image/png\" alt=\"四种常见网络拓扑：网状拓扑、环型拓扑、星型拓扑和树型拓扑。\" width=\"1345\" height=\"1027\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ec13207ec7f93cef6f1ed4d631faaaa235f9d7e3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.213</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">常见网络拓扑</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.213 Common Network Configurations",
+      "text_zh": "图 12.213 常见网络拓扑"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">The mesh topology for four devices could be represented by the complete Graph <em data-effect=\"italics\">A</em><sub>1</sub> in <a href=\"12-10-trees#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 12.214\">Figure 12.214</a> where the vertices represent the devices, and the edges represent network connections. However, the devices could be networked using fewer connections. Graphs <em data-effect=\"italics\">A</em><sub>2</sub>, <em data-effect=\"italics\">A</em><sub>3,</sub> and <em data-effect=\"italics\">A</em><sub>4</sub> of <a href=\"12-10-trees#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 12.214\">Figure 12.214</a> show configurations in which three of the six edges have been removed. Each of the Graphs <em data-effect=\"italics\">A</em><sub>2</sub>, <em data-effect=\"italics\">A</em><sub>3</sub> and <em data-effect=\"italics\">A</em><sub>4</sub> in <a href=\"12-10-trees#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 12.214\">Figure 12.214</a> is a tree because it is connected and contains no cycles. Since Graphs <em data-effect=\"italics\">A</em><sub>2</sub>, <em data-effect=\"italics\">A</em><sub>3</sub> and <em data-effect=\"italics\">A</em><sub>4</sub> are also subgraphs of Graph <em data-effect=\"italics\">A</em><sub>1</sub> that include every vertex of the original graph, they are also known as <span data-type=\"term\" id=\"term-00004\" group-by=\"s\">spanning trees</span>.</p>",
+      "zh": "<p id=\"para-00023\">4 台设备的网状拓扑可用 <a href=\"12-10-trees#fig-00013\" class=\"autogenerated-content\" aria-label=\"查看图 12.214\">图 12.214</a> 中的完全图 <em data-effect=\"italics\">A</em><sub>1</sub> 表示，顶点代表设备，边代表网络连接。不过，设备联网所需的连接可以更少。<a href=\"12-10-trees#fig-00013\" class=\"autogenerated-content\" aria-label=\"查看图 12.214\">图 12.214</a> 中的图 <em data-effect=\"italics\">A</em><sub>2</sub>、<em data-effect=\"italics\">A</em><sub>3</sub> 和 <em data-effect=\"italics\">A</em><sub>4</sub> 分别移除了 6 条边中的 3 条。它们都连通且无圈，因此都是树。又因为它们都是图 <em data-effect=\"italics\">A</em><sub>1</sub> 的包含其全部顶点的子图，所以也称为<span data-type=\"term\" id=\"term-00004\" group-by=\"s\">生成树</span>。</p>",
+      "text_en": "The mesh topology for four devices could be represented by the complete Graph A 1 in Figure 12.214 where the vertices represent the devices, and the edges represent network connections. However, the devices could be networked using fewer connections. Graphs A 2 , A 3, and A 4 of Figure 12.214 show configurations in which three of the six edges have been removed. Each of the Graphs A 2 , A 3 and A 4 in Figure 12.214 is a tree because it is connected and contains no cycles. Since Graphs A 2 , A 3 and A 4 are also subgraphs of Graph A 1 that include every vertex of the original graph, they are also known as spanning trees .",
+      "text_zh": "4 台设备的网状拓扑可用 图 12.214 中的完全图 A 1 表示，顶点代表设备，边代表网络连接。不过，设备联网所需的连接可以更少。 图 12.214 中的图 A 2 、 A 3 和 A 4 分别移除了 6 条边中的 3 条。它们都连通且无圈，因此都是树。又因为它们都是图 A 1 的包含其全部顶点的子图，所以也称为 生成树 。"
+    },
+    {
+      "id": "fig-00013",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Four graphs. Graph A 1 has four vertices: a, b, c, and d. The edges are a b, b d, d c, c a, a d, and b c. Graph A 2 has four vertices: a, b, c, and d. The edges are a b, b c, and c d. Graph A 3 has four vertices: a, b, c, and d. The edges are a b, a c, and c d. Graph A 4 has four vertices: a, b, c, and d. The edges are a b, a c, and a d.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Four graphs. Graph A 1 has four vertices: a, b, c, and d. The edges are a b, b d, d c, c a, a d, and b c. Graph A 2 has four vertices: a, b, c, and d. The edges are a b, b c, and c d. Graph A 3 has four vertices: a, b, c, and d. The edges are a b, a c, and c d. Graph A 4 has four vertices: a, b, c, and d. The edges are a b, a c, and a d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0b69b946f6a46a873710211b82c62d4f5d6f123c\" data-media-type=\"image/png\" alt=\"Four graphs. Graph A 1 has four vertices: a, b, c, and d. The edges are a b, b d, d c, c a, a d, and b c. Graph A 2 has four vertices: a, b, c, and d. The edges are a b, b c, and c d. Graph A 3 has four vertices: a, b, c, and d. The edges are a b, a c, and c d. Graph A 4 has four vertices: a, b, c, and d. The edges are a b, a c, and a d.\" width=\"896\" height=\"252\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0b69b946f6a46a873710211b82c62d4f5d6f123c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.214</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Network Configurations for Four Devices</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"四个图：完全图 A 1 及它的三棵生成树 A 2、A 3、A 4。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四个图：完全图 A 1 及它的三棵生成树 A 2、A 3、A 4。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0b69b946f6a46a873710211b82c62d4f5d6f123c\" data-media-type=\"image/png\" alt=\"四个图：完全图 A 1 及它的三棵生成树 A 2、A 3、A 4。\" width=\"896\" height=\"252\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0b69b946f6a46a873710211b82c62d4f5d6f123c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.214</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">四台设备的网络配置</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.214 Network Configurations for Four Devices",
+      "text_zh": "图 12.214 四台设备的网络配置"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">By definition, spanning trees must span the whole graph by visiting all the vertices. Since spanning trees are subgraphs, they may only have edges between vertices that were adjacent in the original graph. Since spanning trees are trees, they are connected and they are acyclic. So, when deciding whether a graph is a spanning tree, check the following characteristics:</p>",
+      "zh": "<p id=\"para-00024\">根据定义，生成树必须覆盖整个图、包含所有顶点。由于生成树是子图，其边只能连接原图中相邻的点；由于生成树是树，它连通且无环。因此，判断一个图是否为生成树时，应检查以下性质：</p>",
+      "text_en": "By definition, spanning trees must span the whole graph by visiting all the vertices. Since spanning trees are subgraphs, they may only have edges between vertices that were adjacent in the original graph. Since spanning trees are trees, they are connected and they are acyclic. So, when deciding whether a graph is a spanning tree, check the following characteristics:",
+      "text_zh": "根据定义，生成树必须覆盖整个图、包含所有顶点。由于生成树是子图，其边只能连接原图中相邻的点；由于生成树是树，它连通且无环。因此，判断一个图是否为生成树时，应检查以下性质："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\" data-bullet-style=\"bulleted\">\n    <li>All vertices are included.</li>\n    <li>No vertices are adjacent that were not adjacent in the original graph.</li>\n    <li>The graph is connected.</li>\n    <li>There are no cycles.</li></ul>",
+      "zh": "<ul id=\"list-00006\" data-bullet-style=\"bulleted\">\n    <li>包含全部顶点。</li>\n    <li>没有引入原图中不相邻的顶点之间的边。</li>\n    <li>图是连通的。</li>\n    <li>没有圈。</li></ul>",
+      "text_en": "All vertices are included. No vertices are adjacent that were not adjacent in the original graph. The graph is connected. There are no cycles.",
+      "text_zh": "包含全部顶点。 没有引入原图中不相邻的顶点之间的边。 图是连通的。 没有圈。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Spanning Trees</h4>",
+      "zh": "<h4 data-type=\"title\">识别生成树</h4>",
+      "text_en": "Identifying Spanning Trees",
+      "text_zh": "识别生成树"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Use <a href=\"12-10-trees#fig-00014\" class=\"autogenerated-content\" aria-label=\"View Figure 12.215\">Figure 12.215</a> to determine which of graphs <em data-effect=\"italics\">M</em><sub>1</sub>, <em data-effect=\"italics\">M</em><sub>2</sub>, <em data-effect=\"italics\">M</em><sub>3</sub>, and <em data-effect=\"italics\">M</em><sub>4</sub>, are spanning trees of <em data-effect=\"italics\">Q</em>.</p>",
+      "zh": "<p id=\"para-00025\">利用 <a href=\"12-10-trees#fig-00014\" class=\"autogenerated-content\" aria-label=\"查看图 12.215\">图 12.215</a> 判断图 <em data-effect=\"italics\">M</em><sub>1</sub>、<em data-effect=\"italics\">M</em><sub>2</sub>、<em data-effect=\"italics\">M</em><sub>3</sub> 和 <em data-effect=\"italics\">M</em><sub>4</sub> 中哪些是 <em data-effect=\"italics\">Q</em> 的生成树。</p>",
+      "text_en": "Use Figure 12.215 to determine which of graphs M 1 , M 2 , M 3 , and M 4 , are spanning trees of Q .",
+      "text_zh": "利用 图 12.215 判断图 M 1 、 M 2 、 M 3 和 M 4 中哪些是 Q 的生成树。"
+    },
+    {
+      "id": "fig-00014",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Five graphs. Graph Q has six vertices: a, b, c, d, e, and f. The edges are a b, a c, a d, b d, d f, c d, c e, c f, and e f. Graph M 1 has six vertices: a, b, c, d, e, and f. The edges are a b, b d, d c, c e, f, and f d. Graph M 2 has six vertices: a, b, c, d, e, and f. The edges are a b, a d, d f, f e, and e c. Graph M 3 has six vertices; a, b, c, d, e, and f. The edges are b d, d f, a f, f e, and e c. Graph M 4 has six vertices: a, b, c, d, e, and f. The edges are a b, c e, e f, and f d.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Five graphs. Graph Q has six vertices: a, b, c, d, e, and f. The edges are a b, a c, a d, b d, d f, c d, c e, c f, and e f. Graph M 1 has six vertices: a, b, c, d, e, and f. The edges are a b, b d, d c, c e, f, and f d. Graph M 2 has six vertices: a, b, c, d, e, and f. The edges are a b, a d, d f, f e, and e c. Graph M 3 has six vertices; a, b, c, d, e, and f. The edges are b d, d f, a f, f e, and e c. Graph M 4 has six vertices: a, b, c, d, e, and f. The edges are a b, c e, e f, and f d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f3fbb7719e89eeea73dd473cb838dcfc46c429cb\" data-media-type=\"image/png\" alt=\"Five graphs. Graph Q has six vertices: a, b, c, d, e, and f. The edges are a b, a c, a d, b d, d f, c d, c e, c f, and e f. Graph M 1 has six vertices: a, b, c, d, e, and f. The edges are a b, b d, d c, c e, f, and f d. Graph M 2 has six vertices: a, b, c, d, e, and f. The edges are a b, a d, d f, f e, and e c. Graph M 3 has six vertices; a, b, c, d, e, and f. The edges are b d, d f, a f, f e, and e c. Graph M 4 has six vertices: a, b, c, d, e, and f. The edges are a b, c e, e f, and f d.\" width=\"1288\" height=\"401\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f3fbb7719e89eeea73dd473cb838dcfc46c429cb\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.215</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graphs <em data-effect=\"italics\">Q</em>, <em data-effect=\"italics\">M</em><sub>1</sub>, <em data-effect=\"italics\">M</em><sub>2</sub>, <em data-effect=\"italics\">M</em><sub>3,</sub> and <em data-effect=\"italics\">M</em><sub>4</sub></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 Q 及四个候选子图 M 1、M 2、M 3、M 4。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 Q 及四个候选子图 M 1、M 2、M 3、M 4。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f3fbb7719e89eeea73dd473cb838dcfc46c429cb\" data-media-type=\"image/png\" alt=\"图 Q 及四个候选子图 M 1、M 2、M 3、M 4。\" width=\"1288\" height=\"401\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f3fbb7719e89eeea73dd473cb838dcfc46c429cb\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.215</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">Q</em>、<em data-effect=\"italics\">M</em><sub>1</sub>、<em data-effect=\"italics\">M</em><sub>2</sub>、<em data-effect=\"italics\">M</em><sub>3</sub> 与 <em data-effect=\"italics\">M</em><sub>4</sub></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.215 Graphs Q , M 1 , M 2 , M 3, and M 4",
+      "text_zh": "图 12.215 图 Q 、 M 1 、 M 2 、 M 3 与 M 4"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Constructing a Spanning Tree Using Paths</h3>",
+      "zh": "<h3 data-type=\"title\">用路构造生成树</h3>",
+      "text_en": "Constructing a Spanning Tree Using Paths",
+      "text_zh": "用路构造生成树"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Suppose that you wanted to find a spanning tree within a graph. One approach is to find paths within the graph. You can start at any vertex, go any direction, and create a path through the graph stopping only when you can’t continue without backtracking as shown in <a href=\"12-10-trees#fig-00015\" class=\"autogenerated-content\" aria-label=\"View Figure 12.216\">Figure 12.216</a>.</p>",
+      "zh": "<p id=\"para-00028\">假设要在一个图中找出生成树。一种方法是在图内找路：可以从任一顶点出发，朝任意方向前进，沿图走出一条路，直到不折返就无法继续为止，如 <a href=\"12-10-trees#fig-00015\" class=\"autogenerated-content\" aria-label=\"查看图 12.216\">图 12.216</a> 所示。</p>",
+      "text_en": "Suppose that you wanted to find a spanning tree within a graph. One approach is to find paths within the graph. You can start at any vertex, go any direction, and create a path through the graph stopping only when you can’t continue without backtracking as shown in Figure 12.216 .",
+      "text_zh": "假设要在一个图中找出生成树。一种方法是在图内找路：可以从任一顶点出发，朝任意方向前进，沿图走出一条路，直到不折返就无法继续为止，如 图 12.216 所示。"
+    },
+    {
+      "id": "fig-00015",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00015\"><figure data-id=\"fig-00015\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph with 23 vertices and 35 edges. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with 23 vertices and 35 edges. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ef99964a8d3fad0aa134bb1ef8a10b8c47e44cfe\" data-media-type=\"image/png\" alt=\"A graph with 23 vertices and 35 edges. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here.\" width=\"606\" height=\"509\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ef99964a8d3fad0aa134bb1ef8a10b8c47e44cfe\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.216</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">First Phase to Construct a Spanning Tree</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00015\"><figure data-id=\"fig-00015\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"含 23 个顶点、35 条边的图，10 条边以绿色高亮，标有起点与终点。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含 23 个顶点、35 条边的图，10 条边以绿色高亮，标有起点与终点。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ef99964a8d3fad0aa134bb1ef8a10b8c47e44cfe\" data-media-type=\"image/png\" alt=\"含 23 个顶点、35 条边的图，10 条边以绿色高亮，标有起点与终点。\" width=\"606\" height=\"509\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ef99964a8d3fad0aa134bb1ef8a10b8c47e44cfe\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.216</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">构造生成树的第一阶段</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.216 First Phase to Construct a Spanning Tree",
+      "text_zh": "图 12.216 构造生成树的第一阶段"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">Once you have stopped, pick a vertex along the path you drew as a starting point for another path. Make sure to visit only vertices you have not visited before as shown in <a href=\"12-10-trees#fig-00016\" class=\"autogenerated-content\" aria-label=\"View Figure 12.217\">Figure 12.217</a>.</p>",
+      "zh": "<p id=\"para-00029\">停下后，在已画出的路上选一个顶点作为另一条路的起点，且确保只访问此前未访问过的顶点，如 <a href=\"12-10-trees#fig-00016\" class=\"autogenerated-content\" aria-label=\"查看图 12.217\">图 12.217</a> 所示。</p>",
+      "text_en": "Once you have stopped, pick a vertex along the path you drew as a starting point for another path. Make sure to visit only vertices you have not visited before as shown in Figure 12.217 .",
+      "text_zh": "停下后，在已画出的路上选一个顶点作为另一条路的起点，且确保只访问此前未访问过的顶点，如 图 12.217 所示。"
+    },
+    {
+      "id": "fig-00016",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00016\"><figure data-id=\"fig-00016\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph with 23 vertices and 35 edges. Ten edges are highlighted in blue. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with 23 vertices and 35 edges. Ten edges are highlighted in blue. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/169d12260ad17c13d6c54be0872cea4f76e88f53\" data-media-type=\"image/png\" alt=\"A graph with 23 vertices and 35 edges. Ten edges are highlighted in blue. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here.\" width=\"658\" height=\"409\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/169d12260ad17c13d6c54be0872cea4f76e88f53\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.217</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Intermediate Phase to Construct a Spanning Tree</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00016\"><figure data-id=\"fig-00016\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"含 23 个顶点、35 条边的图，10 条边以蓝色、10 条以绿色高亮。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含 23 个顶点、35 条边的图，10 条边以蓝色、10 条以绿色高亮。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/169d12260ad17c13d6c54be0872cea4f76e88f53\" data-media-type=\"image/png\" alt=\"含 23 个顶点、35 条边的图，10 条边以蓝色、10 条以绿色高亮。\" width=\"658\" height=\"409\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/169d12260ad17c13d6c54be0872cea4f76e88f53\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.217</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">构造生成树的中间阶段</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.217 Intermediate Phase to Construct a Spanning Tree",
+      "text_zh": "图 12.217 构造生成树的中间阶段"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Repeat this process until all vertices have been visited as shown in <a href=\"12-10-trees#fig-00017\" class=\"autogenerated-content\" aria-label=\"View Figure 12.218\">Figure 12.218</a>.</p>",
+      "zh": "<p id=\"para-00030\">重复这一过程，直到所有顶点都被访问，如 <a href=\"12-10-trees#fig-00017\" class=\"autogenerated-content\" aria-label=\"查看图 12.218\">图 12.218</a> 所示。</p>",
+      "text_en": "Repeat this process until all vertices have been visited as shown in Figure 12.218 .",
+      "text_zh": "重复这一过程，直到所有顶点都被访问，如 图 12.218 所示。"
+    },
+    {
+      "id": "fig-00017",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00017\"><figure data-id=\"fig-00017\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph with 23 vertices and 35 edges. Ten edges are highlighted in blue. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here. Two edges are highlighted in purple.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with 23 vertices and 35 edges. Ten edges are highlighted in blue. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here. Two edges are highlighted in purple.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2731159c1c78073c6a13f4492aed443eaa5626e3\" data-media-type=\"image/png\" alt=\"A graph with 23 vertices and 35 edges. Ten edges are highlighted in blue. Ten edges are highlighted in green. Two vertices are labeled started here and stopped here. Two edges are highlighted in purple.\" width=\"606\" height=\"409\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2731159c1c78073c6a13f4492aed443eaa5626e3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.218</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Final Phase to Construct a Spanning Tree</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00017\"><figure data-id=\"fig-00017\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"含 23 个顶点、35 条边的图，10 条边以蓝色、10 条以绿色高亮。 Two edges are highlighted in purple.\">\n    <button type=\"button\" aria-label=\"点击放大图像：含 23 个顶点、35 条边的图，10 条边以蓝色、10 条以绿色高亮。 Two edges are highlighted in purple.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2731159c1c78073c6a13f4492aed443eaa5626e3\" data-media-type=\"image/png\" alt=\"含 23 个顶点、35 条边的图，10 条边以蓝色、10 条以绿色高亮。 Two edges are highlighted in purple.\" width=\"606\" height=\"409\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2731159c1c78073c6a13f4492aed443eaa5626e3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.218</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">构造生成树的最后阶段</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.218 Final Phase to Construct a Spanning Tree",
+      "text_zh": "图 12.218 构造生成树的最后阶段"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">The end result is a tree that spans the entire graph as shown in <a href=\"12-10-trees#fig-00018\" class=\"autogenerated-content\" aria-label=\"View Figure 12.219\">Figure 12.219</a>.</p>",
+      "zh": "<p id=\"para-00031\">最终得到一棵覆盖整个图的树，如 <a href=\"12-10-trees#fig-00018\" class=\"autogenerated-content\" aria-label=\"查看图 12.219\">图 12.219</a> 所示。</p>",
+      "text_en": "The end result is a tree that spans the entire graph as shown in Figure 12.219 .",
+      "text_zh": "最终得到一棵覆盖整个图的树，如 图 12.219 所示。"
+    },
+    {
+      "id": "fig-00018",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00018\"><figure data-id=\"fig-00018\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph with 23 vertices and 22 edges.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with 23 vertices and 22 edges.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5c86e6d14cecf3c41ec1bb89b0ef5e0412f0e22\" data-media-type=\"image/png\" alt=\"A graph with 23 vertices and 22 edges.\" width=\"602\" height=\"409\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5c86e6d14cecf3c41ec1bb89b0ef5e0412f0e22\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.219</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The Resulting Spanning Tree</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00018\"><figure data-id=\"fig-00018\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"含 23 个顶点、22 条边的图。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含 23 个顶点、22 条边的图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5c86e6d14cecf3c41ec1bb89b0ef5e0412f0e22\" data-media-type=\"image/png\" alt=\"含 23 个顶点、22 条边的图。\" width=\"602\" height=\"409\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5c86e6d14cecf3c41ec1bb89b0ef5e0412f0e22\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.219</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">所得生成树</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.219 The Resulting Spanning Tree",
+      "text_zh": "图 12.219 所得生成树"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Notice that this subgraph is a tree because it is connected and acyclic. It also visits every vertex of the original graph, so it is a spanning tree. However, it is not the only spanning tree for this graph. By making different turns, we could create any number of distinct spanning trees.</p>",
+      "zh": "<p id=\"para-00032\">注意，这个子图连通且无环，所以是树；它又访问了原图每个顶点，所以是生成树。但它不是该图唯一的生成树，只要转弯方式不同，就能构造出任意多棵不同的生成树。</p>",
+      "text_en": "Notice that this subgraph is a tree because it is connected and acyclic. It also visits every vertex of the original graph, so it is a spanning tree. However, it is not the only spanning tree for this graph. By making different turns, we could create any number of distinct spanning trees.",
+      "text_zh": "注意，这个子图连通且无环，所以是树；它又访问了原图每个顶点，所以是生成树。但它不是该图唯一的生成树，只要转弯方式不同，就能构造出任意多棵不同的生成树。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constructing Spanning Trees</h4>",
+      "zh": "<h4 data-type=\"title\">构造生成树</h4>",
+      "text_en": "Constructing Spanning Trees",
+      "text_zh": "构造生成树"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Construct two distinct spanning trees for the graph in <a href=\"12-10-trees#fig-00019\" class=\"autogenerated-content\" aria-label=\"View Figure 12.220\">Figure 12.220</a>.</p>",
+      "zh": "<p id=\"para-00033\">为 <a href=\"12-10-trees#fig-00019\" class=\"autogenerated-content\" aria-label=\"查看图 12.220\">图 12.220</a> 中的图构造两棵不同的生成树。</p>",
+      "text_en": "Construct two distinct spanning trees for the graph in Figure 12.220 .",
+      "text_zh": "为 图 12.220 中的图构造两棵不同的生成树。"
+    },
+    {
+      "id": "fig-00019",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00019\"><figure data-id=\"fig-00019\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph L has 11 vertices and 19 edges. The graph resembles a square resting below a triangle on either side. The triangles are connected via a trapezoid. The squares have diagonal lines.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph L has 11 vertices and 19 edges. The graph resembles a square resting below a triangle on either side. The triangles are connected via a trapezoid. The squares have diagonal lines.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1250bb8bfb5fa16e143711f487243e892e0e795c\" data-media-type=\"image/png\" alt=\"Graph L has 11 vertices and 19 edges. The graph resembles a square resting below a triangle on either side. The triangles are connected via a trapezoid. The squares have diagonal lines.\" width=\"334\" height=\"281\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1250bb8bfb5fa16e143711f487243e892e0e795c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.220</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">L</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00019\"><figure data-id=\"fig-00019\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 L 有 11 个顶点、19 条边，由三角形、梯形与带对角线的正方形组成。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 L 有 11 个顶点、19 条边，由三角形、梯形与带对角线的正方形组成。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1250bb8bfb5fa16e143711f487243e892e0e795c\" data-media-type=\"image/png\" alt=\"图 L 有 11 个顶点、19 条边，由三角形、梯形与带对角线的正方形组成。\" width=\"334\" height=\"281\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1250bb8bfb5fa16e143711f487243e892e0e795c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.220</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">L</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.220 Graph L",
+      "text_zh": "图 12.220 图 L"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Revealing Spanning Trees</h3>",
+      "zh": "<h3 data-type=\"title\">显露生成树</h3>",
+      "text_en": "Revealing Spanning Trees",
+      "text_zh": "显露生成树"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">Another approach to finding a spanning tree in a connected graph involves removing unwanted edges to reveal a spanning tree. Consider Graph <em data-effect=\"italics\">D</em> in <a href=\"12-10-trees#fig-00022\" class=\"autogenerated-content\" aria-label=\"View Figure 12.223\">Figure 12.223</a>.</p>",
+      "zh": "<p id=\"para-00036\">在连通图中找生成树的另一种方法是移除多余的边，从而“显露”出一棵生成树。考虑 <a href=\"12-10-trees#fig-00022\" class=\"autogenerated-content\" aria-label=\"查看图 12.223\">图 12.223</a> 中的图 <em data-effect=\"italics\">D</em>。</p>",
+      "text_en": "Another approach to finding a spanning tree in a connected graph involves removing unwanted edges to reveal a spanning tree. Consider Graph D in Figure 12.223 .",
+      "text_zh": "在连通图中找生成树的另一种方法是移除多余的边，从而“显露”出一棵生成树。考虑 图 12.223 中的图 D 。"
+    },
+    {
+      "id": "fig-00022",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00022\"><figure data-id=\"fig-00022\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph D has 10 vertices. The vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and I j.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph D has 10 vertices. The vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and I j.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a573029c6acfaa9fd6bb2b2acc8abe2cc77eaa48\" data-media-type=\"image/png\" alt=\"Graph D has 10 vertices. The vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and I j.\" width=\"450\" height=\"342\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a573029c6acfaa9fd6bb2b2acc8abe2cc77eaa48\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.223</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">D</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00022\"><figure data-id=\"fig-00022\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 D 有 10 个顶点 a 至 j，边为 c d、c a、d a、a g、a h、g h、a b、b e、b f、e f、b i、b j、i j。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 D 有 10 个顶点 a 至 j，边为 c d、c a、d a、a g、a h、g h、a b、b e、b f、e f、b i、b j、i j。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a573029c6acfaa9fd6bb2b2acc8abe2cc77eaa48\" data-media-type=\"image/png\" alt=\"图 D 有 10 个顶点 a 至 j，边为 c d、c a、d a、a g、a h、g h、a b、b e、b f、e f、b i、b j、i j。\" width=\"450\" height=\"342\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a573029c6acfaa9fd6bb2b2acc8abe2cc77eaa48\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.223</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">D</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.223 Graph D",
+      "text_zh": "图 12.223 图 D"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">Graph <em data-effect=\"italics\">D</em> has 10 vertices. A spanning tree of Graph <em data-effect=\"italics\">D</em> must have 9 edges, because the number of edges is one less than the number of vertices in any tree. Graph <em data-effect=\"italics\">D</em> has 13 edges so 4 need to be removed. To determine which 4 edges to remove, remember that trees do not have cycles. There are four triangles in Graph <em data-effect=\"italics\">D</em> that we need to break up. We can accomplish this by removing 1 edge from each of the triangles. There are many ways this can be done. Two of these ways are shown in <a href=\"12-10-trees#fig-00023\" class=\"autogenerated-content\" aria-label=\"View Figure 12.224\">Figure 12.224</a>.</p>",
+      "zh": "<p id=\"para-00037\">图 <em data-effect=\"italics\">D</em> 有 10 个顶点，其生成树必须有 9 条边，因为任何树的边数都比顶点数少 1。图 <em data-effect=\"italics\">D</em> 有 13 条边，所以要移除 4 条。要确定移除哪 4 条，记住树不含圈。图 <em data-effect=\"italics\">D</em> 中有四个三角形需要拆开，可从每个三角形各移除 1 条边。做法有很多种，其中两种见 <a href=\"12-10-trees#fig-00023\" class=\"autogenerated-content\" aria-label=\"查看图 12.224\">图 12.224</a>。</p>",
+      "text_en": "Graph D has 10 vertices. A spanning tree of Graph D must have 9 edges, because the number of edges is one less than the number of vertices in any tree. Graph D has 13 edges so 4 need to be removed. To determine which 4 edges to remove, remember that trees do not have cycles. There are four triangles in Graph D that we need to break up. We can accomplish this by removing 1 edge from each of the triangles. There are many ways this can be done. Two of these ways are shown in Figure 12.224 .",
+      "text_zh": "图 D 有 10 个顶点，其生成树必须有 9 条边，因为任何树的边数都比顶点数少 1。图 D 有 13 条边，所以要移除 4 条。要确定移除哪 4 条，记住树不含圈。图 D 中有四个三角形需要拆开，可从每个三角形各移除 1 条边。做法有很多种，其中两种见 图 12.224 。"
+    },
+    {
+      "id": "fig-00023",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00023\"><figure data-id=\"fig-00023\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Four graphs depict removing edges from graph D. In the first graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, e f, g h, and b j are shown in dashed lines. The second graph is the same as that of the first with edges, a c, e f, g h, and b j removed. In the third graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, a g, b f, and b i are shown in dashed lines. The fourth graph is the same as that of the first with edges, a c, a g, b f, and b i removed.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Four graphs depict removing edges from graph D. In the first graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, e f, g h, and b j are shown in dashed lines. The second graph is the same as that of the first with edges, a c, e f, g h, and b j removed. In the third graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, a g, b f, and b i are shown in dashed lines. The fourth graph is the same as that of the first with edges, a c, a g, b f, and b i removed.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cb23870f5ab25517512377d58455e09f73c5a075\" data-media-type=\"image/png\" alt=\"Four graphs depict removing edges from graph D. In the first graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, e f, g h, and b j are shown in dashed lines. The second graph is the same as that of the first with edges, a c, e f, g h, and b j removed. In the third graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, a g, b f, and b i are shown in dashed lines. The fourth graph is the same as that of the first with edges, a c, a g, b f, and b i removed.\" width=\"801\" height=\"621\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cb23870f5ab25517512377d58455e09f73c5a075\"></button>\n    <button type=\"button\" aria-label=\"Click to enlarge image of Four graphs depict removing edges from graph D. In the first graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, e f, g h, and b j are shown in dashed lines. The second graph is the same as that of the first with edges, a c, e f, g h, and b j removed. In the third graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, a g, b f, and b i are shown in dashed lines. The fourth graph is the same as that of the first with edges, a c, a g, b f, and b i removed.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5eac10b042e1fb1b18358772199dd7b124292019\" data-media-type=\"image/png\" alt=\"Four graphs depict removing edges from graph D. In the first graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, e f, g h, and b j are shown in dashed lines. The second graph is the same as that of the first with edges, a c, e f, g h, and b j removed. In the third graph, the vertices are labeled from a to j. The edges are c d, c a, d a, a g, a h, g h, a b, b e, b f, e f, b i, b j, and i j. The edges, a c, a g, b f, and b i are shown in dashed lines. The fourth graph is the same as that of the first with edges, a c, a g, b f, and b i removed.\" width=\"801\" height=\"621\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5eac10b042e1fb1b18358772199dd7b124292019\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.224</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Removing Four Edges from Graph <em data-effect=\"italics\">D</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00023\"><figure data-id=\"fig-00023\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"四个图展示从图 D 中移除四条边的两种不同方式。\">\n    <button type=\"button\" aria-label=\"点击放大图像：四个图展示从图 D 中移除四条边的两种不同方式。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cb23870f5ab25517512377d58455e09f73c5a075\" data-media-type=\"image/png\" alt=\"四个图展示从图 D 中移除四条边的两种不同方式。\" width=\"801\" height=\"621\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cb23870f5ab25517512377d58455e09f73c5a075\"></button>\n    <button type=\"button\" aria-label=\"点击放大图像：四个图展示从图 D 中移除四条边的两种不同方式。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5eac10b042e1fb1b18358772199dd7b124292019\" data-media-type=\"image/png\" alt=\"四个图展示从图 D 中移除四条边的两种不同方式。\" width=\"801\" height=\"621\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5eac10b042e1fb1b18358772199dd7b124292019\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.224</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">从图 <em data-effect=\"italics\">D</em> 中移除四条边</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.224 Removing Four Edges from Graph D",
+      "text_zh": "图 12.224 从图 D 中移除四条边"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Removing Edges to Find Spanning Trees</h4>",
+      "zh": "<h4 data-type=\"title\">移除边以求生成树</h4>",
+      "text_en": "Removing Edges to Find Spanning Trees",
+      "text_zh": "移除边以求生成树"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">Use the graph in <a href=\"12-10-trees#fig-00025\" class=\"autogenerated-content\" aria-label=\"View Figure 12.225\">Figure 12.225</a> to answer each question.</p>",
+      "zh": "<p id=\"para-00039\">利用 <a href=\"12-10-trees#fig-00025\" class=\"autogenerated-content\" aria-label=\"查看图 12.225\">图 12.225</a> 回答下列问题。</p>",
+      "text_en": "Use the graph in Figure 12.225 to answer each question.",
+      "text_zh": "利用 图 12.225 回答下列问题。"
+    },
+    {
+      "id": "fig-00025",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00025\"><figure data-id=\"fig-00025\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph V has 9 vertices. The vertices are labeled from a to i. The edges are f c, f a, c a, c d, d a, a b, b e, e h, h i, I g, and g b.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph V has 9 vertices. The vertices are labeled from a to i. The edges are f c, f a, c a, c d, d a, a b, b e, e h, h i, I g, and g b.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/689493c5aee83b67617010d359d571f3ef2a35cf\" data-media-type=\"image/png\" alt=\"Graph V has 9 vertices. The vertices are labeled from a to i. The edges are f c, f a, c a, c d, d a, a b, b e, e h, h i, I g, and g b.\" width=\"595\" height=\"247\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/689493c5aee83b67617010d359d571f3ef2a35cf\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.225</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">V</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00025\"><figure data-id=\"fig-00025\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 V 有 9 个顶点 a 至 i，边为 f c、f a、c a、c d、d a、a b、b e、e h、h i、i g、g b。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 V 有 9 个顶点 a 至 i，边为 f c、f a、c a、c d、d a、a b、b e、e h、h i、i g、g b。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/689493c5aee83b67617010d359d571f3ef2a35cf\" data-media-type=\"image/png\" alt=\"图 V 有 9 个顶点 a 至 i，边为 f c、f a、c a、c d、d a、a b、b e、e h、h i、i g、g b。\" width=\"595\" height=\"247\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/689493c5aee83b67617010d359d571f3ef2a35cf\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.225</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">V</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.225 Graph V",
+      "text_zh": "图 12.225 图 V"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\" type=\"1\">\n    <li>Determine the number of edges that must be removed to reveal a spanning tree.</li>\n    <li>Name all the undirected cycles in Graph <em data-effect=\"italics\">V</em>.</li>\n    <li>Find two distinct spanning trees of Graph <em data-effect=\"italics\">V</em>.</li></ol>",
+      "zh": "<ol id=\"list-00008\" type=\"1\">\n    <li>确定需要移除多少条边才能显露出一棵生成树。</li>\n    <li>列出图 <em data-effect=\"italics\">V</em> 中全部无向圈。</li>\n    <li>求图 <em data-effect=\"italics\">V</em> 的两棵不同生成树。</li></ol>",
+      "text_en": "Determine the number of edges that must be removed to reveal a spanning tree. Name all the undirected cycles in Graph V . Find two distinct spanning trees of Graph V .",
+      "text_zh": "确定需要移除多少条边才能显露出一棵生成树。 列出图 V 中全部无向圈。 求图 V 的两棵不同生成树。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Chains of Affection</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">情感链</span></h4>",
+      "text_en": "Chains of Affection",
+      "text_zh": "情感链"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">Here is a strange question to ask in a math class: Have you ever dated your ex’s new partner’s ex? Research suggests that your answer is probably no. When researchers Peter S. Bearman, James Moody, and Katherine Stovel attempted to compare the structure of heterosexual romantic networks at a typical midwestern high school to simulated networks, they found something surprising. The actual social networks were more like spanning trees than other possible models because there were very few short cycles. In particular, there were almost no four-cycles.</p>",
+      "zh": "<p id=\"para-00042\">在数学课上提一个古怪的问题：你有没有和前任的新伴侣的前任约会过？研究表明，答案多半是没有。当研究者 Peter S. Bearman、James Moody 和 Katherine Stovel 试图把一所典型中西部高中的异性恋恋爱网络结构与模拟网络作比较时，发现了令人意外的结果：真实的社交网络更像生成树，而非其他可能模型，因为短圈极少，尤其是几乎没有四圈。</p>",
+      "text_en": "Here is a strange question to ask in a math class: Have you ever dated your ex’s new partner’s ex? Research suggests that your answer is probably no. When researchers Peter S. Bearman, James Moody, and Katherine Stovel attempted to compare the structure of heterosexual romantic networks at a typical midwestern high school to simulated networks, they found something surprising. The actual social networks were more like spanning trees than other possible models because there were very few short cycles. In particular, there were almost no four-cycles.",
+      "text_zh": "在数学课上提一个古怪的问题：你有没有和前任的新伴侣的前任约会过？研究表明，答案多半是没有。当研究者 Peter S. Bearman、James Moody 和 Katherine Stovel 试图把一所典型中西部高中的异性恋恋爱网络结构与模拟网络作比较时，发现了令人意外的结果：真实的社交网络更像生成树，而非其他可能模型，因为短圈极少，尤其是几乎没有四圈。"
+    },
+    {
+      "id": "fig-00028",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00028\"><figure data-id=\"fig-00028\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph with four vertices. The vertices are Bob, Alice, Carol, and Ted. A double-headed arrow labeled time 1 is between Bob and Carol. A double-headed arrow labeled time 1 is between Alice and Tex. A double-headed arrow labeled time 2 is between Carol and Ted. A double-headed arrow labeled with a question mark is between Bob and Alice.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph with four vertices. The vertices are Bob, Alice, Carol, and Ted. A double-headed arrow labeled time 1 is between Bob and Carol. A double-headed arrow labeled time 1 is between Alice and Tex. A double-headed arrow labeled time 2 is between Carol and Ted. A double-headed arrow labeled with a question mark is between Bob and Alice.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cb294f962e760deb78f15c02c3cbb4504c1d3517\" data-media-type=\"image/png\" alt=\"A graph with four vertices. The vertices are Bob, Alice, Carol, and Ted. A double-headed arrow labeled time 1 is between Bob and Carol. A double-headed arrow labeled time 1 is between Alice and Tex. A double-headed arrow labeled time 2 is between Carol and Ted. A double-headed arrow labeled with a question mark is between Bob and Alice.\" width=\"565\" height=\"306\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cb294f962e760deb78f15c02c3cbb4504c1d3517\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.228</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Chains of Affection</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00028\"><figure data-id=\"fig-00028\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"含 Bob、Alice、Carol、Ted 四个顶点的图，箭头标注时间 1、时间 2 与问号。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含 Bob、Alice、Carol、Ted 四个顶点的图，箭头标注时间 1、时间 2 与问号。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cb294f962e760deb78f15c02c3cbb4504c1d3517\" data-media-type=\"image/png\" alt=\"含 Bob、Alice、Carol、Ted 四个顶点的图，箭头标注时间 1、时间 2 与问号。\" width=\"565\" height=\"306\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cb294f962e760deb78f15c02c3cbb4504c1d3517\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.228</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">情感链</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.228 Chains of Affection",
+      "text_zh": "图 12.228 情感链"
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\">“…the prohibition against dating (from a female perspective) one’s old boyfriend’s current girlfriend’s old boyfriend – accounts for the structure of the romantic network at [the highschool].”</p>",
+      "zh": "<p id=\"para-00043\">“……禁止（从女性视角）与前男友的现任女友的前男友约会——这解释了[该高中]恋爱网络的结构。”</p>",
+      "text_en": "“…the prohibition against dating (from a female perspective) one’s old boyfriend’s current girlfriend’s old boyfriend – accounts for the structure of the romantic network at [the highschool].”",
+      "text_zh": "“……禁止（从女性视角）与前男友的现任女友的前男友约会——这解释了[该高中]恋爱网络的结构。”"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Kruskal’s Algorithm</h3>",
+      "zh": "<h3 data-type=\"title\">克鲁斯卡尔算法</h3>",
+      "text_en": "Kruskal’s Algorithm",
+      "text_zh": "克鲁斯卡尔算法"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\">In many applications of spanning trees, the graphs are weighted and we want to find the spanning tree of least possible weight. For example, the graph might represent a computer network, and the weights might represent the cost involved in connecting two devices. So, finding a spanning tree with the lowest possible total weight, or <span data-type=\"term\" id=\"term-00005\" group-by=\"m\">minimum spanning tree</span>, means saving money! The method that we will use to find a minimum spanning tree of a weighted graph is called <span data-type=\"term\" id=\"term-00006\" group-by=\"K\">Kruskal’s algorithm</span>. The steps for Kruskal’s algorithm are:</p>",
+      "zh": "<p id=\"para-00045\">在生成树的许多应用中，图是赋权的，我们要找权重尽可能小的生成树。例如，图可表示计算机网络，权重表示连接两台设备的费用。因此，求总权重尽可能小的生成树，即<span data-type=\"term\" id=\"term-00005\" group-by=\"m\">最小生成树</span>，就意味着省钱！求赋权图最小生成树的方法称为<span data-type=\"term\" id=\"term-00006\" group-by=\"K\">克鲁斯卡尔算法</span>。其步骤如下：</p>",
+      "text_en": "In many applications of spanning trees, the graphs are weighted and we want to find the spanning tree of least possible weight. For example, the graph might represent a computer network, and the weights might represent the cost involved in connecting two devices. So, finding a spanning tree with the lowest possible total weight, or minimum spanning tree , means saving money! The method that we will use to find a minimum spanning tree of a weighted graph is called Kruskal’s algorithm . The steps for Kruskal’s algorithm are:",
+      "text_zh": "在生成树的许多应用中，图是赋权的，我们要找权重尽可能小的生成树。例如，图可表示计算机网络，权重表示连接两台设备的费用。因此，求总权重尽可能小的生成树，即 最小生成树 ，就意味着省钱！求赋权图最小生成树的方法称为 克鲁斯卡尔算法 。其步骤如下："
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\"><strong>Step 1:</strong> Choose any edge with the minimum weight of all edges.</p>",
+      "zh": "<p id=\"para-00046\"><strong>第 1 步：</strong>选取所有边中权重最小的一条边。</p>",
+      "text_en": "Step 1: Choose any edge with the minimum weight of all edges.",
+      "text_zh": "第 1 步： 选取所有边中权重最小的一条边。"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\"><strong>Step 2:</strong> Choose another edge of minimum weight from the remaining edges. The second edge does not have to be connected to the first edge.</p>",
+      "zh": "<p id=\"para-00047\"><strong>第 2 步：</strong>从剩余边中再选一条权重最小的边，这条边不必与第一条边相连。</p>",
+      "text_en": "Step 2: Choose another edge of minimum weight from the remaining edges. The second edge does not have to be connected to the first edge.",
+      "text_zh": "第 2 步： 从剩余边中再选一条权重最小的边，这条边不必与第一条边相连。"
+    },
+    {
+      "id": "para-00048",
+      "tag": "p",
+      "en": "<p id=\"para-00048\"><strong>Step 3:</strong> Choose another edge of minimum weight from the remaining edges, but do not select any edge that creates a cycle in the subgraph you are creating.</p>",
+      "zh": "<p id=\"para-00048\"><strong>第 3 步：</strong>再从剩余边中选一条权重最小的边，但不要选任何会在正在构造的子图中形成圈的边。</p>",
+      "text_en": "Step 3: Choose another edge of minimum weight from the remaining edges, but do not select any edge that creates a cycle in the subgraph you are creating.",
+      "text_zh": "第 3 步： 再从剩余边中选一条权重最小的边，但不要选任何会在正在构造的子图中形成圈的边。"
+    },
+    {
+      "id": "para-00049",
+      "tag": "p",
+      "en": "<p id=\"para-00049\"><strong>Step 4:</strong> Repeat step 3 until all the vertices of the original graph are included and you have a spanning tree.</p>",
+      "zh": "<p id=\"para-00049\"><strong>第 4 步：</strong>重复第 3 步，直到原图所有顶点都包含进来，得到一棵生成树。</p>",
+      "text_en": "Step 4: Repeat step 3 until all the vertices of the original graph are included and you have a spanning tree.",
+      "text_zh": "第 4 步： 重复第 3 步，直到原图所有顶点都包含进来，得到一棵生成树。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Kruskal’s Algorithm</h4>",
+      "zh": "<h4 data-type=\"title\">使用克鲁斯卡尔算法</h4>",
+      "text_en": "Using Kruskal’s Algorithm",
+      "text_zh": "使用克鲁斯卡尔算法"
+    },
+    {
+      "id": "para-00051",
+      "tag": "p",
+      "en": "<p id=\"para-00051\">A computer network will be set up with six devices. The vertices in the graph in <a href=\"12-10-trees#fig-00029\" class=\"autogenerated-content\" aria-label=\"View Figure 12.229\">Figure 12.229</a> represent the devices, and the edges represent the cost of a connection. Find the network configuration that will cost the least. What is the total cost?</p>",
+      "zh": "<p id=\"para-00051\">要为 6 台设备组建计算机网络。<a href=\"12-10-trees#fig-00029\" class=\"autogenerated-content\" aria-label=\"查看图 12.229\">图 12.229</a> 中的顶点代表设备，边代表连接费用。求费用最低的网络配置及总费用。</p>",
+      "text_en": "A computer network will be set up with six devices. The vertices in the graph in Figure 12.229 represent the devices, and the edges represent the cost of a connection. Find the network configuration that will cost the least. What is the total cost?",
+      "text_zh": "要为 6 台设备组建计算机网络。 图 12.229 中的顶点代表设备，边代表连接费用。求费用最低的网络配置及总费用。"
+    },
+    {
+      "id": "fig-00029",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00029\"><figure data-id=\"fig-00029\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f386a6cc69f02b2935c722fcf48f12a049515af3\" data-media-type=\"image/png\" alt=\"A graph represents the airfares between six different cities. The graph has 6 vertices. The vertices are A, B, C, D, E, and F. Edges from A leading to B, C, D, E, and F are labeled 250 dollars, 210 dollars, 300 dollars, 200 dollars, and 100 dollars. Edges from B leading to C, D, E, and F are labeled 220 dollars, 120 dollars, 160 dollars, and 170 dollars. Edges from C to D, E, and F are labeled 310 dollars, 180 dollars, and 330 dollars. Edges from D to E and F 270 dollars and 150 dollars. An edge from E to F is labeled 350 dollars.\" width=\"873\" height=\"745\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f386a6cc69f02b2935c722fcf48f12a049515af3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.229</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of Network Connection Costs</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00029\"><figure data-id=\"fig-00029\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"网络连接费用图，顶点为 A 至 F，各边标注连接费用（美元）。\">\n    <button type=\"button\" aria-label=\"点击放大图像：网络连接费用图，顶点为 A 至 F，各边标注连接费用（美元）。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f386a6cc69f02b2935c722fcf48f12a049515af3\" data-media-type=\"image/png\" alt=\"网络连接费用图，顶点为 A 至 F，各边标注连接费用（美元）。\" width=\"873\" height=\"745\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f386a6cc69f02b2935c722fcf48f12a049515af3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.229</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">网络连接费用图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.229 Graph of Network Connection Costs",
+      "text_zh": "图 12.229 网络连接费用图"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The number of cycles in a spanning tree is one less than the number of vertices.</div>",
+      "zh": "<div data-type=\"question-stem\">生成树中的圈数比顶点数少 1。</div>",
+      "text_en": "The number of cycles in a spanning tree is one less than the number of vertices.",
+      "text_zh": "生成树中的圈数比顶点数少 1。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A spanning tree contains no triangles.</div>",
+      "zh": "<div data-type=\"question-stem\">生成树不含三角形。</div>",
+      "text_en": "A spanning tree contains no triangles.",
+      "text_zh": "生成树不含三角形。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A spanning tree includes every vertex of the original graph.</div>",
+      "zh": "<div data-type=\"question-stem\">生成树包含原图的每一个顶点。</div>",
+      "text_en": "A spanning tree includes every vertex of the original graph.",
+      "text_zh": "生成树包含原图的每一个顶点。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">There is a unique path between each pair of vertices in a spanning tree.</div>",
+      "zh": "<div data-type=\"question-stem\">生成树中任意两顶点之间有唯一一条路。</div>",
+      "text_en": "There is a unique path between each pair of vertices in a spanning tree.",
+      "text_zh": "生成树中任意两顶点之间有唯一一条路。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A spanning tree must be connected.</div>",
+      "zh": "<div data-type=\"question-stem\">生成树必须是连通的。</div>",
+      "text_en": "A spanning tree must be connected.",
+      "text_zh": "生成树必须是连通的。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Kruskal’s algorithm is a method for finding all the different spanning trees in a given graph.</div>",
+      "zh": "<div data-type=\"question-stem\">克鲁斯卡尔算法用于求给定图中所有不同的生成树。</div>",
+      "text_en": "Kruskal’s algorithm is a method for finding all the different spanning trees in a given graph.",
+      "text_zh": "克鲁斯卡尔算法用于求给定图中所有不同的生成树。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Only graphs that are trees have spanning trees.</div>",
+      "zh": "<div data-type=\"question-stem\">只有本身是树的图才有生成树。</div>",
+      "text_en": "Only graphs that are trees have spanning trees.",
+      "text_zh": "只有本身是树的图才有生成树。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A minimum spanning tree of a given graph can be found using Kruskal’s algorithm.</div>",
+      "zh": "<div data-type=\"question-stem\">给定图的最小生成树可用克鲁斯卡尔算法求出。</div>",
+      "text_en": "A minimum spanning tree of a given graph can be found using Kruskal’s algorithm.",
+      "text_zh": "给定图的最小生成树可用克鲁斯卡尔算法求出。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A minimum spanning tree of a given graph is the subgraph, which is a tree, includes every vertex of the original graph, and which has the least weight of all spanning trees.</div>",
+      "zh": "<div data-type=\"question-stem\">给定图的最小生成树是这样一棵树状子图：包含原图每个顶点，且在所有生成树中权重最小。</div>",
+      "text_en": "A minimum spanning tree of a given graph is the subgraph, which is a tree, includes every vertex of the original graph, and which has the least weight of all spanning trees.",
+      "text_zh": "给定图的最小生成树是这样一棵树状子图：包含原图每个顶点，且在所有生成树中权重最小。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a graph contains any cut edges, they must be included in any spanning tree.</div>",
+      "zh": "<div data-type=\"question-stem\">若图中有割边，则任何生成树都必须包含这些割边。</div>",
+      "text_en": "If a graph contains any cut edges, they must be included in any spanning tree.",
+      "text_zh": "若图中有割边，则任何生成树都必须包含这些割边。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 12.10 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 12.10 节 练习</span></h3>",
+      "text_en": "Section 12.10 Exercises",
+      "text_zh": "第 12.10 节 练习"
+    }
+  ]
+}

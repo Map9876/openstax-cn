@@ -1,0 +1,599 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "12-8-hamilton-paths",
+  "title": {
+    "en": "12.8 Hamilton Paths",
+    "zh": "12.8 哈密顿路"
+  },
+  "chapter": "",
+  "chapter_title": "12 Graph Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/12-8-hamilton-paths",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-12-8-hamilton-paths",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.8 Hamilton Paths</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.8 哈密顿路</span></h2>",
+      "text_en": " 12.8 Hamilton Paths",
+      "text_zh": "12.8 哈密顿路"
+    },
+    {
+      "id": "page_8be2bfc6-8069-470f-9ef6-819504fcd54a_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_8be2bfc6-8069-470f-9ef6-819504fcd54a_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.8</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Hamilton Paths</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_8be2bfc6-8069-470f-9ef6-819504fcd54a_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.8</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">哈密顿路</span></h2>",
+      "text_en": "12.8 Hamilton Paths",
+      "text_zh": "12.8 哈密顿路"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A group of children getting on a school bus.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A group of children getting on a school bus.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/82ea15f749aadf1b3f366923ecf0a376619ee7b9\" data-media-type=\"image/jpg\" alt=\"A group of children getting on a school bus.\" width=\"867\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/82ea15f749aadf1b3f366923ecf0a376619ee7b9\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.165</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A school bus picks up children along a planned route. (credit: “Kids at School Bus Stop” by Ty Hatch/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"一群孩子正上校车。\">\n    <button type=\"button\" aria-label=\"点击放大图像：一群孩子正上校车。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/82ea15f749aadf1b3f366923ecf0a376619ee7b9\" data-media-type=\"image/jpg\" alt=\"一群孩子正上校车。\" width=\"867\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/82ea15f749aadf1b3f366923ecf0a376619ee7b9\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.165</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">校车按规划路线接送孩子。（来源：“Kids at School Bus Stop”，Ty Hatch/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.165 A school bus picks up children along a planned route. (credit: “Kids at School Bus Stop” by Ty Hatch/Flickr, CC BY 2.0)",
+      "text_zh": "图 12.165 校车按规划路线接送孩子。（来源：“Kids at School Bus Stop”，Ty Hatch/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Describe and identify Hamilton paths.</li>\n    <li>Evaluate Hamilton paths in real-world applications.</li>\n    <li>Distinguish between Hamilton paths and Euler trails.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    <li>描述并识别哈密顿路。</li>\n    <li>在现实应用中评估哈密顿路。</li>\n    <li>区分哈密顿路与欧拉迹。</li></ol>",
+      "text_en": "Describe and identify Hamilton paths. Evaluate Hamilton paths in real-world applications. Distinguish between Hamilton paths and Euler trails.",
+      "text_zh": "描述并识别哈密顿路。 在现实应用中评估哈密顿路。 区分哈密顿路与欧拉迹。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In the United States, school buses carry 25 million children between school and home every day. The total distance they travel is around 6 billion kilometers per year. In the city of Boston, Massachusetts, the 2016 budget for running those buses was $120 million dollars. In 2017, the city held a competition to find ways to cut costs and the Quantum Team from the MIT Operations Research Center came to the rescue, using a computer algorithm to identify the most efficient and least costly routes, which saved the city of Boston $5 million each year and even reduced daily CO<sub>2</sub> emissions by 9,000 kilograms! (<em data-effect=\"italics\">This</em> U.S. <em data-effect=\"italics\">city put an algorithm in charge of its school bus routes and saved $5 million</em>, Sean Fleming, World Economic Forum)</p>",
+      "zh": "<p id=\"para-00002\">在美国，校车每天往返学校与家庭运送 2500 万名儿童，年行驶总里程约 60 亿千米。马萨诸塞州波士顿市 2016 年校车运营预算为 1.2 亿美元。2017 年，该市举办竞赛寻找降低成本的办法，麻省理工学院运筹中心的 Quantum 团队用计算机算法找出效率最高、成本最低的路线，每年为波士顿节省 500 万美元，并使每日 CO<sub>2</sub> 排放减少 9000 千克！（Sean Fleming，世界经济论坛，《这座美国城市用算法管理校车路线，每年节省 500 万美元》）</p>",
+      "text_en": "In the United States, school buses carry 25 million children between school and home every day. The total distance they travel is around 6 billion kilometers per year. In the city of Boston, Massachusetts, the 2016 budget for running those buses was $120 million dollars. In 2017, the city held a competition to find ways to cut costs and the Quantum Team from the MIT Operations Research Center came to the rescue, using a computer algorithm to identify the most efficient and least costly routes, which saved the city of Boston $5 million each year and even reduced daily CO 2 emissions by 9,000 kilograms! ( This U.S. city put an algorithm in charge of its school bus routes and saved $5 million , Sean Fleming, World Economic Forum)",
+      "text_zh": "在美国，校车每天往返学校与家庭运送 2500 万名儿童，年行驶总里程约 60 亿千米。马萨诸塞州波士顿市 2016 年校车运营预算为 1.2 亿美元。2017 年，该市举办竞赛寻找降低成本的办法，麻省理工学院运筹中心的 Quantum 团队用计算机算法找出效率最高、成本最低的路线，每年为波士顿节省 500 万美元，并使每日 CO 2 排放减少 9000 千克！（Sean Fleming，世界经济论坛，《这座美国城市用算法管理校车路线，每年节省 500 万美元》）"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">The problem the Quantum Team tackled involves graph theory. Imagine a graph in which vertices are the bus depot, the school, and the bus stops along a particular route. The bus must start at the depot, visit every stop exactly once, and end at the school. The route is a special kind of path that visits every vertex exactly once. Can you guess what those paths are called?</p>",
+      "zh": "<p id=\"para-00003\">Quantum 团队解决的问题涉及图论。设想一个图，其顶点为车场、学校以及某条路线上的各个站点。校车必须从车场出发，恰好经过每站一次，最后到达学校。这条路是一种特殊的路，恰好访问每个顶点一次。你能猜出这类路叫什么吗？</p>",
+      "text_en": "The problem the Quantum Team tackled involves graph theory. Imagine a graph in which vertices are the bus depot, the school, and the bus stops along a particular route. The bus must start at the depot, visit every stop exactly once, and end at the school. The route is a special kind of path that visits every vertex exactly once. Can you guess what those paths are called?",
+      "text_zh": "Quantum 团队解决的问题涉及图论。设想一个图，其顶点为车场、学校以及某条路线上的各个站点。校车必须从车场出发，恰好经过每站一次，最后到达学校。这条路是一种特殊的路，恰好访问每个顶点一次。你能猜出这类路叫什么吗？"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Hamilton Paths</h3>",
+      "zh": "<h3 data-type=\"title\">哈密顿路</h3>",
+      "text_en": "Hamilton Paths",
+      "text_zh": "哈密顿路"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Just as circuits that visit each vertex in a graph exactly once are called Hamilton cycles (or Hamilton circuits), paths that visit each vertex on a graph exactly once are called <span data-type=\"term\" id=\"term-0001\" group-by=\"H\">Hamilton paths</span>. As we explore Hamilton paths, you might find it helpful to refresh your memory about the relationships between walks, trails, and paths by looking at <a href=\"12-8-hamilton-paths#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 12.166\">Figure 12.166</a>. We know that paths are walks that don’t repeat any vertices or edges. So, a Hamilton path visits every vertex without repeating any vertices or edges. <a href=\"12-8-hamilton-paths#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 12.167\">Figure 12.167</a> shows a path from vertex <em data-effect=\"italics\">A</em> to vertex <em data-effect=\"italics\">E</em> and a Hamilton path from vertex <em data-effect=\"italics\">A</em> to vertex <em data-effect=\"italics\">E</em>.</p>",
+      "zh": "<p id=\"para-00004\">正如恰好访问图中每个顶点一次的回路称为哈密顿圈（或哈密顿回路）一样，恰好访问图中每个顶点一次的路称为<span data-type=\"term\" id=\"term-0001\" group-by=\"H\">哈密顿路</span>。学习哈密顿路时，可参看 <a href=\"12-8-hamilton-paths#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 12.166\">图 12.166</a> 复习游走、迹与路之间的关系。我们知道，路是不重复任何顶点或边的游走。因此，哈密顿路访问每个顶点且不重复任何顶点或边。<a href=\"12-8-hamilton-paths#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 12.167\">图 12.167</a> 分别展示了从顶点 <em data-effect=\"italics\">A</em> 到顶点 <em data-effect=\"italics\">E</em> 的一条路与一条哈密顿路。</p>",
+      "text_en": "Just as circuits that visit each vertex in a graph exactly once are called Hamilton cycles (or Hamilton circuits), paths that visit each vertex on a graph exactly once are called Hamilton paths . As we explore Hamilton paths, you might find it helpful to refresh your memory about the relationships between walks, trails, and paths by looking at Figure 12.166 . We know that paths are walks that don’t repeat any vertices or edges. So, a Hamilton path visits every vertex without repeating any vertices or edges. Figure 12.167 shows a path from vertex A to vertex E and a Hamilton path from vertex A to vertex E .",
+      "text_zh": "正如恰好访问图中每个顶点一次的回路称为哈密顿圈（或哈密顿回路）一样，恰好访问图中每个顶点一次的路称为 哈密顿路 。学习哈密顿路时，可参看 图 12.166 复习游走、迹与路之间的关系。我们知道，路是不重复任何顶点或边的游走。因此，哈密顿路访问每个顶点且不重复任何顶点或边。 图 12.167 分别展示了从顶点 A 到顶点 E 的一条路与一条哈密顿路。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three concentric ovals represent paths, trails, and walks. The first (inner) oval labeled paths reads, no repeated edges or vertices. The second oval labeled trails reads, no repeated edges. The third oval is labeled walks.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three concentric ovals represent paths, trails, and walks. The first (inner) oval labeled paths reads, no repeated edges or vertices. The second oval labeled trails reads, no repeated edges. The third oval is labeled walks.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/784761448152eba356f623a798b2c7bd8b576c6f\" data-media-type=\"image/png\" alt=\"Three concentric ovals represent paths, trails, and walks. The first (inner) oval labeled paths reads, no repeated edges or vertices. The second oval labeled trails reads, no repeated edges. The third oval is labeled walks.\" width=\"702\" height=\"633\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/784761448152eba356f623a798b2c7bd8b576c6f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.166</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Walks, Trails, and Paths</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三个同心椭圆表示路、迹和游走。最内层标为路，不重复边或顶点；中层标为迹，不重复边；最外层标为游走。\">\n    <button type=\"button\" aria-label=\"点击放大图像：三个同心椭圆表示路、迹和游走。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/784761448152eba356f623a798b2c7bd8b576c6f\" data-media-type=\"image/png\" alt=\"三个同心椭圆表示路、迹和游走。\" width=\"702\" height=\"633\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/784761448152eba356f623a798b2c7bd8b576c6f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.166</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">游走、迹与路</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.166 Walks, Trails, and Paths",
+      "text_zh": "图 12.166 游走、迹与路"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Two graphs. Each graph has five vertices: A, B, C, D, and E. In the first graph, directed edges flow from A to B, B to C, and C to E. In the second graph, directed edges flow from A to B, B to C, C to D, and D to E.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Two graphs. Each graph has five vertices: A, B, C, D, and E. In the first graph, directed edges flow from A to B, B to C, and C to E. In the second graph, directed edges flow from A to B, B to C, C to D, and D to E.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/542ceb6e36fbeb47f44175d1859b68ac929fda67\" data-media-type=\"image/png\" alt=\"Two graphs. Each graph has five vertices: A, B, C, D, and E. In the first graph, directed edges flow from A to B, B to C, and C to E. In the second graph, directed edges flow from A to B, B to C, C to D, and D to E.\" width=\"906\" height=\"376\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/542ceb6e36fbeb47f44175d1859b68ac929fda67\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.167</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Path or Hamilton Path?</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"两个图，各有五个顶点 A、B、C、D、E。第一个有向边为 A→B→C→E；第二个有向边为 A→B→C→D→E。\">\n    <button type=\"button\" aria-label=\"点击放大图像：两个图，展示路和哈密顿路的区别。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/542ceb6e36fbeb47f44175d1859b68ac929fda67\" data-media-type=\"image/png\" alt=\"两个图，展示路和哈密顿路的区别。\" width=\"906\" height=\"376\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/542ceb6e36fbeb47f44175d1859b68ac929fda67\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.167</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">路还是哈密顿路？</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.167 Path or Hamilton Path?",
+      "text_zh": "图 12.167 路还是哈密顿路？"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Hamilton Paths</h4>",
+      "zh": "<h4 data-type=\"title\">识别哈密顿路</h4>",
+      "text_en": "Identifying Hamilton Paths",
+      "text_zh": "识别哈密顿路"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Which of the following sequences of vertices is a Hamilton path for Graph <em data-effect=\"italics\">Q</em> in <a href=\"12-8-hamilton-paths#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 12.168\">Figure 12.168</a>?</p>",
+      "zh": "<p id=\"para-00005\">下列哪个顶点序列是 <a href=\"12-8-hamilton-paths#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 12.168\">图 12.168</a> 中图 <em data-effect=\"italics\">Q</em> 的哈密顿路？</p>",
+      "text_en": "Which of the following sequences of vertices is a Hamilton path for Graph Q in Figure 12.168 ?",
+      "text_zh": "下列哪个顶点序列是 图 12.168 中图 Q 的哈密顿路？"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph Q has two overlapping quadrilaterals. The vertices of the outer quadrilateral are a, c, h, and f. The vertices of the inner quadrilateral are d, b, e, and g. The vertex, d rests on the edge a f. The vertex, b rests on the edge a c. The vertex, e rests on the edge c h. The vertex, g rests on the edge h f.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph Q has two overlapping quadrilaterals. The vertices of the outer quadrilateral are a, c, h, and f. The vertices of the inner quadrilateral are d, b, e, and g. The vertex, d rests on the edge a f. The vertex, b rests on the edge a c. The vertex, e rests on the edge c h. The vertex, g rests on the edge h f.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ba04d968dfe452d2076cbdbf1c96f5004ddca60e\" data-media-type=\"image/png\" alt=\"Graph Q has two overlapping quadrilaterals. The vertices of the outer quadrilateral are a, c, h, and f. The vertices of the inner quadrilateral are d, b, e, and g. The vertex, d rests on the edge a f. The vertex, b rests on the edge a c. The vertex, e rests on the edge c h. The vertex, g rests on the edge h f.\" width=\"556\" height=\"515\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ba04d968dfe452d2076cbdbf1c96f5004ddca60e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.168</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">Q</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 Q 有两个重叠的四边形。外四边形顶点为 a、c、h、f，内四边形顶点为 d、b、e、g；d 在边 a f 上，b 在 a c 上，e 在 c h 上，g 在 h f 上。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 Q 有两个重叠的四边形。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ba04d968dfe452d2076cbdbf1c96f5004ddca60e\" data-media-type=\"image/png\" alt=\"图 Q 有两个重叠的四边形。\" width=\"556\" height=\"515\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ba04d968dfe452d2076cbdbf1c96f5004ddca60e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.168</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">Q</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.168 Graph Q",
+      "text_zh": "图 12.168 图 Q"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n    <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em></li>\n    <li><em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></li>\n    <li><em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em></li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n    <li><em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em></li>\n    <li><em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em></li>\n    <li><em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">c</em></li></ol>",
+      "text_en": "a → d → b → c → e → g → f c → b → e → h → g → f → d → a h → e → g → d → b → e → g → f → d → a → b → c",
+      "text_zh": "a → d → b → c → e → g → f c → b → e → h → g → f → d → a h → e → g → d → b → e → g → f → d → a → b → c"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding Hamilton Paths</h4>",
+      "zh": "<h4 data-type=\"title\">求哈密顿路</h4>",
+      "text_en": "Finding Hamilton Paths",
+      "text_zh": "求哈密顿路"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Suppose you were visiting an aquarium with some friends. The map of the aquarium is given in <a href=\"12-8-hamilton-paths#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 12.169\">Figure 12.169</a>. The letters represent the exhibits.</p>",
+      "zh": "<p id=\"para-00009\">假设你和朋友去参观水族馆，水族馆地图如 <a href=\"12-8-hamilton-paths#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 12.169\">图 12.169</a> 所示，字母代表各展区。</p>",
+      "text_en": "Suppose you were visiting an aquarium with some friends. The map of the aquarium is given in Figure 12.169 . The letters represent the exhibits.",
+      "text_zh": "假设你和朋友去参观水族馆，水族馆地图如 图 12.169 所示，字母代表各展区。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A map of aquarium exhibits. The vertices are labeled A to S. The entrance is at the bottom.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A map of aquarium exhibits. The vertices are labeled A to S. The entrance is at the bottom.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/bade4aaa40a0c610cbc6f4a761087ab1aa58799b\" data-media-type=\"image/png\" alt=\"A map of aquarium exhibits. The vertices are labeled A to S. The entrance is at the bottom.\" width=\"1466\" height=\"1175\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/bade4aaa40a0c610cbc6f4a761087ab1aa58799b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.169</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Map of Aquarium Exhibits</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"水族馆展区地图，顶点标为 A 至 S，入口位于底部。\">\n    <button type=\"button\" aria-label=\"点击放大图像：水族馆展区地图，顶点标为 A 至 S，入口位于底部。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/bade4aaa40a0c610cbc6f4a761087ab1aa58799b\" data-media-type=\"image/png\" alt=\"水族馆展区地图，顶点标为 A 至 S，入口位于底部。\" width=\"1466\" height=\"1175\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/bade4aaa40a0c610cbc6f4a761087ab1aa58799b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.169</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">水族馆展区地图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.169 Map of Aquarium Exhibits",
+      "text_zh": "图 12.169 水族馆展区地图"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\"><a href=\"12-8-hamilton-paths#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 12.170\">Figure 12.170</a> shows a graph of the aquarium in which each vertex represents an exhibit and each edge is a route between the pair of exhibits that doesn’t bypass another exhibit.</p>",
+      "zh": "<p id=\"para-00010\"><a href=\"12-8-hamilton-paths#fig-00006\" class=\"autogenerated-content\" aria-label=\"查看图 12.170\">图 12.170</a> 给出了水族馆的图：每个顶点代表一个展区，每条边代表两展区之间不绕过其他展区的通道。</p>",
+      "text_en": "Figure 12.170 shows a graph of the aquarium in which each vertex represents an exhibit and each edge is a route between the pair of exhibits that doesn’t bypass another exhibit.",
+      "text_zh": "图 12.170 给出了水族馆的图：每个顶点代表一个展区，每条边代表两展区之间不绕过其他展区的通道。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/36f66d5d91d18d213aaf34d9bd50ebc0e42ce1ee\" data-media-type=\"image/png\" alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R.\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/36f66d5d91d18d213aaf34d9bd50ebc0e42ce1ee\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.170</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph of Aquarium</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"有 19 个顶点 A 至 S 的图，边为 A C、C B、B S、B E、S E、E D、A D、D F、A F、D G、G E、F I、F J、I J、I P、J P、J K、P O、G H、H L、L N、N K、K H、H N、L K、L M、N M、O Q、M Q、Q R、M R 和 S R。\">\n    <button type=\"button\" aria-label=\"点击放大图像：有 19 个顶点 A 至 S 的图，边为 A C、C B、B S、B E、S E、E D、A D、D F、A F、D G、G E、F I、F J、I J、I P、J P、J K、P O、G H、H L、L N、N K、K H、H N、L K、L M、N M、O Q、M Q、Q R、M R 和 S R。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/36f66d5d91d18d213aaf34d9bd50ebc0e42ce1ee\" data-media-type=\"image/png\" alt=\"有 19 个顶点 A 至 S 的图，边为 A C、C B、B S、B E、S E、E D、A D、D F、A F、D G、G E、F I、F J、I J、I P、J P、J K、P O、G H、H L、L N、N K、K H、H N、L K、L M、N M、O Q、M Q、Q R、M R 和 S R。\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/36f66d5d91d18d213aaf34d9bd50ebc0e42ce1ee\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.170</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">水族馆图</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.170 Graph of Aquarium",
+      "text_zh": "图 12.170 水族馆图"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Let’s see if we can plan a tour of the exhibits that visits each exhibit exactly once, beginning at exhibit <em data-effect=\"italics\">O</em> and ending at exhibit <em data-effect=\"italics\">C</em>. Suppose that, after exhibit <em data-effect=\"italics\">O</em>, we plan to visit exhibit <em data-effect=\"italics\">Q</em> and then exhibit <em data-effect=\"italics\">M</em>. After <em data-effect=\"italics\">M</em>, should we plan to visit <em data-effect=\"italics\">N</em>, <em data-effect=\"italics\">L</em>, or <em data-effect=\"italics\">R</em>? Take a look at <a href=\"12-8-hamilton-paths#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 12.171\">Figure 12.171</a>. If <em data-effect=\"italics\">R</em> is not chosen next, that will cause a problem later on. Do you see what it is?</p>",
+      "zh": "<p id=\"para-00011\">我们试着规划一条参观路线：从展区 <em data-effect=\"italics\">O</em> 出发、到展区 <em data-effect=\"italics\">C</em> 结束，恰好参观每个展区一次。假设参观 <em data-effect=\"italics\">O</em> 后先去 <em data-effect=\"italics\">Q</em>，再去 <em data-effect=\"italics\">M</em>。离开 <em data-effect=\"italics\">M</em> 后，应去 <em data-effect=\"italics\">N</em>、<em data-effect=\"italics\">L</em> 还是 <em data-effect=\"italics\">R</em>？看 <a href=\"12-8-hamilton-paths#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 12.171\">图 12.171</a>。若下一步不选 <em data-effect=\"italics\">R</em>，后面就会出问题。看出是什么问题了吗？</p>",
+      "text_en": "Let’s see if we can plan a tour of the exhibits that visits each exhibit exactly once, beginning at exhibit O and ending at exhibit C . Suppose that, after exhibit O , we plan to visit exhibit Q and then exhibit M . After M , should we plan to visit N , L , or R ? Take a look at Figure 12.171 . If R is not chosen next, that will cause a problem later on. Do you see what it is?",
+      "text_zh": "我们试着规划一条参观路线：从展区 O 出发、到展区 C 结束，恰好参观每个展区一次。假设参观 O 后先去 Q ，再去 M 。离开 M 后，应去 N 、 L 还是 R ？看 图 12.171 。若下一步不选 R ，后面就会出问题。看出是什么问题了吗？"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, M L, and M N are directed. A question mark is above M.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, M L, and M N are directed. A question mark is above M.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0756fa7f9852b85f984b547ea4716fede302d946\" data-media-type=\"image/png\" alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, M L, and M N are directed. A question mark is above M.\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0756fa7f9852b85f984b547ea4716fede302d946\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.171</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Choosing Vertex <em data-effect=\"italics\">L</em>, <em data-effect=\"italics\">N</em>, or <em data-effect=\"italics\">R</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"有 19 个顶点 A 至 S 的图，边为 A C、C B、B S、B E、S E、E D、A D、D F、A F、D G、G E、F I、F J、I J、I P、J P、J K、P O、G H、H L、L N、N K、K H、H N、L K、L M、N M、O Q、M Q、Q R、M R 和 S R，有向边为 O Q、Q M、M R、M L、M N，M 上方有问号。\">\n    <button type=\"button\" aria-label=\"点击放大图像：有 19 个顶点 A 至 S 的图，边为 A C、C B、B S、B E、S E、E D、A D、D F、A F、D G、G E、F I、F J、I J、I P、J P、J K、P O、G H、H L、L N、N K、K H、H N、L K、L M、N M、O Q、M Q、Q R、M R 和 S R，有向边为 O Q、Q M、M R、M L、M N，M 上方有问号。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0756fa7f9852b85f984b547ea4716fede302d946\" data-media-type=\"image/png\" alt=\"有 19 个顶点 A 至 S 的图，边为 A C、C B、B S、B E、S E、E D、A D、D F、A F、D G、G E、F I、F J、I J、I P、J P、J K、P O、G H、H L、L N、N K、K H、H N、L K、L M、N M、O Q、M Q、Q R、M R 和 S R，有向边为 O Q、Q M、M R、M L、M N，M 上方有问号。\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0756fa7f9852b85f984b547ea4716fede302d946\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.171</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">选择顶点 <em data-effect=\"italics\">L</em>、<em data-effect=\"italics\">N</em> 还是 <em data-effect=\"italics\">R</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.171 Choosing Vertex L , N , or R",
+      "text_zh": "图 12.171 选择顶点 L 、 N 还是 R"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">If <em data-effect=\"italics\">L</em> or <em data-effect=\"italics\">N</em> is chosen next, the only way to get to <em data-effect=\"italics\">R</em> later will be to go from <em data-effect=\"italics\">S</em> to <em data-effect=\"italics\">R</em>, and then we will not be able to continue without repeating a vertex. So, we will pick <em data-effect=\"italics\">R</em> next, and then the only option is <em data-effect=\"italics\">S</em>. After <em data-effect=\"italics\">S</em> we have another choice to make. As shown in <a href=\"12-8-hamilton-paths#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 12.172\">Figure 12.172</a>, the next choice is between <em data-effect=\"italics\">B</em> and <em data-effect=\"italics\">E</em>. Keeping in mind that the goal is to end at <em data-effect=\"italics\">C</em>, which would be the better choice?</p>",
+      "zh": "<p id=\"para-00012\">若下一步选 <em data-effect=\"italics\">L</em> 或 <em data-effect=\"italics\">N</em>，之后要到达 <em data-effect=\"italics\">R</em> 就只能通过 <em data-effect=\"italics\">S</em> → <em data-effect=\"italics\">R</em>，而这样一来若不重复顶点就无法继续前进。所以下一步应选 <em data-effect=\"italics\">R</em>，接着唯一的选择是 <em data-effect=\"italics\">S</em>。到 <em data-effect=\"italics\">S</em> 后又要做一次选择，如 <a href=\"12-8-hamilton-paths#fig-00008\" class=\"autogenerated-content\" aria-label=\"查看图 12.172\">图 12.172</a> 所示，是在 <em data-effect=\"italics\">B</em> 与 <em data-effect=\"italics\">E</em> 之间选。记住目标是到达 <em data-effect=\"italics\">C</em>，哪个选择更好？</p>",
+      "text_en": "If L or N is chosen next, the only way to get to R later will be to go from S to R , and then we will not be able to continue without repeating a vertex. So, we will pick R next, and then the only option is S . After S we have another choice to make. As shown in Figure 12.172 , the next choice is between B and E . Keeping in mind that the goal is to end at C , which would be the better choice?",
+      "text_zh": "若下一步选 L 或 N ，之后要到达 R 就只能通过 S → R ，而这样一来若不重复顶点就无法继续前进。所以下一步应选 R ，接着唯一的选择是 S 。到 S 后又要做一次选择，如 图 12.172 所示，是在 B 与 E 之间选。记住目标是到达 C ，哪个选择更好？"
+    },
+    {
+      "id": "fig-00008",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, and S E are directed. A question mark is above S.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, and S E are directed. A question mark is above S.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3b24aa6fe16fe1a3d653640c2b459d5ff695e1b6\" data-media-type=\"image/png\" alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, and S E are directed. A question mark is above S.\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3b24aa6fe16fe1a3d653640c2b459d5ff695e1b6\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.172</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Choosing Vertex <em data-effect=\"italics\">B</em> or <em data-effect=\"italics\">E</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、S E，S 上方有问号。\">\n    <button type=\"button\" aria-label=\"点击放大图像：有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、S E，S 上方有问号。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3b24aa6fe16fe1a3d653640c2b459d5ff695e1b6\" data-media-type=\"image/png\" alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、S E，S 上方有问号。\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3b24aa6fe16fe1a3d653640c2b459d5ff695e1b6\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.172</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">选择顶点 <em data-effect=\"italics\">B</em> 还是 <em data-effect=\"italics\">E</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.172 Choosing Vertex B or E",
+      "text_zh": "图 12.172 选择顶点 B 还是 E"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">If you said vertex <em data-effect=\"italics\">B</em>, you are right! Otherwise, we will not be able to visit <em data-effect=\"italics\">B</em> later. After <em data-effect=\"italics\">B</em>, the only option is <em data-effect=\"italics\">E</em>. Then we can choose either <em data-effect=\"italics\">D</em> or <em data-effect=\"italics\">G</em>. Either will work fine. Let’s choose <em data-effect=\"italics\">G</em> as shown in <a href=\"12-8-hamilton-paths#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 12.173\">Figure 12.173</a>. After <em data-effect=\"italics\">G</em>, you must visit <em data-effect=\"italics\">H</em>, but should you visit <em data-effect=\"italics\">K</em> or <em data-effect=\"italics\">L</em> after that?</p>",
+      "zh": "<p id=\"para-00013\">如果选顶点 <em data-effect=\"italics\">B</em>，你答对了！否则以后就无法再访问 <em data-effect=\"italics\">B</em>。之后 <em data-effect=\"italics\">B</em> 的唯一后续是 <em data-effect=\"italics\">E</em>。接着可以选 <em data-effect=\"italics\">D</em> 或 <em data-effect=\"italics\">G</em>，两者都可行。我们按 <a href=\"12-8-hamilton-paths#fig-00009\" class=\"autogenerated-content\" aria-label=\"查看图 12.173\">图 12.173</a> 选 <em data-effect=\"italics\">G</em>。到 <em data-effect=\"italics\">G</em> 后必须访问 <em data-effect=\"italics\">H</em>，但之后再选 <em data-effect=\"italics\">K</em> 还是 <em data-effect=\"italics\">L</em>？</p>",
+      "text_en": "If you said vertex B , you are right! Otherwise, we will not be able to visit B later. After B , the only option is E . Then we can choose either D or G . Either will work fine. Let’s choose G as shown in Figure 12.173 . After G , you must visit H , but should you visit K or L after that?",
+      "text_zh": "如果选顶点 B ，你答对了！否则以后就无法再访问 B 。之后 B 的唯一后续是 E 。接着可以选 D 或 G ，两者都可行。我们按 图 12.173 选 G 。到 G 后必须访问 H ，但之后再选 K 还是 L ？"
+    },
+    {
+      "id": "fig-00009",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, and H K are directed. A question mark is above H.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, and H K are directed. A question mark is above H.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/773c07bf5b9eee439a850e112510a1c2f294c50b\" data-media-type=\"image/png\" alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, and H K are directed. A question mark is above H.\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/773c07bf5b9eee439a850e112510a1c2f294c50b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.173</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Choose Vertex <em data-effect=\"italics\">L</em> or <em data-effect=\"italics\">K</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"有 19 个顶点 A 至 S 的图，有向边依次为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、H K，H 上方有问号。\">\n    <button type=\"button\" aria-label=\"点击放大图像：有 19 个顶点 A 至 S 的图，有向边依次为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、H K，H 上方有问号。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/773c07bf5b9eee439a850e112510a1c2f294c50b\" data-media-type=\"image/png\" alt=\"有 19 个顶点 A 至 S 的图，有向边依次为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、H K，H 上方有问号。\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/773c07bf5b9eee439a850e112510a1c2f294c50b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.173</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">选择顶点 <em data-effect=\"italics\">L</em> 还是 <em data-effect=\"italics\">K</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.173 Choose Vertex L or K",
+      "text_zh": "图 12.173 选择顶点 L 还是 K"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">If you said to go to vertex <em data-effect=\"italics\">L</em> next, you are right! Otherwise, it will be impossible to visit <em data-effect=\"italics\">N</em> without repeating a vertex. So, next is <em data-effect=\"italics\">L</em>, then <em data-effect=\"italics\">N</em>, then <em data-effect=\"italics\">K</em>, and then at <em data-effect=\"italics\">J</em> you have another decision to make we can see in <a href=\"12-8-hamilton-paths#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 12.174\">Figure 12.174</a>. Should you choose <em data-effect=\"italics\">F</em>, <em data-effect=\"italics\">I</em>, or <em data-effect=\"italics\">P</em> next?</p>",
+      "zh": "<p id=\"para-00014\">如果答“先去 <em data-effect=\"italics\">L</em>”，你答对了！否则不重复顶点就无法访问 <em data-effect=\"italics\">N</em>。因此接下来依次是 <em data-effect=\"italics\">L</em>、<em data-effect=\"italics\">N</em>、<em data-effect=\"italics\">K</em>，然后到 <em data-effect=\"italics\">J</em> 时又要做一次决定，见 <a href=\"12-8-hamilton-paths#fig-00010\" class=\"autogenerated-content\" aria-label=\"查看图 12.174\">图 12.174</a>：下一步选 <em data-effect=\"italics\">F</em>、<em data-effect=\"italics\">I</em> 还是 <em data-effect=\"italics\">P</em>？</p>",
+      "text_en": "If you said to go to vertex L next, you are right! Otherwise, it will be impossible to visit N without repeating a vertex. So, next is L , then N , then K , and then at J you have another decision to make we can see in Figure 12.174 . Should you choose F , I , or P next?",
+      "text_zh": "如果答“先去 L ”，你答对了！否则不重复顶点就无法访问 N 。因此接下来依次是 L 、 N 、 K ，然后到 J 时又要做一次决定，见 图 12.174 ：下一步选 F 、 I 还是 P ？"
+    },
+    {
+      "id": "fig-00010",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J F, J I, and J P are directed. A question mark is above J.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J F, J I, and J P are directed. A question mark is above J.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4bf34df58f05addbd42078ada57ed5b5e97f50b1\" data-media-type=\"image/png\" alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J F, J I, and J P are directed. A question mark is above J.\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4bf34df58f05addbd42078ada57ed5b5e97f50b1\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.174</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Choose Vertex <em data-effect=\"italics\">F</em>, <em data-effect=\"italics\">I</em>, or <em data-effect=\"italics\">P</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J F、J I、J P，J 上方有问号。\">\n    <button type=\"button\" aria-label=\"点击放大图像：有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J F、J I、J P，J 上方有问号。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4bf34df58f05addbd42078ada57ed5b5e97f50b1\" data-media-type=\"image/png\" alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J F、J I、J P，J 上方有问号。\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4bf34df58f05addbd42078ada57ed5b5e97f50b1\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.174</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">选择顶点 <em data-effect=\"italics\">F</em>、<em data-effect=\"italics\">I</em> 还是 <em data-effect=\"italics\">P</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.174 Choose Vertex F , I , or P",
+      "text_zh": "图 12.174 选择顶点 F 、 I 还是 P"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">If you said <em data-effect=\"italics\">P</em>, you are right! If you choose either of the other two vertices, you will not be able to visit <em data-effect=\"italics\">P</em> later without passing through another vertex twice. Once <em data-effect=\"italics\">P</em> is chosen, vertex <em data-effect=\"italics\">I</em> must be next followed by <em data-effect=\"italics\">F</em>. Then you have to choose between <em data-effect=\"italics\">A</em> and <em data-effect=\"italics\">D</em> as shown in <a href=\"12-8-hamilton-paths#fig-00011\" class=\"autogenerated-content\" aria-label=\"View Figure 12.175\">Figure 12.175</a>.</p>",
+      "zh": "<p id=\"para-00015\">如果答 <em data-effect=\"italics\">P</em>，你答对了！若选另外两个顶点，之后不重复经过某个顶点就无法访问 <em data-effect=\"italics\">P</em>。选定 <em data-effect=\"italics\">P</em> 后，必须依次经过 <em data-effect=\"italics\">I</em> 和 <em data-effect=\"italics\">F</em>。然后要在 <em data-effect=\"italics\">A</em> 与 <em data-effect=\"italics\">D</em> 之间选择，见 <a href=\"12-8-hamilton-paths#fig-00011\" class=\"autogenerated-content\" aria-label=\"查看图 12.175\">图 12.175</a>。</p>",
+      "text_en": "If you said P , you are right! If you choose either of the other two vertices, you will not be able to visit P later without passing through another vertex twice. Once P is chosen, vertex I must be next followed by F . Then you have to choose between A and D as shown in Figure 12.175 .",
+      "text_zh": "如果答 P ，你答对了！若选另外两个顶点，之后不重复经过某个顶点就无法访问 P 。选定 P 后，必须依次经过 I 和 F 。然后要在 A 与 D 之间选择，见 图 12.175 。"
+    },
+    {
+      "id": "fig-00011",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00011\"><figure data-id=\"fig-00011\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and SR. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J P, P I, I F, F A, and F D are directed. A question mark is above F.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and SR. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J P, P I, I F, F A, and F D are directed. A question mark is above F.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8d69021071c0c1274b810cadbbacb8eabad60fc5\" data-media-type=\"image/png\" alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and SR. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J P, P I, I F, F A, and F D are directed. A question mark is above F.\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8d69021071c0c1274b810cadbbacb8eabad60fc5\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.175</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Choose Vertex <em data-effect=\"italics\">A</em> or <em data-effect=\"italics\">D</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00011\"><figure data-id=\"fig-00011\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J P、P I、I F、F A、F D，F 上方有问号。\">\n    <button type=\"button\" aria-label=\"点击放大图像：有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J P、P I、I F、F A、F D，F 上方有问号。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8d69021071c0c1274b810cadbbacb8eabad60fc5\" data-media-type=\"image/png\" alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J P、P I、I F、F A、F D，F 上方有问号。\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8d69021071c0c1274b810cadbbacb8eabad60fc5\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.175</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">选择顶点 <em data-effect=\"italics\">A</em> 还是 <em data-effect=\"italics\">D</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.175 Choose Vertex A or D",
+      "text_zh": "图 12.175 选择顶点 A 还是 D"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">In this case, we must go to <em data-effect=\"italics\">D</em> then to <em data-effect=\"italics\">A</em> so that we can visit <em data-effect=\"italics\">C</em> without backtracking. The complete Hamilton path is shown in <a href=\"12-8-hamilton-paths#fig-00012\" class=\"autogenerated-content\" aria-label=\"View Figure 12.176\">Figure 12.176</a>.</p>",
+      "zh": "<p id=\"para-00016\">此时必须先去 <em data-effect=\"italics\">D</em> 再去 <em data-effect=\"italics\">A</em>，这样才能不折返地访问 <em data-effect=\"italics\">C</em>。完整的哈密顿路见 <a href=\"12-8-hamilton-paths#fig-00012\" class=\"autogenerated-content\" aria-label=\"查看图 12.176\">图 12.176</a>。</p>",
+      "text_en": "In this case, we must go to D then to A so that we can visit C without backtracking. The complete Hamilton path is shown in Figure 12.176 .",
+      "text_zh": "此时必须先去 D 再去 A ，这样才能不折返地访问 C 。完整的哈密顿路见 图 12.176 。"
+    },
+    {
+      "id": "fig-00012",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J P, P I, I F, F D, D A, and A C are directed.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J P, P I, I F, F D, D A, and A C are directed.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/df3921e7c555bdc7c1dbf4614ddeb193f8b8261c\" data-media-type=\"image/png\" alt=\"A graph has 19 vertices labeled from A to S. Edges connect A C, C B, B S, B E, S E, E D, A D, D F, A F, D G, G E, F I, F J, I J, I P, J P, J K, P O, G H, H L, L N, N K, K H, H N, L K, L M, N M, O Q, M Q, Q R, M R, and S R. The edges, O Q, Q M, M R, R S, S B, B E, E G, G H, H L, L N, N K, K J, J P, P I, I F, F D, D A, and A C are directed.\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/df3921e7c555bdc7c1dbf4614ddeb193f8b8261c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.176</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Complete Hamilton Path from <em data-effect=\"italics\">O</em> to <em data-effect=\"italics\">C</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J P、P I、I F、F D、D A、A C。\">\n    <button type=\"button\" aria-label=\"点击放大图像：有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J P、P I、I F、F D、D A、A C。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/df3921e7c555bdc7c1dbf4614ddeb193f8b8261c\" data-media-type=\"image/png\" alt=\"有 19 个顶点 A 至 S 的图，有向边为 O Q、Q M、M R、R S、S B、B E、E G、G H、H L、L N、N K、K J、J P、P I、I F、F D、D A、A C。\" width=\"634\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/df3921e7c555bdc7c1dbf4614ddeb193f8b8261c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.176</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">从 <em data-effect=\"italics\">O</em> 到 <em data-effect=\"italics\">C</em> 的完整哈密顿路</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.176 Complete Hamilton Path from O to C",
+      "text_zh": "图 12.176 从 O 到 C 的完整哈密顿路"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">So, one Hamilton path that begins at <em data-effect=\"italics\">O</em> and ends at <em data-effect=\"italics\">C</em> is <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">Q</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">R</em> → <em data-effect=\"italics\">S</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">G</em> → <em data-effect=\"italics\">H</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">K</em> → <em data-effect=\"italics\">J</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">I</em> → <em data-effect=\"italics\">F</em> → <em data-effect=\"italics\">D</em> → <em data-effect=\"italics\">A</em> → <em data-effect=\"italics\">C</em>.</p>",
+      "zh": "<p id=\"para-00017\">因此，一条从 <em data-effect=\"italics\">O</em> 出发、到 <em data-effect=\"italics\">C</em> 结束的哈密顿路是 <em data-effect=\"italics\">O</em> → <em data-effect=\"italics\">Q</em> → <em data-effect=\"italics\">M</em> → <em data-effect=\"italics\">R</em> → <em data-effect=\"italics\">S</em> → <em data-effect=\"italics\">B</em> → <em data-effect=\"italics\">E</em> → <em data-effect=\"italics\">G</em> → <em data-effect=\"italics\">H</em> → <em data-effect=\"italics\">L</em> → <em data-effect=\"italics\">N</em> → <em data-effect=\"italics\">K</em> → <em data-effect=\"italics\">J</em> → <em data-effect=\"italics\">P</em> → <em data-effect=\"italics\">I</em> → <em data-effect=\"italics\">F</em> → <em data-effect=\"italics\">D</em> → <em data-effect=\"italics\">A</em> → <em data-effect=\"italics\">C</em>。</p>",
+      "text_en": "So, one Hamilton path that begins at O and ends at C is O → Q → M → R → S → B → E → G → H → L → N → K → J → P → I → F → D → A → C .",
+      "text_zh": "因此，一条从 O 出发、到 C 结束的哈密顿路是 O → Q → M → R → S → B → E → G → H → L → N → K → J → P → I → F → D → A → C 。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">There is no set sequence of steps that can be used to find a Hamilton path if it exists, but it does help to keep in mind where we are headed and avoid choices that will make returning to a particular vertex impossible without repeating vertices. Let’s practice finding Hamilton paths.</p>",
+      "zh": "<p id=\"para-00018\">若哈密顿路存在，并没有一套通用步骤保证能找到它，但记住目标方向、避免做出会导致无法在不重复顶点的情况下返回某个顶点的选择，会很有帮助。下面练习寻找哈密顿路。</p>",
+      "text_en": "There is no set sequence of steps that can be used to find a Hamilton path if it exists, but it does help to keep in mind where we are headed and avoid choices that will make returning to a particular vertex impossible without repeating vertices. Let’s practice finding Hamilton paths.",
+      "text_zh": "若哈密顿路存在，并没有一套通用步骤保证能找到它，但记住目标方向、避免做出会导致无法在不重复顶点的情况下返回某个顶点的选择，会很有帮助。下面练习寻找哈密顿路。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding a Hamilton Path</h4>",
+      "zh": "<h4 data-type=\"title\">求一条哈密顿路</h4>",
+      "text_en": "Finding a Hamilton Path",
+      "text_zh": "求一条哈密顿路"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Use <a href=\"12-8-hamilton-paths#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 12.177\">Figure 12.177</a> to find a Hamilton path between vertices <em data-effect=\"italics\">C</em> and <em data-effect=\"italics\">D</em>.</p>",
+      "zh": "<p id=\"para-00019\">利用 <a href=\"12-8-hamilton-paths#fig-00013\" class=\"autogenerated-content\" aria-label=\"查看图 12.177\">图 12.177</a> 找出顶点 <em data-effect=\"italics\">C</em> 与 <em data-effect=\"italics\">D</em> 之间的一条哈密顿路。</p>",
+      "text_en": "Use Figure 12.177 to find a Hamilton path between vertices C and D .",
+      "text_zh": "利用 图 12.177 找出顶点 C 与 D 之间的一条哈密顿路。"
+    },
+    {
+      "id": "fig-00013",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph G has six vertices. The vertices are C, A, B, F, D, and E. Edges connect C A, A B, A F, B F, F D, F E, and D E.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph G has six vertices. The vertices are C, A, B, F, D, and E. Edges connect C A, A B, A F, B F, F D, F E, and D E.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d1e1c2cc8dac657af85485ee7e445f21b3c4ce5c\" data-media-type=\"image/png\" alt=\"Graph G has six vertices. The vertices are C, A, B, F, D, and E. Edges connect C A, A B, A F, B F, F D, F E, and D E.\" width=\"1254\" height=\"293\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d1e1c2cc8dac657af85485ee7e445f21b3c4ce5c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.177</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graph <em data-effect=\"italics\">G</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"图 G 有六个顶点 C、A、B、F、D、E，边为 C A、A B、A F、B F、F D、F E、D E。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 G 有六个顶点及其相连边。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d1e1c2cc8dac657af85485ee7e445f21b3c4ce5c\" data-media-type=\"image/png\" alt=\"图 G 有六个顶点及其相连边。\" width=\"1254\" height=\"293\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d1e1c2cc8dac657af85485ee7e445f21b3c4ce5c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.177</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">G</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.177 Graph G",
+      "text_zh": "图 12.177 图 G"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"> Use  Figure 12.177 to find a Hamilton path between vertices <i>C</i> and <i>E</i>.</div>",
+      "zh": "<div data-type=\"question-stem\"> 利用图 12.177 找出顶点 <i>C</i> 与 <i>E</i> 之间的一条哈密顿路。</div>",
+      "text_en": "Use Figure 12.177 to find a Hamilton path between vertices C and E .",
+      "text_zh": "利用图 12.177 找出顶点 C 与 E 之间的一条哈密顿路。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Existence of a Hamilton Path</h3>",
+      "zh": "<h3 data-type=\"title\">哈密顿路的存在性</h3>",
+      "text_en": "Existence of a Hamilton Path",
+      "text_zh": "哈密顿路的存在性"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">It turns out that there is no Hamilton path between vertices <em data-effect=\"italics\">A</em> and <em data-effect=\"italics\">E</em> in Graph <em data-effect=\"italics\">G</em> in <a href=\"12-8-hamilton-paths#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 12.177\">Figure 12.177</a>. To understand why, let’s imagine there is a red apple tree on one side of a bridge and a green apple tree on the other side of the bridge. Now suppose someone asked you to pick up all the fallen apples under each tree without crossing the bridge more than once, and making sure that the first apple you pick up and the last apple you pick up are both red. You would say, that is impossible! To have the first and last apple be red would either require leaving the green apples on the ground or crossing the bridge twice.</p>",
+      "zh": "<p id=\"para-00022\">事实证明，<a href=\"12-8-hamilton-paths#fig-00013\" class=\"autogenerated-content\" aria-label=\"查看图 12.177\">图 12.177</a> 中图 <em data-effect=\"italics\">G</em> 的顶点 <em data-effect=\"italics\">A</em> 与 <em data-effect=\"italics\">E</em> 之间不存在哈密顿路。为理解原因，想象桥的一侧有一棵红苹果树，另一侧有一棵绿苹果树。假设要求你过桥不超过一次，捡起两棵树下所有落下的苹果，并且捡到的第一个和最后一个苹果都是红的。你会说这不可能！要让第一个和最后一个苹果都是红的，要么把绿苹果留在地上，要么过桥两次。</p>",
+      "text_en": "It turns out that there is no Hamilton path between vertices A and E in Graph G in Figure 12.177 . To understand why, let’s imagine there is a red apple tree on one side of a bridge and a green apple tree on the other side of the bridge. Now suppose someone asked you to pick up all the fallen apples under each tree without crossing the bridge more than once, and making sure that the first apple you pick up and the last apple you pick up are both red. You would say, that is impossible! To have the first and last apple be red would either require leaving the green apples on the ground or crossing the bridge twice.",
+      "text_zh": "事实证明， 图 12.177 中图 G 的顶点 A 与 E 之间不存在哈密顿路。为理解原因，想象桥的一侧有一棵红苹果树，另一侧有一棵绿苹果树。假设要求你过桥不超过一次，捡起两棵树下所有落下的苹果，并且捡到的第一个和最后一个苹果都是红的。你会说这不可能！要让第一个和最后一个苹果都是红的，要么把绿苹果留在地上，要么过桥两次。"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">Let’s see how this relates to finding a Hamilton path between <em data-effect=\"italics\">A</em> and <em data-effect=\"italics\">E</em> in Graph <em data-effect=\"italics\">G</em>. The edge <em data-effect=\"italics\">AC</em> is a bridge because, if it were removed, the graph would become disconnected with two components, the component {<em data-effect=\"italics\">C</em>} and the component {<em data-effect=\"italics\">A</em>, <em data-effect=\"italics\">B</em>, <em data-effect=\"italics\">D</em>, <em data-effect=\"italics\">E</em>, <em data-effect=\"italics\">F</em>}. So, we can think of the vertices <em data-effect=\"italics\">A</em>, <em data-effect=\"italics\">B</em>, <em data-effect=\"italics\">D</em>, <em data-effect=\"italics\">E</em>, and <em data-effect=\"italics\">F</em> as the red apples, vertex <em data-effect=\"italics\">C</em> as the green apple, and the edge <em data-effect=\"italics\">AC</em> is the bridge between them as in <a href=\"12-8-hamilton-paths#fig-00014\" class=\"autogenerated-content\" aria-label=\"View Figure 12.178\">Figure 12.178</a>.</p>",
+      "zh": "<p id=\"para-00023\">看看这与在 <a href=\"12-8-hamilton-paths#fig-00013\" class=\"autogenerated-content\" aria-label=\"查看图 12.177\">图 12.177</a> 的图 <em data-effect=\"italics\">G</em> 中找 <em data-effect=\"italics\">A</em> 到 <em data-effect=\"italics\">E</em> 的哈密顿路有何关系。边 <em data-effect=\"italics\">AC</em> 是一条桥，因为移除它后图会不连通，分成两个连通分支：{<em data-effect=\"italics\">C</em>} 与 {<em data-effect=\"italics\">A</em>, <em data-effect=\"italics\">B</em>, <em data-effect=\"italics\">D</em>, <em data-effect=\"italics\">E</em>, <em data-effect=\"italics\">F</em>}。因此可以把顶点 <em data-effect=\"italics\">A</em>、<em data-effect=\"italics\">B</em>、<em data-effect=\"italics\">D</em>、<em data-effect=\"italics\">E</em>、<em data-effect=\"italics\">F</em> 看作红苹果，顶点 <em data-effect=\"italics\">C</em> 看作绿苹果，边 <em data-effect=\"italics\">AC</em> 就是连接二者的桥，如 <a href=\"12-8-hamilton-paths#fig-00014\" class=\"autogenerated-content\" aria-label=\"查看图 12.178\">图 12.178</a> 所示。</p>",
+      "text_en": "Let’s see how this relates to finding a Hamilton path between A and E in Graph G . The edge AC is a bridge because, if it were removed, the graph would become disconnected with two components, the component { C } and the component { A , B , D , E , F }. So, we can think of the vertices A , B , D , E , and F as the red apples, vertex C as the green apple, and the edge AC is the bridge between them as in Figure 12.178 .",
+      "text_zh": "看看这与在 图 12.177 的图 G 中找 A 到 E 的哈密顿路有何关系。边 AC 是一条桥，因为移除它后图会不连通，分成两个连通分支：{ C } 与 { A , B , D , E , F }。因此可以把顶点 A 、 B 、 D 、 E 、 F 看作红苹果，顶点 C 看作绿苹果，边 AC 就是连接二者的桥，如 图 12.178 所示。"
+    },
+    {
+      "id": "fig-00014",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A graph represents the bridge between green and red apples. The graph has six vertices. The vertices are C, A, B, F, D, and E. Edges connect A B, A F, B F, F D, F E, and D E. Green apples: C. Red apples: A, B, F, D, and E. A bridge is between C and A.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph represents the bridge between green and red apples. The graph has six vertices. The vertices are C, A, B, F, D, and E. Edges connect A B, A F, B F, F D, F E, and D E. Green apples: C. Red apples: A, B, F, D, and E. A bridge is between C and A.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/81644b42091c54f91b5c72892b40fbaa2f60192c\" data-media-type=\"image/png\" alt=\"A graph represents the bridge between green and red apples. The graph has six vertices. The vertices are C, A, B, F, D, and E. Edges connect A B, A F, B F, F D, F E, and D E. Green apples: C. Red apples: A, B, F, D, and E. A bridge is between C and A.\" width=\"1468\" height=\"445\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/81644b42091c54f91b5c72892b40fbaa2f60192c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.178</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Bridge between Red and Green Apples</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"表示红苹果与绿苹果之间桥的图，有顶点 C、A、B、F、D、E，边为 A B、A F、B F、F D、F E、D E，绿苹果为 C，红苹果为 A、B、F、D、E，C 与 A 之间为桥。\">\n    <button type=\"button\" aria-label=\"点击放大图像：表示红苹果与绿苹果之间桥的图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/81644b42091c54f91b5c72892b40fbaa2f60192c\" data-media-type=\"image/png\" alt=\"表示红苹果与绿苹果之间桥的图。\" width=\"1468\" height=\"445\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/81644b42091c54f91b5c72892b40fbaa2f60192c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.178</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">红苹果与绿苹果之间的桥</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.178 Bridge between Red and Green Apples",
+      "text_zh": "图 12.178 红苹果与绿苹果之间的桥"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">The creation of a Hamilton path requires a visit to each vertex, just as picking up all the apples requires a visit to each apple. <em data-effect=\"italics\">A</em> and <em data-effect=\"italics\">E</em> are both red apples; so, a path from <em data-effect=\"italics\">A</em> to <em data-effect=\"italics\">E</em> would both start and end at a red apple, just as you were asked to do. And you wouldn’t be able to cross the bridge twice because that would mean visiting <em data-effect=\"italics\">A</em> twice, which is not allowed in a Hamilton path. So, it is impossible to find a Hamilton path from <em data-effect=\"italics\">A</em> to <em data-effect=\"italics\">E</em> just as it was impossible to pick up all the apples without crossing the bridge more than once. By the same reasoning, if a graph has a bridge, there will never be a Hamilton path that begins and ends on the same side of that bridge, meaning beginning and ending at vertices that would be in the same component if the bridge were removed from the graph.</p>",
+      "zh": "<p id=\"para-00024\">构造哈密顿路需要访问每个顶点，正如捡完所有苹果需要访问每个苹果。<em data-effect=\"italics\">A</em> 与 <em data-effect=\"italics\">E</em> 都是红苹果，所以从 <em data-effect=\"italics\">A</em> 到 <em data-effect=\"italics\">E</em> 的路恰好以红苹果开始、以红苹果结束。而你不能过桥两次，因为那意味着两次访问 <em data-effect=\"italics\">A</em>，这在哈密顿路中不允许。因此，正如不可能不过桥两次就捡完所有苹果一样，不可能找到从 <em data-effect=\"italics\">A</em> 到 <em data-effect=\"italics\">E</em> 的哈密顿路。同理，若一个图有桥，则绝不存在起点与终点位于该桥同一侧的哈密顿路——即在移除该桥后会落在同一连通分支中的两个顶点之间，不存在哈密顿路。</p>",
+      "text_en": "The creation of a Hamilton path requires a visit to each vertex, just as picking up all the apples requires a visit to each apple. A and E are both red apples; so, a path from A to E would both start and end at a red apple, just as you were asked to do. And you wouldn’t be able to cross the bridge twice because that would mean visiting A twice, which is not allowed in a Hamilton path. So, it is impossible to find a Hamilton path from A to E just as it was impossible to pick up all the apples without crossing the bridge more than once. By the same reasoning, if a graph has a bridge, there will never be a Hamilton path that begins and ends on the same side of that bridge, meaning beginning and ending at vertices that would be in the same component if the bridge were removed from the graph.",
+      "text_zh": "构造哈密顿路需要访问每个顶点，正如捡完所有苹果需要访问每个苹果。 A 与 E 都是红苹果，所以从 A 到 E 的路恰好以红苹果开始、以红苹果结束。而你不能过桥两次，因为那意味着两次访问 A ，这在哈密顿路中不允许。因此，正如不可能不过桥两次就捡完所有苹果一样，不可能找到从 A 到 E 的哈密顿路。同理，若一个图有桥，则绝不存在起点与终点位于该桥同一侧的哈密顿路——即在移除该桥后会落在同一连通分支中的两个顶点之间，不存在哈密顿路。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding a Hamilton Path If One Exists</h4>",
+      "zh": "<h4 data-type=\"title\">在存在时求哈密顿路</h4>",
+      "text_en": "Finding a Hamilton Path If One Exists",
+      "text_zh": "在存在时求哈密顿路"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Find a Hamilton path from vertex <em data-effect=\"italics\">s</em> to vertex <em data-effect=\"italics\">v</em> for each graph in <a href=\"12-8-hamilton-paths#fig-00015\" class=\"autogenerated-content\" aria-label=\"View Figure 12.179\">Figure 12.179</a> or indicate that there is none.</p>",
+      "zh": "<p id=\"para-00025\">对 <a href=\"12-8-hamilton-paths#fig-00015\" class=\"autogenerated-content\" aria-label=\"查看图 12.179\">图 12.179</a> 中的每个图，求从顶点 <em data-effect=\"italics\">s</em> 到顶点 <em data-effect=\"italics\">v</em> 的哈密顿路，或说明不存在。</p>",
+      "text_en": "Find a Hamilton path from vertex s to vertex v for each graph in Figure 12.179 or indicate that there is none.",
+      "text_zh": "对 图 12.179 中的每个图，求从顶点 s 到顶点 v 的哈密顿路，或说明不存在。"
+    },
+    {
+      "id": "fig-00015",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00015\"><figure data-id=\"fig-00015\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Four graphs. Graph A has two overlapping quadrilaterals, s t u v and w x y z. An edge connects w to u. Graph B has two overlapping quadrilaterals, s t z y, and r v w x. A vertex, u is at the center of r v and t z. Graph C has six vertices. Edges connect s t, t v, v w, w x, x u, w u, u s, and u t. Graph D has 10 vertices. Edges from t lead to x, r, s, u, and q. Edges from x lead to v, w, y, and z. Edges connect r s, u q, v w, and y z.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Four graphs. Graph A has two overlapping quadrilaterals, s t u v and w x y z. An edge connects w to u. Graph B has two overlapping quadrilaterals, s t z y, and r v w x. A vertex, u is at the center of r v and t z. Graph C has six vertices. Edges connect s t, t v, v w, w x, x u, w u, u s, and u t. Graph D has 10 vertices. Edges from t lead to x, r, s, u, and q. Edges from x lead to v, w, y, and z. Edges connect r s, u q, v w, and y z.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8fb65eab9c1f855972ad768476593e91e0ce2ced\" data-media-type=\"image/png\" alt=\"Four graphs. Graph A has two overlapping quadrilaterals, s t u v and w x y z. An edge connects w to u. Graph B has two overlapping quadrilaterals, s t z y, and r v w x. A vertex, u is at the center of r v and t z. Graph C has six vertices. Edges connect s t, t v, v w, w x, x u, w u, u s, and u t. Graph D has 10 vertices. Edges from t lead to x, r, s, u, and q. Edges from x lead to v, w, y, and z. Edges connect r s, u q, v w, and y z.\" width=\"1786\" height=\"369\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8fb65eab9c1f855972ad768476593e91e0ce2ced\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.179</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graphs <em data-effect=\"italics\">A</em>, <em data-effect=\"italics\">B</em>, <em data-effect=\"italics\">C</em>, and <em data-effect=\"italics\">D</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00015\"><figure data-id=\"fig-00015\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"四个图。图 A 有两个重叠四边形 s t u v 与 w x y z，边连接 w 与 u。图 B 有两个重叠四边形 s t z y 与 r v w x，顶点 u 在 r v 与 t z 中心。图 C 有六个顶点，边为 s t、t v、v w、w x、x u、w u、u s、u t。图 D 有 10 个顶点，t 连向 x、r、s、u、q，x 连向 v、w、y、z，另有边 r s、u q、v w、y z。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 A、B、C、D。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8fb65eab9c1f855972ad768476593e91e0ce2ced\" data-media-type=\"image/png\" alt=\"图 A、B、C、D。\" width=\"1786\" height=\"369\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8fb65eab9c1f855972ad768476593e91e0ce2ced\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.179</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">A</em>、<em data-effect=\"italics\">B</em>、<em data-effect=\"italics\">C</em> 与 <em data-effect=\"italics\">D</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.179 Graphs A , B , C , and D",
+      "text_zh": "图 12.179 图 A 、 B 、 C 与 D"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">There is not a short way to determine if there is a Hamilton path between two vertices on a graph that works in every situation. However, there are a few common situations that can help us to quickly determine that there is no Hamilton path. Some of these are listed in <a href=\"12-8-hamilton-paths#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 12.10\">Table 12.10</a>.</p>",
+      "zh": "<p id=\"para-00036\">没有一种简短方法能适用于所有情形、断定图中两顶点间是否存在哈密顿路。不过有几种常见情形能帮我们迅速断定哈密顿路不存在，其中一部分列在 <a href=\"12-8-hamilton-paths#table-00001\" class=\"autogenerated-content\" aria-label=\"查看表 12.10\">表 12.10</a> 中。</p>",
+      "text_en": "There is not a short way to determine if there is a Hamilton path between two vertices on a graph that works in every situation. However, there are a few common situations that can help us to quickly determine that there is no Hamilton path. Some of these are listed in Table 12.10 .",
+      "text_zh": "没有一种简短方法能适用于所有情形、断定图中两顶点间是否存在哈密顿路。不过有几种常见情形能帮我们迅速断定哈密顿路不存在，其中一部分列在 表 12.10 中。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "table",
+      "en": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00001\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">Scenario</th>\n    <th scope=\"col\">Diagram</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td>Scenario 1 If an edge <em data-effect=\"italics\">ab</em> is a bridge, then there is no Hamilton path between a pair of vertices that are on the same side of edge <em data-effect=\"italics\">ab</em>.\n    We saw this in Graph <em data-effect=\"italics\">A</em> of <a href=\"12-8-hamilton-paths#exam-00003\" class=\"autogenerated-content\" aria-label=\"Go to Example 12.40\">Example 12.40</a>.</td>\n    <td><div class=\"os-figure\" id=\"fig-00022\"><figure class=\"unnumbered\" data-id=\"fig-00022\">\n    <span data-type=\"media\" data-alt=\"A graph has nine vertices labeled a to i. The edges connect c f, f a, a c, a d, d c, a b, b e, e h, h i, I g, and g b.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has nine vertices labeled a to i. The edges connect c f, f a, a c, a d, d c, a b, b e, e h, h i, I g, and g b.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1476fe8843e28fcc245818e0df64be6ccaad3451\" data-media-type=\"image/png\" alt=\"A graph has nine vertices labeled a to i. The edges connect c f, f a, a c, a d, d c, a b, b e, e h, h i, I g, and g b.\" width=\"570\" height=\"209\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1476fe8843e28fcc245818e0df64be6ccaad3451\"></button>\n    </span></figure></div> No Hamilton path between any two vertices in the component<span data-type=\"newline\"><br></span> {<em data-effect=\"italics\">a</em>, <em data-effect=\"italics\">c</em>, <em data-effect=\"italics\">d</em>, <em data-effect=\"italics\">f</em>}.<span data-type=\"newline\"><br></span>\n    No Hamilton path between any two vertices in {<em data-effect=\"italics\">b</em>, <em data-effect=\"italics\">e</em>, <em data-effect=\"italics\">h</em>, <em data-effect=\"italics\">g</em>, <em data-effect=\"italics\">i</em>}.</td>\n    </tr>\n    <tr>\n    <td>Scenario 2 If an edge <em data-effect=\"italics\">ab</em> is a bridge with at least three components on each side, then there is no Hamilton path beginning or ending at <em data-effect=\"italics\">a</em> or <em data-effect=\"italics\">b</em>. We saw this in Graph <em data-effect=\"italics\">D</em> of <a href=\"12-8-hamilton-paths#exam-00003\" class=\"autogenerated-content\" aria-label=\"Go to Example 12.40\">Example 12.40</a>.</td>\n    <td>\n    <div class=\"os-figure\" id=\"fig-00023\"><figure class=\"unnumbered\" data-id=\"fig-00023\">\n    <span data-type=\"media\" data-alt=\"A graph has six vertices labeled a to f. The edges connect a b, b e, b f, e f, a d, a c, and c d.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has six vertices labeled a to f. The edges connect a b, b e, b f, e f, a d, a c, and c d.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/23cab4ff161d28d4616ecdfdde19716441aa3cf1\" data-media-type=\"image/png\" alt=\"A graph has six vertices labeled a to f. The edges connect a b, b e, b f, e f, a d, a c, and c d.\" width=\"401\" height=\"205\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/23cab4ff161d28d4616ecdfdde19716441aa3cf1\"></button>\n    </span></figure></div><p> No Hamilton path beginning or ending at <em data-effect=\"italics\">a</em> or <em data-effect=\"italics\">b</em>.</p>\n    </td>\n    </tr>\n    <tr>\n    <td>Scenario 3 If a graph is composed of two cycles joined only at a single vertex <em data-effect=\"italics\">p</em>, and <em data-effect=\"italics\">v</em> is any vertex that is NOT adjacent to <em data-effect=\"italics\">p</em>, then there are no Hamilton paths beginning or ending at either <em data-effect=\"italics\">p</em> or <em data-effect=\"italics\">v</em>. We saw this in Graph <em data-effect=\"italics\">B</em> of <a href=\"12-8-hamilton-paths#exam-00003\" class=\"autogenerated-content\" aria-label=\"Go to Example 12.40\">Example 12.40</a>.</td>\n    <td><div class=\"os-figure\" id=\"fig-00024\"><figure class=\"unnumbered\" data-id=\"fig-00024\">\n    <span data-type=\"media\" data-alt=\"A graph has 8 vertices labeled p to w. The edges connect s r, r q, q p, p s, p w, w v, v, u t, and t p.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A graph has 8 vertices labeled p to w. The edges connect s r, r q, q p, p s, p w, w v, v, u t, and t p.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/838ccda2e658a9bf68318d5c779ab797cbcba215\" data-media-type=\"image/png\" alt=\"A graph has 8 vertices labeled p to w. The edges connect s r, r q, q p, p s, p w, w v, v, u t, and t p.\" width=\"487\" height=\"272\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/838ccda2e658a9bf68318d5c779ab797cbcba215\"></button>\n    </span></figure></div> No Hamilton path can be formed starting or ending at vertices, <em data-effect=\"italics\">r</em>, <em data-effect=\"italics\">v</em>, or <em data-effect=\"italics\">u</em> because they are not adjacent to <em data-effect=\"italics\">p</em>.</td>\n    </tr>\n    </tbody>",
+      "zh": "<table class=\"numbered\" data-summary=\" \" data-id=\"table-00001\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">情形</th>\n    <th scope=\"col\">图示</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td>情形 1 若边 <em data-effect=\"italics\">ab</em> 是桥，则位于边 <em data-effect=\"italics\">ab</em> 同一侧的一对顶点之间不存在哈密顿路。我们在 <a href=\"12-8-hamilton-paths#exam-00003\" class=\"autogenerated-content\" aria-label=\"前往例 12.40\">例 12.40</a> 的图 <em data-effect=\"italics\">A</em> 中见过这种情况。</td>\n    <td><div class=\"os-figure\" id=\"fig-00022\"><figure class=\"unnumbered\" data-id=\"fig-00022\">\n    <span data-type=\"media\" data-alt=\"含九个顶点 a 至 i 的图，边为 c f、f a、a c、a d、d c、a b、b e、e h、h i、i g、g b。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含九个顶点 a 至 i 的图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1476fe8843e28fcc245818e0df64be6ccaad3451\" data-media-type=\"image/png\" alt=\"含九个顶点 a 至 i 的图。\" width=\"570\" height=\"209\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1476fe8843e28fcc245818e0df64be6ccaad3451\"></button>\n    </span></figure></div> 连通分支<span data-type=\"newline\"><br></span> {<em data-effect=\"italics\">a</em>, <em data-effect=\"italics\">c</em>, <em data-effect=\"italics\">d</em>, <em data-effect=\"italics\">f</em>} 内任意两顶点间均无哈密顿路。<span data-type=\"newline\"><br></span>\n    {<em data-effect=\"italics\">b</em>, <em data-effect=\"italics\">e</em>, <em data-effect=\"italics\">h</em>, <em data-effect=\"italics\">g</em>, <em data-effect=\"italics\">i</em>} 内任意两顶点间也无哈密顿路。</td>\n    </tr>\n    <tr>\n    <td>情形 2 若边 <em data-effect=\"italics\">ab</em> 是桥，且桥两侧各有至少三个连通分支，则不存在以 <em data-effect=\"italics\">a</em> 或 <em data-effect=\"italics\">b</em> 为起点或终点的哈密顿路。我们在 <a href=\"12-8-hamilton-paths#exam-00003\" class=\"autogenerated-content\" aria-label=\"前往例 12.40\">例 12.40</a> 的图 <em data-effect=\"italics\">D</em> 中见过这种情况。</td>\n    <td>\n    <div class=\"os-figure\" id=\"fig-00023\"><figure class=\"unnumbered\" data-id=\"fig-00023\">\n    <span data-type=\"media\" data-alt=\"含六个顶点 a 至 f 的图，边为 a b、b e、b f、e f、a d、a c、c d。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含六个顶点 a 至 f 的图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/23cab4ff161d28d4616ecdfdde19716441aa3cf1\" data-media-type=\"image/png\" alt=\"含六个顶点 a 至 f 的图。\" width=\"401\" height=\"205\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/23cab4ff161d28d4616ecdfdde19716441aa3cf1\"></button>\n    </span></figure></div><p> 不存在以 <em data-effect=\"italics\">a</em> 或 <em data-effect=\"italics\">b</em> 为起点或终点的哈密顿路。</p>\n    </td>\n    </tr>\n    <tr>\n    <td>情形 3 若一个图由仅在单个顶点 <em data-effect=\"italics\">p</em> 处相接的两个圈组成，且 <em data-effect=\"italics\">v</em> 是任一<strong>不</strong>与 <em data-effect=\"italics\">p</em> 邻接的顶点，则不存在以 <em data-effect=\"italics\">p</em> 或 <em data-effect=\"italics\">v</em> 为起点或终点的哈密顿路。我们在 <a href=\"12-8-hamilton-paths#exam-00003\" class=\"autogenerated-content\" aria-label=\"前往例 12.40\">例 12.40</a> 的图 <em data-effect=\"italics\">B</em> 中见过这种情况。</td>\n    <td><div class=\"os-figure\" id=\"fig-00024\"><figure class=\"unnumbered\" data-id=\"fig-00024\">\n    <span data-type=\"media\" data-alt=\"含八个顶点 p 至 w 的图，边为 s r、r q、q p、p s、p w、w v、v u、u t、t p。\">\n    <button type=\"button\" aria-label=\"点击放大图像：含八个顶点 p 至 w 的图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/838ccda2e658a9bf68318d5c779ab797cbcba215\" data-media-type=\"image/png\" alt=\"含八个顶点 p 至 w 的图。\" width=\"487\" height=\"272\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/838ccda2e658a9bf68318d5c779ab797cbcba215\"></button>\n    </span></figure></div> 不能以 <em data-effect=\"italics\">r</em>、<em data-effect=\"italics\">v</em> 或 <em data-effect=\"italics\">u</em> 为起点或终点构造哈密顿路，因为它们不与 <em data-effect=\"italics\">p</em> 邻接。</td>\n    </tr>\n    </tbody>",
+      "text_en": "Scenario Diagram Scenario 1 If an edge ab is a bridge, then there is no Hamilton path between a pair of vertices that are on the same side of edge ab . We saw this in Graph A of Example 12.40 . No Hamilton path between any two vertices in the component { a , c , d , f }. No Hamilton path between any two vertices in { b , e , h , g , i }. Scenario 2 If an edge ab is a bridge with at least three components on each side, then there is no Hamilton path beginning or ending at a or b . We saw this in Graph D of Example 12.40 . No Hamilton path beginning or ending at a or b . Scenario 3 If a graph is composed of two cycles joined only at a single vertex p , and v is any vertex that is NOT adjacent to p , then there are no Hamilton paths beginning or ending at either p or v . We saw this in Graph B of Example 12.40 . No Hamilton path can be formed starting or ending at vertices, r , v , or u because they are not adjacent to p .",
+      "text_zh": "情形 图示 情形 1 若边 ab 是桥，则位于边 ab 同一侧的一对顶点之间不存在哈密顿路。我们在 例 12.40 的图 A 中见过这种情况。 连通分支 { a , c , d , f } 内任意两顶点间均无哈密顿路。 { b , e , h , g , i } 内任意两顶点间也无哈密顿路。 情形 2 若边 ab 是桥，且桥两侧各有至少三个连通分支，则不存在以 a 或 b 为起点或终点的哈密顿路。我们在 例 12.40 的图 D 中见过这种情况。 不存在以 a 或 b 为起点或终点的哈密顿路。 情形 3 若一个图由仅在单个顶点 p 处相接的两个圈组成，且 v 是任一 不 与 p 邻接的顶点，则不存在以 p 或 v 为起点或终点的哈密顿路。我们在 例 12.40 的图 B 中见过这种情况。 不能以 r 、 v 或 u 为起点或终点构造哈密顿路，因为它们不与 p 邻接。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Hamilton Path or Euler Trail?</h3>",
+      "zh": "<h3 data-type=\"title\">哈密顿路还是欧拉迹？</h3>",
+      "text_en": "Hamilton Path or Euler Trail?",
+      "text_zh": "哈密顿路还是欧拉迹？"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">We learned in <a href=\"12-6-euler-trails\" aria-label=\"Go to Euler Trails\" data-page-slug=\"12-6-euler-trails\" data-page-uuid=\"c333dfa4-3c6d-4797-9af1-eef814231f09\" data-page-fragment=\"sect-00001\">Euler Trails</a> that an Euler trail visits each edge exactly once, whereas a Hamilton path visits each vertex exactly once. Let’s practice distinguishing between the two.</p>",
+      "zh": "<p id=\"para-00039\">我们在<a href=\"12-6-euler-trails\" aria-label=\"前往 欧拉迹\" data-page-slug=\"12-6-euler-trails\" data-page-uuid=\"c333dfa4-3c6d-4797-9af1-eef814231f09\" data-page-fragment=\"sect-00001\">欧拉迹</a>中学过：欧拉迹恰好经过每条边一次，而哈密顿路恰好经过每个顶点一次。下面练习区分二者。</p>",
+      "text_en": "We learned in Euler Trails that an Euler trail visits each edge exactly once, whereas a Hamilton path visits each vertex exactly once. Let’s practice distinguishing between the two.",
+      "text_zh": "我们在 欧拉迹 中学过：欧拉迹恰好经过每条边一次，而哈密顿路恰好经过每个顶点一次。下面练习区分二者。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Distinguishing between Hamilton Path and Euler Trail</h4>",
+      "zh": "<h4 data-type=\"title\">区分哈密顿路与欧拉迹</h4>",
+      "text_en": "Distinguishing between Hamilton Path and Euler Trail",
+      "text_zh": "区分哈密顿路与欧拉迹"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\">Use <a href=\"12-8-hamilton-paths#fig-00025\" class=\"autogenerated-content\" aria-label=\"View Figure 12.185\">Figure 12.185</a> to determine if the given sequence of vertices is a Hamilton path, an Euler trail, both, or neither.</p>",
+      "zh": "<p id=\"para-00040\">利用 <a href=\"12-8-hamilton-paths#fig-00025\" class=\"autogenerated-content\" aria-label=\"查看图 12.185\">图 12.185</a> 判断给定的顶点序列是哈密顿路、欧拉迹、两者都是，还是两者都不是。</p>",
+      "text_en": "Use Figure 12.185 to determine if the given sequence of vertices is a Hamilton path, an Euler trail, both, or neither.",
+      "text_zh": "利用 图 12.185 判断给定的顶点序列是哈密顿路、欧拉迹、两者都是，还是两者都不是。"
+    },
+    {
+      "id": "fig-00025",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00025\"><figure data-id=\"fig-00025\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Three graphs. Graph A has five vertices: a, b, c, d, and e. Edges connect a b, b c, c d, d e, e a, and e b. Graph F has five vertices: f, g, h, i, and j. Edges connect f g, g h, h i, i j, j f, f i, f h, j g, and j h. Graph K has five vertices: k, l, m, n, and o. Edges connect k l, l m, m n, and n o.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three graphs. Graph A has five vertices: a, b, c, d, and e. Edges connect a b, b c, c d, d e, e a, and e b. Graph F has five vertices: f, g, h, i, and j. Edges connect f g, g h, h i, i j, j f, f i, f h, j g, and j h. Graph K has five vertices: k, l, m, n, and o. Edges connect k l, l m, m n, and n o.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4641e6c1975de4e569a2e5f74761dd3e2e0a5941\" data-media-type=\"image/png\" alt=\"Three graphs. Graph A has five vertices: a, b, c, d, and e. Edges connect a b, b c, c d, d e, e a, and e b. Graph F has five vertices: f, g, h, i, and j. Edges connect f g, g h, h i, i j, j f, f i, f h, j g, and j h. Graph K has five vertices: k, l, m, n, and o. Edges connect k l, l m, m n, and n o.\" width=\"1124\" height=\"335\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4641e6c1975de4e569a2e5f74761dd3e2e0a5941\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.185</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Graphs <em data-effect=\"italics\">A</em>, <em data-effect=\"italics\">F</em>, and <em data-effect=\"italics\">K</em></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00025\"><figure data-id=\"fig-00025\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"三个图。图 A 有五个顶点 a、b、c、d、e，边为 a b、b c、c d、d e、e a、e b。图 F 有五个顶点 f、g、h、i、j，边为 f g、g h、h i、i j、j f、f i、f h、j g、j h。图 K 有五个顶点 k、l、m、n、o，边为 k l、l m、m n、n o。\">\n    <button type=\"button\" aria-label=\"点击放大图像：图 A、F、K。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4641e6c1975de4e569a2e5f74761dd3e2e0a5941\" data-media-type=\"image/png\" alt=\"图 A、F、K。\" width=\"1124\" height=\"335\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4641e6c1975de4e569a2e5f74761dd3e2e0a5941\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.185</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 <em data-effect=\"italics\">A</em>、<em data-effect=\"italics\">F</em> 与 <em data-effect=\"italics\">K</em></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.185 Graphs A , F , and K",
+      "text_zh": "图 12.185 图 A 、 F 与 K"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>Graph <em data-effect=\"italics\">A</em>, <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em></li>\n    <li>Graph <em data-effect=\"italics\">F</em>, <em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">j</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">i</em></li>\n    <li>Graph <em data-effect=\"italics\">K</em>, <em data-effect=\"italics\">k</em> → <em data-effect=\"italics\">l</em> → <em data-effect=\"italics\">m</em> → <em data-effect=\"italics\">n</em> → <em data-effect=\"italics\">o</em></li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    <li>图 <em data-effect=\"italics\">A</em>，<em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">b</em> → <em data-effect=\"italics\">a</em> → <em data-effect=\"italics\">e</em> → <em data-effect=\"italics\">d</em> → <em data-effect=\"italics\">c</em> → <em data-effect=\"italics\">b</em></li>\n    <li>图 <em data-effect=\"italics\">F</em>，<em data-effect=\"italics\">f</em> → <em data-effect=\"italics\">g</em> → <em data-effect=\"italics\">j</em> → <em data-effect=\"italics\">h</em> → <em data-effect=\"italics\">i</em></li>\n    <li>图 <em data-effect=\"italics\">K</em>，<em data-effect=\"italics\">k</em> → <em data-effect=\"italics\">l</em> → <em data-effect=\"italics\">m</em> → <em data-effect=\"italics\">n</em> → <em data-effect=\"italics\">o</em></li></ol>",
+      "text_en": "Graph A , e → b → a → e → d → c → b Graph F , f → g → j → h → i Graph K , k → l → m → n → o",
+      "text_zh": "图 A ， e → b → a → e → d → c → b 图 F ， f → g → j → h → i 图 K ， k → l → m → n → o"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph <i>A</i>, <i>a</i> → <i>b</i> → <i>e</i> → <i>d</i> → <i>c</i></div>",
+      "zh": "<div data-type=\"question-stem\">图 <i>A</i>，<i>a</i> → <i>b</i> → <i>e</i> → <i>d</i> → <i>c</i></div>",
+      "text_en": "Graph A , a → b → e → d → c",
+      "text_zh": "图 A ， a → b → e → d → c"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph <i>F</i>, <i>g</i> → <i>h</i> → <i>i</i> → <i>j</i> → <i>h</i> → <i>f</i> → <i>g</i> → <i>j</i> → <i>f</i> → <i>i</i></div>",
+      "zh": "<div data-type=\"question-stem\">图 <i>F</i>，<i>g</i> → <i>h</i> → <i>i</i> → <i>j</i> → <i>h</i> → <i>f</i> → <i>g</i> → <i>j</i> → <i>f</i> → <i>i</i></div>",
+      "text_en": "Graph F , g → h → i → j → h → f → g → j → f → i",
+      "text_zh": "图 F ， g → h → i → j → h → f → g → j → f → i"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph <i>K</i>, <i>o</i> → <i>n</i> → <i>m</i> → <i>l</i></div>",
+      "zh": "<div data-type=\"question-stem\">图 <i>K</i>，<i>o</i> → <i>n</i> → <i>m</i> → <i>l</i></div>",
+      "text_en": "Graph K , o → n → m → l",
+      "text_zh": "图 K ， o → n → m → l"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">As we saw in <a href=\"12-5-euler-circuits\" class=\"autogenerated-content\" aria-label=\"View Figure 12.130\" data-page-slug=\"12-5-euler-circuits\" data-page-uuid=\"9c8c0bf6-458e-4fa5-87dc-94bee753c6d2\" data-page-fragment=\"fig-00027\">Figure 12.130</a>, the Emerald City lies at the center of the Magical Land of Oz, with Gillikin Country to the north, Winkie Country to the east, Munchkin Country to the west, and Quadling Country to the south. Munchkin Country and Winkie Country each shares a border with Gillikin Country and Quadling Country. Let’s apply graph theory to Dorothy’s famous journey through Oz one more time!</p>",
+      "zh": "<p id=\"para-00042\">正如我们在 <a href=\"12-5-euler-circuits\" class=\"autogenerated-content\" aria-label=\"查看图 12.130\" data-page-slug=\"12-5-euler-circuits\" data-page-uuid=\"9c8c0bf6-458e-4fa5-87dc-94bee753c6d2\" data-page-fragment=\"fig-00027\">图 12.130</a> 中所见，翡翠城位于魔法国度奥兹的中心，北为吉利金国、东为温基国、西为芒奇金国、南为奎德林国。芒奇金国与温基国都和吉利金国、奎德林国接壤。让我们再用图论分析一次多萝西穿越奥兹的著名旅程！</p>",
+      "text_en": "As we saw in Figure 12.130 , the Emerald City lies at the center of the Magical Land of Oz, with Gillikin Country to the north, Winkie Country to the east, Munchkin Country to the west, and Quadling Country to the south. Munchkin Country and Winkie Country each shares a border with Gillikin Country and Quadling Country. Let’s apply graph theory to Dorothy’s famous journey through Oz one more time!",
+      "text_zh": "正如我们在 图 12.130 中所见，翡翠城位于魔法国度奥兹的中心，北为吉利金国、东为温基国、西为芒奇金国、南为奎德林国。芒奇金国与温基国都和吉利金国、奎德林国接壤。让我们再用图论分析一次多萝西穿越奥兹的著名旅程！"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Unlike  in a Hamilton cycle, the vertex where the Hamilton path begins is _________ the vertex where the Hamilton path ends.</div>",
+      "zh": "<div data-type=\"question-stem\">与哈密顿圈不同，哈密顿路的起点_________终点。</div>",
+      "text_en": "Unlike in a Hamilton cycle, the vertex where the Hamilton path begins is _________ the vertex where the Hamilton path ends.",
+      "text_zh": "与哈密顿圈不同，哈密顿路的起点_________终点。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a sequence of vertices represents a Hamilton path, the number of vertices listed should be _______ the number of vertices in the whole graph.</div>",
+      "zh": "<div data-type=\"question-stem\">若一个顶点序列表示哈密顿路，则列出的顶点数应为整个图顶点数的_______。</div>",
+      "text_en": "If a sequence of vertices represents a Hamilton path, the number of vertices listed should be _______ the number of vertices in the whole graph.",
+      "text_zh": "若一个顶点序列表示哈密顿路，则列出的顶点数应为整个图顶点数的_______。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">To determine if a graph has a Hamilton path, use a method that is _________ the method used to determine if a graph has an Euler trail.</div>",
+      "zh": "<div data-type=\"question-stem\">判断一个图是否有哈密顿路，所使用的方法与判断它是否有欧拉迹的方法_________。</div>",
+      "text_en": "To determine if a graph has a Hamilton path, use a method that is _________ the method used to determine if a graph has an Euler trail.",
+      "text_zh": "判断一个图是否有哈密顿路，所使用的方法与判断它是否有欧拉迹的方法_________。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a graph with a bridge has a Hamilton path, the starting vertex should be on the side of the bridge that is ________ the side of the bridge with the ending vertex.</div>",
+      "zh": "<div data-type=\"question-stem\">若含桥的图有哈密顿路，则起点应位于桥的________一侧，而终点位于另一侧。</div>",
+      "text_en": "If a graph with a bridge has a Hamilton path, the starting vertex should be on the side of the bridge that is ________ the side of the bridge with the ending vertex.",
+      "text_zh": "若含桥的图有哈密顿路，则起点应位于桥的________一侧，而终点位于另一侧。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A path between two vertices of a graph that visits each vertex of the graph exactly once is called an Euler path.</div>",
+      "zh": "<div data-type=\"question-stem\">图中恰好访问每个顶点一次、连接两个顶点的路称为欧拉路。</div>",
+      "text_en": "A path between two vertices of a graph that visits each vertex of the graph exactly once is called an Euler path.",
+      "text_zh": "图中恰好访问每个顶点一次、连接两个顶点的路称为欧拉路。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Any graph that has exactly two vertices of odd degree has a Hamilton path.</div>",
+      "zh": "<div data-type=\"question-stem\">任何恰有两个奇数度顶点的图都有哈密顿路。</div>",
+      "text_en": "Any graph that has exactly two vertices of odd degree has a Hamilton path.",
+      "text_zh": "任何恰有两个奇数度顶点的图都有哈密顿路。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a graph is composed of two cycles joined only at a single vertex <i>p</i>, then no Hamilton path can be formed starting or ending at any vertex that is adjacent to <i>p</i>.</div>",
+      "zh": "<div data-type=\"question-stem\">若一个图由仅在单个顶点 <i>p</i> 处相接的两个圈组成，则不能以任何与 <i>p</i> 邻接的顶点为起点或终点构造哈密顿路。</div>",
+      "text_en": "If a graph is composed of two cycles joined only at a single vertex p , then no Hamilton path can be formed starting or ending at any vertex that is adjacent to p .",
+      "text_zh": "若一个图由仅在单个顶点 p 处相接的两个圈组成，则不能以任何与 p 邻接的顶点为起点或终点构造哈密顿路。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If an edge <i>ab</i> is a bridge with at least three components on each side, then there is no Hamilton path between vertex <i>a</i> and any vertex on the other side of edge <i>ab</i>.</div>",
+      "zh": "<div data-type=\"question-stem\">若边 <i>ab</i> 是桥，且桥两侧各有至少三个连通分支，则顶点 <i>a</i> 与边 <i>ab</i> 另一侧任一顶点之间不存在哈密顿路。</div>",
+      "text_en": "If an edge ab is a bridge with at least three components on each side, then there is no Hamilton path between vertex a and any vertex on the other side of edge ab .",
+      "text_zh": "若边 ab 是桥，且桥两侧各有至少三个连通分支，则顶点 a 与边 ab 另一侧任一顶点之间不存在哈密顿路。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">True</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">False</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\">正确</div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">错误</div>\n                \n            </li></ol>",
+      "text_en": "True False",
+      "text_zh": "正确 错误"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 12.8 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 12.8 节 练习</span></h3>",
+      "text_en": "Section 12.8 Exercises",
+      "text_zh": "第 12.8 节 练习"
+    }
+  ]
+}
