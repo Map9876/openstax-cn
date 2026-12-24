@@ -1,4 +1,4 @@
-// 架构 v7 门禁：CI 唯一调度器、事件驱动多角色接力、零汇报、大批量翻译、PR 自动合并
+// 架构 v8 门禁：多 NPC 互相监督接力、CI 仅静态检查/自动合并/记账、零签发脚本
 import fs from 'node:fs';
 
 const yml = fs.readFileSync('.cnb.yml', 'utf8');
@@ -32,100 +32,60 @@ const push = shared.get('push') || '';
 const npcEvent = shared.get('issue.comment@npc') || '';
 const prNpcEvent = shared.get('pull_request.comment@npc') || '';
 const merged = main.get('pull_request.merged') || '';
-const progressCron = [...main.entries()].find(([k]) => k.startsWith('"crontab: */10'))?.[1] || '';
+const cron10 = main.get('"crontab: */10 * * * *"') || '';
 const cfg = json('docs/ops/config.json');
-const docs = ['docs/ops/README.md', 'docs/guides/pm.md'].map(read);
-const progress = read('tools/progress.mjs');
-const gate = read('tools/dispatch-gate.mjs');
 
 const checks = [
   ['vscode 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(vscode)],
-  ['push 2 CPU', /runner:\s*\n\s*cpus:\s*2/.test(push)],
-  ['push fail-fast', /set -e/.test(push)],
-  ['push static checks', ['check-data', 'check-plan-docs', 'check-relay', 'check-site', 'check-site-catalog']
-    .every((n) => push.includes(`node tools/${n}.mjs`))],
-  ['single NPC gate', /key:\s*npc-issue-\$CNB_ISSUE_IID/.test(npcEvent)
-    && /wait:\s*false/.test(npcEvent) && /node tools\/dispatch-gate\.mjs/.test(npcEvent)
-    && /type:\s*npc:go/.test(npcEvent) && /noop/.test(prNpcEvent)
-    && !/type:\s*npc:go/.test(prNpcEvent)],
+  ['push 2 CPU + fail-fast + 5 checks', /runner:\s*\n\s*cpus:\s*2/.test(push) && /set -e/.test(push)
+    && ['check-data', 'check-plan-docs', 'check-relay', 'check-site', 'check-site-catalog']
+      .every((n) => push.includes(`node tools/${n}.mjs`))],
+  ['NPC issue/PR 评论互相 @ 且同锁去抖', /\*npc/.test(npcEvent)
+    && /type:\s*npc:go/.test(prNpcEvent)
+    && /key:\s*npc-issue-\$CNB_ISSUE_IID/.test(yml)
+    && /key:\s*npc-pr-\$CNB_PULL_REQUEST_IID/.test(yml)
+    && /wait:\s*true/.test(yml) && /cancel-in-wait:\s*true/.test(yml)
+    && !/dispatch-gate/.test(yml)],
   ['auto-merge gate', yml.includes('node tools/auto-merge.mjs')
     && yml.includes('OpenStax-cn-secrets')
     && /-\s*\*auto_merge/.test(main.get('pull_request') || '')
     && /\*auto_merge/.test(main.get('pull_request.mergeable') || '')],
-  ['merged + fallback progress', yml.includes('node tools/progress.mjs')
-    && /key:\s*npc-progress-sync/.test(yml)
-    && /wait:\s*true/.test(yml) && /timeout:\s*600/.test(yml)
-    && /\*progress/.test(merged) && /\*progress/.test(progressCron)],
-  ['no 5/15min polling', !/crontab: \*\/5 |crontab: \*\/15 |crontab: \*\/3 /.test(yml)],
-  ['supervisor watchdog', (() => {
-    const sup = cfg.supervisor || {};
-    const c = main.get('"crontab: */10 * * * *"') || '';
-    const api = main.get('api_trigger') || '';
-    return /key:\s*npc-supervisor/.test(yml) && /wait:\s*true/.test(yml)
-      && /node tools\/supervisor\.mjs/.test(yml)
-      && /\*supervisor/.test(c) && /\*supervisor/.test(api)
-      && sup.stale_minutes === 10 && sup.cooldown_minutes === 10
-      && sup.wake_marker === '【监督唤醒】';
-  })()],
-  ['config v7', cfg.issue_max_comments === 40
-    && cfg.relay_interval_minutes === 10 && cfg.auto_merge === true
-    && cfg.auto_merge_style === 'pull-request' && cfg.closeout_batch === true
-    && Number.isInteger(cfg.batch_size) && cfg.batch_size >= 12 && cfg.batch_size <= 20
-    && cfg.max_pages_per_run === cfg.batch_size
-    && Array.isArray(cfg.priority_books) && cfg.priority_books.length === 4],
-  ['multi-role relay', (() => {
+  ['merged -> progress 记账（不派工）', /\*?progress/.test(merged) && /node tools\/progress\.mjs/.test(merged)
+    && !/type:\s*npc:go/.test(merged)],
+  ['Overseer 保底巡检', /role:\s*Overseer/.test(cron10) && /type:\s*npc:go/.test(cron10)
+    && /crontab: \*\/10 \* \* \* \*/.test(yml)],
+  ['config v8', cfg.issue_max_comments === 40 && cfg.relay_interval_minutes === 10
+    && cfg.auto_merge === true && cfg.batch_size >= 12 && cfg.batch_size <= 20
+    && cfg.max_pages_per_run === cfg.batch_size && Array.isArray(cfg.priority_books)
+    && cfg.priority_books.length === 4],
+  ['multi-role supervision', (() => {
     const roles = [...settings.matchAll(/^\s*- name:\s*(\S+)/gm)].map((m) => m[1]);
-    return roles.length === 3 && roles.join(',') === 'Dispatcher,Translator,Closeout';
+    return roles.join(',') === 'Translator,Reviewer,Overseer,Closeout';
   })()],
-  ['zero-report rules', (() => {
+  ['接力而非汇报', (() => {
     const blocks = settings.split(/^\s*- name:\s*/m).slice(1);
-    return blocks.length === 3 && blocks.every((b) => /不评论|不写任何评论/.test(b)
-      && (/不 @|不写任何评论/.test(b)) && (/不手工合并 PR|不合并 PR/.test(b)));
+    return blocks.length === 4
+      && blocks.every((b) => /工作模式/.test(b) && /不写.*汇报/.test(b))
+      && settings.includes('【交接】') && settings.includes('【派工】') && settings.includes('【监督唤醒】');
   })()],
-  ['signed dispatch gate', /mainFile\('docs\/ops\/batches\.json'\)/.test(gate)
-    && /CNB_COMMENT_ID/.test(gate) && /dispatch_receipt/.test(gate)
-    && /npc-observability\/actions/.test(gate) && /match\.length\s*!==\s*1/.test(gate)
-    && /process\.exit\(1\)/.test(gate)],
-  ['event-driven rollover rule', docs.every((t) => t.includes('issue_max_comments') && t.includes('承接自 #'))
-    && /40/.test(read('docs/ops/README.md'))],
-  ['no state PRs / no crontab translator', !/crontab: \*\/5/.test(yml)
-    && !/crontab: \*\/15/.test(yml)
-    && !/type:\s*npc:go/.test(progressCron + merged)],
-  ['progress engine', /check-data/.test(progress) && /translated_pages/.test(progress)
-    && /saveJson\('docs\/ops\/queue\.json'/.test(progress)
-    && /saveJson\('docs\/ops\/heartbeat\.json'/.test(progress)
-    && /saveJson\('docs\/ops\/batches\.json'/.test(progress)
-    && /comment_count/.test(progress) && /state:\s*'closed'/.test(progress)
-    && /承接自 #/.test(progress) && /call\('POST', 'issues',/.test(progress)
-    && /work_mode:\s*true/.test(progress)
-    && /dispatch_receipt/.test(progress) && /npc-observability\/actions/.test(progress)
-    && /checkout', '-B', 'main', 'origin\/main'/.test(progress)
-    && /CNB_BUILD_WORKSPACE/.test(progress) && /spawnSync/.test(progress)
-    && /persistState\(\)/.test(progress)
-    && /【派工】/.test(progress)],
-  ['supervisor engine', /npc-observability\/actions/.test(read('tools/supervisor.mjs'))
-    && /build', 'get-build-logs/.test(read('tools/supervisor.mjs'))
-    && /work_mode:\s*false/.test(read('tools/supervisor.mjs'))
-    && /last_wake\.create_time/.test(read('tools/supervisor.mjs'))
-    && /docs\/ops\/supervisor\.json/.test(read('tools/supervisor.mjs'))
-    && /last_wake/.test(gate) && /wake_marker/.test(gate)
-    && /supervisor\.json/.test(gate)
-    && /build', 'get-build-logs/.test(gate)
-    && /x\.status === 'pending' \|\| x\.status === 'running'/.test(gate)
-    && /failedBuild/.test(gate) && /failedBuild/.test(read('tools/supervisor.mjs'))
-    && /allWakesFailed/.test(read('tools/supervisor.mjs'))],
-  ['whole-site discovery', /scripts\/discover-site\.mjs --all/.test(yml)
-    && /crontab: 0 4 /.test(yml)
+  ['无签发/监督脚本', !fs.existsSync('tools/dispatch-gate.mjs') && !fs.existsSync('tools/supervisor.mjs')
+    && !fs.existsSync('docs/ops/supervisor.json')],
+  ['progress 只记账不唤醒 NPC', /check-data/.test(read('tools/progress.mjs'))
+    && /translated_pages/.test(read('tools/progress.mjs'))
+    && /saveJson\('docs\/ops\/queue\.json'/.test(read('tools/progress.mjs'))
+    && /saveJson\('docs\/ops\/heartbeat\.json'/.test(read('tools/progress.mjs'))
+    && /承接自 #/.test(read('tools/progress.mjs'))
+    && /state:\s*'closed'/.test(read('tools/progress.mjs'))
+    && !/work_mode:\s*true/.test(read('tools/progress.mjs'))
+    && !/【派工】/.test(read('tools/progress.mjs'))],
+  ['site discovery', /scripts\/discover-site\.mjs --all/.test(yml) && /crontab: 0 4 /.test(yml)
     && fs.existsSync('data/registry/site-catalog.json')
     && /content\?\.book\?\.tree/.test(read('scripts/discover-site.mjs'))],
-  ['queue state', (() => { const q = json('docs/ops/queue.json'); return q.version === 7 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue'); })()],
-  ['heartbeat state', (() => { const h = json('docs/ops/heartbeat.json'); return ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k)); })()],
-  ['supervisor state', (() => { const s = json('docs/ops/supervisor.json'); return s && typeof s === 'object'; })()],
-  ['rollover batches', (() => {
-    const b = json('docs/ops/batches.json');
-    const counts = {};
-    for (const x of [...(b.completed || []), ...(b.pending || [])]) counts[x.issue] = (counts[x.issue] || 0) + 1;
-    return Object.keys(counts).length <= 6;
+  ['queue / heartbeat state', (() => {
+    const q = json('docs/ops/queue.json');
+    const h = json('docs/ops/heartbeat.json');
+    return q.version === 7 && Object.hasOwn(q, 'current') && Object.hasOwn(q, 'issue')
+      && ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k));
   })()],
   ['batch state', (() => {
     const b = json('docs/ops/batches.json');
