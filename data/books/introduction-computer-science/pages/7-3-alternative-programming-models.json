@@ -1,0 +1,599 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "7-3-alternative-programming-models",
+  "title": {
+    "en": "7.3 Alternative Programming Models",
+    "zh": "7.3 替代编程模型"
+  },
+  "chapter": "",
+  "chapter_title": "7 High-Level Programming Languages",
+  "unit": "Designing and Developing Software Solutions",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/7-3-alternative-programming-models",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-3-alternative-programming-models",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.3 Alternative Programming Models</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.3 替代编程模型</span></h2>",
+      "text_en": " 7.3 Alternative Programming Models",
+      "text_zh": "7.3 替代编程模型"
+    },
+    {
+      "id": "page_4169835b-d471-4ce7-9247-71e7867cb509_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_4169835b-d471-4ce7-9247-71e7867cb509_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Alternative Programming Models</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_4169835b-d471-4ce7-9247-71e7867cb509_titlecreatedbycookbook\" data-rex-keep=\"true\"><span data-type=\"\" itemprop=\"\" class=\"os-text\">7.3 替代编程模型</span></h2>",
+      "text_en": "7.3 Alternative Programming Models",
+      "text_zh": "7.3 替代编程模型"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\"><span class=\"os-text\">学习目标</span></h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Discuss characteristics of functional programming</li>\n    <li>Explain characteristics of declarative programming</li>\n    <li>Distinguish the characteristics of object-oriented programming</li>\n    <li>Explain HLL constructs used to support concurrency and parallelism</li>\n    <li>Summarize when to use scripting languages</li></ul>",
+      "zh": "<ul id=\"list-00001\">\n <li>讨论函数式编程的特征</li>\n <li>解释声明式编程的特征</li>\n <li>区分面向对象编程的特征</li>\n <li>解释高级语言中支持并发与并行的构造</li>\n <li>总结何时使用脚本语言</li></ul>",
+      "text_en": "Discuss characteristics of functional programming Explain characteristics of declarative programming Distinguish the characteristics of object-oriented programming Explain HLL constructs used to support concurrency and parallelism Summarize when to use scripting languages",
+      "text_zh": "讨论函数式编程的特征 解释声明式编程的特征 区分面向对象编程的特征 解释高级语言中支持并发与并行的构造 总结何时使用脚本语言"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">As we have learned, HLLs can be classified into various paradigms, two of which are imperative and declarative. There are other paradigms that fall within these major categories. Some worth investigating are functional programming, declarative programming, object-oriented programming, and parallel programming utilizing concurrency.</p>",
+      "zh": "如我们所知，高级语言可归入各种范式，其中两类是命令式和声明式。还有一些范式属于这两大类之下。值得考察的包括函数式编程、声明式编程、面向对象编程，以及利用并发的并行编程。",
+      "text_en": "As we have learned, HLLs can be classified into various paradigms, two of which are imperative and declarative. There are other paradigms that fall within these major categories. Some worth investigating are functional programming, declarative programming, object-oriented programming, and parallel programming utilizing concurrency.",
+      "text_zh": "如我们所知，高级语言可归入各种范式，其中两类是命令式和声明式。还有一些范式属于这两大类之下。值得考察的包括函数式编程、声明式编程、面向对象编程，以及利用并发的并行编程。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Functional Programming</h3>",
+      "zh": "<h3 data-type=\"title\"><span class=\"os-text\">函数式编程</span></h3>",
+      "text_en": "Functional Programming",
+      "text_zh": "函数式编程"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In 1930, Alonzo Church developed the <em data-effect=\"italics\">lambda calculus</em> model of computing, which got its name from the Greek letter lambda (λ). In this model, each parameter was introduced by the lambda symbol and computation was performed by placing parameters into <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"e\">expression</span>s in the same way that high-level programs transfer <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"a\">argument</span>s to <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"f\">function</span>s. <a href=\"7-3-alternative-programming-models#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 7.20\">Figure 7.20</a> highlights various HLLs.</p>",
+      "zh": "1930 年，阿隆佐·丘奇（Alonzo Church）提出了 λ 演算计算模型，其名称源自希腊字母 lambda（λ）。在该模型中，每个参数都由 lambda 符号引入，计算通过将参数放入表达式来完成，方式与现代高级程序把实参传给函数相同。图 7.20 突出展示了各种高级语言。",
+      "text_en": "In 1930, Alonzo Church developed the lambda calculus model of computing, which got its name from the Greek letter lambda (λ). In this model, each parameter was introduced by the lambda symbol and computation was performed by placing parameters into expression s in the same way that high-level programs transfer argument s to function s. Figure 7.20 highlights various HLLs.",
+      "text_zh": "1930 年，阿隆佐·丘奇（Alonzo Church）提出了 λ 演算计算模型，其名称源自希腊字母 lambda（λ）。在该模型中，每个参数都由 lambda 符号引入，计算通过将参数放入表达式来完成，方式与现代高级程序把实参传给函数相同。图 7.20 突出展示了各种高级语言。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Programming hierarchy. Imperative (divided into Procedural (divided into FORTRAN, COBOL) and Object oriented (divided into Java, C++) and Declarative (divided into Logic (divided into Prolog, Loglan) and Functional (divided into Haskell, Erlang).\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Programming hierarchy. Imperative (divided into Procedural (divided into FORTRAN, COBOL) and Object oriented (divided into Java, C++) and Declarative (divided into Logic (divided into Prolog, Loglan) and Functional (divided into Haskell, Erlang).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e1d181966937bf79f7c2ffaa6e56137354ec1cfa\" data-media-type=\"image/jpeg\" alt=\"Programming hierarchy. Imperative (divided into Procedural (divided into FORTRAN, COBOL) and Object oriented (divided into Java, C++) and Declarative (divided into Logic (divided into Prolog, Loglan) and Functional (divided into Haskell, Erlang).\" width=\"846\" height=\"527\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e1d181966937bf79f7c2ffaa6e56137354ec1cfa\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.20</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Functional programming languages can be differentiated by their paradigms. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"函数式编程语言可依据其范式加以区分。\">\n <button type=\"button\" aria-label=\"点击放大图片：函数式编程语言可依据其范式加以区分。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e1d181966937bf79f7c2ffaa6e56137354ec1cfa\" data-media-type=\"image/jpeg\" alt=\"函数式编程语言可依据其范式加以区分。\" width=\"846\" height=\"527\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e1d181966937bf79f7c2ffaa6e56137354ec1cfa\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.20</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">函数式编程语言可依据其范式加以区分。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.20 Functional programming languages can be differentiated by their paradigms. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 7.20 函数式编程语言可依据其范式加以区分。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Functional Programming Concepts</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">函数式编程概念</span></h4>",
+      "text_en": "Functional Programming Concepts",
+      "text_zh": "函数式编程概念"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">The functional programming model’s key concept is that programs are constructed by composing functions and applying them. A <span data-type=\"term\" id=\"term-00005\" group-by=\"p\">pure function</span> is one that will <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"r\">return</span> the same result every time given the same arguments, and there is no reading of shared mutable state. In this context, <span data-type=\"term\" id=\"term-00007\" group-by=\"s\">shared data</span> means that the data is available to multiple program locations or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00008\" group-by=\"s\">scope</span>s, <span data-type=\"term\" id=\"term-00009\" group-by=\"s\">state</span> represents data that are remembered over time, and <span data-type=\"term\" id=\"term-00010\" group-by=\"m\">mutable</span> means it is changeable. If the data used by the function is shared mutable, it is possible to return different results for the same arguments. A pure function may not have any side effects, meaning it cannot modify any state that is not local to it. For this reason, functional programs do not have <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"a\">assignment statement</span>s, which is also known as referential transparency.</p>",
+      "zh": "函数式编程模型的核心思想是：程序通过组合函数并应用函数来构造。纯函数是指给定相同参数每次都返回相同结果，且不读取共享可变状态的函数。在此语境下，共享数据指可供多个程序位置或作用域访问的数据；状态指随时间被记住的数据；可变指可改变。若函数使用的数据是共享可变的，则相同参数可能返回不同结果。纯函数不得有任何副作用，即不能修改非其局部的状态。因此，函数式程序没有赋值语句，这也称为引用透明性。",
+      "text_en": "The functional programming model’s key concept is that programs are constructed by composing functions and applying them. A pure function is one that will return the same result every time given the same arguments, and there is no reading of shared mutable state. In this context, shared data means that the data is available to multiple program locations or scope s, state represents data that are remembered over time, and mutable means it is changeable. If the data used by the function is shared mutable, it is possible to return different results for the same arguments. A pure function may not have any side effects, meaning it cannot modify any state that is not local to it. For this reason, functional programs do not have assignment statement s, which is also known as referential transparency.",
+      "text_zh": "函数式编程模型的核心思想是：程序通过组合函数并应用函数来构造。纯函数是指给定相同参数每次都返回相同结果，且不读取共享可变状态的函数。在此语境下，共享数据指可供多个程序位置或作用域访问的数据；状态指随时间被记住的数据；可变指可改变。若函数使用的数据是共享可变的，则相同参数可能返回不同结果。纯函数不得有任何副作用，即不能修改非其局部的状态。因此，函数式程序没有赋值语句，这也称为引用透明性。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Functional Programming Assessment</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">函数式编程评估</span></h4>",
+      "text_en": "Functional Programming Assessment",
+      "text_zh": "函数式编程评估"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Object-Oriented Programming</h3>",
+      "zh": "<h3 data-type=\"title\"><span class=\"os-text\">面向对象编程</span></h3>",
+      "text_en": "Object-Oriented Programming",
+      "text_zh": "面向对象编程"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">A number of imperative languages are considered object oriented, and most modern HLLs support this paradigm to some degree. Its basic characteristic is to design software around the concept of a <span data-type=\"term\" id=\"term-00019\" group-by=\"c\">class</span>, which is the blueprint from which objects are constructed. Constructing an object is known as <span data-type=\"term\" id=\"term-00020\" group-by=\"i\">instantiation</span> or building an instance of a class. Objects are made up of attributes (characteristics) and behaviors (methods or functions).</p>",
+      "zh": "若干命令式语言被认为是面向对象的，大多数现代高级语言也在某种程度上支持这一范式。其基本特征是以类（构造对象所用的蓝图）的概念来设计软件。构造对象称为实例化，即建立类的一个实例。对象由属性（特征）和行为（方法或函数）组成。",
+      "text_en": "A number of imperative languages are considered object oriented, and most modern HLLs support this paradigm to some degree. Its basic characteristic is to design software around the concept of a class , which is the blueprint from which objects are constructed. Constructing an object is known as instantiation or building an instance of a class. Objects are made up of attributes (characteristics) and behaviors (methods or functions).",
+      "text_zh": "若干命令式语言被认为是面向对象的，大多数现代高级语言也在某种程度上支持这一范式。其基本特征是以类（构造对象所用的蓝图）的概念来设计软件。构造对象称为实例化，即建立类的一个实例。对象由属性（特征）和行为（方法或函数）组成。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">The three main principles of OOP are encapsulation, inheritance, and polymorphism, which provide a very high capability of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"a\">abstraction</span>. With <span data-type=\"term\" id=\"term-00022\" group-by=\"e\">encapsulation</span>, the attributes and behaviors of classes and objects are self-contained and go along with them throughout their lifetime. It also means that internal implementation is hidden from outside the class or object. In <span data-type=\"term\" id=\"term-00023\" group-by=\"i\">inheritance</span>, objects take on specified attributes from their ancestors. An example is that a Dog object inherits from an Animal parent object. Polymorphism means that behaviors that are inherited may perform in different ways that depend upon their context. A Dog is an Animal object and makes noise. A Snake is also an Animal object that makes noise—a different noise.</p>",
+      "zh": "面向对象编程的三项主要原则是封装、继承和多态，它们提供了很强的抽象能力。借助封装，类与对象的属性和行为自包含，并在其整个生命周期内相伴，同时内部实现对类或对象外部隐藏。在继承中，对象从祖先获得指定的属性，例如 Dog 对象继承自 Animal 父对象。多态意味着继承而来的行为可依据上下文以不同方式执行：Dog 是 Animal 对象，会发出叫声；Snake 也是会发出叫声的 Animal 对象，但叫声不同。",
+      "text_en": "The three main principles of OOP are encapsulation, inheritance, and polymorphism, which provide a very high capability of abstraction . With encapsulation , the attributes and behaviors of classes and objects are self-contained and go along with them throughout their lifetime. It also means that internal implementation is hidden from outside the class or object. In inheritance , objects take on specified attributes from their ancestors. An example is that a Dog object inherits from an Animal parent object. Polymorphism means that behaviors that are inherited may perform in different ways that depend upon their context. A Dog is an Animal object and makes noise. A Snake is also an Animal object that makes noise—a different noise.",
+      "text_zh": "面向对象编程的三项主要原则是封装、继承和多态，它们提供了很强的抽象能力。借助封装，类与对象的属性和行为自包含，并在其整个生命周期内相伴，同时内部实现对类或对象外部隐藏。在继承中，对象从祖先获得指定的属性，例如 Dog 对象继承自 Animal 父对象。多态意味着继承而来的行为可依据上下文以不同方式执行：Dog 是 Animal 对象，会发出叫声；Snake 也是会发出叫声的 Animal 对象，但叫声不同。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">The degree to which an HLL conforms to these principles measures how object oriented it is. Java and C# are fully object oriented. C/C++ is a hybrid of procedural characteristics and OOP characteristics. Languages such as Python, JavaScript, and PHP partially ascribe to these characteristics. Therefore, they are sometimes referred to as object based.</p>",
+      "zh": "一门高级语言遵循这些原则的程度，衡量了它的面向对象程度。Java 和 C# 是完全面向对象的；C/C++ 是过程式特征与 OOP 特征的混合；Python、JavaScript 和 PHP 等语言部分具备这些特征，因此有时被称为基于对象的语言。",
+      "text_en": "The degree to which an HLL conforms to these principles measures how object oriented it is. Java and C# are fully object oriented. C/C++ is a hybrid of procedural characteristics and OOP characteristics. Languages such as Python, JavaScript, and PHP partially ascribe to these characteristics. Therefore, they are sometimes referred to as object based.",
+      "text_zh": "一门高级语言遵循这些原则的程度，衡量了它的面向对象程度。Java 和 C# 是完全面向对象的；C/C++ 是过程式特征与 OOP 特征的混合；Python、JavaScript 和 PHP 等语言部分具备这些特征，因此有时被称为基于对象的语言。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Encapsulation</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">封装</span></h4>",
+      "text_en": "Encapsulation",
+      "text_zh": "封装"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">OOP languages contain features to implement encapsulation; they are self-contained and enable data hiding. These features include scope rules, for example, defining variables and methods within classes and using <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"a\">access modifier</span>s.</p>",
+      "zh": "OOP 语言包含实现封装的特性，这些特性自包含并支持数据隐藏，包括作用域规则，例如在类中定义变量与方法以及使用访问修饰符。",
+      "text_en": "OOP languages contain features to implement encapsulation; they are self-contained and enable data hiding. These features include scope rules, for example, defining variables and methods within classes and using access modifier s.",
+      "text_zh": "OOP 语言包含实现封装的特性，这些特性自包含并支持数据隐藏，包括作用域规则，例如在类中定义变量与方法以及使用访问修饰符。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Object-oriented languages often have constructors, and some have destructors which support encapsulation. A <span data-type=\"term\" id=\"term-00025\" group-by=\"c\">constructor</span> is a specialized method that is called upon to instantiate the object. Very often, constructors have parameters which can be used to initialize the values of the attributes with arguments that are passed to them so that the variables are not directly accessed or assigned to. A <span data-type=\"term\" id=\"term-00026\" group-by=\"d\">destructor</span> is used to destroy the instantiated object and recover its memory as in C++. Java and modern HLLs have a background running program for <span data-type=\"term\" id=\"term-00027\" group-by=\"g\">garbage collection</span> that automatically destroys objects and recovers memory when there are no longer any references to them in the code.</p>",
+      "zh": "面向对象语言通常有构造函数，有些还有析构函数，二者支持封装。构造函数是实例化对象时调用的特殊方法，常带有参数，可用传入的实参初始化属性值，从而无需直接访问或赋值变量。析构函数用于销毁已实例化对象并回收其内存，如 C++ 中那样。Java 和现代高级语言则有后台运行的垃圾回收程序，当代码中不再有对对象的引用时自动销毁对象并回收内存。",
+      "text_en": "Object-oriented languages often have constructors, and some have destructors which support encapsulation. A constructor is a specialized method that is called upon to instantiate the object. Very often, constructors have parameters which can be used to initialize the values of the attributes with arguments that are passed to them so that the variables are not directly accessed or assigned to. A destructor is used to destroy the instantiated object and recover its memory as in C++. Java and modern HLLs have a background running program for garbage collection that automatically destroys objects and recovers memory when there are no longer any references to them in the code.",
+      "text_zh": "面向对象语言通常有构造函数，有些还有析构函数，二者支持封装。构造函数是实例化对象时调用的特殊方法，常带有参数，可用传入的实参初始化属性值，从而无需直接访问或赋值变量。析构函数用于销毁已实例化对象并回收其内存，如 C++ 中那样。Java 和现代高级语言则有后台运行的垃圾回收程序，当代码中不再有对对象的引用时自动销毁对象并回收内存。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">They also employ the use of methods to both set and return the values in variables so that they are not directly accessed. Data hiding is further enabled in some modern HLLs such as Java. This engages a background running process for garbage collection that automatically destroys objects and recovers memory when there are no longer any references to them in the code.</p>",
+      "zh": "它们还使用方法既设置又返回变量中的值，从而避免直接访问。数据隐藏在 Java 等某些现代高级语言中进一步实现：通过后台运行的垃圾回收进程，当代码中不再有对对象的引用时自动销毁对象并回收内存。",
+      "text_en": "They also employ the use of methods to both set and return the values in variables so that they are not directly accessed. Data hiding is further enabled in some modern HLLs such as Java. This engages a background running process for garbage collection that automatically destroys objects and recovers memory when there are no longer any references to them in the code.",
+      "text_zh": "它们还使用方法既设置又返回变量中的值，从而避免直接访问。数据隐藏在 Java 等某些现代高级语言中进一步实现：通过后台运行的垃圾回收进程，当代码中不再有对对象的引用时自动销毁对象并回收内存。"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Data hiding is one of the main objectives of OOP that falls under encapsulation. Its purpose is to address the details of implementation in a class or object that are irrelevant to users of the class or object. They need only know how to use them; therefore, the details are hidden and provide only what is necessary in its <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"p\">public interface</span>.</p>",
+      "zh": "数据隐藏是 OOP 在封装之下的一项主要目标，其目的在于处理类或对象中与使用者无关的实现细节。使用者只需知道如何使用，因此这些细节被隐藏，仅提供公共接口中必要的内容。",
+      "text_en": "Data hiding is one of the main objectives of OOP that falls under encapsulation. Its purpose is to address the details of implementation in a class or object that are irrelevant to users of the class or object. They need only know how to use them; therefore, the details are hidden and provide only what is necessary in its public interface .",
+      "text_zh": "数据隐藏是 OOP 在封装之下的一项主要目标，其目的在于处理类或对象中与使用者无关的实现细节。使用者只需知道如何使用，因此这些细节被隐藏，仅提供公共接口中必要的内容。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">Most OOP languages have the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"k\">keyword</span>s public and private. They are used to mark the visibility and access to attributes and methods by areas of code that are outside the class code itself. We call them access modifiers. A <span data-type=\"term\" id=\"term-00030\" group-by=\"m\">member</span> is an attribute or method that is encapsulated within a class or object. A public member is part of the public interface, and a private member is hidden. The following Java code is an abridged class definition that demonstrates the concept:</p>",
+      "zh": "大多数 OOP 语言都有关键字 public 和 private，用于标记类代码之外的代码区域对属性与方法的可见性和访问权限，我们称之为访问修饰符。成员是封装在类或对象中的属性或方法：public 成员属于公共接口，private 成员则被隐藏。以下 Java 代码是一个展示该概念的简略类定义：",
+      "text_en": "Most OOP languages have the keyword s public and private. They are used to mark the visibility and access to attributes and methods by areas of code that are outside the class code itself. We call them access modifiers. A member is an attribute or method that is encapsulated within a class or object. A public member is part of the public interface, and a private member is hidden. The following Java code is an abridged class definition that demonstrates the concept:",
+      "text_zh": "大多数 OOP 语言都有关键字 public 和 private，用于标记类代码之外的代码区域对属性与方法的可见性和访问权限，我们称之为访问修饰符。成员是封装在类或对象中的属性或方法：public 成员属于公共接口，private 成员则被隐藏。以下 Java 代码是一个展示该概念的简略类定义："
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Inheritance</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">继承</span></h4>",
+      "text_en": "Inheritance",
+      "text_zh": "继承"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\"><a href=\"7-3-alternative-programming-models#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 7.21\">Figure 7.21</a> illustrates the implementation of <span data-type=\"term\" id=\"term-00031\" group-by=\"s\">single inheritance</span>, the methodology used by most modern OOP HLLs. Classes and objects can inherit from only one parent.</p>",
+      "zh": "图 7.21 展示了单继承的实现，这是大多数现代 OOP 高级语言采用的方法：类与对象只能从一个父级继承。",
+      "text_en": "Figure 7.21 illustrates the implementation of single inheritance , the methodology used by most modern OOP HLLs. Classes and objects can inherit from only one parent.",
+      "text_zh": "图 7.21 展示了单继承的实现，这是大多数现代 OOP 高级语言采用的方法：类与对象只能从一个父级继承。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of single inheritance.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of single inheritance.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0fbcbf8addfa956c3db3c4bd07e1dc3277204de2\" data-media-type=\"image/jpeg\" alt=\"Screenshot of single inheritance.\" width=\"1300\" height=\"546\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0fbcbf8addfa956c3db3c4bd07e1dc3277204de2\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.21</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This UML diagram shows single inheritance in Java. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"该统一建模语言（UML）图展示了 Java 中的单继承。\">\n <button type=\"button\" aria-label=\"点击放大图片：该统一建模语言（UML）图展示了 Java 中的单继承。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0fbcbf8addfa956c3db3c4bd07e1dc3277204de2\" data-media-type=\"image/jpeg\" alt=\"该统一建模语言（UML）图展示了 Java 中的单继承。\" width=\"1300\" height=\"546\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0fbcbf8addfa956c3db3c4bd07e1dc3277204de2\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.21</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">该统一建模语言（UML）图展示了 Java 中的单继承。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.21 This UML diagram shows single inheritance in Java. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 7.21 该统一建模语言（UML）图展示了 Java 中的单继承。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">We refer to the parent class as the <span data-type=\"term\" id=\"term-00032\" group-by=\"s\">superclass</span> in an inheritance relationship and the child classes as a <span data-type=\"term\" id=\"term-00033\" group-by=\"s\">subclass</span> which contains the attributes and methods of its parent class. In this illustration, all the Vehicle attributes are inherited by the Car and the other subclasses with the same exact access modifiers. The same is true of all the methods.</p>",
+      "zh": "在继承关系中，我们把父类称为超类，把子类称为子类（subclass），子类包含其父类的属性和方法。此例中，所有 Vehicle 属性都由 Car 及其他子类以完全相同的访问修饰符继承，所有方法亦如此。",
+      "text_en": "We refer to the parent class as the superclass in an inheritance relationship and the child classes as a subclass which contains the attributes and methods of its parent class. In this illustration, all the Vehicle attributes are inherited by the Car and the other subclasses with the same exact access modifiers. The same is true of all the methods.",
+      "text_zh": "在继承关系中，我们把父类称为超类，把子类称为子类（subclass），子类包含其父类的属性和方法。此例中，所有 Vehicle 属性都由 Car 及其他子类以完全相同的访问修饰符继承，所有方法亦如此。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">Only C++ implements <span data-type=\"term\" id=\"term-00034\" group-by=\"m\">multiple inheritance</span>, inheriting attributes and methods of more than one parent. This concept is exceedingly messy and can cause major problems in implementation. An example is where both parents have a method of the same name and it cannot be specified which one is inherited or overridden. To implement behavior that is shared from multiple parent classes, Java introduced the interface, which can be implemented in C++ to solve multiple inheritance issues.</p>",
+      "zh": "只有 C++ 实现了多重继承，即可从多个父级继承属性和方法。这一概念极为混乱，可能引发严重的实现问题，例如两个父级都有同名方法，无法指明继承或重写哪一个。为实现从多个父类共享行为，Java 引入了接口；在 C++ 中也可通过接口解决多重继承问题。",
+      "text_en": "Only C++ implements multiple inheritance , inheriting attributes and methods of more than one parent. This concept is exceedingly messy and can cause major problems in implementation. An example is where both parents have a method of the same name and it cannot be specified which one is inherited or overridden. To implement behavior that is shared from multiple parent classes, Java introduced the interface, which can be implemented in C++ to solve multiple inheritance issues.",
+      "text_zh": "只有 C++ 实现了多重继承，即可从多个父级继承属性和方法。这一概念极为混乱，可能引发严重的实现问题，例如两个父级都有同名方法，无法指明继承或重写哪一个。为实现从多个父类共享行为，Java 引入了接口；在 C++ 中也可通过接口解决多重继承问题。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">An <span data-type=\"term\" id=\"term-00035\" group-by=\"i\">interface</span> resembles a class definition, but it is a collection of methods only. These methods are constructed as abstract methods. An <span data-type=\"term\" id=\"term-00036\" group-by=\"a\">abstract method</span> is declared without a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00037\" group-by=\"c\">code block</span> for implementation. A class can use one or more interfaces. The following is a Java class definition that makes use of an interface:</p>",
+      "zh": "接口类似类定义，但只包含方法的集合，这些方法构造为抽象方法。抽象方法声明时没有供实现的代码块。一个类可以使用一个或多个接口。以下是一个使用接口的 Java 类定义：",
+      "text_en": "An interface resembles a class definition, but it is a collection of methods only. These methods are constructed as abstract methods. An abstract method is declared without a code block for implementation. A class can use one or more interfaces. The following is a Java class definition that makes use of an interface:",
+      "text_zh": "接口类似类定义，但只包含方法的集合，这些方法构造为抽象方法。抽象方法声明时没有供实现的代码块。一个类可以使用一个或多个接口。以下是一个使用接口的 Java 类定义："
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Polymorphism</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">多态</span></h4>",
+      "text_en": "Polymorphism",
+      "text_zh": "多态"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">OOP Assessment</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">OOP 评估</span></h4>",
+      "text_en": "OOP Assessment",
+      "text_zh": "OOP 评估"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Remember that some languages like Java and C# are completely object-oriented; some like C++ are hybrids of procedural and object-oriented, and some are on the path toward complete object-oriented like JavaScript, PHP, and Python. Any assessment of the object-oriented paradigm must be taken in the context of where a particular language is on the scale of object orientation.</p>",
+      "zh": "请记住，Java 和 C# 等语言是完全面向对象的；C++ 等是过程式与面向对象的混合；JavaScript、PHP 和 Python 等则正在走向完全面向对象。对面向对象范式的任何评估，都必须结合特定语言在面向对象程度标尺上的位置来看待。",
+      "text_en": "Remember that some languages like Java and C# are completely object-oriented; some like C++ are hybrids of procedural and object-oriented, and some are on the path toward complete object-oriented like JavaScript, PHP, and Python. Any assessment of the object-oriented paradigm must be taken in the context of where a particular language is on the scale of object orientation.",
+      "text_zh": "请记住，Java 和 C# 等语言是完全面向对象的；C++ 等是过程式与面向对象的混合；JavaScript、PHP 和 Python 等则正在走向完全面向对象。对面向对象范式的任何评估，都必须结合特定语言在面向对象程度标尺上的位置来看待。"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">OOP advantages:</p>",
+      "zh": "OOP 的优点：",
+      "text_en": "OOP advantages:",
+      "text_zh": "OOP 的优点："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li>Strong <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"a\">abstraction</span> with the ability to reuse code efficiently</li>\n    <li>Improved software development productivity and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00044\" group-by=\"m\">maintainability</span></li>\n    <li>Faster software development, thus lower cost of development as it is very efficient for parallel development</li>\n    <li>Adapts well to <span data-type=\"term\" id=\"term-00045\" group-by=\"p\">parallelism</span>, where programs can have more than one part of the code running simultaneously</li>\n    <li>More consistent software—dynamic method binding producing polymorphism are a mandate that subclasses implement the same behaviors with differences</li></ul>",
+      "zh": "<ul id=\"list-00002\">\n <li>强大的抽象能力，能够高效复用代码</li>\n <li>提高软件开发生产率与可维护性</li>\n <li>加快软件开发，从而降低成本，因为非常有利于并行开发</li>\n <li>很好地适应并行性，即程序中可有多部分代码同时运行</li>\n <li>软件更一致——产生多态的动态方法绑定要求各子类实现具有相同行为但有所差异</li></ul>",
+      "text_en": "Strong abstraction with the ability to reuse code efficiently Improved software development productivity and maintainability Faster software development, thus lower cost of development as it is very efficient for parallel development Adapts well to parallelism , where programs can have more than one part of the code running simultaneously More consistent software—dynamic method binding producing polymorphism are a mandate that subclasses implement the same behaviors with differences",
+      "text_zh": "强大的抽象能力，能够高效复用代码 提高软件开发生产率与可维护性 加快软件开发，从而降低成本，因为非常有利于并行开发 很好地适应并行性，即程序中可有多部分代码同时运行 软件更一致——产生多态的动态方法绑定要求各子类实现具有相同行为但有所差异"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">OOP disadvantages:</p>",
+      "zh": "OOP 的缺点：",
+      "text_en": "OOP disadvantages:",
+      "text_zh": "OOP 的缺点："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>Steep learning curve to master OOP</li>\n    <li>Program creation can be complex</li>\n    <li>Slower execution due to more generated instructions by the compiler</li></ul>",
+      "zh": "<ul id=\"list-00003\">\n <li>掌握 OOP 的学习曲线陡峭</li>\n <li>程序创建可能较为复杂</li>\n <li>编译器生成更多指令，导致执行较慢</li></ul>",
+      "text_en": "Steep learning curve to master OOP Program creation can be complex Slower execution due to more generated instructions by the compiler",
+      "text_zh": "掌握 OOP 的学习曲线陡峭 程序创建可能较为复杂 编译器生成更多指令，导致执行较慢"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Concurrency and Parallel Programming</h3>",
+      "zh": "<h3 data-type=\"title\"><span class=\"os-text\">并发与并行编程</span></h3>",
+      "text_en": "Concurrency and Parallel Programming",
+      "text_zh": "并发与并行编程"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">A process, or thread, is an active execution context, meaning that it is an executable code block. The ability of an application to multitask is called concurrency. When an application can <span data-type=\"term\" id=\"term-00048\" group-by=\"m\">multitask</span>, it can process more than one task at the same time. It is the case of their executions overlapping in time. In concurrency we have the illusion of simultaneous execution. A single core CPU can only run one task at a time while the processor rapidly switches between concurrent processes, thus creating the illusion. We refer to the executable unit as a <span data-type=\"term\" id=\"term-00049\" group-by=\"t\">thread of control</span> because the processor is controlling which thread is executing at a designated time.</p>",
+      "zh": "进程或线程是活动的执行上下文，即一段可执行代码块。应用程序同时处理多项任务的能力称为并发。当应用程序能够多任务处理时，它可在同一时间处理多项任务，其执行在时间上重叠。并发带来的是同时执行的错觉：单核 CPU 一次只能运行一项任务，但处理器在并发进程之间快速切换，从而制造这种错觉。我们把可执行单元称为控制线程，因为处理器控制着在指定时刻执行哪个线程。",
+      "text_en": "A process, or thread, is an active execution context, meaning that it is an executable code block. The ability of an application to multitask is called concurrency. When an application can multitask , it can process more than one task at the same time. It is the case of their executions overlapping in time. In concurrency we have the illusion of simultaneous execution. A single core CPU can only run one task at a time while the processor rapidly switches between concurrent processes, thus creating the illusion. We refer to the executable unit as a thread of control because the processor is controlling which thread is executing at a designated time.",
+      "text_zh": "进程或线程是活动的执行上下文，即一段可执行代码块。应用程序同时处理多项任务的能力称为并发。当应用程序能够多任务处理时，它可在同一时间处理多项任务，其执行在时间上重叠。并发带来的是同时执行的错觉：单核 CPU 一次只能运行一项任务，但处理器在并发进程之间快速切换，从而制造这种错觉。我们把可执行单元称为控制线程，因为处理器控制着在指定时刻执行哪个线程。"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">In parallelism, programs can have more than one thread of control running at the same time. This is possible only if we have multiple or multicore processors which allow us to produce simultaneous execution. We must program for both concurrency and parallelism in the same way because the execution logic is the same, only the physical hardware is different. The process of coding for these environments is concurrent programming or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00051\" group-by=\"p\">parallel programming</span> in which a thread can be thought of as an abstraction of a physical processor.</p>",
+      "zh": "在并行中，程序可同时运行多个控制线程。这只有在拥有多个或多个核心的处理器时才可能，因为它们能产生真正的同时执行。我们必须以相同方式为并发和并行编程，因为执行逻辑相同，只是物理硬件不同。针对这些环境编写代码的过程称为并发编程或并行编程，其中线程可视为物理处理器的抽象。",
+      "text_en": "In parallelism, programs can have more than one thread of control running at the same time. This is possible only if we have multiple or multicore processors which allow us to produce simultaneous execution. We must program for both concurrency and parallelism in the same way because the execution logic is the same, only the physical hardware is different. The process of coding for these environments is concurrent programming or parallel programming in which a thread can be thought of as an abstraction of a physical processor.",
+      "text_zh": "在并行中，程序可同时运行多个控制线程。这只有在拥有多个或多个核心的处理器时才可能，因为它们能产生真正的同时执行。我们必须以相同方式为并发和并行编程，因为执行逻辑相同，只是物理硬件不同。针对这些环境编写代码的过程称为并发编程或并行编程，其中线程可视为物理处理器的抽象。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Race Conditions</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">竞态条件</span></h4>",
+      "text_en": "Race Conditions",
+      "text_zh": "竞态条件"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">When the condition of a program and its behaviors are not synchronized, a <span data-type=\"term\" id=\"term-00052\" group-by=\"r\">race condition</span> occurs. Race conditions are all about timing because anomalies can occur when we do not know which process will finish first or which part of the program is currently executing. We can exert control over when a process pauses or ends in the run-until-blocked scenario where some mechanism pauses a thread. This situation is not always a negative one; race conditions can sometimes be positive by allowing multithreading to compete unchecked for processor attention.</p>",
+      "zh": "当程序的状态与其行为未同步时，就会发生竞态条件。竞态条件全关乎时序：我们不知道哪个进程会先结束，或程序哪一部分当前正在执行，就可能出现异常。在“运行至阻塞”场景中，某种机制暂停一个线程，我们可以控制进程何时暂停或结束。这种情况并不总是负面的：竞态条件有时也能让多线程无约束地竞争处理器注意力，从而带来正面效果。",
+      "text_en": "When the condition of a program and its behaviors are not synchronized, a race condition occurs. Race conditions are all about timing because anomalies can occur when we do not know which process will finish first or which part of the program is currently executing. We can exert control over when a process pauses or ends in the run-until-blocked scenario where some mechanism pauses a thread. This situation is not always a negative one; race conditions can sometimes be positive by allowing multithreading to compete unchecked for processor attention.",
+      "text_zh": "当程序的状态与其行为未同步时，就会发生竞态条件。竞态条件全关乎时序：我们不知道哪个进程会先结束，或程序哪一部分当前正在执行，就可能出现异常。在“运行至阻塞”场景中，某种机制暂停一个线程，我们可以控制进程何时暂停或结束。这种情况并不总是负面的：竞态条件有时也能让多线程无约束地竞争处理器注意力，从而带来正面效果。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Synchronization</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">同步</span></h4>",
+      "text_en": "Synchronization",
+      "text_zh": "同步"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">The building of cooperation between threads of execution, or synchronization, is often handled by first ascertaining which segments of code form a critical section. A critical section is a code block that influences the results of concurrency or parallelism. A simple example might be an employee program in which one concurrent <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00055\" group-by=\"f\">function</span> calculates employee pay and another one prints the paycheck. The print function cannot proceed to put the amount on the check until the calculation function <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00056\" group-by=\"r\">return</span>s the amount. Other situations that need the use of critical sections are as follows:</p>",
+      "zh": "在执行线程之间建立协作即同步，通常先确定哪些代码段构成临界区。临界区是影响并发或并行结果的代码块。一个简单例子是员工程序：一个并发函数计算员工工资，另一个函数打印工资单；打印函数必须等计算函数返回金额后才能把金额印到支票上。其他需要使用临界区的情形如下：",
+      "text_en": "The building of cooperation between threads of execution, or synchronization, is often handled by first ascertaining which segments of code form a critical section. A critical section is a code block that influences the results of concurrency or parallelism. A simple example might be an employee program in which one concurrent function calculates employee pay and another one prints the paycheck. The print function cannot proceed to put the amount on the check until the calculation function return s the amount. Other situations that need the use of critical sections are as follows:",
+      "text_zh": "在执行线程之间建立协作即同步，通常先确定哪些代码段构成临界区。临界区是影响并发或并行结果的代码块。一个简单例子是员工程序：一个并发函数计算员工工资，另一个函数打印工资单；打印函数必须等计算函数返回金额后才能把金额印到支票上。其他需要使用临界区的情形如下："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ul",
+      "en": "<ul id=\"list-00004\">\n    <li>When multiple threads need access to shared memory or resources and the timing of the access can be critical to the eventual result</li>\n    <li>Times when processes need to communicate with each other to proceed, often implemented as message passing between processes</li>\n    <li>Cases where all concurrent processes must finish before execution of the program proceeds</li>\n    <li>Cases where one or more of the processes need some result from another process</li></ul>",
+      "zh": "<ul id=\"list-00004\">\n <li>多个线程需要访问共享内存或资源，且访问时机对最终结果的正确性至关重要</li>\n <li>进程之间需要相互通信才能继续推进，通常通过进程间消息传递实现</li>\n <li>所有并发进程都必须完成后，程序才能继续执行</li>\n <li>一个或多个进程需要来自另一个进程的某个结果</li></ul>",
+      "text_en": "When multiple threads need access to shared memory or resources and the timing of the access can be critical to the eventual result Times when processes need to communicate with each other to proceed, often implemented as message passing between processes Cases where all concurrent processes must finish before execution of the program proceeds Cases where one or more of the processes need some result from another process",
+      "text_zh": "多个线程需要访问共享内存或资源，且访问时机对最终结果的正确性至关重要 进程之间需要相互通信才能继续推进，通常通过进程间消息传递实现 所有并发进程都必须完成后，程序才能继续执行 一个或多个进程需要来自另一个进程的某个结果"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">As visible in <a href=\"7-3-alternative-programming-models#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 7.22\">Figure 7.22</a>, when processes run in a requested order, synchronization is occurring.</p>",
+      "zh": "如图 7.22 所示，当进程按请求顺序运行时，即正在发生同步。",
+      "text_en": "As visible in Figure 7.22 , when processes run in a requested order, synchronization is occurring.",
+      "text_zh": "如图 7.22 所示，当进程按请求顺序运行时，即正在发生同步。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of four threads leading to a Critical Section.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of four threads leading to a Critical Section.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cf9185c2c443dfb1011692d937e07a47331c3549\" data-media-type=\"image/jpeg\" alt=\"Illustration of four threads leading to a Critical Section.\" width=\"610\" height=\"240\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cf9185c2c443dfb1011692d937e07a47331c3549\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.22</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">When multiple threads seek access to a critical section, they need synchronization. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"当多个线程试图访问临界区时，需要同步机制。\">\n <button type=\"button\" aria-label=\"点击放大图片：当多个线程试图访问临界区时，需要同步机制。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/cf9185c2c443dfb1011692d937e07a47331c3549\" data-media-type=\"image/jpeg\" alt=\"当多个线程试图访问临界区时，需要同步机制。\" width=\"610\" height=\"240\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/cf9185c2c443dfb1011692d937e07a47331c3549\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.22</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">当多个线程试图访问临界区时，需要同步机制。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.22 When multiple threads seek access to a critical section, they need synchronization. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 7.22 当多个线程试图访问临界区时，需要同步机制。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Implementing Synchronization</h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">实现同步</span></h4>",
+      "text_en": "Implementing Synchronization",
+      "text_zh": "实现同步"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Synchronization must be carefully implemented to avoid situations that synchronization itself can cause:</p>",
+      "zh": "同步必须谨慎实现，以避免同步本身可能引发的情况：",
+      "text_en": "Synchronization must be carefully implemented to avoid situations that synchronization itself can cause:",
+      "text_zh": "同步必须谨慎实现，以避免同步本身可能引发的情况："
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li><span data-type=\"term\" id=\"term-00057\" group-by=\"s\">starvation</span>: when a process must wait to enter a critical section, but the other processes monopolize the section, and the waiting process doesn’t get processor time.</li>\n    <li><span data-type=\"term\" id=\"term-00058\" group-by=\"b\">busy waiting</span>: when a process continually looks to see if it has access to a critical section, taking processor time from all processes.</li>\n    <li>deadlock: when multiple threads need a critical section that is being monopolized by one of the processes.</li></ul>",
+      "zh": "<ul id=\"list-00005\">\n <li>饥饿：进程必须等待进入临界区，但其他进程独占该临界区，等待进程得不到处理器时间。</li>\n <li>忙等待：进程不断检查自己是否能进入临界区，占用所有进程的处理器时间。</li>\n <li>死锁：多个线程需要某个被其中一个进程独占的临界区。</li></ul>",
+      "text_en": "starvation : when a process must wait to enter a critical section, but the other processes monopolize the section, and the waiting process doesn’t get processor time. busy waiting : when a process continually looks to see if it has access to a critical section, taking processor time from all processes. deadlock: when multiple threads need a critical section that is being monopolized by one of the processes.",
+      "text_zh": "饥饿：进程必须等待进入临界区，但其他进程独占该临界区，等待进程得不到处理器时间。 忙等待：进程不断检查自己是否能进入临界区，占用所有进程的处理器时间。 死锁：多个线程需要某个被其中一个进程独占的临界区。"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Java is known for its strong implementation of synchronization. When marked as synchronized, it is guaranteed that it can have only one thread executing in it at the same time. Any other thread trying to enter the method or code block is blocked until the running occurrence exits the method or block. The following Java code shows the syntax of using the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"k\">keyword</span> on a method:</p>",
+      "zh": "Java 以其对同步的有力实现而著称。被标记为 synchronized 的方法或代码块，保证同一时刻只能有一个线程在其中执行。任何其他试图进入该方法或代码块的线程都会被阻塞，直到正在运行的线程退出。以下 Java 代码展示了在方法上使用该关键字的语法：",
+      "text_en": "Java is known for its strong implementation of synchronization. When marked as synchronized, it is guaranteed that it can have only one thread executing in it at the same time. Any other thread trying to enter the method or code block is blocked until the running occurrence exits the method or block. The following Java code shows the syntax of using the keyword on a method:",
+      "text_zh": "Java 以其对同步的有力实现而著称。被标记为 synchronized 的方法或代码块，保证同一时刻只能有一个线程在其中执行。任何其他试图进入该方法或代码块的线程都会被阻塞，直到正在运行的线程退出。以下 Java 代码展示了在方法上使用该关键字的语法："
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">A synchronized method is coordinated on the object that owns the method. In OOP each instance of the object may have its own synchronization. For example, we might have a Car class that owns a method called start(). Each car instance we build has its own copy of the method; therefore, if we are starting a car, no other process can start that particular car. But if we have more than one car, another one may be started concurrently.</p>",
+      "zh": "同步方法在拥有该方法的对象上进行协调。在 OOP 中，对象的每个实例都可能有自己的同步。例如，我们可能有一个拥有 start() 方法的 Car 类，构建的每辆汽车实例都有该方法的一份副本。因此启动某辆车时，其他进程不能启动这辆特定的车；但若有不止一辆车，另一辆车可以同时启动。",
+      "text_en": "A synchronized method is coordinated on the object that owns the method. In OOP each instance of the object may have its own synchronization. For example, we might have a Car class that owns a method called start(). Each car instance we build has its own copy of the method; therefore, if we are starting a car, no other process can start that particular car. But if we have more than one car, another one may be started concurrently.",
+      "text_zh": "同步方法在拥有该方法的对象上进行协调。在 OOP 中，对象的每个实例都可能有自己的同步。例如，我们可能有一个拥有 start() 方法的 Car 类，构建的每辆汽车实例都有该方法的一份副本。因此启动某辆车时，其他进程不能启动这辆特定的车；但若有不止一辆车，另一辆车可以同时启动。"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">The following Java code shows the syntax of using the keyword on a code block within a method:</p>",
+      "zh": "以下 Java 代码展示了在方法内对代码块使用该关键字的语法：",
+      "text_en": "The following Java code shows the syntax of using the keyword on a code block within a method:",
+      "text_zh": "以下 Java 代码展示了在方法内对代码块使用该关键字的语法："
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">This code will execute exactly as if it was a synchronized method. This keyword refers to the current object, so this code is also synchronizing on the object which owns the code block. This usage provides much more granularity and efficient execution times.</p>",
+      "zh": "此代码的执行效果与同步方法完全相同。this 关键字指代当前对象，因此这段代码也在拥有该代码块的对象上进行同步，这种用法提供了更细的粒度与更高效的执行时间。",
+      "text_en": "This code will execute exactly as if it was a synchronized method. This keyword refers to the current object, so this code is also synchronizing on the object which owns the code block. This usage provides much more granularity and efficient execution times.",
+      "text_zh": "此代码的执行效果与同步方法完全相同。this 关键字指代当前对象，因此这段代码也在拥有该代码块的对象上进行同步，这种用法提供了更细的粒度与更高效的执行时间。"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">Another powerful tool for synchronization in Java is to declare a whole class as a thread, meaning the whole class is within a single thread of execution. There are two ways to do this. The first is having the class inherit from the Thread class from the Java API:</p>",
+      "zh": "Java 中另一个强大的同步工具是把整个类声明为线程，即整个类处于单一执行线程中。有两种做法：第一种是让该类继承 Java API 中的 Thread 类：",
+      "text_en": "Another powerful tool for synchronization in Java is to declare a whole class as a thread, meaning the whole class is within a single thread of execution. There are two ways to do this. The first is having the class inherit from the Thread class from the Java API:",
+      "text_zh": "Java 中另一个强大的同步工具是把整个类声明为线程，即整个类处于单一执行线程中。有两种做法：第一种是让该类继承 Java API 中的 Thread 类："
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">The other way is to have the class implement an interface from the API:</p>",
+      "zh": "另一种方式是让该类实现 API 中的一个接口：",
+      "text_en": "The other way is to have the class implement an interface from the API:",
+      "text_zh": "另一种方式是让该类实现 API 中的一个接口："
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">Either of these methodologies provides access to the useful methods of the Thread class which are inherited and can be overridden to support the particular situation. The interface forms a contract with the programmer to implement these methods to support the particular task.</p>",
+      "zh": "这两种方法都能访问 Thread 类中可继承并可重写以适配特定情形的实用方法。该接口与程序员形成契约，要求实现这些方法以支持特定任务。",
+      "text_en": "Either of these methodologies provides access to the useful methods of the Thread class which are inherited and can be overridden to support the particular situation. The interface forms a contract with the programmer to implement these methods to support the particular task.",
+      "text_zh": "这两种方法都能访问 Thread 类中可继承并可重写以适配特定情形的实用方法。该接口与程序员形成契约，要求实现这些方法以支持特定任务。"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\">A Thread object is controlled by a priority-based scheduler. Some of the most important methods at the programmer’s disposal are as follows:</p>",
+      "zh": "Thread 对象由基于优先级的调度器控制。程序员可用的一些最重要方法如下：",
+      "text_en": "A Thread object is controlled by a priority-based scheduler. Some of the most important methods at the programmer’s disposal are as follows:",
+      "text_zh": "Thread 对象由基于优先级的调度器控制。程序员可用的一些最重要方法如下："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\">\n    <li><code data-type=\"code\" class=\"java inline-code\" data-lang=\"java\">start()</code>: causes the thread to begin execution</li>\n    <li><code data-type=\"code\" class=\"java inline-code\" data-lang=\"java\">yield()</code>: tells the thread scheduler that the current thread is willing to yield its control</li>\n    <li><code data-type=\"code\" class=\"java inline-code\" data-lang=\"java\">sleep(<span class=\"hljs-keyword\">int</span> time)</code>: causes the currently running thread to temporarily hibernate for a specified number of milliseconds</li>\n    <li><code data-type=\"code\" class=\"java inline-code\" data-lang=\"java\">setPriority(<span class=\"hljs-keyword\">int</span> priority)</code>: changes the priority of the current thread</li>\n    <li><code data-type=\"code\" class=\"java inline-code\" data-lang=\"java\">join(<span class=\"hljs-keyword\">int</span> time)</code>: waits for the indicated milliseconds before commanding the thread to die</li></ul>",
+      "zh": "<ul id=\"list-00006\">\n <li>start()：使线程开始执行</li>\n <li>yield()：告知线程调度器当前线程愿意让出控制权</li>\n <li>sleep(int time)：使当前运行的线程暂停指定的毫秒数</li>\n <li>setPriority(int priority)：更改当前线程的优先级</li>\n <li>join(int time)：等待指定的毫秒数后再令线程终止</li></ul>",
+      "text_en": "start() : causes the thread to begin execution yield() : tells the thread scheduler that the current thread is willing to yield its control sleep( int time) : causes the currently running thread to temporarily hibernate for a specified number of milliseconds setPriority( int priority) : changes the priority of the current thread join( int time) : waits for the indicated milliseconds before commanding the thread to die",
+      "text_zh": "start()：使线程开始执行 yield()：告知线程调度器当前线程愿意让出控制权 sleep(int time)：使当前运行的线程暂停指定的毫秒数 setPriority(int priority)：更改当前线程的优先级 join(int time)：等待指定的毫秒数后再令线程终止"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Which HLL Works Best?</span></h4>",
+      "zh": "<h4 data-type=\"title\"><span class=\"os-text\">哪种高级语言效果最佳？</span></h4>",
+      "text_en": "Which HLL Works Best?",
+      "text_zh": "哪种高级语言效果最佳？"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">Modern HLLs combine a variety of programming models to make it easier to tackle problems in various domains and industries. Two of the models we have studied are object-oriented programming and concurrency.</p>",
+      "zh": "现代高级语言融合多种编程模型，以便更轻松地应对不同领域和行业的问题。我们研究过的其中两种模型是面向对象编程与并发。",
+      "text_en": "Modern HLLs combine a variety of programming models to make it easier to tackle problems in various domains and industries. Two of the models we have studied are object-oriented programming and concurrency.",
+      "text_zh": "现代高级语言融合多种编程模型，以便更轻松地应对不同领域和行业的问题。我们研究过的其中两种模型是面向对象编程与并发。"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">The need for an object-oriented model may be dictated by the need for a high degree of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"a\">abstraction</span> capability. Other reasons include improved productivity in software development, cost, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00062\" group-by=\"s\">scalability</span>, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00063\" group-by=\"m\">maintainability</span>.</p>",
+      "zh": "对面向对象模型的需求可能取决于对高度抽象能力的要求，其他理由还包括提高软件开发生产率、成本、可扩展性与可维护性。",
+      "text_en": "The need for an object-oriented model may be dictated by the need for a high degree of abstraction capability. Other reasons include improved productivity in software development, cost, scalability , and maintainability .",
+      "text_zh": "对面向对象模型的需求可能取决于对高度抽象能力的要求，其他理由还包括提高软件开发生产率、成本、可扩展性与可维护性。"
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\">OOP also adapts well to parallelism, which is another paradigm to consider. A need for speed can require the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00064\" group-by=\"s\">selection</span> of an HLL that supports concurrency and/or parallelism well. It may be the case that the application we build requires both.</p>",
+      "zh": "OOP 也很适合并行，这是另一个值得考虑的范式。对速度的要求可能需要选择良好支持并发和/或并行的高级语言，我们所构建的应用也可能同时需要二者。",
+      "text_en": "OOP also adapts well to parallelism, which is another paradigm to consider. A need for speed can require the selection of an HLL that supports concurrency and/or parallelism well. It may be the case that the application we build requires both.",
+      "text_zh": "OOP 也很适合并行，这是另一个值得考虑的范式。对速度的要求可能需要选择良好支持并发和/或并行的高级语言，我们所构建的应用也可能同时需要二者。"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">We have choices, the most popular of which are C++, Java, and C#. Narrowing down our choices is helpful and puts us in a great position to examine each to make a well-informed decision.</p>",
+      "zh": "我们有多种选择，其中最流行的是 C++、Java 和 C#。缩小选择范围有助于逐一考察，从而做出明智的决定。",
+      "text_en": "We have choices, the most popular of which are C++, Java, and C#. Narrowing down our choices is helpful and puts us in a great position to examine each to make a well-informed decision.",
+      "text_zh": "我们有多种选择，其中最流行的是 C++、Java 和 C#。缩小选择范围有助于逐一考察，从而做出明智的决定。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Programming with Scripting Languages</h3>",
+      "zh": "<h3 data-type=\"title\"><span class=\"os-text\">使用脚本语言编程</span></h3>",
+      "text_en": "Programming with Scripting Languages",
+      "text_zh": "使用脚本语言编程"
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">Scripting languages have their roots in <span data-type=\"term\" id=\"term-00067\" group-by=\"s\">shell scripting</span>, originally referred to as stringing together a group of commands to perform tasks on the user interfaces of various operating systems such as pre-GUI, Unix DOS, and CPM. Modern OSs still provide this facility in such programs as Windows PowerShell. You could <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00068\" group-by=\"s\">string</span> together a group of commands to perform tasks, either directly on the terminal or more effectively in batch files that the shells could execute. Batch files are created in a text editor to contain the script. They usually have a file extension that the shell can recognize, such as backup.bat, which might contain commands to backup an MS-DOS computer. These languages are interpreted at runtime and are not compiled.</p>",
+      "zh": "脚本语言起源于 shell 脚本，最初指把一组命令串接起来，以在各类操作系统的用户界面（如图形界面之前的 Unix、DOS 和 CPM）上执行任务。现代操作系统仍通过 Windows PowerShell 等程序提供这一能力。你可以把一组命令串接起来，直接在终端上执行，或者更有效地写入可由 shell 执行的批处理文件。批处理文件在文本编辑器中创建以存放脚本，通常带有 shell 可识别的文件扩展名，如 backup.bat，其中可能包含备份 MS-DOS 计算机的命令。这些语言在运行时解释，不经过编译。",
+      "text_en": "Scripting languages have their roots in shell scripting , originally referred to as stringing together a group of commands to perform tasks on the user interfaces of various operating systems such as pre-GUI, Unix DOS, and CPM. Modern OSs still provide this facility in such programs as Windows PowerShell. You could string together a group of commands to perform tasks, either directly on the terminal or more effectively in batch files that the shells could execute. Batch files are created in a text editor to contain the script. They usually have a file extension that the shell can recognize, such as backup.bat, which might contain commands to backup an MS-DOS computer. These languages are interpreted at runtime and are not compiled.",
+      "text_zh": "脚本语言起源于 shell 脚本，最初指把一组命令串接起来，以在各类操作系统的用户界面（如图形界面之前的 Unix、DOS 和 CPM）上执行任务。现代操作系统仍通过 Windows PowerShell 等程序提供这一能力。你可以把一组命令串接起来，直接在终端上执行，或者更有效地写入可由 shell 执行的批处理文件。批处理文件在文本编辑器中创建以存放脚本，通常带有 shell 可识别的文件扩展名，如 backup.bat，其中可能包含备份 MS-DOS 计算机的命令。这些语言在运行时解释，不经过编译。"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\">Early <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00069\" group-by=\"s\">scripting language</span>s include the following:</p>",
+      "zh": "早期脚本语言包括：",
+      "text_en": "Early scripting language s include the following:",
+      "text_zh": "早期脚本语言包括："
+    },
+    {
+      "id": "list-00007",
+      "tag": "ul",
+      "en": "<ul id=\"list-00007\">\n    <li>MS-DOS command interpreter</li>\n    <li>Unix: the standard command line interpreter when running the Unix Bourne shell</li>\n    <li>Microsoft PowerShell: used for automation and configuration management on Windows systems</li></ul>",
+      "zh": "<ul id=\"list-00007\">\n <li>MS-DOS 命令解释器</li>\n <li>Unix：运行 Unix Bourne shell 时的标准命令行解释器</li>\n <li>Microsoft PowerShell：用于 Windows 系统上的自动化与配置管理</li></ul>",
+      "text_en": "MS-DOS command interpreter Unix: the standard command line interpreter when running the Unix Bourne shell Microsoft PowerShell: used for automation and configuration management on Windows systems",
+      "text_zh": "MS-DOS 命令解释器 Unix：运行 Unix Bourne shell 时的标准命令行解释器 Microsoft PowerShell：用于 Windows 系统上的自动化与配置管理"
+    },
+    {
+      "id": "para-00048",
+      "tag": "p",
+      "en": "<p id=\"para-00048\">Most of our HLL scripting languages used today evolved from these, particularly for programming the Web. <a href=\"7-3-alternative-programming-models#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 7.23\">Figure 7.23</a> also illustrates some of these languages.</p>",
+      "zh": "我们今天使用的大多数高级脚本语言都由这些语言演化而来，尤其面向 Web 编程。图 7.23 也展示了其中一些语言。",
+      "text_en": "Most of our HLL scripting languages used today evolved from these, particularly for programming the Web. Figure 7.23 also illustrates some of these languages.",
+      "text_zh": "我们今天使用的大多数高级脚本语言都由这些语言演化而来，尤其面向 Web 编程。图 7.23 也展示了其中一些语言。"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ul",
+      "en": "<ul id=\"list-00008\">\n    <li>Perl is an older scripting language primarily used for web scripting that uses the Common Gateway Interface (CGI), an industry specification for web server communication with web browsers. The two different entities need rules by which to “talk” to each other, known as protocols such as HTTP. Perl has mostly been replaced by PHP, ASP.NET, and other web server scripting languages.</li>\n    <li>Python is a general purpose HLL for both core and web programming.</li>\n    <li>JavaScript is a general purpose web scripting language that is almost universal. It originally focused on front-end web browsers and now takes a great amount of market share on backend servers with the newer ES6 version.</li>\n    <li>PHP is a very high-level scripting language for web servers that is platform independent.</li></ul>",
+      "zh": "<ul id=\"list-00008\">\n <li>Perl 是一种较老的脚本语言，主要使用公共网关接口（CGI）进行 Web 脚本编写；CGI 是 Web 服务器与浏览器通信的行业标准规范。这两个不同实体需要规则来相互“对话”，即 HTTP 等协议。Perl 大多已被 PHP、ASP.NET 及其他 Web 服务器脚本语言取代。</li>\n <li>Python 是同时适用于核心编程与 Web 编程的通用高级语言。</li>\n <li>JavaScript 是几乎无处不在的通用 Web 脚本语言，最初聚焦前端 Web 浏览器，如今凭借较新的 ES6 版本在后端服务器占据大量市场份额。</li>\n <li>PHP 是面向 Web 服务器的高级脚本语言，且与平台无关。</li></ul>",
+      "text_en": "Perl is an older scripting language primarily used for web scripting that uses the Common Gateway Interface (CGI), an industry specification for web server communication with web browsers. The two different entities need rules by which to “talk” to each other, known as protocols such as HTTP. Perl has mostly been replaced by PHP, ASP.NET, and other web server scripting languages. Python is a general purpose HLL for both core and web programming. JavaScript is a general purpose web scripting language that is almost universal. It originally focused on front-end web browsers and now takes a great amount of market share on backend servers with the newer ES6 version. PHP is a very high-level scripting language for web servers that is platform independent.",
+      "text_zh": "Perl 是一种较老的脚本语言，主要使用公共网关接口（CGI）进行 Web 脚本编写；CGI 是 Web 服务器与浏览器通信的行业标准规范。这两个不同实体需要规则来相互“对话”，即 HTTP 等协议。Perl 大多已被 PHP、ASP.NET 及其他 Web 服务器脚本语言取代。 Python 是同时适用于核心编程与 Web 编程的通用高级语言。 JavaScript 是几乎无处不在的通用 Web 脚本语言，最初聚焦前端 Web 浏览器，如今凭借较新的 ES6 版本在后端服务器占据大量市场份额。 PHP 是面向 Web 服务器的高级脚本语言，且与平台无关。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of Scripting language divided into Client side (Ajax, Java Script, JQuery, VB Script) and Server side (ASP, Java Script, JSP, Perl, Python, Ruby).\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of Scripting language divided into Client side (Ajax, Java Script, JQuery, VB Script) and Server side (ASP, Java Script, JSP, Perl, Python, Ruby).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/efcaa9c54569531882c97df15d281061fab43566\" data-media-type=\"image/jpeg\" alt=\"Illustration of Scripting language divided into Client side (Ajax, Java Script, JQuery, VB Script) and Server side (ASP, Java Script, JSP, Perl, Python, Ruby).\" width=\"428\" height=\"502\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/efcaa9c54569531882c97df15d281061fab43566\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.23</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Scripting languages can be further categorized by whether they are on the client side or the server side. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"脚本语言还可按位于客户端还是服务器端进一步分类。\">\n <button type=\"button\" aria-label=\"点击放大图片：脚本语言还可按位于客户端还是服务器端进一步分类。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/efcaa9c54569531882c97df15d281061fab43566\" data-media-type=\"image/jpeg\" alt=\"脚本语言还可按位于客户端还是服务器端进一步分类。\" width=\"428\" height=\"502\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/efcaa9c54569531882c97df15d281061fab43566\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.23</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">脚本语言还可按位于客户端还是服务器端进一步分类。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.23 Scripting languages can be further categorized by whether they are on the client side or the server side. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 7.23 脚本语言还可按位于客户端还是服务器端进一步分类。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00049",
+      "tag": "p",
+      "en": "<p id=\"para-00049\">Common Gateway Interface scripts are the original mechanism for server-side web scripting. A <span data-type=\"term\" id=\"term-00070\" group-by=\"C\">Common Gateway Interface (CGI)</span> script is an executable program residing in a special directory known to the web server management program. When a client requests a web address known as a Uniform Resource Indicator (URI), the server executes the program and outputs HTML to a screen that is readable by the browser, which renders it to a user. For example, when you make an online purchase, the web server launches multiple scripts behind the scenes to gather product information, images, and pricing. Most websites use loading screens to allow for one or more scripting languages. Though widely used, CGI scripts have several disadvantages, with the main one being slow loading times by web pages due to having to launch each script as a separate program.</p>",
+      "zh": "公共网关接口脚本是最早的服务器端 Web 脚本机制。公共网关接口（CGI）脚本是驻留在 Web 服务器管理程序所知的特殊目录中的可执行程序。当客户端请求一个称为统一资源标识符（URI）的 Web 地址时，服务器执行该程序，并向浏览器可读取的屏幕输出 HTML，由浏览器呈现给用户。例如，当你进行在线购物时，Web 服务器会在后台启动多个脚本来收集产品信息、图片和价格。大多数网站使用加载画面来配合一种或多种脚本语言。CGI 脚本虽被广泛使用，但有几个缺点，主要是每次都必须把每个脚本作为独立程序启动，导致网页加载时间较慢。",
+      "text_en": "Common Gateway Interface scripts are the original mechanism for server-side web scripting. A Common Gateway Interface (CGI) script is an executable program residing in a special directory known to the web server management program. When a client requests a web address known as a Uniform Resource Indicator (URI), the server executes the program and outputs HTML to a screen that is readable by the browser, which renders it to a user. For example, when you make an online purchase, the web server launches multiple scripts behind the scenes to gather product information, images, and pricing. Most websites use loading screens to allow for one or more scripting languages. Though widely used, CGI scripts have several disadvantages, with the main one being slow loading times by web pages due to having to launch each script as a separate program.",
+      "text_zh": "公共网关接口脚本是最早的服务器端 Web 脚本机制。公共网关接口（CGI）脚本是驻留在 Web 服务器管理程序所知的特殊目录中的可执行程序。当客户端请求一个称为统一资源标识符（URI）的 Web 地址时，服务器执行该程序，并向浏览器可读取的屏幕输出 HTML，由浏览器呈现给用户。例如，当你进行在线购物时，Web 服务器会在后台启动多个脚本来收集产品信息、图片和价格。大多数网站使用加载画面来配合一种或多种脚本语言。CGI 脚本虽被广泛使用，但有几个缺点，主要是每次都必须把每个脚本作为独立程序启动，导致网页加载时间较慢。"
+    },
+    {
+      "id": "para-00050",
+      "tag": "p",
+      "en": "<p id=\"para-00050\">A <span data-type=\"term\" id=\"term-00071\" group-by=\"s\">server-side script</span> runs on a server in a web designer’s domain and generally is faster than a CGI script due to its ability to compile in real time; therefore, in PHP, Python, Ruby, and backend JavaScript ES6, the client only sees the standard HTML.</p>",
+      "zh": "服务器端脚本运行在 Web 设计者域中的服务器上，由于能实时编译，通常比 CGI 脚本更快；因此在 PHP、Python、Ruby 和后端 JavaScript ES6 中，客户端只看到标准 HTML。",
+      "text_en": "A server-side script runs on a server in a web designer’s domain and generally is faster than a CGI script due to its ability to compile in real time; therefore, in PHP, Python, Ruby, and backend JavaScript ES6, the client only sees the standard HTML.",
+      "text_zh": "服务器端脚本运行在 Web 设计者域中的服务器上，由于能实时编译，通常比 CGI 脚本更快；因此在 PHP、Python、Ruby 和后端 JavaScript ES6 中，客户端只看到标准 HTML。"
+    },
+    {
+      "id": "para-00051",
+      "tag": "p",
+      "en": "<p id=\"para-00051\">A <span data-type=\"term\" id=\"term-00072\" group-by=\"c\">client-side script</span> runs on a client computer, usually under the control of a web browser and needs an interpreter on the client’s machine. Client-side scripts often use an <span data-type=\"term\" id=\"term-00073\" group-by=\"e\">embedded script</span> in which one language is embedded inside another. A frequent example is JavaScript embedded within HTML. JavaScript for interactive features on a web page is almost the universal standard. Microsoft produces a language called TypeScript which is a superset of JavaScript. It is a compiled language which generates JavaScript. It has the advantages of being <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00074\" group-by=\"s\">strongly typed</span> and has stronger OOP features. It can be used on the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00075\" group-by=\"f\">front end</span> and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00076\" group-by=\"b\">back end</span>, although it is not as popular as JavaScript ES6 on the server side.</p>",
+      "zh": "客户端脚本运行在客户端计算机上，通常受 Web 浏览器控制，需要客户端机器上有解释器。客户端脚本常使用嵌入脚本，即一种语言嵌入在另一种语言中，常见示例是 HTML 中嵌入 JavaScript。用于网页交互特性的 JavaScript 几乎成为通用标准。微软推出一种名为 TypeScript 的语言，它是 JavaScript 的超集，是一种可生成 JavaScript 的编译型语言，具有强类型和更强的 OOP 特性优势，可用于前端和后端，不过在服务器端不如 JavaScript ES6 流行。",
+      "text_en": "A client-side script runs on a client computer, usually under the control of a web browser and needs an interpreter on the client’s machine. Client-side scripts often use an embedded script in which one language is embedded inside another. A frequent example is JavaScript embedded within HTML. JavaScript for interactive features on a web page is almost the universal standard. Microsoft produces a language called TypeScript which is a superset of JavaScript. It is a compiled language which generates JavaScript. It has the advantages of being strongly typed and has stronger OOP features. It can be used on the front end and back end , although it is not as popular as JavaScript ES6 on the server side.",
+      "text_zh": "客户端脚本运行在客户端计算机上，通常受 Web 浏览器控制，需要客户端机器上有解释器。客户端脚本常使用嵌入脚本，即一种语言嵌入在另一种语言中，常见示例是 HTML 中嵌入 JavaScript。用于网页交互特性的 JavaScript 几乎成为通用标准。微软推出一种名为 TypeScript 的语言，它是 JavaScript 的超集，是一种可生成 JavaScript 的编译型语言，具有强类型和更强的 OOP 特性优势，可用于前端和后端，不过在服务器端不如 JavaScript ES6 流行。"
+    },
+    {
+      "id": "para-00052",
+      "tag": "p",
+      "en": "<p id=\"para-00052\">Both client-side and server-side languages like JavaScript and PHP can be embedded into HTML code with embedded elements. An embedded element is a program designed to run inside some other program like HTML. On the client side, we embed JavaScript into HTML &lt;script&gt; elements and a browser calls the JavaScript interpreter when it encounters one. On the server side, we can embed PHP the same way with some rules. The script must be installed on the server and must have a file extension of .php.</p>",
+      "zh": "JavaScript 和 PHP 等客户端与服务器端语言都可通过嵌入元素嵌入 HTML 代码。嵌入元素是为在 HTML 等其他程序内部运行而设计的程序。在客户端，我们把 JavaScript 嵌入 HTML 的 &lt;script&gt; 元素，浏览器遇到时便调用 JavaScript 解释器；在服务器端，也可按一定规则以相同方式嵌入 PHP：脚本必须安装在服务器上，且文件扩展名须为 .php。",
+      "text_en": "Both client-side and server-side languages like JavaScript and PHP can be embedded into HTML code with embedded elements. An embedded element is a program designed to run inside some other program like HTML. On the client side, we embed JavaScript into HTML &lt;script&gt; elements and a browser calls the JavaScript interpreter when it encounters one. On the server side, we can embed PHP the same way with some rules. The script must be installed on the server and must have a file extension of .php.",
+      "text_zh": "JavaScript 和 PHP 等客户端与服务器端语言都可通过嵌入元素嵌入 HTML 代码。嵌入元素是为在 HTML 等其他程序内部运行而设计的程序。在客户端，我们把 JavaScript 嵌入 HTML 的 &lt;script&gt; 元素，浏览器遇到时便调用 JavaScript 解释器；在服务器端，也可按一定规则以相同方式嵌入 PHP：脚本必须安装在服务器上，且文件扩展名须为 .php。"
+    }
+  ]
+}
