@@ -78,10 +78,13 @@ if (isWake) {
     }
     // npc-observability 的 status=0 只表示触发记录，不反映会话状态；用构建状态判在途
     const builds = buildLogs();
+    const failedBuild = builds.some((x) => x.event === 'issue.comment@npc' && x.status === 'error'
+      && minutesAgo(x.createTime) < staleMin
+      && /Translator|监督唤醒/.test(String(x.title || '')));
     const inFlight = builds.some((x) => x.event === 'issue.comment@npc' && /Translator|监督唤醒/.test(String(x.title || ''))
       && (x.status === 'pending' || x.status === 'running' || x.status === 'in_progress')
       && minutesAgo(x.createTime) < 180);
-    if (!inFlight) {
+    if (!inFlight && failedBuild) {
       console.log(`dispatch-gate: allow supervisor wake retry ${next.id} on #${activeIssue} (comment=${commentId})`);
       process.exit(0);
     }

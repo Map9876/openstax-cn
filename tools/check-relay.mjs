@@ -32,7 +32,7 @@ const push = shared.get('push') || '';
 const npcEvent = shared.get('issue.comment@npc') || '';
 const prNpcEvent = shared.get('pull_request.comment@npc') || '';
 const merged = main.get('pull_request.merged') || '';
-const progressCron = [...main.entries()].find(([k]) => k.startsWith('"crontab: */30'))?.[1] || '';
+const progressCron = [...main.entries()].find(([k]) => k.startsWith('"crontab: */10'))?.[1] || '';
 const cfg = json('docs/ops/config.json');
 const docs = ['docs/ops/README.md', 'docs/guides/pm.md'].map(read);
 const progress = read('tools/progress.mjs');
@@ -59,16 +59,16 @@ const checks = [
   ['no 5/15min polling', !/crontab: \*\/5 |crontab: \*\/15 |crontab: \*\/3 /.test(yml)],
   ['supervisor watchdog', (() => {
     const sup = cfg.supervisor || {};
-    const c = main.get('"crontab: */30 * * * *"') || '';
+    const c = main.get('"crontab: */10 * * * *"') || '';
     const api = main.get('api_trigger') || '';
     return /key:\s*npc-supervisor/.test(yml) && /wait:\s*true/.test(yml)
       && /node tools\/supervisor\.mjs/.test(yml)
       && /\*supervisor/.test(c) && /\*supervisor/.test(api)
-      && sup.stale_minutes === 30 && sup.cooldown_minutes === 30
+      && sup.stale_minutes === 10 && sup.cooldown_minutes === 10
       && sup.wake_marker === '【监督唤醒】';
   })()],
   ['config v7', cfg.issue_max_comments === 40
-    && cfg.relay_interval_minutes === 30 && cfg.auto_merge === true
+    && cfg.relay_interval_minutes === 10 && cfg.auto_merge === true
     && cfg.auto_merge_style === 'pull-request' && cfg.closeout_batch === true
     && Number.isInteger(cfg.batch_size) && cfg.batch_size >= 12 && cfg.batch_size <= 20
     && cfg.max_pages_per_run === cfg.batch_size
@@ -111,7 +111,8 @@ const checks = [
     && /last_wake/.test(gate) && /wake_marker/.test(gate)
     && /supervisor\.json/.test(gate)
     && /build', 'get-build-logs/.test(gate)
-    && /x\.status === 'pending' \|\| x\.status === 'running'/.test(gate)],
+    && /x\.status === 'pending' \|\| x\.status === 'running'/.test(gate)
+    && /failedBuild/.test(gate) && /failedBuild/.test(read('tools/supervisor.mjs'))],
   ['whole-site discovery', /scripts\/discover-site\.mjs --all/.test(yml)
     && /crontab: 0 4 /.test(yml)
     && fs.existsSync('data/registry/site-catalog.json')

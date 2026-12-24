@@ -1,4 +1,4 @@
-// 监督者：每 30 分钟检查承接 Issue 上的 Translator 是否卡住，必要时工作模式唤醒
+// 监督者：每 10 分钟检查承接 Issue 上的 Translator 是否卡住，必要时工作模式唤醒
 // 数据来源：CNB Issue 评论 + npc-observability/actions + 构建历史；零 AI 会话
 import fs from 'node:fs';
 import path from 'node:path';
@@ -70,6 +70,10 @@ const inFlight = actions.some((x) => x.npc_name === 'Translator' && Number(x.iid
   && active(x) && minutesAgo(x.create_time) < 180);
 const building = builds.some((x) => x.event === 'issue.comment@npc' && active(x.status)
   && minutesAgo(x.createTime) < 180 && /Translator|【派工】|【监督唤醒】/.test(String(x.title || '')));
+// 构建已结束（success/error/cancel）即不再占用派工锁；状况由 idleMin 判断
+const failedBuild = builds.some((x) => x.event === 'issue.comment@npc' && x.status === 'error'
+  && minutesAgo(x.createTime) <= Math.max(staleMin, 10)
+  && /Translator|【派工】|【监督唤醒】/.test(String(x.title || '')));
 const latestAction = actions
   .filter((x) => x.npc_name === 'Translator' && Number(x.iid) === issue && x.work_mode === 1)
   .sort((a, b) => ts(b.create_time) - ts(a.create_time))[0];
@@ -93,8 +97,8 @@ const status = {
 };
 console.log(`supervisor: issue=#${issue} batch=${next.id} idle=${status.idle_minutes ?? 'n/a'}m in_flight=${status.in_flight}`);
 
-if (status.in_flight || idleMin <= staleMin || recentWake) {
-  console.log(`supervisor: skip (${status.in_flight ? 'in-flight' : idleMin <= staleMin ? 'active' : 'cooldown'})`);
+if (status.in_flight || (!failedBuild && idleMin <= staleMin) || recentWake) {
+  console.log(`supervisor: skip (${status.in_flight ? 'in-flight' : recentWake ? 'cooldown' : 'failed-build'})`);
   process.exit(0);
 }
 
