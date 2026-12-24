@@ -1,0 +1,687 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "8-5-percentiles",
+  "title": {
+    "en": "8.5 Percentiles",
+    "zh": "8.5 百分位数"
+  },
+  "chapter": "",
+  "chapter_title": "8 Statistics",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/8-5-percentiles",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-8-5-percentiles",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.5 Percentiles</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.5 百分位数</span></h2>",
+      "text_en": " 8.5 Percentiles",
+      "text_zh": "8.5 百分位数"
+    },
+    {
+      "id": "page_c2d4586a-5677-4f52-9fc6-43745e91e68b_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_c2d4586a-5677-4f52-9fc6-43745e91e68b_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Percentiles</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_c2d4586a-5677-4f52-9fc6-43745e91e68b_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">8.5 百分位数</span></h2>",
+      "text_en": "8.5 Percentiles",
+      "text_zh": "8.5 8.5 百分位数"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A graduate's hand is holding a rolled certificate paper tied with a ribbon.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of A graduate's hand is holding a rolled certificate paper tied with a ribbon.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4bcd901238403279a99a9f6b174e9165739a2290\" data-media-type=\"image/jpg\" alt=\"A graduate's hand is holding a rolled certificate paper tied with a ribbon.\" width=\"800\" height=\"640\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4bcd901238403279a99a9f6b174e9165739a2290\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.31</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Two students graduating with the same class rank could be in different percentiles depending on the school population. (credit: \"graduation caps\" by John Walker/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"一名毕业生的手拿着用丝带系好的卷轴毕业证书。\">\n  <button type=\"button\" aria-label=\"放大查看图片：一名毕业生的手拿着用丝带系好的卷轴毕业证书。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4bcd901238403279a99a9f6b174e9165739a2290\" data-media-type=\"image/jpg\" alt=\"一名毕业生的手拿着用丝带系好的卷轴毕业证书。\" width=\"800\" height=\"640\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4bcd901238403279a99a9f6b174e9165739a2290\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.31</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">两名班级排名相同的毕业生，因学校人数不同，所处的百分位数可能不同。（来源：“graduation caps”，作者 John Walker/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.31 Two students graduating with the same class rank could be in different percentiles depending on the school population. (credit: \"graduation caps\" by John Walker/Flickr, CC BY 2.0)",
+      "text_zh": "图 8.31 两名班级排名相同的毕业生，因学校人数不同，所处的百分位数可能不同。（来源：“graduation caps”，作者 John Walker/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\">\n  <li>Compute percentiles.</li>\n  <li>Solve application problems involving percentiles.</li></ol>",
+      "zh": "<ol id=\"list-00001\"><li>计算百分位数。</li><li>解决涉及百分位数的应用题。</li></ol>",
+      "text_en": "Compute percentiles. Solve application problems involving percentiles.",
+      "text_zh": "计算百分位数。 解决涉及百分位数的应用题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">A college admissions officer is comparing two students. The first, Anna, finished 12th in her class of 235 people. The second, Brian, finished 10th in his class of 170 people. Which of these outcomes is better? Certainly 10 is less than 12, which favors Brian, but Anna’s class was much bigger. In fact, Anna beat out 223 of her classmates, which is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>223</mn></mrow><mrow><mn>235</mn></mrow></mfrac><mo>≈</mo><mn>95</mn><mi mathvariant=\"normal\" class=\"MathML-Unit\">%</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>223</mn></mrow><mrow><mn>235</mn></mrow></mfrac><mo>≈</mo><mn>95</mn><mi mathvariant=\"normal\" class=\"MathML-Unit\">%</mi></mrow></annotation-xml></semantics></math></span> of her classmates, while Brian bested 160 out of 170 people, or 94%. Comparing the proportions of the data values that are below a given number can help us evaluate differences between individuals in separate populations. These proportions are called <span data-type=\"term\" id=\"term-00001\" group-by=\"p\">percentiles</span>. If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi><mo lspace=\"0\" rspace=\"0\">%</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi><mo lspace=\"0\" rspace=\"0\">%</mo></annotation-xml></semantics></math></span> of the values in a dataset are less than a number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>, then we say that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> is at the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>th percentile.</p>",
+      "zh": "<p id=\"para-00002\">一位大学招生官正在比较两名学生。第一位安娜在 235 人的班级里排第 12 名，第二位布莱恩在 170 人的班级里排第 10 名。哪个成绩更好？10 当然小于 12，这对布莱恩有利，但安娜的班级大得多。事实上，安娜超过了 223 名同学，即她同学中的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>223</mn></mrow><mrow><mn>235</mn></mrow></mfrac><mo>≈</mo><mn>95</mn><mi mathvariant=\"normal\" class=\"MathML-Unit\">%</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>223</mn></mrow><mrow><mn>235</mn></mrow></mfrac><mo>≈</mo><mn>95</mn><mi mathvariant=\"normal\" class=\"MathML-Unit\">%</mi></mrow></annotation-xml></semantics></math></span>，而布莱恩超过了 170 人中的 160 人，即 94%。比较低于某一给定数值的数据所占比例，有助于我们评估不同总体中个体之间的差异。这些比例称为<span data-type=\"term\" id=\"term-00001\" group-by=\"p\">百分位数</span>。如果数据集中有<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi><mo lspace=\"0\" rspace=\"0\">%</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi><mo lspace=\"0\" rspace=\"0\">%</mo></annotation-xml></semantics></math></span>的数值小于某个数<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>，那么我们就说<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>位于第 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 百分位数。</p>",
+      "text_en": "A college admissions officer is comparing two students. The first, Anna, finished 12th in her class of 235 people. The second, Brian, finished 10th in his class of 170 people. Which of these outcomes is better? Certainly 10 is less than 12, which favors Brian, but Anna’s class was much bigger. In fact, Anna beat out 223 of her classmates, which is 223 235 ≈ 95 % 223 235 ≈ 95 % of her classmates, while Brian bested 160 out of 170 people, or 94%. Comparing the proportions of the data values that are below a given number can help us evaluate differences between individuals in separate populations. These proportions are called percentiles . If p % p % of the values in a dataset are less than a number n n , then we say that n n is at the p p th percentile.",
+      "text_zh": "一位大学招生官正在比较两名学生。第一位安娜在 235 人的班级里排第 12 名，第二位布莱恩在 170 人的班级里排第 10 名。哪个成绩更好？10 当然小于 12，这对布莱恩有利，但安娜的班级大得多。事实上，安娜超过了 223 名同学，即她同学中的 223 235 ≈ 95 % 223 235 ≈ 95 % ，而布莱恩超过了 170 人中的 160 人，即 94%。比较低于某一给定数值的数据所占比例，有助于我们评估不同总体中个体之间的差异。这些比例称为 百分位数 。如果数据集中有 p % p % 的数值小于某个数 n n ，那么我们就说 n n 位于第 p p 百分位数。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding Percentiles</h3>",
+      "zh": "<h3 data-type=\"title\">求百分位数</h3>",
+      "text_en": "Finding Percentiles",
+      "text_zh": "求百分位数"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">There are some other terms that are related to \"percentile\" with meanings you may infer from their roots. Remember that the word <em data-effect=\"italics\">percent</em> means “per hundred.” This reflects that percentiles divide our data into 100 pieces. The word <span data-type=\"term\" id=\"term-00002\" group-by=\"q\">quartile</span> has a root that means “four.” So, if a data value is at the first quantile of a dataset, that means that if you break the data into four parts (because of the <em data-effect=\"italics\">quart-</em>), this data value comes after the first of those four parts. In other words, it’s greater than 25% of the data, placing it at the 25th percentile. <span data-type=\"term\" id=\"term-00003\" group-by=\"Q\">Quintile</span> has a root meaning “five,” so a data value at the third quintile is greater than three-fifths of the data in the set. That would put it at the 60th percentile. The general term for these is <span data-type=\"term\" id=\"term-00004\" group-by=\"q\">quantiles</span> (the root <em data-effect=\"italics\">quant</em>– means “number”).</p>",
+      "zh": "<p id=\"para-00004\">还有一些与“百分位数”相关的术语，其含义可从词根推知。请记住，<em data-effect=\"italics\">百分比</em>意为“每一百”，这反映百分位数把数据分成 100 份。<span data-type=\"term\" id=\"term-00002\" group-by=\"q\">四分位数</span>的词根意为“四”。因此，若某数据值位于数据集的第一个四分位点，意思是把数据分成四部分（源于 <em data-effect=\"italics\">quart-</em>）后，该值出现在第一部分之后。换句话说，它大于 25% 的数据，即位于第 25 百分位数。<span data-type=\"term\" id=\"term-00003\" group-by=\"Q\">五分位数</span>的词根意为“五”，因此位于第三个五分位点的数据值大于集合中五分之三的数据，即位于第 60 百分位数。这些术语的总称是<span data-type=\"term\" id=\"term-00004\" group-by=\"q\">分位数</span>（词根 <em data-effect=\"italics\">quant</em>– 意为“数量”）。</p>",
+      "text_en": "There are some other terms that are related to \"percentile\" with meanings you may infer from their roots. Remember that the word percent means “per hundred.” This reflects that percentiles divide our data into 100 pieces. The word quartile has a root that means “four.” So, if a data value is at the first quantile of a dataset, that means that if you break the data into four parts (because of the quart- ), this data value comes after the first of those four parts. In other words, it’s greater than 25% of the data, placing it at the 25th percentile. Quintile has a root meaning “five,” so a data value at the third quintile is greater than three-fifths of the data in the set. That would put it at the 60th percentile. The general term for these is quantiles (the root quant – means “number”).",
+      "text_zh": "还有一些与“百分位数”相关的术语，其含义可从词根推知。请记住， 百分比 意为“每一百”，这反映百分位数把数据分成 100 份。 四分位数 的词根意为“四”。因此，若某数据值位于数据集的第一个四分位点，意思是把数据分成四部分（源于 quart- ）后，该值出现在第一部分之后。换句话说，它大于 25% 的数据，即位于第 25 百分位数。 五分位数 的词根意为“五”，因此位于第三个五分位点的数据值大于集合中五分之三的数据，即位于第 60 百分位数。这些术语的总称是 分位数 （词根 quant – 意为“数量”）。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">In <a href=\"8-3-mean-median-and-mode\" aria-label=\"Go to Mean, Median, and Mode\" data-page-slug=\"8-3-mean-median-and-mode\" data-page-uuid=\"a3ebfbc2-fdfc-45f5-be99-dac7dc2d6d7a\" data-page-fragment=\"sect-00001\">Mean, Median, and Mode</a>, we defined the <em data-effect=\"italics\">median</em> as a number that is greater than no more than half of the data in a dataset and is less than no more than half of the data in the dataset. With our new term, we can more easily define it: The median is the value at the 50th percentile (or second quartile).</p>",
+      "zh": "<p id=\"para-00008\">在<a href=\"8-3-mean-median-and-mode\" aria-label=\"Go to Mean, Median, and Mode\" data-page-slug=\"8-3-mean-median-and-mode\" data-page-uuid=\"a3ebfbc2-fdfc-45f5-be99-dac7dc2d6d7a\" data-page-fragment=\"sect-00001\">平均数、中位数与众数</a>中，我们把<em data-effect=\"italics\">中位数</em>定义为不大于一半以上数据、也不小于一半以上数据的数。有了新术语，可以更简单地定义它：中位数是位于第 50 百分位数（即第二四分位数）的值。</p>",
+      "text_en": "In Mean, Median, and Mode , we defined the median as a number that is greater than no more than half of the data in a dataset and is less than no more than half of the data in the dataset. With our new term, we can more easily define it: The median is the value at the 50th percentile (or second quartile).",
+      "text_zh": "在 平均数、中位数与众数 中，我们把 中位数 定义为不大于一半以上数据、也不小于一半以上数据的数。有了新术语，可以更简单地定义它：中位数是位于第 50 百分位数（即第二四分位数）的值。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Let’s look at some examples.</p>",
+      "zh": "<p id=\"para-00009\">我们来看几个例子。</p>",
+      "text_en": "Let’s look at some examples.",
+      "text_zh": "我们来看几个例子。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding Percentiles</h4>",
+      "zh": "<h4 data-type=\"title\">求百分位数</h4>",
+      "text_en": "Finding Percentiles",
+      "text_zh": "求百分位数"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">Consider the dataset 5, 8, 12, 1, 2, 16, 2, 15, 20, 22.</p>",
+      "zh": "<p id=\"para-00010\">考虑数据集 5、8、12、1、2、16、2、15、20、22。</p>",
+      "text_en": "Consider the dataset 5, 8, 12, 1, 2, 16, 2, 15, 20, 22.",
+      "text_zh": "考虑数据集 5、8、12、1、2、16、2、15、20、22。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\">\n  <li>At what percentile is the value 5?</li>\n  <li>What value is at the 60th percentile?</li></ol>",
+      "zh": "<ol id=\"list-00002\"><li>数值 5 位于第几百分位数？</li><li>第 60 百分位数对应的数值是多少？</li></ol>",
+      "text_en": "At what percentile is the value 5? What value is at the 60th percentile?",
+      "text_zh": "数值 5 位于第几百分位数？ 第 60 百分位数对应的数值是多少？"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What value is at the 80th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 80 百分位数对应的数值是多少？</div>",
+      "text_en": "What value is at the 80th percentile?",
+      "text_zh": "第 80 百分位数对应的数值是多少？"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is the value 12?</div>",
+      "zh": "<div data-type=\"question-stem\">数值 12 位于第几百分位数？</div>",
+      "text_en": "At what percentile is the value 12?",
+      "text_zh": "数值 12 位于第几百分位数？"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">In each of the examples above, the computations were made easier by the fact that the we were looking for percentiles that “came out evenly” with respect to the number of values in our dataset. Things don’t always work out so cleanly. Further, different sources will define the term <em data-effect=\"italics\">percentile</em> in different ways. In fact, Google Sheets has <em data-effect=\"italics\">three</em> built-in functions for finding percentiles, none of which uses our definition. Some of the definitions you’ll see differ in the inequality that is used. Ours uses “less than or equal to,” while others use “less than” (these correspond roughly to Google Sheets’ ‘PERCENTILE.INC’ and ‘PERCENTILE.EXC’). Some of them use different methods for <em data-effect=\"italics\">interpolating</em> values. (This is what we did when we first computed medians without technology; if there were an even number of data values in our dataset, found the mean of the two values in the middle. This is an example of interpolation. Most computerized methods use this technique.) Other definitions don’t interpolate at all, but instead choose the closest actual data value to the theoretical value. Fortunately, for large datasets, the differences among the different techniques become very small.</p>",
+      "zh": "<p id=\"para-00013\">在上面每个例子中，因为我们所求是相对于数据个数“恰好整除”的百分位数，计算都比较简便。情况并非总是如此干净。此外，不同资料对<em data-effect=\"italics\">百分位数</em>的定义也不尽相同。事实上，Google Sheets 有<em data-effect=\"italics\">三个</em>求百分位数的内置函数，没有一个采用我们的定义。你会看到的一些定义差别在于所用不等式不同：我们用的是“小于或等于”，另一些用“小于”（大致对应 Google Sheets 的 PERCENTILE.INC 和 PERCENTILE.EXC）。还有一些使用不同的<em data-effect=\"italics\">插值</em>方法。（这就是我们之前不用技术求中位数时所做的：若数据个数为偶数，就取中间两个值的平均数，这就是插值的一个例子。多数计算机化方法都采用这种技术。）其他定义则在边界处理上略有差异。</p>",
+      "text_en": "In each of the examples above, the computations were made easier by the fact that the we were looking for percentiles that “came out evenly” with respect to the number of values in our dataset. Things don’t always work out so cleanly. Further, different sources will define the term percentile in different ways. In fact, Google Sheets has three built-in functions for finding percentiles, none of which uses our definition. Some of the definitions you’ll see differ in the inequality that is used. Ours uses “less than or equal to,” while others use “less than” (these correspond roughly to Google Sheets’ ‘PERCENTILE.INC’ and ‘PERCENTILE.EXC’). Some of them use different methods for interpolating values. (This is what we did when we first computed medians without technology; if there were an even number of data values in our dataset, found the mean of the two values in the middle. This is an example of interpolation. Most computerized methods use this technique.) Other definitions don’t interpolate at all, but instead choose the closest actual data value to the theoretical value. Fortunately, for large datasets, the differences among the different techniques become very small.",
+      "text_zh": "在上面每个例子中，因为我们所求是相对于数据个数“恰好整除”的百分位数，计算都比较简便。情况并非总是如此干净。此外，不同资料对 百分位数 的定义也不尽相同。事实上，Google Sheets 有 三个 求百分位数的内置函数，没有一个采用我们的定义。你会看到的一些定义差别在于所用不等式不同：我们用的是“小于或等于”，另一些用“小于”（大致对应 Google Sheets 的 PERCENTILE.INC 和 PERCENTILE.EXC）。还有一些使用不同的 插值 方法。（这就是我们之前不用技术求中位数时所做的：若数据个数为偶数，就取中间两个值的平均数，这就是插值的一个例子。多数计算机化方法都采用这种技术。）其他定义则在边界处理上略有差异。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">So, with all these different possible definitions in play, what will we use? For small datasets, if you’re asked to compute something involving percentiles <em data-effect=\"italics\"> without technology\n  </em>, use the technique we used in the previous example. In all other cases, we’ll keep things simple by using the built-in ‘PERCENTILE’ and ‘PERCENTRANK’ functions in Google Sheets (which do the same thing as the ‘PERCENTILE.INC’ and ‘PERCENTRANK.INC’ functions; they’re “inclusive, interpolating” definitions).</p>",
+      "zh": "<p id=\"para-00014\">面对这些不同的定义，我们该用哪一种？对于小数据集，若要求<em data-effect=\"italics\">不使用技术</em>计算百分位数相关内容，就采用上例中的方法。其他所有情况下，为简便起见，我们使用 Google Sheets 内置的 PERCENTILE 和 PERCENTRANK 函数（它们与 PERCENTILE.INC 和 PERCENTRANK.INC 功能相同，即“包含端点、插值”的定义）。</p>",
+      "text_en": "So, with all these different possible definitions in play, what will we use? For small datasets, if you’re asked to compute something involving percentiles without technology , use the technique we used in the previous example. In all other cases, we’ll keep things simple by using the built-in ‘PERCENTILE’ and ‘PERCENTRANK’ functions in Google Sheets (which do the same thing as the ‘PERCENTILE.INC’ and ‘PERCENTRANK.INC’ functions; they’re “inclusive, interpolating” definitions).",
+      "text_zh": "面对这些不同的定义，我们该用哪一种？对于小数据集，若要求 不使用技术 计算百分位数相关内容，就采用上例中的方法。其他所有情况下，为简便起见，我们使用 Google Sheets 内置的 PERCENTILE 和 PERCENTRANK 函数（它们与 PERCENTILE.INC 和 PERCENTRANK.INC 功能相同，即“包含端点、插值”的定义）。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Google Sheets to Compute Percentiles: Average SAT Scores</h4>",
+      "zh": "<h4 data-type=\"title\">用 Google 表格计算百分位数：平均 SAT 成绩</h4>",
+      "text_en": "Using Google Sheets to Compute Percentiles: Average SAT Scores",
+      "text_zh": "用 Google 表格计算百分位数：平均 SAT 成绩"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">The data in <a href=\"https://openstax.org/r/Chapter8_Data-Sets\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to “AvgSAT”\">“AvgSAT”</a> contains the average SAT score for students attending every institution of higher learning in the US for which data is available.</p>",
+      "zh": "<p id=\"para-00016\">文件<a href=\"https://openstax.org/r/Chapter8_Data-Sets\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to “AvgSAT”\">“AvgSAT”</a>包含美国所有有数据可用的高等院校学生的平均 SAT 成绩。</p>",
+      "text_en": "The data in “AvgSAT” contains the average SAT score for students attending every institution of higher learning in the US for which data is available.",
+      "text_zh": "文件 “AvgSAT” 包含美国所有有数据可用的高等院校学生的平均 SAT 成绩。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\">\n  <li>What score is at the 3rd quartile?</li>\n  <li>What score is at the 40th percentile?</li>\n  <li>At what percentile is Albion College in Michigan (average SAT: 1132)?</li>\n  <li>At what percentile is Oregon State University (average SAT: 1205)?</li></ol>",
+      "zh": "<ol id=\"list-00006\"><li>第 3 四分位数对应的成绩是多少？</li><li>第 40 百分位数对应的成绩是多少？</li><li>密歇根州奥尔比恩学院（Albion College，平均 SAT：1132）位于第几百分位数？</li><li>俄勒冈州立大学（Oregon State University，平均 SAT：1205）位于第几百分位数？</li></ol>",
+      "text_en": "What score is at the 3rd quartile? What score is at the 40th percentile? At what percentile is Albion College in Michigan (average SAT: 1132)? At what percentile is Oregon State University (average SAT: 1205)?",
+      "text_zh": "第 3 四分位数对应的成绩是多少？ 第 40 百分位数对应的成绩是多少？ 密歇根州奥尔比恩学院（Albion College，平均 SAT：1132）位于第几百分位数？ 俄勒冈州立大学（Oregon State University，平均 SAT：1205）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What score is at the 15th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 15 百分位数对应的成绩是多少？</div>",
+      "text_en": "What score is at the 15th percentile?",
+      "text_zh": "第 15 百分位数对应的成绩是多少？"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What score is at the 90th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 90 百分位数对应的成绩是多少？</div>",
+      "text_en": "What score is at the 90th percentile?",
+      "text_zh": "第 90 百分位数对应的成绩是多少？"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is the University of Missouri (Columbia campus), whose average SAT score is 1244?</div>",
+      "zh": "<div data-type=\"question-stem\">密苏里大学哥伦比亚分校（平均 SAT 成绩 1244）位于第几百分位数？</div>",
+      "text_en": "At what percentile is the University of Missouri (Columbia campus), whose average SAT score is 1244?",
+      "text_zh": "密苏里大学哥伦比亚分校（平均 SAT 成绩 1244）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Rice University in Texas, whose average SAT score is 1513?</div>",
+      "zh": "<div data-type=\"question-stem\">得克萨斯州莱斯大学（平均 SAT 成绩 1513）位于第几百分位数？</div>",
+      "text_en": "At what percentile is Rice University in Texas, whose average SAT score is 1513?",
+      "text_zh": "得克萨斯州莱斯大学（平均 SAT 成绩 1513）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Google Sheets to Compute Percentiles: In-State Tuition</h4>",
+      "zh": "<h4 data-type=\"title\">用 Google 表格计算百分位数：州内学费</h4>",
+      "text_en": "Using Google Sheets to Compute Percentiles: In-State Tuition",
+      "text_zh": "用 Google 表格计算百分位数：州内学费"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">The dataset <a href=\"https://openstax.org/r/Chapter8_Data-Sets\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to &quot;InState&quot;\">\"InState\"</a> contains the in-state tuitions of every college and university in the country that reported that data to the Department of Education. Use that dataset to answer these questions.</p>",
+      "zh": "<p id=\"para-00018\">数据集<a href=\"https://openstax.org/r/Chapter8_Data-Sets\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to &quot;InState&quot;\">\"InState\"</a>包含向美国教育部报告了数据的全国所有学院和大学的州内学费。请用该数据集回答以下问题。</p>",
+      "text_en": "The dataset \"InState\" contains the in-state tuitions of every college and university in the country that reported that data to the Department of Education. Use that dataset to answer these questions.",
+      "text_zh": "数据集 \"InState\" 包含向美国教育部报告了数据的全国所有学院和大学的州内学费。请用该数据集回答以下问题。"
+    },
+    {
+      "id": "list-00010",
+      "tag": "ol",
+      "en": "<ol id=\"list-00010\">\n  <li>What tuition is at the second quintile?</li>\n  <li>What tuition is at the 95th percentile?</li>\n  <li>At what percentile is Walla Walla University in Washington (in-state tuition: $28,035)?</li>\n  <li>At what percentile is the College of Saint Mary in Nebraska (in-state tuition: $20,350)?</li></ol>",
+      "zh": "<ol id=\"list-00010\"><li>第 2 五分位数对应的学费是多少？</li><li>第 95 百分位数对应的学费是多少？</li><li>华盛顿州瓦拉瓦拉大学（Walla Walla University，州内学费：28,035 美元）位于第几百分位数？</li><li>内布拉斯加州圣玛丽学院（College of Saint Mary，州内学费：20,350 美元）位于第几百分位数？</li></ol>",
+      "text_en": "What tuition is at the second quintile? What tuition is at the 95th percentile? At what percentile is Walla Walla University in Washington (in-state tuition: $28,035)? At what percentile is the College of Saint Mary in Nebraska (in-state tuition: $20,350)?",
+      "text_zh": "第 2 五分位数对应的学费是多少？ 第 95 百分位数对应的学费是多少？ 华盛顿州瓦拉瓦拉大学（Walla Walla University，州内学费：28,035 美元）位于第几百分位数？ 内布拉斯加州圣玛丽学院（College of Saint Mary，州内学费：20,350 美元）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What tuition is at the 10th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 10 百分位数对应的学费是多少？</div>",
+      "text_en": "What tuition is at the 10th percentile?",
+      "text_zh": "第 10 百分位数对应的学费是多少？"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What tuition is at the fourth quintile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 4 五分位数对应的学费是多少？</div>",
+      "text_en": "What tuition is at the fourth quintile?",
+      "text_zh": "第 4 五分位数对应的学费是多少？"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is the main campus of New Mexico State University (in-state tuition: $6,686)?</div>",
+      "zh": "<div data-type=\"question-stem\">新墨西哥州立大学主校区（州内学费：6,686 美元）位于第几百分位数？</div>",
+      "text_en": "At what percentile is the main campus of New Mexico State University (in-state tuition: $6,686)?",
+      "text_zh": "新墨西哥州立大学主校区（州内学费：6,686 美元）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Bowdoin College in Maine (in-state tuition: $53,922)?</div>",
+      "zh": "<div data-type=\"question-stem\">缅因州鲍登学院（州内学费：53,922 美元）位于第几百分位数？</div>",
+      "text_en": "At what percentile is Bowdoin College in Maine (in-state tuition: $53,922)?",
+      "text_zh": "缅因州鲍登学院（州内学费：53,922 美元）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The value at the 30th percentile</div>",
+      "zh": "<div data-type=\"question-stem\">第 30 百分位数对应的数值</div>",
+      "text_en": "The value at the 30th percentile",
+      "text_zh": "第 30 百分位数对应的数值"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The value at the first quintile</div>",
+      "zh": "<div data-type=\"question-stem\">第 1 五分位数对应的数值</div>",
+      "text_en": "The value at the first quintile",
+      "text_zh": "第 1 五分位数对应的数值"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile 29 falls</div>",
+      "zh": "<div data-type=\"question-stem\">29 位于第几百分位数</div>",
+      "text_en": "At what percentile 29 falls",
+      "text_zh": "29 位于第几百分位数"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile 24 falls</div>",
+      "zh": "<div data-type=\"question-stem\">24 位于第几百分位数</div>",
+      "text_en": "At what percentile 24 falls",
+      "text_zh": "24 位于第几百分位数"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many wins is at the 30th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 30 百分位数对应的胜场数是多少？</div>",
+      "text_en": "How many wins is at the 30th percentile?",
+      "text_zh": "第 30 百分位数对应的胜场数是多少？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many wins is at the 90th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 90 百分位数对应的胜场数是多少？</div>",
+      "text_en": "How many wins is at the 90th percentile?",
+      "text_zh": "第 90 百分位数对应的胜场数是多少？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many wins is at the first quartile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 1 四分位数对应的胜场数是多少？</div>",
+      "text_en": "How many wins is at the first quartile?",
+      "text_zh": "第 1 四分位数对应的胜场数是多少？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile are the Chicago Cubs (CHC, 84 wins)?</div>",
+      "zh": "<div data-type=\"question-stem\">芝加哥小熊队（CHC，84 胜）位于第几百分位数？</div>",
+      "text_en": "At what percentile are the Chicago Cubs (CHC, 84 wins)?",
+      "text_zh": "芝加哥小熊队（CHC，84 胜）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile are the Tampa Bay Rays (TBR, 96 wins)?</div>",
+      "zh": "<div data-type=\"question-stem\">坦帕湾光芒队（TBR，96 胜）位于第几百分位数？</div>",
+      "text_en": "At what percentile are the Tampa Bay Rays (TBR, 96 wins)?",
+      "text_zh": "坦帕湾光芒队（TBR，96 胜）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile are the Toronto Blue Jays (TOR, 67 wins)?</div>",
+      "zh": "<div data-type=\"question-stem\">多伦多蓝鸟队（TOR，67 胜）位于第几百分位数？</div>",
+      "text_en": "At what percentile are the Toronto Blue Jays (TOR, 67 wins)?",
+      "text_zh": "多伦多蓝鸟队（TOR，67 胜）位于第几百分位数？"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 8.5 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 8.5 节 练习</span></h3>",
+      "text_en": "Section 8.5 Exercises",
+      "text_zh": "第 8.5 节 练习"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What data value is at the 10th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 10 百分位数对应的数据值是多少？</div>",
+      "text_en": "What data value is at the 10th percentile?",
+      "text_zh": "第 10 百分位数对应的数据值是多少？"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What data value is at the 55th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 55 百分位数对应的数据值是多少？</div>",
+      "text_en": "What data value is at the 55th percentile?",
+      "text_zh": "第 55 百分位数对应的数据值是多少？"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What data value is at the 90th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 90 百分位数对应的数据值是多少？</div>",
+      "text_en": "What data value is at the 90th percentile?",
+      "text_zh": "第 90 百分位数对应的数据值是多少？"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What data value is at the 30th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 30 百分位数对应的数据值是多少？</div>",
+      "text_en": "What data value is at the 30th percentile?",
+      "text_zh": "第 30 百分位数对应的数据值是多少？"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What data value is at the first quartile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 1 四分位数对应的数据值是多少？</div>",
+      "text_en": "What data value is at the first quartile?",
+      "text_zh": "第 1 四分位数对应的数据值是多少？"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What data value is at the third quintile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 3 五分位数对应的数据值是多少？</div>",
+      "text_en": "What data value is at the third quintile?",
+      "text_zh": "第 3 五分位数对应的数据值是多少？"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is 29?</div>",
+      "zh": "<div data-type=\"question-stem\">29 位于第几百分位数？</div>",
+      "text_en": "At what percentile is 29?",
+      "text_zh": "29 位于第几百分位数？"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is 55?</div>",
+      "zh": "<div data-type=\"question-stem\">55 位于第几百分位数？</div>",
+      "text_en": "At what percentile is 55?",
+      "text_zh": "55 位于第几百分位数？"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is 4?</div>",
+      "zh": "<div data-type=\"question-stem\">4 位于第几百分位数？</div>",
+      "text_en": "At what percentile is 4?",
+      "text_zh": "4 位于第几百分位数？"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is 51?</div>",
+      "zh": "<div data-type=\"question-stem\">51 位于第几百分位数？</div>",
+      "text_en": "At what percentile is 51?",
+      "text_zh": "51 位于第几百分位数？"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What admission rate is at the second quintile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 2 五分位数对应的录取率是多少？</div>",
+      "text_en": "What admission rate is at the second quintile?",
+      "text_zh": "第 2 五分位数对应的录取率是多少？"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What admission rate is at the 80th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 80 百分位数对应的录取率是多少？</div>",
+      "text_en": "What admission rate is at the 80th percentile?",
+      "text_zh": "第 80 百分位数对应的录取率是多少？"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What admission rate is at the 90th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 90 百分位数对应的录取率是多少？</div>",
+      "text_en": "What admission rate is at the 90th percentile?",
+      "text_zh": "第 90 百分位数对应的录取率是多少？"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is East Tennessee State University for admission rate?</div>",
+      "zh": "<div data-type=\"question-stem\">东田纳西州立大学的录取率位于第几百分位数？</div>",
+      "text_en": "At what percentile is East Tennessee State University for admission rate?",
+      "text_zh": "东田纳西州立大学的录取率位于第几百分位数？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Rhodes College for admission rate?</div>",
+      "zh": "<div data-type=\"question-stem\">罗兹学院的录取率位于第几百分位数？</div>",
+      "text_en": "At what percentile is Rhodes College for admission rate?",
+      "text_zh": "罗兹学院的录取率位于第几百分位数？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Freed-Hardeman University for admission rate?</div>",
+      "zh": "<div data-type=\"question-stem\">弗里德-哈德曼大学的录取率位于第几百分位数？</div>",
+      "text_en": "At what percentile is Freed-Hardeman University for admission rate?",
+      "text_zh": "弗里德-哈德曼大学的录取率位于第几百分位数？"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What proportion of part-time undergraduate enrollment is at the third quartile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 3 四分位数对应的非全日制本科生比例是多少？</div>",
+      "text_en": "What proportion of part-time undergraduate enrollment is at the third quartile?",
+      "text_zh": "第 3 四分位数对应的非全日制本科生比例是多少？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What proportion of part-time undergraduate enrollment is at the 15th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 15 百分位数对应的非全日制本科生比例是多少？</div>",
+      "text_en": "What proportion of part-time undergraduate enrollment is at the 15th percentile?",
+      "text_zh": "第 15 百分位数对应的非全日制本科生比例是多少？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What proportion of part-time undergraduate enrollment is at the 40th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 40 百分位数对应的非全日制本科生比例是多少？</div>",
+      "text_en": "What proportion of part-time undergraduate enrollment is at the 40th percentile?",
+      "text_zh": "第 40 百分位数对应的非全日制本科生比例是多少？"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Lee University for proportion of part-time undergraduate enrollment?</div>",
+      "zh": "<div data-type=\"question-stem\">李大学的非全日制本科生比例位于第几百分位数？</div>",
+      "text_en": "At what percentile is Lee University for proportion of part-time undergraduate enrollment?",
+      "text_zh": "李大学的非全日制本科生比例位于第几百分位数？"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Fisk University for proportion of part-time undergraduate enrollment?</div>",
+      "zh": "<div data-type=\"question-stem\">菲斯克大学的非全日制本科生比例位于第几百分位数？</div>",
+      "text_en": "At what percentile is Fisk University for proportion of part-time undergraduate enrollment?",
+      "text_zh": "菲斯克大学的非全日制本科生比例位于第几百分位数？"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Middle Tennessee State University for proportion of part-time undergraduate enrollment?</div>",
+      "zh": "<div data-type=\"question-stem\">中田纳西州立大学的非全日制本科生比例位于第几百分位数？</div>",
+      "text_en": "At what percentile is Middle Tennessee State University for proportion of part-time undergraduate enrollment?",
+      "text_zh": "中田纳西州立大学的非全日制本科生比例位于第几百分位数？"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What median student loan debt is at the 10th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 10 百分位数对应的学生贷款中位债务是多少？</div>",
+      "text_en": "What median student loan debt is at the 10th percentile?",
+      "text_zh": "第 10 百分位数对应的学生贷款中位债务是多少？"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What median student loan debt is at the fourth quintile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 4 五分位数对应的学生贷款中位债务是多少？</div>",
+      "text_en": "What median student loan debt is at the fourth quintile?",
+      "text_zh": "第 4 五分位数对应的学生贷款中位债务是多少？"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What median student loan debt is at the 85th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 85 百分位数对应的学生贷款中位债务是多少？</div>",
+      "text_en": "What median student loan debt is at the 85th percentile?",
+      "text_zh": "第 85 百分位数对应的学生贷款中位债务是多少？"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Carson-Newman College for median student loan debt?</div>",
+      "zh": "<div data-type=\"question-stem\">卡森-纽曼学院的学生贷款中位债务位于第几百分位数？</div>",
+      "text_en": "At what percentile is Carson-Newman College for median student loan debt?",
+      "text_zh": "卡森-纽曼学院的学生贷款中位债务位于第几百分位数？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Austin Peay State University for median student loan debt?</div>",
+      "zh": "<div data-type=\"question-stem\">奥斯汀皮伊州立大学的学生贷款中位债务位于第几百分位数？</div>",
+      "text_en": "At what percentile is Austin Peay State University for median student loan debt?",
+      "text_zh": "奥斯汀皮伊州立大学的学生贷款中位债务位于第几百分位数？"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Belmont University for median student loan debt?</div>",
+      "zh": "<div data-type=\"question-stem\">贝尔蒙特大学的学生贷款中位债务位于第几百分位数？</div>",
+      "text_en": "At what percentile is Belmont University for median student loan debt?",
+      "text_zh": "贝尔蒙特大学的学生贷款中位债务位于第几百分位数？"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What mean starting age is at the first quartile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 1 四分位数对应的平均入学年龄是多少？</div>",
+      "text_en": "What mean starting age is at the first quartile?",
+      "text_zh": "第 1 四分位数对应的平均入学年龄是多少？"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What mean starting age is at the 67th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 67 百分位数对应的平均入学年龄是多少？</div>",
+      "text_en": "What mean starting age is at the 67th percentile?",
+      "text_zh": "第 67 百分位数对应的平均入学年龄是多少？"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What mean starting age is at the 35th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 35 百分位数对应的平均入学年龄是多少？</div>",
+      "text_en": "What mean starting age is at the 35th percentile?",
+      "text_zh": "第 35 百分位数对应的平均入学年龄是多少？"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is the University of the South for mean starting age?</div>",
+      "zh": "<div data-type=\"question-stem\">南方大学（University of the South）的平均入学年龄位于第几百分位数？</div>",
+      "text_en": "At what percentile is the University of the South for mean starting age?",
+      "text_zh": "南方大学（University of the South）的平均入学年龄位于第几百分位数？"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Lincoln Memorial University for mean starting age?</div>",
+      "zh": "<div data-type=\"question-stem\">林肯纪念大学的平均入学年龄位于第几百分位数？</div>",
+      "text_en": "At what percentile is Lincoln Memorial University for mean starting age?",
+      "text_zh": "林肯纪念大学的平均入学年龄位于第几百分位数？"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is the University of Tennessee-Chattanooga for mean starting age?</div>",
+      "zh": "<div data-type=\"question-stem\">田纳西大学查塔努加分校的平均入学年龄位于第几百分位数？</div>",
+      "text_en": "At what percentile is the University of Tennessee-Chattanooga for mean starting age?",
+      "text_zh": "田纳西大学查塔努加分校的平均入学年龄位于第几百分位数？"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What proportion of students who identify as female is at the third quintile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 3 五分位数对应的女性学生比例是多少？</div>",
+      "text_en": "What proportion of students who identify as female is at the third quintile?",
+      "text_zh": "第 3 五分位数对应的女性学生比例是多少？"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What proportion of students who identify as female is at the 12th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 12 百分位数对应的女性学生比例是多少？</div>",
+      "text_en": "What proportion of students who identify as female is at the 12th percentile?",
+      "text_zh": "第 12 百分位数对应的女性学生比例是多少？"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What proportion of students who identify as female is at the 85th percentile?</div>",
+      "zh": "<div data-type=\"question-stem\">第 85 百分位数对应的女性学生比例是多少？</div>",
+      "text_en": "What proportion of students who identify as female is at the 85th percentile?",
+      "text_zh": "第 85 百分位数对应的女性学生比例是多少？"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Martin Methodist College for proportion of students who identify as female?</div>",
+      "zh": "<div data-type=\"question-stem\">马丁卫理公会学院的女性学生比例位于第几百分位数？</div>",
+      "text_en": "At what percentile is Martin Methodist College for proportion of students who identify as female?",
+      "text_zh": "马丁卫理公会学院的女性学生比例位于第几百分位数？"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Tennessee Technological University for proportion of students who identify as female?</div>",
+      "zh": "<div data-type=\"question-stem\">田纳西理工大学的女性学生比例位于第几百分位数？</div>",
+      "text_en": "At what percentile is Tennessee Technological University for proportion of students who identify as female?",
+      "text_zh": "田纳西理工大学的女性学生比例位于第几百分位数？"
+    },
+    {
+      "id": "blk-00133",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">At what percentile is Maryville College for proportion of students who identify as female?</div>",
+      "zh": "<div data-type=\"question-stem\">玛丽维尔学院的女性学生比例位于第几百分位数？</div>",
+      "text_en": "At what percentile is Maryville College for proportion of students who identify as female?",
+      "text_zh": "玛丽维尔学院的女性学生比例位于第几百分位数？"
+    }
+  ]
+}

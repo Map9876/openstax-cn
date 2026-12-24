@@ -1,0 +1,783 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "8-3-mean-median-and-mode",
+  "title": {
+    "en": "8.3 Mean, Median and Mode",
+    "zh": "8.3 平均数、中位数与众数"
+  },
+  "chapter": "",
+  "chapter_title": "8 Statistics",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/8-3-mean-median-and-mode",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-8-3-mean-median-and-mode",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.3 Mean, Median and Mode</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.3 平均数、中位数与众数</span></h2>",
+      "text_en": " 8.3 Mean, Median and Mode",
+      "text_zh": "8.3 平均数、中位数与众数"
+    },
+    {
+      "id": "page_a3ebfbc2-fdfc-45f5-be99-dac7dc2d6d7a_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_a3ebfbc2-fdfc-45f5-be99-dac7dc2d6d7a_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Mean, Median and Mode</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_a3ebfbc2-fdfc-45f5-be99-dac7dc2d6d7a_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">8.3 平均数、中位数与众数</span></h2>",
+      "text_en": "8.3 Mean, Median and Mode",
+      "text_zh": "8.3 8.3 平均数、中位数与众数"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A group of four people are standing in a line in order by increasing height.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A group of four people are standing in a line in order by increasing height.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5271b7134be559d22ecbdf934a1339021e19f9ba\" data-media-type=\"image/jpg\" alt=\"A group of four people are standing in a line in order by increasing height.\" width=\"975\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5271b7134be559d22ecbdf934a1339021e19f9ba\"></button>\n      </span>\n      \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.29</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">What does it mean to say someone has average height? (credit: modification of work “I’m the tallest” by Jenn Durfey/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"四个人按身高从矮到高排成一列。\">\n      <button type=\"button\" aria-label=\"放大查看图片：四个人按身高从矮到高排成一列。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5271b7134be559d22ecbdf934a1339021e19f9ba\" data-media-type=\"image/jpg\" alt=\"四个人按身高从矮到高排成一列。\" width=\"975\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5271b7134be559d22ecbdf934a1339021e19f9ba\"></button>\n      </span>\n      \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.29</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">说某人身高“平均”是什么意思？（来源：改编自作品 “I’m the tallest”，作者 Jenn Durfey/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.29 What does it mean to say someone has average height? (credit: modification of work “I’m the tallest” by Jenn Durfey/Flickr, CC BY 2.0)",
+      "text_zh": "图 8.29 说某人身高“平均”是什么意思？（来源：改编自作品 “I’m the tallest”，作者 Jenn Durfey/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n      <li>Calculate the mode of a dataset.</li>\n      <li>Calculate the median of a dataset.</li>\n      <li>Calculate the mean of a dataset.</li>\n      <li>Contrast measures of central tendency to identify the most representative average.</li>\n      <li>Solve application problems involving mean, median, and mode.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>计算数据集的众数。</li><li>计算数据集的中位数。</li><li>计算数据集的平均数。</li><li>比较各种集中趋势度量，以确定最具代表性的平均数。</li><li>解决涉及平均数、中位数与众数的应用题。</li></ol>",
+      "text_en": "Calculate the mode of a dataset. Calculate the median of a dataset. Calculate the mean of a dataset. Contrast measures of central tendency to identify the most representative average. Solve application problems involving mean, median, and mode.",
+      "text_zh": "计算数据集的众数。 计算数据集的中位数。 计算数据集的平均数。 比较各种集中趋势度量，以确定最具代表性的平均数。 解决涉及平均数、中位数与众数的应用题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">What exactly do we mean when we describe something as \"average\"? Is the height of an average person the height that more people share than any other? What if we line up every person in the world, in order from shortest to tallest, and find the person right in the middle: Is that person’s height the average? Or maybe it’s something more complicated.</p>",
+      "zh": "<p id=\"para-00002\">说某事物“平均”究竟是什么意思？普通人的身高是不是指最多人共有的那个身高？如果把全世界每个人按从矮到高排成一队，找到正好位于中间的那个人，这个人的身高算不算平均？或者，它其实是更复杂的东西？</p>",
+      "text_en": "What exactly do we mean when we describe something as \"average\"? Is the height of an average person the height that more people share than any other? What if we line up every person in the world, in order from shortest to tallest, and find the person right in the middle: Is that person’s height the average? Or maybe it’s something more complicated.",
+      "text_zh": "说某事物“平均”究竟是什么意思？普通人的身高是不是指最多人共有的那个身高？如果把全世界每个人按从矮到高排成一队，找到正好位于中间的那个人，这个人的身高算不算平均？或者，它其实是更复杂的东西？"
+    },
+    {
+      "id": "para-00050",
+      "tag": "p",
+      "en": "<p id=\"para-00050\">Imagine a game where you and a friend are trying to guess the typical person’s height. Once the guesses are made, you bring in every person and measure their height. You and your friend figure out how far off each of your guesses were from the actual value, then square that number. The result is the number of points you earn for that person. After we check every height and award points accordingly, the person with the lower score wins (because a lower score means that person’s guess was, overall, closer to the actual values). Could we define the average height to be the number that you should guess to give you the smallest possible score?</p>",
+      "zh": "<p id=\"para-00050\">想象一个游戏：你和一位朋友要猜普通人的身高。做出猜测后，把每个人带进来测量身高。你和朋友分别算出各自猜测与实际值相差多少，再把这个差平方，所得结果就是这个人对应的得分。检查完所有身高并相应计分后，得分较低者获胜（因为分数越低，说明这个人的猜测总体上越接近实际值）。我们能否把“应该猜哪个数才能使得分尽可能小”作为平均身高的定义？</p>",
+      "text_en": "Imagine a game where you and a friend are trying to guess the typical person’s height. Once the guesses are made, you bring in every person and measure their height. You and your friend figure out how far off each of your guesses were from the actual value, then square that number. The result is the number of points you earn for that person. After we check every height and award points accordingly, the person with the lower score wins (because a lower score means that person’s guess was, overall, closer to the actual values). Could we define the average height to be the number that you should guess to give you the smallest possible score?",
+      "text_zh": "想象一个游戏：你和一位朋友要猜普通人的身高。做出猜测后，把每个人带进来测量身高。你和朋友分别算出各自猜测与实际值相差多少，再把这个差平方，所得结果就是这个人对应的得分。检查完所有身高并相应计分后，得分较低者获胜（因为分数越低，说明这个人的猜测总体上越接近实际值）。我们能否把“应该猜哪个数才能使得分尽可能小”作为平均身高的定义？"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Each of these three methods of determining the “average” is commonly used. They are all methods of measuring <em data-effect=\"italics\">centrality </em>(or <em data-effect=\"italics\">central tendency</em>). Centrality is just a word that describes the middle of a set of data. All give potentially different results, and all are useful for different reasons. In this section, we’ll explore each of these methods of finding the “average.”</p>",
+      "zh": "<p id=\"para-00003\">这三种确定“平均”的方法都很常用，它们都是度量<em data-effect=\"italics\">集中性</em>（或<em data-effect=\"italics\">集中趋势</em>）的方法。集中性只是描述一组数据中间位置的词。三者可能给出不同结果，且各有用途。本节将逐一探讨这些求“平均”的方法。</p>",
+      "text_en": "Each of these three methods of determining the “average” is commonly used. They are all methods of measuring centrality (or central tendency ). Centrality is just a word that describes the middle of a set of data. All give potentially different results, and all are useful for different reasons. In this section, we’ll explore each of these methods of finding the “average.”",
+      "text_zh": "这三种确定“平均”的方法都很常用，它们都是度量 集中性 （或 集中趋势 ）的方法。集中性只是描述一组数据中间位置的词。三者可能给出不同结果，且各有用途。本节将逐一探讨这些求“平均”的方法。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Mode</h3>",
+      "zh": "<h3 data-type=\"title\">众数</h3>",
+      "text_en": "The Mode",
+      "text_zh": "众数"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">In our discussion of average heights, the first possible definition we offered was the height that more people share than any other. This is the <span data-type=\"term\" id=\"term-00001\" group-by=\"m\">mode</span>, or the value that appears most often. If there are two modes, the data are <span data-type=\"term\" id=\"term-00003\" group-by=\"b\">bimodal</span>.</p>",
+      "zh": "<p id=\"para-00004\">在关于平均身高的讨论中，我们提出的第一个可能定义是更多人共有的身高。这就是<span data-type=\"term\" id=\"term-00001\" group-by=\"m\">众数</span>，即出现次数最多的值。如果有两个众数，则称数据是<span data-type=\"term\" id=\"term-00003\" group-by=\"b\">双峰的</span>。</p>",
+      "text_en": "In our discussion of average heights, the first possible definition we offered was the height that more people share than any other. This is the mode , or the value that appears most often. If there are two modes, the data are bimodal .",
+      "text_zh": "在关于平均身高的讨论中，我们提出的第一个可能定义是更多人共有的身高。这就是 众数 ，即出现次数最多的值。如果有两个众数，则称数据是 双峰的 。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Let’s look at some examples.</p>",
+      "zh": "<p id=\"para-00007\">我们来看几个例子。</p>",
+      "text_en": "Let’s look at some examples.",
+      "text_zh": "我们来看几个例子。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Mode Using a Stem-and-Leaf Plot</h4>",
+      "zh": "<h4 data-type=\"title\">用茎叶图求众数</h4>",
+      "text_en": "Finding the Mode Using a Stem-and-Leaf Plot",
+      "text_zh": "用茎叶图求众数"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">In <a href=\"8-2-visualizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.9\" data-page-slug=\"8-2-visualizing-data\" data-page-uuid=\"7baffe9f-fb35-422f-bac7-89e4353e21ed\" data-page-fragment=\"exam-00005\">Example 8.9</a>, we looked at a stem-and-leaf plot of the sale prices (in dollars) of a particular collectible trading card:</p>",
+      "zh": "<p id=\"para-00008\">在<a href=\"8-2-visualizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.9\" data-page-slug=\"8-2-visualizing-data\" data-page-uuid=\"7baffe9f-fb35-422f-bac7-89e4353e21ed\" data-page-fragment=\"exam-00005\">例 8.9</a>中，我们看过某张收藏交易卡成交价（单位：美元）的茎叶图：</p>",
+      "text_en": "In Example 8.9 , we looked at a stem-and-leaf plot of the sale prices (in dollars) of a particular collectible trading card:",
+      "text_zh": "在 例 8.9 中，我们看过某张收藏交易卡成交价（单位：美元）的茎叶图："
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the mode of the number of chirps in a minute?</div>",
+      "zh": "<div data-type=\"question-stem\">一分钟内蟋蟀鸣叫次数的众数是多少？</div>",
+      "text_en": "What is the mode of the number of chirps in a minute?",
+      "text_zh": "一分钟内蟋蟀鸣叫次数的众数是多少？"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">When we have a complete list of the data or a stem-and-leaf plot, it’s pretty straightforward to find the mode; we just need to find the number that appears most often. If we’re given a frequency distribution instead, the technique is different (but just as straightforward): we’re looking for the number with the highest frequency.</p>",
+      "zh": "<p id=\"para-00014\">当我们掌握完整数据列表或茎叶图时，求众数相当直接：只需找出出现次数最多的数。但如果是频数分布，则寻找频数最高的类别或取值。</p>",
+      "text_en": "When we have a complete list of the data or a stem-and-leaf plot, it’s pretty straightforward to find the mode; we just need to find the number that appears most often. If we’re given a frequency distribution instead, the technique is different (but just as straightforward): we’re looking for the number with the highest frequency.",
+      "text_zh": "当我们掌握完整数据列表或茎叶图时，求众数相当直接：只需找出出现次数最多的数。但如果是频数分布，则寻找频数最高的类别或取值。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Mode Using a Frequency Distribution</h4>",
+      "zh": "<h4 data-type=\"title\">用频数分布求众数</h4>",
+      "text_en": "Finding the Mode Using a Frequency Distribution",
+      "text_zh": "用频数分布求众数"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">In <a href=\"8-1-gathering-and-organizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.3\" data-page-slug=\"8-1-gathering-and-organizing-data\" data-page-uuid=\"bba797da-6a1a-4809-b77e-bf7d6e8758c5\" data-page-fragment=\"exam-00003\">Example 8.3</a>, we created a frequency distribution of the number of siblings of conflict resolution class attendees.</p>",
+      "zh": "<p id=\"para-00015\">在<a href=\"8-1-gathering-and-organizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.3\" data-page-slug=\"8-1-gathering-and-organizing-data\" data-page-uuid=\"bba797da-6a1a-4809-b77e-bf7d6e8758c5\" data-page-fragment=\"exam-00003\">例 8.3</a>中，我们为参加冲突解决课程的人的兄弟姐妹人数制作了频数分布。</p>",
+      "text_en": "In Example 8.3 , we created a frequency distribution of the number of siblings of conflict resolution class attendees.",
+      "text_zh": "在 例 8.3 中，我们为参加冲突解决课程的人的兄弟姐妹人数制作了频数分布。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What’s the mode of the number of people in these residences?</div>",
+      "zh": "<div data-type=\"question-stem\">这些住户中人数的众数是多少？</div>",
+      "text_en": "What’s the mode of the number of people in these residences?",
+      "text_zh": "这些住户中人数的众数是多少？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Median</h3>",
+      "zh": "<h3 data-type=\"title\">中位数</h3>",
+      "text_en": "The Median",
+      "text_zh": "中位数"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Let's revisit our example of trying to identify the height of the “average” person. If we lined everyone up in order by height and found the person right in the middle, that person’s height is called the <span data-type=\"term\" id=\"term-00002\" group-by=\"m\">median</span>, or the value that is greater than no more than half and less than no more than half of the values.</p>",
+      "zh": "<p id=\"para-00022\">回到我们试图确定“平均”人身高的例子。如果按身高把所有人排成一列，找到正好在中间的那个人，这个人的身高就是<span data-type=\"term\" id=\"term-00002\" group-by=\"m\">中位数</span>，即不大于一半以上、也不小于一半以上数值的那个值。</p>",
+      "text_en": "Let's revisit our example of trying to identify the height of the “average” person. If we lined everyone up in order by height and found the person right in the middle, that person’s height is called the median , or the value that is greater than no more than half and less than no more than half of the values.",
+      "text_zh": "回到我们试图确定“平均”人身高的例子。如果按身高把所有人排成一列，找到正好在中间的那个人，这个人的身高就是 中位数 ，即不大于一半以上、也不小于一半以上数值的那个值。"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Let’s look at a really simple example. Consider the following list of numbers: 11, 12, 13, 13, 14. Is the first number on the list, 11, the median? There are no values less than 11 (that’s 0%), and there are four values greater than 11 (that’s 80%). Since more than 50% of the data are greater than 11, the definition is violated; it’s not the median. Here’s a chart with the rest of the data, with red shading to show where the definition is violated:</p>",
+      "zh": "<p id=\"para-00024\">我们来看一个非常简单的例子。考虑下面这组数：11, 12, 13, 13, 14。列表中的第一个数 11 是中位数吗？在它下面没有数值，但在它上面有四个数值，所以它显然不是中间。下表列出了每个数之上和之下的数值个数与百分比：</p>",
+      "text_en": "Let’s look at a really simple example. Consider the following list of numbers: 11, 12, 13, 13, 14. Is the first number on the list, 11, the median? There are no values less than 11 (that’s 0%), and there are four values greater than 11 (that’s 80%). Since more than 50% of the data are greater than 11, the definition is violated; it’s not the median. Here’s a chart with the rest of the data, with red shading to show where the definition is violated:",
+      "text_zh": "我们来看一个非常简单的例子。考虑下面这组数：11, 12, 13, 13, 14。列表中的第一个数 11 是中位数吗？在它下面没有数值，但在它上面有四个数值，所以它显然不是中间。下表列出了每个数之上和之下的数值个数与百分比："
+    },
+    {
+      "id": "blk-00015",
+      "tag": "table",
+      "en": "<table data-summary=\" \" data-id=\"table-00005\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n      <tr>\n      <th scope=\"col\">Data Value</th>\n      <th scope=\"col\">Number of Values Below</th>\n      <th scope=\"col\">Percentage of Values Below</th>\n      <th scope=\"col\">Number of Values Above</th>\n      <th scope=\"col\">Percentage of Values Above</th>\n      </tr>\n      </thead><tbody>\n      <tr>\n      <td>11</td>\n      <td>0</td>\n      <td>0%</td>\n      <td>4</td>\n      <td><strong>80%</strong></td>\n      </tr>\n      <tr>\n      <td>12</td>\n      <td>1</td>\n      <td>20%</td>\n      <td>3</td>\n      <td><strong>60%</strong></td>\n      </tr>\n      <tr>\n      <td>13</td>\n      <td>2</td>\n      <td>40%</td>\n      <td>1</td>\n      <td>20%</td>\n      </tr>\n      <tr>\n      <td>14</td>\n      <td>4</td>\n      <td><strong>80%</strong></td>\n      <td>0</td>\n      <td>0%</td>\n      </tr>\n      </tbody>",
+      "zh": "<table data-summary=\" \" data-id=\"table-00005\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n      <tr>\n      <th scope=\"col\">数据值</th>\n      <th scope=\"col\">以下数值个数</th>\n      <th scope=\"col\">以下数值百分比</th>\n      <th scope=\"col\">以上数值个数</th>\n      <th scope=\"col\">以上数值百分比</th>\n      </tr>\n      </thead><tbody>\n      <tr>\n      <td></td>\n      <td></td>\n      <td></td>\n      <td></td>\n      <td><strong></strong></td>\n      </tr>\n      <tr>\n      <td></td>\n      <td></td>\n      <td></td>\n      <td></td>\n      <td><strong></strong></td>\n      </tr>\n      <tr>\n      <td></td>\n      <td></td>\n      <td></td>\n      <td></td>\n      <td></td>\n      </tr>\n      <tr>\n      <td></td>\n      <td></td>\n      <td><strong></strong></td>\n      <td></td>\n      <td></td>\n      </tr>\n      </tbody>",
+      "text_en": "Data Value Number of Values Below Percentage of Values Below Number of Values Above Percentage of Values Above 11 0 0% 4 80% 12 1 20% 3 60% 13 2 40% 1 20% 14 4 80% 0 0%",
+      "text_zh": "数据值 以下数值个数 以下数值百分比 以上数值个数 以上数值百分比"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Only 13 has no violations, so it’s the median according to the definition. In practice, we find the median just like we described in the average height example: by lining up all the data values in order from smallest to largest and picking the value in the middle. For our easy example (with data values 11, 12, 13, 13, 14), that first 13 is right in the middle; there are two values to the left and two values to the right. If there’s not one value right in the middle, we pick the two closest, then choose the number exactly between them. For example, let’s say we have the data 41, 44, 46, 53. Since there are an even number of data values in our list, we can’t pick the one right in the middle. The two closest to the middle are 44 and 46, so we’ll choose the number halfway between those to be the median: 45. As this example shows, the median (unlike the mode) doesn’t have to be a number in our original set of data.</p>",
+      "zh": "<p id=\"para-00025\">只有 13 没有违背定义，因此按定义它是中位数。实践中，我们求中位数的方法正如平均身高例子所述：把数据按顺序排列，找出位于正中间的那个值。</p>",
+      "text_en": "Only 13 has no violations, so it’s the median according to the definition. In practice, we find the median just like we described in the average height example: by lining up all the data values in order from smallest to largest and picking the value in the middle. For our easy example (with data values 11, 12, 13, 13, 14), that first 13 is right in the middle; there are two values to the left and two values to the right. If there’s not one value right in the middle, we pick the two closest, then choose the number exactly between them. For example, let’s say we have the data 41, 44, 46, 53. Since there are an even number of data values in our list, we can’t pick the one right in the middle. The two closest to the middle are 44 and 46, so we’ll choose the number halfway between those to be the median: 45. As this example shows, the median (unlike the mode) doesn’t have to be a number in our original set of data.",
+      "text_zh": "只有 13 没有违背定义，因此按定义它是中位数。实践中，我们求中位数的方法正如平均身高例子所述：把数据按顺序排列，找出位于正中间的那个值。"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">In the examples we’ve looked at so far, it’s been pretty easy to identify which number is right in the middle. If we had a very large dataset, though, it might be harder. Fortunately, we have some formulas to help us with that.</p>",
+      "zh": "<p id=\"para-00026\">到目前为止的例子中，找出正中间的数很容易。但若数据集很大，就没那么直观了。我们需要公式来确定中间值的位置。若数据个数 n 为奇数，中位数是第 (n + 1) / 2 个值；若 n 为偶数，中位数是第 n / 2 个与第 (n / 2 + 1) 个值的平均数。</p>",
+      "text_en": "In the examples we’ve looked at so far, it’s been pretty easy to identify which number is right in the middle. If we had a very large dataset, though, it might be harder. Fortunately, we have some formulas to help us with that.",
+      "text_zh": "到目前为止的例子中，找出正中间的数很容易。但若数据集很大，就没那么直观了。我们需要公式来确定中间值的位置。若数据个数 n 为奇数，中位数是第 (n + 1) / 2 个值；若 n 为偶数，中位数是第 n / 2 个与第 (n / 2 + 1) 个值的平均数。"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Let’s put those formulas to work in an example.</p>",
+      "zh": "<p id=\"para-00028\">让我们把这些公式用到例子中。</p>",
+      "text_en": "Let’s put those formulas to work in an example.",
+      "text_zh": "让我们把这些公式用到例子中。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Median Using a Stem-and-Leaf Plot</h4>",
+      "zh": "<h4 data-type=\"title\">用茎叶图求中位数</h4>",
+      "text_en": "Finding the Median Using a Stem-and-Leaf Plot",
+      "text_zh": "用茎叶图求中位数"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">In <a href=\"8-2-visualizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.9\" data-page-slug=\"8-2-visualizing-data\" data-page-uuid=\"7baffe9f-fb35-422f-bac7-89e4353e21ed\" data-page-fragment=\"exam-00005\">Example 8.9</a>, we looked at a stem-and-leaf plot that contained 33 sale prices (in dollars) of a particular collectible trading card:</p>",
+      "zh": "<p id=\"para-00029\">在<a href=\"8-2-visualizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.9\" data-page-slug=\"8-2-visualizing-data\" data-page-uuid=\"7baffe9f-fb35-422f-bac7-89e4353e21ed\" data-page-fragment=\"exam-00005\">例 8.9</a>中，我们看过一张包含 33 个某收藏交易卡成交价（单位：美元）的茎叶图：</p>",
+      "text_en": "In Example 8.9 , we looked at a stem-and-leaf plot that contained 33 sale prices (in dollars) of a particular collectible trading card:",
+      "text_zh": "在 例 8.9 中，我们看过一张包含 33 个某收藏交易卡成交价（单位：美元）的茎叶图："
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the median of this data?</div>",
+      "zh": "<div data-type=\"question-stem\">这些数据的中位数是多少？</div>",
+      "text_en": "What is the median of this data?",
+      "text_zh": "这些数据的中位数是多少？"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Now, let’s tackle an example with an even number of values.</p>",
+      "zh": "<p id=\"para-00035\">现在，我们来看一个数值个数为偶数的例子。</p>",
+      "text_en": "Now, let’s tackle an example with an even number of values.",
+      "text_zh": "现在，我们来看一个数值个数为偶数的例子。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Median</h4>",
+      "zh": "<h4 data-type=\"title\">求中位数</h4>",
+      "text_en": "Finding the Median",
+      "text_zh": "求中位数"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">In <a href=\"8-2-visualizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.10\" data-page-slug=\"8-2-visualizing-data\" data-page-uuid=\"7baffe9f-fb35-422f-bac7-89e4353e21ed\" data-page-fragment=\"exam-00006\">Example 8.10</a>, we looked at the number of times different crickets (of differing species, genders, etc.) chirped in a one-minute span. That data is again provided below:</p>",
+      "zh": "<p id=\"para-00036\">在<a href=\"8-2-visualizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.10\" data-page-slug=\"8-2-visualizing-data\" data-page-uuid=\"7baffe9f-fb35-422f-bac7-89e4353e21ed\" data-page-fragment=\"exam-00006\">例 8.10</a>中，我们记录过不同蟋蟀（不同物种、性别等）一分钟内鸣叫的次数。这些数据再次给出如下：</p>",
+      "text_en": "In Example 8.10 , we looked at the number of times different crickets (of differing species, genders, etc.) chirped in a one-minute span. That data is again provided below:",
+      "text_zh": "在 例 8.10 中，我们记录过不同蟋蟀（不同物种、性别等）一分钟内鸣叫的次数。这些数据再次给出如下："
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the median number of wins?</div>",
+      "zh": "<div data-type=\"question-stem\">胜场数的中位数是多少？</div>",
+      "text_en": "What is the median number of wins?",
+      "text_zh": "胜场数的中位数是多少？"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Median Using a Frequency Distribution</h4>",
+      "zh": "<h4 data-type=\"title\">用频数分布求中位数</h4>",
+      "text_en": "Finding the Median Using a Frequency Distribution",
+      "text_zh": "用频数分布求中位数"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\">In <a href=\"8-1-gathering-and-organizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.3\" data-page-slug=\"8-1-gathering-and-organizing-data\" data-page-uuid=\"bba797da-6a1a-4809-b77e-bf7d6e8758c5\" data-page-fragment=\"exam-00003\">Example 8.3</a>, we created a frequency distribution of the number of siblings of the people who attended a conflict resolution class. Let's review that data again:</p>",
+      "zh": "<p id=\"para-00045\">在<a href=\"8-1-gathering-and-organizing-data\" class=\"autogenerated-content\" aria-label=\"Go to Example 8.3\" data-page-slug=\"8-1-gathering-and-organizing-data\" data-page-uuid=\"bba797da-6a1a-4809-b77e-bf7d6e8758c5\" data-page-fragment=\"exam-00003\">例 8.3</a>中，我们为参加冲突解决课程的人的兄弟姐妹人数制作了频数分布。再回顾一下那些数据：</p>",
+      "text_en": "In Example 8.3 , we created a frequency distribution of the number of siblings of the people who attended a conflict resolution class. Let's review that data again:",
+      "text_zh": "在 例 8.3 中，我们为参加冲突解决课程的人的兄弟姐妹人数制作了频数分布。再回顾一下那些数据："
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Mean</h3>",
+      "zh": "<h3 data-type=\"title\">平均数</h3>",
+      "text_en": "The Mean",
+      "text_zh": "平均数"
+    },
+    {
+      "id": "para-00051",
+      "tag": "p",
+      "en": "<p id=\"para-00051\">Recall our example of ways we could identify the “average” height of an individual. The last method we discussed was also the most complicated. It involved a game where the player guesses a height, then figures out how far off that guess is from every single person’s height. Those differences get squared and added together to get a score. Our next measure of centrality gives the lowest possible score: No other guess would beat it in the game. Given a dataset containing <em data-effect=\"italics\">n</em> total values, the <span data-type=\"term\" id=\"term-00004\" group-by=\"m\">mean</span> of the dataset is the sum of all the data values, divided by <em data-effect=\"italics\">n</em>.</p>",
+      "zh": "<p id=\"para-00051\">回顾我们确定个人“平均”身高的例子。最后讨论的方法也最复杂：玩家先猜一个身高，再计算这个猜测与每个人实际身高相差多少，把这些差平方后相加得到一个分数。我们下一个集中趋势度量给出可能的最低分数：在这个游戏中没有别的猜测能胜过它。给定含<em data-effect=\"italics\">n</em>个数值的数据集，数据集的<span data-type=\"term\" id=\"term-00004\" group-by=\"m\">平均数</span>是所有数据值之和除以<em data-effect=\"italics\">n</em>。</p>",
+      "text_en": "Recall our example of ways we could identify the “average” height of an individual. The last method we discussed was also the most complicated. It involved a game where the player guesses a height, then figures out how far off that guess is from every single person’s height. Those differences get squared and added together to get a score. Our next measure of centrality gives the lowest possible score: No other guess would beat it in the game. Given a dataset containing n total values, the mean of the dataset is the sum of all the data values, divided by n .",
+      "text_zh": "回顾我们确定个人“平均”身高的例子。最后讨论的方法也最复杂：玩家先猜一个身高，再计算这个猜测与每个人实际身高相差多少，把这些差平方后相加得到一个分数。我们下一个集中趋势度量给出可能的最低分数：在这个游戏中没有别的猜测能胜过它。给定含 n 个数值的数据集，数据集的 平均数 是所有数据值之和除以 n 。"
+    },
+    {
+      "id": "para-00053",
+      "tag": "p",
+      "en": "<p id=\"para-00053\">This is a computation you have likely done before. In many places, including spreadsheet programs like Microsoft Excel and Google Sheets, this number is called the <em data-effect=\"italics\">average</em>. For statisticians, though, the word <em data-effect=\"italics\">average</em> has too many possible meanings, so they prefer the one we’ll use: mean.</p>",
+      "zh": "<p id=\"para-00053\">这个计算你很可能以前做过。在许多场合，包括 Microsoft Excel 和 Google Sheets 等电子表格程序中，这个数被称为<em data-effect=\"italics\">平均值</em>。但对统计学家来说，<em data-effect=\"italics\">平均值</em>一词含义太多，因此他们更愿意使用我们将要采用的术语：平均数。</p>",
+      "text_en": "This is a computation you have likely done before. In many places, including spreadsheet programs like Microsoft Excel and Google Sheets, this number is called the average . For statisticians, though, the word average has too many possible meanings, so they prefer the one we’ll use: mean.",
+      "text_zh": "这个计算你很可能以前做过。在许多场合，包括 Microsoft Excel 和 Google Sheets 等电子表格程序中，这个数被称为 平均值 。但对统计学家来说， 平均值 一词含义太多，因此他们更愿意使用我们将要采用的术语：平均数。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Mean</h4>",
+      "zh": "<h4 data-type=\"title\">求平均数</h4>",
+      "text_en": "Finding the Mean",
+      "text_zh": "求平均数"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the mean of the numbers 5, 8, 11, 12, 12, 12, 15, 18, and 20. Round your answer to three decimal places.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 5、8、11、12、12、12、15、18、20 的平均数，结果保留三位小数。</div>",
+      "text_en": "Compute the mean of the numbers 5, 8, 11, 12, 12, 12, 15, 18, and 20. Round your answer to three decimal places.",
+      "text_zh": "计算 5、8、11、12、12、12、15、18、20 的平均数，结果保留三位小数。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Mean Using a Frequency Distribution</h4>",
+      "zh": "<h4 data-type=\"title\">用频数分布求平均数</h4>",
+      "text_en": "Finding the Mean Using a Frequency Distribution",
+      "text_zh": "用频数分布求平均数"
+    },
+    {
+      "id": "para-00058",
+      "tag": "p",
+      "en": "<p id=\"para-00058\">Refer again to the frequency distribution of the number of siblings people who attended a conflict resolution class reported:</p>",
+      "zh": "<p id=\"para-00058\">再次回顾参加冲突解决课程的人所报告的兄弟姐妹人数频数分布：</p>",
+      "text_en": "Refer again to the frequency distribution of the number of siblings people who attended a conflict resolution class reported:",
+      "text_zh": "再次回顾参加冲突解决课程的人所报告的兄弟姐妹人数频数分布："
+    },
+    {
+      "id": "para-00065",
+      "tag": "p",
+      "en": "<p id=\"para-00065\">As the number of data values we are considering grows, the computation for the mean gets more and more complicated. That’s why people generally trust technology to perform that computation.</p>",
+      "zh": "<p id=\"para-00065\">随着所考虑数据值的增加，平均数的计算越来越繁琐。因此人们通常借助技术来完成这一计算。</p>",
+      "text_en": "As the number of data values we are considering grows, the computation for the mean gets more and more complicated. That’s why people generally trust technology to perform that computation.",
+      "text_zh": "随着所考虑数据值的增加，平均数的计算越来越繁琐。因此人们通常借助技术来完成这一计算。"
+    },
+    {
+      "id": "para-00067",
+      "tag": "p",
+      "en": "<p id=\"para-00067\">Note that a recent update to Google Sheets introduced a new function called “MODE.MULT,” which will find every mode (not just the first one on the list).</p>",
+      "zh": "<p id=\"para-00067\">注意，Google Sheets 最近的一次更新引入了新函数 “MODE.MULT”，可找出所有众数（而不只是列表中的第一个）。</p>",
+      "text_en": "Note that a recent update to Google Sheets introduced a new function called “MODE.MULT,” which will find every mode (not just the first one on the list).",
+      "text_zh": "注意，Google Sheets 最近的一次更新引入了新函数 “MODE.MULT”，可找出所有众数（而不只是列表中的第一个）。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Google Sheets to Compute Measures of Centrality</h4>",
+      "zh": "<h4 data-type=\"title\">用 Google 表格计算集中趋势度量</h4>",
+      "text_en": "Using Google Sheets to Compute Measures of Centrality",
+      "text_zh": "用 Google 表格计算集中趋势度量"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Which Is Better: Mode, Median, or Mean?</h3>",
+      "zh": "<h3 data-type=\"title\">众数、中位数与平均数，哪个更好？</h3>",
+      "text_en": "Which Is Better: Mode, Median, or Mean?",
+      "text_zh": "众数、中位数与平均数，哪个更好？"
+    },
+    {
+      "id": "para-00074",
+      "tag": "p",
+      "en": "<p id=\"para-00074\">If the mode, median, and mean all purport to measure the same thing (centrality), why do we need all three? The answer is complicated, as each measure has its own strengths and weaknesses. The mode is simple to compute, but there may be more than one. Further, if no data value appears more than once, the mode is entirely unhelpful. As for the mean and median, the main difference between these two measures is how each is affected by extreme values.</p>",
+      "zh": "<p id=\"para-00074\">如果众数、中位数和平均数都声称度量同一件事（集中趋势），为何三者都需要？答案较为复杂，因为每种度量各有优缺点。众数计算简单，但可能不止一个；此外，若没有数据值重复出现，众数就毫无帮助。至于平均数与中位数，二者主要区别在于受极端值影响的程度。</p>",
+      "text_en": "If the mode, median, and mean all purport to measure the same thing (centrality), why do we need all three? The answer is complicated, as each measure has its own strengths and weaknesses. The mode is simple to compute, but there may be more than one. Further, if no data value appears more than once, the mode is entirely unhelpful. As for the mean and median, the main difference between these two measures is how each is affected by extreme values.",
+      "text_zh": "如果众数、中位数和平均数都声称度量同一件事（集中趋势），为何三者都需要？答案较为复杂，因为每种度量各有优缺点。众数计算简单，但可能不止一个；此外，若没有数据值重复出现，众数就毫无帮助。至于平均数与中位数，二者主要区别在于受极端值影响的程度。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Consider this example: the mean and median of 1, 2, 3, 4, 5 are both 3. But what if the dataset is instead 1, 2, 3, 4, 10? The median is still 3, but the mean is now 4. What this example shows is that the mean is sensitive to extreme values, while the median isn’t. This knowledge can help us decide which of the two is more relevant for a given dataset. If it is important that the really high or really low values are reflected in the measure of centrality, then the mean is the better option. If very high or low values are not important, however, then we should stick with the median.</p>",
+      "zh": "<p id=\"para-00020\">看这个例子：1, 2, 3, 4, 5 的平均数和中位数都是 3。但若数据集换成 1, 2, 3, 4, 10，中位数仍是 3，平均数却变成 4。这说明平均数对极端值敏感，而中位数不敏感。这一认识有助于我们针对具体数据集选择更相关的度量。若希望集中趋势度量反映极高或极低的值，平均数更合适；若极高或极低的值并不重要，则应坚持使用中位数。</p>",
+      "text_en": "Consider this example: the mean and median of 1, 2, 3, 4, 5 are both 3. But what if the dataset is instead 1, 2, 3, 4, 10? The median is still 3, but the mean is now 4. What this example shows is that the mean is sensitive to extreme values, while the median isn’t. This knowledge can help us decide which of the two is more relevant for a given dataset. If it is important that the really high or really low values are reflected in the measure of centrality, then the mean is the better option. If very high or low values are not important, however, then we should stick with the median.",
+      "text_zh": "看这个例子：1, 2, 3, 4, 5 的平均数和中位数都是 3。但若数据集换成 1, 2, 3, 4, 10，中位数仍是 3，平均数却变成 4。这说明平均数对极端值敏感，而中位数不敏感。这一认识有助于我们针对具体数据集选择更相关的度量。若希望集中趋势度量反映极高或极低的值，平均数更合适；若极高或极低的值并不重要，则应坚持使用中位数。"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">The decision between mean and median only really matters if the data are skewed. If the data are symmetric, then the mean and median are going to be approximately equal, and the distinction between them is irrelevant. If the data are skewed, the mean gets pulled in the direction of the skew (i.e., if the data are right-skewed, then the mean will be bigger than the median; if the data are left-skewed, the opposite relation is true).</p>",
+      "zh": "<p id=\"para-00023\">只有在数据有偏斜时，平均数与中位数之间的选择才真正要紧。若数据对称，平均数与中位数大致相等，二者差别无关紧要。若数据有偏斜，平均数会被拉向偏斜方向（即右偏数据中平均数大于中位数；左偏数据中则相反）。</p>",
+      "text_en": "The decision between mean and median only really matters if the data are skewed. If the data are symmetric, then the mean and median are going to be approximately equal, and the distinction between them is irrelevant. If the data are skewed, the mean gets pulled in the direction of the skew (i.e., if the data are right-skewed, then the mean will be bigger than the median; if the data are left-skewed, the opposite relation is true).",
+      "text_zh": "只有在数据有偏斜时，平均数与中位数之间的选择才真正要紧。若数据对称，平均数与中位数大致相等，二者差别无关紧要。若数据有偏斜，平均数会被拉向偏斜方向（即右偏数据中平均数大于中位数；左偏数据中则相反）。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\"> Choosing Which Measure of Centrality to Use</h4>",
+      "zh": "<h4 data-type=\"title\">选择集中趋势度量</h4>",
+      "text_en": "Choosing Which Measure of Centrality to Use",
+      "text_zh": "选择集中趋势度量"
+    },
+    {
+      "id": "para-00075",
+      "tag": "p",
+      "en": "<p id=\"para-00075\">For the following situations, decide which measure(s) of centrality would be best:</p>",
+      "zh": "<p id=\"para-00075\">对下列情形，判断哪种集中趋势度量最合适：</p>",
+      "text_en": "For the following situations, decide which measure(s) of centrality would be best:",
+      "text_zh": "对下列情形，判断哪种集中趋势度量最合适："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n      <li>You found a used car that you like, and you want to know if the price is too high or too low. You find a list of sale prices for that make and model, and you see that the distribution of those prices is skewed to the right. Some of the prices at the high end are close to the original sale price of the car, so you guess that those cars might have really low mileage, or have other enhancements added on that increased the value (but which don’t apply to the car you found).</li>\n      <li>You are asked to analyze the responses to a survey. One of the questions asked, “How strongly do you agree with the statement, ‘I believe my elected representatives have my best interests in mind when they vote’?” Responses are a number between 1 and 5, with 1 representing “strongly disagree” and 5 representing “strongly agree.”</li>\n      <li>You are asked to find the “average” household income for a zip code. Those values are skewed right.</li>\n      <li>Thinking back to the situation at the beginning of this section: you want to find “average” height. The data you’ve collected seem to be distributed symmetrically.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\"><li>你找到一辆喜欢的二手车，想知道价格是偏高还是偏低。你查到该品牌和型号的销售价格列表，发现这些价格呈右偏分布。高端部分的一些价格接近这辆车的原售价，因此你猜测那些车可能里程数很低，或加装了提升价值的配置（而你找到的这辆车并没有这些配置）。</li><li>你被要求分析一份调查的回答。其中一个问题问：“你在多大程度上同意‘我认为我选出的代表在投票时会把我的最大利益放在心上’这一说法？”回答是 1 到 5 之间的数字，1 表示“非常不同意”，5 表示“非常同意”。</li><li>你被要求求某邮政编码区域的“平均”家庭收入。这些数值呈右偏分布。</li><li>回想本节开头的情况：你想求“平均”身高。你收集的数据看起来呈对称分布。</li></ol>",
+      "text_en": "You found a used car that you like, and you want to know if the price is too high or too low. You find a list of sale prices for that make and model, and you see that the distribution of those prices is skewed to the right. Some of the prices at the high end are close to the original sale price of the car, so you guess that those cars might have really low mileage, or have other enhancements added on that increased the value (but which don’t apply to the car you found). You are asked to analyze the responses to a survey. One of the questions asked, “How strongly do you agree with the statement, ‘I believe my elected representatives have my best interests in mind when they vote’?” Responses are a number between 1 and 5, with 1 representing “strongly disagree” and 5 representing “strongly agree.” You are asked to find the “average” household income for a zip code. Those values are skewed right. Thinking back to the situation at the beginning of this section: you want to find “average” height. The data you’ve collected seem to be distributed symmetrically.",
+      "text_zh": "你找到一辆喜欢的二手车，想知道价格是偏高还是偏低。你查到该品牌和型号的销售价格列表，发现这些价格呈右偏分布。高端部分的一些价格接近这辆车的原售价，因此你猜测那些车可能里程数很低，或加装了提升价值的配置（而你找到的这辆车并没有这些配置）。 你被要求分析一份调查的回答。其中一个问题问：“你在多大程度上同意‘我认为我选出的代表在投票时会把我的最大利益放在心上’这一说法？”回答是 1 到 5 之间的数字，1 表示“非常不同意”，5 表示“非常同意”。 你被要求求某邮政编码区域的“平均”家庭收入。这些数值呈右偏分布。 回想本节开头的情况：你想求“平均”身高。你收集的数据看起来呈对称分布。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The data come from a survey question where the responses range from 1 (“not interested”) to 10 (“very interested”).</div>",
+      "zh": "<div data-type=\"question-stem\">数据来自一道调查题，回答从 1（“不感兴趣”）到 10（“非常感兴趣”）。</div>",
+      "text_en": "The data come from a survey question where the responses range from 1 (“not interested”) to 10 (“very interested”).",
+      "text_zh": "数据来自一道调查题，回答从 1（“不感兴趣”）到 10（“非常感兴趣”）。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The data are fuel efficiency measures (in miles per gallon) for various vehicles. The data are right-skewed.</div>",
+      "zh": "<div data-type=\"question-stem\">数据是各车辆的燃油效率（单位：英里/加仑），呈右偏分布。</div>",
+      "text_en": "The data are fuel efficiency measures (in miles per gallon) for various vehicles. The data are right-skewed.",
+      "text_zh": "数据是各车辆的燃油效率（单位：英里/加仑），呈右偏分布。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The data are scores on an exam, and they are left-skewed.</div>",
+      "zh": "<div data-type=\"question-stem\">数据是一次考试的分数，呈左偏分布。</div>",
+      "text_en": "The data are scores on an exam, and they are left-skewed.",
+      "text_zh": "数据是一次考试的分数，呈左偏分布。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the mode.</div>",
+      "zh": "<div data-type=\"question-stem\">计算众数。</div>",
+      "text_en": "Compute the mode.",
+      "text_zh": "计算众数。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median.</div>",
+      "zh": "<div data-type=\"question-stem\">计算中位数。</div>",
+      "text_en": "Compute the median.",
+      "text_zh": "计算中位数。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the mean.</div>",
+      "zh": "<div data-type=\"question-stem\">计算平均数。</div>",
+      "text_en": "Compute the mean.",
+      "text_zh": "计算平均数。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the mode, median, and mean admission rate.</div>",
+      "zh": "<div data-type=\"question-stem\">计算录取率的众数、中位数和平均数。</div>",
+      "text_en": "Compute the mode, median, and mean admission rate.",
+      "text_zh": "计算录取率的众数、中位数和平均数。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the mode, median, and mean cost.</div>",
+      "zh": "<div data-type=\"question-stem\">计算费用的众数、中位数和平均数。</div>",
+      "text_en": "Compute the mode, median, and mean cost.",
+      "text_zh": "计算费用的众数、中位数和平均数。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Workers for a particular company have complained that their wages are too low, while the management says wages are plenty high. If the company’s salaries are right-skewed, which measure of centrality will the workers choose to represent salary? Which will management choose?</div>",
+      "zh": "<div data-type=\"question-stem\">某公司的员工抱怨工资太低，而管理层却说工资很高。若该公司的薪资呈右偏分布，哪种集中趋势度量更能支持员工的说法？哪种更能支持管理层的说法？请解释。</div>",
+      "text_en": "Workers for a particular company have complained that their wages are too low, while the management says wages are plenty high. If the company’s salaries are right-skewed, which measure of centrality will the workers choose to represent salary? Which will management choose?",
+      "text_zh": "某公司的员工抱怨工资太低，而管理层却说工资很高。若该公司的薪资呈右偏分布，哪种集中趋势度量更能支持员工的说法？哪种更能支持管理层的说法？请解释。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 8.3 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 8.3 节 练习</span></h3>",
+      "text_en": "Section 8.3 Exercises",
+      "text_zh": "第 8.3 节 练习"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mode.</div>",
+      "zh": "<div data-type=\"question-stem\">求众数。</div>",
+      "text_en": "Find the mode.",
+      "text_zh": "求众数。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the median.</div>",
+      "zh": "<div data-type=\"question-stem\">求中位数。</div>",
+      "text_en": "Find the median.",
+      "text_zh": "求中位数。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mean.</div>",
+      "zh": "<div data-type=\"question-stem\">求平均数。</div>",
+      "text_en": "Find the mean.",
+      "text_zh": "求平均数。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mode.</div>",
+      "zh": "<div data-type=\"question-stem\">求众数。</div>",
+      "text_en": "Find the mode.",
+      "text_zh": "求众数。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the median.</div>",
+      "zh": "<div data-type=\"question-stem\">求中位数。</div>",
+      "text_en": "Find the median.",
+      "text_zh": "求中位数。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mean.</div>",
+      "zh": "<div data-type=\"question-stem\">求平均数。</div>",
+      "text_en": "Find the mean.",
+      "text_zh": "求平均数。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mode of the number of countries visited.</div>",
+      "zh": "<div data-type=\"question-stem\">求访问国家数的众数。</div>",
+      "text_en": "Find the mode of the number of countries visited.",
+      "text_zh": "求访问国家数的众数。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the median of the number of countries visited.</div>",
+      "zh": "<div data-type=\"question-stem\">求访问国家数的中位数。</div>",
+      "text_en": "Find the median of the number of countries visited.",
+      "text_zh": "求访问国家数的中位数。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mean of the number of countries visited.</div>",
+      "zh": "<div data-type=\"question-stem\">求访问国家数的平均数。</div>",
+      "text_en": "Find the mean of the number of countries visited.",
+      "text_zh": "求访问国家数的平均数。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mode of the number of fumbles.</div>",
+      "zh": "<div data-type=\"question-stem\">求失球数的众数。</div>",
+      "text_en": "Find the mode of the number of fumbles.",
+      "text_zh": "求失球数的众数。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the median of the number of fumbles.</div>",
+      "zh": "<div data-type=\"question-stem\">求失球数的中位数。</div>",
+      "text_en": "Find the median of the number of fumbles.",
+      "text_zh": "求失球数的中位数。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the mean of the number of fumbles.</div>",
+      "zh": "<div data-type=\"question-stem\">求失球数的平均数。</div>",
+      "text_en": "Find the mean of the number of fumbles.",
+      "text_zh": "求失球数的平均数。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the mode.</div>",
+      "zh": "<div data-type=\"question-stem\">计算众数。</div>",
+      "text_en": "Compute the mode.",
+      "text_zh": "计算众数。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median.</div>",
+      "zh": "<div data-type=\"question-stem\">计算中位数。</div>",
+      "text_en": "Compute the median.",
+      "text_zh": "计算中位数。"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the mean.</div>",
+      "zh": "<div data-type=\"question-stem\">计算平均数。</div>",
+      "text_en": "Compute the mean.",
+      "text_zh": "计算平均数。"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the mean undergraduate enrollment at these schools?</div>",
+      "zh": "<div data-type=\"question-stem\">这些学校的本科生平均入学人数是多少？</div>",
+      "text_en": "What is the mean undergraduate enrollment at these schools?",
+      "text_zh": "这些学校的本科生平均入学人数是多少？"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the median undergraduate enrollment at these schools?</div>",
+      "zh": "<div data-type=\"question-stem\">这些学校本科生入学人数的中位数是多少？</div>",
+      "text_en": "What is the median undergraduate enrollment at these schools?",
+      "text_zh": "这些学校本科生入学人数的中位数是多少？"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Generate a histogram for undergraduate enrollment, and use it to describe the effect of the distribution on the mean and the median as measures of centrality.</div>",
+      "zh": "<div data-type=\"question-stem\">绘制本科生入学人数的直方图，并用它描述分布对平均数和中位数作为集中趋势度量的影响。</div>",
+      "text_en": "Generate a histogram for undergraduate enrollment, and use it to describe the effect of the distribution on the mean and the median as measures of centrality.",
+      "text_zh": "绘制本科生入学人数的直方图，并用它描述分布对平均数和中位数作为集中趋势度量的影响。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the mean proportion of part-time undergraduates at these schools?</div>",
+      "zh": "<div data-type=\"question-stem\">这些学校非全日制本科生比例的平均数是多少？</div>",
+      "text_en": "What is the mean proportion of part-time undergraduates at these schools?",
+      "text_zh": "这些学校非全日制本科生比例的平均数是多少？"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the median proportion of part-time undergraduates at these schools?</div>",
+      "zh": "<div data-type=\"question-stem\">这些学校非全日制本科生比例的中位数是多少？</div>",
+      "text_en": "What is the median proportion of part-time undergraduates at these schools?",
+      "text_zh": "这些学校非全日制本科生比例的中位数是多少？"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Generate a histogram for proportion of part-time undergraduates, and use it to describe the effect of the distribution on the mean and the median as measures of centrality.</div>",
+      "zh": "<div data-type=\"question-stem\">绘制非全日制本科生比例的直方图，并用它描述分布对平均数和中位数作为集中趋势度量的影响。</div>",
+      "text_en": "Generate a histogram for proportion of part-time undergraduates, and use it to describe the effect of the distribution on the mean and the median as measures of centrality.",
+      "text_zh": "绘制非全日制本科生比例的直方图，并用它描述分布对平均数和中位数作为集中趋势度量的影响。"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the mean of the monthly faculty salaries at these schools?</div>",
+      "zh": "<div data-type=\"question-stem\">这些学校教师月薪的平均数是多少？</div>",
+      "text_en": "What is the mean of the monthly faculty salaries at these schools?",
+      "text_zh": "这些学校教师月薪的平均数是多少？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the median of the monthly faculty salaries at these schools?</div>",
+      "zh": "<div data-type=\"question-stem\">这些学校教师月薪的中位数是多少？</div>",
+      "text_en": "What is the median of the monthly faculty salaries at these schools?",
+      "text_zh": "这些学校教师月薪的中位数是多少？"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Generate a histogram for the monthly faculty salaries, and use it to describe the effect of the distribution on the mean and the median as measures of centrality.</div>",
+      "zh": "<div data-type=\"question-stem\">绘制教师月薪的直方图，并用它描述分布对平均数和中位数作为集中趋势度量的影响。</div>",
+      "text_en": "Generate a histogram for the monthly faculty salaries, and use it to describe the effect of the distribution on the mean and the median as measures of centrality.",
+      "text_zh": "绘制教师月薪的直方图，并用它描述分布对平均数和中位数作为集中趋势度量的影响。"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the mean of the average SAT scores?</div>",
+      "zh": "<div data-type=\"question-stem\">平均 SAT 成绩的平均数是多少？</div>",
+      "text_en": "What is the mean of the average SAT scores?",
+      "text_zh": "平均 SAT 成绩的平均数是多少？"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the median of the average SAT scores?</div>",
+      "zh": "<div data-type=\"question-stem\">平均 SAT 成绩的中位数是多少？</div>",
+      "text_en": "What is the median of the average SAT scores?",
+      "text_zh": "平均 SAT 成绩的中位数是多少？"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Construct a histogram of average SAT scores, and describe how the distribution affects the mean and the median.</div>",
+      "zh": "<div data-type=\"question-stem\">绘制平均 SAT 成绩的直方图，并描述分布如何影响平均数与中位数。</div>",
+      "text_en": "Construct a histogram of average SAT scores, and describe how the distribution affects the mean and the median.",
+      "text_zh": "绘制平均 SAT 成绩的直方图，并描述分布如何影响平均数与中位数。"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median and mean proportions of degrees awarded in Information Science.</div>",
+      "zh": "<div data-type=\"question-stem\">计算信息科学学位授予比例的中位数和平均数。</div>",
+      "text_en": "Compute the median and mean proportions of degrees awarded in Information Science.",
+      "text_zh": "计算信息科学学位授予比例的中位数和平均数。"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median and mean proportions of degrees awarded in Education.</div>",
+      "zh": "<div data-type=\"question-stem\">计算教育学学位授予比例的中位数和平均数。</div>",
+      "text_en": "Compute the median and mean proportions of degrees awarded in Education.",
+      "text_zh": "计算教育学学位授予比例的中位数和平均数。"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median and mean proportions of degrees awarded in Humanities.</div>",
+      "zh": "<div data-type=\"question-stem\">计算人文学科学位授予比例的中位数和平均数。</div>",
+      "text_en": "Compute the median and mean proportions of degrees awarded in Humanities.",
+      "text_zh": "计算人文学科学位授予比例的中位数和平均数。"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median and mean proportions of degrees awarded in Biology.</div>",
+      "zh": "<div data-type=\"question-stem\">计算生物学位授予比例的中位数和平均数。</div>",
+      "text_en": "Compute the median and mean proportions of degrees awarded in Biology.",
+      "text_zh": "计算生物学位授予比例的中位数和平均数。"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median and mean proportions of degrees awarded in Physical Science.</div>",
+      "zh": "<div data-type=\"question-stem\">计算物理科学学位授予比例的中位数和平均数。</div>",
+      "text_en": "Compute the median and mean proportions of degrees awarded in Physical Science.",
+      "text_zh": "计算物理科学学位授予比例的中位数和平均数。"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the median and mean proportions of degrees awarded in Social Science.</div>",
+      "zh": "<div data-type=\"question-stem\">计算社会科学学位授予比例的中位数和平均数。</div>",
+      "text_en": "Compute the median and mean proportions of degrees awarded in Social Science.",
+      "text_zh": "计算社会科学学位授予比例的中位数和平均数。"
+    }
+  ]
+}

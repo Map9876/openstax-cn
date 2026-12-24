@@ -1,0 +1,503 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "8-4-range-and-standard-deviation",
+  "title": {
+    "en": "8.4 Range and Standard Deviation",
+    "zh": "8.4 极差与标准差"
+  },
+  "chapter": "",
+  "chapter_title": "8 Statistics",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/8-4-range-and-standard-deviation",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-8-4-range-and-standard-deviation",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.4 Range and Standard Deviation</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.4 极差与标准差</span></h2>",
+      "text_en": " 8.4 Range and Standard Deviation",
+      "text_zh": "8.4 极差与标准差"
+    },
+    {
+      "id": "page_bc1a1d64-dca0-4530-8fb7-b596bf87663e_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_bc1a1d64-dca0-4530-8fb7-b596bf87663e_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Range and Standard Deviation</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_bc1a1d64-dca0-4530-8fb7-b596bf87663e_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">8.4 极差与标准差</span></h2>",
+      "text_en": "8.4 Range and Standard Deviation",
+      "text_zh": "8.4 8.4 极差与标准差"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A standardized test form with bubbles for options A, B, C, and D is shown. The answer choices for the first three questions are filled in.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A standardized test form with bubbles for options A, B, C, and D is shown. The answer choices for the first three questions are filled in.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a6b1cf45d3fd5a079aa39eb19df86b61773fa982\" data-media-type=\"image/jpg\" alt=\"A standardized test form with bubbles for options A, B, C, and D is shown. The answer choices for the first three questions are filled in.\" width=\"800\" height=\"534\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a6b1cf45d3fd5a079aa39eb19df86b61773fa982\"></button>\n      </span>\n      \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.30</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Measures of spread help us get a better understanding of test scores. (credit: \"Standardized test exams form with answers bubbled\" by Marco Verch Professional Photographer/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"一张标准化考试答题卡，含 A、B、C、D 选项的涂圈，前三题的答案已涂填。\">\n      <button type=\"button\" aria-label=\"放大查看图片：一张标准化考试答题卡，含 A、B、C、D 选项的涂圈，前三题的答案已涂填。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a6b1cf45d3fd5a079aa39eb19df86b61773fa982\" data-media-type=\"image/jpg\" alt=\"一张标准化考试答题卡，含 A、B、C、D 选项的涂圈，前三题的答案已涂填。\" width=\"800\" height=\"534\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a6b1cf45d3fd5a079aa39eb19df86b61773fa982\"></button>\n      </span>\n      \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.30</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">离散程度的度量有助于我们更好地理解考试成绩。（来源：“Standardized test exams form with answers bubbled”，作者 Marco Verch Professional Photographer/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.30 Measures of spread help us get a better understanding of test scores. (credit: \"Standardized test exams form with answers bubbled\" by Marco Verch Professional Photographer/Flickr, CC BY 2.0)",
+      "text_zh": "图 8.30 离散程度的度量有助于我们更好地理解考试成绩。（来源：“Standardized test exams form with answers bubbled”，作者 Marco Verch Professional Photographer/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n   <li>Calculate the range of a dataset</li>\n   <li>Calculate the standard deviation of a dataset</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>计算数据集的极差。</li><li>计算数据集的标准差。</li></ol>",
+      "text_en": "Calculate the range of a dataset Calculate the standard deviation of a dataset",
+      "text_zh": "计算数据集的极差。 计算数据集的标准差。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Measures of centrality like the mean can give us only part of the picture that a dataset paints. For example, let’s say you’ve just gotten the results of a standardized test back, and your score was 138. The mean score on the test is 120. So, your score is above average! But how good is it <em data-effect=\"italics\">really</em>? If all the scores were between 100 and 140, then you know your score must be among the best. But if the scores ranged from 0 to 200, then maybe 140 is good, but not great (though still above average). Knowing information about how the data are spread out can help us put a particular data value in better context. In this section, we’ll look at two numbers that help us describe the spread in the data: the range and the standard deviation. These numbers are called measures of dispersion.</p>",
+      "zh": "<p id=\"para-00002\">像平均数这样的集中趋势度量只能反映数据集全貌的一部分。例如，假设你刚拿到标准化考试的成绩，得分是 138，而考试平均分为 120，那么你的成绩高于平均分！但它<em data-effect=\"italics\">究竟</em>有多好？如果所有分数都在 100 到 140 之间，那么你的成绩肯定属于最优秀之列；但如果分数范围是 0 到 200，那么 140 也许不错，却并不出众（尽管仍高于平均分）。了解数据的分散程度，有助于我们更恰当地理解某个具体数据值。本节将介绍两个描述数据离散程度的数：极差与标准差，它们称为离散程度度量。</p>",
+      "text_en": "Measures of centrality like the mean can give us only part of the picture that a dataset paints. For example, let’s say you’ve just gotten the results of a standardized test back, and your score was 138. The mean score on the test is 120. So, your score is above average! But how good is it really ? If all the scores were between 100 and 140, then you know your score must be among the best. But if the scores ranged from 0 to 200, then maybe 140 is good, but not great (though still above average). Knowing information about how the data are spread out can help us put a particular data value in better context. In this section, we’ll look at two numbers that help us describe the spread in the data: the range and the standard deviation. These numbers are called measures of dispersion.",
+      "text_zh": "像平均数这样的集中趋势度量只能反映数据集全貌的一部分。例如，假设你刚拿到标准化考试的成绩，得分是 138，而考试平均分为 120，那么你的成绩高于平均分！但它 究竟 有多好？如果所有分数都在 100 到 140 之间，那么你的成绩肯定属于最优秀之列；但如果分数范围是 0 到 200，那么 140 也许不错，却并不出众（尽管仍高于平均分）。了解数据的分散程度，有助于我们更恰当地理解某个具体数据值。本节将介绍两个描述数据离散程度的数：极差与标准差，它们称为离散程度度量。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> The Range</h3>",
+      "zh": "<h3 data-type=\"title\">极差</h3>",
+      "text_en": "The Range",
+      "text_zh": "极差"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Our first measure of dispersion is the <strong>range</strong>, or the difference between the maximum and minimum values in the set. It’s the measure we used in the standardized test example above.</p>",
+      "zh": "<p id=\"para-00003\">我们的第一个离散程度度量是<strong>极差</strong>，即集合中最大值与最小值之差。这就是上面标准化考试例子中使用的度量。</p>",
+      "text_en": "Our first measure of dispersion is the range , or the difference between the maximum and minimum values in the set. It’s the measure we used in the standardized test example above.",
+      "text_zh": "我们的第一个离散程度度量是 极差 ，即集合中最大值与最小值之差。这就是上面标准化考试例子中使用的度量。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Let’s look at a couple of examples.</p>",
+      "zh": "<p id=\"para-00005\">我们来看几个例子。</p>",
+      "text_en": "Let’s look at a couple of examples.",
+      "text_zh": "我们来看几个例子。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Range</h4>",
+      "zh": "<h4 data-type=\"title\">求极差</h4>",
+      "text_en": "Finding the Range",
+      "text_zh": "求极差"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">On your morning commute, you decide to record how long you have to wait each time you get caught at a red light. Here are the times in seconds: 12, 58, 35, 79, 21. What is the range?</div>",
+      "zh": "<div data-type=\"question-stem\">早晨通勤时，你决定记录每次遇到红灯需要等待的时间（单位：秒）：12、58、35、79、21。极差是多少？</div>",
+      "text_en": "On your morning commute, you decide to record how long you have to wait each time you get caught at a red light. Here are the times in seconds: 12, 58, 35, 79, 21. What is the range?",
+      "text_zh": "早晨通勤时，你决定记录每次遇到红灯需要等待的时间（单位：秒）：12、58、35、79、21。极差是多少？"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">For large datasets, finding the maximum and minimum values can be daunting. There are two ways to do it in a spreadsheet. First, you can ask the spreadsheet program to sort the data from smallest to largest, then find the first and last numbers on the sorted list. The second method uses built-in functions to find the minimum and maximum.</p>",
+      "zh": "<p id=\"para-00010\">对大型数据集而言，找出最大值和最小值可能很费力。在电子表格中有两种做法：一是让程序把数据从小到大排序，然后读取排序列表的首尾两个数；二是使用内置函数直接求最小值和最大值。</p>",
+      "text_en": "For large datasets, finding the maximum and minimum values can be daunting. There are two ways to do it in a spreadsheet. First, you can ask the spreadsheet program to sort the data from smallest to largest, then find the first and last numbers on the sorted list. The second method uses built-in functions to find the minimum and maximum.",
+      "text_zh": "对大型数据集而言，找出最大值和最小值可能很费力。在电子表格中有两种做法：一是让程序把数据从小到大排序，然后读取排序列表的首尾两个数；二是使用内置函数直接求最小值和最大值。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">In either method, once you’ve found the maximum and minimum, all you have to do is subtract to find the range.</p>",
+      "zh": "<p id=\"para-00012\">无论用哪种方法，找出最大值和最小值后，只需相减即可得到极差。</p>",
+      "text_en": "In either method, once you’ve found the maximum and minimum, all you have to do is subtract to find the range.",
+      "text_zh": "无论用哪种方法，找出最大值和最小值后，只需相减即可得到极差。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Range with Google Sheets</h4>",
+      "zh": "<h4 data-type=\"title\">用 Google 表格求极差</h4>",
+      "text_en": "Finding the Range with Google Sheets",
+      "text_zh": "用 Google 表格求极差"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The file <a href=\"https://openstax.org/r/Chapter8_Data-Sets\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"Go to “InState”\">“InState”</a> contains in-state tuition costs (in dollars) for every institution of higher learning in the US for which data is available. What is the range of these costs?</div>",
+      "zh": "<div data-type=\"question-stem\">文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的极差是多少？<a href=\"https://openstax.org/r/Chapter8_Data-Sets\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"Go to “InState”\">文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的极差是多少？</a>文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的极差是多少？</div>",
+      "text_en": "The file “InState” contains in-state tuition costs (in dollars) for every institution of higher learning in the US for which data is available. What is the range of these costs?",
+      "text_zh": "文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的极差是多少？ 文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的极差是多少？ 文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的极差是多少？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> The Standard Deviation</h3>",
+      "zh": "<h3 data-type=\"title\">标准差</h3>",
+      "text_en": "The Standard Deviation",
+      "text_zh": "标准差"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">The standard deviation is a measure of dispersion that can be interpreted as approximately the average distance of every data value from the mean. (This distance from the mean is the “deviation” in “standard deviation.”)</p>",
+      "zh": "<p id=\"para-00018\">标准差是一种离散程度度量，可理解为每个数据值与均值之间近似平均距离。（这个与均值的距离就是“标准差”中的“偏差”。）</p>",
+      "text_en": "The standard deviation is a measure of dispersion that can be interpreted as approximately the average distance of every data value from the mean. (This distance from the mean is the “deviation” in “standard deviation.”)",
+      "text_zh": "标准差是一种离散程度度量，可理解为每个数据值与均值之间近似平均距离。（这个与均值的距离就是“标准差”中的“偏差”。）"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">The standard deviation is computed as follows:</p>",
+      "zh": "<p id=\"para-00019\">标准差的计算方法如下：</p>",
+      "text_en": "The standard deviation is computed as follows:",
+      "text_zh": "标准差的计算方法如下："
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">To compute the standard deviation using the formula, we follow the steps below:</p>",
+      "zh": "<p id=\"para-00021\">用公式计算标准差时，按以下步骤进行：</p>",
+      "text_en": "To compute the standard deviation using the formula, we follow the steps below:",
+      "text_zh": "用公式计算标准差时，按以下步骤进行："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n   <li>Compute the mean of all the data values.</li>\n   <li>Subtract the mean from each data value.</li>\n   <li>Square those differences.</li>\n   <li>Add up the results in step 3.</li>\n   <li>Divide the result in step 4 by <math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow>\n   </mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow></annotation-xml></semantics></math></li>\n   <li>Take the square root of the result in step 5.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\"><li>计算所有数据值的平均数。</li><li>从每个数据值中减去平均数。</li><li>把这些差平方。</li><li>把第 3 步的结果相加。</li><li>把第 4 步的结果除以<math display=\"inline\"><semantics><mrow><mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow>\n   </mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow></annotation-xml></semantics></math></li><li>对第 5 步的结果取平方根。</li></ol>",
+      "text_en": "Compute the mean of all the data values. Subtract the mean from each data value. Square those differences. Add up the results in step 3. Divide the result in step 4 by n - 1 n - 1 Take the square root of the result in step 5.",
+      "text_zh": "计算所有数据值的平均数。 从每个数据值中减去平均数。 把这些差平方。 把第 3 步的结果相加。 把第 4 步的结果除以 n - 1 n - 1 对第 5 步的结果取平方根。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Let’s see that process in action.</p>",
+      "zh": "<p id=\"para-00022\">让我们实际演练一下这个过程。</p>",
+      "text_en": "Let’s see that process in action.",
+      "text_zh": "让我们实际演练一下这个过程。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing the Standard Deviation</h4>",
+      "zh": "<h4 data-type=\"title\">计算标准差</h4>",
+      "text_en": "Computing the Standard Deviation",
+      "text_zh": "计算标准差"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">The computation for the standard deviation is complicated, even for just a small dataset. We’d never want to compute it without technology for a large dataset! Luckily, technology makes this calculation easy.</p>",
+      "zh": "<p id=\"para-00034\">即使对很小的数据集，标准差的计算也很复杂。对大型数据集，我们绝不会不用技术而手算！幸好，技术让这一计算变得容易。</p>",
+      "text_en": "The computation for the standard deviation is complicated, even for just a small dataset. We’d never want to compute it without technology for a large dataset! Luckily, technology makes this calculation easy.",
+      "text_zh": "即使对很小的数据集，标准差的计算也很复杂。对大型数据集，我们绝不会不用技术而手算！幸好，技术让这一计算变得容易。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Standard Deviation with Google Sheets</h4>",
+      "zh": "<h4 data-type=\"title\">用 Google 表格求标准差</h4>",
+      "text_en": "Finding the Standard Deviation with Google Sheets",
+      "text_zh": "用 Google 表格求标准差"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The file <a href=\"https://openstax.org/r/Chapter8_Data-Sets\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"Go to “InState”\">“InState”</a> contains in-state tuition costs (in dollars) for every institution of higher learning in the US for which data is available. What is the standard deviation of these costs?</div>",
+      "zh": "<div data-type=\"question-stem\">文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的标准差是多少？<a href=\"https://openstax.org/r/Chapter8_Data-Sets\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"Go to “InState”\">文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的标准差是多少？</a>文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的标准差是多少？</div>",
+      "text_en": "The file “InState” contains in-state tuition costs (in dollars) for every institution of higher learning in the US for which data is available. What is the standard deviation of these costs?",
+      "text_zh": "文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的标准差是多少？ 文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的标准差是多少？ 文件 “InState” 包含美国所有有数据可用的高等院校的州内学费（单位：美元）。这些学费的标准差是多少？"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Given the data 1, 4, 5, 5, and 10, find the range.</div>",
+      "zh": "<div data-type=\"question-stem\">给定数据 1、4、5、5、10，求极差。</div>",
+      "text_en": "Given the data 1, 4, 5, 5, and 10, find the range.",
+      "text_zh": "给定数据 1、4、5、5、10，求极差。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "p",
+      "en": "<p>Employees at a college help desk track the number of people who request assistance each week, as listed below:</p>",
+      "zh": "<p>一所大学服务台的员工记录了每周请求协助的人数，如下表所示：</p>",
+      "text_en": "Employees at a college help desk track the number of people who request assistance each week, as listed below:",
+      "text_zh": "一所大学服务台的员工记录了每周请求协助的人数，如下表所示："
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the range.</div>",
+      "zh": "<div data-type=\"question-stem\">计算极差。</div>",
+      "text_en": "Compute the range.",
+      "text_zh": "计算极差。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation.</div>",
+      "zh": "<div data-type=\"question-stem\">计算标准差。</div>",
+      "text_en": "Compute the standard deviation.",
+      "text_zh": "计算标准差。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "p",
+      "en": "<p>The following are data on the admission rates of the different branch campuses in the University of California system, along with the out-of-state tuition and fee cost.</p>",
+      "zh": "<p>以下是加州大学系统各分校的录取率，以及州外学费与杂费的数据：</p>",
+      "text_en": "The following are data on the admission rates of the different branch campuses in the University of California system, along with the out-of-state tuition and fee cost.",
+      "text_zh": "以下是加州大学系统各分校的录取率，以及州外学费与杂费的数据："
+    },
+    {
+      "id": "blk-00033",
+      "tag": "table",
+      "en": "<table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">Campus</th>\n<th scope=\"col\">Admission Rate</th>\n<th scope=\"col\">Cost ($)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Berkeley</td>\n<td>0.1484</td>\n<td>43,176</td>\n</tr>\n<tr>\n<td>Davis</td>\n<td>0.4107</td>\n<td>43,394</td>\n</tr>\n<tr>\n<td>Irvine</td>\n<td>0.2876</td>\n<td>42,692</td>\n</tr>\n<tr>\n<td>Los Angeles</td>\n<td>0.1404</td>\n<td>42,218</td>\n</tr>\n<tr>\n<td>Merced</td>\n<td>0.6617</td>\n<td>42,530</td>\n</tr>\n<tr>\n<td>Riverside</td>\n<td>0.5057</td>\n<td>42,819</td>\n</tr>\n<tr>\n<td>San Diego</td>\n<td>0.3006</td>\n<td>43,159</td>\n</tr>\n<tr>\n<td>Santa Barbara</td>\n<td>0.322</td>\n<td>43,383</td>\n</tr>\n<tr>\n<td>Santa Cruz</td>\n<td>0.4737</td>\n<td>42,952</td>\n</tr>\n</tbody>",
+      "zh": "<table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">校区</th>\n<th scope=\"col\">录取率</th>\n<th scope=\"col\">费用（美元）</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>伯克利</td>\n<td>0.1484</td>\n<td>43,176</td>\n</tr>\n<tr>\n<td>戴维斯</td>\n<td>0.4107</td>\n<td>43,394</td>\n</tr>\n<tr>\n<td>欧文</td>\n<td>0.2876</td>\n<td>42,692</td>\n</tr>\n<tr>\n<td>洛杉矶</td>\n<td>0.1404</td>\n<td>42,218</td>\n</tr>\n<tr>\n<td>默塞德</td>\n<td>0.6617</td>\n<td>42,530</td>\n</tr>\n<tr>\n<td>河滨</td>\n<td>0.5057</td>\n<td>42,819</td>\n</tr>\n<tr>\n<td>圣迭戈</td>\n<td>0.3006</td>\n<td>43,159</td>\n</tr>\n<tr>\n<td>圣巴巴拉</td>\n<td>0.322</td>\n<td>43,383</td>\n</tr>\n<tr>\n<td>圣克鲁斯</td>\n<td>0.4737</td>\n<td>42,952</td>\n</tr>\n</tbody>",
+      "text_en": "Campus Admission Rate Cost ($) Berkeley 0.1484 43,176 Davis 0.4107 43,394 Irvine 0.2876 42,692 Los Angeles 0.1404 42,218 Merced 0.6617 42,530 Riverside 0.5057 42,819 San Diego 0.3006 43,159 Santa Barbara 0.322 43,383 Santa Cruz 0.4737 42,952",
+      "text_zh": "校区 录取率 费用（美元） 伯克利 0.1484 43,176 戴维斯 0.4107 43,394 欧文 0.2876 42,692 洛杉矶 0.1404 42,218 默塞德 0.6617 42,530 河滨 0.5057 42,819 圣迭戈 0.3006 43,159 圣巴巴拉 0.322 43,383 圣克鲁斯 0.4737 42,952"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the range of the admission rate.</div>",
+      "zh": "<div data-type=\"question-stem\">计算录取率的极差。</div>",
+      "text_en": "Compute the range of the admission rate.",
+      "text_zh": "计算录取率的极差。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation of the admission rate.</div>",
+      "zh": "<div data-type=\"question-stem\">计算录取率的标准差。</div>",
+      "text_en": "Compute the standard deviation of the admission rate.",
+      "text_zh": "计算录取率的标准差。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Range of the cost.</div>",
+      "zh": "<div data-type=\"question-stem\">费用的极差。</div>",
+      "text_en": "Range of the cost.",
+      "text_zh": "费用的极差。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Standard deviation of the cost.</div>",
+      "zh": "<div data-type=\"question-stem\">费用的标准差。</div>",
+      "text_en": "Standard deviation of the cost.",
+      "text_zh": "费用的标准差。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 8.4 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 8.4 节 练习</span></h3>",
+      "text_en": "Section 8.4 Exercises",
+      "text_zh": "第 8.4 节 练习"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the range.</div>",
+      "zh": "<div data-type=\"question-stem\">计算极差。</div>",
+      "text_en": "Compute the range.",
+      "text_zh": "计算极差。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation using the formula.</div>",
+      "zh": "<div data-type=\"question-stem\">用公式计算标准差。</div>",
+      "text_en": "Compute the standard deviation using the formula.",
+      "text_zh": "用公式计算标准差。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the range.</div>",
+      "zh": "<div data-type=\"question-stem\">计算极差。</div>",
+      "text_en": "Compute the range.",
+      "text_zh": "计算极差。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation using the formula.</div>",
+      "zh": "<div data-type=\"question-stem\">用公式计算标准差。</div>",
+      "text_en": "Compute the standard deviation using the formula.",
+      "text_zh": "用公式计算标准差。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p>For the following exercises, use the data found in <a href=\"https://openstax.org/r/Chapter8_Data-Sets\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"Go to “TNSchools”\">“TNSchools”</a>, which has data on many institutions of higher education in the state of Tennessee. Here are what the columns represent:</p>",
+      "zh": "<p>在以下练习中，请使用<a href=\"https://openstax.org/r/Chapter8_Data-Sets\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"Go to “TNSchools”\">“TNSchools”</a>中的数据，该数据集包含田纳西州许多高等教育机构的信息。各列含义如下：</p>",
+      "text_en": "For the following exercises, use the data found in “TNSchools” , which has data on many institutions of higher education in the state of Tennessee. Here are what the columns represent:",
+      "text_zh": "在以下练习中，请使用 “TNSchools” 中的数据，该数据集包含田纳西州许多高等教育机构的信息。各列含义如下："
+    },
+    {
+      "id": "blk-00055",
+      "tag": "table",
+      "en": "<table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">Column Name</th>\n<th scope=\"col\">Description</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>AdmRate</td>\n<td>Proportion of applicants that are admitted</td>\n</tr>\n<tr>\n<td>UGEnr</td>\n<td>Number of undergraduate students</td>\n</tr>\n<tr>\n<td>PTUG</td>\n<td>Proportion of undergraduates who attend part-time</td>\n</tr>\n<tr>\n<td>InState</td>\n<td>Tuition and fees for in-state students</td>\n</tr>\n<tr>\n<td>OutState</td>\n<td>Tuition and fees for out-of-state students</td>\n</tr>\n<tr>\n<td>FacSal</td>\n<td>Mean monthly faculty salary</td>\n</tr>\n<tr>\n<td>Pell</td>\n<td>Proportion of students receiving Pell Grants</td>\n</tr>\n<tr>\n<td>MedDebt</td>\n<td>Median student loan debt at degree completion</td>\n</tr>\n<tr>\n<td>StartAge</td>\n<td>Mean age at the time of entry</td>\n</tr>\n<tr>\n<td>Female</td>\n<td>Proportion of students who identify as female</td>\n</tr>\n</tbody>",
+      "zh": "<table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">列名</th>\n<th scope=\"col\">说明</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>AdmRate</td>\n<td>申请者中被录取的比例</td>\n</tr>\n<tr>\n<td>UGEnr</td>\n<td>本科生人数</td>\n</tr>\n<tr>\n<td>PTUG</td>\n<td>非全日制本科生比例</td>\n</tr>\n<tr>\n<td>InState</td>\n<td>州内学生学费与杂费</td>\n</tr>\n<tr>\n<td>OutState</td>\n<td>州外学生学费与杂费</td>\n</tr>\n<tr>\n<td>FacSal</td>\n<td>教师平均月薪</td>\n</tr>\n<tr>\n<td>Pell</td>\n<td>获得佩尔助学金的学生比例</td>\n</tr>\n<tr>\n<td>MedDebt</td>\n<td>毕业时中位学生贷款债务</td>\n</tr>\n<tr>\n<td>StartAge</td>\n<td>入学时平均年龄</td>\n</tr>\n<tr>\n<td>Female</td>\n<td>自认为女性的学生比例</td>\n</tr>\n</tbody>",
+      "text_en": "Column Name Description AdmRate Proportion of applicants that are admitted UGEnr Number of undergraduate students PTUG Proportion of undergraduates who attend part-time InState Tuition and fees for in-state students OutState Tuition and fees for out-of-state students FacSal Mean monthly faculty salary Pell Proportion of students receiving Pell Grants MedDebt Median student loan debt at degree completion StartAge Mean age at the time of entry Female Proportion of students who identify as female",
+      "text_zh": "列名 说明 AdmRate 申请者中被录取的比例 UGEnr 本科生人数 PTUG 非全日制本科生比例 InState 州内学生学费与杂费 OutState 州外学生学费与杂费 FacSal 教师平均月薪 Pell 获得佩尔助学金的学生比例 MedDebt 毕业时中位学生贷款债务 StartAge 入学时平均年龄 Female 自认为女性的学生比例"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the range of admissions rates.</div>",
+      "zh": "<div data-type=\"question-stem\">求录取率的极差。</div>",
+      "text_en": "Find the range of admissions rates.",
+      "text_zh": "求录取率的极差。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard deviation of admissions rates.</div>",
+      "zh": "<div data-type=\"question-stem\">求录取率的标准差。</div>",
+      "text_en": "Find the standard deviation of admissions rates.",
+      "text_zh": "求录取率的标准差。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the range of undergraduate enrollments.</div>",
+      "zh": "<div data-type=\"question-stem\">求本科生入学人数的极差。</div>",
+      "text_en": "Find the range of undergraduate enrollments.",
+      "text_zh": "求本科生入学人数的极差。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard deviation of undergraduate enrollments.</div>",
+      "zh": "<div data-type=\"question-stem\">求本科生入学人数的标准差。</div>",
+      "text_en": "Find the standard deviation of undergraduate enrollments.",
+      "text_zh": "求本科生入学人数的标准差。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the range of the proportions of undergraduates attending part-time.</div>",
+      "zh": "<div data-type=\"question-stem\">求非全日制本科生比例的极差。</div>",
+      "text_en": "Find the range of the proportions of undergraduates attending part-time.",
+      "text_zh": "求非全日制本科生比例的极差。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard deviation of the proportions of undergraduates attending part-time.</div>",
+      "zh": "<div data-type=\"question-stem\">求非全日制本科生比例的标准差。</div>",
+      "text_en": "Find the standard deviation of the proportions of undergraduates attending part-time.",
+      "text_zh": "求非全日制本科生比例的标准差。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the range of in-state tuition costs.</div>",
+      "zh": "<div data-type=\"question-stem\">求州内学费的极差。</div>",
+      "text_en": "Find the range of in-state tuition costs.",
+      "text_zh": "求州内学费的极差。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard deviation of in-state tuition costs.</div>",
+      "zh": "<div data-type=\"question-stem\">求州内学费的标准差。</div>",
+      "text_en": "Find the standard deviation of in-state tuition costs.",
+      "text_zh": "求州内学费的标准差。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the range of median debt.</div>",
+      "zh": "<div data-type=\"question-stem\">求中位债务的极差。</div>",
+      "text_en": "Find the range of median debt.",
+      "text_zh": "求中位债务的极差。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard deviation of median debt.</div>",
+      "zh": "<div data-type=\"question-stem\">求中位债务的标准差。</div>",
+      "text_en": "Find the standard deviation of median debt.",
+      "text_zh": "求中位债务的标准差。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p>For the following exercises, use the table below, which gives the final results for the 2021 National Women’s Soccer League season. The columns are standings points (PTS; teams earn three points for a win and one point for a tie), wins (W), losses (L), ties (T), goals scored by that team (GF), and goals scored against that team (GA).</p>",
+      "zh": "<p>在以下练习中，请使用下表，它给出了 2021 年美国国家女子足球联赛赛季的最终结果。各列为积分（PTS；胜一场得 3 分，平一场得 1 分）、胜场数（W）、负场数（L）、平场数（T）、进球数（GF）和失球数（GA）。</p>",
+      "text_en": "For the following exercises, use the table below, which gives the final results for the 2021 National Women’s Soccer League season. The columns are standings points (PTS; teams earn three points for a win and one point for a tie), wins (W), losses (L), ties (T), goals scored by that team (GF), and goals scored against that team (GA).",
+      "text_zh": "在以下练习中，请使用下表，它给出了 2021 年美国国家女子足球联赛赛季的最终结果。各列为积分（PTS；胜一场得 3 分，平一场得 1 分）、胜场数（W）、负场数（L）、平场数（T）、进球数（GF）和失球数（GA）。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation and range of points.</div>",
+      "zh": "<div data-type=\"question-stem\">计算积分的标准差和极差。</div>",
+      "text_en": "Compute the standard deviation and range of points.",
+      "text_zh": "计算积分的标准差和极差。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation and range of wins.</div>",
+      "zh": "<div data-type=\"question-stem\">计算胜场数的标准差和极差。</div>",
+      "text_en": "Compute the standard deviation and range of wins.",
+      "text_zh": "计算胜场数的标准差和极差。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation and range of losses.</div>",
+      "zh": "<div data-type=\"question-stem\">计算负场数的标准差和极差。</div>",
+      "text_en": "Compute the standard deviation and range of losses.",
+      "text_zh": "计算负场数的标准差和极差。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation and range of ties.</div>",
+      "zh": "<div data-type=\"question-stem\">计算平场数的标准差和极差。</div>",
+      "text_en": "Compute the standard deviation and range of ties.",
+      "text_zh": "计算平场数的标准差和极差。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation and range of goals scored (GF).</div>",
+      "zh": "<div data-type=\"question-stem\">计算进球数（GF）的标准差和极差。</div>",
+      "text_en": "Compute the standard deviation and range of goals scored (GF).",
+      "text_zh": "计算进球数（GF）的标准差和极差。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute the standard deviation and range of goals against (GA).</div>",
+      "zh": "<div data-type=\"question-stem\">计算失球数（GA）的标准差和极差。</div>",
+      "text_en": "Compute the standard deviation and range of goals against (GA).",
+      "text_zh": "计算失球数（GA）的标准差和极差。"
+    }
+  ]
+}
