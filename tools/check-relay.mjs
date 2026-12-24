@@ -112,7 +112,8 @@ const checks = [
     && /supervisor\.json/.test(gate)
     && /build', 'get-build-logs/.test(gate)
     && /x\.status === 'pending' \|\| x\.status === 'running'/.test(gate)
-    && /failedBuild/.test(gate) && /failedBuild/.test(read('tools/supervisor.mjs'))],
+    && /failedBuild/.test(gate) && /failedBuild/.test(read('tools/supervisor.mjs'))
+    && /allWakesFailed/.test(read('tools/supervisor.mjs'))],
   ['whole-site discovery', /scripts\/discover-site\.mjs --all/.test(yml)
     && /crontab: 0 4 /.test(yml)
     && fs.existsSync('data/registry/site-catalog.json')

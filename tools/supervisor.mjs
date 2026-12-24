@@ -70,6 +70,10 @@ const inFlight = actions.some((x) => x.npc_name === 'Translator' && Number(x.iid
   && active(x) && minutesAgo(x.create_time) < 180);
 const building = builds.some((x) => x.event === 'issue.comment@npc' && active(x.status)
   && minutesAgo(x.createTime) < 180 && /Translator|【派工】|【监督唤醒】/.test(String(x.title || '')));
+// 所有唤醒都失败时，超过阈值后允许补发新唤醒
+const wakeComments = comments.filter((c) => (c.body || '').includes(wakeTag));
+const allWakesFailed = wakeComments.length > 0 && wakeComments.every((c) =>
+  (c.statuses?.npc || []).flatMap((x) => x.statuses || []).every((x) => x.state === 'error'));
 // 构建已结束（success/error/cancel）即不再占用派工锁；状况由 idleMin 判断
 const failedBuild = builds.some((x) => x.event === 'issue.comment@npc' && x.status === 'error'
   && minutesAgo(x.createTime) <= Math.max(staleMin, 10)
@@ -88,7 +92,9 @@ const recentWake = comments.some((c) => (c.body || '').includes(wakeTag)
   && minutesAgo(c.created_at) < cooldownMin);
 // 已发出但未成功落盘签发凭据的唤醒：不可重复发帖，应只补写凭据
 const orphanWake = [...comments].reverse().find((c) => (c.body || '').includes(wakeTag)
-  && minutesAgo(c.created_at) < Math.max(cooldownMin * 3, 60));
+  && (c.body || '').includes(expectedCode)
+  && minutesAgo(c.created_at) < Math.max(cooldownMin * 3, 60)
+  && !(c.statuses?.npc || []).flatMap((x) => x.statuses || []).some((x) => x.state === 'error'));
 const expectedCode = `SUP-${issue}-${next.id}`;
 
 const status = {
@@ -124,7 +130,7 @@ if (orphanWake && (orphanWake.body || '').includes(expectedCode)) {
   }
   process.exit(0);
 }
-if (recentWake || (!failedBuild && idleMin <= staleMin)) {
+if ((recentWake && !allWakesFailed) || (!failedBuild && idleMin <= staleMin)) {
   console.log(`supervisor: skip (${recentWake ? 'cooldown' : 'active'})`);
   process.exit(0);
 }
