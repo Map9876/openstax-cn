@@ -86,6 +86,10 @@ const lastWake = (sup.state?.last_wake_at || '');
 const cooldownMin = Number(sup.cooldown_minutes || staleMin);
 const recentWake = comments.some((c) => (c.body || '').includes(wakeTag)
   && minutesAgo(c.created_at) < cooldownMin);
+// 已发出但未成功落盘签发凭据的唤醒：不可重复发帖，应只补写凭据
+const orphanWake = [...comments].reverse().find((c) => (c.body || '').includes(wakeTag)
+  && minutesAgo(c.created_at) < Math.max(cooldownMin * 3, 60));
+const expectedCode = `SUP-${issue}-${next.id}`;
 
 const status = {
   checked_at: now(), issue, batch: next.id,
@@ -97,16 +101,39 @@ const status = {
 };
 console.log(`supervisor: issue=#${issue} batch=${next.id} idle=${status.idle_minutes ?? 'n/a'}m in_flight=${status.in_flight}`);
 
-if (status.in_flight || (!failedBuild && idleMin <= staleMin) || recentWake) {
-  console.log(`supervisor: skip (${status.in_flight ? 'in-flight' : recentWake ? 'cooldown' : 'failed-build'})`);
+if (status.in_flight) { console.log('supervisor: skip (in-flight)'); process.exit(0); }
+if (orphanWake && (orphanWake.body || '').includes(expectedCode)) {
+  const supState = JSON.parse(read('docs/ops/supervisor.json') || '{}');
+  if (String(supState.last_wake?.comment_id) === String(orphanWake.id)) {
+    console.log('supervisor: skip (receipt already persisted)');
+  } else {
+    const observed = actions.find((x) => x.event === 'issue.comment@npc' && Number(x.iid) === issue
+      && x.npc_name === 'Translator' && Math.abs(ts(x.create_time) - ts(orphanWake.created_at)) <= 60000);
+    const receipt = {
+      ...supState,
+      last_check: status,
+      last_wake: {
+        issue, batch: next.id, comment_id: String(orphanWake.id), code: expectedCode,
+        created_at: orphanWake.created_at, create_time: observed?.create_time || orphanWake.created_at,
+        ...(observed?.sn ? { sn: observed.sn } : {}),
+      },
+    };
+    saveJson('docs/ops/supervisor.json', receipt);
+    persist();
+    console.log(`supervisor: recovered wake receipt for comment ${orphanWake.id}`);
+  }
+  process.exit(0);
+}
+if (recentWake || (!failedBuild && idleMin <= staleMin)) {
+  console.log(`supervisor: skip (${recentWake ? 'cooldown' : 'active'})`);
   process.exit(0);
 }
 
 const deltas = JSON.parse(read('docs/ops/supervisor.json') || '{}');
-const persist = () => {
+function persist() {
   run('git', ['fetch', 'origin', 'main']);
   run('git', ['checkout', '-B', 'main', 'origin/main']);
-  saveJson('docs/ops/supervisor.json', receipt);
+  saveJson('docs/ops/supervisor.json', JSON.parse(read('docs/ops/supervisor.json')));
   run('git', ['add', 'docs/ops/supervisor.json']);
   if (run('git', ['diff', '--cached', '--name-only']).trim()) {
     run('git', ['commit', '-m', `chore(supervisor): wake ${next.id} on #${issue}`]);
@@ -131,20 +158,22 @@ const created = (list(api('GET', `issues/${issue}/comments?page_size=100`), '', 
   .find((c) => !before.has(String(c.id)) && (c.body || '').includes(code));
 if (!created) { console.warn('supervisor: wake comment not visible'); process.exit(0); }
 
-const receipt = {
+saveJson('docs/ops/supervisor.json', {
   ...deltas,
   last_check: status,
   last_wake: {
     issue, batch: next.id, comment_id: String(created.id), code,
     created_at: created.created_at, idle_minutes: status.idle_minutes, done_pages: done,
   },
-};
-const observed = (list(api('GET', 'npc-observability/actions?page_size=100'), '', 'items') || [])
+});
+const observed = actions
   .filter((x) => x.event === 'issue.comment@npc' && Number(x.iid) === issue
     && x.npc_name === 'Translator'
     && Math.abs(ts(x.create_time) - ts(created.created_at)) <= 60000)
   .sort((a, b) => ts(a.create_time) - ts(b.create_time))[0];
+const receipt = JSON.parse(read('docs/ops/supervisor.json'));
 receipt.last_wake.create_time = observed?.create_time || created.created_at;
 if (observed?.sn) receipt.last_wake.sn = observed.sn;
+saveJson('docs/ops/supervisor.json', receipt);
 persist();
 console.log(`supervisor: woke Translator on #${issue} (${next.id}, idle=${status.idle_minutes}m, comment=${created.id})`);
