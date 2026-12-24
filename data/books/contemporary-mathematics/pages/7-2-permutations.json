@@ -1,0 +1,519 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "7-2-permutations",
+  "title": {
+    "en": "7.2 Permutations",
+    "zh": "7.2 排列"
+  },
+  "chapter": "",
+  "chapter_title": "7 Probability",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-2-permutations",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.2 Permutations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.2 排列</span></h2>",
+      "text_en": " 7.2 Permutations",
+      "text_zh": "7.2 排列"
+    },
+    {
+      "id": "page_56937d91-3b31-4642-8716-a7563766e2c5_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_56937d91-3b31-4642-8716-a7563766e2c5_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Permutations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_56937d91-3b31-4642-8716-a7563766e2c5_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">排列</span></h2>",
+      "text_en": "7.2 Permutations",
+      "text_zh": "7.2 排列"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"Three swimmers are racing in separate lanes in a swimming pool. The swimmer in the top lane is in first place, the swimmer in the bottom lane is in second place, and the swimmer in the middle lane is in third place.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of Three swimmers are racing in separate lanes in a swimming pool. The swimmer in the top lane is in first place, the swimmer in the bottom lane is in second place, and the swimmer in the middle lane is in third place.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/60cc8af7cf6370b83e1dc66407249c4e9182a6ec\" data-media-type=\"image/jpg\" alt=\"Three swimmers are racing in separate lanes in a swimming pool. The swimmer in the top lane is in first place, the swimmer in the bottom lane is in second place, and the swimmer in the middle lane is in third place.\" width=\"1000\" height=\"607\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/60cc8af7cf6370b83e1dc66407249c4e9182a6ec\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.7</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">We can use permutations to calculate the number of different orders of finish in an Olympic swimming heat. (credit: “London 2012 Olympics Park Stratford London” by Gary Bembridge/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"三名游泳运动员在泳池各自泳道中比赛：最上方泳道的运动员第一名，最下方泳道第二名，中间泳道第三名。\">\n      <button type=\"button\" aria-label=\"放大查看图片：三名游泳运动员在泳池各自泳道中比赛，上方泳道第一、下方泳道第二、中间泳道第三。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/60cc8af7cf6370b83e1dc66407249c4e9182a6ec\" data-media-type=\"image/jpg\" alt=\"三名游泳运动员在泳池各自泳道中比赛：上方第一、下方第二、中间第三。\" width=\"1000\" height=\"607\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/60cc8af7cf6370b83e1dc66407249c4e9182a6ec\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.7</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">可用排列计算奥运会游泳预赛中所有不同名次顺序的数量。（来源：Gary Bembridge/Flickr 的“2012 伦敦奥运会公园”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.7 We can use permutations to calculate the number of different orders of finish in an Olympic swimming heat. (credit: “London 2012 Olympics Park Stratford London” by Gary Bembridge/Flickr, CC BY 2.0)",
+      "text_zh": "图 7.7 可用排列计算奥运会游泳预赛中所有不同名次顺序的数量。（来源：Gary Bembridge/Flickr 的“2012 伦敦奥运会公园”，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n      <li>Use the Multiplication Rule for Counting to determine the number of permutations.</li>\n      <li>Compute expressions containing factorials.</li>\n      <li>Compute permutations.</li>\n      <li>Apply permutations to solve problems.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n      <li>运用计数乘法法则确定排列数。</li>\n      <li>计算含阶乘的表达式。</li>\n      <li>计算排列数。</li>\n      <li>应用排列解题。</li></ol>",
+      "text_en": "Use the Multiplication Rule for Counting to determine the number of permutations. Compute expressions containing factorials. Compute permutations. Apply permutations to solve problems.",
+      "text_zh": "运用计数乘法法则确定排列数。 计算含阶乘的表达式。 计算排列数。 应用排列解题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Swimming events are some of the most popular events at the summer Olympic Games. In the finals of each event, 8 swimmers compete at the same time, making for some exciting finishes. How many different orders of finish are possible in these events? In this section, we’ll extend the Multiplication Rule for Counting to help answer questions like this one, which relate to <span data-type=\"term\" id=\"term-00001\" group-by=\"p\">permutations</span>. A permutation is an ordered list of objects taken from a given population. The length of the list is given, and the list cannot contain any repeated items.</p>",
+      "zh": "<p id=\"para-00002\">游泳比赛是夏季奥运会最受欢迎的项目之一。每个项目的决赛有 8 名选手同时出发，常常出现激动人心的冲刺冲线。这些比赛可能有多少种不同的到达顺序？本节将扩展计数乘法法则，帮助回答这类与<span data-type=\"term\" id=\"term-00001\" group-by=\"p\">排列（permutations）</span>有关的问题。排列是从给定对象中取出的有序列表，列表长度给定，且其中不能有重复对象。</p>",
+      "text_en": "Swimming events are some of the most popular events at the summer Olympic Games. In the finals of each event, 8 swimmers compete at the same time, making for some exciting finishes. How many different orders of finish are possible in these events? In this section, we’ll extend the Multiplication Rule for Counting to help answer questions like this one, which relate to permutations . A permutation is an ordered list of objects taken from a given population. The length of the list is given, and the list cannot contain any repeated items.",
+      "text_zh": "游泳比赛是夏季奥运会最受欢迎的项目之一。每个项目的决赛有 8 名选手同时出发，常常出现激动人心的冲刺冲线。这些比赛可能有多少种不同的到达顺序？本节将扩展计数乘法法则，帮助回答这类与 排列（permutations） 有关的问题。排列是从给定对象中取出的有序列表，列表长度给定，且其中不能有重复对象。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Applying the Multiplication Rule for Counting to Permutations</h3>",
+      "zh": "<h3 data-type=\"title\">把计数乘法法则应用于排列</h3>",
+      "text_en": "Applying the Multiplication Rule for Counting to Permutations",
+      "text_zh": "把计数乘法法则应用于排列"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In the case of the swimming finals, one possible permutation of length 3 would be the list of medal winners (first, second, and third place finishers). A permutation of length 8 would be the full order of finish (first place through eighth place). Let’s use the Multiplication Rule for Counting to figure out how many of each of these permutations there are.</p>",
+      "zh": "<p id=\"para-00003\">以游泳决赛为例，长度为 3 的一个排列可以是奖牌获得者名单（第一、第二、第三名），长度为 8 的排列则是完整名次顺序（第一名到第八名）。下面用计数乘法法则算出这两类排列各有多少个。</p>",
+      "text_en": "In the case of the swimming finals, one possible permutation of length 3 would be the list of medal winners (first, second, and third place finishers). A permutation of length 8 would be the full order of finish (first place through eighth place). Let’s use the Multiplication Rule for Counting to figure out how many of each of these permutations there are.",
+      "text_zh": "以游泳决赛为例，长度为 3 的一个排列可以是奖牌获得者名单（第一、第二、第三名），长度为 8 的排列则是完整名次顺序（第一名到第八名）。下面用计数乘法法则算出这两类排列各有多少个。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Multiplication Rule for Counting to Find the Number of Permutations</h4>",
+      "zh": "<h4 data-type=\"title\">用计数乘法法则求排列数</h4>",
+      "text_en": "Using the Multiplication Rule for Counting to Find the Number of Permutations",
+      "text_zh": "用计数乘法法则求排列数"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">The final heat of Olympic swimming events features 8 swimmers (or teams of swimmers).</p>",
+      "zh": "<p id=\"para-00004\">奥运会游泳项目决赛有 8 名选手（或接力队）。</p>",
+      "text_en": "The final heat of Olympic swimming events features 8 swimmers (or teams of swimmers).",
+      "text_zh": "奥运会游泳项目决赛有 8 名选手（或接力队）。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n      <li>How many different podium placements (first place, second place, and third place) are possible?</li>\n      <li>How many different complete orders of finish (first place through eighth place) are possible?</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n      <li>登上领奖台的名次（第一、第二、第三名）有多少种不同可能？</li>\n      <li>完整名次顺序（第一名到第八名）有多少种不同可能？</li></ol>",
+      "text_en": "How many different podium placements (first place, second place, and third place) are possible? How many different complete orders of finish (first place through eighth place) are possible?",
+      "text_zh": "登上领奖台的名次（第一、第二、第三名）有多少种不同可能？ 完整名次顺序（第一名到第八名）有多少种不同可能？"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You have a hand of 5 cards (that happen to create what’s called a royal flush in the game of poker): 10<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>, J<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>, Q<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>, K<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>, and A<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>. Into how many different orders can you put those cards?</div>",
+      "zh": "<div data-type=\"question-stem\">你手上有 5 张牌（恰好构成扑克中的“皇家同花顺”）：10<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>、J<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>、Q<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>、K<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> 和 A<math alttext=\"\\spadesuit\">\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>。这 5 张牌可以排成多少种不同顺序？</div>",
+      "text_en": "You have a hand of 5 cards (that happen to create what’s called a royal flush in the game of poker): 10 ♠ , J ♠ , Q ♠ , K ♠ , and A ♠ . Into how many different orders can you put those cards?",
+      "text_zh": "你手上有 5 张牌（恰好构成扑克中的“皇家同花顺”）：10 ♠ 、J ♠ 、Q ♠ 、K ♠ 和 A ♠ 。这 5 张牌可以排成多少种不同顺序？"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Factorials</h3>",
+      "zh": "<h3 data-type=\"title\">阶乘</h3>",
+      "text_en": "Factorials",
+      "text_zh": "阶乘"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">The pattern we see in <a href=\"7-2-permutations#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 7.4\">Example 7.4</a> occurs commonly enough that we have a name for it: <span data-type=\"term\" id=\"term-00002\" group-by=\"f\">factorial</span>. <span data-type=\"newline\"><br></span>For any positive whole number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>, we define the factorial of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> (denoted <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>!</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo>!</mo></annotation-xml></semantics></math></span> and read \"<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> factorial\") to be the product of every whole number less than or equal to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>. We also define 0! to be equal to one. We will use factorials in a couple of different contexts, so let's get some practice doing computations with them.</p>",
+      "zh": "<p id=\"para-00006\"><a href=\"7-2-permutations#exam-00001\" class=\"autogenerated-content\" aria-label=\"前往例 7.4\">例 7.4</a>中出现的规律十分常见，因此给它起了个名字：<span data-type=\"term\" id=\"term-00002\" group-by=\"f\">阶乘（factorial）</span>。<span data-type=\"newline\"><br></span>对任意正整数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 的阶乘（记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>!</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo>!</mo></annotation-xml></semantics></math></span>，读作「<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 的阶乘」）定义为所有小于或等于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 的正整数之积。另外规定 0! = 1。阶乘会在多个不同场合用到，先来练习一下相关计算。</p>",
+      "text_en": "The pattern we see in Example 7.4 occurs commonly enough that we have a name for it: factorial . For any positive whole number n n , we define the factorial of n n (denoted n ! n ! and read \" n n factorial\") to be the product of every whole number less than or equal to n n . We also define 0! to be equal to one. We will use factorials in a couple of different contexts, so let's get some practice doing computations with them.",
+      "text_zh": "例 7.4 中出现的规律十分常见，因此给它起了个名字： 阶乘（factorial） 。 对任意正整数 n n ， n n 的阶乘（记作 n ! n ! ，读作「 n n 的阶乘」）定义为所有小于或等于 n n 的正整数之积。另外规定 0! = 1。阶乘会在多个不同场合用到，先来练习一下相关计算。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing Factorials</h4>",
+      "zh": "<h4 data-type=\"title\">计算阶乘</h4>",
+      "text_en": "Computing Factorials",
+      "text_zh": "计算阶乘"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Compute the following:</p>",
+      "zh": "<p id=\"para-00007\">计算下列各式：</p>",
+      "text_en": "Compute the following:",
+      "text_zh": "计算下列各式："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>!</mo></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>8</mn><mo>!</mo></mrow><mrow><mn>6</mn><mo>!</mo></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>8</mn><mo>!</mo></mrow><mrow><mn>6</mn><mo>!</mo></mrow></mfrac></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>9</mn><mo>!</mo></mrow><mrow><mn>3</mn><mo>!</mo><mn>4</mn><mo>!</mo></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>9</mn><mo>!</mo></mrow><mrow><mn>3</mn><mo>!</mo><mn>4</mn><mo>!</mo></mrow></mfrac></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mn>4</mn><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>4</mn><mo>!</mo></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>8</mn><mo>!</mo></mrow><mrow><mn>6</mn><mo>!</mo></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>8</mn><mo>!</mo></mrow><mrow><mn>6</mn><mo>!</mo></mrow></mfrac></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>9</mn><mo>!</mo></mrow><mrow><mn>3</mn><mo>!</mo><mn>4</mn><mo>!</mo></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>9</mn><mo>!</mo></mrow><mrow><mn>3</mn><mo>!</mo><mn>4</mn><mo>!</mo></mrow></mfrac></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "4 ! 4 ! 8 ! 6 ! 8 ! 6 ! 9 ! 3 ! 4 ! 9 ! 3 ! 4 !",
+      "text_zh": "4 ! 4 ! 8 ! 6 ! 8 ! 6 ! 9 ! 3 ! 4 ! 9 ! 3 ! 4 !"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"6!\">\n  <mn>6</mn>\n  <mo>!</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"6!\">\n  <mn>6</mn>\n  <mo>!</mo>\n</math></div>",
+      "text_en": "6 !",
+      "text_zh": "6 !"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{12!}}{{10!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{12!}}{{10!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "12 ! 10 !",
+      "text_zh": "12 ! 10 !"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{8!}}{{4!4!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>4</mn>\n      <mo>!</mo>\n      <mn>4</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{8!}}{{4!4!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>4</mn>\n      <mo>!</mo>\n      <mn>4</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "8 ! 4 ! 4 !",
+      "text_zh": "8 ! 4 ! 4 !"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Permutations</h3>",
+      "zh": "<h3 data-type=\"title\">排列</h3>",
+      "text_en": "Permutations",
+      "text_zh": "排列"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">As we’ve seen, factorials can pop up when we’re computing permutations. In fact, there is a formula that we can use to make that connection explicit. Let’s define some notation first. If we have a collection of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> objects and we wish to create an ordered list of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> of the objects (where <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>≤</mo><mi>r</mi><mo>≤</mo><mi>n</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>≤</mo><mi>r</mi><mo>≤</mo><mi>n</mi></mrow></annotation-xml></semantics></math></span>), we’ll call the number of those permutations <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub></mrow></annotation-xml></semantics></math></span> (read “the number of permutations of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> objects taken <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> at a time”). We formalize the formula we'll use to compute permutations below.</p>",
+      "zh": "<p id=\"para-00014\">如前所述，计算排列时会出现阶乘。事实上，有一个公式可以把这种联系明确表示出来。先约定记号：若有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个对象，想从中取出 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> 个排成有序列表（其中 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>1</mn><mo>≤</mo><mi>r</mi><mo>≤</mo><mi>n</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>1</mn><mo>≤</mo><mi>r</mi><mo>≤</mo><mi>n</mi></mrow></annotation-xml></semantics></math></span>），我们把这种排列数记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>r</mi></msub></mrow></annotation-xml></semantics></math></span>（读作「从 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个对象中取 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> 个的排列数」）。下面正式给出计算排列的公式。</p>",
+      "text_en": "As we’ve seen, factorials can pop up when we’re computing permutations. In fact, there is a formula that we can use to make that connection explicit. Let’s define some notation first. If we have a collection of n n objects and we wish to create an ordered list of r r of the objects (where 1 ≤ r ≤ n 1 ≤ r ≤ n ), we’ll call the number of those permutations n P r n P r (read “the number of permutations of n n objects taken r r at a time”). We formalize the formula we'll use to compute permutations below.",
+      "text_zh": "如前所述，计算排列时会出现阶乘。事实上，有一个公式可以把这种联系明确表示出来。先约定记号：若有 n n 个对象，想从中取出 r r 个排成有序列表（其中 1 ≤ r ≤ n 1 ≤ r ≤ n ），我们把这种排列数记作 n P r n P r （读作「从 n n 个对象中取 r r 个的排列数」）。下面正式给出计算排列的公式。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">If you wondered why we defined <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>0</mn><mo>!</mo><mo>=</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>0</mn><mo>!</mo><mo>=</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> earlier, it was to make formulas like this one work; if we have <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> objects and want to order all of them (so, we want the number of permutations of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> objects taken <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> at a time), we get <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mn>0</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mn>1</mn></mfrac><mo>=</mo><mi>n</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mn>0</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mn>1</mn></mfrac><mo>=</mo><mi>n</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>. Next, we’ll get some practice computing these permutations.</p>",
+      "zh": "<p id=\"para-00016\">如果你曾好奇为什么前面要规定 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>0</mn><mo>!</mo><mo>=</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>0</mn><mo>!</mo><mo>=</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>，正是为了让这类公式成立：若有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个对象并要把它们全部排序（即求从 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个对象中取 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个的排列数），就得到 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mn>0</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mn>1</mn></mfrac><mo>=</mo><mi>n</mi><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mrow></mrow><mi>n</mi></msub><msub><mi>P</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo stretchy=\"false\">(</mo><mi>n</mi><mo>−</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mn>0</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mn>1</mn></mfrac><mo>=</mo><mi>n</mi><mo>!</mo></mrow></annotation-xml></semantics></math></span>。接下来练习计算这些排列。</p>",
+      "text_en": "If you wondered why we defined 0 ! = 1 0 ! = 1 earlier, it was to make formulas like this one work; if we have n n objects and want to order all of them (so, we want the number of permutations of n n objects taken n n at a time), we get n P n = n ! ( n − n ) ! = n ! 0 ! = n ! 1 = n ! n P n = n ! ( n − n ) ! = n ! 0 ! = n ! 1 = n ! . Next, we’ll get some practice computing these permutations.",
+      "text_zh": "如果你曾好奇为什么前面要规定 0 ! = 1 0 ! = 1 ，正是为了让这类公式成立：若有 n n 个对象并要把它们全部排序（即求从 n n 个对象中取 n n 个的排列数），就得到 n P n = n ! ( n − n ) ! = n ! 0 ! = n ! 1 = n ! n P n = n ! ( n − n ) ! = n ! 0 ! = n ! 1 = n ! 。接下来练习计算这些排列。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing Permutations</h4>",
+      "zh": "<h4 data-type=\"title\">计算排列数</h4>",
+      "text_en": "Computing Permutations",
+      "text_zh": "计算排列数"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Find the following numbers:</p>",
+      "zh": "<p id=\"para-00017\">求下列各数：</p>",
+      "text_en": "Find the following numbers:",
+      "text_zh": "求下列各数："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n      <li>The number of permutations of 12 objects taken 3 at a time</li>\n      <li>The number of permutations of 8 objects taken 5 at a time</li>\n      <li>The number of permutations of 32 objects taken 2 at a time</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n      <li>从 12 个对象中取 3 个的排列数</li>\n      <li>从 8 个对象中取 5 个的排列数</li>\n      <li>从 32 个对象中取 2 个的排列数</li></ol>",
+      "text_en": "The number of permutations of 12 objects taken 3 at a time The number of permutations of 8 objects taken 5 at a time The number of permutations of 32 objects taken 2 at a time",
+      "text_zh": "从 12 个对象中取 3 个的排列数 从 8 个对象中取 5 个的排列数 从 32 个对象中取 2 个的排列数"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The number of permutations of 6 objects taken 2 at a time</div>",
+      "zh": "<div data-type=\"question-stem\">从 6 个对象中取 2 个的排列数</div>",
+      "text_en": "The number of permutations of 6 objects taken 2 at a time",
+      "text_zh": "从 6 个对象中取 2 个的排列数"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The number of permutations of 14 objects taken 4 at a time</div>",
+      "zh": "<div data-type=\"question-stem\">从 14 个对象中取 4 个的排列数</div>",
+      "text_en": "The number of permutations of 14 objects taken 4 at a time",
+      "text_zh": "从 14 个对象中取 4 个的排列数"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The number of permutations of 19 objects taken 3 at a time</div>",
+      "zh": "<div data-type=\"question-stem\">从 19 个对象中取 3 个的排列数</div>",
+      "text_en": "The number of permutations of 19 objects taken 3 at a time",
+      "text_zh": "从 19 个对象中取 3 个的排列数"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Applying Permutations</h4>",
+      "zh": "<h4 data-type=\"title\">排列的应用</h4>",
+      "text_en": "Applying Permutations",
+      "text_zh": "排列的应用"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\" type=\"1\">\n      <li>A high school graduating class has 312 students. The top student is declared valedictorian, and the second-best is named salutatorian. How many possible outcomes are there for the valedictorian and salutatorian?</li>\n      <li>In the card game blackjack, the dealer’s hand of 2 cards is dealt with 1 card faceup and 1 card facedown. If the game is being played with a single deck of (52) cards, how many possible hands could the dealer get?</li>\n      <li>The University Combinatorics Club has 3 officers: president, vice president, and treasurer. If there are 18 members of the club, how many ways are there to fill the officer positions?</li></ol>",
+      "zh": "<ol id=\"list-00008\" type=\"1\">\n      <li>某高中毕业班有 312 名学生，第一名被授予毕业致辞代表（valedictorian），第二名被授予次优毕业生（salutatorian）。这两项称号共有多少种可能结果？</li>\n      <li>在二十一点牌戏中，庄家手牌为 2 张，一张明牌、一张暗牌。若使用单副 52 张牌，庄家可能拿到多少种不同的手牌？</li>\n      <li>大学组合学俱乐部设 3 个职位：主席、副主席和财务主管。若俱乐部有 18 名成员，填补这些职位共有多少种方式？</li></ol>",
+      "text_en": "A high school graduating class has 312 students. The top student is declared valedictorian, and the second-best is named salutatorian. How many possible outcomes are there for the valedictorian and salutatorian? In the card game blackjack, the dealer’s hand of 2 cards is dealt with 1 card faceup and 1 card facedown. If the game is being played with a single deck of (52) cards, how many possible hands could the dealer get? The University Combinatorics Club has 3 officers: president, vice president, and treasurer. If there are 18 members of the club, how many ways are there to fill the officer positions?",
+      "text_zh": "某高中毕业班有 312 名学生，第一名被授予毕业致辞代表（valedictorian），第二名被授予次优毕业生（salutatorian）。这两项称号共有多少种可能结果？ 在二十一点牌戏中，庄家手牌为 2 张，一张明牌、一张暗牌。若使用单副 52 张牌，庄家可能拿到多少种不同的手牌？ 大学组合学俱乐部设 3 个职位：主席、副主席和财务主管。若俱乐部有 18 名成员，填补这些职位共有多少种方式？"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">One of the big draws at this year’s state fair is the pig race. There are 15 entrants, and prizes are given to the top three finishers. How many different combinations of top-three finishes could there be?</div>",
+      "zh": "<div data-type=\"question-stem\">今年州博览会上最吸引人的活动之一是小猪赛跑。共有 15 只参赛小猪，前三名获奖。前三名的不同名次组合共有多少种？</div>",
+      "text_en": "One of the big draws at this year’s state fair is the pig race. There are 15 entrants, and prizes are given to the top three finishers. How many different combinations of top-three finishes could there be?",
+      "text_zh": "今年州博览会上最吸引人的活动之一是小猪赛跑。共有 15 只参赛小猪，前三名获奖。前三名的不同名次组合共有多少种？"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Very Big Permutations</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">非常大的排列</span></h4>",
+      "text_en": "Very Big Permutations",
+      "text_zh": "非常大的排列"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute 5!.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 5!。</div>",
+      "text_en": "Compute 5!.",
+      "text_zh": "计算 5!。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute <math alttext=\"\\frac{{10!}}{{7!3!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>7</mn>\n      <mo>!</mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 <math alttext=\"\\frac{{10!}}{{7!3!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>7</mn>\n      <mo>!</mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math>。</div>",
+      "text_en": "Compute 10 ! 7 ! 3 ! .",
+      "text_zh": "计算 10 ! 7 ! 3 ! 。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute <math alttext=\"_{12}{P_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 <math alttext=\"_{12}{P_3}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Compute 12 P 3 .",
+      "text_zh": "计算 12 P 3 。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Compute <math alttext=\"_8{P_4}\">\n  <msub>\n    <mi></mi>\n    <mn>8</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 <math alttext=\"_8{P_4}\">\n  <msub>\n    <mi></mi>\n    <mn>8</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>4</mn>\n    </msub>\n  </mrow>\n</math>。</div>",
+      "text_en": "Compute 8 P 4 .",
+      "text_zh": "计算 8 P 4 。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The standard American edition of the board game <i>Monopoly</i> has a deck of 15 orange Chance cards. In how many different ways could the first 4 Chance cards drawn in a game appear?</div>",
+      "zh": "<div data-type=\"question-stem\">标准美版桌游<i>大富翁（Monopoly）</i>中有 15 张橙色「机会」卡。一局游戏中最先抽出的 4 张机会卡可能以多少种不同顺序出现？</div>",
+      "text_en": "The standard American edition of the board game Monopoly has a deck of 15 orange Chance cards. In how many different ways could the first 4 Chance cards drawn in a game appear?",
+      "text_zh": "标准美版桌游 大富翁（Monopoly） 中有 15 张橙色「机会」卡。一局游戏中最先抽出的 4 张机会卡可能以多少种不同顺序出现？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 7.2 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">7.2 节 习题</span></h3>",
+      "text_en": "Section 7.2 Exercises",
+      "text_zh": "7.2 节 习题"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">3!</div>",
+      "zh": "<div data-type=\"question-stem\">3!</div>",
+      "text_en": "3!",
+      "text_zh": "3!"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">9!</div>",
+      "zh": "<div data-type=\"question-stem\">9!</div>",
+      "text_en": "9!",
+      "text_zh": "9!"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{7!}}{{2!2!3!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>7</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{7!}}{{2!2!3!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>7</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "7 ! 2 ! 2 ! 3 !",
+      "text_zh": "7 ! 2 ! 2 ! 3 !"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{8!}}{{5!2!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>5</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{8!}}{{5!2!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>5</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "8 ! 5 ! 2 !",
+      "text_zh": "8 ! 5 ! 2 !"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{21!}}{{18!2!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>21</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{21!}}{{18!2!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>21</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "21 ! 18 ! 2 !",
+      "text_zh": "21 ! 18 ! 2 !"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{28!}}{{26!2!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>28</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>26</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{28!}}{{26!2!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>28</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>26</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "28 ! 26 ! 2 !",
+      "text_zh": "28 ! 26 ! 2 !"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{34!}}{{30!3!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>34</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>30</mn>\n      <mo>!</mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{34!}}{{30!3!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>34</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>30</mn>\n      <mo>!</mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "34 ! 30 ! 3 !",
+      "text_zh": "34 ! 30 ! 3 !"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{17!}}{{12!5!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>17</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n      <mo>!</mo>\n      <mn>5</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\frac{{17!}}{{12!5!}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>17</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n      <mo>!</mo>\n      <mn>5</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n</math></div>",
+      "text_en": "17 ! 12 ! 5 !",
+      "text_zh": "17 ! 12 ! 5 !"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_4{P_3}\">\n  <msub>\n    <mi></mi>\n    <mn>4</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_4{P_3}\">\n  <msub>\n    <mi></mi>\n    <mn>4</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>3</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "4 P 3",
+      "text_zh": "4 P 3"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_7{P_5}\">\n  <msub>\n    <mi></mi>\n    <mn>7</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_7{P_5}\">\n  <msub>\n    <mi></mi>\n    <mn>7</mn>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "7 P 5",
+      "text_zh": "7 P 5"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{12}{P_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{12}{P_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>12</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "12 P 10",
+      "text_zh": "12 P 10"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{P_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{14}{P_{10}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "14 P 10",
+      "text_zh": "14 P 10"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{10}P{_8}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n    </mrow>\n  </msub>\n  <mi>P</mi>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi></mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{10}P{_8}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>10</mn>\n    </mrow>\n  </msub>\n  <mi>P</mi>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi></mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "10 P 8",
+      "text_zh": "10 P 8"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"_{15}{P_{11}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>11</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"_{15}{P_{11}}\">\n  <msub>\n    <mi></mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n    </mrow>\n  </msub>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>P</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>11</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math></div>",
+      "text_en": "15 P 11",
+      "text_zh": "15 P 11"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A euchre hand contains 5 cards. How many ways are there to receive a 5-card hand (where the order in which the cards are received matters, i.e., 9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, <math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>, <math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>, <math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> is different from  <math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, 9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>, <math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>, <math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>?</div>",
+      "zh": "<div data-type=\"question-stem\">一手尤克牌（euchre）含 5 张牌。收到一手 5 张牌（发牌顺序有影响，例如 9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>、J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>、<math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>、<math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>、<math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> 与 <math alttext=\"9\\spadesuit \">\n  <mn>9</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math>、J<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>、9<math alttext=\"\\heartsuit\">\n  <mi mathvariant=\"normal\">♡<!-- &#9825; --></mi>\n</math>、<math alttext=\"{\\text{K}}\\clubsuit \">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>K</mtext>\n  </mrow>\n  <mi mathvariant=\"normal\">♣<!-- &#9827; --></mi>\n</math>、<math alttext=\"10\\spadesuit \">\n  <mn>10</mn>\n  <mi mathvariant=\"normal\">♠<!-- &#9824; --></mi>\n</math> 不同）共有多少种方式？</div>",
+      "text_en": "A euchre hand contains 5 cards. How many ways are there to receive a 5-card hand (where the order in which the cards are received matters, i.e., 9 ♡ , J ♡ , K ♣ , 9 ♠ , 10 ♠ is different from 9 ♠ J ♡ , 9 ♡ , K ♣ , 10 ♠ ?",
+      "text_zh": "一手尤克牌（euchre）含 5 张牌。收到一手 5 张牌（发牌顺序有影响，例如 9 ♡ 、J ♡ 、 K ♣ 、 9 ♠ 、 10 ♠ 与 9 ♠ 、J ♡ 、9 ♡ 、 K ♣ 、 10 ♠ 不同）共有多少种方式？"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">After all 4 players get their hands, the remaining 4 cards are placed facedown in the center of the table. How many arrangements of 4 cards are there from this deck?</div>",
+      "zh": "<div data-type=\"question-stem\">4 名玩家都拿到手牌后，剩余的 4 张牌背面朝上放在桌子中央。从这副牌中取出 4 张排成一列共有多少种排列？</div>",
+      "text_en": "After all 4 players get their hands, the remaining 4 cards are placed facedown in the center of the table. How many arrangements of 4 cards are there from this deck?",
+      "text_zh": "4 名玩家都拿到手牌后，剩余的 4 张牌背面朝上放在桌子中央。从这副牌中取出 4 张排成一列共有多少种排列？"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Euchre is played with partners. How many ways are there for 2 partners to receive 5-card hands (where the order in which the cards are received matters)?</div>",
+      "zh": "<div data-type=\"question-stem\">尤克牌由搭档搭档对战。2 名搭档各拿到一手 5 张牌（发牌顺序有影响）共有多少种方式？</div>",
+      "text_en": "Euchre is played with partners. How many ways are there for 2 partners to receive 5-card hands (where the order in which the cards are received matters)?",
+      "text_zh": "尤克牌由搭档搭档对战。2 名搭档各拿到一手 5 张牌（发牌顺序有影响）共有多少种方式？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many different arrangements of the full euchre deck are possible (i.e., how many different shuffles are there)?</div>",
+      "zh": "<div data-type=\"question-stem\">整副尤克牌可以排成多少种不同顺序（即有多少种不同洗法）？</div>",
+      "text_en": "How many different arrangements of the full euchre deck are possible (i.e., how many different shuffles are there)?",
+      "text_zh": "整副尤克牌可以排成多少种不同顺序（即有多少种不同洗法）？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How many possible complete orders of finish are there?</div>",
+      "zh": "<div data-type=\"question-stem\">共有多少种可能的完整到达顺序？</div>",
+      "text_en": "How many possible complete orders of finish are there?",
+      "text_zh": "共有多少种可能的完整到达顺序？"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">An exacta bet is one where the player tries to predict the top two finishers in order. How many possible exacta bets are there for this race?</div>",
+      "zh": "<div data-type=\"question-stem\">「精确前二」（exacta）投注是玩家按顺序猜出前两名。这场比赛共有多少种可能的精确前二投注？</div>",
+      "text_en": "An exacta bet is one where the player tries to predict the top two finishers in order. How many possible exacta bets are there for this race?",
+      "text_zh": "「精确前二」（exacta）投注是玩家按顺序猜出前两名。这场比赛共有多少种可能的精确前二投注？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A trifecta bet is one where the player tries to predict the top three finishers in order. How many possible trifecta bets are there for this race?</div>",
+      "zh": "<div data-type=\"question-stem\">「精确前三」（trifecta）投注是玩家按顺序猜出前三名。这场比赛共有多少种可能的精确前三投注？</div>",
+      "text_en": "A trifecta bet is one where the player tries to predict the top three finishers in order. How many possible trifecta bets are there for this race?",
+      "text_zh": "「精确前三」（trifecta）投注是玩家按顺序猜出前三名。这场比赛共有多少种可能的精确前三投注？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A superfecta bet is one where the player tries to predict the top four  finishers in order. How many possible superfecta bets are there for this race?</div>",
+      "zh": "<div data-type=\"question-stem\">「精确前四」（superfecta）投注是玩家按顺序猜出前四名。这场比赛共有多少种可能的精确前四投注？</div>",
+      "text_en": "A superfecta bet is one where the player tries to predict the top four finishers in order. How many possible superfecta bets are there for this race?",
+      "text_zh": "「精确前四」（superfecta）投注是玩家按顺序猜出前四名。这场比赛共有多少种可能的精确前四投注？"
+    }
+  ]
+}
