@@ -1,0 +1,367 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application",
+  "title": {
+    "en": "11.6 Sample Ethereum Blockchain Web 2.0/Web 3.0 Application",
+    "zh": "11.6 基于以太坊区块链的 Web 2.0/Web 3.0 应用示例"
+  },
+  "chapter": "",
+  "chapter_title": "11 Web Applications Development",
+  "unit": "Building Modern End-to-End Solutions to Business and Social Problems",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.6 Sample Ethereum Blockchain Web 2.0/Web 3.0 Application</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.6 基于以太坊区块链的 Web 2.0/Web 3.0 应用示例</span></h2>",
+      "text_en": " 11.6 Sample Ethereum Blockchain Web 2.0/Web 3.0 Application",
+      "text_zh": "11.6 基于以太坊区块链的 Web 2.0/Web 3.0 应用示例"
+    },
+    {
+      "id": "page_8230e9b6-07b2-4da8-8c55-267db07b54f0_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_8230e9b6-07b2-4da8-8c55-267db07b54f0_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Sample Ethereum Blockchain Web 2.0/Web 3.0 Application</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_8230e9b6-07b2-4da8-8c55-267db07b54f0_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">基于以太坊区块链的 Web 2.0/Web 3.0 应用示例</span></h2>",
+      "text_en": "11.6 Sample Ethereum Blockchain Web 2.0/Web 3.0 Application",
+      "text_zh": "11.6 基于以太坊区块链的 Web 2.0/Web 3.0 应用示例"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n  <li>Build a hybrid Ethereum blockchain Web 3.0 application</li>\n  <li>Create the React app and install dependencies</li>\n  <li>Create the smart contract</li>\n  <li>Create the front-end React components</li>\n  <li>Add Web3 to the React app</li>\n  <li>Configure the React app to communicate with the smart contract</li></ul>",
+      "zh": "<ul id=\"list-00001\">\n <li>构建混合式以太坊区块链 Web 3.0 应用</li>\n <li>创建 React 应用并安装依赖</li>\n <li>创建智能合约</li>\n <li>创建前端 React 组件</li>\n <li>向 React 应用添加 Web3</li>\n <li>配置 React 应用与智能合约通信</li></ul>",
+      "text_en": "Build a hybrid Ethereum blockchain Web 3.0 application Create the React app and install dependencies Create the smart contract Create the front-end React components Add Web3 to the React app Configure the React app to communicate with the smart contract",
+      "text_zh": "构建混合式以太坊区块链 Web 3.0 应用 创建 React 应用并安装依赖 创建智能合约 创建前端 React 组件 向 React 应用添加 Web3 配置 React 应用与智能合约通信"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">So far, this chapter has explored how to develop a Todo web application, as well as a Todo mobile application, using Bootstrap, Django, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"R\">React</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"R\">React Native</span>, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"N\">Node</span>. In this final section, you will learn how to create a simple Todo application using React with Web 3.0 powered by Ethereum <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"s\">smart contract</span>s on the blockchain.</p>",
+      "zh": "<p id=\"para-00002\">到目前为止，本章已探讨如何使用 Bootstrap、Django、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"R\">React</span>、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"R\">React Native</span> 和 <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"N\">Node</span> 开发 Todo Web 应用及 Todo 移动应用。在最后一节中，你将学习如何使用 React 结合由区块链上以太坊<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"s\">智能合约</span>驱动的 Web 3.0，创建一个简单的 Todo 应用。</p>",
+      "text_en": "So far, this chapter has explored how to develop a Todo web application, as well as a Todo mobile application, using Bootstrap, Django, React , React Native , and Node . In this final section, you will learn how to create a simple Todo application using React with Web 3.0 powered by Ethereum smart contract s on the blockchain.",
+      "text_zh": "到目前为止，本章已探讨如何使用 Bootstrap、Django、 React 、 React Native 和 Node 开发 Todo Web 应用及 Todo 移动应用。在最后一节中，你将学习如何使用 React 结合由区块链上以太坊 智能合约 驱动的 Web 3.0，创建一个简单的 Todo 应用。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating a Todo Ethereum Blockchain Web 3.0 Application</h3>",
+      "zh": "<h3 data-type=\"title\">Creating a Todo Ethereum Blockchain Web 3.0 Application</h3>",
+      "text_en": "Creating a Todo Ethereum Blockchain Web 3.0 Application",
+      "text_zh": "Creating a Todo Ethereum Blockchain Web 3.0 Application"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">As you have learned, Todo applications can be created using different tools. In this section, you will explore the <span data-type=\"term\" id=\"term-00005\" group-by=\"E\">Ethereum blockchain</span>, which creates a secure peer-to-peer network through the use of a smart contract, which is a secure digital agreement that enables users to transact directly with each other via the blockchain. You will use React to create a Todo Ethereum blockchain Web 3.0 application.</p>",
+      "zh": "<p id=\"para-00003\">如你所知，Todo 应用可用不同工具创建。本节将探讨<span data-type=\"term\" id=\"term-00005\" group-by=\"E\">以太坊区块链</span>，它借助智能合约创建安全的对等网络；智能合约是一种安全的数字协议，使用户能够通过区块链直接相互交易。你将使用 React 创建一个 Todo 以太坊区块链 Web 3.0 应用。</p>",
+      "text_en": "As you have learned, Todo applications can be created using different tools. In this section, you will explore the Ethereum blockchain , which creates a secure peer-to-peer network through the use of a smart contract, which is a secure digital agreement that enables users to transact directly with each other via the blockchain. You will use React to create a Todo Ethereum blockchain Web 3.0 application.",
+      "text_zh": "如你所知，Todo 应用可用不同工具创建。本节将探讨 以太坊区块链 ，它借助智能合约创建安全的对等网络；智能合约是一种安全的数字协议，使用户能够通过区块链直接相互交易。你将使用 React 创建一个 Todo 以太坊区块链 Web 3.0 应用。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Prerequisites</h3>",
+      "zh": "<h3 data-type=\"title\">Prerequisites</h3>",
+      "text_en": "Prerequisites",
+      "text_zh": "Prerequisites"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">To build the Todo Ethereum blockchain <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"W\">Web 3.0</span> application, you should use React v17.0.2, Bootstrap v4.5.0, Node v14.17.5, Web 3.js v1.2.2, Truffle v5.0.2, and Solidity v0.8.11. In addition, Ganache is used as the personal blockchain for development. To begin, do the following:</p>",
+      "zh": "<p id=\"para-00005\">要构建 Todo 以太坊区块链 <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"W\">Web 3.0</span> 应用，应使用 React v17.0.2、Bootstrap v4.5.0、Node v14.17.5、Web 3.js v1.2.2、Truffle v5.0.2 和 Solidity v0.8.11。此外，Ganache 用作开发用的个人区块链。首先执行以下操作：</p>",
+      "text_en": "To build the Todo Ethereum blockchain Web 3.0 application, you should use React v17.0.2, Bootstrap v4.5.0, Node v14.17.5, Web 3.js v1.2.2, Truffle v5.0.2, and Solidity v0.8.11. In addition, Ganache is used as the personal blockchain for development. To begin, do the following:",
+      "text_zh": "要构建 Todo 以太坊区块链 Web 3.0 应用，应使用 React v17.0.2、Bootstrap v4.5.0、Node v14.17.5、Web 3.js v1.2.2、Truffle v5.0.2 和 Solidity v0.8.11。此外，Ganache 用作开发用的个人区块链。首先执行以下操作："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n  <li>Download and install Ganache. Launch Ganache and choose the quick start Ethereum option as seen in <a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 11.46\">Figure 11.46</a>.\n  <div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of Ethereum option.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Ethereum option.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f75b1e4227f169bca2bce0f69382e99c2cadfe62\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Ethereum option.\" width=\"1301\" height=\"890\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f75b1e4227f169bca2bce0f69382e99c2cadfe62\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.46</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This is the quick start Ethereum option that is available after installing Ganache. (credit: Ganache, under MIT license)</span>\n</figcaption></figure></div></li>\n  <li>The next step is to install the MetaMask Chrome plug-in. Configure the MetaMask account and log in.</li></ul>",
+      "zh": "<ul id=\"list-00002\">\n <li>下载并安装 Ganache。启动 Ganache 并选择以太坊快速启动选项，如<a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 11.46\">图 11.46</a>所示。\n <div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"以太坊选项截图。\">\n <button type=\"button\" aria-label=\"点击放大图片：以太坊选项截图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f75b1e4227f169bca2bce0f69382e99c2cadfe62\" data-media-type=\"image/jpeg\" alt=\"以太坊选项截图。\" width=\"1301\" height=\"890\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f75b1e4227f169bca2bce0f69382e99c2cadfe62\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.46</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">这是安装 Ganache 后可用的以太坊快速启动选项（Ganache，依据 MIT 许可）</span>\n</figcaption></figure></div></li>\n <li>下一步是安装 MetaMask Chrome 插件，配置 MetaMask 账户并登录。</li></ul>",
+      "text_en": "Download and install Ganache. Launch Ganache and choose the quick start Ethereum option as seen in Figure 11.46 . Figure 11.46 This is the quick start Ethereum option that is available after installing Ganache. (credit: Ganache, under MIT license) The next step is to install the MetaMask Chrome plug-in. Configure the MetaMask account and log in.",
+      "text_zh": "下载并安装 Ganache。启动 Ganache 并选择以太坊快速启动选项，如 图 11.46 所示。 图 11.46 这是安装 Ganache 后可用的以太坊快速启动选项（Ganache，依据 MIT 许可） 下一步是安装 MetaMask Chrome 插件，配置 MetaMask 账户并登录。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating the React App</h3>",
+      "zh": "<h3 data-type=\"title\">Creating the React App</h3>",
+      "text_en": "Creating the React App",
+      "text_zh": "Creating the React App"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Previously in this chapter, you created React apps. For this application, you need to create a new React app.</p>",
+      "zh": "<p id=\"para-00006\">本章前面已创建过 React 应用；针对本应用，需要新建一个 React 应用。</p>",
+      "text_en": "Previously in this chapter, you created React apps. For this application, you need to create a new React app.",
+      "text_zh": "本章前面已创建过 React 应用；针对本应用，需要新建一个 React 应用。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">To create the new React app, run the following command:</p>",
+      "zh": "<p id=\"para-00007\">要创建新的 React 应用，请运行以下命令：</p>",
+      "text_en": "To create the new React app, run the following command:",
+      "text_zh": "要创建新的 React 应用，请运行以下命令："
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Install Bootstrap, Web3, and Other Dependencies</h4>",
+      "zh": "<h4 data-type=\"title\">Install Bootstrap, Web3, and Other Dependencies</h4>",
+      "text_en": "Install Bootstrap, Web3, and Other Dependencies",
+      "text_zh": "Install Bootstrap, Web3, and Other Dependencies"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">To use Bootstrap and Web3 in a React app, corresponding packages must be installed. To do this, in the ethreact/ directory, run the following commands:</p>",
+      "zh": "<p id=\"para-00008\">要在 React 应用中使用 Bootstrap 与 Web3，必须安装相应的包。为此，在 ethreact/ 目录中运行以下命令：</p>",
+      "text_en": "To use Bootstrap and Web3 in a React app, corresponding packages must be installed. To do this, in the ethreact/ directory, run the following commands:",
+      "text_zh": "要在 React 应用中使用 Bootstrap 与 Web3，必须安装相应的包。为此，在 ethreact/ 目录中运行以下命令："
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Next, import the Bootstrap CSS file into the React application. Open ethreact/src/index.js and add the following Bootstrap import.</p>",
+      "zh": "<p id=\"para-00009\">接下来，将 Bootstrap CSS 文件导入 React 应用。打开 ethreact/src/index.js 并添加以下 Bootstrap 导入语句。</p>",
+      "text_en": "Next, import the Bootstrap CSS file into the React application. Open ethreact/src/index.js and add the following Bootstrap import.",
+      "text_zh": "接下来，将 Bootstrap CSS 文件导入 React 应用。打开 ethreact/src/index.js 并添加以下 Bootstrap 导入语句。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating the Smart Contract</h3>",
+      "zh": "<h3 data-type=\"title\">Creating the Smart Contract</h3>",
+      "text_en": "Creating the Smart Contract",
+      "text_zh": "Creating the Smart Contract"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">To develop the Ethereum smart contract, you will use the <span data-type=\"term\" id=\"term-00007\" group-by=\"T\">Truffle Framework</span>, which is a popular suite of tools used to develop smart contracts. Implement the Truffle Framework using <span data-type=\"term\" id=\"term-00008\" group-by=\"S\">Solidity</span>, which is a high-level, object-oriented language that is focused on the implementation of smart contracts. To use the Truffle Framework, in the ethreact/ directory, run the installation following command:</p>",
+      "zh": "<p id=\"para-00011\">要开发以太坊智能合约，你将使用 <span data-type=\"term\" id=\"term-00007\" group-by=\"T\">Truffle 框架</span>，这是一套广受欢迎的智能合约开发工具集，结合 <span data-type=\"term\" id=\"term-00008\" group-by=\"S\">Solidity</span> 实现；Solidity 是专注于智能合约实现的高级面向对象语言。要使用 Truffle 框架，请在 ethreact/ 目录中运行以下安装命令：</p>",
+      "text_en": "To develop the Ethereum smart contract, you will use the Truffle Framework , which is a popular suite of tools used to develop smart contracts. Implement the Truffle Framework using Solidity , which is a high-level, object-oriented language that is focused on the implementation of smart contracts. To use the Truffle Framework, in the ethreact/ directory, run the installation following command:",
+      "text_zh": "要开发以太坊智能合约，你将使用 Truffle 框架 ，这是一套广受欢迎的智能合约开发工具集，结合 Solidity 实现；Solidity 是专注于智能合约实现的高级面向对象语言。要使用 Truffle 框架，请在 ethreact/ 目录中运行以下安装命令："
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">To set up the React app to use Truffle, in the ethreact/ directory, run the following command, which may take several minutes.</p>",
+      "zh": "<p id=\"para-00012\">要设置 React 应用以使用 Truffle，请在 ethreact/ 目录中运行以下命令，可能需要数分钟。</p>",
+      "text_en": "To set up the React app to use Truffle, in the ethreact/ directory, run the following command, which may take several minutes.",
+      "text_zh": "要设置 React 应用以使用 Truffle，请在 ethreact/ 目录中运行以下命令，可能需要数分钟。"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">When the initialization is completed, the contracts/ directory and Migrations.sol file will be generated. In addition, the truffle-config.js file will be generated, as highlighted in <a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 11.47\">Figure 11.47</a>.</p>",
+      "zh": "<p id=\"para-00013\">初始化完成后，将生成 contracts/ 目录与 Migrations.sol 文件，同时生成 truffle-config.js 文件，如<a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 11.47\">图 11.47</a>突出显示。</p>",
+      "text_en": "When the initialization is completed, the contracts/ directory and Migrations.sol file will be generated. In addition, the truffle-config.js file will be generated, as highlighted in Figure 11.47 .",
+      "text_zh": "初始化完成后，将生成 contracts/ 目录与 Migrations.sol 文件，同时生成 truffle-config.js 文件，如 图 11.47 突出显示。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down-30 ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of truffle-config.js file.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of truffle-config.js file.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4bb6c95ea54cc8317b6cff07ccd2223b832a52ed\" data-media-type=\"image/jpeg\" alt=\"Screenshot of truffle-config.js file.\" width=\"373\" height=\"901\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4bb6c95ea54cc8317b6cff07ccd2223b832a52ed\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.47</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Here is the truffle-config.js file. (rendered with Truffle by Truffle Security Co., under MIT license; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down-30 ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"这是 truffle-config.js 文件（Truffle 由 Truffle Security Co. 依据 MIT 许可渲染）。\">\n <button type=\"button\" aria-label=\"点击放大图片：这是 truffle-config.js 文件（Truffle 由 Truffle Security Co. 依据 MIT 许可渲染）。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4bb6c95ea54cc8317b6cff07ccd2223b832a52ed\" data-media-type=\"image/jpeg\" alt=\"这是 truffle-config.js 文件（Truffle 由 Truffle Security Co. 依据 MIT 许可渲染）。\" width=\"373\" height=\"901\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4bb6c95ea54cc8317b6cff07ccd2223b832a52ed\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.47</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">这是 truffle-config.js 文件（Truffle 由 Truffle Security Co. 依据 MIT 许可渲染）。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.47 Here is the truffle-config.js file. (rendered with Truffle by Truffle Security Co., under MIT license; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.47 这是 truffle-config.js 文件（Truffle 由 Truffle Security Co. 依据 MIT 许可渲染）。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">To create the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"s\">smart contract</span>, in the ethreact/contracts/ directory, create the file TodoList.sol and add the following code.</p>",
+      "zh": "<p id=\"para-00014\">要创建<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"s\">智能合约</span>，请在 ethreact/contracts/ 目录中创建 TodoList.sol 文件并添加以下代码。</p>",
+      "text_en": "To create the smart contract , in the ethreact/contracts/ directory, create the file TodoList.sol and add the following code.",
+      "text_zh": "要创建 智能合约 ，请在 ethreact/contracts/ 目录中创建 TodoList.sol 文件并添加以下代码。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Next, compile the smart contract. In the ethreact/ directory, run the following command:</p>",
+      "zh": "<p id=\"para-00015\">接下来编译智能合约。在 ethreact/ 目录中运行以下命令：</p>",
+      "text_en": "Next, compile the smart contract. In the ethreact/ directory, run the following command:",
+      "text_zh": "接下来编译智能合约。在 ethreact/ 目录中运行以下命令："
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">This command should provide a status confirming that the smart contract has been successfully compiled as seen in the following code:</p>",
+      "zh": "<p id=\"para-00016\">该命令应提供状态信息，确认智能合约已成功编译，如下列代码所示：</p>",
+      "text_en": "This command should provide a status confirming that the smart contract has been successfully compiled as seen in the following code:",
+      "text_zh": "该命令应提供状态信息，确认智能合约已成功编译，如下列代码所示："
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\"><a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 11.48\">Figure 11.48</a> shows how this process will generate a few files, including two JSON files in the build/contracts/ directory and a migration file in the migrations/ directory.</p>",
+      "zh": "<p id=\"para-00017\"><a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 11.48\">图 11.48</a>显示此过程会生成若干文件，包括 build/contracts/ 目录中的两个 JSON 文件和 migrations/ 目录中的迁移文件。</p>",
+      "text_en": "Figure 11.48 shows how this process will generate a few files, including two JSON files in the build/contracts/ directory and a migration file in the migrations/ directory.",
+      "text_zh": "图 11.48 显示此过程会生成若干文件，包括 build/contracts/ 目录中的两个 JSON 文件和 migrations/ 目录中的迁移文件。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down-60 ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of JSON and migration files.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of JSON and migration files.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ef749a701640415929dffd9a4a0a73112e99ee3d\" data-media-type=\"image/jpeg\" alt=\"Screenshot of JSON and migration files.\" width=\"700\" height=\"468\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ef749a701640415929dffd9a4a0a73112e99ee3d\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.48</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">These are the JSON and migration files generated when the smart contract is compiled. (rendered using JSON; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down-60 ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"这些是编译智能合约时生成的 JSON 与迁移文件。\">\n <button type=\"button\" aria-label=\"点击放大图片：这些是编译智能合约时生成的 JSON 与迁移文件。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ef749a701640415929dffd9a4a0a73112e99ee3d\" data-media-type=\"image/jpeg\" alt=\"这些是编译智能合约时生成的 JSON 与迁移文件。\" width=\"700\" height=\"468\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ef749a701640415929dffd9a4a0a73112e99ee3d\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.48</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">这些是编译智能合约时生成的 JSON 与迁移文件。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.48 These are the JSON and migration files generated when the smart contract is compiled. (rendered using JSON; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.48 这些是编译智能合约时生成的 JSON 与迁移文件。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">The TodoList.json file in the build/contracts/ directory is the smart contract Abstract Binary Interface (ABI) file. This file contains the following:</p>",
+      "zh": "<p id=\"para-00018\">build/contracts/ 目录中的 TodoList.json 文件是智能合约的抽象二进制接口（ABI）文件，包含以下内容：</p>",
+      "text_en": "The TodoList.json file in the build/contracts/ directory is the smart contract Abstract Binary Interface (ABI) file. This file contains the following:",
+      "text_zh": "build/contracts/ 目录中的 TodoList.json 文件是智能合约的抽象二进制接口（ABI）文件，包含以下内容："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n  <li>compiled bytecode from the Solidity smart contract code that can run on the Ethereum Virtual Machine (EVM)</li>\n  <li>a JSON representation of the smart contract.</li></ul>",
+      "zh": "<ul id=\"list-00003\">\n <li>来自 Solidity 智能合约代码、可在以太坊虚拟机（EVM）上运行的已编译字节码</li>\n <li>智能合约的 JSON 表示。</li></ul>",
+      "text_en": "compiled bytecode from the Solidity smart contract code that can run on the Ethereum Virtual Machine (EVM) a JSON representation of the smart contract.",
+      "text_zh": "来自 Solidity 智能合约代码、可在以太坊虚拟机（EVM）上运行的已编译字节码 智能合约的 JSON 表示。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Next, configure the React app to connect to the Ganache blockchain network. To do this, open the ethreact/truffle-config.js file and uncomment the two sections shown. Under “networks,” enable the connection host and port to the Ganache blockchain network. Ensure that the host and port are in sync with the following settings in Ganache.</p>",
+      "zh": "<p id=\"para-00019\">接下来，配置 React 应用以连接 Ganache 区块链网络。为此，打开 ethreact/truffle-config.js 文件并取消所示两处的注释。在 “networks” 下启用到 Ganache 区块链网络的连接主机与端口，并确保主机与端口与 Ganache 中的以下设置保持同步。</p>",
+      "text_en": "Next, configure the React app to connect to the Ganache blockchain network. To do this, open the ethreact/truffle-config.js file and uncomment the two sections shown. Under “networks,” enable the connection host and port to the Ganache blockchain network. Ensure that the host and port are in sync with the following settings in Ganache.",
+      "text_zh": "接下来，配置 React 应用以连接 Ganache 区块链网络。为此，打开 ethreact/truffle-config.js 文件并取消所示两处的注释。在 “networks” 下启用到 Ganache 区块链网络的连接主机与端口，并确保主机与端口与 Ganache 中的以下设置保持同步。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Next, under “compilers,” enable the solc optimizer.</p>",
+      "zh": "<p id=\"para-00020\">接下来，在 “compilers” 下启用 solc 优化器。</p>",
+      "text_en": "Next, under “compilers,” enable the solc optimizer.",
+      "text_zh": "接下来，在 “compilers” 下启用 solc 优化器。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">Next, create a migration script to deploy the smart contract to the Ganache blockchain network. In the ethreact/migrations/ directory, create the file 2_deploy_contracts.js and add the following code.</p>",
+      "zh": "<p id=\"para-00021\">接下来，创建迁移脚本以将智能合约部署到 Ganache 区块链网络。在 ethreact/migrations/ 目录中创建 2_deploy_contracts.js 文件并添加以下代码。</p>",
+      "text_en": "Next, create a migration script to deploy the smart contract to the Ganache blockchain network. In the ethreact/migrations/ directory, create the file 2_deploy_contracts.js and add the following code.",
+      "text_zh": "接下来，创建迁移脚本以将智能合约部署到 Ganache 区块链网络。在 ethreact/migrations/ 目录中创建 2_deploy_contracts.js 文件并添加以下代码。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">The next step is to migrate the contract. In the ethreact/ directory, run this command.</p>",
+      "zh": "<p id=\"para-00022\">下一步是迁移合约。在 ethreact/ 目录中运行此命令。</p>",
+      "text_en": "The next step is to migrate the contract. In the ethreact/ directory, run this command.",
+      "text_zh": "下一步是迁移合约。在 ethreact/ 目录中运行此命令。"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\"><a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 11.49\">Figure 11.49</a> displays how the contract will be migrated and provides the transaction details. You should make a note of the contract address in the output because it will be added to the config.js file later.</p>",
+      "zh": "<p id=\"para-00023\"><a href=\"11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 11.49\">图 11.49</a>显示合约迁移的方式并提供交易详情。请记下输出中的合约地址，因为稍后会将其加入 config.js 文件。</p>",
+      "text_en": "Figure 11.49 displays how the contract will be migrated and provides the transaction details. You should make a note of the contract address in the output because it will be added to the config.js file later.",
+      "text_zh": "图 11.49 显示合约迁移的方式并提供交易详情。请记下输出中的合约地址，因为稍后会将其加入 config.js 文件。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of transaction details for migrating contract.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of transaction details for migrating contract.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8d934edf5f08b4aa7d6ef7e8e2f81cd4b53afac6\" data-media-type=\"image/jpeg\" alt=\"Screenshot of transaction details for migrating contract.\" width=\"1300\" height=\"637\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8d934edf5f08b4aa7d6ef7e8e2f81cd4b53afac6\"></button>  \n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.49</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Here are the transaction details for migrating the contract. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"此处显示迁移合约的交易详情。\">\n <button type=\"button\" aria-label=\"点击放大图片：此处显示迁移合约的交易详情。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8d934edf5f08b4aa7d6ef7e8e2f81cd4b53afac6\" data-media-type=\"image/jpeg\" alt=\"此处显示迁移合约的交易详情。\" width=\"1300\" height=\"637\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8d934edf5f08b4aa7d6ef7e8e2f81cd4b53afac6\"></button> \n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.49</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">此处显示迁移合约的交易详情。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.49 Here are the transaction details for migrating the contract. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.49 此处显示迁移合约的交易详情。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating the Front-End React Components</h3>",
+      "zh": "<h3 data-type=\"title\">Creating the Front-End React Components</h3>",
+      "text_en": "Creating the Front-End React Components",
+      "text_zh": "Creating the Front-End React Components"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">The TodoList component renders the user interface for the Todo app. In the ethreact/src/ directory, create the components/ directory. In the components/ directory, create the file TodoList.js and then create the TodoList component.</p>",
+      "zh": "<p id=\"para-00025\">TodoList 组件渲染 Todo 应用的用户界面。在 ethreact/src/ 目录中创建 components/ 目录，在其中创建 TodoList.js 文件，然后创建 TodoList 组件。</p>",
+      "text_en": "The TodoList component renders the user interface for the Todo app. In the ethreact/src/ directory, create the components/ directory. In the components/ directory, create the file TodoList.js and then create the TodoList component.",
+      "text_zh": "TodoList 组件渲染 Todo 应用的用户界面。在 ethreact/src/ 目录中创建 components/ 目录，在其中创建 TodoList.js 文件，然后创建 TodoList 组件。"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">Update the ethreact/src/App.js to import and render the TodoList component.</p>",
+      "zh": "<p id=\"para-00026\">更新 ethreact/src/App.js 以导入并渲染 TodoList 组件。</p>",
+      "text_en": "Update the ethreact/src/App.js to import and render the TodoList component.",
+      "text_zh": "更新 ethreact/src/App.js 以导入并渲染 TodoList 组件。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Adding Web3 to the React App</h3>",
+      "zh": "<h3 data-type=\"title\">Adding Web3 to the React App</h3>",
+      "text_en": "Adding Web3 to the React App",
+      "text_zh": "Adding Web3 to the React App"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">The next step is to add Web3 and configure it to connect to Ganache. To do this, open ethreact/src/App.js, import the Web3 package, and add the code shown here. In this code, a web3 connection is instantiated providing the Ganache URL (<a href=\"http://localhost:8545\" aria-label=\"Go to http://localhost:8545\" data-bare-link=\"true\">http://localhost:8545</a>). This enables the React app to connect to the blockchain. The blockchain account information is then accessed and added to the React app’s state object. In the ethreact/src/ directory, create the file getWeb3.js and add the code shown. This code creates a Web3 object via different connection approaches depending on the approach used (e.g., type of DApp browser, using localhost).</p>",
+      "zh": "<p id=\"para-00027\">下一步是添加 Web3 并配置其连接 Ganache。为此，打开 ethreact/src/App.js，导入 Web3 包并添加所示代码。在此代码中，实例化了一个 web3 连接并提供 Ganache URL（<a href=\"http://localhost:8545\" aria-label=\"前往 http://localhost:8545\" data-bare-link=\"true\">http://localhost:8545</a>），使 React 应用能够连接区块链。随后获取区块链账户信息并加入 React 应用的状态对象。在 ethreact/src/ 目录中创建 getWeb3.js 文件并添加所示代码，该代码根据所用方式（例如 DApp 浏览器类型、使用 localhost）通过不同连接途径创建 Web3 对象。</p>",
+      "text_en": "The next step is to add Web3 and configure it to connect to Ganache. To do this, open ethreact/src/App.js, import the Web3 package, and add the code shown here. In this code, a web3 connection is instantiated providing the Ganache URL ( http://localhost:8545 ). This enables the React app to connect to the blockchain. The blockchain account information is then accessed and added to the React app’s state object. In the ethreact/src/ directory, create the file getWeb3.js and add the code shown. This code creates a Web3 object via different connection approaches depending on the approach used (e.g., type of DApp browser, using localhost).",
+      "text_zh": "下一步是添加 Web3 并配置其连接 Ganache。为此，打开 ethreact/src/App.js，导入 Web3 包并添加所示代码。在此代码中，实例化了一个 web3 连接并提供 Ganache URL（ http://localhost:8545 ），使 React 应用能够连接区块链。随后获取区块链账户信息并加入 React 应用的状态对象。在 ethreact/src/ 目录中创建 getWeb3.js 文件并添加所示代码，该代码根据所用方式（例如 DApp 浏览器类型、使用 localhost）通过不同连接途径创建 Web3 对象。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Configuring the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"R\">React</span> App to Communicate with the Smart Contract</h3>",
+      "zh": "<h3 data-type=\"title\">Configuring the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"R\">React</span> App to Communicate with the Smart Contract</h3>",
+      "text_en": "Configuring the React App to Communicate with the Smart Contract",
+      "text_zh": "Configuring the React App to Communicate with the Smart Contract"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">To make the tasks from the smart contract available to the React app, create a config file, along with the contract address and ABI. To do this, in the ethreact/src/ directory, create the file config.js. Then, create two variables: TODO_LIST_ADDRESS and TODO_LIST_ABI. Grab the contract address that was provided when the smart contract was deployed to the blockchain and assign it to TODO_LIST_ADDRESS. Open the ethreact/build/contracts/TodoList.json file and copy the ABI portion only and assign it to TODO_LIST_ABI.</p>",
+      "zh": "<p id=\"para-00028\">为使 React 应用能够使用智能合约中的任务，需创建一个包含合约地址与 ABI 的配置文件。为此，在 ethreact/src/ 目录中创建 config.js 文件，然后创建两个变量 TODO_LIST_ADDRESS 与 TODO_LIST_ABI。获取智能合约部署到区块链时提供的合约地址并赋给 TODO_LIST_ADDRESS；打开 ethreact/build/contracts/TodoList.json 文件，仅复制 ABI 部分并赋给 TODO_LIST_ABI。</p>",
+      "text_en": "To make the tasks from the smart contract available to the React app, create a config file, along with the contract address and ABI. To do this, in the ethreact/src/ directory, create the file config.js. Then, create two variables: TODO_LIST_ADDRESS and TODO_LIST_ABI. Grab the contract address that was provided when the smart contract was deployed to the blockchain and assign it to TODO_LIST_ADDRESS. Open the ethreact/build/contracts/TodoList.json file and copy the ABI portion only and assign it to TODO_LIST_ABI.",
+      "text_zh": "为使 React 应用能够使用智能合约中的任务，需创建一个包含合约地址与 ABI 的配置文件。为此，在 ethreact/src/ 目录中创建 config.js 文件，然后创建两个变量 TODO_LIST_ADDRESS 与 TODO_LIST_ABI。获取智能合约部署到区块链时提供的合约地址并赋给 TODO_LIST_ADDRESS；打开 ethreact/build/contracts/TodoList.json 文件，仅复制 ABI 部分并赋给 TODO_LIST_ABI。"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">Next, update <code data-type=\"code\" class=\"python inline-code\" data-lang=\"python\">ethreact/src/App.js</code>. Import getWeb3.js and add the following code to the <code data-type=\"code\" class=\"python inline-code\" data-lang=\"python\">componentDidMount()</code> life cycle method. This will connect to the blockchain network and load the contract before the React components renders in the browser.</p>",
+      "zh": "<p id=\"para-00029\">接下来更新 <code data-type=\"code\" class=\"python inline-code\" data-lang=\"python\">ethreact/src/App.js</code>，导入 getWeb3.js 并在 <code data-type=\"code\" class=\"python inline-code\" data-lang=\"python\">componentDidMount()</code> 生命周期方法中添加以下代码。这将在 React 组件于浏览器中渲染之前连接区块链网络并加载合约。</p>",
+      "text_en": "Next, update ethreact/src/App.js . Import getWeb3.js and add the following code to the componentDidMount() life cycle method. This will connect to the blockchain network and load the contract before the React components renders in the browser.",
+      "text_zh": "接下来更新 ethreact/src/App.js ，导入 getWeb3.js 并在 componentDidMount() 生命周期方法中添加以下代码。这将在 React 组件于浏览器中渲染之前连接区块链网络并加载合约。"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Launch the React app by running the following command:</p>",
+      "zh": "<p id=\"para-00030\">通过运行以下命令启动 React 应用：</p>",
+      "text_en": "Launch the React app by running the following command:",
+      "text_zh": "通过运行以下命令启动 React 应用："
+    }
+  ]
+}

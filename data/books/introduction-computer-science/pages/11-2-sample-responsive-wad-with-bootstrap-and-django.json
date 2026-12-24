@@ -1,0 +1,623 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "11-2-sample-responsive-wad-with-bootstrap-and-django",
+  "title": {
+    "en": "11.2 Sample Responsive WAD with Bootstrap and Django",
+    "zh": "11.2 使用 Bootstrap 和 Django 的响应式 Web 应用开发示例"
+  },
+  "chapter": "",
+  "chapter_title": "11 Web Applications Development",
+  "unit": "Building Modern End-to-End Solutions to Business and Social Problems",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/11-2-sample-responsive-wad-with-bootstrap-and-django",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-2-sample-responsive-wad-with-bootstrap-and-django",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.2 Sample Responsive WAD with Bootstrap and Django</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.2 使用 Bootstrap 和 Django 的响应式 Web 应用开发示例</span></h2>",
+      "text_en": " 11.2 Sample Responsive WAD with Bootstrap and Django",
+      "text_zh": "11.2 使用 Bootstrap 和 Django 的响应式 Web 应用开发示例"
+    },
+    {
+      "id": "page_47911824-16c4-4648-b758-5a19d94fd39c_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_47911824-16c4-4648-b758-5a19d94fd39c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Sample Responsive WAD with Bootstrap and Django</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_47911824-16c4-4648-b758-5a19d94fd39c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">使用 Bootstrap 和 Django 的响应式 Web 应用开发示例</span></h2>",
+      "text_en": "11.2 Sample Responsive WAD with Bootstrap and Django",
+      "text_zh": "11.2 使用 Bootstrap 和 Django 的响应式 Web 应用开发示例"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Create a Todo web application with Bootstrap and Django</li>\n    <li>Create a Django project</li>\n    <li>Create and register a Todo app</li>\n    <li>Define the Todo model</li>\n    <li>Set up the Django REST APIs</li>\n    <li>Create the user interface</li></ul>",
+      "zh": "<ul id=\"list-00001\">\n <li>使用 Bootstrap 和 Django 创建 Todo Web 应用</li>\n <li>创建 Django 项目</li>\n <li>创建并注册 Todo 应用</li>\n <li>定义 Todo 模型</li>\n <li>设置 Django REST API</li>\n <li>创建用户界面</li></ul>",
+      "text_en": "Create a Todo web application with Bootstrap and Django Create a Django project Create and register a Todo app Define the Todo model Set up the Django REST APIs Create the user interface",
+      "text_zh": "使用 Bootstrap 和 Django 创建 Todo Web 应用 创建 Django 项目 创建并注册 Todo 应用 定义 Todo 模型 设置 Django REST API 创建用户界面"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In this module, you will create a simple, responsive Todo application. To accomplish this, you will use Bootstrap and Django. Bootstrap is an open-source, responsive web application framework, and Django is a Python-based web application development framework. Both frameworks are highly popular due to their ease of use.</p>",
+      "zh": "<p id=\"para-00002\">在本模块中，你将创建一个简单、响应式的 Todo 应用。为此，你将使用 Bootstrap 与 Django。Bootstrap 是开源的响应式 Web 应用框架，Django 是基于 Python 的 Web 应用开发框架；二者都因易用而广受欢迎。</p>",
+      "text_en": "In this module, you will create a simple, responsive Todo application. To accomplish this, you will use Bootstrap and Django. Bootstrap is an open-source, responsive web application framework, and Django is a Python-based web application development framework. Both frameworks are highly popular due to their ease of use.",
+      "text_zh": "在本模块中，你将创建一个简单、响应式的 Todo 应用。为此，你将使用 Bootstrap 与 Django。Bootstrap 是开源的响应式 Web 应用框架，Django 是基于 Python 的 Web 应用开发框架；二者都因易用而广受欢迎。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating a Todo Web Application with Bootstrap and Django</h3>",
+      "zh": "<h3 data-type=\"title\">Creating a Todo Web Application with Bootstrap and Django</h3>",
+      "text_en": "Creating a Todo Web Application with Bootstrap and Django",
+      "text_zh": "Creating a Todo Web Application with Bootstrap and Django"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Prerequisites</h3>",
+      "zh": "<h3 data-type=\"title\">Prerequisites</h3>",
+      "text_en": "Prerequisites",
+      "text_zh": "Prerequisites"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">To build the Todo application, you must install Python, PIP, Django, Django REST Framework, Bootstrap, and jQuery. The Todo application on the following pages was developed and tested with specific software versions. To avoid errors, please ensure you install the same versions: Python v3.9.4, PIP v21.3.1, Django v4.0.1, Django REST Framework v3.13.1, Bootstrap v4.5.0, and jQuery v3.5.1.</p>",
+      "zh": "<p id=\"para-00004\">要构建 Todo 应用，必须安装 Python、PIP、Django、Django REST Framework、Bootstrap 和 jQuery。以下页面中的 Todo 应用是在特定软件版本下开发与测试的。为避免出错，请确保安装相同版本：Python v3.9.4、PIP v21.3.1、Django v4.0.1、Django REST Framework v3.13.1、Bootstrap v4.5.0 和 jQuery v3.5.1。</p>",
+      "text_en": "To build the Todo application, you must install Python, PIP, Django, Django REST Framework, Bootstrap, and jQuery. The Todo application on the following pages was developed and tested with specific software versions. To avoid errors, please ensure you install the same versions: Python v3.9.4, PIP v21.3.1, Django v4.0.1, Django REST Framework v3.13.1, Bootstrap v4.5.0, and jQuery v3.5.1.",
+      "text_zh": "要构建 Todo 应用，必须安装 Python、PIP、Django、Django REST Framework、Bootstrap 和 jQuery。以下页面中的 Todo 应用是在特定软件版本下开发与测试的。为避免出错，请确保安装相同版本：Python v3.9.4、PIP v21.3.1、Django v4.0.1、Django REST Framework v3.13.1、Bootstrap v4.5.0 和 jQuery v3.5.1。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">The steps to build the Todo application are as follows:</p>",
+      "zh": "<p id=\"para-00005\">构建 Todo 应用的步骤如下：</p>",
+      "text_en": "The steps to build the Todo application are as follows:",
+      "text_zh": "构建 Todo 应用的步骤如下："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li>Install and set up a local programming environment for Python 3.</li>\n    <li>Download and install Python 3.9.4.</li>\n    <li><a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 11.14\">Figure 11.14</a> shows adding Python and its Scripts subfolder to your path environment data (on Windows, the path updates might be: C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39 and C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39\\Scripts).\n    <div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Edit environment variable window shows adding Python and its Scripts folders.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Edit environment variable window shows adding Python and its Scripts folders.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3303f769ff4ebfdbd9a24608107b5a0039ee7779\" data-media-type=\"image/jpeg\" alt=\"Edit environment variable window shows adding Python and its Scripts folders.\" width=\"900\" height=\"834\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3303f769ff4ebfdbd9a24608107b5a0039ee7779\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.14</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This is what appears when adding Python and its Scripts folders to the environment variables path on Windows. (Used with permission from Microsoft.)</span>\n</figcaption></figure></div></li>\n    <li>Create a Python venv:<span data-type=\"newline\"><br></span>\n    <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> python -m venv py394venv</span></code></li>\n    <li>Activate the venv:<span data-type=\"newline\"><br></span>\n    <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> <span class=\"hljs-built_in\">cd</span> py394venv</span></code><span data-type=\"newline\"><br></span>\n    Windows: <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> .\\Scripts\\activate.bat</span></code><span data-type=\"newline\"><br></span>\n    macOS: <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> <span class=\"hljs-built_in\">source</span> ./bin/activate</span></code></li>\n    <li>Install in the local programming environment Django:<span data-type=\"newline\"><br></span>\n    <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> pip install Django==4.0.1</span></code></li>\n    <li>Install in the local programming environment Django REST Framework:<span data-type=\"newline\"><br></span>\n    <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> pip install djangorestframework==3.13.1]</span></code></li></ul>",
+      "zh": "<ul id=\"list-00002\">\n <li>安装并设置 Python 3 的本地编程环境。</li>\n <li>下载并安装 Python 3.9.4。</li>\n <li><a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 11.14\">图 11.14</a>显示将 Python 及其 Scripts 子文件夹加入路径环境变量（在 Windows 上，路径更新可能为：C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39 和 C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39\\Scripts）。\n <div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"编辑环境变量窗口显示添加 Python 及其 Scripts 文件夹。\">\n <button type=\"button\" aria-label=\"点击放大图片：编辑环境变量窗口显示添加 Python 及其 Scripts 文件夹。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3303f769ff4ebfdbd9a24608107b5a0039ee7779\" data-media-type=\"image/jpeg\" alt=\"编辑环境变量窗口显示添加 Python 及其 Scripts 文件夹。\" width=\"900\" height=\"834\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3303f769ff4ebfdbd9a24608107b5a0039ee7779\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.14</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在 Windows 中将 Python 及其 Scripts 文件夹加入环境变量路径后显示的结果（经微软许可使用）</span>\n</figcaption></figure></div></li>\n <li>创建 Python venv：<span data-type=\"newline\"><br></span>\n <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> python -m venv py394venv</span></code></li>\n <li>激活 venv：<span data-type=\"newline\"><br></span>\n <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> <span class=\"hljs-built_in\">cd</span> py394venv</span></code><span data-type=\"newline\"><br></span>\n Windows：<code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> .\\Scripts\\activate.bat</span></code><span data-type=\"newline\"><br></span>\n macOS：<code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> <span class=\"hljs-built_in\">source</span> ./bin/activate</span></code></li>\n <li>在本地编程环境中安装 Django：<span data-type=\"newline\"><br></span>\n <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> pip install Django==4.0.1</span></code></li>\n <li>在本地编程环境中安装 Django REST Framework：<span data-type=\"newline\"><br></span>\n <code data-type=\"code\" class=\"shell inline-code\" data-lang=\"shell\"><span class=\"hljs-meta\">$</span><span class=\"bash\"> pip install djangorestframework==3.13.1]</span></code></li></ul>",
+      "text_en": "Install and set up a local programming environment for Python 3. Download and install Python 3.9.4. Figure 11.14 shows adding Python and its Scripts subfolder to your path environment data (on Windows, the path updates might be: C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39 and C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39\\Scripts). Figure 11.14 This is what appears when adding Python and its Scripts folders to the environment variables path on Windows. (Used with permission from Microsoft.) Create a Python venv: $ python -m venv py394venv Activate the venv: $ cd py394venv Windows: $ .\\Scripts\\activate.bat macOS: $ source ./bin/activate Install in the local programming environment Django: $ pip install Django==4.0.1 Install in the local programming environment Django REST Framework: $ pip install djangorestframework==3.13.1]",
+      "text_zh": "安装并设置 Python 3 的本地编程环境。 下载并安装 Python 3.9.4。 图 11.14 显示将 Python 及其 Scripts 子文件夹加入路径环境变量（在 Windows 上，路径更新可能为：C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39 和 C:\\Users\\your_username\\AppData\\Local\\Programs\\Python\\Python39\\Scripts）。 图 11.14 在 Windows 中将 Python 及其 Scripts 文件夹加入环境变量路径后显示的结果（经微软许可使用） 创建 Python venv： $ python -m venv py394venv 激活 venv： $ cd py394venv Windows： $ .\\Scripts\\activate.bat macOS： $ source ./bin/activate 在本地编程环境中安装 Django： $ pip install Django==4.0.1 在本地编程环境中安装 Django REST Framework： $ pip install djangorestframework==3.13.1]"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\"><a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 11.15\">Figure 11.15</a> shows the sequence of steps needed to install the Python environment for working with Django and the Django REST Framework.</p>",
+      "zh": "<p id=\"para-00006\"><a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 11.15\">图 11.15</a>显示安装 Python 环境以配合 Django 与 Django REST Framework 工作所需的步骤序列。</p>",
+      "text_en": "Figure 11.15 shows the sequence of steps needed to install the Python environment for working with Django and the Django REST Framework.",
+      "text_zh": "图 11.15 显示安装 Python 环境以配合 Django 与 Django REST Framework 工作所需的步骤序列。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Sequence of steps needed to install the Python environment.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Sequence of steps needed to install the Python environment.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8d30aa9c8a9c10338332bdc26737325c32e70415\" data-media-type=\"image/jpeg\" alt=\"Sequence of steps needed to install the Python environment.\" width=\"1304\" height=\"1068\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8d30aa9c8a9c10338332bdc26737325c32e70415\"></button>\n    \n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.15</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This screenshot displays the sequence of steps needed to install the Python environment. (Used with permission from Microsoft)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"此屏幕截图显示安装 Python 环境所需的步骤序列（经微软许可使用）\">\n <button type=\"button\" aria-label=\"点击放大图片：此屏幕截图显示安装 Python 环境所需的步骤序列（经微软许可使用）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8d30aa9c8a9c10338332bdc26737325c32e70415\" data-media-type=\"image/jpeg\" alt=\"此屏幕截图显示安装 Python 环境所需的步骤序列（经微软许可使用）\" width=\"1304\" height=\"1068\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8d30aa9c8a9c10338332bdc26737325c32e70415\"></button>\n \n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.15</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">此屏幕截图显示安装 Python 环境所需的步骤序列（经微软许可使用） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.15 This screenshot displays the sequence of steps needed to install the Python environment. (Used with permission from Microsoft)",
+      "text_zh": "图 11.15 此屏幕截图显示安装 Python 环境所需的步骤序列（经微软许可使用） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating the Django Project</h3>",
+      "zh": "<h3 data-type=\"title\">Creating the Django Project</h3>",
+      "text_en": "Creating the Django Project",
+      "text_zh": "Creating the Django Project"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">The first step to building a Django web application is to create a <span data-type=\"term\" id=\"term-00001\" group-by=\"D\">Django project</span>, which is a high-level directory used to contain the directories and files necessary to run a Django web application. To create a Django project, run the following commands:</p>",
+      "zh": "<p id=\"para-00007\">构建 Django Web 应用的第一步是创建<span data-type=\"term\" id=\"term-00001\" group-by=\"D\">Django 项目</span>，它是一个高层目录，用于容纳运行 Django Web 应用所需的目录与文件。要创建 Django 项目，请运行以下命令：</p>",
+      "text_en": "The first step to building a Django web application is to create a Django project , which is a high-level directory used to contain the directories and files necessary to run a Django web application. To create a Django project, run the following commands:",
+      "text_zh": "构建 Django Web 应用的第一步是创建 Django 项目 ，它是一个高层目录，用于容纳运行 Django Web 应用所需的目录与文件。要创建 Django 项目，请运行以下命令："
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">The period at the end of the last command is very important to ensure that Django-dependent files are generated in the current directory. By following these commands, the directory, BootstrapDjangoToDoApp/, will be created and Django-dependent files will be generated as shown in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 11.16\">Figure 11.16</a>.</p>",
+      "zh": "<p id=\"para-00008\">最后一条命令末尾的句点非常重要，它确保 Django 依赖文件生成在当前目录中。执行这些命令后，将创建 BootstrapDjangoToDoApp/ 目录并生成 Django 依赖文件，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 11.16\">图 11.16</a>所示。</p>",
+      "text_en": "The period at the end of the last command is very important to ensure that Django-dependent files are generated in the current directory. By following these commands, the directory, BootstrapDjangoToDoApp/, will be created and Django-dependent files will be generated as shown in Figure 11.16 .",
+      "text_zh": "最后一条命令末尾的句点非常重要，它确保 Django 依赖文件生成在当前目录中。执行这些命令后，将创建 BootstrapDjangoToDoApp/ 目录并生成 Django 依赖文件，如 图 11.16 所示。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Directory BootstrapDjanoToDoApp includes Django-dependent files: _pycache_, static, _init_.py, asgi.py, settings.py, urls.py, wsgi.py, db.sqlite3, manage.py.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Directory BootstrapDjanoToDoApp includes Django-dependent files: _pycache_, static, _init_.py, asgi.py, settings.py, urls.py, wsgi.py, db.sqlite3, manage.py.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/02f952ca2710c84f2f1b9dcebf2f998bf875fa7e\" data-media-type=\"image/jpeg\" alt=\"Directory BootstrapDjanoToDoApp includes Django-dependent files: _pycache_, static, _init_.py, asgi.py, settings.py, urls.py, wsgi.py, db.sqlite3, manage.py.\" width=\"270\" height=\"513\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/02f952ca2710c84f2f1b9dcebf2f998bf875fa7e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.16</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The directory BootstrapDjangoToDoApp/ includes these Django-dependent files. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"BootstrapDjangoToDoApp/ 目录包含这些 Django 依赖文件\">\n <button type=\"button\" aria-label=\"点击放大图片：BootstrapDjangoToDoApp/ 目录包含这些 Django 依赖文件\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/02f952ca2710c84f2f1b9dcebf2f998bf875fa7e\" data-media-type=\"image/jpeg\" alt=\"BootstrapDjangoToDoApp/ 目录包含这些 Django 依赖文件\" width=\"270\" height=\"513\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/02f952ca2710c84f2f1b9dcebf2f998bf875fa7e\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.16</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">BootstrapDjangoToDoApp/ 目录包含这些 Django 依赖文件 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.16 The directory BootstrapDjangoToDoApp/ includes these Django-dependent files. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.16 BootstrapDjangoToDoApp/ 目录包含这些 Django 依赖文件 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Django built-in database tables are used to manage users, groups, migrations, and so forth in a web application. To generate these tables, run the migrate command:</p>",
+      "zh": "<p id=\"para-00009\">Django 内置数据库表用于在 Web 应用中管理用户、组、迁移等。要生成这些表，请运行 migrate 命令：</p>",
+      "text_en": "Django built-in database tables are used to manage users, groups, migrations, and so forth in a web application. To generate these tables, run the migrate command:",
+      "text_zh": "Django 内置数据库表用于在 Web 应用中管理用户、组、迁移等。要生成这些表，请运行 migrate 命令："
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">The final step to creating a Django project is to confirm that the setup was completed. To do this, run the runserver command shown here:</p>",
+      "zh": "<p id=\"para-00010\">创建 Django 项目的最后一步是确认设置已完成。为此，请运行如下所示的 runserver 命令：</p>",
+      "text_en": "The final step to creating a Django project is to confirm that the setup was completed. To do this, run the runserver command shown here:",
+      "text_zh": "创建 Django 项目的最后一步是确认设置已完成。为此，请运行如下所示的 runserver 命令："
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">To further confirm that the Django project setup was completed, launch a browser and navigate to <a href=\"http://localhost:8000\" aria-label=\"Go to http://localhost:8000\" data-bare-link=\"true\">http://localhost:8000</a>. <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 11.17\">Figure 11.17</a> shows the Django page.</p>",
+      "zh": "<p id=\"para-00011\">为进一步确认 Django 项目设置已完成，启动浏览器并访问 <a href=\"http://localhost:8000\" aria-label=\"前往 http://localhost:8000\" data-bare-link=\"true\">http://localhost:8000</a>。<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 11.17\">图 11.17</a>显示 Django 页面。</p>",
+      "text_en": "To further confirm that the Django project setup was completed, launch a browser and navigate to http://localhost:8000 . Figure 11.17 shows the Django page.",
+      "text_zh": "为进一步确认 Django 项目设置已完成，启动浏览器并访问 http://localhost:8000 。 图 11.17 显示 Django 页面。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Django page shown once project setup is complete: The install worked successfully! Congratulations!\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Django page shown once project setup is complete: The install worked successfully! Congratulations!\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2e96dbf86523a4f50cbf65c3b789c1839a284bed\" data-media-type=\"image/jpeg\" alt=\"Django page shown once project setup is complete: The install worked successfully! Congratulations!\" width=\"1101\" height=\"657\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2e96dbf86523a4f50cbf65c3b789c1839a284bed\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.17</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Once the Django project setup is successfully completed, this page should appear at <a href=\"http://localhost:8000\" aria-label=\"Go to http://localhost:8000\" data-bare-link=\"true\">http://localhost:8000</a>. (credit: Django is a registered trademark of the Django Software Foundation.)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"Django 项目设置成功完成后，应在 http://localhost:8000 看到此页面（Django 为 Django Software Foundation 注册商标）\">\n <button type=\"button\" aria-label=\"点击放大图片：Django 项目设置成功完成后，应在 http://localhost:8000 看到此页面（Django 为 Django Software Foundation 注册商标）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2e96dbf86523a4f50cbf65c3b789c1839a284bed\" data-media-type=\"image/jpeg\" alt=\"Django 项目设置成功完成后，应在 http://localhost:8000 看到此页面（Django 为 Django Software Foundation 注册商标）\" width=\"1101\" height=\"657\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2e96dbf86523a4f50cbf65c3b789c1839a284bed\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.17</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">Django 项目设置成功完成后，应在 http://localhost:8000 看到此页面（Django 为 Django Software Foundation 注册商标） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.17 Once the Django project setup is successfully completed, this page should appear at http://localhost:8000 . (credit: Django is a registered trademark of the Django Software Foundation.)",
+      "text_zh": "图 11.17 Django 项目设置成功完成后，应在 http://localhost:8000 看到此页面（Django 为 Django Software Foundation 注册商标） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating and Registering the Todo App</h3>",
+      "zh": "<h3 data-type=\"title\">Creating and Registering the Todo App</h3>",
+      "text_en": "Creating and Registering the Todo App",
+      "text_zh": "Creating and Registering the Todo App"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Once the Django project is successfully completed and set up, the next step is to create the Todo application and register it in the Django project. To accomplish this, run the following command:</p>",
+      "zh": "<p id=\"para-00013\">Django 项目成功创建并设置完成后，下一步是创建 Todo 应用并将其注册到 Django 项目中。为此，请运行以下命令：</p>",
+      "text_en": "Once the Django project is successfully completed and set up, the next step is to create the Todo application and register it in the Django project. To accomplish this, run the following command:",
+      "text_zh": "Django 项目成功创建并设置完成后，下一步是创建 Todo 应用并将其注册到 Django 项目中。为此，请运行以下命令："
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">The todo/ directory will be generated under the Django project directory, BootstrapDjangoToDoApp/. Files related to the Todo application will be generated as shown in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 11.18\">Figure 11.18</a>.</p>",
+      "zh": "<p id=\"para-00014\">Django 项目目录 BootstrapDjangoToDoApp/ 下将生成 todo/ 目录，与 Todo 应用相关的文件将如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 11.18\">图 11.18</a>所示生成。</p>",
+      "text_en": "The todo/ directory will be generated under the Django project directory, BootstrapDjangoToDoApp/. Files related to the Todo application will be generated as shown in Figure 11.18 .",
+      "text_zh": "Django 项目目录 BootstrapDjangoToDoApp/ 下将生成 todo/ 目录，与 Todo 应用相关的文件将如 图 11.18 所示生成。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Todo/ directory generated under the Django project directory: _pycache_, migrations, static, _init_.py, admin.py, apps.py, models.py, tests.py, urls.py, views.py.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Todo/ directory generated under the Django project directory: _pycache_, migrations, static, _init_.py, admin.py, apps.py, models.py, tests.py, urls.py, views.py.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ea32f72ad01ab383fe295ca19662fceb02f43ba\" data-media-type=\"image/jpeg\" alt=\"Todo/ directory generated under the Django project directory: _pycache_, migrations, static, _init_.py, admin.py, apps.py, models.py, tests.py, urls.py, views.py.\" width=\"270\" height=\"563\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ea32f72ad01ab383fe295ca19662fceb02f43ba\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.18</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This shows the todo/ directory, which is generated under the Django project directory, BootstrapDjangoToDoApp/. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"图中显示 Django 项目目录 BootstrapDjangoToDoApp/ 下生成的 todo/ 目录\">\n <button type=\"button\" aria-label=\"点击放大图片：图中显示 Django 项目目录 BootstrapDjangoToDoApp/ 下生成的 todo/ 目录\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5ea32f72ad01ab383fe295ca19662fceb02f43ba\" data-media-type=\"image/jpeg\" alt=\"图中显示 Django 项目目录 BootstrapDjangoToDoApp/ 下生成的 todo/ 目录\" width=\"270\" height=\"563\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5ea32f72ad01ab383fe295ca19662fceb02f43ba\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.18</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">图中显示 Django 项目目录 BootstrapDjangoToDoApp/ 下生成的 todo/ 目录 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.18 This shows the todo/ directory, which is generated under the Django project directory, BootstrapDjangoToDoApp/. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.18 图中显示 Django 项目目录 BootstrapDjangoToDoApp/ 下生成的 todo/ 目录 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Next, the Todo application must be registered in the Django project as an installed app so that Django can recognize it. To do this, open the ToDoApp/settings.py file. Look for the INSTALLED_APPS variable as seen in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 11.19\">Figure 11.19</a>. Add ‘todo’ to the list as shown. Because the Django REST Framework will be used, also add ‘rest_framework’ to the list.</p>",
+      "zh": "<p id=\"para-00015\">接下来，必须将 Todo 应用作为已安装应用注册到 Django 项目中，以便 Django 识别它。为此，打开 ToDoApp/settings.py 文件，查找如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00006\" class=\"autogenerated-content\" aria-label=\"查看图 11.19\">图 11.19</a>所示的 INSTALLED_APPS 变量，按图所示将 ‘todo’ 加入列表。由于将使用 Django REST Framework，也需将 ‘rest_framework’ 加入列表。</p>",
+      "text_en": "Next, the Todo application must be registered in the Django project as an installed app so that Django can recognize it. To do this, open the ToDoApp/settings.py file. Look for the INSTALLED_APPS variable as seen in Figure 11.19 . Add ‘todo’ to the list as shown. Because the Django REST Framework will be used, also add ‘rest_framework’ to the list.",
+      "text_zh": "接下来，必须将 Todo 应用作为已安装应用注册到 Django 项目中，以便 Django 识别它。为此，打开 ToDoApp/settings.py 文件，查找如 图 11.19 所示的 INSTALLED_APPS 变量，按图所示将 ‘todo’ 加入列表。由于将使用 Django REST Framework，也需将 ‘rest_framework’ 加入列表。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A list of installed apps includes ‘rest_framework’ and ‘todo’.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A list of installed apps includes ‘rest_framework’ and ‘todo’.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5c4e675546c75a44286a3258cb35af389937a14\" data-media-type=\"image/jpeg\" alt=\"A list of installed apps includes ‘rest_framework’ and ‘todo’.\" width=\"713\" height=\"488\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5c4e675546c75a44286a3258cb35af389937a14\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.19</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">To register the Todo application in the Django project as an installed app, the list of installed apps should include ‘rest_framework’ and ‘todo’. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"要将 Todo 应用注册为 Django 项目中的已安装应用，已安装应用列表应包含 ‘rest_framework’ 和 ‘todo’\">\n <button type=\"button\" aria-label=\"点击放大图片：要将 Todo 应用注册为 Django 项目中的已安装应用，已安装应用列表应包含 ‘rest_framework’ 和 ‘todo’\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5c4e675546c75a44286a3258cb35af389937a14\" data-media-type=\"image/jpeg\" alt=\"要将 Todo 应用注册为 Django 项目中的已安装应用，已安装应用列表应包含 ‘rest_framework’ 和 ‘todo’\" width=\"713\" height=\"488\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5c4e675546c75a44286a3258cb35af389937a14\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.19</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">要将 Todo 应用注册为 Django 项目中的已安装应用，已安装应用列表应包含 ‘rest_framework’ 和 ‘todo’ （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.19 To register the Todo application in the Django project as an installed app, the list of installed apps should include ‘rest_framework’ and ‘todo’. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.19 要将 Todo 应用注册为 Django 项目中的已安装应用，已安装应用列表应包含 ‘rest_framework’ 和 ‘todo’ （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Define the Todo Model</h3>",
+      "zh": "<h3 data-type=\"title\">Define the Todo Model</h3>",
+      "text_en": "Define the Todo Model",
+      "text_zh": "Define the Todo Model"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Once you register and install the ToDo web application, you will be able to create todo tasks, which can be assigned categories. The next step is to create the models. Two models will be created for Category and TodoList. Open the todo/models.py file and add the code shown.</p>",
+      "zh": "<p id=\"para-00016\">注册并安装 ToDo Web 应用后，你就可以创建可分配分类的待办任务。下一步是创建模型：将为 Category 和 TodoList 创建两个模型。打开 todo/models.py 文件并添加所示代码。</p>",
+      "text_en": "Once you register and install the ToDo web application, you will be able to create todo tasks, which can be assigned categories. The next step is to create the models. Two models will be created for Category and TodoList. Open the todo/models.py file and add the code shown.",
+      "text_zh": "注册并安装 ToDo Web 应用后，你就可以创建可分配分类的待办任务。下一步是创建模型：将为 Category 和 TodoList 创建两个模型。打开 todo/models.py 文件并添加所示代码。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">The Category and TodoList Python classes describe the properties for the models for Category and TodoList tables, respectively. The TodoList model contains a ForeignKey field to the Category model. Each todo item will be associated with one category. After creating the models, a migration file needs to be generated to create the physical tables in the database. To generate the migration file, run the following command:</p>",
+      "zh": "<p id=\"para-00017\">Category 与 TodoList 这两个 Python 类分别描述 Category 表和 TodoList 表模型的属性。TodoList 模型包含一个指向 Category 模型的外键（ForeignKey）字段，每个待办事项将与一个分类关联。创建模型后，需要生成迁移文件以在数据库中创建物理表。要生成迁移文件，请运行以下命令：</p>",
+      "text_en": "The Category and TodoList Python classes describe the properties for the models for Category and TodoList tables, respectively. The TodoList model contains a ForeignKey field to the Category model. Each todo item will be associated with one category. After creating the models, a migration file needs to be generated to create the physical tables in the database. To generate the migration file, run the following command:",
+      "text_zh": "Category 与 TodoList 这两个 Python 类分别描述 Category 表和 TodoList 表模型的属性。TodoList 模型包含一个指向 Category 模型的外键（ForeignKey）字段，每个待办事项将与一个分类关联。创建模型后，需要生成迁移文件以在数据库中创建物理表。要生成迁移文件，请运行以下命令："
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">This command will generate a migration file in todo/migrations/, which will look like the following code.</p>",
+      "zh": "<p id=\"para-00018\">该命令会在 todo/migrations/ 中生成一个迁移文件，其内容类似以下代码。</p>",
+      "text_en": "This command will generate a migration file in todo/migrations/, which will look like the following code.",
+      "text_zh": "该命令会在 todo/migrations/ 中生成一个迁移文件，其内容类似以下代码。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">The next step is to apply the changes in the migration file to the database, which is accomplished by running the following command:</p>",
+      "zh": "<p id=\"para-00019\">下一步是通过运行以下命令将迁移文件中的变更应用到数据库：</p>",
+      "text_en": "The next step is to apply the changes in the migration file to the database, which is accomplished by running the following command:",
+      "text_zh": "下一步是通过运行以下命令将迁移文件中的变更应用到数据库："
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">For this application, Django uses the default sqlite3 (db.sqlite3) database. Please note that Django supports other databases as well, including MySQL and PostgreSQL. To define the Todo model, you can use the default Django admin interface to perform CRUD operations on the database. To use the admin interface, open the todo/admin.py file and register the models as seen in the following code snippet.</p>",
+      "zh": "<p id=\"para-00020\">本应用使用默认的 sqlite3（db.sqlite3）数据库。请注意，Django 也支持 MySQL 和 PostgreSQL 等其他数据库。要定义 Todo 模型，可以使用默认的 Django 管理界面对数据库执行 CRUD 操作。要使用管理界面，请打开 todo/admin.py 文件并按以下代码片段注册模型。</p>",
+      "text_en": "For this application, Django uses the default sqlite3 (db.sqlite3) database. Please note that Django supports other databases as well, including MySQL and PostgreSQL. To define the Todo model, you can use the default Django admin interface to perform CRUD operations on the database. To use the admin interface, open the todo/admin.py file and register the models as seen in the following code snippet.",
+      "text_zh": "本应用使用默认的 sqlite3（db.sqlite3）数据库。请注意，Django 也支持 MySQL 和 PostgreSQL 等其他数据库。要定义 Todo 模型，可以使用默认的 Django 管理界面对数据库执行 CRUD 操作。要使用管理界面，请打开 todo/admin.py 文件并按以下代码片段注册模型。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">The next step is to create a superuser account that allows access to the admin interface. To do this, run the following command and follow the prompts to enter a username, email address, and password for the superuser.</p>",
+      "zh": "<p id=\"para-00021\">下一步是创建可访问管理界面的超级用户账户。为此，请运行以下命令，并按提示输入超级用户的用户名、电子邮箱地址和密码。</p>",
+      "text_en": "The next step is to create a superuser account that allows access to the admin interface. To do this, run the following command and follow the prompts to enter a username, email address, and password for the superuser.",
+      "text_zh": "下一步是创建可访问管理界面的超级用户账户。为此，请运行以下命令，并按提示输入超级用户的用户名、电子邮箱地址和密码。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Once this step is complete, restart the server using the following command:</p>",
+      "zh": "<p id=\"para-00022\">完成此步骤后，使用以下命令重启服务器：</p>",
+      "text_en": "Once this step is complete, restart the server using the following command:",
+      "text_zh": "完成此步骤后，使用以下命令重启服务器："
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">After this is complete, open a browser and navigate to <a href=\"http://localhost:8000/admin/\" aria-label=\"Go to http://localhost:8000/admin/\" data-bare-link=\"true\">http://localhost:8000/admin/</a>. To access the admin interface, log in with the credentials that you set up for the superuser. When you log in to the admin interface, you should see the following page from <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 11.20\">Figure 11.20</a>. On this page, you will have the ability to create, edit, and delete categories and todo items.</p>",
+      "zh": "<p id=\"para-00023\">完成后，打开浏览器并访问 <a href=\"http://localhost:8000/admin/\" aria-label=\"前往 http://localhost:8000/admin/\" data-bare-link=\"true\">http://localhost:8000/admin/</a>。使用你为超级用户设置的凭据登录以访问管理界面。登录管理界面后，应看到<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 11.20\">图 11.20</a>所示的页面。在此页面上，你可以创建、编辑和删除分类与待办事项。</p>",
+      "text_en": "After this is complete, open a browser and navigate to http://localhost:8000/admin/ . To access the admin interface, log in with the credentials that you set up for the superuser. When you log in to the admin interface, you should see the following page from Figure 11.20 . On this page, you will have the ability to create, edit, and delete categories and todo items.",
+      "text_zh": "完成后，打开浏览器并访问 http://localhost:8000/admin/ 。使用你为超级用户设置的凭据登录以访问管理界面。登录管理界面后，应看到 图 11.20 所示的页面。在此页面上，你可以创建、编辑和删除分类与待办事项。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"The Django administration interface shows site administration tools to create, edit, and delete categories and todo items.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The Django administration interface shows site administration tools to create, edit, and delete categories and todo items.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/30032081985a0d5cadc2b1ce85f89c551901a41e\" data-media-type=\"image/jpeg\" alt=\"The Django administration interface shows site administration tools to create, edit, and delete categories and todo items.\" width=\"1160\" height=\"668\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/30032081985a0d5cadc2b1ce85f89c551901a41e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.20</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The admin interface is where superusers can create, edit, and delete categories and todo items in the Todo web application. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"超级用户可在管理界面中创建、编辑和删除 Todo Web 应用中的分类与待办事项\">\n <button type=\"button\" aria-label=\"点击放大图片：超级用户可在管理界面中创建、编辑和删除 Todo Web 应用中的分类与待办事项\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/30032081985a0d5cadc2b1ce85f89c551901a41e\" data-media-type=\"image/jpeg\" alt=\"超级用户可在管理界面中创建、编辑和删除 Todo Web 应用中的分类与待办事项\" width=\"1160\" height=\"668\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/30032081985a0d5cadc2b1ce85f89c551901a41e\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.20</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">超级用户可在管理界面中创建、编辑和删除 Todo Web 应用中的分类与待办事项 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.20 The admin interface is where superusers can create, edit, and delete categories and todo items in the Todo web application. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.20 超级用户可在管理界面中创建、编辑和删除 Todo Web 应用中的分类与待办事项 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Setting Up the Django REST APIs</h3>",
+      "zh": "<h3 data-type=\"title\">Setting Up the Django REST APIs</h3>",
+      "text_en": "Setting Up the Django REST APIs",
+      "text_zh": "Setting Up the Django REST APIs"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Previously, you installed the Django REST Framework, which provides a toolkit to build APIs. In this section, you’ll create the serializers, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"V\">View</span> functions, and routers required for the API.</p>",
+      "zh": "<p id=\"para-00024\">此前你已安装 Django REST Framework，它提供了构建 API 的工具包。在本节中，你将创建 API 所需的序列化器、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"V\">视图</span>函数与路由。</p>",
+      "text_en": "Previously, you installed the Django REST Framework, which provides a toolkit to build APIs. In this section, you’ll create the serializers, View functions, and routers required for the API.",
+      "text_zh": "此前你已安装 Django REST Framework，它提供了构建 API 的工具包。在本节中，你将创建 API 所需的序列化器、 视图 函数与路由。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating the Serializers</h4>",
+      "zh": "<h4 data-type=\"title\">Creating the Serializers</h4>",
+      "text_en": "Creating the Serializers",
+      "text_zh": "Creating the Serializers"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">The next step is to implement two serializers, one for the Category model and one for the TodoList model. A <span data-type=\"term\" id=\"term-00003\" group-by=\"s\">serializer</span> is a tool to control response outputs and convert complex data into content, such as JSON. In the todo/ directory, create the file, serializers.py, and add the code shown in the code snippet that follows. The serializer classes inherit from serializers.ModelSerializer because this class creates the serializer, with fields corresponding to the Model fields defined earlier. Each serializer specifies the Model to work with and the fields to be included in the JSON object, which are all fields.</p>",
+      "zh": "<p id=\"para-00025\">下一步是实现两个序列化器：一个用于 Category 模型，一个用于 TodoList 模型。<span data-type=\"term\" id=\"term-00003\" group-by=\"s\">序列化器</span>是控制响应输出并将复杂数据转换为 JSON 等内容的工具。在 todo/ 目录中创建 serializers.py 文件并添加以下代码。序列化器类继承自 serializers.ModelSerializer，因为该类会根据前面定义的模型字段创建序列化器。每个序列化器指定要使用的模型以及要包含在 JSON 对象中的字段（此处为全部字段）。</p>",
+      "text_en": "The next step is to implement two serializers, one for the Category model and one for the TodoList model. A serializer is a tool to control response outputs and convert complex data into content, such as JSON. In the todo/ directory, create the file, serializers.py, and add the code shown in the code snippet that follows. The serializer classes inherit from serializers.ModelSerializer because this class creates the serializer, with fields corresponding to the Model fields defined earlier. Each serializer specifies the Model to work with and the fields to be included in the JSON object, which are all fields.",
+      "text_zh": "下一步是实现两个序列化器：一个用于 Category 模型，一个用于 TodoList 模型。 序列化器 是控制响应输出并将复杂数据转换为 JSON 等内容的工具。在 todo/ 目录中创建 serializers.py 文件并添加以下代码。序列化器类继承自 serializers.ModelSerializer，因为该类会根据前面定义的模型字段创建序列化器。每个序列化器指定要使用的模型以及要包含在 JSON 对象中的字段（此处为全部字段）。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating the View</h4>",
+      "zh": "<h4 data-type=\"title\">Creating the View</h4>",
+      "text_en": "Creating the View",
+      "text_zh": "Creating the View"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">After you create each serializer, the next step is to create a corresponding View function for both the Category serializer and the Todo serializer. To do this, open todo/views.py and add the code shown in the code snippet that follows. The viewsets class, which provides a default implementation of the CRUD operations, is imported from rest_framework. The CategoryView and TodoView classes provide a queryset of categories and todo items, respectively. They also specify the serializer_class defined in the previous section.</p>",
+      "zh": "<p id=\"para-00026\">创建每个序列化器后，下一步是为 Category 序列化器和 Todo 序列化器分别创建对应的视图函数。为此，打开 todo/views.py 并添加以下代码。提供 CRUD 操作默认实现的 viewsets 类从 rest_framework 导入。CategoryView 和 TodoView 类分别提供分类与待办事项的查询集，并指定上一节定义的 serializer_class。</p>",
+      "text_en": "After you create each serializer, the next step is to create a corresponding View function for both the Category serializer and the Todo serializer. To do this, open todo/views.py and add the code shown in the code snippet that follows. The viewsets class, which provides a default implementation of the CRUD operations, is imported from rest_framework. The CategoryView and TodoView classes provide a queryset of categories and todo items, respectively. They also specify the serializer_class defined in the previous section.",
+      "text_zh": "创建每个序列化器后，下一步是为 Category 序列化器和 Todo 序列化器分别创建对应的视图函数。为此，打开 todo/views.py 并添加以下代码。提供 CRUD 操作默认实现的 viewsets 类从 rest_framework 导入。CategoryView 和 TodoView 类分别提供分类与待办事项的查询集，并指定上一节定义的 serializer_class。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating the Routers</h4>",
+      "zh": "<h4 data-type=\"title\">Creating the Routers</h4>",
+      "text_en": "Creating the Routers",
+      "text_zh": "Creating the Routers"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">The next step is to create the routers that provide URL paths for the API. To do this, open the todo/urls.py file and add the code shown in the code snippet that follows:</p>",
+      "zh": "<p id=\"para-00027\">下一步是创建为 API 提供 URL 路径的路由。为此，打开 todo/urls.py 文件并添加以下代码：</p>",
+      "text_en": "The next step is to create the routers that provide URL paths for the API. To do this, open the todo/urls.py file and add the code shown in the code snippet that follows:",
+      "text_zh": "下一步是创建为 API 提供 URL 路径的路由。为此，打开 todo/urls.py 文件并添加以下代码："
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Once you complete this step, launch the Django server using the following command:</p>",
+      "zh": "<p id=\"para-00028\">完成此步骤后，使用以下命令启动 Django 服务器：</p>",
+      "text_en": "Once you complete this step, launch the Django server using the following command:",
+      "text_zh": "完成此步骤后，使用以下命令启动 Django 服务器："
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">To access the API, launch a browser and navigate to <a href=\"http://127.0.0.1:8000/api/\" aria-label=\"Go to http://127.0.0.1:8000/api/\" data-bare-link=\"true\">http://127.0.0.1:8000/api/</a>. As shown in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 11.21\">Figure 11.21</a>, you should see two API paths listed, one for categories and another for todo items.</p>",
+      "zh": "<p id=\"para-00029\">要访问 API，启动浏览器并访问 <a href=\"http://127.0.0.1:8000/api/\" aria-label=\"前往 http://127.0.0.1:8000/api/\" data-bare-link=\"true\">http://127.0.0.1:8000/api/</a>。如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00008\" class=\"autogenerated-content\" aria-label=\"查看图 11.21\">图 11.21</a>所示，应看到列出的两条 API 路径：一条用于分类，另一条用于待办事项。</p>",
+      "text_en": "To access the API, launch a browser and navigate to http://127.0.0.1:8000/api/ . As shown in Figure 11.21 , you should see two API paths listed, one for categories and another for todo items.",
+      "text_zh": "要访问 API，启动浏览器并访问 http://127.0.0.1:8000/api/ 。如 图 11.21 所示，应看到列出的两条 API 路径：一条用于分类，另一条用于待办事项。"
+    },
+    {
+      "id": "fig-00008",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of API paths – one for categories and one for todo items.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of API paths – one for categories and one for todo items.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b98187274e9856da6a602e605330dc6439a158d8\" data-media-type=\"image/jpeg\" alt=\"Screenshot of API paths – one for categories and one for todo items.\" width=\"1300\" height=\"617\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b98187274e9856da6a602e605330dc6439a158d8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.21</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Once the URL paths for the API are created, two API paths are listed—one path for categories and the other for todo. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"创建 API 的 URL 路径后，会列出两条 API 路径：一条用于分类，另一条用于待办事项\">\n <button type=\"button\" aria-label=\"点击放大图片：创建 API 的 URL 路径后，会列出两条 API 路径：一条用于分类，另一条用于待办事项\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b98187274e9856da6a602e605330dc6439a158d8\" data-media-type=\"image/jpeg\" alt=\"创建 API 的 URL 路径后，会列出两条 API 路径：一条用于分类，另一条用于待办事项\" width=\"1300\" height=\"617\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b98187274e9856da6a602e605330dc6439a158d8\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.21</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">创建 API 的 URL 路径后，会列出两条 API 路径：一条用于分类，另一条用于待办事项 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.21 Once the URL paths for the API are created, two API paths are listed—one path for categories and the other for todo. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.21 创建 API 的 URL 路径后，会列出两条 API 路径：一条用于分类，另一条用于待办事项 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Todo items are dependent on categories. To perform CRUD operations on the Category table, click on the categories API path, as shown in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 11.22\">Figure 11.22</a>.</p>",
+      "zh": "<p id=\"para-00030\">待办事项依赖于分类。要对 Category 表执行 CRUD 操作，请点击 categories API 路径，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00009\" class=\"autogenerated-content\" aria-label=\"查看图 11.22\">图 11.22</a>所示。</p>",
+      "text_en": "Todo items are dependent on categories. To perform CRUD operations on the Category table, click on the categories API path, as shown in Figure 11.22 .",
+      "text_zh": "待办事项依赖于分类。要对 Category 表执行 CRUD 操作，请点击 categories API 路径，如 图 11.22 所示。"
+    },
+    {
+      "id": "fig-00009",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of Category List with API path.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Category List with API path.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/17f814b973cdf67eb2728bf2f840f25dfcedb5e9\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Category List with API path.\" width=\"1300\" height=\"729\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/17f814b973cdf67eb2728bf2f840f25dfcedb5e9\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.22</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The API path can be used to perform CRUD operations on the Category table. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"可通过该 API 路径对 Category 表执行 CRUD 操作\">\n <button type=\"button\" aria-label=\"点击放大图片：可通过该 API 路径对 Category 表执行 CRUD 操作\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/17f814b973cdf67eb2728bf2f840f25dfcedb5e9\" data-media-type=\"image/jpeg\" alt=\"可通过该 API 路径对 Category 表执行 CRUD 操作\" width=\"1300\" height=\"729\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/17f814b973cdf67eb2728bf2f840f25dfcedb5e9\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.22</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">可通过该 API 路径对 Category 表执行 CRUD 操作 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.22 The API path can be used to perform CRUD operations on the Category table. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.22 可通过该 API 路径对 Category 表执行 CRUD 操作 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">Once you access the Category List page, enter a category name in the field near the bottom of the page and click the Post button to save it. You can add additional category names. Once you save each name using the Post button, the categories will appear in JSON format, as illustrated in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 11.23\">Figure 11.23</a>.</p>",
+      "zh": "<p id=\"para-00031\">进入 Category List 页面后，在页面底部附近的字段中输入分类名称，并点击 Post 按钮保存。你可以添加更多分类名称。每次使用 Post 按钮保存名称后，分类将以 JSON 格式显示，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00010\" class=\"autogenerated-content\" aria-label=\"查看图 11.23\">图 11.23</a>所示。</p>",
+      "text_en": "Once you access the Category List page, enter a category name in the field near the bottom of the page and click the Post button to save it. You can add additional category names. Once you save each name using the Post button, the categories will appear in JSON format, as illustrated in Figure 11.23 .",
+      "text_zh": "进入 Category List 页面后，在页面底部附近的字段中输入分类名称，并点击 Post 按钮保存。你可以添加更多分类名称。每次使用 Post 按钮保存名称后，分类将以 JSON 格式显示，如 图 11.23 所示。"
+    },
+    {
+      "id": "fig-00010",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of JSON format on Category List.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of JSON format on Category List.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/58c3983cc1bf54d4b7967bcc935e2d3d63a95a4b\" data-media-type=\"image/jpeg\" alt=\"Screenshot of JSON format on Category List.\" width=\"1100\" height=\"775\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/58c3983cc1bf54d4b7967bcc935e2d3d63a95a4b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.23</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The Category List is created in JSON format after saving category names. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"保存分类名称后，Category List 以 JSON 格式创建\">\n <button type=\"button\" aria-label=\"点击放大图片：保存分类名称后，Category List 以 JSON 格式创建\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/58c3983cc1bf54d4b7967bcc935e2d3d63a95a4b\" data-media-type=\"image/jpeg\" alt=\"保存分类名称后，Category List 以 JSON 格式创建\" width=\"1100\" height=\"775\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/58c3983cc1bf54d4b7967bcc935e2d3d63a95a4b\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.23</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">保存分类名称后，Category List 以 JSON 格式创建 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.23 The Category List is created in JSON format after saving category names. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.23 保存分类名称后，Category List 以 JSON 格式创建 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">To ensure that categories can be updated or deleted as needed, the primary key, which is “id”, must be included in the API path (e.g., /api/categories/{id}/). For example, to update or delete the category with id=3, the API path is /api/categories/3/. As shown in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00011\" class=\"autogenerated-content\" aria-label=\"View Figure 11.24\">Figure 11.24</a>, once this category is pulled up on the Category Instance page, the DELETE button is visible at the top to delete the category. If the category needs to be updated, the PUT button visible near the bottom can be used for updates.</p>",
+      "zh": "<p id=\"para-00032\">为确保分类可按需更新或删除，API 路径中必须包含主键“id”（例如 /api/categories/{id}/）。例如，要更新或删除 id=3 的分类，API 路径为 /api/categories/3/。如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00011\" class=\"autogenerated-content\" aria-label=\"查看图 11.24\">图 11.24</a>所示，在 Category Instance 页面打开该分类后，顶部可见 DELETE 按钮用于删除分类；若需更新分类，可使用底部附近的 PUT 按钮。</p>",
+      "text_en": "To ensure that categories can be updated or deleted as needed, the primary key, which is “id”, must be included in the API path (e.g., /api/categories/{id}/). For example, to update or delete the category with id=3, the API path is /api/categories/3/. As shown in Figure 11.24 , once this category is pulled up on the Category Instance page, the DELETE button is visible at the top to delete the category. If the category needs to be updated, the PUT button visible near the bottom can be used for updates.",
+      "text_zh": "为确保分类可按需更新或删除，API 路径中必须包含主键“id”（例如 /api/categories/{id}/）。例如，要更新或删除 id=3 的分类，API 路径为 /api/categories/3/。如 图 11.24 所示，在 Category Instance 页面打开该分类后，顶部可见 DELETE 按钮用于删除分类；若需更新分类，可使用底部附近的 PUT 按钮。"
+    },
+    {
+      "id": "fig-00011",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00011\"><figure data-id=\"fig-00011\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of Category Instance displaying DELETE and PUT buttons.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Category Instance displaying DELETE and PUT buttons.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/45be292c13a4a5c831bc4b230dc343a1b7b43bdf\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Category Instance displaying DELETE and PUT buttons.\" width=\"1305\" height=\"663\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/45be292c13a4a5c831bc4b230dc343a1b7b43bdf\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.24</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The Category Instance page provides DELETE and PUT buttons, which, respectively, can be used to delete or update a category. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00011\"><figure data-id=\"fig-00011\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"Category Instance 页面提供 DELETE 与 PUT 按钮，分别用于删除或更新分类\">\n <button type=\"button\" aria-label=\"点击放大图片：Category Instance 页面提供 DELETE 与 PUT 按钮，分别用于删除或更新分类\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/45be292c13a4a5c831bc4b230dc343a1b7b43bdf\" data-media-type=\"image/jpeg\" alt=\"Category Instance 页面提供 DELETE 与 PUT 按钮，分别用于删除或更新分类\" width=\"1305\" height=\"663\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/45be292c13a4a5c831bc4b230dc343a1b7b43bdf\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.24</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">Category Instance 页面提供 DELETE 与 PUT 按钮，分别用于删除或更新分类 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.24 The Category Instance page provides DELETE and PUT buttons, which, respectively, can be used to delete or update a category. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.24 Category Instance 页面提供 DELETE 与 PUT 按钮，分别用于删除或更新分类 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Next, navigate back to the API root. Click on the todos API path to see, as outlined in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00012\" class=\"autogenerated-content\" aria-label=\"View Figure 11.25\">Figure 11.25</a>, that a Todo item has a Category field that appears as a drop-down list of categories. The CRUD operations also can be performed on the TodoList table. This will be done next through the user interface via templates.</p>",
+      "zh": "<p id=\"para-00033\">接下来返回 API 根目录。点击 todos API 路径，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00012\" class=\"autogenerated-content\" aria-label=\"查看图 11.25\">图 11.25</a>所示，可看到 Todo 项具有一个 Category 字段，显示为分类下拉列表。也可以对 TodoList 表执行 CRUD 操作，下一步将通过模板在用户界面中完成。</p>",
+      "text_en": "Next, navigate back to the API root. Click on the todos API path to see, as outlined in Figure 11.25 , that a Todo item has a Category field that appears as a drop-down list of categories. The CRUD operations also can be performed on the TodoList table. This will be done next through the user interface via templates.",
+      "text_zh": "接下来返回 API 根目录。点击 todos API 路径，如 图 11.25 所示，可看到 Todo 项具有一个 Category 字段，显示为分类下拉列表。也可以对 TodoList 表执行 CRUD 操作，下一步将通过模板在用户界面中完成。"
+    },
+    {
+      "id": "fig-00012",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of Todo List with drop down category showing Work and Personal.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Todo List with drop down category showing Work and Personal.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/51121b90bb1d83a4492dc18444961ea24d813b3a\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Todo List with drop down category showing Work and Personal.\" width=\"1300\" height=\"869\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/51121b90bb1d83a4492dc18444961ea24d813b3a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.25</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">After the routers are created, a Todo item has a Category field that appears as a drop-down list of categories, such as “Work” and “Personal.” (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00012\"><figure data-id=\"fig-00012\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"创建路由后，Todo 项具有 Category 字段，显示为分类下拉列表，如“工作”和“个人”\">\n <button type=\"button\" aria-label=\"点击放大图片：创建路由后，Todo 项具有 Category 字段，显示为分类下拉列表，如“工作”和“个人”\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/51121b90bb1d83a4492dc18444961ea24d813b3a\" data-media-type=\"image/jpeg\" alt=\"创建路由后，Todo 项具有 Category 字段，显示为分类下拉列表，如“工作”和“个人”\" width=\"1300\" height=\"869\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/51121b90bb1d83a4492dc18444961ea24d813b3a\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.25</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">创建路由后，Todo 项具有 Category 字段，显示为分类下拉列表，如“工作”和“个人” （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.25 After the routers are created, a Todo item has a Category field that appears as a drop-down list of categories, such as “Work” and “Personal.” (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.25 创建路由后，Todo 项具有 Category 字段，显示为分类下拉列表，如“工作”和“个人” （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating the User Interface</h3>",
+      "zh": "<h3 data-type=\"title\">Creating the User Interface</h3>",
+      "text_en": "Creating the User Interface",
+      "text_zh": "Creating the User Interface"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">To use and control the Todo application, you must create a user interface (UI). This section will outline the steps to do this.</p>",
+      "zh": "<p id=\"para-00034\">要使用和控制 Todo 应用，必须创建用户界面（UI）。本节将概述实现步骤。</p>",
+      "text_en": "To use and control the Todo application, you must create a user interface (UI). This section will outline the steps to do this.",
+      "text_zh": "要使用和控制 Todo 应用，必须创建用户界面（UI）。本节将概述实现步骤。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Installing Bootstrap</h4>",
+      "zh": "<h4 data-type=\"title\">Installing Bootstrap</h4>",
+      "text_en": "Installing Bootstrap",
+      "text_zh": "Installing Bootstrap"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">The first step to create a UI is to install Bootstrap, which, as an open-source, responsive web application framework, can be used in web applications like Django to create UIs. To install Bootstrap in a Django application, you have several options. In this scenario, an efficient method is to download the Bootstrap CSS and JS files and add them to the static/ directory, as shown in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 11.26\">Figure 11.26</a>. To do this, first create the static/ directory in the Django project directory. In addition, to install jQuery, download the JS file and add it to the static/ directory. Finally, add a custom CSS file to include individual style in the Django web application.</p>",
+      "zh": "<p id=\"para-00035\">创建 UI 的第一步是安装 Bootstrap。作为开源的响应式 Web 应用框架，Bootstrap 可用于 Django 等 Web 应用中创建 UI。在 Django 应用中安装 Bootstrap 有多种选择；在此场景中，一种高效方法是下载 Bootstrap CSS 与 JS 文件并添加到 static/ 目录，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00013\" class=\"autogenerated-content\" aria-label=\"查看图 11.26\">图 11.26</a>所示。为此，先在 Django 项目目录中创建 static/ 目录；此外，为安装 jQuery，下载其 JS 文件并加入 static/ 目录；最后，添加一个自定义 CSS 文件以包含 Django Web 应用中的个性化样式。</p>",
+      "text_en": "The first step to create a UI is to install Bootstrap, which, as an open-source, responsive web application framework, can be used in web applications like Django to create UIs. To install Bootstrap in a Django application, you have several options. In this scenario, an efficient method is to download the Bootstrap CSS and JS files and add them to the static/ directory, as shown in Figure 11.26 . To do this, first create the static/ directory in the Django project directory. In addition, to install jQuery, download the JS file and add it to the static/ directory. Finally, add a custom CSS file to include individual style in the Django web application.",
+      "text_zh": "创建 UI 的第一步是安装 Bootstrap。作为开源的响应式 Web 应用框架，Bootstrap 可用于 Django 等 Web 应用中创建 UI。在 Django 应用中安装 Bootstrap 有多种选择；在此场景中，一种高效方法是下载 Bootstrap CSS 与 JS 文件并添加到 static/ 目录，如 图 11.26 所示。为此，先在 Django 项目目录中创建 static/ 目录；此外，为安装 jQuery，下载其 JS 文件并加入 static/ 目录；最后，添加一个自定义 CSS 文件以包含 Django Web 应用中的个性化样式。"
+    },
+    {
+      "id": "fig-00013",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of static directory with css and js files listed.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of static directory with css and js files listed.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/da10295b175854d21f1996ac20a37d482e79270d\" data-media-type=\"image/jpeg\" alt=\"Screenshot of static directory with css and js files listed.\" width=\"375\" height=\"607\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/da10295b175854d21f1996ac20a37d482e79270d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.26</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">An efficient method to install Bootstrap in a Django application is to download the Bootstrap CSS and JS files and add them to the static/ directory. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"在 Django 应用中安装 Bootstrap 的一种高效方法是下载 Bootstrap CSS 与 JS 文件并添加到 static/ 目录\">\n <button type=\"button\" aria-label=\"点击放大图片：在 Django 应用中安装 Bootstrap 的一种高效方法是下载 Bootstrap CSS 与 JS 文件并添加到 static/ 目录\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/da10295b175854d21f1996ac20a37d482e79270d\" data-media-type=\"image/jpeg\" alt=\"在 Django 应用中安装 Bootstrap 的一种高效方法是下载 Bootstrap CSS 与 JS 文件并添加到 static/ 目录\" width=\"375\" height=\"607\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/da10295b175854d21f1996ac20a37d482e79270d\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.26</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在 Django 应用中安装 Bootstrap 的一种高效方法是下载 Bootstrap CSS 与 JS 文件并添加到 static/ 目录 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.26 An efficient method to install Bootstrap in a Django application is to download the Bootstrap CSS and JS files and add them to the static/ directory. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.26 在 Django 应用中安装 Bootstrap 的一种高效方法是下载 Bootstrap CSS 与 JS 文件并添加到 static/ 目录 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">After adding the CSS and JS files to the static/ directory, the next step is to open the ToDoApp/settings.py file, navigate to the bottom of the file, and add the path variables shown in the following code snippet.</p>",
+      "zh": "<p id=\"para-00036\">将 CSS 与 JS 文件添加到 static/ 目录后，下一步是打开 ToDoApp/settings.py 文件，转到文件末尾，添加以下代码片段所示的路径变量。</p>",
+      "text_en": "After adding the CSS and JS files to the static/ directory, the next step is to open the ToDoApp/settings.py file, navigate to the bottom of the file, and add the path variables shown in the following code snippet.",
+      "text_zh": "将 CSS 与 JS 文件添加到 static/ 目录后，下一步是打开 ToDoApp/settings.py 文件，转到文件末尾，添加以下代码片段所示的路径变量。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating the View</h4>",
+      "zh": "<h4 data-type=\"title\">Creating the View</h4>",
+      "text_en": "Creating the View",
+      "text_zh": "Creating the View"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">The next step is to create the View. The View function is needed for template pages, which are created in the next section. The View function is also needed to interact with the database to both create and delete todo items.</p>",
+      "zh": "<p id=\"para-00037\">下一步是创建视图。模板页面（将在下一节创建）需要视图函数；视图函数也用于与数据库交互以创建和删除待办事项。</p>",
+      "text_en": "The next step is to create the View. The View function is needed for template pages, which are created in the next section. The View function is also needed to interact with the database to both create and delete todo items.",
+      "text_zh": "下一步是创建视图。模板页面（将在下一节创建）需要视图函数；视图函数也用于与数据库交互以创建和删除待办事项。"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">To create the View, open the todo/views.py file and add the code shown in the following code snippet. This code takes an HTTP request object. If the request method is POST, a todo item is either created or deleted, depending on which button is clicked. Otherwise, the request method is GET and the todo items are displayed to the user.</p>",
+      "zh": "<p id=\"para-00038\">要创建视图，打开 todo/views.py 文件并添加以下代码。该代码接收 HTTP 请求对象：如果请求方法为 POST，则根据点击的按钮创建或删除待办事项；否则请求方法为 GET，向用户显示待办事项。</p>",
+      "text_en": "To create the View, open the todo/views.py file and add the code shown in the following code snippet. This code takes an HTTP request object. If the request method is POST, a todo item is either created or deleted, depending on which button is clicked. Otherwise, the request method is GET and the todo items are displayed to the user.",
+      "text_zh": "要创建视图，打开 todo/views.py 文件并添加以下代码。该代码接收 HTTP 请求对象：如果请求方法为 POST，则根据点击的按钮创建或删除待办事项；否则请求方法为 GET，向用户显示待办事项。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating the Templates</h4>",
+      "zh": "<h4 data-type=\"title\">Creating the Templates</h4>",
+      "text_en": "Creating the Templates",
+      "text_zh": "Creating the Templates"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">The final step to build a Django web application is to create templates, which are HTML files that can also contain embedded Python code. Create a file called style.css under the /static/css directory and insert the code shown here into that file. The templates discussed in the following sections require this style sheet.</p>",
+      "zh": "<p id=\"para-00039\">构建 Django Web 应用的最后一步是创建模板，即还可以包含嵌入式 Python 代码的 HTML 文件。在 /static/css 目录下创建 style.css 文件并将所示代码插入其中，后续讨论的模板需要此样式表。</p>",
+      "text_en": "The final step to build a Django web application is to create templates, which are HTML files that can also contain embedded Python code. Create a file called style.css under the /static/css directory and insert the code shown here into that file. The templates discussed in the following sections require this style sheet.",
+      "text_zh": "构建 Django Web 应用的最后一步是创建模板，即还可以包含嵌入式 Python 代码的 HTML 文件。在 /static/css 目录下创建 style.css 文件并将所示代码插入其中，后续讨论的模板需要此样式表。"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\">The first template file is base.html, which is the file that includes links to Bootstrap and jQuery. To illustrate these links, a snippet of the base.html file is shown in the code. The Bootstrap navigation bar is implemented in this file.</p>",
+      "zh": "<p id=\"para-00040\">第一个模板文件是 base.html，其中包含指向 Bootstrap 与 jQuery 的链接。为说明这些链接，代码中展示了 base.html 文件的片段，Bootstrap 导航栏也在此文件中实现。</p>",
+      "text_en": "The first template file is base.html, which is the file that includes links to Bootstrap and jQuery. To illustrate these links, a snippet of the base.html file is shown in the code. The Bootstrap navigation bar is implemented in this file.",
+      "text_zh": "第一个模板文件是 base.html，其中包含指向 Bootstrap 与 jQuery 的链接。为说明这些链接，代码中展示了 base.html 文件的片段，Bootstrap 导航栏也在此文件中实现。"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">The second template file is index.html, which lists any existing todo items and includes the form to create or delete a todo item. A snippet of the index.html file is shown in the following code. The index.html file also extends the base.html template, which allows the Bootstrap navigation bar implemented in base.html to be inserted in this page and every page that extends it.</p>",
+      "zh": "<p id=\"para-00041\">第二个模板文件是 index.html，它列出所有现有待办事项，并包含创建或删除待办事项的表单。以下代码展示了 index.html 的片段。index.html 还继承了 base.html 模板，使 base.html 中实现的 Bootstrap 导航栏能够插入该页面以及所有继承它的页面。</p>",
+      "text_en": "The second template file is index.html, which lists any existing todo items and includes the form to create or delete a todo item. A snippet of the index.html file is shown in the following code. The index.html file also extends the base.html template, which allows the Bootstrap navigation bar implemented in base.html to be inserted in this page and every page that extends it.",
+      "text_zh": "第二个模板文件是 index.html，它列出所有现有待办事项，并包含创建或删除待办事项的表单。以下代码展示了 index.html 的片段。index.html 还继承了 base.html 模板，使 base.html 中实现的 Bootstrap 导航栏能够插入该页面以及所有继承它的页面。"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">The first step to access the Todo Django web application is to restart the Django server using the following command:</p>",
+      "zh": "<p id=\"para-00042\">访问 Todo Django Web 应用的第一步是使用以下命令重启 Django 服务器：</p>",
+      "text_en": "The first step to access the Todo Django web application is to restart the Django server using the following command:",
+      "text_zh": "访问 Todo Django Web 应用的第一步是使用以下命令重启 Django 服务器："
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\">Next, launch a browser and navigate to <a href=\"http://localhost:8000\" aria-label=\"Go to http://localhost:8000\" data-bare-link=\"true\">http://localhost:8000</a>. The page highlighted in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00014\" class=\"autogenerated-content\" aria-label=\"View Figure 11.27\">Figure 11.27</a> should appear.</p>",
+      "zh": "<p id=\"para-00043\">接下来，启动浏览器并访问 <a href=\"http://localhost:8000\" aria-label=\"前往 http://localhost:8000\" data-bare-link=\"true\">http://localhost:8000</a>，应出现<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00014\" class=\"autogenerated-content\" aria-label=\"查看图 11.27\">图 11.27</a>突出显示的页面。</p>",
+      "text_en": "Next, launch a browser and navigate to http://localhost:8000 . The page highlighted in Figure 11.27 should appear.",
+      "text_zh": "接下来，启动浏览器并访问 http://localhost:8000 ，应出现 图 11.27 突出显示的页面。"
+    },
+    {
+      "id": "fig-00014",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of Todo List with Description, Category, and Due Date sections as well as Add Task and Delete Tasks buttons.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Todo List with Description, Category, and Due Date sections as well as Add Task and Delete Tasks buttons.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a2b453bc1be8d0b55b0da4e2fe523c463386d1f8\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Todo List with Description, Category, and Due Date sections as well as Add Task and Delete Tasks buttons.\" width=\"1300\" height=\"696\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a2b453bc1be8d0b55b0da4e2fe523c463386d1f8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.27</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Once the Django server is restarted, this page should appear at <a href=\"http://localhost:8000\" aria-label=\"Go to http://localhost:8000\" data-bare-link=\"true\">http://localhost:8000</a>. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00014\"><figure data-id=\"fig-00014\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"重启 Django 服务器后，应在 http://localhost:8000 出现此页面\">\n <button type=\"button\" aria-label=\"点击放大图片：重启 Django 服务器后，应在 http://localhost:8000 出现此页面\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a2b453bc1be8d0b55b0da4e2fe523c463386d1f8\" data-media-type=\"image/jpeg\" alt=\"重启 Django 服务器后，应在 http://localhost:8000 出现此页面\" width=\"1300\" height=\"696\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a2b453bc1be8d0b55b0da4e2fe523c463386d1f8\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.27</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">重启 Django 服务器后，应在 http://localhost:8000 出现此页面 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.27 Once the Django server is restarted, this page should appear at http://localhost:8000 . (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.27 重启 Django 服务器后，应在 http://localhost:8000 出现此页面 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">To create a todo list, fill out the form and click the Add Task button as shown in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00015\" class=\"autogenerated-content\" aria-label=\"View Figure 11.28\">Figure 11.28</a>.</p>",
+      "zh": "<p id=\"para-00044\">要创建待办列表，请填写表单并点击 Add Task 按钮，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00015\" class=\"autogenerated-content\" aria-label=\"查看图 11.28\">图 11.28</a>所示。</p>",
+      "text_en": "To create a todo list, fill out the form and click the Add Task button as shown in Figure 11.28 .",
+      "text_zh": "要创建待办列表，请填写表单并点击 Add Task 按钮，如 图 11.28 所示。"
+    },
+    {
+      "id": "fig-00015",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00015\"><figure data-id=\"fig-00015\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of Todo List with Description, Category, Due Date sections; Add Task, Delete Tasks buttons; and Write an article on how to create a Django Web application next to a Work button.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Todo List with Description, Category, Due Date sections; Add Task, Delete Tasks buttons; and Write an article on how to create a Django Web application next to a Work button.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/69bf90d4a1c3a2a91aa1481c330c7d2548a18e0c\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Todo List with Description, Category, Due Date sections; Add Task, Delete Tasks buttons; and Write an article on how to create a Django Web application next to a Work button.\" width=\"1300\" height=\"730\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/69bf90d4a1c3a2a91aa1481c330c7d2548a18e0c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.28</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This figure shows how the Todo List should appear after using the Add Task button to create a todo list. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00015\"><figure data-id=\"fig-00015\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"此图显示使用 Add Task 按钮创建待办列表后 Todo List 的呈现效果\">\n <button type=\"button\" aria-label=\"点击放大图片：此图显示使用 Add Task 按钮创建待办列表后 Todo List 的呈现效果\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/69bf90d4a1c3a2a91aa1481c330c7d2548a18e0c\" data-media-type=\"image/jpeg\" alt=\"此图显示使用 Add Task 按钮创建待办列表后 Todo List 的呈现效果\" width=\"1300\" height=\"730\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/69bf90d4a1c3a2a91aa1481c330c7d2548a18e0c\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.28</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">此图显示使用 Add Task 按钮创建待办列表后 Todo List 的呈现效果 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.28 This figure shows how the Todo List should appear after using the Add Task button to create a todo list. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.28 此图显示使用 Add Task 按钮创建待办列表后 Todo List 的呈现效果 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\">In addition, the todo item should also be viewable in the API that was created. This should appear as outlined in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00016\" class=\"autogenerated-content\" aria-label=\"View Figure 11.29\">Figure 11.29</a>.</p>",
+      "zh": "<p id=\"para-00045\">此外，待办事项也应能在所创建的 API 中查看，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django#fig-00016\" class=\"autogenerated-content\" aria-label=\"查看图 11.29\">图 11.29</a>所示。</p>",
+      "text_en": "In addition, the todo item should also be viewable in the API that was created. This should appear as outlined in Figure 11.29 .",
+      "text_zh": "此外，待办事项也应能在所创建的 API 中查看，如 图 11.29 所示。"
+    },
+    {
+      "id": "fig-00016",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00016\"><figure data-id=\"fig-00016\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of Todo List viewable in API.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Todo List viewable in API.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2be3be910ed606343cdda9572fefd37b084e016b\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Todo List viewable in API.\" width=\"1200\" height=\"1153\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2be3be910ed606343cdda9572fefd37b084e016b\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.29</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Once the todo item is created, it should be viewable in the API. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00016\"><figure data-id=\"fig-00016\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"创建待办事项后，应可在 API 中查看该事项\">\n <button type=\"button\" aria-label=\"点击放大图片：创建待办事项后，应可在 API 中查看该事项\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2be3be910ed606343cdda9572fefd37b084e016b\" data-media-type=\"image/jpeg\" alt=\"创建待办事项后，应可在 API 中查看该事项\" width=\"1200\" height=\"1153\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2be3be910ed606343cdda9572fefd37b084e016b\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.29</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">创建待办事项后，应可在 API 中查看该事项 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.29 Once the todo item is created, it should be viewable in the API. (rendered in Django, a registered trademark of the Django Software Foundation; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.29 创建待办事项后，应可在 API 中查看该事项 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    }
+  ]
+}

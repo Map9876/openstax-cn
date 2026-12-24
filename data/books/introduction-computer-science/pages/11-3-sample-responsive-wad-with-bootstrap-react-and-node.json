@@ -1,0 +1,503 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "11-3-sample-responsive-wad-with-bootstrap-react-and-node",
+  "title": {
+    "en": "11.3 Sample Responsive WAD with Bootstrap/React and Node",
+    "zh": "11.3 使用 Bootstrap/React 和 Node 的响应式 Web 应用开发示例"
+  },
+  "chapter": "",
+  "chapter_title": "11 Web Applications Development",
+  "unit": "Building Modern End-to-End Solutions to Business and Social Problems",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/11-3-sample-responsive-wad-with-bootstrap-react-and-node",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-3-sample-responsive-wad-with-bootstrap-react-and-node",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.3 Sample Responsive WAD with Bootstrap/React and Node</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.3 使用 Bootstrap/React 和 Node 的响应式 Web 应用开发示例</span></h2>",
+      "text_en": " 11.3 Sample Responsive WAD with Bootstrap/React and Node",
+      "text_zh": "11.3 使用 Bootstrap/React 和 Node 的响应式 Web 应用开发示例"
+    },
+    {
+      "id": "page_f769f935-4b97-4e78-861a-80b5a6282bc5_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_f769f935-4b97-4e78-861a-80b5a6282bc5_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Sample Responsive WAD with Bootstrap/React and Node</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_f769f935-4b97-4e78-861a-80b5a6282bc5_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">使用 Bootstrap/React 和 Node 的响应式 Web 应用开发示例</span></h2>",
+      "text_en": "11.3 Sample Responsive WAD with Bootstrap/React and Node",
+      "text_zh": "11.3 使用 Bootstrap/React 和 Node 的响应式 Web 应用开发示例"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n  <li>Create a Todo web application with Bootstrap, React, and Node</li>\n  <li>Create a Node back end</li>\n  <li>Build the controller</li>\n  <li>Set up the REST API</li>\n  <li>Create the React front end</li>\n  <li>Connect the React front end to the Node back end</li></ul>",
+      "zh": "<ul id=\"list-00001\">\n <li>使用 Bootstrap、React 和 Node 创建 Todo Web 应用</li>\n <li>创建 Node 后端</li>\n <li>构建控制器</li>\n <li>设置 REST API</li>\n <li>创建 React 前端</li>\n <li>将 React 前端连接到 Node 后端</li></ul>",
+      "text_en": "Create a Todo web application with Bootstrap, React, and Node Create a Node back end Build the controller Set up the REST API Create the React front end Connect the React front end to the Node back end",
+      "text_zh": "使用 Bootstrap、React 和 Node 创建 Todo Web 应用 创建 Node 后端 构建控制器 设置 REST API 创建 React 前端 将 React 前端连接到 Node 后端"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In the previous section, you created a simple Todo application using Bootstrap and Django. In this section, you will continue to use Bootstrap to create another simple Todo application. But instead of working with Django, you will use React and Node. <span data-type=\"term\" id=\"term-00001\" group-by=\"R\">React</span>, or React.js, is a JavaScript library popular to build user interfaces. <span data-type=\"term\" id=\"term-00002\" group-by=\"N\">Node</span>, or Node.js, is a JavaScript runtime environment that provides users with the tools to develop web applications, as well as servers, scripts, and command-line tools.</p>",
+      "zh": "<p id=\"para-00002\">上一节中，你使用 Bootstrap 和 Django 创建了一个简单的 Todo 应用。本节将继续使用 Bootstrap 创建另一个简单的 Todo 应用，但改用 React 与 Node 而非 Django。<span data-type=\"term\" id=\"term-00001\" group-by=\"R\">React</span>（或 React.js）是广受欢迎的用于构建用户界面的 JavaScript 库。<span data-type=\"term\" id=\"term-00002\" group-by=\"N\">Node</span>（或 Node.js）是 JavaScript 运行时环境，为用户提供开发 Web 应用、服务器、脚本和命令行工具的能力。</p>",
+      "text_en": "In the previous section, you created a simple Todo application using Bootstrap and Django. In this section, you will continue to use Bootstrap to create another simple Todo application. But instead of working with Django, you will use React and Node. React , or React.js, is a JavaScript library popular to build user interfaces. Node , or Node.js, is a JavaScript runtime environment that provides users with the tools to develop web applications, as well as servers, scripts, and command-line tools.",
+      "text_zh": "上一节中，你使用 Bootstrap 和 Django 创建了一个简单的 Todo 应用。本节将继续使用 Bootstrap 创建另一个简单的 Todo 应用，但改用 React 与 Node 而非 Django。 React （或 React.js）是广受欢迎的用于构建用户界面的 JavaScript 库。 Node （或 Node.js）是 JavaScript 运行时环境，为用户提供开发 Web 应用、服务器、脚本和命令行工具的能力。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating a Todo Web Application with Bootstrap and React and Node</h3>",
+      "zh": "<h3 data-type=\"title\">Creating a Todo Web Application with Bootstrap and React and Node</h3>",
+      "text_en": "Creating a Todo Web Application with Bootstrap and React and Node",
+      "text_zh": "Creating a Todo Web Application with Bootstrap and React and Node"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Prerequisites</h3>",
+      "zh": "<h3 data-type=\"title\">Prerequisites</h3>",
+      "text_en": "Prerequisites",
+      "text_zh": "Prerequisites"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating the Node Back End</h3>",
+      "zh": "<h3 data-type=\"title\">Creating the Node Back End</h3>",
+      "text_en": "Creating the Node Back End",
+      "text_zh": "Creating the Node Back End"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Several steps are needed to build the Node application back end required for the Todo application. This section will explain each of these steps.</p>",
+      "zh": "<p id=\"para-00005\">构建 Todo 应用所需的 Node 应用后端需要若干步骤，本节将逐一说明。</p>",
+      "text_en": "Several steps are needed to build the Node application back end required for the Todo application. This section will explain each of these steps.",
+      "text_zh": "构建 Todo 应用所需的 Node 应用后端需要若干步骤，本节将逐一说明。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating the Node App</h4>",
+      "zh": "<h4 data-type=\"title\">Creating the Node App</h4>",
+      "text_en": "Creating the Node App",
+      "text_zh": "Creating the Node App"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Before you can create the Todo application back end, you should create a Node app. To accomplish this, create the directory nodebackend/ and navigate into it. Next, run the following command to initialize the Node application:</p>",
+      "zh": "<p id=\"para-00007\">创建 Todo 应用后端之前，应先创建一个 Node 应用。为此，创建 nodebackend/ 目录并进入其中，然后运行以下命令初始化 Node 应用：</p>",
+      "text_en": "Before you can create the Todo application back end, you should create a Node app. To accomplish this, create the directory nodebackend/ and navigate into it. Next, run the following command to initialize the Node application:",
+      "text_zh": "创建 Todo 应用后端之前，应先创建一个 Node 应用。为此，创建 nodebackend/ 目录并进入其中，然后运行以下命令初始化 Node 应用："
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">After running this command, follow the prompt, which is highlighted in <a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 11.30\">Figure 11.30</a>.</p>",
+      "zh": "<p id=\"para-00008\">运行该命令后，按<a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 11.30\">图 11.30</a>突出显示的提示操作。</p>",
+      "text_en": "After running this command, follow the prompt, which is highlighted in Figure 11.30 .",
+      "text_zh": "运行该命令后，按 图 11.30 突出显示的提示操作。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of prompts for NodeJS.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of prompts for NodeJS.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0e4cfa1f95556b9dc31048f8ff8291b536ea417a\" data-media-type=\"image/jpeg\" alt=\"Screenshot of prompts for NodeJS.\" width=\"1100\" height=\"592\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0e4cfa1f95556b9dc31048f8ff8291b536ea417a\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.30</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This prompt appears when the Node application is initialized. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"初始化 Node 应用时会出现此提示。\">\n <button type=\"button\" aria-label=\"点击放大图片：初始化 Node 应用时会出现此提示。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0e4cfa1f95556b9dc31048f8ff8291b536ea417a\" data-media-type=\"image/jpeg\" alt=\"初始化 Node 应用时会出现此提示。\" width=\"1100\" height=\"592\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0e4cfa1f95556b9dc31048f8ff8291b536ea417a\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.30</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">初始化 Node 应用时会出现此提示。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.30 This prompt appears when the Node application is initialized. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.30 初始化 Node 应用时会出现此提示。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">After the Node application initialization is completed, a package.json file is generated, as shown in the following code.</p>",
+      "zh": "<p id=\"para-00009\">Node 应用初始化完成后，会生成 package.json 文件，如下列代码所示。</p>",
+      "text_en": "After the Node application initialization is completed, a package.json file is generated, as shown in the following code.",
+      "text_zh": "Node 应用初始化完成后，会生成 package.json 文件，如下列代码所示。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Setting Up the Express Web Server</h4>",
+      "zh": "<h4 data-type=\"title\">Setting Up the Express Web Server</h4>",
+      "text_en": "Setting Up the Express Web Server",
+      "text_zh": "Setting Up the Express Web Server"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">Once the Node application is initialized, the next step is to set up the Express <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"w\">web server</span>. To do this, use the following command to install Express, Mongoose (Mongoose is a library for MongoDB that is used to interact with MongoDB by facilitating the modeling of data as objects), and other dependent packages in the nodebackend/ directory:</p>",
+      "zh": "<p id=\"para-00010\">Node 应用初始化后，下一步是设置 Express <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"w\">Web 服务器</span>。为此，在 nodebackend/ 目录中使用以下命令安装 Express、Mongoose（Mongoose 是 MongoDB 的库，通过将数据建模为对象来简化与 MongoDB 的交互）及其他依赖包：</p>",
+      "text_en": "Once the Node application is initialized, the next step is to set up the Express web server . To do this, use the following command to install Express, Mongoose (Mongoose is a library for MongoDB that is used to interact with MongoDB by facilitating the modeling of data as objects), and other dependent packages in the nodebackend/ directory:",
+      "text_zh": "Node 应用初始化后，下一步是设置 Express Web 服务器 。为此，在 nodebackend/ 目录中使用以下命令安装 Express、Mongoose（Mongoose 是 MongoDB 的库，通过将数据建模为对象来简化与 MongoDB 的交互）及其他依赖包："
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Next, create the Express web server by going to the nodebackend/ directory, create the server.js file, and add the following code.</p>",
+      "zh": "<p id=\"para-00011\">接下来，进入 nodebackend/ 目录，创建 server.js 文件并添加以下代码，以创建 Express Web 服务器。</p>",
+      "text_en": "Next, create the Express web server by going to the nodebackend/ directory, create the server.js file, and add the following code.",
+      "text_zh": "接下来，进入 nodebackend/ 目录，创建 server.js 文件并添加以下代码，以创建 Express Web 服务器。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Once you use the code to import Express, you can build the REST APIs. The body-parser package is used to create and parse the request object. The cors package is used to serve as middleware for Express that enables CORS. The Express web server will run on port 8080 as the default port. Use the following command to start the server:</p>",
+      "zh": "<p id=\"para-00012\">使用代码导入 Express 后，即可构建 REST API。body-parser 包用于创建和解析请求对象，cors 包作为 Express 中间件用于启用 CORS。Express Web 服务器默认运行在 8080 端口。使用以下命令启动服务器：</p>",
+      "text_en": "Once you use the code to import Express, you can build the REST APIs. The body-parser package is used to create and parse the request object. The cors package is used to serve as middleware for Express that enables CORS. The Express web server will run on port 8080 as the default port. Use the following command to start the server:",
+      "text_zh": "使用代码导入 Express 后，即可构建 REST API。body-parser 包用于创建和解析请求对象，cors 包作为 Express 中间件用于启用 CORS。Express Web 服务器默认运行在 8080 端口。使用以下命令启动服务器："
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">In a browser, navigate to <a href=\"http://localhost:8080/\" aria-label=\"Go to http://localhost:8080/\" data-bare-link=\"true\">http://localhost:8080/</a>. The following page shown in <a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 11.31\">Figure 11.31</a> renders.</p>",
+      "zh": "<p id=\"para-00013\">在浏览器中访问 <a href=\"http://localhost:8080/\" aria-label=\"前往 http://localhost:8080/\" data-bare-link=\"true\">http://localhost:8080/</a>，将呈现<a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 11.31\">图 11.31</a>所示页面。</p>",
+      "text_en": "In a browser, navigate to http://localhost:8080/ . The following page shown in Figure 11.31 renders.",
+      "text_zh": "在浏览器中访问 http://localhost:8080/ ，将呈现 图 11.31 所示页面。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of start page of Express web server.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of start page of Express web server.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/becdeba643cef521d5ec196be487f59c59a6866b\" data-media-type=\"image/jpeg\" alt=\"Screenshot of start page of Express web server.\" width=\"900\" height=\"279\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/becdeba643cef521d5ec196be487f59c59a6866b\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.31</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Once the Express web server is started, this page should appear at <a href=\"http://localhost:8080/\" aria-label=\"Go to http://localhost:8080/\" data-bare-link=\"true\">http://localhost:8080/</a>. (rendered in Node; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"启动 Express Web 服务器后，应在 http://localhost:8080/ 看到此页面。\">\n <button type=\"button\" aria-label=\"点击放大图片：启动 Express Web 服务器后，应在 http://localhost:8080/ 看到此页面。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/becdeba643cef521d5ec196be487f59c59a6866b\" data-media-type=\"image/jpeg\" alt=\"启动 Express Web 服务器后，应在 http://localhost:8080/ 看到此页面。\" width=\"900\" height=\"279\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/becdeba643cef521d5ec196be487f59c59a6866b\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.31</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">启动 Express Web 服务器后，应在 http://localhost:8080/ 看到此页面。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.31 Once the Express web server is started, this page should appear at http://localhost:8080/ . (rendered in Node; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.31 启动 Express Web 服务器后，应在 http://localhost:8080/ 看到此页面。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Configuring the MongoDB Database and Mongoose</h4>",
+      "zh": "<h4 data-type=\"title\">Configuring the MongoDB Database and Mongoose</h4>",
+      "text_en": "Configuring the MongoDB Database and Mongoose",
+      "text_zh": "Configuring the MongoDB Database and Mongoose"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">After the Express web server is created, the next step is to configure the MongoDB database and Mongoose. To do this, in the nodebackend/ directory, create the config/ directory. Then, in the config/ directory, create the file db.config.js and add the following code. This specifies the database connection URL to the MongoDB database.</p>",
+      "zh": "<p id=\"para-00014\">创建 Express Web 服务器后，下一步是配置 MongoDB 数据库与 Mongoose。为此，在 nodebackend/ 目录中创建 config/ 目录，再在其中创建 db.config.js 文件并添加以下代码，以指定到 MongoDB 数据库的连接 URL。</p>",
+      "text_en": "After the Express web server is created, the next step is to configure the MongoDB database and Mongoose. To do this, in the nodebackend/ directory, create the config/ directory. Then, in the config/ directory, create the file db.config.js and add the following code. This specifies the database connection URL to the MongoDB database.",
+      "text_zh": "创建 Express Web 服务器后，下一步是配置 MongoDB 数据库与 Mongoose。为此，在 nodebackend/ 目录中创建 config/ 目录，再在其中创建 db.config.js 文件并添加以下代码，以指定到 MongoDB 数据库的连接 URL。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Once the MongoDB connection URL is configured, the next step is to add code to connect to the database using Mongoose. To do this, in the nodebackend/ directory, create the models/ directory. In the models/ directory, create the index.js file and add the following.</p>",
+      "zh": "<p id=\"para-00015\">配置好 MongoDB 连接 URL 后，下一步是添加使用 Mongoose 连接数据库的代码。为此，在 nodebackend/ 目录中创建 models/ 目录，并在其中创建 index.js 文件，添加以下内容。</p>",
+      "text_en": "Once the MongoDB connection URL is configured, the next step is to add code to connect to the database using Mongoose. To do this, in the nodebackend/ directory, create the models/ directory. In the models/ directory, create the index.js file and add the following.",
+      "text_zh": "配置好 MongoDB 连接 URL 后，下一步是添加使用 Mongoose 连接数据库的代码。为此，在 nodebackend/ 目录中创建 models/ 目录，并在其中创建 index.js 文件，添加以下内容。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Next, the nodebackend/server.js file needs to be updated to enable the Express web server to establish a connection with the MongoDB. The code for this is shown in the following snippet.</p>",
+      "zh": "<p id=\"para-00016\">接下来，需要更新 nodebackend/server.js 文件，使 Express Web 服务器能够与 MongoDB 建立连接，代码如下片段所示。</p>",
+      "text_en": "Next, the nodebackend/server.js file needs to be updated to enable the Express web server to establish a connection with the MongoDB. The code for this is shown in the following snippet.",
+      "text_zh": "接下来，需要更新 nodebackend/server.js 文件，使 Express Web 服务器能够与 MongoDB 建立连接，代码如下片段所示。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Once the database connection code is completed, the next step is to create the Mongoose model. To do this, in the nodebackend/models/ directory, create the file todo.model.js and add the following code. This code defines a Mongoose schema for the todos model, which results in the creation of a todos collection in the MongoDB database.</p>",
+      "zh": "<p id=\"para-00017\">完成数据库连接代码后，下一步是创建 Mongoose 模型。为此，在 nodebackend/models/ 目录中创建 todo.model.js 文件并添加以下代码。该代码为 todos 模型定义 Mongoose 模式，从而在 MongoDB 数据库中创建 todos 集合。</p>",
+      "text_en": "Once the database connection code is completed, the next step is to create the Mongoose model. To do this, in the nodebackend/models/ directory, create the file todo.model.js and add the following code. This code defines a Mongoose schema for the todos model, which results in the creation of a todos collection in the MongoDB database.",
+      "text_zh": "完成数据库连接代码后，下一步是创建 Mongoose 模型。为此，在 nodebackend/models/ 目录中创建 todo.model.js 文件并添加以下代码。该代码为 todos 模型定义 Mongoose 模式，从而在 MongoDB 数据库中创建 todos 集合。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Building the Controller</h3>",
+      "zh": "<h3 data-type=\"title\">Building the Controller</h3>",
+      "text_en": "Building the Controller",
+      "text_zh": "Building the Controller"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">The next step is to build the controller. The controller contains code that calls the Mongoose CRUD functions to interact with the MongoDB database. To build the controller, in the nodebackend/ directory, create the controllers/ directory. Then, in the controllers/ directory, create the file todo.controller.js and add the code as shown. The code implements the CRUD functions create, findAll, findOne, update, delete, and deleteAll.</p>",
+      "zh": "<p id=\"para-00018\">下一步是构建控制器。控制器包含调用 Mongoose CRUD 函数以与 MongoDB 数据库交互的代码。为此，在 nodebackend/ 目录中创建 controllers/ 目录，在其中创建 todo.controller.js 文件并添加所示代码，实现 create、findAll、findOne、update、delete 与 deleteAll 等 CRUD 函数。</p>",
+      "text_en": "The next step is to build the controller. The controller contains code that calls the Mongoose CRUD functions to interact with the MongoDB database. To build the controller, in the nodebackend/ directory, create the controllers/ directory. Then, in the controllers/ directory, create the file todo.controller.js and add the code as shown. The code implements the CRUD functions create, findAll, findOne, update, delete, and deleteAll.",
+      "text_zh": "下一步是构建控制器。控制器包含调用 Mongoose CRUD 函数以与 MongoDB 数据库交互的代码。为此，在 nodebackend/ 目录中创建 controllers/ 目录，在其中创建 todo.controller.js 文件并添加所示代码，实现 create、findAll、findOne、update、delete 与 deleteAll 等 CRUD 函数。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Set Up the REST API</h3>",
+      "zh": "<h3 data-type=\"title\">Set Up the REST API</h3>",
+      "text_en": "Set Up the REST API",
+      "text_zh": "Set Up the REST API"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Once the controller is built, the next step is to set up the REST API. A client will send HTTP requests (e.g., GET, POST, PUT, and DELETE) to the REST API endpoints that determine how the server will manage these requests and provide a response. To do this, routes for the REST API are first defined. In the nodebackend/ directory, create the routes/ directory. In the routes/ directory, create the file todo.routes.js and add the following code. In this code, the routes require access to the CRUD functions declared in the controller.</p>",
+      "zh": "<p id=\"para-00019\">构建控制器后，下一步是设置 REST API。客户端向 REST API 端点发送 HTTP 请求（如 GET、POST、PUT 和 DELETE），端点决定服务器如何处理请求并返回响应。为此，先定义 REST API 的路由：在 nodebackend/ 目录中创建 routes/ 目录，在其中创建 todo.routes.js 文件并添加以下代码，这些路由需要访问控制器中声明的 CRUD 函数。</p>",
+      "text_en": "Once the controller is built, the next step is to set up the REST API. A client will send HTTP requests (e.g., GET, POST, PUT, and DELETE) to the REST API endpoints that determine how the server will manage these requests and provide a response. To do this, routes for the REST API are first defined. In the nodebackend/ directory, create the routes/ directory. In the routes/ directory, create the file todo.routes.js and add the following code. In this code, the routes require access to the CRUD functions declared in the controller.",
+      "text_zh": "构建控制器后，下一步是设置 REST API。客户端向 REST API 端点发送 HTTP 请求（如 GET、POST、PUT 和 DELETE），端点决定服务器如何处理请求并返回响应。为此，先定义 REST API 的路由：在 nodebackend/ 目录中创建 routes/ 目录，在其中创建 todo.routes.js 文件并添加以下代码，这些路由需要访问控制器中声明的 CRUD 函数。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">The next step is to update nodebackend/server.js to import the routes shown in the following code.</p>",
+      "zh": "<p id=\"para-00020\">下一步是更新 nodebackend/server.js 以导入以下代码所示的路由。</p>",
+      "text_en": "The next step is to update nodebackend/server.js to import the routes shown in the following code.",
+      "text_zh": "下一步是更新 nodebackend/server.js 以导入以下代码所示的路由。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">The next step is to run the Express web server to test the CRUD functions and interact with the MongoDB database. To do this, run the following command:</p>",
+      "zh": "<p id=\"para-00021\">下一步是运行 Express Web 服务器以测试 CRUD 函数并与 MongoDB 数据库交互。为此，运行以下命令：</p>",
+      "text_en": "The next step is to run the Express web server to test the CRUD functions and interact with the MongoDB database. To do this, run the following command:",
+      "text_zh": "下一步是运行 Express Web 服务器以测试 CRUD 函数并与 MongoDB 数据库交互。为此，运行以下命令："
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">To test the REST API, use <span data-type=\"term\" id=\"term-00004\" group-by=\"P\">Postman</span>, which is an API platform testing tool that can be used as a client. To accomplish this, follow these steps:</p>",
+      "zh": "<p id=\"para-00023\">要测试 REST API，可使用 <span data-type=\"term\" id=\"term-00004\" group-by=\"P\">Postman</span>——一种可用作客户端的 API 平台测试工具。请按以下步骤操作：</p>",
+      "text_en": "To test the REST API, use Postman , which is an API platform testing tool that can be used as a client. To accomplish this, follow these steps:",
+      "text_zh": "要测试 REST API，可使用 Postman ——一种可用作客户端的 API 平台测试工具。请按以下步骤操作："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n  <li>Install and launch Postman.</li>\n  <li>Select POST as the request method.</li>\n  <li>Enter the URL <a href=\"http://localhost:8080/api/todos\" aria-label=\"Go to http://localhost:8080/api/todos\" data-bare-link=\"true\">http://localhost:8080/api/todos</a> to test creating a todo item.</li>\n  <li>In the data input frame, select “Body.”</li>\n  <li>Select “raw” and “JSON” for the data format.</li>\n  <li>Enter a JSON object representing a todo item to be created as shown.</li>\n  <li>Click Send.</li></ul>",
+      "zh": "<ul id=\"list-00002\">\n <li>安装并启动 Postman。</li>\n <li>选择 POST 作为请求方法。</li>\n <li>输入 URL <a href=\"http://localhost:8080/api/todos\" aria-label=\"前往 http://localhost:8080/api/todos\" data-bare-link=\"true\">http://localhost:8080/api/todos</a> 以测试创建待办事项。</li>\n <li>在数据输入区域选择“Body”。</li>\n <li>为数据格式选择“raw”和“JSON”。</li>\n <li>按所示输入表示待创建待办事项的 JSON 对象。</li>\n <li>点击 Send。</li></ul>",
+      "text_en": "Install and launch Postman. Select POST as the request method. Enter the URL http://localhost:8080/api/todos to test creating a todo item. In the data input frame, select “Body.” Select “raw” and “JSON” for the data format. Enter a JSON object representing a todo item to be created as shown. Click Send.",
+      "text_zh": "安装并启动 Postman。 选择 POST 作为请求方法。 输入 URL http://localhost:8080/api/todos 以测试创建待办事项。 在数据输入区域选择“Body”。 为数据格式选择“raw”和“JSON”。 按所示输入表示待创建待办事项的 JSON 对象。 点击 Send。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Creating the React Front End</h3>",
+      "zh": "<h3 data-type=\"title\">Creating the React Front End</h3>",
+      "text_en": "Creating the React Front End",
+      "text_zh": "Creating the React Front End"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Once you complete these steps and have the back end of the Todo web application up and running, the next step is to implement the front end using React. This section will outline the steps to accomplish this.</p>",
+      "zh": "<p id=\"para-00025\">完成上述步骤并使 Todo Web 应用后端正常运行后，下一步是使用 React 实现前端，本节将概述具体步骤。</p>",
+      "text_en": "Once you complete these steps and have the back end of the Todo web application up and running, the next step is to implement the front end using React. This section will outline the steps to accomplish this.",
+      "text_zh": "完成上述步骤并使 Todo Web 应用后端正常运行后，下一步是使用 React 实现前端，本节将概述具体步骤。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Creating the React App</h4>",
+      "zh": "<h4 data-type=\"title\">Creating the React App</h4>",
+      "text_en": "Creating the React App",
+      "text_zh": "Creating the React App"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">To create the React app, the first step is to run the following command. This should be done in a directory that is outside and separate from the nodebackend/ directory.</p>",
+      "zh": "<p id=\"para-00027\">要创建 React 应用，第一步是运行以下命令，且应在 nodebackend/ 目录之外、与其分离的目录中执行。</p>",
+      "text_en": "To create the React app, the first step is to run the following command. This should be done in a directory that is outside and separate from the nodebackend/ directory.",
+      "text_zh": "要创建 React 应用，第一步是运行以下命令，且应在 nodebackend/ 目录之外、与其分离的目录中执行。"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Once you run the command, it will generate the React application files in the reactfrontend/ directory, which is shown in <a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 11.32\">Figure 11.32</a>.</p>",
+      "zh": "<p id=\"para-00028\">运行命令后，会在 reactfrontend/ 目录中生成 React 应用文件，如<a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 11.32\">图 11.32</a>所示。</p>",
+      "text_en": "Once you run the command, it will generate the React application files in the reactfrontend/ directory, which is shown in Figure 11.32 .",
+      "text_zh": "运行命令后，会在 reactfrontend/ 目录中生成 React 应用文件，如 图 11.32 所示。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"List of ReactJS application files in reactfrontend.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of List of ReactJS application files in reactfrontend.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/173a34cdebfaf1274f19f12473526b4f38a39e6d\" data-media-type=\"image/jpeg\" alt=\"List of ReactJS application files in reactfrontend.\" width=\"238\" height=\"555\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/173a34cdebfaf1274f19f12473526b4f38a39e6d\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.32</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This shows the React application files in the reactfrontend/ directory. (rendered in React by Meta Open Source; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"图中显示 reactfrontend/ 目录中的 React 应用文件。\">\n <button type=\"button\" aria-label=\"点击放大图片：图中显示 reactfrontend/ 目录中的 React 应用文件。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/173a34cdebfaf1274f19f12473526b4f38a39e6d\" data-media-type=\"image/jpeg\" alt=\"图中显示 reactfrontend/ 目录中的 React 应用文件。\" width=\"238\" height=\"555\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/173a34cdebfaf1274f19f12473526b4f38a39e6d\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.32</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">图中显示 reactfrontend/ 目录中的 React 应用文件。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.32 This shows the React application files in the reactfrontend/ directory. (rendered in React by Meta Open Source; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.32 图中显示 reactfrontend/ 目录中的 React 应用文件。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">The next step is to navigate into the reactfrontend/ directory and launch the React application to confirm the React front-end application was created successfully. At this point, this application is not connecting to the Node back end, so it launches a default React page. Run the command, which will automatically launch a browser page to <a href=\"http://localhost:3000\" aria-label=\"Go to http://localhost:3000\" data-bare-link=\"true\">http://localhost:3000</a>.</p>",
+      "zh": "<p id=\"para-00029\">下一步进入 reactfrontend/ 目录并启动 React 应用，以确认 React 前端应用已成功创建。此时该应用尚未连接 Node 后端，因此会启动默认 React 页面。运行命令后将自动在浏览器中打开 <a href=\"http://localhost:3000\" aria-label=\"前往 http://localhost:3000\" data-bare-link=\"true\">http://localhost:3000</a>。</p>",
+      "text_en": "The next step is to navigate into the reactfrontend/ directory and launch the React application to confirm the React front-end application was created successfully. At this point, this application is not connecting to the Node back end, so it launches a default React page. Run the command, which will automatically launch a browser page to http://localhost:3000 .",
+      "text_zh": "下一步进入 reactfrontend/ 目录并启动 React 应用，以确认 React 前端应用已成功创建。此时该应用尚未连接 Node 后端，因此会启动默认 React 页面。运行命令后将自动在浏览器中打开 http://localhost:3000 。"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">You will see the following, as illustrated in <a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 11.33\">Figure 11.33</a>.</p>",
+      "zh": "<p id=\"para-00030\">你将看到<a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 11.33\">图 11.33</a>所示内容。</p>",
+      "text_en": "You will see the following, as illustrated in Figure 11.33 .",
+      "text_zh": "你将看到 图 11.33 所示内容。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of start page of ReactJS front-end application.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of start page of ReactJS front-end application.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fc8814973b127ec0920a9c6f02b66bd3f72fbe39\" data-media-type=\"image/jpeg\" alt=\"Screenshot of start page of ReactJS front-end application.\" width=\"900\" height=\"465\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fc8814973b127ec0920a9c6f02b66bd3f72fbe39\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.33</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">When the React front-end application is created successfully, this page launches at <a href=\"http://localhost:3000\" aria-label=\"Go to http://localhost:3000\" data-bare-link=\"true\">http://localhost:3000</a>. (credit: React by Meta Open Source)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"React 前端应用创建成功后，会在 http://localhost:3000 打开此页面（React 由 Meta Open Source 提供）。\">\n <button type=\"button\" aria-label=\"点击放大图片：React 前端应用创建成功后，会在 http://localhost:3000 打开此页面（React 由 Meta Open Source 提供）。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fc8814973b127ec0920a9c6f02b66bd3f72fbe39\" data-media-type=\"image/jpeg\" alt=\"React 前端应用创建成功后，会在 http://localhost:3000 打开此页面（React 由 Meta Open Source 提供）。\" width=\"900\" height=\"465\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fc8814973b127ec0920a9c6f02b66bd3f72fbe39\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.33</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">React 前端应用创建成功后，会在 http://localhost:3000 打开此页面（React 由 Meta Open Source 提供）。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.33 When the React front-end application is created successfully, this page launches at http://localhost:3000 . (credit: React by Meta Open Source)",
+      "text_zh": "图 11.33 React 前端应用创建成功后，会在 http://localhost:3000 打开此页面（React 由 Meta Open Source 提供）。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Installing Bootstrap and Other Dependencies</h4>",
+      "zh": "<h4 data-type=\"title\">Installing Bootstrap and Other Dependencies</h4>",
+      "text_en": "Installing Bootstrap and Other Dependencies",
+      "text_zh": "Installing Bootstrap and Other Dependencies"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">The next step is to install the packages for bootstrap and reactstrap, which are necessary to use Bootstrap in a React app. To do this, in the reactfrontend/ directory, run the following commands:</p>",
+      "zh": "<p id=\"para-00031\">下一步是安装 bootstrap 与 reactstrap 包，这是在 React 应用中使用 Bootstrap 所必需的。为此，在 reactfrontend/ 目录中运行以下命令：</p>",
+      "text_en": "The next step is to install the packages for bootstrap and reactstrap, which are necessary to use Bootstrap in a React app. To do this, in the reactfrontend/ directory, run the following commands:",
+      "text_zh": "下一步是安装 bootstrap 与 reactstrap 包，这是在 React 应用中使用 Bootstrap 所必需的。为此，在 reactfrontend/ 目录中运行以下命令："
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\" class=\"has-noteref\">Next, import the Bootstrap<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 4\" data-type=\"footnote-link\">4</a></sup> CSS file into the React application. To do this, open reactfrontend/src/index.js and add the following Bootstrap import.</p>",
+      "zh": "<p id=\"para-00032\" class=\"has-noteref\">接下来，将 Bootstrap<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#foot-00001\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"前往 4\" data-type=\"footnote-link\">4</a></sup> CSS 文件导入 React 应用。为此，打开 reactfrontend/src/index.js 并添加以下 Bootstrap 导入语句。</p>",
+      "text_en": "Next, import the Bootstrap 4 CSS file into the React application. To do this, open reactfrontend/src/index.js and add the following Bootstrap import.",
+      "text_zh": "接下来，将 Bootstrap 4 CSS 文件导入 React 应用。为此，打开 reactfrontend/src/index.js 并添加以下 Bootstrap 导入语句。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Create the React Components</h4>",
+      "zh": "<h4 data-type=\"title\">Create the React Components</h4>",
+      "text_en": "Create the React Components",
+      "text_zh": "Create the React Components"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">The next step is to create the React components. The React user interface is rendered from the reactfrontend/src/App.js component. The reactfrontend/src/App.js file is generated when the React application is created. This is the main component of the React application, and all other components are added to the reactfrontend/src/App.js component. A few imports are added to the reactfrontend/src/App.js file, as shown in the following code. This includes an import for App.css. Customized CSS rules are added to reactfrontend/src/App.css.</p>",
+      "zh": "<p id=\"para-00033\">下一步是创建 React 组件。React 用户界面由 reactfrontend/src/App.js 组件渲染，该文件在创建 React 应用时生成，是 React 应用的主组件，其他所有组件都添加到其中。如以下代码所示，reactfrontend/src/App.js 文件中添加了若干导入，包括对 App.css 的导入；自定义 CSS 规则则添加到 reactfrontend/src/App.css 中。</p>",
+      "text_en": "The next step is to create the React components. The React user interface is rendered from the reactfrontend/src/App.js component. The reactfrontend/src/App.js file is generated when the React application is created. This is the main component of the React application, and all other components are added to the reactfrontend/src/App.js component. A few imports are added to the reactfrontend/src/App.js file, as shown in the following code. This includes an import for App.css. Customized CSS rules are added to reactfrontend/src/App.css.",
+      "text_zh": "下一步是创建 React 组件。React 用户界面由 reactfrontend/src/App.js 组件渲染，该文件在创建 React 应用时生成，是 React 应用的主组件，其他所有组件都添加到其中。如以下代码所示，reactfrontend/src/App.js 文件中添加了若干导入，包括对 App.css 的导入；自定义 CSS 规则则添加到 reactfrontend/src/App.css 中。"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">To compare with the Django web application in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" class=\"autogenerated-content\" aria-label=\"Go to 11.2 Sample Responsive WAD with Bootstrap and Django\" data-page-slug=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" data-page-uuid=\"47911824-16c4-4648-b758-5a19d94fd39c\" data-page-fragment=\"\">11.2 Sample Responsive WAD with Bootstrap and Django</a>, customized CSS rules were added to the style.css file in the static/ directory, as described in <a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" aria-label=\"Go to Creating the Templates\" data-page-slug=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" data-page-uuid=\"47911824-16c4-4648-b758-5a19d94fd39c\" data-page-fragment=\"sect-00014\">Creating the Templates</a>.</p>",
+      "zh": "<p id=\"para-00034\">与<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" class=\"autogenerated-content\" aria-label=\"前往 11.2 使用 Bootstrap 和 Django 的响应式 Web 应用开发示例\" data-page-slug=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" data-page-uuid=\"47911824-16c4-4648-b758-5a19d94fd39c\" data-page-fragment=\"\">11.2 使用 Bootstrap 和 Django 的响应式 Web 应用开发示例</a>相比，如<a href=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" aria-label=\"前往创建模板\" data-page-slug=\"11-2-sample-responsive-wad-with-bootstrap-and-django\" data-page-uuid=\"47911824-16c4-4648-b758-5a19d94fd39c\" data-page-fragment=\"sect-00014\">创建模板</a>所述，自定义 CSS 规则被加入 static/ 目录的 style.css 文件中。</p>",
+      "text_en": "To compare with the Django web application in 11.2 Sample Responsive WAD with Bootstrap and Django , customized CSS rules were added to the style.css file in the static/ directory, as described in Creating the Templates .",
+      "text_zh": "与 11.2 使用 Bootstrap 和 Django 的响应式 Web 应用开发示例 相比，如 创建模板 所述，自定义 CSS 规则被加入 static/ 目录的 style.css 文件中。"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Next, look at the following code, which shows App is a class component that extends React’s Component class. All state data is added to the this.state variable in the constructor.</p>",
+      "zh": "<p id=\"para-00035\">接下来看以下代码，它展示 App 是继承 React Component 类的类组件，所有状态数据都在构造函数中添加到 this.state 变量。</p>",
+      "text_en": "Next, look at the following code, which shows App is a class component that extends React’s Component class. All state data is added to the this.state variable in the constructor.",
+      "text_zh": "接下来看以下代码，它展示 App 是继承 React Component 类的类组件，所有状态数据都在构造函数中添加到 this.state 变量。"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">The next code snippet shows that every class component must include a <code data-type=\"code\" class=\"javascript inline-code\" data-lang=\"javascript\">render()</code> function. This function returns the components that construct the user interface for the Todo web application.</p>",
+      "zh": "<p id=\"para-00036\">下一段代码说明每个类组件都必须包含 <code data-type=\"code\" class=\"javascript inline-code\" data-lang=\"javascript\">render()</code> 函数，该函数返回构建 Todo Web 应用用户界面的组件。</p>",
+      "text_en": "The next code snippet shows that every class component must include a render() function. This function returns the components that construct the user interface for the Todo web application.",
+      "text_zh": "下一段代码说明每个类组件都必须包含 render() 函数，该函数返回构建 Todo Web 应用用户界面的组件。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Connecting the React Front End to the Node Back End</h3>",
+      "zh": "<h3 data-type=\"title\">Connecting the React Front End to the Node Back End</h3>",
+      "text_en": "Connecting the React Front End to the Node Back End",
+      "text_zh": "Connecting the React Front End to the Node Back End"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">The final step to create the Todo web application is to configure the React application so it can make requests to the API endpoints of the Node application. The React application uses Axios to fetch data by making requests to a given endpoint. To install Axios, run the following command in the reactfrontend/ directory:</p>",
+      "zh": "<p id=\"para-00037\">创建 Todo Web 应用的最后一步是配置 React 应用，使其能够向 Node 应用的 API 端点发送请求。React 应用使用 Axios 向给定端点请求数据。要安装 Axios，请在 reactfrontend/ 目录中运行以下命令：</p>",
+      "text_en": "The final step to create the Todo web application is to configure the React application so it can make requests to the API endpoints of the Node application. The React application uses Axios to fetch data by making requests to a given endpoint. To install Axios, run the following command in the reactfrontend/ directory:",
+      "text_zh": "创建 Todo Web 应用的最后一步是配置 React 应用，使其能够向 Node 应用的 API 端点发送请求。React 应用使用 Axios 向给定端点请求数据。要安装 Axios，请在 reactfrontend/ 目录中运行以下命令："
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">Next, add a proxy to the Node application. The proxy will help tunnel API requests from the React application to <a href=\"http://localhost:8080\" aria-label=\"Go to http://localhost:8080\" data-bare-link=\"true\">http://localhost:8080</a> where the Node application will receive and handle the requests. To do this, open the reactfrontend/package.json file and add the following proxy.</p>",
+      "zh": "<p id=\"para-00038\">接下来，为 Node 应用添加代理。代理有助于将 API 请求从 React 应用隧道转发到 <a href=\"http://localhost:8080\" aria-label=\"前往 http://localhost:8080\" data-bare-link=\"true\">http://localhost:8080</a>，由 Node 应用接收并处理这些请求。为此，打开 reactfrontend/package.json 文件并添加以下代理配置。</p>",
+      "text_en": "Next, add a proxy to the Node application. The proxy will help tunnel API requests from the React application to http://localhost:8080 where the Node application will receive and handle the requests. To do this, open the reactfrontend/package.json file and add the following proxy.",
+      "text_zh": "接下来，为 Node 应用添加代理。代理有助于将 API 请求从 React 应用隧道转发到 http://localhost:8080 ，由 Node 应用接收并处理这些请求。为此，打开 reactfrontend/package.json 文件并添加以下代理配置。"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">The next step is to create a service on the front end to send HTTP requests to the back end. This process uses Axios and is similar to how routes were created on the back-end side. The service will export CRUD functions and a finder method to interact with the MongoDB database. To do this, in the reactfrontend/ directory, create the services/ directory. Then, in the services/ directory, create the tile TodoService.js and add the following code.</p>",
+      "zh": "<p id=\"para-00039\">下一步是在前端创建一个服务，用于向后端发送 HTTP 请求。此过程使用 Axios，与后端创建路由的方式类似。该服务将导出 CRUD 函数与查找方法，以与 MongoDB 数据库交互。为此，在 reactfrontend/ 目录中创建 services/ 目录，再在其中创建 TodoService.js 文件并添加以下代码。</p>",
+      "text_en": "The next step is to create a service on the front end to send HTTP requests to the back end. This process uses Axios and is similar to how routes were created on the back-end side. The service will export CRUD functions and a finder method to interact with the MongoDB database. To do this, in the reactfrontend/ directory, create the services/ directory. Then, in the services/ directory, create the tile TodoService.js and add the following code.",
+      "text_zh": "下一步是在前端创建一个服务，用于向后端发送 HTTP 请求。此过程使用 Axios，与后端创建路由的方式类似。该服务将导出 CRUD 函数与查找方法，以与 MongoDB 数据库交互。为此，在 reactfrontend/ 目录中创建 services/ 目录，再在其中创建 TodoService.js 文件并添加以下代码。"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\">Finally, to complete this step, update reactfrontend/App.js to the following to call the services.</p>",
+      "zh": "<p id=\"para-00040\">最后，将 reactfrontend/App.js 更新如下以调用这些服务。</p>",
+      "text_en": "Finally, to complete this step, update reactfrontend/App.js to the following to call the services.",
+      "text_zh": "最后，将 reactfrontend/App.js 更新如下以调用这些服务。"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">Once this is completed, run both the Express <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"w\">web server</span> and the React app using the following commands:</p>",
+      "zh": "<p id=\"para-00041\">完成后，使用以下命令同时运行 Express <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"w\">Web 服务器</span>与 React 应用：</p>",
+      "text_en": "Once this is completed, run both the Express web server and the React app using the following commands:",
+      "text_zh": "完成后，使用以下命令同时运行 Express Web 服务器 与 React 应用："
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">When this is done, use the form shown in <a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 11.34\">Figure 11.34</a> to create a new todo item.</p>",
+      "zh": "<p id=\"para-00042\">完成后，使用<a href=\"11-3-sample-responsive-wad-with-bootstrap-react-and-node#fig-00006\" class=\"autogenerated-content\" aria-label=\"查看图 11.34\">图 11.34</a>所示表单创建新的待办事项。</p>",
+      "text_en": "When this is done, use the form shown in Figure 11.34 to create a new todo item.",
+      "text_zh": "完成后，使用 图 11.34 所示表单创建新的待办事项。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"Screenshot of Todo List form to create items.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of Todo List form to create items.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7b1b6d2ae149c363702c9360f52d6a006382f742\" data-media-type=\"image/jpeg\" alt=\"Screenshot of Todo List form to create items.\" width=\"1300\" height=\"790\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7b1b6d2ae149c363702c9360f52d6a006382f742\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.34</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Once the Todo web application is created using Bootstrap with React and Node, this form can be used to create todo items. (rendered using Bootstrap, under MIT license copyrighted 2018 Twitter, with React by Meta Open Source and Node; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"使用 Bootstrap、React 和 Node 创建 Todo Web 应用后，可使用此表单创建待办事项（Bootstrap 依据 MIT 许可，© 2018 Twitter；React 由 Meta Open Source 提供；Node 渲染）。\">\n <button type=\"button\" aria-label=\"点击放大图片：使用 Bootstrap、React 和 Node 创建 Todo Web 应用后，可使用此表单创建待办事项（Bootstrap 依据 MIT 许可，© 2018 Twitter；React 由 Meta Open Source 提供；Node 渲染）。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7b1b6d2ae149c363702c9360f52d6a006382f742\" data-media-type=\"image/jpeg\" alt=\"使用 Bootstrap、React 和 Node 创建 Todo Web 应用后，可使用此表单创建待办事项（Bootstrap 依据 MIT 许可，© 2018 Twitter；React 由 Meta Open Source 提供；Node 渲染）。\" width=\"1300\" height=\"790\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7b1b6d2ae149c363702c9360f52d6a006382f742\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.34</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">使用 Bootstrap、React 和 Node 创建 Todo Web 应用后，可使用此表单创建待办事项（Bootstrap 依据 MIT 许可，© 2018 Twitter；React 由 Meta Open Source 提供；Node 渲染）。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.34 Once the Todo web application is created using Bootstrap with React and Node, this form can be used to create todo items. (rendered using Bootstrap, under MIT license copyrighted 2018 Twitter, with React by Meta Open Source and Node; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 11.34 使用 Bootstrap、React 和 Node 创建 Todo Web 应用后，可使用此表单创建待办事项（Bootstrap 依据 MIT 许可，© 2018 Twitter；React 由 Meta Open Source 提供；Node 渲染）。 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"footnote-refs-title\">Footnotes</h3>",
+      "zh": "<h3 data-type=\"footnote-refs-title\">脚注</h3>",
+      "text_en": "Footnotes",
+      "text_zh": "脚注"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "ul",
+      "en": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">4</a><span data-type=\"footnote-ref-content\">Boostrap is a web content framework documented at getbootstrap.com.</span></li></ul>",
+      "zh": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">4</a><span data-type=\"footnote-ref-content\">Bootstrap 是记录于 getbootstrap.com 的 Web 内容框架。</span></li></ul>",
+      "text_en": "4 Boostrap is a web content framework documented at getbootstrap.com.",
+      "text_zh": "4 Bootstrap 是记录于 getbootstrap.com 的 Web 内容框架。"
+    }
+  ]
+}
