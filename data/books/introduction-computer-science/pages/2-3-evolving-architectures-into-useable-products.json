@@ -1,0 +1,367 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "2-3-evolving-architectures-into-useable-products",
+  "title": {
+    "en": "2.3 Evolving Architectures into Useable Products",
+    "zh": "2.3 将架构演进为可用产品"
+  },
+  "chapter": "",
+  "chapter_title": "2 Computational Thinking and Design Reusability",
+  "unit": "Problem Solving and Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/2-3-evolving-architectures-into-useable-products",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-2-3-evolving-architectures-into-useable-products",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.3 Evolving Architectures into Useable Products</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.3 将架构演进为可用产品</span></h2>",
+      "text_en": " 2.3 Evolving Architectures into Useable Products",
+      "text_zh": "2.3 将架构演进为可用产品"
+    },
+    {
+      "id": "page_819baee8-f0ab-443c-9cf3-82e8247d767d_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_819baee8-f0ab-443c-9cf3-82e8247d767d_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Evolving Architectures into Useable Products</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_819baee8-f0ab-443c-9cf3-82e8247d767d_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">将架构演进为可用产品</span></h2>",
+      "text_en": "2.3 Evolving Architectures into Useable Products",
+      "text_zh": "2.3 将架构演进为可用产品"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Analyze similarities between architectures and apply patterns</li>\n    <li>Discuss how to accelerate the creation of applications</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>分析架构之间的相似性并应用模式</li><li>讨论如何加快应用的创建</li></ul>",
+      "text_en": "Analyze similarities between architectures and apply patterns Discuss how to accelerate the creation of applications",
+      "text_zh": "分析架构之间的相似性并应用模式 讨论如何加快应用的创建"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">The combination of top-down, adaptive design reuse, and bottom-up, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"c\">computational thinking</span>, optimizes modern software development. This blend allows software developers to find a middle ground by adapting and assembling existing components, minimizing the need for developing entirely new software. A clear example of this cooperation is evident in modern websites, where the Model-View-Controller architectural pattern is widely employed. The <span data-type=\"term\" id=\"term-00002\" group-by=\"M\">Model-View-Controller (MVC)</span> is a software <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"a\">architectural pattern</span> commonly used in the design of interactive applications, providing a systematic way to organize and structure code. The pattern separates an application into three interconnected components: model, view, and controller. The <em data-effect=\"italics\">model</em> represents the application’s data structure and business logic, managing data and rules. The <em data-effect=\"italics\">view</em> is responsible for displaying the user interface; it shows data to the user and sends user commands to the controller. The <em data-effect=\"italics\">controller</em> serves as an intermediary between the model and the view. It processes user input received from the view, interacts with the model to retrieve or update data, and determines the appropriate view for presenting the response. Many practical web application frameworks, such as Django, have already implemented the MVC pattern. In this setup, the application is divided into three parts: the model handles the data structure, the view displays the data on web pages, and the controller manages the business logic, facilitating interaction between the model and the view. Adding a broker pattern to MVC architectures can improve the system’s scalability and flexibility when applicable and/or necessary. The broker acts as a middleman that manages communication between different parts of the application, helping to handle more data and complex operations efficiently.</p>",
+      "zh": "<p id=\"para-00002\">自顶向下的适应性设计复用与自底向上的计算思维相结合，优化了现代软件开发。这种融合使软件开发者能够找到中间地带：调整并组装现有构件，尽量减少从零开发全新软件的需要。现代网站清楚体现了这种协作，其中模型—视图—控制器（MVC）架构模式被广泛采用。MVC 是交互式应用设计中常用的软件架构模式，为组织与构造代码提供了系统化方式，将应用分为三个相互关联的组件：模型、视图与控制器。模型表示应用的数据结构与业务逻辑，负责管理数据与规则；视图负责显示用户界面，向用户呈现数据并将用户命令发送给控制器；控制器充当模型与视图之间的中介，处理来自视图的用户输入，与模型交互以读取或更新数据，并决定用哪个视图呈现响应。许多实用的 Web 应用框架（如 Django）已经实现了 MVC 模式：模型处理数据结构，视图在网页上展示数据，控制器管理业务逻辑并促成模型与视图的交互。在适用或必要时，向 MVC 架构加入代理（broker）模式可提升系统的可扩展性与灵活性，代理作为中间人管理应用不同部分之间的通信，帮助高效处理更多数据与复杂操作。</p>",
+      "text_en": "The combination of top-down, adaptive design reuse, and bottom-up, computational thinking , optimizes modern software development. This blend allows software developers to find a middle ground by adapting and assembling existing components, minimizing the need for developing entirely new software. A clear example of this cooperation is evident in modern websites, where the Model-View-Controller architectural pattern is widely employed. The Model-View-Controller (MVC) is a software architectural pattern commonly used in the design of interactive applications, providing a systematic way to organize and structure code. The pattern separates an application into three interconnected components: model, view, and controller. The model represents the application’s data structure and business logic, managing data and rules. The view is responsible for displaying the user interface; it shows data to the user and sends user commands to the controller. The controller serves as an intermediary between the model and the view. It processes user input received from the view, interacts with the model to retrieve or update data, and determines the appropriate view for presenting the response. Many practical web application frameworks, such as Django, have already implemented the MVC pattern. In this setup, the application is divided into three parts: the model handles the data structure, the view displays the data on web pages, and the controller manages the business logic, facilitating interaction between the model and the view. Adding a broker pattern to MVC architectures can improve the system’s scalability and flexibility when applicable and/or necessary. The broker acts as a middleman that manages communication between different parts of the application, helping to handle more data and complex operations efficiently.",
+      "text_zh": "自顶向下的适应性设计复用与自底向上的计算思维相结合，优化了现代软件开发。这种融合使软件开发者能够找到中间地带：调整并组装现有构件，尽量减少从零开发全新软件的需要。现代网站清楚体现了这种协作，其中模型—视图—控制器（MVC）架构模式被广泛采用。MVC 是交互式应用设计中常用的软件架构模式，为组织与构造代码提供了系统化方式，将应用分为三个相互关联的组件：模型、视图与控制器。模型表示应用的数据结构与业务逻辑，负责管理数据与规则；视图负责显示用户界面，向用户呈现数据并将用户命令发送给控制器；控制器充当模型与视图之间的中介，处理来自视图的用户输入，与模型交互以读取或更新数据，并决定用哪个视图呈现响应。许多实用的 Web 应用框架（如 Django）已经实现了 MVC 模式：模型处理数据结构，视图在网页上展示数据，控制器管理业务逻辑并促成模型与视图的交互。在适用或必要时，向 MVC 架构加入代理（broker）模式可提升系统的可扩展性与灵活性，代理作为中间人管理应用不同部分之间的通信，帮助高效处理更多数据与复杂操作。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Leveraging these existing frameworks enables developers to concentrate on crafting the specific logic relevant to the website rather than reinventing the wheel. The beauty of this approach lies in the ability to swiftly piece together solutions by extending and adapting the available frameworks. By doing so, developers streamline the development process, enhance efficiency, and capitalize on the collective wisdom embedded in proven frameworks, thereby fostering innovation in a more focused and resource-efficient manner.</p>",
+      "zh": "<p id=\"para-00003\">利用这些既有框架，开发者得以专注于编写与网站相关的特定逻辑，而不必重复造轮子。这种方法的妙处在于，能够通过扩展与调整可用框架快速拼装解决方案，从而简化开发流程、提升效率，并借助成熟框架中凝聚的集体智慧，以更聚焦、更节省资源的方式推动创新。</p>",
+      "text_en": "Leveraging these existing frameworks enables developers to concentrate on crafting the specific logic relevant to the website rather than reinventing the wheel. The beauty of this approach lies in the ability to swiftly piece together solutions by extending and adapting the available frameworks. By doing so, developers streamline the development process, enhance efficiency, and capitalize on the collective wisdom embedded in proven frameworks, thereby fostering innovation in a more focused and resource-efficient manner.",
+      "text_zh": "利用这些既有框架，开发者得以专注于编写与网站相关的特定逻辑，而不必重复造轮子。这种方法的妙处在于，能够通过扩展与调整可用框架快速拼装解决方案，从而简化开发流程、提升效率，并借助成熟框架中凝聚的集体智慧，以更聚焦、更节省资源的方式推动创新。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Leveraging Architectural Similarities and Applying Patterns</h3>",
+      "zh": "<h3 data-type=\"title\">利用架构相似性并应用模式</h3>",
+      "text_en": "Leveraging Architectural Similarities and Applying Patterns",
+      "text_zh": "利用架构相似性并应用模式"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">The adaptive design reuse approach is a strategy in software development that emphasizes the efficient reuse of existing design solutions to create new systems or applications. The beauty of the adaptive design reuse approach is that the business solution <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"a\">architecture model</span> helps create abstract representations of real systems. Therefore, if there exist tangible realizations of the various components that are part of these abstract representations, it is possible to implement the model and create specialized running business solutions from it.</p>",
+      "zh": "<p id=\"para-00004\">适应性设计复用是软件开发中的一种策略，强调高效复用现有设计方案以创建新系统或应用。其妙处在于，业务解决方案架构模型有助于建立真实系统的抽象表示。因此，只要这些抽象表示中的各组件存在具体可实现物，就能落地该模型并由此创建专门运行中的业务解决方案。</p>",
+      "text_en": "The adaptive design reuse approach is a strategy in software development that emphasizes the efficient reuse of existing design solutions to create new systems or applications. The beauty of the adaptive design reuse approach is that the business solution architecture model helps create abstract representations of real systems. Therefore, if there exist tangible realizations of the various components that are part of these abstract representations, it is possible to implement the model and create specialized running business solutions from it.",
+      "text_zh": "适应性设计复用是软件开发中的一种策略，强调高效复用现有设计方案以创建新系统或应用。其妙处在于，业务解决方案架构模型有助于建立真实系统的抽象表示。因此，只要这些抽象表示中的各组件存在具体可实现物，就能落地该模型并由此创建专门运行中的业务解决方案。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">A <span data-type=\"term\" id=\"term-00005\" group-by=\"s\">solutions continuum</span> is a strategy where existing solutions, components, or patterns are leveraged and adapted for use in different contexts. <a href=\"2-3-evolving-architectures-into-useable-products#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 2.24\">Figure 2.24</a> illustrates the TOGAF model of reuse that is referred to as the solutions continuum. As mentioned earlier, TOGAF does not provide a prescriptive approach to creating and/or managing a catalog of patterns. However, various pattern repositories are available on the Internet and the adaptive design technique can be used to avoid having to reinvent the wheel when architectural patterns and related component implementations exist and can be customized and assembled with new components. More information on this topic is provided in <a href=\"10-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 10 Enterprise and Solution Architectures Management\" data-page-slug=\"10-introduction\" data-page-uuid=\"3e5679ad-196f-46d1-8403-426c41a15abe\" data-page-fragment=\"\">Chapter 10 Enterprise and Solution Architectures Management</a>.</p>",
+      "zh": "<p id=\"para-00005\">解决方案连续体（solutions continuum）是一种策略，指利用并调整现有解决方案、构件或模式以用于不同情境。<a href=\"#fig-00001\">图 2.24</a>展示了 TOGAF 所称的复用模型——解决方案连续体。如前所述，TOGAF 并未规定创建和/或管理模式目录的方法，但互联网上有多种模式库可用；当架构模式及相关构件实现已经存在、可定制并与新组件组装时，适应性设计技术就能避免重复造轮子。更多内容见<a href=\"#\">第 10 章《企业与解决方案架构管理》</a>。</p>",
+      "text_en": "A solutions continuum is a strategy where existing solutions, components, or patterns are leveraged and adapted for use in different contexts. Figure 2.24 illustrates the TOGAF model of reuse that is referred to as the solutions continuum. As mentioned earlier, TOGAF does not provide a prescriptive approach to creating and/or managing a catalog of patterns. However, various pattern repositories are available on the Internet and the adaptive design technique can be used to avoid having to reinvent the wheel when architectural patterns and related component implementations exist and can be customized and assembled with new components. More information on this topic is provided in Chapter 10 Enterprise and Solution Architectures Management .",
+      "text_zh": "解决方案连续体（solutions continuum）是一种策略，指利用并调整现有解决方案、构件或模式以用于不同情境。 图 2.24 展示了 TOGAF 所称的复用模型——解决方案连续体。如前所述，TOGAF 并未规定创建和/或管理模式目录的方法，但互联网上有多种模式库可用；当架构模式及相关构件实现已经存在、可定制并与新组件组装时，适应性设计技术就能避免重复造轮子。更多内容见 第 10 章《企业与解决方案架构管理》 。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Architecture continuum. Foundation architectures Guides/Supports Products and services. Common systems architectures Guides/Supports Systems solutions. Industry architectures Guides/Supports Industry solutions. Organization architectures Guides/supports Organization solutions. Solutions continuum at bottom.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Architecture continuum. Foundation architectures Guides/Supports Products and services. Common systems architectures Guides/Supports Systems solutions. Industry architectures Guides/Supports Industry solutions. Organization architectures Guides/supports Organization solutions. Solutions continuum at bottom.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d765a6c6e74f7a6d7d4756873ddb35aeb2d3fac7\" data-media-type=\"image/jpeg\" alt=\"Architecture continuum. Foundation architectures Guides/Supports Products and services. Common systems architectures Guides/Supports Systems solutions. Industry architectures Guides/Supports Industry solutions. Organization architectures Guides/supports Organization solutions. Solutions continuum at bottom.\" width=\"1258\" height=\"638\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d765a6c6e74f7a6d7d4756873ddb35aeb2d3fac7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.24</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This TOGAF solutions continuum illustrates how each architecture guides and supports the others. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\">图 2.24 该 TOGAF 解决方案连续体展示了各架构如何彼此指导与支撑。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）</div>",
+      "text_en": "Figure 2.24 This TOGAF solutions continuum illustrates how each architecture guides and supports the others. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 2.24 该 TOGAF 解决方案连续体展示了各架构如何彼此指导与支撑。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">As illustrated in <a href=\"2-3-evolving-architectures-into-useable-products#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 2.25\">Figure 2.25</a>, the TOGAF solutions continuum offers a limited set of dimensions. It serves as a guideline, and The Open Group allows interested parties to enhance the model by incorporating additional dimensions that are relevant to their specific needs.</p>",
+      "zh": "<p id=\"para-00006\">如<a href=\"#fig-00002\">图 2.25</a>所示，TOGAF 解决方案连续体提供的维度有限，仅作为指南；The Open Group 允许有兴趣的各方加入与自身特定需求相关的新维度来扩展该模型。</p>",
+      "text_en": "As illustrated in Figure 2.25 , the TOGAF solutions continuum offers a limited set of dimensions. It serves as a guideline, and The Open Group allows interested parties to enhance the model by incorporating additional dimensions that are relevant to their specific needs.",
+      "text_zh": "如 图 2.25 所示，TOGAF 解决方案连续体提供的维度有限，仅作为指南；The Open Group 允许有兴趣的各方加入与自身特定需求相关的新维度来扩展该模型。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Graph of Architecture scope (generic to industry to organization). Architectures available: Foundation, Common system, Industry, Organizational-specific). Considering business, information, application, technology domains; architectures tend to get more complex over time.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Graph of Architecture scope (generic to industry to organization). Architectures available: Foundation, Common system, Industry, Organizational-specific). Considering business, information, application, technology domains; architectures tend to get more complex over time.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/aa9a33dc31c226dc3b2feec4d9c7af921bb40a18\" data-media-type=\"image/jpeg\" alt=\"Graph of Architecture scope (generic to industry to organization). Architectures available: Foundation, Common system, Industry, Organizational-specific). Considering business, information, application, technology domains; architectures tend to get more complex over time.\" width=\"1299\" height=\"576\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/aa9a33dc31c226dc3b2feec4d9c7af921bb40a18\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.25</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The TOGAF architecture continuum can suggest extensions but may only be able to focus on one aspect at a time. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\">图 2.25 TOGAF 架构连续体可提示扩展方向，但一次可能只能聚焦一个方面。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）</div>",
+      "text_en": "Figure 2.25 The TOGAF architecture continuum can suggest extensions but may only be able to focus on one aspect at a time. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 2.25 TOGAF 架构连续体可提示扩展方向，但一次可能只能聚焦一个方面。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Accelerating the Creation of Mainstream Business Solutions</h3>",
+      "zh": "<h3 data-type=\"title\">加速创建主流业务解决方案</h3>",
+      "text_en": "Accelerating the Creation of Mainstream Business Solutions",
+      "text_zh": "加速创建主流业务解决方案"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">To illustrate the power of architectural design and adaptive design reuse, various designs used in mainstream business solutions are surveyed, followed by explanations as to how corresponding turnkey solutions can be derived from these models. Several subsequent chapters of the book elaborate on building-related solutions.</p>",
+      "zh": "<p id=\"para-00007\">为展示架构设计与适应性设计复用的威力，下面考察主流业务解决方案中使用的各种设计，再说明如何由这些模型衍生出相应的交钥匙解决方案。本书随后若干章节将详细阐述构建相关解决方案。</p>",
+      "text_en": "To illustrate the power of architectural design and adaptive design reuse, various designs used in mainstream business solutions are surveyed, followed by explanations as to how corresponding turnkey solutions can be derived from these models. Several subsequent chapters of the book elaborate on building-related solutions.",
+      "text_zh": "为展示架构设计与适应性设计复用的威力，下面考察主流业务解决方案中使用的各种设计，再说明如何由这些模型衍生出相应的交钥匙解决方案。本书随后若干章节将详细阐述构建相关解决方案。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Object Management Architecture (OMA)</span></h4>",
+      "zh": "<h4 data-type=\"title\">对象管理架构（OMA）</h4>",
+      "text_en": "Object Management Architecture (OMA)",
+      "text_zh": "对象管理架构（OMA）"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Responsive Web 2.0 Business Solutions</h4>",
+      "zh": "<h4 data-type=\"title\">响应式 Web 2.0 业务解决方案</h4>",
+      "text_en": "Responsive Web 2.0 Business Solutions",
+      "text_zh": "响应式 Web 2.0 业务解决方案"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\"><span data-type=\"term\" id=\"term-00007\" group-by=\"W\">World Wide Web Consortium (W3C)</span> is an international community that develops guidelines to ensure the long-term growth and accessibility of the World Wide Web. <span data-type=\"term\" id=\"term-00008\" group-by=\"W\">Web 2.0</span> is the second generation of the World Wide Web when we shift from static web pages to dynamic content. <span data-type=\"term\" id=\"term-00009\" group-by=\"W\">Web 3.0</span> is the third generation of the World Wide Web and represents a vision for the future of the Internet characterized by advanced technologies. Most modern websites rely on the Web 2.0 architectural model set forth by W3C. A sample logical <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"a\">application architecture</span> model is illustrated in <a href=\"2-3-evolving-architectures-into-useable-products#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 2.26\">Figure 2.26</a>.</p>",
+      "zh": "<p id=\"para-00009\">万维网联盟（W3C）是制定准则以确保万维网长期增长与可访问性的国际社群。Web 2.0 是万维网的第二代，此时我们从静态网页转向动态内容；Web 3.0 是万维网的第三代，代表以先进技术为特征的互联网未来愿景。大多数现代网站依赖 W3C 提出的 Web 2.0 架构模型，一个示例性逻辑应用架构模型见<a href=\"#fig-00003\">图 2.26</a>。</p>",
+      "text_en": "World Wide Web Consortium (W3C) is an international community that develops guidelines to ensure the long-term growth and accessibility of the World Wide Web. Web 2.0 is the second generation of the World Wide Web when we shift from static web pages to dynamic content. Web 3.0 is the third generation of the World Wide Web and represents a vision for the future of the Internet characterized by advanced technologies. Most modern websites rely on the Web 2.0 architectural model set forth by W3C. A sample logical application architecture model is illustrated in Figure 2.26 .",
+      "text_zh": "万维网联盟（W3C）是制定准则以确保万维网长期增长与可访问性的国际社群。Web 2.0 是万维网的第二代，此时我们从静态网页转向动态内容；Web 3.0 是万维网的第三代，代表以先进技术为特征的互联网未来愿景。大多数现代网站依赖 W3C 提出的 Web 2.0 架构模型，一个示例性逻辑应用架构模型见 图 2.26 。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of a logical application architecture model.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of a logical application architecture model.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0bf6ac12f5bd583223b59d6b8d95fd3c6388d4ae\" data-media-type=\"image/jpeg\" alt=\"Illustration of a logical application architecture model.\" width=\"1300\" height=\"611\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0bf6ac12f5bd583223b59d6b8d95fd3c6388d4ae\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.26</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The logical application architecture of Microsoft Azure-hosted web applications allows for responsive web and mobile solutions for users. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\">图 2.26 由 Microsoft Azure 托管的 Web 应用的逻辑应用架构，可为用户提供响应式 Web 与移动解决方案。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）</div>",
+      "text_en": "Figure 2.26 The logical application architecture of Microsoft Azure-hosted web applications allows for responsive web and mobile solutions for users. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 2.26 由 Microsoft Azure 托管的 Web 应用的逻辑应用架构，可为用户提供响应式 Web 与移动解决方案。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">In this case, the model leverages the various components available on the Microsoft Azure Cloud. <span data-type=\"term\" id=\"term-00011\" group-by=\"M\">Microsoft Azure</span> is a comprehensive cloud computing platform provided by Microsoft. Azure is designed to help organizations build, deploy, and manage applications and services through a global network of data centers. Azure provides streamlined development capabilities under its DevOps offering to make it very easy to develop and quickly deploy websites on the Azure platform using mainstream web application frameworks (e.g., ASP.Net, PhP, Java). DevOps is an Agile Software Engineering tools-driven approach that focuses on developing software and deploying it into operation.</p>",
+      "zh": "<p id=\"para-00010\">在此例中，该模型利用了 Microsoft Azure 云上可用的各类组件。Microsoft Azure 是微软提供的综合性云计算平台，旨在通过全球数据中心网络帮助组织构建、部署与管理应用和服务。Azure 在其 DevOps 产品下提供简化的开发能力，使开发者能够使用主流 Web 应用框架（如 ASP.Net、PHP、Java）在 Azure 平台上轻松开发并快速部署网站。DevOps 是一种以敏捷软件工程工具为驱动的方法，聚焦软件开发并将其部署投入运行。</p>",
+      "text_en": "In this case, the model leverages the various components available on the Microsoft Azure Cloud. Microsoft Azure is a comprehensive cloud computing platform provided by Microsoft. Azure is designed to help organizations build, deploy, and manage applications and services through a global network of data centers. Azure provides streamlined development capabilities under its DevOps offering to make it very easy to develop and quickly deploy websites on the Azure platform using mainstream web application frameworks (e.g., ASP.Net, PhP, Java). DevOps is an Agile Software Engineering tools-driven approach that focuses on developing software and deploying it into operation.",
+      "text_zh": "在此例中，该模型利用了 Microsoft Azure 云上可用的各类组件。Microsoft Azure 是微软提供的综合性云计算平台，旨在通过全球数据中心网络帮助组织构建、部署与管理应用和服务。Azure 在其 DevOps 产品下提供简化的开发能力，使开发者能够使用主流 Web 应用框架（如 ASP.Net、PHP、Java）在 Azure 平台上轻松开发并快速部署网站。DevOps 是一种以敏捷软件工程工具为驱动的方法，聚焦软件开发并将其部署投入运行。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Many of the support components required to support website implementations are readily available on Microsoft Azure and other systems that provide reusable components for responsible web design. It is easy to evolve the model shown below into a running website. A <span data-type=\"term\" id=\"term-00012\" group-by=\"w\">web application framework</span> has built-in support for architectural patterns that make it easy to extend the framework and use plug-ins to implement commercial-grade websites in a reasonable amount of time. They also support the use of web frameworks that make it possible to build a responsive web application that makes the functionality available on the desktop version of the application seamlessly available on a mobile device. In addition to these capabilities, the adaptive design reuse approach may be used to create the custom part of the web application. More information related to the development of web solutions is provided in <a href=\"9-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 9 Software Engineering\" data-page-slug=\"9-introduction\" data-page-uuid=\"85931f44-a298-43bf-b990-34335a4a3890\" data-page-fragment=\"\">Chapter 9 Software Engineering</a>, <a href=\"10-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 10 Enterprise and Solution Architectures Management\" data-page-slug=\"10-introduction\" data-page-uuid=\"3e5679ad-196f-46d1-8403-426c41a15abe\" data-page-fragment=\"\">Chapter 10 Enterprise and Solution Architectures Management</a>, and <a href=\"11-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 11 Web Applications Development\" data-page-slug=\"11-introduction\" data-page-uuid=\"e52b6da7-511a-477e-9d04-597dc651d0b8\" data-page-fragment=\"\">Chapter 11 Web Applications Development</a>.</p>",
+      "zh": "<p id=\"para-00011\">支撑网站实现所需的许多组件在 Microsoft Azure 及其他提供负责任 Web 设计可复用组件的系统中都已就绪，很容易将下图所示模型演进为运行中的网站。Web 应用框架内置对架构模式的支持，便于扩展框架并使用插件在合理时间内实现商用级网站；它们还支持使用 Web 框架构建响应式 Web 应用，使桌面版功能无缝适用于移动设备。除此之外，适应性设计复用方法还可用于创建 Web 应用的定制部分。更多 Web 解决方案开发内容见<a href=\"#\">第 9 章《软件工程》</a>、<a href=\"#\">第 10 章《企业与解决方案架构管理》</a>与<a href=\"#\">第 11 章《Web 应用开发》</a>。</p>",
+      "text_en": "Many of the support components required to support website implementations are readily available on Microsoft Azure and other systems that provide reusable components for responsible web design. It is easy to evolve the model shown below into a running website. A web application framework has built-in support for architectural patterns that make it easy to extend the framework and use plug-ins to implement commercial-grade websites in a reasonable amount of time. They also support the use of web frameworks that make it possible to build a responsive web application that makes the functionality available on the desktop version of the application seamlessly available on a mobile device. In addition to these capabilities, the adaptive design reuse approach may be used to create the custom part of the web application. More information related to the development of web solutions is provided in Chapter 9 Software Engineering , Chapter 10 Enterprise and Solution Architectures Management , and Chapter 11 Web Applications Development .",
+      "text_zh": "支撑网站实现所需的许多组件在 Microsoft Azure 及其他提供负责任 Web 设计可复用组件的系统中都已就绪，很容易将下图所示模型演进为运行中的网站。Web 应用框架内置对架构模式的支持，便于扩展框架并使用插件在合理时间内实现商用级网站；它们还支持使用 Web 框架构建响应式 Web 应用，使桌面版功能无缝适用于移动设备。除此之外，适应性设计复用方法还可用于创建 Web 应用的定制部分。更多 Web 解决方案开发内容见 第 9 章《软件工程》 、 第 10 章《企业与解决方案架构管理》 与 第 11 章《Web 应用开发》 。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Architectural Similarities</span></h4>",
+      "zh": "<h4 data-type=\"title\">架构相似性</h4>",
+      "text_en": "Architectural Similarities",
+      "text_zh": "架构相似性"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">What is one of the mechanisms that makes it possible to compare architectural similarities between two solutions at different levels?</p>",
+      "zh": "<p id=\"para-00012\">在不同层次上比较两个解决方案的架构相似性，可借助哪一种机制？</p>",
+      "text_en": "What is one of the mechanisms that makes it possible to compare architectural similarities between two solutions at different levels?",
+      "text_zh": "在不同层次上比较两个解决方案的架构相似性，可借助哪一种机制？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Native Mobile Business Solutions</h4>",
+      "zh": "<h4 data-type=\"title\">原生移动业务解决方案</h4>",
+      "text_en": "Native Mobile Business Solutions",
+      "text_zh": "原生移动业务解决方案"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">A <span data-type=\"term\" id=\"term-00013\" group-by=\"w\">web application (web app)</span> is a software application that is accessed and interacted with through a web browser over the Internet. Many web-based solutions leverage the inherent capabilities of mobile devices, offering web apps tailored for various types of phones in addition to responsive websites. Numerous frameworks exist to facilitate the development of native web apps, streamlining the process of creating applications that can run seamlessly on different mobile platforms. These frameworks often provide a unified and efficient approach to building cross-platform mobile applications, ensuring a consistent user experience across various devices.</p>",
+      "zh": "<p id=\"para-00014\">Web 应用（web app）是通过互联网在网页浏览器中访问与交互的软件应用。许多基于 Web 的解决方案利用移动设备固有能力，除响应式网站外，还针对各类手机提供定制的 Web 应用。现有大量框架可简化原生 Web 应用开发，使创建能在不同移动平台无缝运行的应用更为便捷；这些框架通常提供统一高效的方式来构建跨平台移动应用，确保各设备上的用户体验一致。</p>",
+      "text_en": "A web application (web app) is a software application that is accessed and interacted with through a web browser over the Internet. Many web-based solutions leverage the inherent capabilities of mobile devices, offering web apps tailored for various types of phones in addition to responsive websites. Numerous frameworks exist to facilitate the development of native web apps, streamlining the process of creating applications that can run seamlessly on different mobile platforms. These frameworks often provide a unified and efficient approach to building cross-platform mobile applications, ensuring a consistent user experience across various devices.",
+      "text_zh": "Web 应用（web app）是通过互联网在网页浏览器中访问与交互的软件应用。许多基于 Web 的解决方案利用移动设备固有能力，除响应式网站外，还针对各类手机提供定制的 Web 应用。现有大量框架可简化原生 Web 应用开发，使创建能在不同移动平台无缝运行的应用更为便捷；这些框架通常提供统一高效的方式来构建跨平台移动应用，确保各设备上的用户体验一致。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">In certain frameworks and development environments, React Native UI component libraries can be leveraged to, port web apps to mobile devices. Examples include React Native support for Android apps using the Android Studio (Android Studio provides a comprehensive environment for developing, testing, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"d\">debugging</span> Android apps) or iPhone web app using XCode IDEs (Xcode is an integrated development environment [IDE] developed by Apple for macOS that offers a suite of tools for building software for Apple platforms, including macOS, iOS, watchOS, and tvOS). <a href=\"2-3-evolving-architectures-into-useable-products#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 2.27\">Figure 2.27</a> illustrates the logical application architecture of mobile web apps that use React Native. In addition to these capabilities, the adaptive design reuse approach may be used to create the custom part of the native web app. More information related to the development of native web app solutions is provided in <a href=\"9-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 9 Software Engineering\" data-page-slug=\"9-introduction\" data-page-uuid=\"85931f44-a298-43bf-b990-34335a4a3890\" data-page-fragment=\"\">Chapter 9 Software Engineering</a>, <a href=\"10-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 10 Enterprise and Solution Architectures Management\" data-page-slug=\"10-introduction\" data-page-uuid=\"3e5679ad-196f-46d1-8403-426c41a15abe\" data-page-fragment=\"\">Chapter 10 Enterprise and Solution Architectures Management</a>, and <a href=\"11-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 11 Web Applications Development\" data-page-slug=\"11-introduction\" data-page-uuid=\"e52b6da7-511a-477e-9d04-597dc651d0b8\" data-page-fragment=\"\">Chapter 11 Web Applications Development</a>.</p>",
+      "zh": "<p id=\"para-00015\">在某些框架与开发环境中，可利用 React Native UI 组件库将 Web 应用移植到移动设备，例如通过 Android Studio 支持 Android 应用（Android Studio 为开发、测试与调试 Android 应用提供完整环境），或通过 Xcode IDE 支持 iPhone Web 应用（Xcode 是苹果为 macOS 开发的集成开发环境，提供构建 macOS、iOS、watchOS、tvOS 等苹果平台软件的工具套件）。<a href=\"#fig-00004\">图 2.27</a>展示了使用 React Native 的移动 Web 应用的逻辑应用架构。除此之外，适应性设计复用方法还可用于创建原生 Web 应用的定制部分。更多内容见<a href=\"#\">第 9 章《软件工程》</a>、<a href=\"#\">第 10 章《企业与解决方案架构管理》</a>与<a href=\"#\">第 11 章《Web 应用开发》</a>。</p>",
+      "text_en": "In certain frameworks and development environments, React Native UI component libraries can be leveraged to, port web apps to mobile devices. Examples include React Native support for Android apps using the Android Studio (Android Studio provides a comprehensive environment for developing, testing, and debugging Android apps) or iPhone web app using XCode IDEs (Xcode is an integrated development environment [IDE] developed by Apple for macOS that offers a suite of tools for building software for Apple platforms, including macOS, iOS, watchOS, and tvOS). Figure 2.27 illustrates the logical application architecture of mobile web apps that use React Native. In addition to these capabilities, the adaptive design reuse approach may be used to create the custom part of the native web app. More information related to the development of native web app solutions is provided in Chapter 9 Software Engineering , Chapter 10 Enterprise and Solution Architectures Management , and Chapter 11 Web Applications Development .",
+      "text_zh": "在某些框架与开发环境中，可利用 React Native UI 组件库将 Web 应用移植到移动设备，例如通过 Android Studio 支持 Android 应用（Android Studio 为开发、测试与调试 Android 应用提供完整环境），或通过 Xcode IDE 支持 iPhone Web 应用（Xcode 是苹果为 macOS 开发的集成开发环境，提供构建 macOS、iOS、watchOS、tvOS 等苹果平台软件的工具套件）。 图 2.27 展示了使用 React Native 的移动 Web 应用的逻辑应用架构。除此之外，适应性设计复用方法还可用于创建原生 Web 应用的定制部分。更多内容见 第 9 章《软件工程》 、 第 10 章《企业与解决方案架构管理》 与 第 11 章《Web 应用开发》 。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of back-end process of React Native mobile web apps.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of back-end process of React Native mobile web apps.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b6019d99392d66f2e179dde7847ee7092899ddc2\" data-media-type=\"image/jpeg\" alt=\"Illustration of back-end process of React Native mobile web apps.\" width=\"1301\" height=\"595\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b6019d99392d66f2e179dde7847ee7092899ddc2\"></button>\n    \n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.27</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The logical application architecture of React Native mobile web apps shows the back-end processes that allow both Android and IOS customers to use the same application. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\">图 2.27 React Native 移动 Web 应用的逻辑应用架构展示了令 Android 与 iOS 用户使用同一应用的后端流程。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）</div>",
+      "text_en": "Figure 2.27 The logical application architecture of React Native mobile web apps shows the back-end processes that allow both Android and IOS customers to use the same application. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 2.27 React Native 移动 Web 应用的逻辑应用架构展示了令 Android 与 iOS 用户使用同一应用的后端流程。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Native mobile apps are designed specifically for mobile operating systems, providing optimal performance and a seamless user experience.</p>",
+      "zh": "<p id=\"para-00017\">原生移动应用专为移动操作系统设计，可提供最优性能与无缝用户体验。</p>",
+      "text_en": "Native mobile apps are designed specifically for mobile operating systems, providing optimal performance and a seamless user experience.",
+      "text_zh": "原生移动应用专为移动操作系统设计，可提供最优性能与无缝用户体验。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li>WhatsApp: WhatsApp is a native mobile app designed specifically for iOS and Android platforms. It directly accesses the hardware of the device, such as the GPS, camera, and microphone, which allows for features like real-time location sharing, voice and video calls, and media sharing.</li>\n    <li>Instagram: Instagram is a photo- and video-sharing app. Native development helps Instagram manage high-quality media content efficiently, apply real-time filters, and smoothly handle in-app animations.</li>\n    <li>Uber Eats: Uber Eats is a food-delivery service that operates as a native app on mobile devices. Being native allows the app to use device-specific features, such as GPS for tracking the delivery person’s location in real time.</li>\n    <li>Spotify: Spotify uses its native app to deliver personalized music and podcast streaming services. The app’s native nature allows it to integrate closely with the device’s hardware, offering features like offline downloading, low-latency streaming, and background play.</li></ul>",
+      "zh": "<ul id=\"list-00002\"><li>WhatsApp：专为 iOS 与 Android 平台设计的原生移动应用，直接访问 GPS、摄像头、麦克风等设备硬件，从而实现实时位置共享、语音与视频通话以及媒体共享等功能。</li><li>Instagram：照片与视频分享应用。原生开发帮助 Instagram 高效管理高质量媒体内容、实时应用滤镜并流畅处理应用内动画。</li><li>Uber Eats：在移动设备上以原生应用运行的外卖服务。原生特性使应用能够使用 GPS 等设备功能实时追踪配送员位置。</li><li>Spotify：通过原生应用提供个性化音乐与播客流媒体服务。原生特性使其能与设备硬件紧密集成，提供离线下载、低延迟流媒体与后台播放等功能。</li></ul>",
+      "text_en": "WhatsApp: WhatsApp is a native mobile app designed specifically for iOS and Android platforms. It directly accesses the hardware of the device, such as the GPS, camera, and microphone, which allows for features like real-time location sharing, voice and video calls, and media sharing. Instagram: Instagram is a photo- and video-sharing app. Native development helps Instagram manage high-quality media content efficiently, apply real-time filters, and smoothly handle in-app animations. Uber Eats: Uber Eats is a food-delivery service that operates as a native app on mobile devices. Being native allows the app to use device-specific features, such as GPS for tracking the delivery person’s location in real time. Spotify: Spotify uses its native app to deliver personalized music and podcast streaming services. The app’s native nature allows it to integrate closely with the device’s hardware, offering features like offline downloading, low-latency streaming, and background play.",
+      "text_zh": "WhatsApp：专为 iOS 与 Android 平台设计的原生移动应用，直接访问 GPS、摄像头、麦克风等设备硬件，从而实现实时位置共享、语音与视频通话以及媒体共享等功能。 Instagram：照片与视频分享应用。原生开发帮助 Instagram 高效管理高质量媒体内容、实时应用滤镜并流畅处理应用内动画。 Uber Eats：在移动设备上以原生应用运行的外卖服务。原生特性使应用能够使用 GPS 等设备功能实时追踪配送员位置。 Spotify：通过原生应用提供个性化音乐与播客流媒体服务。原生特性使其能与设备硬件紧密集成，提供离线下载、低延迟流媒体与后台播放等功能。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Web 3.0 Business Solutions</h4>",
+      "zh": "<h4 data-type=\"title\">Web 3.0 业务解决方案</h4>",
+      "text_en": "Web 3.0 Business Solutions",
+      "text_zh": "Web 3.0 业务解决方案"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">The secure and transparent way of recording transactions that uses a chain of blocks, each storing a list of encrypted transactions is called <span data-type=\"term\" id=\"term-00015\" group-by=\"b\">blockchain</span>. Once a block is full, it is linked to the previous one, forming a chain. Blockchain technology decentralizes processing to ensure the integrity of transactions across multiple computer nodes. This ensures that no single  computer node gets assigned to processing transactions repeatedly, thereby preventing possible fraudulent modifications of transactions. A <span data-type=\"term\" id=\"term-00016\" group-by=\"s\">smart contract</span> is an automated agreement written in code that runs on blockchain technology. They enforce contract terms automatically when specific conditions are met, removing the need for intermediaries and ensuring security. The use of blockchain smart contracts within web applications is becoming more popular. The logical application architecture model in <a href=\"2-3-evolving-architectures-into-useable-products#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 2.28\">Figure 2.28</a> illustrates how this is made possible by creating hybrid Web 2.0 websites that interact with Web 3.0 smart contracts.</p>",
+      "zh": "<p id=\"para-00018\">利用一连串区块安全透明地记录事务的方式称为区块链，每个区块存放一组加密事务；一个区块填满后便链接到前一个区块，形成链条。区块链技术将处理去中心化，以确保多个计算机节点间事务的完整性，避免同一节点反复被指派处理事务，从而防止事务被欺诈性篡改。智能合约是以代码编写、运行在区块链技术上的自动化协议，当特定条件满足时自动执行条款，免去中介并确保安全。区块链智能合约在 Web 应用中的使用日益普及。<a href=\"#fig-00005\">图 2.28</a>中的逻辑应用架构模型展示了如何通过创建与 Web 3.0 智能合约交互的混合 Web 2.0 网站来实现这一点。</p>",
+      "text_en": "The secure and transparent way of recording transactions that uses a chain of blocks, each storing a list of encrypted transactions is called blockchain . Once a block is full, it is linked to the previous one, forming a chain. Blockchain technology decentralizes processing to ensure the integrity of transactions across multiple computer nodes. This ensures that no single computer node gets assigned to processing transactions repeatedly, thereby preventing possible fraudulent modifications of transactions. A smart contract is an automated agreement written in code that runs on blockchain technology. They enforce contract terms automatically when specific conditions are met, removing the need for intermediaries and ensuring security. The use of blockchain smart contracts within web applications is becoming more popular. The logical application architecture model in Figure 2.28 illustrates how this is made possible by creating hybrid Web 2.0 websites that interact with Web 3.0 smart contracts.",
+      "text_zh": "利用一连串区块安全透明地记录事务的方式称为区块链，每个区块存放一组加密事务；一个区块填满后便链接到前一个区块，形成链条。区块链技术将处理去中心化，以确保多个计算机节点间事务的完整性，避免同一节点反复被指派处理事务，从而防止事务被欺诈性篡改。智能合约是以代码编写、运行在区块链技术上的自动化协议，当特定条件满足时自动执行条款，免去中介并确保安全。区块链智能合约在 Web 应用中的使用日益普及。 图 2.28 中的逻辑应用架构模型展示了如何通过创建与 Web 3.0 智能合约交互的混合 Web 2.0 网站来实现这一点。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Flowchart of Web 2.0 and Web 3.0 website.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Flowchart of Web 2.0 and Web 3.0 website.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7e7b456e849c35b141c79db2134d4bb90cadb402\" data-media-type=\"image/jpeg\" alt=\"Flowchart of Web 2.0 and Web 3.0 website.\" width=\"872\" height=\"1000\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7e7b456e849c35b141c79db2134d4bb90cadb402\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.28</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The flowchart show the logical application architecture of a Web 2.0 and Web 3.0 Website. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\">图 2.28 该流程图展示 Web 2.0 与 Web 3.0 网站的逻辑应用架构。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）</div>",
+      "text_en": "Figure 2.28 The flowchart show the logical application architecture of a Web 2.0 and Web 3.0 Website. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 2.28 该流程图展示 Web 2.0 与 Web 3.0 网站的逻辑应用架构。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Cloud-Native Business Solutions</h4>",
+      "zh": "<h4 data-type=\"title\">云原生业务解决方案</h4>",
+      "text_en": "Cloud-Native Business Solutions",
+      "text_zh": "云原生业务解决方案"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">A way of building software by breaking it into small, independent pieces where each piece, or service, does a specific job and works on its own is called <span data-type=\"term\" id=\"term-00018\" group-by=\"m\">microservices</span>. A large number of businesses have been migrating their legacy business solutions to the cloud to take advantage of microservices that are designed around specific business <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"f\">function</span>s and can be deployed independently using automated deployment systems. <a href=\"2-3-evolving-architectures-into-useable-products#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 2.29\">Figure 2.29</a> illustrates how secure, managed, and monetized APIs that are critical for a digital enterprise can be created by leveraging a combination of API-led integration frameworks and cloud-native technologies. The use of such frameworks and technologies helps streamline the migration of legacy business solutions. The process of <span data-type=\"term\" id=\"term-00020\" group-by=\"m\">migrating legacy business solutions</span> means upgrading or replacing old systems with newer, more efficient ones. In addition to these capabilities, the adaptive design reuse approach may be used to create the custom part of the cloud-native applications. More information related to the development of cloud-native solutions is provided in <a href=\"9-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 9 Software Engineering\" data-page-slug=\"9-introduction\" data-page-uuid=\"85931f44-a298-43bf-b990-34335a4a3890\" data-page-fragment=\"\">Chapter 9 Software Engineering</a>, <a href=\"10-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 10 Enterprise and Solution Architectures Management\" data-page-slug=\"10-introduction\" data-page-uuid=\"3e5679ad-196f-46d1-8403-426c41a15abe\" data-page-fragment=\"\">Chapter 10 Enterprise and Solution Architectures Management</a>, and <a href=\"12-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 12 Cloud-Native Applications Development\" data-page-slug=\"12-introduction\" data-page-uuid=\"95acb402-5d93-4574-8b17-81dd006c9409\" data-page-fragment=\"\">Chapter 12 Cloud-Native Applications Development</a>.</p>",
+      "zh": "<p id=\"para-00020\">将软件拆分为小型独立构件、每个构件（即服务）承担特定职责并独立运行的构建方式称为微服务。大量企业正把遗留业务方案迁移上云，以利用围绕特定业务功能设计、可通过自动化部署系统独立部署的微服务。<a href=\"#fig-00006\">图 2.29</a>展示了如何结合 API 主导的集成框架与云原生技术，创建对数字企业至关重要的安全、可管理且可变现的 API。使用此类框架与技术有助于简化遗留业务方案的迁移；迁移遗留业务方案意味着用更新、更高效的系统升级或替换旧系统。除此之外，适应性设计复用方法还可用于创建云原生应用的定制部分。更多内容见<a href=\"#\">第 9 章《软件工程》</a>、<a href=\"#\">第 10 章《企业与解决方案架构管理》</a>与<a href=\"#\">第 12 章《云原生应用开发》</a>。</p>",
+      "text_en": "A way of building software by breaking it into small, independent pieces where each piece, or service, does a specific job and works on its own is called microservices . A large number of businesses have been migrating their legacy business solutions to the cloud to take advantage of microservices that are designed around specific business function s and can be deployed independently using automated deployment systems. Figure 2.29 illustrates how secure, managed, and monetized APIs that are critical for a digital enterprise can be created by leveraging a combination of API-led integration frameworks and cloud-native technologies. The use of such frameworks and technologies helps streamline the migration of legacy business solutions. The process of migrating legacy business solutions means upgrading or replacing old systems with newer, more efficient ones. In addition to these capabilities, the adaptive design reuse approach may be used to create the custom part of the cloud-native applications. More information related to the development of cloud-native solutions is provided in Chapter 9 Software Engineering , Chapter 10 Enterprise and Solution Architectures Management , and Chapter 12 Cloud-Native Applications Development .",
+      "text_zh": "将软件拆分为小型独立构件、每个构件（即服务）承担特定职责并独立运行的构建方式称为微服务。大量企业正把遗留业务方案迁移上云，以利用围绕特定业务功能设计、可通过自动化部署系统独立部署的微服务。 图 2.29 展示了如何结合 API 主导的集成框架与云原生技术，创建对数字企业至关重要的安全、可管理且可变现的 API。使用此类框架与技术有助于简化遗留业务方案的迁移；迁移遗留业务方案意味着用更新、更高效的系统升级或替换旧系统。除此之外，适应性设计复用方法还可用于创建云原生应用的定制部分。更多内容见 第 9 章《软件工程》 、 第 10 章《企业与解决方案架构管理》 与 第 12 章《云原生应用开发》 。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of how secure, managed, and monetized APIs can be created by leveraging a combination of API-led integration frameworks and cloud-native technologies.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of how secure, managed, and monetized APIs can be created by leveraging a combination of API-led integration frameworks and cloud-native technologies.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/088d4daf84d33bd2f350b75cabd0b2da54079d2a\" data-media-type=\"image/jpeg\" alt=\"Illustration of how secure, managed, and monetized APIs can be created by leveraging a combination of API-led integration frameworks and cloud-native technologies.\" width=\"1024\" height=\"847\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/088d4daf84d33bd2f350b75cabd0b2da54079d2a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.29</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The cloud-native application architecture view of a digital enterprise shows both client-side and server-side processes through each layer. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\">图 2.29 数字企业的云原生应用架构视图逐层展示客户端与服务端流程。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）</div>",
+      "text_en": "Figure 2.29 The cloud-native application architecture view of a digital enterprise shows both client-side and server-side processes through each layer. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 2.29 数字企业的云原生应用架构视图逐层展示客户端与服务端流程。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\"><a href=\"2-3-evolving-architectures-into-useable-products#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 2.29\">Figure 2.29</a> illustrates the architecture of a digital platform that combines web and mobile applications with blockchain technology. On the client side, users interact with the platform through web dashboards and mobile apps, which communicate with the server using JSON and handle notifications via services like Firebase, Huawei, and Apple. The server side includes an API layer that processes these requests, a caching layer to improve performance, and a back-end logic layer responsible for application logic, backups, and analytics. The architecture also features integration with public blockchain networks for enhanced security and transparency, and it supports various notification services to keep users informed.</p>",
+      "zh": "<p id=\"para-00021\">图 2.29 展示了结合 Web 与移动应用及区块链技术的数字平台架构。客户端方面，用户通过 Web 仪表板与移动应用访问平台，二者使用 JSON 与服务器通信，并通过 Firebase、华为、Apple 等服务处理通知；服务端包括处理请求的 API 层、提升性能的缓存层，以及负责应用逻辑、备份与分析的后业务逻辑层。该架构还集成了公共区块链网络以增强安全性与透明性，并支持多种通知服务以及时告知用户。</p>",
+      "text_en": "Figure 2.29 illustrates the architecture of a digital platform that combines web and mobile applications with blockchain technology. On the client side, users interact with the platform through web dashboards and mobile apps, which communicate with the server using JSON and handle notifications via services like Firebase, Huawei, and Apple. The server side includes an API layer that processes these requests, a caching layer to improve performance, and a back-end logic layer responsible for application logic, backups, and analytics. The architecture also features integration with public blockchain networks for enhanced security and transparency, and it supports various notification services to keep users informed.",
+      "text_zh": "图 2.29 展示了结合 Web 与移动应用及区块链技术的数字平台架构。客户端方面，用户通过 Web 仪表板与移动应用访问平台，二者使用 JSON 与服务器通信，并通过 Firebase、华为、Apple 等服务处理通知；服务端包括处理请求的 API 层、提升性能的缓存层，以及负责应用逻辑、备份与分析的后业务逻辑层。该架构还集成了公共区块链网络以增强安全性与透明性，并支持多种通知服务以及时告知用户。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Scale Transformations</span></h4>",
+      "zh": "<h4 data-type=\"title\">规模转型</h4>",
+      "text_en": "Scale Transformations",
+      "text_zh": "规模转型"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">The approach that consists of reinventing, rethinking, and rewiring solutions in various industries seems to favor countries that have the means to perform broadscale transformations. This may have ethical, social, and economic implications in other parts of the world.</p>",
+      "zh": "<p id=\"para-00022\">在各行业对解决方案进行再造、重思与重组的做法，似乎更有利于具备大规模转型能力的国家，这可能在世界其他地区带来伦理、社会与经济影响。</p>",
+      "text_en": "The approach that consists of reinventing, rethinking, and rewiring solutions in various industries seems to favor countries that have the means to perform broadscale transformations. This may have ethical, social, and economic implications in other parts of the world.",
+      "text_zh": "在各行业对解决方案进行再造、重思与重组的做法，似乎更有利于具备大规模转型能力的国家，这可能在世界其他地区带来伦理、社会与经济影响。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Innovative Cloud Mashups</h4>",
+      "zh": "<h4 data-type=\"title\">创新云混搭</h4>",
+      "text_en": "Innovative Cloud Mashups",
+      "text_zh": "创新云混搭"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Innovative cloud mashups refer to creative combinations of different innovative business solutions that leverage disruptive technologies such as IoT, big data analytics, machine learning, blockchain, and others that can be quickly assembled today as hybrid cloud applications. A <span data-type=\"term\" id=\"term-00021\" group-by=\"h\">hybrid cloud application</span> combines the benefits of both private and public clouds, allowing organizations to optimize their infrastructure based on specific requirements.</p>",
+      "zh": "<p id=\"para-00024\">创新云混搭指对不同的创新业务解决方案进行创造性组合，利用物联网、大数据分析、机器学习、区块链等颠覆性技术，如今可快速组装为混合云应用。混合云应用结合私有云与公有云的优势，使组织能够根据具体需求优化基础设施。</p>",
+      "text_en": "Innovative cloud mashups refer to creative combinations of different innovative business solutions that leverage disruptive technologies such as IoT, big data analytics, machine learning, blockchain, and others that can be quickly assembled today as hybrid cloud applications. A hybrid cloud application combines the benefits of both private and public clouds, allowing organizations to optimize their infrastructure based on specific requirements.",
+      "text_zh": "创新云混搭指对不同的创新业务解决方案进行创造性组合，利用物联网、大数据分析、机器学习、区块链等颠覆性技术，如今可快速组装为混合云应用。混合云应用结合私有云与公有云的优势，使组织能够根据具体需求优化基础设施。"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\"><span data-type=\"term\" id=\"term-00022\" group-by=\"I\">Internet of Things (IoT)</span> refers to the network of physical devices embedded with sensors, software, and connectivity, enabling them to collect and exchange data. The process of examining, processing, and extracting valuable insights from large datasets is called <span data-type=\"term\" id=\"term-00023\" group-by=\"b\">big data analytics</span>. Developing <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"a\">algorithm</span>s that enable computers to learn from data and make decisions without explicit programming is called <span data-type=\"term\" id=\"term-00025\" group-by=\"m\">machine learning</span>. This is made possible by creating mashups of platform services provided by various public cloud vendors to gain access to these disruptive technologies.</p>",
+      "zh": "<p id=\"para-00025\">物联网（IoT）指嵌入传感器、软件与连接能力的物理设备网络，使其能够采集并交换数据。检查、处理大型数据集并提取有价值洞见的过程称为大数据分析；开发使计算机无需显式编程即可从数据中学习并作出决策的算法称为机器学习。通过混搭各公有云厂商提供的平台服务，即可获得这些颠覆性技术。</p>",
+      "text_en": "Internet of Things (IoT) refers to the network of physical devices embedded with sensors, software, and connectivity, enabling them to collect and exchange data. The process of examining, processing, and extracting valuable insights from large datasets is called big data analytics . Developing algorithm s that enable computers to learn from data and make decisions without explicit programming is called machine learning . This is made possible by creating mashups of platform services provided by various public cloud vendors to gain access to these disruptive technologies.",
+      "text_zh": "物联网（IoT）指嵌入传感器、软件与连接能力的物理设备网络，使其能够采集并交换数据。检查、处理大型数据集并提取有价值洞见的过程称为大数据分析；开发使计算机无需显式编程即可从数据中学习并作出决策的算法称为机器学习。通过混搭各公有云厂商提供的平台服务，即可获得这些颠覆性技术。"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\"><a href=\"2-3-evolving-architectures-into-useable-products#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 2.30\">Figure 2.30</a> and <a href=\"2-3-evolving-architectures-into-useable-products#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 2.31\">Figure 2.31</a> illustrate models of solutions that are used today to support a variety of mobile health (MHealth), body area networks (BANs), emotions monitoring, and social media applications. In addition to the capabilities provided by the Big Clouds, the adaptive design reuse approach may be used to create the custom part of these hybrid solutions. Google Maps and Zillow are prime examples of applications that utilize location-based data to deliver valuable services. A GPS device identifies a user’s location, and that information flows through the central network. Apps then display this data in a user-friendly manner, connecting users with real-time geographic information in Google Maps or housing market details in Zillow. The integration of GPS with other IoT systems allows for the seamless presentation of customized, location-specific content to enhance the user experience. More information related to the development of web solutions is provided in <a href=\"9-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 9 Software Engineering\" data-page-slug=\"9-introduction\" data-page-uuid=\"85931f44-a298-43bf-b990-34335a4a3890\" data-page-fragment=\"\">Chapter 9 Software Engineering</a>, <a href=\"10-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 10 Enterprise and Solution Architectures Management\" data-page-slug=\"10-introduction\" data-page-uuid=\"3e5679ad-196f-46d1-8403-426c41a15abe\" data-page-fragment=\"\">Chapter 10 Enterprise and Solution Architectures Management</a>, and <a href=\"13-introduction\" class=\"autogenerated-content\" aria-label=\"Go to Chapter 13 Hybrid Multicloud Digital Solutions Development\" data-page-slug=\"13-introduction\" data-page-uuid=\"766949ac-0a42-4d11-8d0b-feab8a429c3f\" data-page-fragment=\"\">Chapter 13 Hybrid Multicloud Digital Solutions Development</a>.</p>",
+      "zh": "<p id=\"para-00026\">图 2.30 与<a href=\"#fig-00007\">图 2.31</a>展示了当今用于支持移动健康（MHealth）、体域网（BAN）、情绪监测与社交媒体应用的解决方案模型。除大型云提供的能力外，适应性设计复用方法还可用于创建这些混合方案的定制部分。Google Maps 与 Zillow 是利用基于位置的数据提供有价值服务的典型应用：GPS 设备确定用户位置，信息经中央网络传递，应用再以友好方式呈现这些数据，在 Google Maps 中连接实时地理信息，或在 Zillow 中呈现住房市场详情。GPS 与其他物联网系统的集成，使定制化的位置专属内容得以无缝展示，从而改善用户体验。更多 Web 解决方案开发内容见<a href=\"#\">第 9 章《软件工程》</a>、<a href=\"#\">第 10 章《企业与解决方案架构管理》</a>与<a href=\"#\">第 13 章《混合多云数字解决方案开发》</a>。</p>",
+      "text_en": "Figure 2.30 and Figure 2.31 illustrate models of solutions that are used today to support a variety of mobile health (MHealth), body area networks (BANs), emotions monitoring, and social media applications. In addition to the capabilities provided by the Big Clouds, the adaptive design reuse approach may be used to create the custom part of these hybrid solutions. Google Maps and Zillow are prime examples of applications that utilize location-based data to deliver valuable services. A GPS device identifies a user’s location, and that information flows through the central network. Apps then display this data in a user-friendly manner, connecting users with real-time geographic information in Google Maps or housing market details in Zillow. The integration of GPS with other IoT systems allows for the seamless presentation of customized, location-specific content to enhance the user experience. More information related to the development of web solutions is provided in Chapter 9 Software Engineering , Chapter 10 Enterprise and Solution Architectures Management , and Chapter 13 Hybrid Multicloud Digital Solutions Development .",
+      "text_zh": "图 2.30 与 图 2.31 展示了当今用于支持移动健康（MHealth）、体域网（BAN）、情绪监测与社交媒体应用的解决方案模型。除大型云提供的能力外，适应性设计复用方法还可用于创建这些混合方案的定制部分。Google Maps 与 Zillow 是利用基于位置的数据提供有价值服务的典型应用：GPS 设备确定用户位置，信息经中央网络传递，应用再以友好方式呈现这些数据，在 Google Maps 中连接实时地理信息，或在 Zillow 中呈现住房市场详情。GPS 与其他物联网系统的集成，使定制化的位置专属内容得以无缝展示，从而改善用户体验。更多 Web 解决方案开发内容见 第 9 章《软件工程》 、 第 10 章《企业与解决方案架构管理》 与 第 13 章《混合多云数字解决方案开发》 。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"IOT Internet RFID sensors in middle, linking to surrounding circles: M2M, Agents, Social, Smart devices, App, Web Semantic.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of IOT Internet RFID sensors in middle, linking to surrounding circles: M2M, Agents, Social, Smart devices, App, Web Semantic.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b066011a42b956dbfd304317955d9074efc0d399\" data-media-type=\"image/jpeg\" alt=\"IOT Internet RFID sensors in middle, linking to surrounding circles: M2M, Agents, Social, Smart devices, App, Web Semantic.\" width=\"700\" height=\"626\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b066011a42b956dbfd304317955d9074efc0d399\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.30</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">IoT devices use sensors, applications, and connectivity to interact, collect, and exchange data. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\">图 2.30 物联网设备利用传感器、应用与连接能力进行交互、采集与交换数据。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）</div>",
+      "text_en": "Figure 2.30 IoT devices use sensors, applications, and connectivity to interact, collect, and exchange data. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 2.30 物联网设备利用传感器、应用与连接能力进行交互、采集与交换数据。（署名：Copyright Rice University, OpenStax，依据 CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "fig-00008",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of sensors on a runner linking to a Personal Server, then the Internet, then to Weather Forecast, Emergency, Caregiver, Medical Server, and Physician.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of sensors on a runner linking to a Personal Server, then the Internet, then to Weather Forecast, Emergency, Caregiver, Medical Server, and Physician.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/9989c2b572842d20b6671ce5e512bbf02fcc4bee\" data-media-type=\"image/jpeg\" alt=\"Illustration of sensors on a runner linking to a Personal Server, then the Internet, then to Weather Forecast, Emergency, Caregiver, Medical Server, and Physician.\" width=\"1300\" height=\"958\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/9989c2b572842d20b6671ce5e512bbf02fcc4bee\"></button>\n    \n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.31</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This diagram depicts an architecture of a body area network. (credit: modification of \"Body Area Network\" by \"Jtel\"/Wikimedia Commons, Public Domain)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00008\">图 2.31 本图描绘体域网的架构。（图片来源：修改自 Wikimedia Commons 上 “Jtel” 的 “Body Area Network”，公有领域）</div>",
+      "text_en": "Figure 2.31 This diagram depicts an architecture of a body area network. (credit: modification of \"Body Area Network\" by \"Jtel\"/Wikimedia Commons, Public Domain)",
+      "text_zh": "图 2.31 本图描绘体域网的架构。（图片来源：修改自 Wikimedia Commons 上 “Jtel” 的 “Body Area Network”，公有领域）"
+    }
+  ]
+}
