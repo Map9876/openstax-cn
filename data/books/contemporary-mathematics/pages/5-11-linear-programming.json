@@ -1,0 +1,575 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "5-11-linear-programming",
+  "title": {
+    "en": "5.11 Linear Programming",
+    "zh": "5.11 线性规划"
+  },
+  "chapter": "",
+  "chapter_title": "5 Algebra",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/5-11-linear-programming",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-5-11-linear-programming",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">5.11 Linear Programming</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">5.11 线性规划</span></h2>",
+      "text_en": " 5.11 Linear Programming",
+      "text_zh": "5.11 线性规划"
+    },
+    {
+      "id": "page_099c0fba-3780-41f8-807e-ea0ad0333391_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_099c0fba-3780-41f8-807e-ea0ad0333391_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">5.11</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Linear Programming</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_099c0fba-3780-41f8-807e-ea0ad0333391_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">5.11</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">5.11 线性规划</span></h2>",
+      "text_en": "5.11 Linear Programming",
+      "text_zh": "5.11 5.11 线性规划"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"The debris of destroyed buildings after an earthquake and tsunami.\">\n  <button type=\"button\" aria-label=\"Click to enlarge image of The debris of destroyed buildings after an earthquake and tsunami.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ee9103b7dd765d39bc7b9167ba8b66b3e329f3d0\" data-media-type=\"image/jpg\" alt=\"The debris of destroyed buildings after an earthquake and tsunami.\" width=\"978\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ee9103b7dd765d39bc7b9167ba8b66b3e329f3d0\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5.98</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The aftermath of an earthquake and tsunami. (credit: modification of work \"Earthquake and Tsunami Japan\" by Climate and Ecosystems Change Adaptation Research University Network/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"地震与海啸后的受灾景象\">\n  <button type=\"button\" aria-label=\"放大查看图片：The debris of destroyed buildings after an earthquake and tsunami.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ee9103b7dd765d39bc7b9167ba8b66b3e329f3d0\" data-media-type=\"image/jpg\" alt=\"地震与海啸后的受灾景象\" width=\"978\" height=\"650\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ee9103b7dd765d39bc7b9167ba8b66b3e329f3d0\"></button>\n  </span>\n  \n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">5.98</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">地震与海啸之后的景象。（来源：改编自 “Earthquake and Tsunami” 作品）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 5.98 The aftermath of an earthquake and tsunami. (credit: modification of work \"Earthquake and Tsunami Japan\" by Climate and Ecosystems Change Adaptation Research University Network/Flickr, CC BY 2.0)",
+      "text_zh": "图 5.98 地震与海啸之后的景象。（来源：改编自 “Earthquake and Tsunami” 作品）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00149",
+      "tag": "p",
+      "en": "<p id=\"para-00149\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00149\">完成本节学习后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节学习后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n  <li>Compose an objective function to be minimized or maximized.</li>\n  <li>Compose inequalities representing a system application.</li>\n  <li>Apply linear programming to solve application problems.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>构造待最小化或最大化的目标函数。</li><li>构造表示系统应用的不等式。</li><li>应用线性规划求解应用问题。</li></ol>",
+      "text_en": "Compose an objective function to be minimized or maximized. Compose inequalities representing a system application. Apply linear programming to solve application problems.",
+      "text_zh": "构造待最小化或最大化的目标函数。 构造表示系统应用的不等式。 应用线性规划求解应用问题。"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">Imagine you hear about some natural disaster striking a far-away country; it could be an earthquake, a fire, a tsunami, a tornado, a hurricane, or any other type of natural disaster. The survivors of this disaster need help—they especially need food, water, and medical supplies. You work for a company that has these supplies, and your company has decided to help by flying the needed supplies into the disaster area. They want to maximize the number of people they can help. However, there are practical constraints that need to be taken into consideration; the size of the airplanes, how much weight each airplane can carry, and so on. How do you solve this dilemma? This is where linear programming comes into play. <span data-type=\"term\" id=\"term-00001\" group-by=\"L\">Linear programming</span> is a mathematical technique to solve problems involving finding maximums or minimums where a linear function is limited by various constraints.</p>",
+      "zh": "<p id=\"para-00001\">设想你听说某个遥远国家遭遇自然灾害，可能是地震、火灾、海啸、龙卷风、飓风或任何其他类型的灾害。幸存者需要帮助，尤其需要食物、水和医疗用品。你所在公司拥有这些物资，并决定把急需物资空运到灾区，希望尽可能帮助更多人。然而，必须考虑现实约束：飞机的尺寸、每架飞机的载重量等等。如何解决这一难题？这正是线性规划发挥作用的地方。<span data-type=\"term\" id=\"term-00001\" group-by=\"L\">线性规划</span>是一种数学方法，用于求解在线性函数受各种约束限制时求最大值或最小值的问题。</p>",
+      "text_en": "Imagine you hear about some natural disaster striking a far-away country; it could be an earthquake, a fire, a tsunami, a tornado, a hurricane, or any other type of natural disaster. The survivors of this disaster need help—they especially need food, water, and medical supplies. You work for a company that has these supplies, and your company has decided to help by flying the needed supplies into the disaster area. They want to maximize the number of people they can help. However, there are practical constraints that need to be taken into consideration; the size of the airplanes, how much weight each airplane can carry, and so on. How do you solve this dilemma? This is where linear programming comes into play. Linear programming is a mathematical technique to solve problems involving finding maximums or minimums where a linear function is limited by various constraints.",
+      "text_zh": "设想你听说某个遥远国家遭遇自然灾害，可能是地震、火灾、海啸、龙卷风、飓风或任何其他类型的灾害。幸存者需要帮助，尤其需要食物、水和医疗用品。你所在公司拥有这些物资，并决定把急需物资空运到灾区，希望尽可能帮助更多人。然而，必须考虑现实约束：飞机的尺寸、每架飞机的载重量等等。如何解决这一难题？这正是线性规划发挥作用的地方。 线性规划 是一种数学方法，用于求解在线性函数受各种约束限制时求最大值或最小值的问题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">As a field, linear programming began in the late 1930s and early 1940s. It was used by many countries during World War II; countries used linear programming to solve problems such as maximizing troop effectiveness, minimizing their own casualties, and maximizing the damage they could inflict upon the enemy. Later, businesses began to realize they could use the concept of linear programming to maximize output, minimize expenses, and so on. In short, linear programming is a method to solve problems that involve finding a maximum or minimum where a linear function is constrained by various factors.</p>",
+      "zh": "<p id=\"para-00002\">作为一门学科，线性规划始于 20 世纪 30 年代末至 40 年代初。第二次世界大战期间许多国家使用它来解决诸如最大化部队效能、最小化己方伤亡、最大化对敌方杀伤等问题。后来，企业开始意识到可以利用线性规划来最大化产出、最小化开支等。简言之，线性规划是求解线性函数受多种因素约束时求最大值或最小值问题的方法。</p>",
+      "text_en": "As a field, linear programming began in the late 1930s and early 1940s. It was used by many countries during World War II; countries used linear programming to solve problems such as maximizing troop effectiveness, minimizing their own casualties, and maximizing the damage they could inflict upon the enemy. Later, businesses began to realize they could use the concept of linear programming to maximize output, minimize expenses, and so on. In short, linear programming is a method to solve problems that involve finding a maximum or minimum where a linear function is constrained by various factors.",
+      "text_zh": "作为一门学科，线性规划始于 20 世纪 30 年代末至 40 年代初。第二次世界大战期间许多国家使用它来解决诸如最大化部队效能、最小化己方伤亡、最大化对敌方杀伤等问题。后来，企业开始意识到可以利用线性规划来最大化产出、最小化开支等。简言之，线性规划是求解线性函数受多种因素约束时求最大值或最小值问题的方法。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">A Mathematician Invents a “Tsunami Cannon”</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">一位数学家发明“海啸炮”</span></h4>",
+      "text_en": "A Mathematician Invents a “Tsunami Cannon”",
+      "text_zh": "一位数学家发明“海啸炮”"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">On December 26, 2004, a massive earthquake occurred in the Indian Ocean. This earthquake, which scientists estimate had a magnitude of 9.0 or 9.1 on the Richter Scale, set off a wave of tsunamis across the Indian Ocean. The waves of the tsunami averaged over 30 feet (10 meters) high, and caused massive damage and loss of life across the coastal regions bordering the Indian Ocean.</p>",
+      "zh": "<p id=\"para-00003\">2004 年 12 月 26 日，印度洋发生强烈地震。科学家估计震级为里氏 9.0 或 9.1 级，引发了席卷印度洋的海啸。海啸浪高平均超过 30 英尺（10 米），给印度洋沿岸地区造成巨大破坏和人员伤亡。</p>",
+      "text_en": "On December 26, 2004, a massive earthquake occurred in the Indian Ocean. This earthquake, which scientists estimate had a magnitude of 9.0 or 9.1 on the Richter Scale, set off a wave of tsunamis across the Indian Ocean. The waves of the tsunami averaged over 30 feet (10 meters) high, and caused massive damage and loss of life across the coastal regions bordering the Indian Ocean.",
+      "text_zh": "2004 年 12 月 26 日，印度洋发生强烈地震。科学家估计震级为里氏 9.0 或 9.1 级，引发了席卷印度洋的海啸。海啸浪高平均超过 30 英尺（10 米），给印度洋沿岸地区造成巨大破坏和人员伤亡。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Compose an Objective Function to Be Minimized or Maximized</h3>",
+      "zh": "<h3 data-type=\"title\">构造待最小化或最大化的目标函数</h3>",
+      "text_en": "Compose an Objective Function to Be Minimized or Maximized",
+      "text_zh": "构造待最小化或最大化的目标函数"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">An <strong>objective function</strong> is a linear function in two or more variables that describes the quantity that needs to be maximized or minimized.</p>",
+      "zh": "<p id=\"para-00005\"><strong>目标函数</strong>是含两个或更多变量的线性函数，用来描述需要最大化或最小化的量。</p>",
+      "text_en": "An objective function is a linear function in two or more variables that describes the quantity that needs to be maximized or minimized.",
+      "text_zh": "目标函数 是含两个或更多变量的线性函数，用来描述需要最大化或最小化的量。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Composing an Objective Function for Selling Two Products</h4>",
+      "zh": "<h4 data-type=\"title\">为销售两种产品构造目标函数</h4>",
+      "text_en": "Composing an Objective Function for Selling Two Products",
+      "text_zh": "为销售两种产品构造目标函数"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">For a fundraiser at school, the Robotics Club is selling bags of apples and bunches of bananas during lunch. They will make a profit of $4 per bag of apples and $6 per bunch of bananas. Write an objective function that describes the profit the Robotics Club will make.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n学校举办募捐活动，机器人俱乐部在午餐时间出售袋装苹果和成串香蕉。每袋苹果获利 4 美元，每串香蕉获利 6 美元。写出描述机器人俱乐部所获利润的目标函数。</div>",
+      "text_en": "For a fundraiser at school, the Robotics Club is selling bags of apples and bunches of bananas during lunch. They will make a profit of $4 per bag of apples and $6 per bunch of bananas. Write an objective function that describes the profit the Robotics Club will make.",
+      "text_zh": "学校举办募捐活动，机器人俱乐部在午餐时间出售袋装苹果和成串香蕉。每袋苹果获利 4 美元，每串香蕉获利 6 美元。写出描述机器人俱乐部所获利润的目标函数。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Composing an Objective Function for Production</h4>",
+      "zh": "<h4 data-type=\"title\">为生产构造目标函数</h4>",
+      "text_en": "Composing an Objective Function for Production",
+      "text_zh": "为生产构造目标函数"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose William has a second factory that can make widgets in 20 minutes and wadgets in 28 minutes. Write an objective function that describes the time it takes to make the products.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n假设威廉有第二家工厂，生产一件小部件需要 20 分钟，生产一件大部件需要 28 分钟。写出描述生产这些产品所需时间的目标函数。</div>",
+      "text_en": "Suppose William has a second factory that can make widgets in 20 minutes and wadgets in 28 minutes. Write an objective function that describes the time it takes to make the products.",
+      "text_zh": "假设威廉有第二家工厂，生产一件小部件需要 20 分钟，生产一件大部件需要 28 分钟。写出描述生产这些产品所需时间的目标函数。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Composing Inequalities Representing a System Application</h3>",
+      "zh": "<h3 data-type=\"title\">构造表示系统应用的不等式</h3>",
+      "text_en": "Composing Inequalities Representing a System Application",
+      "text_zh": "构造表示系统应用的不等式"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">For our two examples of profit and production, in an ideal world the profit a person makes and/or the number of products a company produces would have no restrictions. After all, who wouldn’t want to have an unrestricted profit? However in reality this is not the case; there are usually several variables that can restrict how much profit a person can make or how many products a company can produce. These restrictions are called <span data-type=\"term\" id=\"term-00002\" group-by=\"c\">constraints</span>.</p>",
+      "zh": "<p id=\"para-00012\">对于上述利润与生产两个例子，在理想世界里，个人获得的利润和（或）公司生产的产品数量不会受到限制。毕竟，谁不希望利润不受限制呢？但现实并非如此，通常有多个变量会限制个人能赚多少利润或公司能生产多少产品。这些限制称为<span data-type=\"term\" id=\"term-00002\" group-by=\"c\">约束条件</span>。</p>",
+      "text_en": "For our two examples of profit and production, in an ideal world the profit a person makes and/or the number of products a company produces would have no restrictions. After all, who wouldn’t want to have an unrestricted profit? However in reality this is not the case; there are usually several variables that can restrict how much profit a person can make or how many products a company can produce. These restrictions are called constraints .",
+      "text_zh": "对于上述利润与生产两个例子，在理想世界里，个人获得的利润和（或）公司生产的产品数量不会受到限制。毕竟，谁不希望利润不受限制呢？但现实并非如此，通常有多个变量会限制个人能赚多少利润或公司能生产多少产品。这些限制称为 约束条件 。"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Many different variables can be constraints. When making or selling a product, the time available, the cost of manufacturing and the amount of raw materials are all constraints. In the opening scenario with the tsunami, the maximum weight on an airplane and the volume of cargo it can carry would be constraints. Constraints are expressed as linear inequalities; the list of constraints defined by the problem forms a system of linear inequalities that, along with the objective function, represent a system application.</p>",
+      "zh": "<p id=\"para-00013\">许多不同变量都可能成为约束条件。制造或销售产品时，可用时间、制造成本和原材料数量都是约束条件。开头海啸的情境中，飞机的最大载重量和可装载货物体积也是约束条件。约束条件用一元一次不等式表示；由问题确定的全部约束条件构成一个二元一次不等式组，它与目标函数一起刻画该应用问题。</p>",
+      "text_en": "Many different variables can be constraints. When making or selling a product, the time available, the cost of manufacturing and the amount of raw materials are all constraints. In the opening scenario with the tsunami, the maximum weight on an airplane and the volume of cargo it can carry would be constraints. Constraints are expressed as linear inequalities; the list of constraints defined by the problem forms a system of linear inequalities that, along with the objective function, represent a system application.",
+      "text_zh": "许多不同变量都可能成为约束条件。制造或销售产品时，可用时间、制造成本和原材料数量都是约束条件。开头海啸的情境中，飞机的最大载重量和可装载货物体积也是约束条件。约束条件用一元一次不等式表示；由问题确定的全部约束条件构成一个二元一次不等式组，它与目标函数一起刻画该应用问题。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Representing the Constraints for Selling Two Products</h4>",
+      "zh": "<h4 data-type=\"title\">表示销售两种产品的约束条件</h4>",
+      "text_en": "Representing the Constraints for Selling Two Products",
+      "text_zh": "表示销售两种产品的约束条件"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Representing Constraints for Production</h4>",
+      "zh": "<h4 data-type=\"title\">表示生产约束条件</h4>",
+      "text_en": "Representing Constraints for Production",
+      "text_zh": "表示生产约束条件"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Applying Linear Programming to Solve Application Problems</h3>",
+      "zh": "<h3 data-type=\"title\">应用线性规划求解应用问题</h3>",
+      "text_en": "Applying Linear Programming to Solve Application Problems",
+      "text_zh": "应用线性规划求解应用问题"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">There are four steps that need to be completed when solving a problem using linear programming. They are as follows:</p>",
+      "zh": "<p id=\"para-00034\">用线性规划求解问题需要完成以下四个步骤：</p>",
+      "text_en": "There are four steps that need to be completed when solving a problem using linear programming. They are as follows:",
+      "text_zh": "用线性规划求解问题需要完成以下四个步骤："
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\"><strong>Step 1:</strong> Compose an objective function to be minimized or maximized.</p>",
+      "zh": "<p id=\"para-00035\"><strong>步骤 1：</strong>构造待最小化或最大化的目标函数。</p>",
+      "text_en": "Step 1: Compose an objective function to be minimized or maximized.",
+      "text_zh": "步骤 1： 构造待最小化或最大化的目标函数。"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\"><strong>Step 2:</strong> Compose inequalities representing the constraints of the system.</p>",
+      "zh": "<p id=\"para-00036\"><strong>步骤 2：</strong>构造表示系统约束条件的不等式。</p>",
+      "text_en": "Step 2: Compose inequalities representing the constraints of the system.",
+      "text_zh": "步骤 2： 构造表示系统约束条件的不等式。"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\"><strong>Step 3:</strong> Graph the system of inequalities representing the constraints.</p>",
+      "zh": "<p id=\"para-00037\"><strong>步骤 3：</strong>画出表示约束条件的不等式组的图像。</p>",
+      "text_en": "Step 3: Graph the system of inequalities representing the constraints.",
+      "text_zh": "步骤 3： 画出表示约束条件的不等式组的图像。"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\"><strong>Step 4:</strong> Find the value of the objective function at each corner point of the graphed region.</p>",
+      "zh": "<p id=\"para-00038\"><strong>步骤 4：</strong>求目标函数在所画区域每个角点处的值。</p>",
+      "text_en": "Step 4: Find the value of the objective function at each corner point of the graphed region.",
+      "text_zh": "步骤 4： 求目标函数在所画区域每个角点处的值。"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">The first two steps you have already learned. Let’s continue to use the same examples to illustrate Steps 3 and 4.</p>",
+      "zh": "<p id=\"para-00039\">前两步你已经学过。下面继续用同样的例子说明步骤 3 和步骤 4。</p>",
+      "text_en": "The first two steps you have already learned. Let’s continue to use the same examples to illustrate Steps 3 and 4.",
+      "text_zh": "前两步你已经学过。下面继续用同样的例子说明步骤 3 和步骤 4。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solving a Linear Programming Problem for Two Products</h4>",
+      "zh": "<h4 data-type=\"title\">求解两种产品的线性规划问题</h4>",
+      "text_en": "Solving a Linear Programming Problem for Two Products",
+      "text_zh": "求解两种产品的线性规划问题"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Leonid Kantorovich</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">列昂尼德·康托罗维奇</span></h4>",
+      "text_en": "Leonid Kantorovich",
+      "text_zh": "列昂尼德·康托罗维奇"
+    },
+    {
+      "id": "para-00053",
+      "tag": "p",
+      "en": "<p id=\"para-00053\">Leonid Vitalyevich Kantorovich was born January 19, 1912, in St. Petersburg, Russia. Two major events affected young Leonid’s life: when he was five, the Russian Revolution began, making life in St. Petersburg very difficult; so much so that Leonid’s family fled to Belarus for a year. When Leonid was 10, his father died, leaving his mother to raise five children on her own.</p>",
+      "zh": "<p id=\"para-00053\">列昂尼德·维塔利耶维奇·康托罗维奇于 1912 年 1 月 19 日出生于俄国圣彼得堡。两件大事影响了他年幼的生活：五岁时俄国革命爆发，圣彼得堡的生活变得异常艰难，他一家甚至逃往白俄罗斯住了一年；十岁时父亲去世，母亲独自抚养五个孩子。</p>",
+      "text_en": "Leonid Vitalyevich Kantorovich was born January 19, 1912, in St. Petersburg, Russia. Two major events affected young Leonid’s life: when he was five, the Russian Revolution began, making life in St. Petersburg very difficult; so much so that Leonid’s family fled to Belarus for a year. When Leonid was 10, his father died, leaving his mother to raise five children on her own.",
+      "text_zh": "列昂尼德·维塔利耶维奇·康托罗维奇于 1912 年 1 月 19 日出生于俄国圣彼得堡。两件大事影响了他年幼的生活：五岁时俄国革命爆发，圣彼得堡的生活变得异常艰难，他一家甚至逃往白俄罗斯住了一年；十岁时父亲去世，母亲独自抚养五个孩子。"
+    },
+    {
+      "id": "para-00054",
+      "tag": "p",
+      "en": "<p id=\"para-00054\">Despite the hardships, Leonid showed incredible mathematical ability at a young age. When he was only 14, he enrolled in Leningrad State University to study mathematics. Four years later, at age 18, he graduated with what would be equivalent to a Ph.D. in mathematics.</p>",
+      "zh": "<p id=\"para-00054\">尽管身处困境，列昂尼德年少时便展现出非凡的数学才能。年仅 14 岁时，他进入列宁格勒国立大学学习数学。四年后，18 岁的他毕业并获得了相当于数学博士学位的学位。</p>",
+      "text_en": "Despite the hardships, Leonid showed incredible mathematical ability at a young age. When he was only 14, he enrolled in Leningrad State University to study mathematics. Four years later, at age 18, he graduated with what would be equivalent to a Ph.D. in mathematics.",
+      "text_zh": "尽管身处困境，列昂尼德年少时便展现出非凡的数学才能。年仅 14 岁时，他进入列宁格勒国立大学学习数学。四年后，18 岁的他毕业并获得了相当于数学博士学位的学位。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Kellie makes tables and chairs. Kellie profits $20 from a table (<math alttext=\"t\">\n  <mi>t</mi>\n</math>), and $10 from a chair (<math alttext=\"c\">\n  <mi>c</mi>\n</math>). The objective function for profit in this situation is:</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n凯莉制作桌子和椅子。一张桌子（<math alttext=\"t\">\n  <mi>t</mi>\n</math>）获利 20 美元，一把椅子（<math alttext=\"c\">\n  <mi>c</mi>\n</math>）获利 10 美元。该情境下利润的目标函数是：</div>",
+      "text_en": "Kellie makes tables and chairs. Kellie profits $20 from a table ( t ), and $10 from a chair ( c ). The objective function for profit in this situation is:",
+      "text_zh": "凯莉制作桌子和椅子。一张桌子（ t ）获利 20 美元，一把椅子（ c ）获利 10 美元。该情境下利润的目标函数是："
+    },
+    {
+      "id": "blk-00031",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20t - 10c}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>−<!-- &#8722; --></mo>\n    <mn>10</mn>\n    <mi>c</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20c + 10t}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>c</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>t</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20t + 10c}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20c - 10t}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>c</mi>\n    <mo>−<!-- &#8722; --></mo>\n    <mn>10</mn>\n    <mi>t</mi>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20t - 10c}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>−<!-- &#8722; --></mo>\n    <mn>10</mn>\n    <mi>c</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20c + 10t}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>c</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>t</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20t + 10c}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 20c - 10t}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>20</mn>\n    <mi>c</mi>\n    <mo>−<!-- &#8722; --></mo>\n    <mn>10</mn>\n    <mi>t</mi>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "text_en": "P = 20 t − 10 c P = 20 c + 10 t P = 20 t + 10 c P = 20 c − 10 t",
+      "text_zh": "P = 20 t − 10 c P = 20 c + 10 t P = 20 t + 10 c P = 20 c − 10 t"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Dave grows wheat (<math alttext=\"w\">\n  <mi>w</mi>\n</math>) and barley (<math alttext=\"b\">\n  <mi>b</mi>\n</math>) on a farm. Dave expects to profit $150 per acre for wheat and $180 per acre for barley. The objective function for profit in this situation is:</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n戴夫在农场种植小麦（<math alttext=\"w\">\n  <mi>w</mi>\n</math>）和大麦（<math alttext=\"b\">\n  <mi>b</mi>\n</math>）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。该情境下利润的目标函数是：</div>",
+      "text_en": "Dave grows wheat ( w ) and barley ( b ) on a farm. Dave expects to profit $150 per acre for wheat and $180 per acre for barley. The objective function for profit in this situation is:",
+      "text_zh": "戴夫在农场种植小麦（ w ）和大麦（ b ）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。该情境下利润的目标函数是："
+    },
+    {
+      "id": "blk-00035",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 150w + 180b}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>b</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 150b + 180w}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>150</mn>\n    <mi>b</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>w</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 180w + 150b}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>180</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>150</mn>\n    <mi>b</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 150w - 180b}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>−<!-- &#8722; --></mo>\n    <mn>180</mn>\n    <mi>b</mi>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 150w + 180b}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>b</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 150b + 180w}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>150</mn>\n    <mi>b</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>w</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 180w + 150b}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>180</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>150</mn>\n    <mi>b</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 150w - 180b}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>−<!-- &#8722; --></mo>\n    <mn>180</mn>\n    <mi>b</mi>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "text_en": "P = 150 w + 180 b P = 150 b + 180 w P = 180 w + 150 b P = 150 w − 180 b",
+      "text_zh": "P = 150 w + 180 b P = 150 b + 180 w P = 180 w + 150 b P = 150 w − 180 b"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">An antique music store sells two types of vinyl records; 45 rpm records (<math alttext=\"f\">\n  <mi>f</mi>\n</math>) and 33 rpm records (<math alttext=\"t\">\n  <mi>t</mi>\n</math>). It makes a profit of $2.50 for each 45 rpm record and $6.75 for each 33 rpm record. The objective function for profit in this situation is:</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一家古董音像店出售两种黑胶唱片：45 转唱片（<math alttext=\"f\">\n  <mi>f</mi>\n</math>）和 33 转唱片（<math alttext=\"t\">\n  <mi>t</mi>\n</math>）。每张 45 转唱片获利 2.50 美元，每张 33 转唱片获利 6.75 美元。该情境下利润的目标函数是：</div>",
+      "text_en": "An antique music store sells two types of vinyl records; 45 rpm records ( f ) and 33 rpm records ( t ). It makes a profit of $2.50 for each 45 rpm record and $6.75 for each 33 rpm record. The objective function for profit in this situation is:",
+      "text_zh": "一家古董音像店出售两种黑胶唱片：45 转唱片（ f ）和 33 转唱片（ t ）。每张 45 转唱片获利 2.50 美元，每张 33 转唱片获利 6.75 美元。该情境下利润的目标函数是："
+    },
+    {
+      "id": "blk-00039",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 2.50f + 6.75c}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>2.50</mn>\n    <mi>f</mi>\n    <mo>+</mo>\n    <mn>6.75</mn>\n    <mi>c</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 2.50f + 6.75t}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>2.50</mn>\n    <mi>f</mi>\n    <mo>+</mo>\n    <mn>6.75</mn>\n    <mi>t</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 2.50t + 6.75f}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>2.50</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>6.75</mn>\n    <mi>f</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">None of these</div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 2.50f + 6.75c}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>2.50</mn>\n    <mi>f</mi>\n    <mo>+</mo>\n    <mn>6.75</mn>\n    <mi>c</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 2.50f + 6.75t}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>2.50</mn>\n    <mi>f</mi>\n    <mo>+</mo>\n    <mn>6.75</mn>\n    <mi>t</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{P = 2.50t + 6.75f}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>P</mi>\n    <mo>=</mo>\n    <mn>2.50</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>6.75</mn>\n    <mi>f</mi>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\">以上都不是</div>\n                \n            </li></ol>",
+      "text_en": "P = 2.50 f + 6.75 c P = 2.50 f + 6.75 t P = 2.50 t + 6.75 f None of these",
+      "text_zh": "P = 2.50 f + 6.75 c P = 2.50 f + 6.75 t P = 2.50 t + 6.75 f 以上都不是"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Kellie makes tables and chairs. Kellie profits $20 from a table (<math alttext=\"t\">\n  <mi>t</mi>\n</math>), and $10 from a chair (<math alttext=\"c\">\n  <mi>c</mi>\n</math>). A table requires 15 board feet of wood, while a chair requires 4 board feet of wood. Kellie has 70 board feet available. What is the constraint inequality in this situation?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n凯莉制作桌子和椅子。一张桌子（<math alttext=\"t\">\n  <mi>t</mi>\n</math>）获利 20 美元，一把椅子（<math alttext=\"c\">\n  <mi>c</mi>\n</math>）获利 10 美元。一张桌子需要 15 板英尺木材，一把椅子需要 4 板英尺木材。凯莉共有 70 板英尺木材。该情境下的约束不等式是：</div>",
+      "text_en": "Kellie makes tables and chairs. Kellie profits $20 from a table ( t ), and $10 from a chair ( c ). A table requires 15 board feet of wood, while a chair requires 4 board feet of wood. Kellie has 70 board feet available. What is the constraint inequality in this situation?",
+      "text_zh": "凯莉制作桌子和椅子。一张桌子（ t ）获利 20 美元，一把椅子（ c ）获利 10 美元。一张桌子需要 15 板英尺木材，一把椅子需要 4 板英尺木材。凯莉共有 70 板英尺木材。该情境下的约束不等式是："
+    },
+    {
+      "id": "blk-00043",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{20t + 10c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ t + c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>t</mi>\n    <mo>+</mo>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 15t + 4c \\geq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>15</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>4</mn>\n    <mi>c</mi>\n    <mo>≥<!-- &#8805; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 15t + 4c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>15</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>4</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{20t + 10c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ t + c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>t</mi>\n    <mo>+</mo>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 15t + 4c \\geq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>15</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>4</mn>\n    <mi>c</mi>\n    <mo>≥<!-- &#8805; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 15t + 4c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>15</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>4</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "text_en": "20 t + 10 c ≤ 70 t + c ≤ 70 15 t + 4 c ≥ 70 15 t + 4 c ≤ 70",
+      "text_zh": "20 t + 10 c ≤ 70 t + c ≤ 70 15 t + 4 c ≥ 70 15 t + 4 c ≤ 70"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Kellie makes tables and chairs. Kellie profits $20 from a table (<math alttext=\"t\">\n  <mi>t</mi>\n</math>), and $10 from a chair (<math alttext=\"c\">\n  <mi>c</mi>\n</math>). The maximum number of tables and chairs Kellie can make in any one day is 12. What is the constraint inequality in this situation?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n凯莉制作桌子和椅子。一张桌子（<math alttext=\"t\">\n  <mi>t</mi>\n</math>）获利 20 美元，一把椅子（<math alttext=\"c\">\n  <mi>c</mi>\n</math>）获利 10 美元。凯莉一天最多能制作 12 张桌子和椅子。该情境下的约束不等式是：</div>",
+      "text_en": "Kellie makes tables and chairs. Kellie profits $20 from a table ( t ), and $10 from a chair ( c ). The maximum number of tables and chairs Kellie can make in any one day is 12. What is the constraint inequality in this situation?",
+      "text_zh": "凯莉制作桌子和椅子。一张桌子（ t ）获利 20 美元，一把椅子（ c ）获利 10 美元。凯莉一天最多能制作 12 张桌子和椅子。该情境下的约束不等式是："
+    },
+    {
+      "id": "blk-00047",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{t + c \\leq 12}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>t</mi>\n    <mo>+</mo>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>12</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 20t + 10c \\leq 12}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>12</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 20t + 10c \\geq 12}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≥<!-- &#8805; --></mo>\n    <mn>12</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 20t + 10c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{t + c \\leq 12}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>t</mi>\n    <mo>+</mo>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>12</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 20t + 10c \\leq 12}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>12</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 20t + 10c \\geq 12}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≥<!-- &#8805; --></mo>\n    <mn>12</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 20t + 10c \\leq 70}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>20</mn>\n    <mi>t</mi>\n    <mo>+</mo>\n    <mn>10</mn>\n    <mi>c</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>70</mn>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "text_en": "t + c ≤ 12 20 t + 10 c ≤ 12 20 t + 10 c ≥ 12 20 t + 10 c ≤ 70",
+      "text_zh": "t + c ≤ 12 20 t + 10 c ≤ 12 20 t + 10 c ≥ 12 20 t + 10 c ≤ 70"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Dave grows wheat (<math alttext=\"w\">\n  <mi>w</mi>\n</math>) and barley (<math alttext=\"b\">\n  <mi>b</mi>\n</math>) on a farm. Dave expects to profit $150 per acre for wheat and $180 per acre for barley. The cost of seed is $10 per acre for wheat and $15 per acre for barley. Dave can only afford to spend $945 on seed. What is the constraint inequality in this situation?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n戴夫在农场种植小麦（<math alttext=\"w\">\n  <mi>w</mi>\n</math>）和大麦（<math alttext=\"b\">\n  <mi>b</mi>\n</math>）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。种子成本为小麦每英亩 10 美元、大麦每英亩 15 美元。戴夫最多只能花 945 美元购买种子。该情境下的约束不等式是：</div>",
+      "text_en": "Dave grows wheat ( w ) and barley ( b ) on a farm. Dave expects to profit $150 per acre for wheat and $180 per acre for barley. The cost of seed is $10 per acre for wheat and $15 per acre for barley. Dave can only afford to spend $945 on seed. What is the constraint inequality in this situation?",
+      "text_zh": "戴夫在农场种植小麦（ w ）和大麦（ b ）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。种子成本为小麦每英亩 10 美元、大麦每英亩 15 美元。戴夫最多只能花 945 美元购买种子。该情境下的约束不等式是："
+    },
+    {
+      "id": "blk-00051",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{w + b \\leq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>w</mi>\n    <mo>+</mo>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 10w + 15b \\geq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>10</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>15</mn>\n    <mi>b</mi>\n    <mo>≥<!-- &#8805; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 10w + 15b \\leq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>10</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>15</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 150w + 180w \\leq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>w</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{w + b \\leq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>w</mi>\n    <mo>+</mo>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 10w + 15b \\geq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>10</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>15</mn>\n    <mi>b</mi>\n    <mo>≥<!-- &#8805; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 10w + 15b \\leq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>10</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>15</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{ 150w + 180w \\leq 945}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>w</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mn>945</mn>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "text_en": "w + b ≤ 945 10 w + 15 b ≥ 945 10 w + 15 b ≤ 945 150 w + 180 w ≤ 945",
+      "text_zh": "w + b ≤ 945 10 w + 15 b ≥ 945 10 w + 15 b ≤ 945 150 w + 180 w ≤ 945"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Dave grows wheat (<math alttext=\"w\">\n  <mi>w</mi>\n</math>) and barley (<math alttext=\"b\">\n  <mi>b</mi>\n</math>) on a farm. Dave expects to profit $150 per acre for wheat and $180 per acre for barley. The cost of raising each crop is $30 per acre for wheat and $25 per acre for barley. Dave budgets $1,635 for the raising of both crops. What is the constraint inequality in this situation?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n戴夫在农场种植小麦（<math alttext=\"w\">\n  <mi>w</mi>\n</math>）和大麦（<math alttext=\"b\">\n  <mi>b</mi>\n</math>）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。种植成本为小麦每英亩 30 美元、大麦每英亩 25 美元。戴夫为两种作物的种植预算 1,635 美元。该情境下的约束不等式是：</div>",
+      "text_en": "Dave grows wheat ( w ) and barley ( b ) on a farm. Dave expects to profit $150 per acre for wheat and $180 per acre for barley. The cost of raising each crop is $30 per acre for wheat and $25 per acre for barley. Dave budgets $1,635 for the raising of both crops. What is the constraint inequality in this situation?",
+      "text_zh": "戴夫在农场种植小麦（ w ）和大麦（ b ）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。种植成本为小麦每英亩 30 美元、大麦每英亩 25 美元。戴夫为两种作物的种植预算 1,635 美元。该情境下的约束不等式是："
+    },
+    {
+      "id": "blk-00055",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{150w + 180b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{25w + 30b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>25</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>30</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{w + b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>w</mi>\n    <mo>+</mo>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{30w + 25b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>30</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>25</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{150w + 180b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>150</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>180</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{25w + 30b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>25</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>30</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{w + b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi>w</mi>\n    <mo>+</mo>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{30w + 25b \\leq \\text{1,635}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mn>30</mn>\n    <mi>w</mi>\n    <mo>+</mo>\n    <mn>25</mn>\n    <mi>b</mi>\n    <mo>≤<!-- &#8804; --></mo>\n    <mtext>1,635</mtext>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "text_en": "150 w + 180 b ≤ 1,635 25 w + 30 b ≤ 1,635 w + b ≤ 1,635 30 w + 25 b ≤ 1,635",
+      "text_zh": "150 w + 180 b ≤ 1,635 25 w + 30 b ≤ 1,635 w + b ≤ 1,635 30 w + 25 b ≤ 1,635"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Kellie makes tables and chairs. Kellie profits $20 from a table (<math alttext=\"t\">\n  <mi>t</mi>\n</math>), and $10 from a chair (<math alttext=\"c\">\n  <mi>c</mi>\n</math>). A table requires 15 board feet of wood, while a chair requires 4 board feet of wood. Kellie has 70 board feet available. The maximum number of tables and chairs Kellie can make in any one day is 12. The four corner points of the system are:</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n凯莉制作桌子和椅子。一张桌子（<math alttext=\"t\">\n  <mi>t</mi>\n</math>）获利 20 美元，一把椅子（<math alttext=\"c\">\n  <mi>c</mi>\n</math>）获利 10 美元。一张桌子需要 15 板英尺木材，一把椅子需要 4 板英尺木材。凯莉共有 70 板英尺木材，一天最多制作 12 张桌子和椅子。该不等式组的四个角点是：</div>",
+      "text_en": "Kellie makes tables and chairs. Kellie profits $20 from a table ( t ), and $10 from a chair ( c ). A table requires 15 board feet of wood, while a chair requires 4 board feet of wood. Kellie has 70 board feet available. The maximum number of tables and chairs Kellie can make in any one day is 12. The four corner points of the system are:",
+      "text_zh": "凯莉制作桌子和椅子。一张桌子（ t ）获利 20 美元，一把椅子（ c ）获利 10 美元。一张桌子需要 15 板英尺木材，一把椅子需要 4 板英尺木材。凯莉共有 70 板英尺木材，一天最多制作 12 张桌子和椅子。该不等式组的四个角点是："
+    },
+    {
+      "id": "blk-00059",
+      "tag": "ol",
+      "en": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{(0, 0), (0, 12), (10, 2), (12, 0)}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>12</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>10</mn>\n    <mo>,</mo>\n    <mn>2</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>12</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{(0, 0), (0, 12), (2, 10), (4\\tfrac{2}{3} , 0)}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>12</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>2</mn>\n    <mo>,</mo>\n    <mn>10</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>4</mn>\n    <mstyle displaystyle=\"false\" scriptlevel=\"0\">\n      <mfrac>\n        <mn>2</mn>\n        <mn>3</mn>\n      </mfrac>\n    </mstyle>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{(0, 0), (17.5, 0), (2, 10), (12, 0)}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>17.5</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>2</mn>\n    <mo>,</mo>\n    <mn>10</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>12</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "zh": "<ol data-type=\"question-answers\" type=\"a\">\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{(0, 0), (0, 12), (10, 2), (12, 0)}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>12</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>10</mn>\n    <mo>,</mo>\n    <mn>2</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>12</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"1.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{(0, 0), (0, 12), (2, 10), (4\\tfrac{2}{3} , 0)}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>12</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>2</mn>\n    <mo>,</mo>\n    <mn>10</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>4</mn>\n    <mstyle displaystyle=\"false\" scriptlevel=\"0\">\n      <mfrac>\n        <mn>2</mn>\n        <mn>3</mn>\n      </mfrac>\n    </mstyle>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math></div>\n                \n            </li>\n            <li data-type=\"question-answer\" data-correctness=\"0.0\">\n                <div data-type=\"answer-content\"><math alttext=\"{(0, 0), (17.5, 0), (2, 10), (12, 0)}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mo stretchy=\"false\">(</mo>\n    <mn>0</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>17.5</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>2</mn>\n    <mo>,</mo>\n    <mn>10</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mo>,</mo>\n    <mo stretchy=\"false\">(</mo>\n    <mn>12</mn>\n    <mo>,</mo>\n    <mn>0</mn>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math></div>\n                \n            </li></ol>",
+      "text_en": "( 0 , 0 ) , ( 0 , 12 ) , ( 10 , 2 ) , ( 12 , 0 ) ( 0 , 0 ) , ( 0 , 12 ) , ( 2 , 10 ) , ( 4 2 3 , 0 ) ( 0 , 0 ) , ( 17.5 , 0 ) , ( 2 , 10 ) , ( 12 , 0 )",
+      "text_zh": "( 0 , 0 ) , ( 0 , 12 ) , ( 10 , 2 ) , ( 12 , 0 ) ( 0 , 0 ) , ( 0 , 12 ) , ( 2 , 10 ) , ( 4 2 3 , 0 ) ( 0 , 0 ) , ( 17.5 , 0 ) , ( 2 , 10 ) , ( 12 , 0 )"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 5.11 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\"><span class=\"os-text\">5.11 节练习</span></h3>",
+      "text_en": "Section 5.11 Exercises",
+      "text_zh": "5.11 节练习"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Fernando builds birdbaths <math alttext=\"(x)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math> and birdhouses <math alttext=\"(y)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>. Fernando can make a total of 7 birdbaths and birdhouses per day. A birdbath costs $8 to make, while a birdhouse costs $6 to make. Fernando has $48 to spend on building materials for the day. When he sells them, Fernando makes $12 in profit on a birdbath and $9 in profit on a birdhouse.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n费尔南多制作鸟浴盆（<math alttext=\"x\"><mi>x</mi></math>）和鸟屋（<math alttext=\"y\"><mi>y</mi></math>）。他每天最多共制作 7 个鸟浴盆和鸟屋。一个鸟浴盆成本 8 美元，一个鸟屋成本 6 美元，当天材料预算为 48 美元。出售时，每个鸟浴盆获利 12 美元，每个鸟屋获利 9 美元。</div>",
+      "text_en": "Fernando builds birdbaths ( x ) and birdhouses ( y ) . Fernando can make a total of 7 birdbaths and birdhouses per day. A birdbath costs $8 to make, while a birdhouse costs $6 to make. Fernando has $48 to spend on building materials for the day. When he sells them, Fernando makes $12 in profit on a birdbath and $9 in profit on a birdhouse.",
+      "text_zh": "费尔南多制作鸟浴盆（ x ）和鸟屋（ y ）。他每天最多共制作 7 个鸟浴盆和鸟屋。一个鸟浴盆成本 8 美元，一个鸟屋成本 6 美元，当天材料预算为 48 美元。出售时，每个鸟浴盆获利 12 美元，每个鸟屋获利 9 美元。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A fruit pie <math alttext=\"(p)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">)</mo>\n</math> requires 12 ounces of fruit and 15 ounces of dough; a fruit tart <math alttext=\"(t)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>t</mi>\n  <mo stretchy=\"false\">)</mo>\n</math> requires 4 ounces of fruit and 3 ounces of dough. There are 72 ounces of fruit and 60 ounces of dough.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一个水果派（<math alttext=\"p\"><mi>p</mi></math>）需要 12 盎司水果和 15 盎司面团；一个水果挞（<math alttext=\"t\"><mi>t</mi></math>）需要 4 盎司水果和 3 盎司面团。现有 72 盎司水果和 60 盎司面团。</div>",
+      "text_en": "A fruit pie ( p ) requires 12 ounces of fruit and 15 ounces of dough; a fruit tart ( t ) requires 4 ounces of fruit and 3 ounces of dough. There are 72 ounces of fruit and 60 ounces of dough.",
+      "text_zh": "一个水果派（ p ）需要 12 盎司水果和 15 盎司面团；一个水果挞（ t ）需要 4 盎司水果和 3 盎司面团。现有 72 盎司水果和 60 盎司面团。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">One recipe for chocolate cake <math alttext=\"(c)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>c</mi>\n  <mo stretchy=\"false\">)</mo>\n</math> calls for 9 ounces of chocolate chips and 4 eggs; a recipe for dark chocolate cake <math alttext=\"(d)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>d</mi>\n  <mo stretchy=\"false\">)</mo>\n</math> requires 12 ounces of chocolate chips but only 3 eggs. There are 90 ounces of chocolate chips and 36 eggs.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一份巧克力蛋糕（<math alttext=\"c\"><mi>c</mi></math>）需要 9 盎司巧克力豆和 4 个鸡蛋；一份黑巧克力蛋糕（<math alttext=\"d\"><mi>d</mi></math>）需要 12 盎司巧克力豆和 3 个鸡蛋。现有 90 盎司巧克力豆和 36 个鸡蛋。</div>",
+      "text_en": "One recipe for chocolate cake ( c ) calls for 9 ounces of chocolate chips and 4 eggs; a recipe for dark chocolate cake ( d ) requires 12 ounces of chocolate chips but only 3 eggs. There are 90 ounces of chocolate chips and 36 eggs.",
+      "text_zh": "一份巧克力蛋糕（ c ）需要 9 盎司巧克力豆和 4 个鸡蛋；一份黑巧克力蛋糕（ d ）需要 12 盎司巧克力豆和 3 个鸡蛋。现有 90 盎司巧克力豆和 36 个鸡蛋。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">To build an outdoor bench <math alttext=\"(b)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>b</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>, a carpenter needs 10 pieces of wood and 26 nails; to build an outdoor chair <math alttext=\"(c)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>c</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>, the carpenter need 8 pieces of wood and 33 nails. There are 92 pieces of wood and 286 nails.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n制作一张户外长椅（<math alttext=\"b\"><mi>b</mi></math>）需要 10 块木料和 26 枚钉子；制作一把户外椅（<math alttext=\"c\"><mi>c</mi></math>）需要 8 块木料和 33 枚钉子。现有 92 块木料和 286 枚钉子。</div>",
+      "text_en": "To build an outdoor bench ( b ) , a carpenter needs 10 pieces of wood and 26 nails; to build an outdoor chair ( c ) , the carpenter need 8 pieces of wood and 33 nails. There are 92 pieces of wood and 286 nails.",
+      "text_zh": "制作一张户外长椅（ b ）需要 10 块木料和 26 枚钉子；制作一把户外椅（ c ）需要 8 块木料和 33 枚钉子。现有 92 块木料和 286 枚钉子。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph of Exercise 6</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n第 6 题图像</div>",
+      "text_en": "Graph of Exercise 6",
+      "text_zh": "第 6 题图像"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph of Exercise 7</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n第 7 题图像</div>",
+      "text_en": "Graph of Exercise 7",
+      "text_zh": "第 7 题图像"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph of Exercise 8</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n第 8 题图像</div>",
+      "text_en": "Graph of Exercise 8",
+      "text_zh": "第 8 题图像"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Graph of Exercise 9</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n第 9 题图像</div>",
+      "text_en": "Graph of Exercise 9",
+      "text_zh": "第 9 题图像"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A restaurant sells both regular milk and chocolate milk. To make a glass of regular milk (<math alttext=\"x\">\n  <mi>x</mi>\n</math>), it takes 16 ounces of, well, milk. To make a glass of chocolate milk (<math alttext=\"y\">\n  <mi>y</mi>\n</math>), it takes 15 ounces of milk and 1 ounce of chocolate flavoring. The restaurant makes a profit of $1.50 per glass on regular milk and $1.00 per glass on chocolate milk. At the beginning of the day, the restaurant has 600 ounces of milk and 24 ounces of chocolate flavoring. To maximize profits, how much of each should they sell that day?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一家餐厅同时供应普通牛奶和巧克力牛奶。制作一杯普通牛奶（<math alttext=\"x\"><mi>x</mi></math>）需要 16 盎司牛奶；制作一杯巧克力牛奶（<math alttext=\"y\"><mi>y</mi></math>）需要 15 盎司牛奶和 1 盎司巧克力调味剂。普通牛奶每杯获利 1.50 美元，巧克力牛奶每杯获利 1.00 美元。一天开始时，餐厅有 600 盎司牛奶和 24 盎司巧克力调味剂。为使利润最大，当天应各售出多少？</div>",
+      "text_en": "A restaurant sells both regular milk and chocolate milk. To make a glass of regular milk ( x ), it takes 16 ounces of, well, milk. To make a glass of chocolate milk ( y ), it takes 15 ounces of milk and 1 ounce of chocolate flavoring. The restaurant makes a profit of $1.50 per glass on regular milk and $1.00 per glass on chocolate milk. At the beginning of the day, the restaurant has 600 ounces of milk and 24 ounces of chocolate flavoring. To maximize profits, how much of each should they sell that day?",
+      "text_zh": "一家餐厅同时供应普通牛奶和巧克力牛奶。制作一杯普通牛奶（ x ）需要 16 盎司牛奶；制作一杯巧克力牛奶（ y ）需要 15 盎司牛奶和 1 盎司巧克力调味剂。普通牛奶每杯获利 1.50 美元，巧克力牛奶每杯获利 1.00 美元。一天开始时，餐厅有 600 盎司牛奶和 24 盎司巧克力调味剂。为使利润最大，当天应各售出多少？"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">To make a package of all-beef hot dogs (<math alttext=\"x\">\n  <mi>x</mi>\n</math>), a factory uses one pound of beef; to make their regular all-meat hot dogs (<math alttext=\"y\">\n  <mi>y</mi>\n</math>), they use ½ pound of beef and ½ pound of pork. The profit on the package of all-beef hot dogs is $2.40 per pack; the profit on the all-meat hot dogs is $3.20 per pack. If there are 400 pounds of beef and 250 pounds of pork available, how many of each product should the factory make to maximize their profit?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一家工厂生产全牛肉热狗包装（<math alttext=\"x\"><mi>x</mi></math>）每包用 1 磅牛肉；生产普通全肉热狗包装（<math alttext=\"y\"><mi>y</mi></math>）每包用 ½ 磅牛肉和 ½ 磅猪肉。全牛肉热狗每包获利 2.40 美元，全肉热狗每包获利 3.20 美元。现有 400 磅牛肉和 250 磅猪肉，为使利润最大，应各生产多少包？</div>",
+      "text_en": "To make a package of all-beef hot dogs ( x ), a factory uses one pound of beef; to make their regular all-meat hot dogs ( y ), they use ½ pound of beef and ½ pound of pork. The profit on the package of all-beef hot dogs is $2.40 per pack; the profit on the all-meat hot dogs is $3.20 per pack. If there are 400 pounds of beef and 250 pounds of pork available, how many of each product should the factory make to maximize their profit?",
+      "text_zh": "一家工厂生产全牛肉热狗包装（ x ）每包用 1 磅牛肉；生产普通全肉热狗包装（ y ）每包用 ½ 磅牛肉和 ½ 磅猪肉。全牛肉热狗每包获利 2.40 美元，全肉热狗每包获利 3.20 美元。现有 400 磅牛肉和 250 磅猪肉，为使利润最大，应各生产多少包？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A toy maker makes two plastic toys, the Ring (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) and the Stick (<math alttext=\"y\">\n  <mi>y</mi>\n</math>). The toy maker makes $5 per Ring and $4 per Stick. The Ring uses 4 feet of plastic, while the Stick uses 3 feet of plastic. Today the toy maker has 36 feet of plastic available. The toy maker also only makes 10 plastic toys per day. To maximize profit, how many of each toy should the toy maker make?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一位玩具制造商生产两种塑料玩具：圆环（<math alttext=\"x\"><mi>x</mi></math>）和木棍（<math alttext=\"y\"><mi>y</mi></math>），每个圆环获利 5 美元，每根木棍获利 4 美元。圆环用 4 英尺塑料，木棍用 3 英尺塑料，当天共有 36 英尺塑料，且每天只生产 10 件塑料玩具。为使利润最大，应各生产多少？</div>",
+      "text_en": "A toy maker makes two plastic toys, the Ring ( x ) and the Stick ( y ). The toy maker makes $5 per Ring and $4 per Stick. The Ring uses 4 feet of plastic, while the Stick uses 3 feet of plastic. Today the toy maker has 36 feet of plastic available. The toy maker also only makes 10 plastic toys per day. To maximize profit, how many of each toy should the toy maker make?",
+      "text_zh": "一位玩具制造商生产两种塑料玩具：圆环（ x ）和木棍（ y ），每个圆环获利 5 美元，每根木棍获利 4 美元。圆环用 4 英尺塑料，木棍用 3 英尺塑料，当天共有 36 英尺塑料，且每天只生产 10 件塑料玩具。为使利润最大，应各生产多少？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The toy maker also makes exactly two toys out of wood, the Box (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) and the Bat (<math alttext=\"y\">\n  <mi>y</mi>\n</math>). The toy maker makes $6 per Box and $7 per Bat. Each Box requires 25 ounces of wood, and each Bat requires 40 ounces of wood. Today the toy maker has 260 ounces of wood available. The toy maker also only makes 8 wooden toys per day. To maximize profit, how many of each wooden toy should the toy maker make?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n该玩具制造商还生产恰好两种木制玩具：盒子（<math alttext=\"x\"><mi>x</mi></math>）和球棒（<math alttext=\"y\"><mi>y</mi></math>），每个盒子获利 6 美元，每根球棒获利 7 美元。每个盒子需 25 盎司木材，每根球棒需 40 盎司木材，当天共有 260 盎司木材，且每天只生产 8 件木制玩具。为使利润最大，应各生产多少？</div>",
+      "text_en": "The toy maker also makes exactly two toys out of wood, the Box ( x ) and the Bat ( y ). The toy maker makes $6 per Box and $7 per Bat. Each Box requires 25 ounces of wood, and each Bat requires 40 ounces of wood. Today the toy maker has 260 ounces of wood available. The toy maker also only makes 8 wooden toys per day. To maximize profit, how many of each wooden toy should the toy maker make?",
+      "text_zh": "该玩具制造商还生产恰好两种木制玩具：盒子（ x ）和球棒（ y ），每个盒子获利 6 美元，每根球棒获利 7 美元。每个盒子需 25 盎司木材，每根球棒需 40 盎司木材，当天共有 260 盎司木材，且每天只生产 8 件木制玩具。为使利润最大，应各生产多少？"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Sara makes two kinds of kites out of fabric and popsicle sticks. Her Famous Flyer (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) needs 2 yards of fabric and 9 popsicle sticks; her Gallant Glider (<math alttext=\"y\">\n  <mi>y</mi>\n</math>) needs 3 yards of fabric and 18 popsicle sticks. She makes a profit of $4 on the Famous Flyer and $6 on the Gallant Glider. Today she has 30 yards of fabric and 153 popsicle sticks. How many of each kite should she make to maximize her profit?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n萨拉用布料和冰棍棒制作两种风筝。“著名飞行器”（<math alttext=\"x\"><mi>x</mi></math>）需 2 码布料和 9 根冰棍棒；“英勇滑翔机”（<math alttext=\"y\"><mi>y</mi></math>）需 3 码布料和 18 根冰棍棒。前者获利 4 美元，后者获利 6 美元。当天有 30 码布料和 153 根冰棍棒。为使利润最大，应各制作多少只？</div>",
+      "text_en": "Sara makes two kinds of kites out of fabric and popsicle sticks. Her Famous Flyer ( x ) needs 2 yards of fabric and 9 popsicle sticks; her Gallant Glider ( y ) needs 3 yards of fabric and 18 popsicle sticks. She makes a profit of $4 on the Famous Flyer and $6 on the Gallant Glider. Today she has 30 yards of fabric and 153 popsicle sticks. How many of each kite should she make to maximize her profit?",
+      "text_zh": "萨拉用布料和冰棍棒制作两种风筝。“著名飞行器”（ x ）需 2 码布料和 9 根冰棍棒；“英勇滑翔机”（ y ）需 3 码布料和 18 根冰棍棒。前者获利 4 美元，后者获利 6 美元。当天有 30 码布料和 153 根冰棍棒。为使利润最大，应各制作多少只？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Randy’s RV Storage stores two types of Recreational Vehicles (RVs), The Xtra RV (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) takes up 400 square feet of space, while the Yosemite RV (<math alttext=\"y\">\n  <mi>y</mi>\n</math>) takes up 600 square feet of space. Randy has 55,000 square feet of storage space. By local law, he is only allowed to have a maximum of 100 RVs on his property at any one time. He charges $60 a month to store an Xtra RV, and $80 a month to store a Yosemite RV. How many of each should he store in order to maximize his profit?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n兰迪房车停放场存放两类房车：“特大型房车”（<math alttext=\"x\"><mi>x</mi></math>）占地 400 平方英尺，“优胜美地房车”（<math alttext=\"y\"><mi>y</mi></math>）占地 600 平方英尺。兰迪共有 55,000 平方英尺场地，按当地法规最多同时停放 100 辆房车。前者每月收费 60 美元，后者每月收费 80 美元。为使利润最大，应各存放多少辆？</div>",
+      "text_en": "Randy’s RV Storage stores two types of Recreational Vehicles (RVs), The Xtra RV ( x ) takes up 400 square feet of space, while the Yosemite RV ( y ) takes up 600 square feet of space. Randy has 55,000 square feet of storage space. By local law, he is only allowed to have a maximum of 100 RVs on his property at any one time. He charges $60 a month to store an Xtra RV, and $80 a month to store a Yosemite RV. How many of each should he store in order to maximize his profit?",
+      "text_zh": "兰迪房车停放场存放两类房车：“特大型房车”（ x ）占地 400 平方英尺，“优胜美地房车”（ y ）占地 600 平方英尺。兰迪共有 55,000 平方英尺场地，按当地法规最多同时停放 100 辆房车。前者每月收费 60 美元，后者每月收费 80 美元。为使利润最大，应各存放多少辆？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A Belgian chocolatier wants to introduce two new chocolate bar creations. The first chocolate bar is called Super Dark (<math alttext=\"x\">\n  <mi>x</mi>\n</math>), and it consists of 90 grams of chocolate and 10 grams of sugar. The second chocolate bar is called Special Dark (<math alttext=\"y\">\n  <mi>y</mi>\n</math>), containing 80 grams of chocolate and 20 grams of sugar. She calculates that her company will make 1 Euro per bar of Super Dark, and 2 Euros per bar on Special Dark. She first will create some samples to sell out of 1,260 grams of chocolate and 240 grams of sugar. How many of each bar should the chocolatier create to maximize profit?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一位比利时巧克力师想推出两款新巧克力排。“超级黑”（<math alttext=\"s\"><mi>s</mi></math>）含 90 克巧克力和 10 克糖，“特制黑”（<math alttext=\"d\"><mi>d</mi></math>）含 80 克巧克力和 20 克糖。公司估计每排“超级黑”获利 1 欧元，每排“特制黑”获利 2 欧元。她先用 1,260 克巧克力和 240 克糖制作一批样品出售。为使利润最大，应各制作多少排？</div>",
+      "text_en": "A Belgian chocolatier wants to introduce two new chocolate bar creations. The first chocolate bar is called Super Dark ( x ), and it consists of 90 grams of chocolate and 10 grams of sugar. The second chocolate bar is called Special Dark ( y ), containing 80 grams of chocolate and 20 grams of sugar. She calculates that her company will make 1 Euro per bar of Super Dark, and 2 Euros per bar on Special Dark. She first will create some samples to sell out of 1,260 grams of chocolate and 240 grams of sugar. How many of each bar should the chocolatier create to maximize profit?",
+      "text_zh": "一位比利时巧克力师想推出两款新巧克力排。“超级黑”（ s ）含 90 克巧克力和 10 克糖，“特制黑”（ d ）含 80 克巧克力和 20 克糖。公司估计每排“超级黑”获利 1 欧元，每排“特制黑”获利 2 欧元。她先用 1,260 克巧克力和 240 克糖制作一批样品出售。为使利润最大，应各制作多少排？"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A juice bottler makes two kinds of specialty juices using different mixtures of pineapple (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) and orange (<math alttext=\"y\">\n  <mi>y</mi>\n</math>) juices. A 16-ounce bottle of Island Delight has 10 ounces of pineapple juice and 6 ounces of orange juice. A 16-ounce bottle of Sun Fun has 4 ounces of pineapple juice and 12 ounces of orange juice. The bottler makes $1.60 per bottle on Island Delight and $1.20 per bottle on Sun Fun. The amounts of juice available today are 640 ounces of pineapple juice and 768 ounces of orange juice. To maximize profit, how many of each bottle of juice should the juice bottler make?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一家果汁装瓶厂用菠萝汁（<math alttext=\"x\"><mi>x</mi></math>）和橙汁（<math alttext=\"y\"><mi>y</mi></math>）的不同配比生产两种特色果汁。16 盎司一瓶的“岛屿之乐”含 10 盎司菠萝汁和 6 盎司橙汁；16 盎司一瓶的“阳光乐趣”含 4 盎司菠萝汁和 12 盎司橙汁。“岛屿之乐”每瓶获利 1.60 美元，“阳光乐趣”每瓶获利 1.20 美元。当天有 640 盎司菠萝汁和 768 盎司橙汁。为使利润最大，应各生产多少瓶？</div>",
+      "text_en": "A juice bottler makes two kinds of specialty juices using different mixtures of pineapple ( x ) and orange ( y ) juices. A 16-ounce bottle of Island Delight has 10 ounces of pineapple juice and 6 ounces of orange juice. A 16-ounce bottle of Sun Fun has 4 ounces of pineapple juice and 12 ounces of orange juice. The bottler makes $1.60 per bottle on Island Delight and $1.20 per bottle on Sun Fun. The amounts of juice available today are 640 ounces of pineapple juice and 768 ounces of orange juice. To maximize profit, how many of each bottle of juice should the juice bottler make?",
+      "text_zh": "一家果汁装瓶厂用菠萝汁（ x ）和橙汁（ y ）的不同配比生产两种特色果汁。16 盎司一瓶的“岛屿之乐”含 10 盎司菠萝汁和 6 盎司橙汁；16 盎司一瓶的“阳光乐趣”含 4 盎司菠萝汁和 12 盎司橙汁。“岛屿之乐”每瓶获利 1.60 美元，“阳光乐趣”每瓶获利 1.20 美元。当天有 640 盎司菠萝汁和 768 盎司橙汁。为使利润最大，应各生产多少瓶？"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Fernando builds birdbaths (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) and birdhouses (<math alttext=\"y\">\n  <mi>y</mi>\n</math>). Fernando can make a total of 7 birdbaths and birdhouses per day. A birdbath costs $8 to make, while a birdhouse costs $6 to make. Fernando has $48 to spend on building materials for the day. When he sells them, Fernando makes $12 in profit on a birdbath and $9 in profit on a birdhouse. Determine how many of each Fernando should make to maximize his profit for the day.</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n费尔南多制作鸟浴盆（<math alttext=\"x\"><mi>x</mi></math>）和鸟屋（<math alttext=\"y\"><mi>y</mi></math>）。他每天最多共制作 7 个鸟浴盆和鸟屋。一个鸟浴盆成本 8 美元，一个鸟屋成本 6 美元，当天材料预算为 48 美元。出售时，每个鸟浴盆获利 12 美元，每个鸟屋获利 9 美元。求当天为使利润最大各应制作多少个。</div>",
+      "text_en": "Fernando builds birdbaths ( x ) and birdhouses ( y ). Fernando can make a total of 7 birdbaths and birdhouses per day. A birdbath costs $8 to make, while a birdhouse costs $6 to make. Fernando has $48 to spend on building materials for the day. When he sells them, Fernando makes $12 in profit on a birdbath and $9 in profit on a birdhouse. Determine how many of each Fernando should make to maximize his profit for the day.",
+      "text_zh": "费尔南多制作鸟浴盆（ x ）和鸟屋（ y ）。他每天最多共制作 7 个鸟浴盆和鸟屋。一个鸟浴盆成本 8 美元，一个鸟屋成本 6 美元，当天材料预算为 48 美元。出售时，每个鸟浴盆获利 12 美元，每个鸟屋获利 9 美元。求当天为使利润最大各应制作多少个。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A farmer grows wheat (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) and barley (<math alttext=\"y\">\n  <mi>y</mi>\n</math>) on his 500 acres of cropland. He expects to profit $150 per acre for wheat and $180 per acre for barley. The cost of raising each crop (seed, pesticide, etc.) is $60 per acre for wheat and $90 per acre for barley. The farmer can budget $36,000 for the growing of the crops. To maximize his profit, how many acres of each crop should be grown?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一位农民在 500 英亩耕地上种植小麦（<math alttext=\"x\"><mi>x</mi></math>）和大麦（<math alttext=\"y\"><mi>y</mi></math>）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。种植成本（种子、农药等）为小麦每英亩 60 美元、大麦每英亩 90 美元，总预算为 36,000 美元。为使利润最大，应各种植多少英亩？</div>",
+      "text_en": "A farmer grows wheat ( x ) and barley ( y ) on his 500 acres of cropland. He expects to profit $150 per acre for wheat and $180 per acre for barley. The cost of raising each crop (seed, pesticide, etc.) is $60 per acre for wheat and $90 per acre for barley. The farmer can budget $36,000 for the growing of the crops. To maximize his profit, how many acres of each crop should be grown?",
+      "text_zh": "一位农民在 500 英亩耕地上种植小麦（ x ）和大麦（ y ）。他预计每英亩小麦获利 150 美元，每英亩大麦获利 180 美元。种植成本（种子、农药等）为小麦每英亩 60 美元、大麦每英亩 90 美元，总预算为 36,000 美元。为使利润最大，应各种植多少英亩？"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A company is going to ship food (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) and water (<math alttext=\"y\">\n  <mi>y</mi>\n</math>) to the victims of a tsunami. Each container of food will feed 8 people for a day, and each container of water will give 12 people their daily water. The food containers each weigh 30 pounds and take up 8 cubic feet of space; each container of water weighs 120 pounds, but takes up only 2 cubic feet of space. The airplanes lined up to carry the supplies to the victims cannot have its cargo exceed 24,000 pounds; also, the total cargo area in the airplanes is 4,000 cubic feet. How many containers of food and water can be sent with each plane shipment that maximizes the shipment?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n一家公司要向海啸灾民运送食品（<math alttext=\"x\"><mi>x</mi></math>）和水（<math alttext=\"y\"><mi>y</mi></math>）。每箱食品可供 8 人食用一天，每箱水可供 12 人一天饮用。每箱食品重 30 磅、占 8 立方英尺；每箱水重 120 磅、仅占 2 立方英尺。运输物资的飞机货载不得超过 24,000 磅，货舱总体积为 4,000 立方英尺。每架次应运送多少箱食品和水，才能使运送量最大？</div>",
+      "text_en": "A company is going to ship food ( x ) and water ( y ) to the victims of a tsunami. Each container of food will feed 8 people for a day, and each container of water will give 12 people their daily water. The food containers each weigh 30 pounds and take up 8 cubic feet of space; each container of water weighs 120 pounds, but takes up only 2 cubic feet of space. The airplanes lined up to carry the supplies to the victims cannot have its cargo exceed 24,000 pounds; also, the total cargo area in the airplanes is 4,000 cubic feet. How many containers of food and water can be sent with each plane shipment that maximizes the shipment?",
+      "text_zh": "一家公司要向海啸灾民运送食品（ x ）和水（ y ）。每箱食品可供 8 人食用一天，每箱水可供 12 人一天饮用。每箱食品重 30 磅、占 8 立方英尺；每箱水重 120 磅、仅占 2 立方英尺。运输物资的飞机货载不得超过 24,000 磅，货舱总体积为 4,000 立方英尺。每架次应运送多少箱食品和水，才能使运送量最大？"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Another company will send clothing (<math alttext=\"x\">\n  <mi>x</mi>\n</math>) and medical supplies (<math alttext=\"y\">\n  <mi>y</mi>\n</math>) to the victims of the tsunami. Each container of clothing contains enough clothing for 12 people; each container of medical supplies can aid 8 people. The clothing containers each weigh 50 pounds and take up 6 cubic feet of space; each container of medical supplies weighs 20 pounds, and takes up 4 cubic feet of space. The airplanes lined up to carry the supplies to the victims cannot have its cargo exceed 24,000 pounds; also, the total cargo area in the airplanes is 3,000 cubic feet. How many containers of clothing and medical supplies can be sent with each plane shipment that maximizes the shipment?</div>",
+      "zh": "<div data-type=\"question-stem\"><br>\n另一家公司要向海啸灾民运送衣物（<math alttext=\"x\"><mi>x</mi></math>）和医疗用品（<math alttext=\"y\"><mi>y</mi></math>）。每箱衣物可供 12 人使用，每箱医疗用品可救助 8 人。每箱衣物重 50 磅、占 6 立方英尺；每箱医疗用品重 20 磅、占 4 立方英尺。飞机货载不得超过 24,000 磅，货舱总体积为 3,000 立方英尺。每架次应运送多少箱衣物和医疗用品，才能使运送量最大？</div>",
+      "text_en": "Another company will send clothing ( x ) and medical supplies ( y ) to the victims of the tsunami. Each container of clothing contains enough clothing for 12 people; each container of medical supplies can aid 8 people. The clothing containers each weigh 50 pounds and take up 6 cubic feet of space; each container of medical supplies weighs 20 pounds, and takes up 4 cubic feet of space. The airplanes lined up to carry the supplies to the victims cannot have its cargo exceed 24,000 pounds; also, the total cargo area in the airplanes is 3,000 cubic feet. How many containers of clothing and medical supplies can be sent with each plane shipment that maximizes the shipment?",
+      "text_zh": "另一家公司要向海啸灾民运送衣物（ x ）和医疗用品（ y ）。每箱衣物可供 12 人使用，每箱医疗用品可救助 8 人。每箱衣物重 50 磅、占 6 立方英尺；每箱医疗用品重 20 磅、占 4 立方英尺。飞机货载不得超过 24,000 磅，货舱总体积为 3,000 立方英尺。每架次应运送多少箱衣物和医疗用品，才能使运送量最大？"
+    }
+  ]
+}
