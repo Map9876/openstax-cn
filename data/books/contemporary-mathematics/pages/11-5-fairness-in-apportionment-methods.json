@@ -1,0 +1,927 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "11-5-fairness-in-apportionment-methods",
+  "title": {
+    "en": "11.5 Fairness in Apportionment Methods",
+    "zh": "名额分配方法的公平性"
+  },
+  "chapter": "",
+  "chapter_title": "11 Voting and Apportionment",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/11-5-fairness-in-apportionment-methods",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-5-fairness-in-apportionment-methods",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.5 Fairness in Apportionment Methods</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.5 名额分配方法的公平性</span></h2>",
+      "text_en": " 11.5 Fairness in Apportionment Methods",
+      "text_zh": "11.5 名额分配方法的公平性"
+    },
+    {
+      "id": "page_de68113b-2554-450f-88dd-7768f6d9f73f_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_de68113b-2554-450f-88dd-7768f6d9f73f_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Fairness in Apportionment Methods</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_de68113b-2554-450f-88dd-7768f6d9f73f_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">名额分配方法的公平性</span></h2>",
+      "text_en": "11.5 Fairness in Apportionment Methods",
+      "text_zh": "11.5 名额分配方法的公平性"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"An illustration of a color palette shows the House of Representatives color-coded by state.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An illustration of a color palette shows the House of Representatives color-coded by state.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/221f21d6f2328e38cbe2694bbf2b0a3977820c41\" data-media-type=\"image/png\" alt=\"An illustration of a color palette shows the House of Representatives color-coded by state.\" width=\"1500\" height=\"893\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/221f21d6f2328e38cbe2694bbf2b0a3977820c41\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.18</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In this seating chart for the House of Representatives, each color indicates representatives from a particular state.</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"An illustration of a color palette shows the House of Representatives color-coded by state.\">\n    <button type=\"button\" aria-label=\"放大查看图片：An illustration of a color palette shows the House of Representatives color-coded by state.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/221f21d6f2328e38cbe2694bbf2b0a3977820c41\" data-media-type=\"image/png\" alt=\"An illustration of a color palette shows the House of Representatives color-coded by state.\" width=\"1500\" height=\"893\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/221f21d6f2328e38cbe2694bbf2b0a3977820c41\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.18</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">在这张众议院席位图中，每种颜色代表来自某一特定州的议员。</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.18 In this seating chart for the House of Representatives, each color indicates representatives from a particular state.",
+      "text_zh": "图 11.18 在这张众议院席位图中，每种颜色代表来自某一特定州的议员。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\">\n    <li>Describe and illustrate the Alabama paradox.</li>\n    <li>Describe and illustrate the population paradox.</li>\n    <li>Describe and illustrate the new-states paradox.</li>\n    <li>Identify ways to promote fairness in apportionment methods.</li></ol>",
+      "zh": "<ol id=\"list-00001\"><li>描述并举例说明亚拉巴马悖论。</li><li>描述并举例说明人口悖论。</li><li>描述并举例说明新州悖论。</li><li>找出促进名额分配方法公平性的途径。</li></ol>",
+      "text_en": "Describe and illustrate the Alabama paradox. Describe and illustrate the population paradox. Describe and illustrate the new-states paradox. Identify ways to promote fairness in apportionment methods.",
+      "text_zh": "描述并举例说明亚拉巴马悖论。 描述并举例说明人口悖论。 描述并举例说明新州悖论。 找出促进名额分配方法公平性的途径。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Apportionment Paradoxes</h3>",
+      "zh": "<h3 data-type=\"title\">名额分配悖论</h3>",
+      "text_en": "Apportionment Paradoxes",
+      "text_zh": "名额分配悖论"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">The citizens of Imaginaria will want the apportionment method to be as fair as possible. There are certain characteristics that they would reasonably expect from a fair apportionment.</p>",
+      "zh": "<p id=\"para-00002\">幻想国民希望名额分配方法尽可能公平。对于公平的名额分配，他们有若干合理预期。</p>",
+      "text_en": "The citizens of Imaginaria will want the apportionment method to be as fair as possible. There are certain characteristics that they would reasonably expect from a fair apportionment.",
+      "text_zh": "幻想国民希望名额分配方法尽可能公平。对于公平的名额分配，他们有若干合理预期。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\" data-bullet-style=\"bulleted\">\n    <li>If the house size is increased, the state quotas should all increase or remain the same but never decrease.</li>\n    <li>If one state’s population is growing more rapidly than another state’s population, the faster growing state should not lose a seat while a slower growing state maintains or gains a seat.</li>\n    <li>If there is a fixed number of seats, adding a new state should not cause an existing state to gain seats while others lose them.</li></ul>",
+      "zh": "<ul id=\"list-00002\" data-bullet-style=\"bulleted\"><li>若议席总数增加，各州配额都应增加或保持不变，绝不应减少。</li><li>若某州人口增长比另一州更快，则增长更快的州不应在增长较慢的州维持或增加席位的同时失去席位。</li><li>若席位总数固定，新增一个州不应使某些既有州增加席位而另一些州失去席位。</li></ul>",
+      "text_en": "If the house size is increased, the state quotas should all increase or remain the same but never decrease. If one state’s population is growing more rapidly than another state’s population, the faster growing state should not lose a seat while a slower growing state maintains or gains a seat. If there is a fixed number of seats, adding a new state should not cause an existing state to gain seats while others lose them.",
+      "text_zh": "若议席总数增加，各州配额都应增加或保持不变，绝不应减少。 若某州人口增长比另一州更快，则增长更快的州不应在增长较慢的州维持或增加席位的同时失去席位。 若席位总数固定，新增一个州不应使某些既有州增加席位而另一些州失去席位。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">However, apportionment methods are known to contradict these expectations. Before you decide on the right apportionment for Imaginarians, let’s explore the <span data-type=\"term\" id=\"term-0001\" group-by=\"a\">apportionment paradox</span>, a situation that occurs when an apportionment method produces results that seem to contradict reasonable expectations of fairness.</p>",
+      "zh": "<p id=\"para-00003\">然而，已知名额分配方法会与这些预期相矛盾。在为幻想国确定合适的名额分配之前，先来探讨<span data-type=\"term\" id=\"term-0001\" group-by=\"a\">名额分配悖论</span>：当一种名额分配方法产生似乎与合理公平预期相抵触的结果时，就出现了名额分配悖论。</p>",
+      "text_en": "However, apportionment methods are known to contradict these expectations. Before you decide on the right apportionment for Imaginarians, let’s explore the apportionment paradox , a situation that occurs when an apportionment method produces results that seem to contradict reasonable expectations of fairness.",
+      "text_zh": "然而，已知名额分配方法会与这些预期相矛盾。在为幻想国确定合适的名额分配之前，先来探讨 名额分配悖论 ：当一种名额分配方法产生似乎与合理公平预期相抵触的结果时，就出现了名额分配悖论。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Alabama Paradox</h3>",
+      "zh": "<h3 data-type=\"title\">亚拉巴马悖论</h3>",
+      "text_en": "The Alabama Paradox",
+      "text_zh": "亚拉巴马悖论"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">At the time of the 1880 U.S. Census, the Hamilton method of apportionment had replaced the Jefferson method. The number of seats in the House of Representatives was not fixed. To achieve the fairest apportionment possible, the house sizes were chosen so that the Hamilton and Webster methods would result in the same apportionment. The chief clerk of the Census Bureau calculated the apportionments for house sizes between 275 and 350. There was a surprising result that became known as the <span data-type=\"term\" id=\"term-00002\" group-by=\"A\">Alabama paradox</span>, which is said to occur when an increase in house size reduces a state’s quota. Alabama would receive eight seats with a house size of 299, but only receive seven seats if the house size increased to 300. (Michael J. Caulfield (Gannon University), \"Apportioning Representatives in the United States Congress - Paradoxes of Apportionment,\" <em data-effect=\"italics\">Convergence</em> (November 2010), DOI:10.4169/loci003163)</p>",
+      "zh": "<p id=\"para-00006\">1880 年美国人口普查时，汉密尔顿名额分配法已取代杰斐逊法。众议院席位数当时并未固定。为尽可能实现最公平的分配，人们选择使汉密尔顿法与韦伯斯特法得到相同结果的议席总数。人口普查局首席职员计算了 275 至 350 之间的各议席总数所对应的分配，发现了一个令人惊讶的结果，即<span data-type=\"term\" id=\"term-00002\" group-by=\"A\">亚拉巴马悖论</span>：当议席总数增加时，某州的配额反而减少。亚拉巴马州在议席总数为 299 时可获 8 席，但议席总数增至 300 时却只能获 7 席。（Michael J. Caulfield（Gannon University），“Apportioning Representatives in the United States Congress - Paradoxes of Apportionment，”<em data-effect=\"italics\">Convergence</em>（2010 年 11 月），DOI:10.4169/loci003163）</p>",
+      "text_en": "At the time of the 1880 U.S. Census, the Hamilton method of apportionment had replaced the Jefferson method. The number of seats in the House of Representatives was not fixed. To achieve the fairest apportionment possible, the house sizes were chosen so that the Hamilton and Webster methods would result in the same apportionment. The chief clerk of the Census Bureau calculated the apportionments for house sizes between 275 and 350. There was a surprising result that became known as the Alabama paradox , which is said to occur when an increase in house size reduces a state’s quota. Alabama would receive eight seats with a house size of 299, but only receive seven seats if the house size increased to 300. (Michael J. Caulfield (Gannon University), \"Apportioning Representatives in the United States Congress - Paradoxes of Apportionment,\" Convergence (November 2010), DOI:10.4169/loci003163)",
+      "text_zh": "1880 年美国人口普查时，汉密尔顿名额分配法已取代杰斐逊法。众议院席位数当时并未固定。为尽可能实现最公平的分配，人们选择使汉密尔顿法与韦伯斯特法得到相同结果的议席总数。人口普查局首席职员计算了 275 至 350 之间的各议席总数所对应的分配，发现了一个令人惊讶的结果，即 亚拉巴马悖论 ：当议席总数增加时，某州的配额反而减少。亚拉巴马州在议席总数为 299 时可获 8 席，但议席总数增至 300 时却只能获 7 席。（Michael J. Caulfield（Gannon University），“Apportioning Representatives in the United States Congress - Paradoxes of Apportionment，” Convergence （2010 年 11 月），DOI:10.4169/loci003163）"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">The 1880 Alabama Quota</h4>",
+      "zh": "<h4 data-type=\"title\">1880 年亚拉巴马州配额</h4>",
+      "text_en": "The 1880 Alabama Quota",
+      "text_zh": "1880 年亚拉巴马州配额"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">The 1880 census recorded the population of Alabama as 1,513,401 and that of the U.S. as 62,979,766.</p>",
+      "zh": "<p id=\"para-00009\">1880 年人口普查记录亚拉巴马州人口为 1,513,401，美国总人口为 62,979,766。</p>",
+      "text_en": "The 1880 census recorded the population of Alabama as 1,513,401 and that of the U.S. as 62,979,766.",
+      "text_zh": "1880 年人口普查记录亚拉巴马州人口为 1,513,401，美国总人口为 62,979,766。"
+    },
+    {
+      "id": "list-00003",
+      "tag": "ol",
+      "en": "<ol id=\"list-00003\" type=\"1\">\n    <li>Calculate the standard divisor and standard quota for the State of Alabama based on a house size of 299.</li>\n    <li>Calculate the standard divisor and standard quota for the State of Alabama based on a house size of 300.</li>\n    <li>Did the standard quota increase or decrease when the house size increased?</li>\n    <li>Consider the Hamilton method of apportionment. Explain how Alabama’s final quota could be smaller with a larger standard quota.</li></ol>",
+      "zh": "<ol id=\"list-00003\" type=\"1\"><li>按议席总数 299 计算亚拉巴马州的标准除数与标准配额。</li><li>按议席总数 300 计算亚拉巴马州的标准除数与标准配额。</li><li>议席总数增加时，标准配额是增加还是减少？</li><li>考虑汉密尔顿名额分配法。解释为何标准配额更大时，亚拉巴马州的最终配额反而可能更小。</li></ol>",
+      "text_en": "Calculate the standard divisor and standard quota for the State of Alabama based on a house size of 299. Calculate the standard divisor and standard quota for the State of Alabama based on a house size of 300. Did the standard quota increase or decrease when the house size increased? Consider the Hamilton method of apportionment. Explain how Alabama’s final quota could be smaller with a larger standard quota.",
+      "text_zh": "按议席总数 299 计算亚拉巴马州的标准除数与标准配额。 按议席总数 300 计算亚拉巴马州的标准除数与标准配额。 议席总数增加时，标准配额是增加还是减少？ 考虑汉密尔顿名额分配法。解释为何标准配额更大时，亚拉巴马州的最终配额反而可能更小。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">After the 1900 census, the Census Bureau again calculated the apportionment based on various house sizes. It was determined that Colorado would receive three seats with a house size of 356, but only two seats with a house size of 357.</p>",
+      "zh": "<p id=\"para-00010\">1900 年人口普查后，人口普查局又按不同议席总数计算了分配。结果发现，科罗拉多州在议席总数为 356 时可得 3 席，而增至 357 时却只得 2 席。</p>",
+      "text_en": "After the 1900 census, the Census Bureau again calculated the apportionment based on various house sizes. It was determined that Colorado would receive three seats with a house size of 356, but only two seats with a house size of 357.",
+      "text_zh": "1900 年人口普查后，人口普查局又按不同议席总数计算了分配。结果发现，科罗拉多州在议席总数为 356 时可得 3 席，而增至 357 时却只得 2 席。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calculate the standard divisor and standard quota for the State of Colorado based on a house size of 356.</div>",
+      "zh": "<div data-type=\"question-stem\">按议席总数 356 计算科罗拉多州的标准除数与标准配额。</div>",
+      "text_en": "Calculate the standard divisor and standard quota for the State of Colorado based on a house size of 356.",
+      "text_zh": "按议席总数 356 计算科罗拉多州的标准除数与标准配额。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calculate the standard divisor and standard quota for the State of Colorado based on a house size of 357.</div>",
+      "zh": "<div data-type=\"question-stem\">按议席总数 357 计算科罗拉多州的标准除数与标准配额。</div>",
+      "text_en": "Calculate the standard divisor and standard quota for the State of Colorado based on a house size of 357.",
+      "text_zh": "按议席总数 357 计算科罗拉多州的标准除数与标准配额。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Did the standard quota increase or decrease when the house size increased?</div>",
+      "zh": "<div data-type=\"question-stem\">议席总数增加时，标准配额是增加还是减少？</div>",
+      "text_en": "Did the standard quota increase or decrease when the house size increased?",
+      "text_zh": "议席总数增加时，标准配额是增加还是减少？"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider the Hamilton method of apportionment. Explain how Colorado’s final quota could be smaller with a larger standard quota.</div>",
+      "zh": "<div data-type=\"question-stem\">考虑汉密尔顿名额分配法。解释为何标准配额更大时，科罗拉多州的最终配额反而可能更小。</div>",
+      "text_en": "Consider the Hamilton method of apportionment. Explain how Colorado’s final quota could be smaller with a larger standard quota.",
+      "text_zh": "考虑汉密尔顿名额分配法。解释为何标准配额更大时，科罗拉多州的最终配额反而可能更小。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hamilton’s Method and the Alabama Paradox</h4>",
+      "zh": "<h4 data-type=\"title\">汉密尔顿法与亚拉巴马悖论</h4>",
+      "text_en": "Hamilton’s Method and the Alabama Paradox",
+      "text_zh": "汉密尔顿法与亚拉巴马悖论"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Suppose that States A and B each have a population of 6, while State C has a population of 2.</p>",
+      "zh": "<p id=\"para-00012\">假设 A 州与 B 州人口各为 6，C 州人口为 2。</p>",
+      "text_en": "Suppose that States A and B each have a population of 6, while State C has a population of 2.",
+      "text_zh": "假设 A 州与 B 州人口各为 6，C 州人口为 2。"
+    },
+    {
+      "id": "list-00005",
+      "tag": "ol",
+      "en": "<ol id=\"list-00005\" type=\"1\">\n    <li>Use the Hamilton method to apportion 10 seats.</li>\n    <li>Use the Hamilton method to apportion 11 seats.</li>\n    <li>Does this example demonstrate the Alabama paradox? If so, how?</li></ol>",
+      "zh": "<ol id=\"list-00005\" type=\"1\"><li>用汉密尔顿法分配 10 个席位。</li><li>用汉密尔顿法分配 11 个席位。</li><li>本例是否体现亚拉巴马悖论？若是，如何体现？</li></ol>",
+      "text_en": "Use the Hamilton method to apportion 10 seats. Use the Hamilton method to apportion 11 seats. Does this example demonstrate the Alabama paradox? If so, how?",
+      "text_zh": "用汉密尔顿法分配 10 个席位。 用汉密尔顿法分配 11 个席位。 本例是否体现亚拉巴马悖论？若是，如何体现？"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Hamilton method to apportion 323 seats.</div>",
+      "zh": "<div data-type=\"question-stem\">用汉密尔顿法分配 323 个席位。</div>",
+      "text_en": "Use the Hamilton method to apportion 323 seats.",
+      "text_zh": "用汉密尔顿法分配 323 个席位。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Hamilton method to apportion 324 seats.</div>",
+      "zh": "<div data-type=\"question-stem\">用汉密尔顿法分配 324 个席位。</div>",
+      "text_en": "Use the Hamilton method to apportion 324 seats.",
+      "text_zh": "用汉密尔顿法分配 324 个席位。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this example demonstrate the Alabama paradox? If so, how?</div>",
+      "zh": "<div data-type=\"question-stem\">本例是否体现亚拉巴马悖论？若是，如何体现？</div>",
+      "text_en": "Does this example demonstrate the Alabama paradox? If so, how?",
+      "text_zh": "本例是否体现亚拉巴马悖论？若是，如何体现？"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Population Paradox</h3>",
+      "zh": "<h3 data-type=\"title\">人口悖论</h3>",
+      "text_en": "The Population Paradox",
+      "text_zh": "人口悖论"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">It is important for the founders of Imaginaria to keep in mind that the populations of states change as time passes. Some populations grow and some shrink. Some populations increase by a large amount while others increase by a small amount. These changes may necessitate a <span data-type=\"term\" id=\"term-00003\" group-by=\"r\">reapportionment</span> of seats, or the recalculation of state quotas due to a change in population. It would be reasonable for Imaginarians to expect that the state with a population that has grown more than others will gain a seat before the other states. Once again, this is not always the case with the Hamilton method of apportionment. The <span data-type=\"term\" id=\"term-0004\" group-by=\"p\">population growth rate</span> of a state is the ratio of the change in the population to the original size of the population, often expressed as a percentage. This value is positive if the population is increasing and negative if the population is decreasing. The <span data-type=\"term\" id=\"term-0005\" group-by=\"p\">population paradox</span> occurs when a state with an increasing population loses a seat while a state with a decreasing population either retains or gains seats. More generally, the population paradox occurs when a state with a higher population growth rate loses seats while a state with a lower population growth rate retains or gains seats.</p>",
+      "zh": "<p id=\"para-00024\">幻想国创建者必须牢记，各州人口随时间变化：有的增长，有的缩减；有的增幅大，有的增幅小。这些变化可能需要对席位进行<span data-type=\"term\" id=\"term-00003\" group-by=\"r\">重新分配</span>，即因人口变化而重新计算各州配额。幻想国民理应预期，人口增长多于其他州的州会先于其他州获得席位。然而，汉密尔顿名额分配法也并非总是如此。一州的<span data-type=\"term\" id=\"term-0004\" group-by=\"p\">人口增长率</span>是人口变化量与原有人口规模之比，通常以百分比表示：人口增加时为正，减少时为负。当人口增加的州失去席位，而人口减少的州维持或增加席位时，就出现<span data-type=\"term\" id=\"term-0005\" group-by=\"p\">人口悖论</span>。更一般地，当人口增长率较高的州失去席位，而人口增长率较低的州维持或增加席位时，即出现人口悖论。</p>",
+      "text_en": "It is important for the founders of Imaginaria to keep in mind that the populations of states change as time passes. Some populations grow and some shrink. Some populations increase by a large amount while others increase by a small amount. These changes may necessitate a reapportionment of seats, or the recalculation of state quotas due to a change in population. It would be reasonable for Imaginarians to expect that the state with a population that has grown more than others will gain a seat before the other states. Once again, this is not always the case with the Hamilton method of apportionment. The population growth rate of a state is the ratio of the change in the population to the original size of the population, often expressed as a percentage. This value is positive if the population is increasing and negative if the population is decreasing. The population paradox occurs when a state with an increasing population loses a seat while a state with a decreasing population either retains or gains seats. More generally, the population paradox occurs when a state with a higher population growth rate loses seats while a state with a lower population growth rate retains or gains seats.",
+      "text_zh": "幻想国创建者必须牢记，各州人口随时间变化：有的增长，有的缩减；有的增幅大，有的增幅小。这些变化可能需要对席位进行 重新分配 ，即因人口变化而重新计算各州配额。幻想国民理应预期，人口增长多于其他州的州会先于其他州获得席位。然而，汉密尔顿名额分配法也并非总是如此。一州的 人口增长率 是人口变化量与原有人口规模之比，通常以百分比表示：人口增加时为正，减少时为负。当人口增加的州失去席位，而人口减少的州维持或增加席位时，就出现 人口悖论 。更一般地，当人口增长率较高的州失去席位，而人口增长率较低的州维持或增加席位时，即出现人口悖论。"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Notice that the population paradox definitions has two parts. If either part applies, then the population paradox has occurred. The first part of the definition only applies when one state has a decreasing population. The second part of the definition applies in all situations, whether there is a state with a decreasing population or not. It will be easier to identify situations that involve a decreasing population. The other situations requires the calculation of a growth rate. The reason that we don't have to calculate a growth rate when one state has a decreasing population and the other has an increasing population is that increasing population has a positive growth rate which is always greater than the negative growth rate of a decreasing population.</p>",
+      "zh": "<p id=\"para-00028\">注意人口悖论的定义有两部分。只要任一部分成立，就出现了人口悖论。第一部分仅适用于有州人口减少的情形；第二部分适用于所有情形，无论是否有州人口减少。识别涉及人口减少的情形更容易，其他情形则需要计算增长率。之所以在一州人口减少、另一州人口增加时无需计算增长率，是因为人口增加对应正增长率，总是大于人口减少对应的负增长率。</p>",
+      "text_en": "Notice that the population paradox definitions has two parts. If either part applies, then the population paradox has occurred. The first part of the definition only applies when one state has a decreasing population. The second part of the definition applies in all situations, whether there is a state with a decreasing population or not. It will be easier to identify situations that involve a decreasing population. The other situations requires the calculation of a growth rate. The reason that we don't have to calculate a growth rate when one state has a decreasing population and the other has an increasing population is that increasing population has a positive growth rate which is always greater than the negative growth rate of a decreasing population.",
+      "text_zh": "注意人口悖论的定义有两部分。只要任一部分成立，就出现了人口悖论。第一部分仅适用于有州人口减少的情形；第二部分适用于所有情形，无论是否有州人口减少。识别涉及人口减少的情形更容易，其他情形则需要计算增长率。之所以在一州人口减少、另一州人口增加时无需计算增长率，是因为人口增加对应正增长率，总是大于人口减少对应的负增长率。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Apportionment of Respirators to Hospitals</h4>",
+      "zh": "<h4 data-type=\"title\">向医院分配呼吸机</h4>",
+      "text_en": "Apportionment of Respirators to Hospitals",
+      "text_zh": "向医院分配呼吸机"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Suppose that 18 respirators are to be apportioned to three hospitals based on their capacities. The Hamilton method is used to allocate the respirators in 2020, then to reallocate based on new capacities in 2021. The results are shown in the table below. How does this demonstrate the population paradox?</p>",
+      "zh": "<p id=\"para-00030\">假设按三家医院的容量分配 18 台呼吸机。2020 年用汉密尔顿法分配，2021 年再按新容量重新分配，结果见下表。这如何体现人口悖论？</p>",
+      "text_en": "Suppose that 18 respirators are to be apportioned to three hospitals based on their capacities. The Hamilton method is used to allocate the respirators in 2020, then to reallocate based on new capacities in 2021. The results are shown in the table below. How does this demonstrate the population paradox?",
+      "text_zh": "假设按三家医院的容量分配 18 台呼吸机。2020 年用汉密尔顿法分配，2021 年再按新容量重新分配，结果见下表。这如何体现人口悖论？"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that 18 respirators are to be apportioned to three hospitals based on their capacities. The respirators are allocated based on the Hamilton method in 2020, then reallocated based on new capacities in 2021. The results are shown in the table below. How does this demonstrate the population paradox?\n<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">Hospital</th>\n<th scope=\"col\">Capacity in 2020</th>\n<th scope=\"col\">Respirators in 2020</th>\n<th scope=\"col\">Change in Capacity</th>\n<th scope=\"col\">Growth Rate <math alttext=\"\\frac{{{\\text{Change in Capacity }}}}{{{\\text{Capacity in 2020}}}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>Change in Capacity&nbsp;</mtext>\n      </mrow>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>Capacity in 2020</mtext>\n      </mrow>\n    </mrow>\n  </mfrac>\n</math></th>\n<th scope=\"col\">Capacity in 2021</th>\n<th scope=\"col\">Respirators in 2021</th>\n\n</tr></thead>\n<tbody>\n<tr>\n<td>A</td>\n<td>237</td>\n<td>5</td>\n<td>6</td>\n<td><math alttext=\"6 \\div 237 = 0.0253 = 2.53\\% \">\n  <mn>6</mn>\n  <mo>÷<!-- &#247; --></mo>\n  <mn>237</mn>\n  <mo>=</mo>\n  <mn>0.0253</mn>\n  <mo>=</mo>\n  <mn>2.53</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math></td>\n<td>243</td>\n<td>6</td>\n</tr>\n<tr>\n<td>B</td>\n<td>889</td>\n<td>21</td>\n<td>69</td>\n<td><math alttext=\"69 \\div 889 \\approx 0.0776 = 7.76\\%\">\n  <mn>69</mn>\n  <mo>÷<!-- &#247; --></mo>\n  <mn>889</mn>\n  <mo>≈<!-- &#8776; --></mo>\n  <mn>0.0776</mn>\n  <mo>=</mo>\n  <mn>7.76</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math></td>\n<td>958</td>\n<td>21</td>\n</tr>\n<tr>\n<td>C</td>\n<td>674</td>\n<td>16</td>\n<td>18</td>\n<td><math alttext=\"18 \\div 674 \\approx 0.0267 = 2.67\\%\">\n  <mn>18</mn>\n  <mo>÷<!-- &#247; --></mo>\n  <mn>674</mn>\n  <mo>≈<!-- &#8776; --></mo>\n  <mn>0.0267</mn>\n  <mo>=</mo>\n  <mn>2.67</mn>\n  <mi mathvariant=\"normal\">%<!-- % --></mi>\n</math></td>\n<td>692</td>\n<td>15</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "zh": "<div data-type=\"question-stem\">假设根据三家医院的容量分配 18 台呼吸机。2020 年按汉密尔顿法分配，2021 年按新容量重新分配，结果见下表。这如何体现人口悖论？<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">医院</th>\n<th scope=\"col\">2020 年容量</th>\n<th scope=\"col\">2020 年呼吸机数</th>\n<th scope=\"col\">容量变化</th>\n<th scope=\"col\">增长率（容量变化 ÷ 2020 年容量）<math alttext=\"\\frac{{{\\text{Change in Capacity }}}}{{{\\text{2020 年容量}}}}\">\n  <mfrac>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>容量变化</mtext>\n      </mrow>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mtext>2020 年容量</mtext>\n      </mrow>\n    </mrow>\n  </mfrac>\n</math></th>\n<th scope=\"col\">2021 年容量</th>\n<th scope=\"col\">2021 年呼吸机数</th>\n\n</tr></thead>\n<tbody>\n<tr>\n<td>A</td>\n<td>237</td>\n<td>5</td>\n<td>6</td>\n<td>6 ÷ 237 = 0.0253 = 2.53%</td>\n<td>243</td>\n<td>6</td>\n</tr>\n<tr>\n<td>B</td>\n<td>889</td>\n<td>21</td>\n<td>69</td>\n<td>69 ÷ 889 ≈ 0.0776 = 7.76%</td>\n<td>958</td>\n<td>21</td>\n</tr>\n<tr>\n<td>C</td>\n<td>674</td>\n<td>16</td>\n<td>18</td>\n<td>18 ÷ 674 ≈ 0.0267 = 2.67%</td>\n<td>692</td>\n<td>15</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "text_en": "Suppose that 18 respirators are to be apportioned to three hospitals based on their capacities. The respirators are allocated based on the Hamilton method in 2020, then reallocated based on new capacities in 2021. The results are shown in the table below. How does this demonstrate the population paradox? Hospital Capacity in 2020 Respirators in 2020 Change in Capacity Growth Rate Change in Capacity&nbsp; Capacity in 2020 Capacity in 2021 Respirators in 2021 A 237 5 6 6 ÷ 237 = 0.0253 = 2.53 % 243 6 B 889 21 69 69 ÷ 889 ≈ 0.0776 = 7.76 % 958 21 C 674 16 18 18 ÷ 674 ≈ 0.0267 = 2.67 % 692 15",
+      "text_zh": "假设根据三家医院的容量分配 18 台呼吸机。2020 年按汉密尔顿法分配，2021 年按新容量重新分配，结果见下表。这如何体现人口悖论？ 医院 2020 年容量 2020 年呼吸机数 容量变化 增长率（容量变化 ÷ 2020 年容量） 容量变化 2020 年容量 2021 年容量 2021 年呼吸机数 A 237 5 6 6 ÷ 237 = 0.0253 = 2.53% 243 6 B 889 21 69 69 ÷ 889 ≈ 0.0776 = 7.76% 958 21 C 674 16 18 18 ÷ 674 ≈ 0.0267 = 2.67% 692 15"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">The growth rate of a population can be calculated by subtracting the previous population size from the current population size, and then dividing the difference by the previous population size.</p>",
+      "zh": "<p id=\"para-00034\">人口增长率的计算方法是：用当前人口减去先前人口，再除以先前人口。</p>",
+      "text_en": "The growth rate of a population can be calculated by subtracting the previous population size from the current population size, and then dividing the difference by the previous population size.",
+      "text_zh": "人口增长率的计算方法是：用当前人口减去先前人口，再除以先前人口。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">The Congress of Costaguana</h4>",
+      "zh": "<h4 data-type=\"title\">科斯塔瓜纳国会</h4>",
+      "text_en": "The Congress of Costaguana",
+      "text_zh": "科斯塔瓜纳国会"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The country of Elbonia has three states: Mudston with a population of 866,000; WallaWalla with a population of 626,000; and Dilberta with a population of 256,000. There are 38 seats in the Congress of Elbonia. The apportionment of the seats is determined by Hamilton’s method to be: 19 for Mudston, 14 for WallaWalla, and 5 for Dilberta. A census reveals that the population has grown and the seats must be reapportioned. If Mudston now has 921,000 residents, WallaWalla now has 640,000 residents, and Dilberta now has 260,000 residents, how many seats will each state receive upon reapportionment? How is this an example of the population paradox?</div>",
+      "zh": "<div data-type=\"question-stem\">埃尔博尼亚（Elbonia）国有三个州：穆德斯顿（Mudston）人口 866,000；瓦拉瓦拉（WallaWalla）人口 626,000；迪尔伯塔（Dilberta）人口 256,000。埃尔博尼亚国会共有 38 席，按汉密尔顿法分配为：穆德斯顿 19 席、瓦拉瓦拉 14 席、迪尔伯塔 5 席。人口普查显示人口已增长，须重新分配席位。若穆德斯顿现有 921,000 人、瓦拉瓦拉 640,000 人、迪尔伯塔 260,000 人，重新分配后各州获得多少席位？这为何是人口悖论的例子？</div>",
+      "text_en": "The country of Elbonia has three states: Mudston with a population of 866,000; WallaWalla with a population of 626,000; and Dilberta with a population of 256,000. There are 38 seats in the Congress of Elbonia. The apportionment of the seats is determined by Hamilton’s method to be: 19 for Mudston, 14 for WallaWalla, and 5 for Dilberta. A census reveals that the population has grown and the seats must be reapportioned. If Mudston now has 921,000 residents, WallaWalla now has 640,000 residents, and Dilberta now has 260,000 residents, how many seats will each state receive upon reapportionment? How is this an example of the population paradox?",
+      "text_zh": "埃尔博尼亚（Elbonia）国有三个州：穆德斯顿（Mudston）人口 866,000；瓦拉瓦拉（WallaWalla）人口 626,000；迪尔伯塔（Dilberta）人口 256,000。埃尔博尼亚国会共有 38 席，按汉密尔顿法分配为：穆德斯顿 19 席、瓦拉瓦拉 14 席、迪尔伯塔 5 席。人口普查显示人口已增长，须重新分配席位。若穆德斯顿现有 921,000 人、瓦拉瓦拉 640,000 人、迪尔伯塔 260,000 人，重新分配后各州获得多少席位？这为何是人口悖论的例子？"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The New-States Paradox</h3>",
+      "zh": "<h3 data-type=\"title\">新州悖论</h3>",
+      "text_en": "The New-States Paradox",
+      "text_zh": "新州悖论"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\">As a founder of Imaginaria, you might also consider the possibility that Imaginaria could annex nearby lands and increase the number of states. This occurred several times in the United States such as when Oklahoma became a state in 1907. The House size was increased from 386 to 391 to accommodate Oklahoma’s quota of five seats. When the seats were reapportioned using Hamilton’s method, New York lost a seat to Maine despite the fact that their populations had not changed. This is an example of the <span data-type=\"term\" id=\"term-00004\" group-by=\"n\">new-state paradox</span>, which occurs when the addition of a new state is accompanied by an increase in seats to maintain the standard ratio of population to seats, but one of the existing states loses a seat in the resulting reapportionment.</p>",
+      "zh": "<p id=\"para-00040\">作为幻想国创建者，你还应考虑幻想国可能吞并邻近土地、增加州数。美国历史上有过多次，例如 1907 年俄克拉荷马成为一州。为容纳俄克拉荷马的 5 席配额，众议院席位从 386 增至 391。用汉密尔顿法重新分配席位时，尽管纽约州与缅因州人口未变，纽约却把一席输给了缅因。这是<span data-type=\"term\" id=\"term-00004\" group-by=\"n\">新州悖论</span>的一个例子：加入新州的同时按比例增加席位以维持人口与席位的标准比率，但在随之进行的重新分配中，某个既有州反而失去一席。</p>",
+      "text_en": "As a founder of Imaginaria, you might also consider the possibility that Imaginaria could annex nearby lands and increase the number of states. This occurred several times in the United States such as when Oklahoma became a state in 1907. The House size was increased from 386 to 391 to accommodate Oklahoma’s quota of five seats. When the seats were reapportioned using Hamilton’s method, New York lost a seat to Maine despite the fact that their populations had not changed. This is an example of the new-state paradox , which occurs when the addition of a new state is accompanied by an increase in seats to maintain the standard ratio of population to seats, but one of the existing states loses a seat in the resulting reapportionment.",
+      "text_zh": "作为幻想国创建者，你还应考虑幻想国可能吞并邻近土地、增加州数。美国历史上有过多次，例如 1907 年俄克拉荷马成为一州。为容纳俄克拉荷马的 5 席配额，众议院席位从 386 增至 391。用汉密尔顿法重新分配席位时，尽管纽约州与缅因州人口未变，纽约却把一席输给了缅因。这是 新州悖论 的一个例子：加入新州的同时按比例增加席位以维持人口与席位的标准比率，但在随之进行的重新分配中，某个既有州反而失去一席。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">New State of Oscuridad</h4>",
+      "zh": "<h4 data-type=\"title\">新州奥斯库里达德</h4>",
+      "text_en": "New State of Oscuridad",
+      "text_zh": "新州奥斯库里达德"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">The country of San Lorenzo has grown from two states to three. The house size of the congress has been increased by eight and the seats have been reapportioned to accommodate the new state of Oscuridad. The constitution mandates the use of the Hamilton method of apportionment. Use this information and the following table to answer the questions.</p>",
+      "zh": "<p id=\"para-00042\">圣洛伦索（San Lorenzo）国由两个州增至三个州，国会席位增加了 8 席，并重新分配以容纳新州奥斯库里达德（Oscuridad）。宪法规定使用汉密尔顿名额分配法。利用此信息与下表回答问题。</p>",
+      "text_en": "The country of San Lorenzo has grown from two states to three. The house size of the congress has been increased by eight and the seats have been reapportioned to accommodate the new state of Oscuridad. The constitution mandates the use of the Hamilton method of apportionment. Use this information and the following table to answer the questions.",
+      "text_zh": "圣洛伦索（San Lorenzo）国由两个州增至三个州，国会席位增加了 8 席，并重新分配以容纳新州奥斯库里达德（Oscuridad）。宪法规定使用汉密尔顿名额分配法。利用此信息与下表回答问题。"
+    },
+    {
+      "id": "list-00007",
+      "tag": "ol",
+      "en": "<ol id=\"list-00007\" type=\"1\">\n    <li>What was the original house size?</li>\n    <li>What is the new house size?</li>\n    <li>How is this reapportionment an example of the new-states paradox?</li></ol>",
+      "zh": "<ol id=\"list-00007\" type=\"1\"><li>原来的议席总数是多少？</li><li>新的议席总数是多少？</li><li>这次重新分配为何是新州悖论的例子？</li></ol>",
+      "text_en": "What was the original house size? What is the new house size? How is this reapportionment an example of the new-states paradox?",
+      "text_zh": "原来的议席总数是多少？ 新的议席总数是多少？ 这次重新分配为何是新州悖论的例子？"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What was the original house size?</div>",
+      "zh": "<div data-type=\"question-stem\">原来的议席总数是多少？</div>",
+      "text_en": "What was the original house size?",
+      "text_zh": "原来的议席总数是多少？"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the new house size?</div>",
+      "zh": "<div data-type=\"question-stem\">新的议席总数是多少？</div>",
+      "text_en": "What is the new house size?",
+      "text_zh": "新的议席总数是多少？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">How is this reapportionment an example of the new-states paradox?</div>",
+      "zh": "<div data-type=\"question-stem\">这次重新分配为何是新州悖论的例子？</div>",
+      "text_en": "How is this reapportionment an example of the new-states paradox?",
+      "text_zh": "这次重新分配为何是新州悖论的例子？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">The Growing Country of Gulliversia</h4>",
+      "zh": "<h4 data-type=\"title\">不断成长的古利弗西亚国</h4>",
+      "text_en": "The Growing Country of Gulliversia",
+      "text_zh": "不断成长的古利弗西亚国"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The country of Neverland has two states: Neverwood with a population of 760,000 and Mermaids Lagoon with a population of 943,000. The constitution of Neverland requires that the 84 congressional seats be apportioned by Hamilton’s method. Neverwood has received 37 seats while Mermaids Lagoon has received 47 seats. Recently, the island of Marooners Rock with a population of 190,000 has joined the union, becoming a state of Neverland. When Marooners Rock is included, nine additional seats must be apportioned to maintain the same ratio of seats to citizens. Use Hamilton’s method to reapportion the 93 seats to the three states. How is the resulting apportionment an example of the new-states paradox?</div>",
+      "zh": "<div data-type=\"question-stem\">梦幻岛（Neverland）有两个州：永无林（Neverwood）人口 760,000，美人鱼潟湖（Mermaids Lagoon）人口 943,000。梦幻岛宪法要求用汉密尔顿法分配 84 个国会席位，永无林得 37 席，美人鱼潟湖得 47 席。最近，人口 190,000 的“掠夺者岩岛”（Marooners Rock）加入联邦，成为梦幻岛的一个州。纳入该岛后，为维持相同的席位与公民比率，须增加 9 个席位。用汉密尔顿法把 93 席重新分配给三个州。所得分配为何是新州悖论的例子？</div>",
+      "text_en": "The country of Neverland has two states: Neverwood with a population of 760,000 and Mermaids Lagoon with a population of 943,000. The constitution of Neverland requires that the 84 congressional seats be apportioned by Hamilton’s method. Neverwood has received 37 seats while Mermaids Lagoon has received 47 seats. Recently, the island of Marooners Rock with a population of 190,000 has joined the union, becoming a state of Neverland. When Marooners Rock is included, nine additional seats must be apportioned to maintain the same ratio of seats to citizens. Use Hamilton’s method to reapportion the 93 seats to the three states. How is the resulting apportionment an example of the new-states paradox?",
+      "text_zh": "梦幻岛（Neverland）有两个州：永无林（Neverwood）人口 760,000，美人鱼潟湖（Mermaids Lagoon）人口 943,000。梦幻岛宪法要求用汉密尔顿法分配 84 个国会席位，永无林得 37 席，美人鱼潟湖得 47 席。最近，人口 190,000 的“掠夺者岩岛”（Marooners Rock）加入联邦，成为梦幻岛的一个州。纳入该岛后，为维持相同的席位与公民比率，须增加 9 个席位。用汉密尔顿法把 93 席重新分配给三个州。所得分配为何是新州悖论的例子？"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\">When a new state is added, it is necessary to determine the amount that the house size must be increased to retain the original ratio of population to seats, in other words to keep the original standard divisor. To calculate the new house size, divide the new population by the original standard divisor, and round to the nearest whole number.</p>",
+      "zh": "<p id=\"para-00047\">加入新州时，必须确定议席总数需要增加多少才能保持原有的人口与席位比率，换句话说，保持原有的标准除数。要计算新的议席总数，用新人口除以原标准除数，并四舍五入到最接近的整数。</p>",
+      "text_en": "When a new state is added, it is necessary to determine the amount that the house size must be increased to retain the original ratio of population to seats, in other words to keep the original standard divisor. To calculate the new house size, divide the new population by the original standard divisor, and round to the nearest whole number.",
+      "text_zh": "加入新州时，必须确定议席总数需要增加多少才能保持原有的人口与席位比率，换句话说，保持原有的标准除数。要计算新的议席总数，用新人口除以原标准除数，并四舍五入到最接近的整数。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Oklahoma Joins the Union</h4>",
+      "zh": "<h4 data-type=\"title\">俄克拉荷马加入联邦</h4>",
+      "text_en": "Oklahoma Joins the Union",
+      "text_zh": "俄克拉荷马加入联邦"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">New Mexico was admitted as the 47th state on January 6, 1912. Before New Mexico joined the union, the U.S. population was approximately 76,000,000 and the House of Representatives had 391 seats. The new state had a population of approximately 300,000. Use this information to estimate the original standard divisor to the nearest hundred, the new population, the new house size, and the number of seats New Mexico should receive.</div>",
+      "zh": "<div data-type=\"question-stem\">新墨西哥于 1912 年 1 月 6 日作为第 47 州加入联邦。加入前美国人口约 76,000,000，众议院有 391 席，新州人口约 300,000。利用这些信息估算原标准除数（精确到百位）、新人口、新议席总数以及新墨西哥应得的席位数。</div>",
+      "text_en": "New Mexico was admitted as the 47th state on January 6, 1912. Before New Mexico joined the union, the U.S. population was approximately 76,000,000 and the House of Representatives had 391 seats. The new state had a population of approximately 300,000. Use this information to estimate the original standard divisor to the nearest hundred, the new population, the new house size, and the number of seats New Mexico should receive.",
+      "text_zh": "新墨西哥于 1912 年 1 月 6 日作为第 47 州加入联邦。加入前美国人口约 76,000,000，众议院有 391 席，新州人口约 300,000。利用这些信息估算原标准除数（精确到百位）、新人口、新议席总数以及新墨西哥应得的席位数。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Search for the Perfect Apportionment Method</h3>",
+      "zh": "<h3 data-type=\"title\">寻找完美的名额分配方法</h3>",
+      "text_en": "The Search for the Perfect Apportionment Method",
+      "text_zh": "寻找完美的名额分配方法"
+    },
+    {
+      "id": "para-00055",
+      "tag": "p",
+      "en": "<p id=\"para-00055\">The ideal apportionment method would simultaneously satisfy the following four fairness criteria.</p>",
+      "zh": "<p id=\"para-00055\">理想的名额分配方法应同时满足以下四条公平准则。</p>",
+      "text_en": "The ideal apportionment method would simultaneously satisfy the following four fairness criteria.",
+      "text_zh": "理想的名额分配方法应同时满足以下四条公平准则。"
+    },
+    {
+      "id": "list-00009",
+      "tag": "ul",
+      "en": "<ul id=\"list-00009\" data-bullet-style=\"bulleted\">\n    <li>Satisfy the quota rule</li>\n    <li>Avoid the Alabama paradox</li>\n    <li>Avoid the population paradox</li>\n    <li>Avoid the new-states paradox</li></ul>",
+      "zh": "<ul id=\"list-00009\" data-bullet-style=\"bulleted\"><li>满足配额规则</li><li>避免亚拉巴马悖论</li><li>避免人口悖论</li><li>避免新州悖论</li></ul>",
+      "text_en": "Satisfy the quota rule Avoid the Alabama paradox Avoid the population paradox Avoid the new-states paradox",
+      "text_zh": "满足配额规则 避免亚拉巴马悖论 避免人口悖论 避免新州悖论"
+    },
+    {
+      "id": "para-00056",
+      "tag": "p",
+      "en": "<p id=\"para-00056\">We have seen that the Hamilton method allows the Alabama paradox, the population paradox, and the new-states paradox in some apportionment scenarios. Let’s explore the results of the other methods of apportionment we have discussed in some of the same scenarios.</p>",
+      "zh": "<p id=\"para-00056\">我们已经看到，汉密尔顿法在某些名额分配情境下会出现亚拉巴马悖论、人口悖论与新州悖论。让我们在若干相同情境下看看其余已讨论方法的表现。</p>",
+      "text_en": "We have seen that the Hamilton method allows the Alabama paradox, the population paradox, and the new-states paradox in some apportionment scenarios. Let’s explore the results of the other methods of apportionment we have discussed in some of the same scenarios.",
+      "text_zh": "我们已经看到，汉密尔顿法在某些名额分配情境下会出现亚拉巴马悖论、人口悖论与新州悖论。让我们在若干相同情境下看看其余已讨论方法的表现。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Orange Grove and the New-States Paradox</h4>",
+      "zh": "<h4 data-type=\"title\">橙 Grove 与新州悖论</h4>",
+      "text_en": "Orange Grove and the New-States Paradox",
+      "text_zh": "橙 Grove 与新州悖论"
+    },
+    {
+      "id": "para-00057",
+      "tag": "p",
+      "en": "<p id=\"para-00057\">The incorporated town of Orange Grove consists of two subdivisions: The Oaks with 1,254 residents and The Villages with 10,746 residents. A council with 100 members supervises the municipality’s operations. The council votes to annex an unincorporated subdivision called The Lakes with a population of 630. They plan to increase the size of the council to maintain the ratio of seats to residents such that the new council will have 100 seats plus the number of seats given to The Lakes. Use each of the following apportionment methods and indicated number of additional seats to find the original and new apportionment and determine whether the new-state paradox occurs.</p>",
+      "zh": "<p id=\"para-00057\">橙 Grove 镇由两个分区组成：橡树区（The Oaks）有 1,254 名居民，村庄区（The Villages）有 10,746 名居民。由 100 名议员组成的议会负责管理市政。议会投票决定合并一个名为湖泊区（The Lakes）、人口 630 的非建制分区，并计划扩大议会规模以维持席位与居民之比，使新议会拥有 100 席加上湖泊区所得席位。分别用下列名额分配方法与所给新增席位数，求原分配与新分配，并判断是否出现新州悖论。</p>",
+      "text_en": "The incorporated town of Orange Grove consists of two subdivisions: The Oaks with 1,254 residents and The Villages with 10,746 residents. A council with 100 members supervises the municipality’s operations. The council votes to annex an unincorporated subdivision called The Lakes with a population of 630. They plan to increase the size of the council to maintain the ratio of seats to residents such that the new council will have 100 seats plus the number of seats given to The Lakes. Use each of the following apportionment methods and indicated number of additional seats to find the original and new apportionment and determine whether the new-state paradox occurs.",
+      "text_zh": "橙 Grove 镇由两个分区组成：橡树区（The Oaks）有 1,254 名居民，村庄区（The Villages）有 10,746 名居民。由 100 名议员组成的议会负责管理市政。议会投票决定合并一个名为湖泊区（The Lakes）、人口 630 的非建制分区，并计划扩大议会规模以维持席位与居民之比，使新议会拥有 100 席加上湖泊区所得席位。分别用下列名额分配方法与所给新增席位数，求原分配与新分配，并判断是否出现新州悖论。"
+    },
+    {
+      "id": "list-00010",
+      "tag": "ol",
+      "en": "<ol id=\"list-00010\" type=\"1\">\n    <li>Jefferson’s method with five additional seats.</li>\n    <li>Adams’s method with six additional seats.</li>\n    <li>Webster’s method with five additional seats</li></ol>",
+      "zh": "<ol id=\"list-00010\" type=\"1\"><li>杰斐逊法，增加 5 席。</li><li>亚当斯法，增加 6 席。</li><li>韦伯斯特法，增加 5 席。</li></ol>",
+      "text_en": "Jefferson’s method with five additional seats. Adams’s method with six additional seats. Webster’s method with five additional seats",
+      "text_zh": "杰斐逊法，增加 5 席。 亚当斯法，增加 6 席。 韦伯斯特法，增加 5 席。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that in 2016, States A, B, and C had populations of 13 million, 12 million, and 112 million, respectively. In 2020, State A has grown by 1 million residents, State B has lost 1 million residents, and State C has gained 2 million residents. Compare the apportionments in 2016 to 2020 using each method given below. Which of the four methods violate(s) the population paradox in this scenario?</div>",
+      "zh": "<div data-type=\"question-stem\">假设 2016 年 A、B、C 三州人口分别为 1,300 万、1,200 万与 1.12 亿。到 2020 年，A 州增长 100 万，B 州减少 100 万，C 州增加 200 万。分别用下列各种方法比较 2016 年与 2020 年的分配结果。在此情境下，四种方法中有哪几种违反人口悖论？</div>",
+      "text_en": "Suppose that in 2016, States A, B, and C had populations of 13 million, 12 million, and 112 million, respectively. In 2020, State A has grown by 1 million residents, State B has lost 1 million residents, and State C has gained 2 million residents. Compare the apportionments in 2016 to 2020 using each method given below. Which of the four methods violate(s) the population paradox in this scenario?",
+      "text_zh": "假设 2016 年 A、B、C 三州人口分别为 1,300 万、1,200 万与 1.12 亿。到 2020 年，A 州增长 100 万，B 州减少 100 万，C 州增加 200 万。分别用下列各种方法比较 2016 年与 2020 年的分配结果。在此情境下，四种方法中有哪几种违反人口悖论？"
+    },
+    {
+      "id": "para-00059",
+      "tag": "p",
+      "en": "<p id=\"para-00059\">We have seen in our examples that neither the population paradox nor the new-states paradox occurred when using the Jefferson, Adams, and Webster methods. It turns out that, although all three of these divisor methods violate the quota rule, none of them ever causes the population paradox, new-states paradox, or even the Alabama paradox. On the other hand, the Hamilton method satisfies the quota rule, but will cause the population paradox, the new-states paradox, and the Alabama paradox in some scenarios.</p>",
+      "zh": "<p id=\"para-00059\">我们在例子中看到，使用杰斐逊法、亚当斯法与韦伯斯特法时，既未出现人口悖论，也未出现新州悖论。事实证明，尽管这三种除数法都违反配额规则，却永远不会导致人口悖论、新州悖论甚至亚拉巴马悖论。另一方面，汉密尔顿法满足配额规则，但在某些情境下会导致人口悖论、新州悖论与亚拉巴马悖论。</p>",
+      "text_en": "We have seen in our examples that neither the population paradox nor the new-states paradox occurred when using the Jefferson, Adams, and Webster methods. It turns out that, although all three of these divisor methods violate the quota rule, none of them ever causes the population paradox, new-states paradox, or even the Alabama paradox. On the other hand, the Hamilton method satisfies the quota rule, but will cause the population paradox, the new-states paradox, and the Alabama paradox in some scenarios.",
+      "text_zh": "我们在例子中看到，使用杰斐逊法、亚当斯法与韦伯斯特法时，既未出现人口悖论，也未出现新州悖论。事实证明，尽管这三种除数法都违反配额规则，却永远不会导致人口悖论、新州悖论甚至亚拉巴马悖论。另一方面，汉密尔顿法满足配额规则，但在某些情境下会导致人口悖论、新州悖论与亚拉巴马悖论。"
+    },
+    {
+      "id": "para-00060",
+      "tag": "p",
+      "en": "<p id=\"para-00060\">In 1983, mathematicians Michel Balinski and Peyton Young proved that no method of apportionment can simultaneously satisfy all four fairness criteria.</p>",
+      "zh": "<p id=\"para-00060\">1983 年，数学家米歇尔·巴林斯基（Michel Balinski）与佩顿·杨（Peyton Young）证明：没有任何名额分配方法能同时满足全部四条公平准则。</p>",
+      "text_en": "In 1983, mathematicians Michel Balinski and Peyton Young proved that no method of apportionment can simultaneously satisfy all four fairness criteria.",
+      "text_zh": "1983 年，数学家米歇尔·巴林斯基（Michel Balinski）与佩顿·杨（Peyton Young）证明：没有任何名额分配方法能同时满足全部四条公平准则。"
+    },
+    {
+      "id": "para-00062",
+      "tag": "p",
+      "en": "<p id=\"para-00062\">There are other apportionment methods that satisfy different subsets of these fairness criteria. For example, the mathematicians, Balinski and Young who proved the Balinski-Young Impossibility Theorem created a method that both satisfies the quota rule and is free of the Alabama paradox. (Balinski, Michel L.; Young, H. Peyton (November 1974). “A New Method for Congressional Apportionment.” <em data-effect=\"italics\">Proceedings of the National Academy of Sciences</em>. 71 (11): 4602–4606.) However, no method may always follow the quota rule and simultaneously be free of the population paradox. (Balinski, Michel L.; Young, H. Peyton (September 1980). \"The Theory of Apportionment\" (PDF). Working Papers. International Institute for Applied Systems Analysis. WP-80-131.)</p>",
+      "zh": "<p id=\"para-00062\">还有其他名额分配方法能满足这些公平准则的不同子集。例如，证明巴林斯基—杨不可能性定理的数学家巴林斯基与杨，就构造了一种既满足配额规则又避免亚拉巴马悖论的方法。（Balinski, Michel L.; Young, H. Peyton（1974 年 11 月），“A New Method for Congressional Apportionment，”<em data-effect=\"italics\">《美国国家科学院院刊》</em>，71(11): 4602–4606。）然而，没有任何方法能始终遵循配额规则同时避免人口悖论。（Balinski, Michel L.; Young, H. Peyton（1980 年 9 月），“The Theory of Apportionment”（PDF），Working Papers，国际应用系统分析研究所，WP-80-131。）</p>",
+      "text_en": "There are other apportionment methods that satisfy different subsets of these fairness criteria. For example, the mathematicians, Balinski and Young who proved the Balinski-Young Impossibility Theorem created a method that both satisfies the quota rule and is free of the Alabama paradox. (Balinski, Michel L.; Young, H. Peyton (November 1974). “A New Method for Congressional Apportionment.” Proceedings of the National Academy of Sciences . 71 (11): 4602–4606.) However, no method may always follow the quota rule and simultaneously be free of the population paradox. (Balinski, Michel L.; Young, H. Peyton (September 1980). \"The Theory of Apportionment\" (PDF). Working Papers. International Institute for Applied Systems Analysis. WP-80-131.)",
+      "text_zh": "还有其他名额分配方法能满足这些公平准则的不同子集。例如，证明巴林斯基—杨不可能性定理的数学家巴林斯基与杨，就构造了一种既满足配额规则又避免亚拉巴马悖论的方法。（Balinski, Michel L.; Young, H. Peyton（1974 年 11 月），“A New Method for Congressional Apportionment，” 《美国国家科学院院刊》 ，71(11): 4602–4606。）然而，没有任何方法能始终遵循配额规则同时避免人口悖论。（Balinski, Michel L.; Young, H. Peyton（1980 年 9 月），“The Theory of Apportionment”（PDF），Working Papers，国际应用系统分析研究所，WP-80-131。）"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A city purchased five new firetrucks and apportioned them among the existing fire stations. Although your neighborhood fire station has the same proportion of the city’s firetrucks as before the new ones were purchased, it now has one fewer.</div>",
+      "zh": "<div data-type=\"question-stem\">某市购置五辆新消防车并分配给既有消防站。尽管你所在街区的消防站占全市消防车的比例与购置前相同，现在却少了一辆。</div>",
+      "text_en": "A city purchased five new firetrucks and apportioned them among the existing fire stations. Although your neighborhood fire station has the same proportion of the city’s firetrucks as before the new ones were purchased, it now has one fewer.",
+      "text_zh": "某市购置五辆新消防车并分配给既有消防站。尽管你所在街区的消防站占全市消防车的比例与购置前相同，现在却少了一辆。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The school resources officers in a county were reapportioned based on the most recent census. The number of students at Chapel Run Elementary went up while the number of students at Panther Trail Elementary went down. However, Chapel Run now has one fewer resources officer while Panther Trail has one more than it did previously.</div>",
+      "zh": "<div data-type=\"question-stem\">某县的校园资源警员按最新人口普查重新分配。Chapel Run 小学学生人数上升，Panther Trail 小学学生人数下降。然而 Chapel Run 现在少了一名资源警员，Panther Trail 却比之前多了一名。</div>",
+      "text_en": "The school resources officers in a county were reapportioned based on the most recent census. The number of students at Chapel Run Elementary went up while the number of students at Panther Trail Elementary went down. However, Chapel Run now has one fewer resources officer while Panther Trail has one more than it did previously.",
+      "text_zh": "某县的校园资源警员按最新人口普查重新分配。Chapel Run 小学学生人数上升，Panther Trail 小学学生人数下降。然而 Chapel Run 现在少了一名资源警员，Panther Trail 却比之前多了一名。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The standard quota for States A, B, and C are 1.19, 2.73, and 5.71 respectively. State A received 1 seat, State B received 3 seats, and State C received 4 seats.</div>",
+      "zh": "<div data-type=\"question-stem\">A、B、C 三州的标准配额分别为 1.19、2.73 和 5.71。A 州得 1 席，B 州得 3 席，C 州得 4 席。</div>",
+      "text_en": "The standard quota for States A, B, and C are 1.19, 2.73, and 5.71 respectively. State A received 1 seat, State B received 3 seats, and State C received 4 seats.",
+      "text_zh": "A、B、C 三州的标准配额分别为 1.19、2.73 和 5.71。A 州得 1 席，B 州得 3 席，C 州得 4 席。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A corporation that owns several hospitals purchased an additional hospital, causing the doctor to patient ratio to decrease.</div>",
+      "zh": "<div data-type=\"question-stem\">一家拥有多家医院的公司又收购了一家医院，导致医生与病人之比下降。</div>",
+      "text_en": "A corporation that owns several hospitals purchased an additional hospital, causing the doctor to patient ratio to decrease.",
+      "text_zh": "一家拥有多家医院的公司又收购了一家医院，导致医生与病人之比下降。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When the city of Cocoa annexed an adjacent unincorporated community, the number of seats on the city council was increased to maintain the standard ratio of citizens to seats, but one existing community of Cocoa still lost a seat on the city council to another existing community of Cocoa when the new community was added.</div>",
+      "zh": "<div data-type=\"question-stem\">可可市（Cocoa）兼并邻近的非建制社区后，为维持公民与席位的标准比率增加了市议会席位，但可可市一个既有社区却在新增社区时被另一个既有社区夺走一席。</div>",
+      "text_en": "When the city of Cocoa annexed an adjacent unincorporated community, the number of seats on the city council was increased to maintain the standard ratio of citizens to seats, but one existing community of Cocoa still lost a seat on the city council to another existing community of Cocoa when the new community was added.",
+      "text_zh": "可可市（Cocoa）兼并邻近的非建制社区后，为维持公民与席位的标准比率增加了市议会席位，但可可市一个既有社区却在新增社区时被另一个既有社区夺走一席。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A reapportionment occurs because the populations of the states change, and the house size remains the same.</div>",
+      "zh": "<div data-type=\"question-stem\">因各州人口变化而议席总数不变所进行的重新分配。</div>",
+      "text_en": "A reapportionment occurs because the populations of the states change, and the house size remains the same.",
+      "text_zh": "因各州人口变化而议席总数不变所进行的重新分配。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A reapportionment occurs because the house size increases, and the populations of the states remain the same.</div>",
+      "zh": "<div data-type=\"question-stem\">因议席总数增加而各州人口不变所进行的重新分配。</div>",
+      "text_en": "A reapportionment occurs because the house size increases, and the populations of the states remain the same.",
+      "text_zh": "因议席总数增加而各州人口不变所进行的重新分配。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A reapportionment occurs because an additional state is added to the union, the populations of the original states remain the same, and the house size is increased to correspond to the population of the new state.</div>",
+      "zh": "<div data-type=\"question-stem\">因新增一个州加入联邦、原各州人口不变且议席总数相应增加所进行的重新分配。</div>",
+      "text_en": "A reapportionment occurs because an additional state is added to the union, the populations of the original states remain the same, and the house size is increased to correspond to the population of the new state.",
+      "text_zh": "因新增一个州加入联邦、原各州人口不变且议席总数相应增加所进行的重新分配。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 11.5 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 11.5 节 练习</span></h3>",
+      "text_en": "Section 11.5 Exercises",
+      "text_zh": "第 11.5 节 练习"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A company with an office in each of four cities must distribute 145 new Chromebooks to the four offices. It is determined that Office A will receive 42, Office B will receive 17, Office C will receive 35, and Office D will receive 51. At the last minute, it is discovered that there are 146 Chromebooks. When they are reapportioned, Office A receives 42, Office B receives 16, Office C receives 36, and Office D receives 52.</div>",
+      "zh": "<div data-type=\"question-stem\">在四个城市各设办事处的一家公司须向四个办事处发放 145 台新 Chromebook。原定 A 办事处 42 台、B 17 台、C 35 台、D 51 台。最后一刻发现共有 146 台，重新分配后 A 得 42 台、B 16 台、C 36 台、D 52 台。</div>",
+      "text_en": "A company with an office in each of four cities must distribute 145 new Chromebooks to the four offices. It is determined that Office A will receive 42, Office B will receive 17, Office C will receive 35, and Office D will receive 51. At the last minute, it is discovered that there are 146 Chromebooks. When they are reapportioned, Office A receives 42, Office B receives 16, Office C receives 36, and Office D receives 52.",
+      "text_zh": "在四个城市各设办事处的一家公司须向四个办事处发放 145 台新 Chromebook。原定 A 办事处 42 台、B 17 台、C 35 台、D 51 台。最后一刻发现共有 146 台，重新分配后 A 得 42 台、B 16 台、C 36 台、D 52 台。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A county with three towns has 30 garbage trucks to apportion. Attenborough receives 6 trucks, Breckenridge receives 8 trucks, and Cabbotsville receives 16 trucks, in proportion to their populations. When one additional truck is purchased, the reallocation results in 5 trucks for Attenborough, 9 for Breckenridge, and 8 for Cabbotsville though there has been no change in populations.</div>",
+      "zh": "<div data-type=\"question-stem\">一个有三个城镇的县要分配 30 辆垃圾车。按人口比例，Attenborough 得 6 辆、Breckenridge 得 8 辆、Cabbotsville 得 16 辆。新购一辆车后重新分配，结果为 Attenborough 5 辆、Breckenridge 9 辆、Cabbotsville 8 辆，尽管人口没有变化。</div>",
+      "text_en": "A county with three towns has 30 garbage trucks to apportion. Attenborough receives 6 trucks, Breckenridge receives 8 trucks, and Cabbotsville receives 16 trucks, in proportion to their populations. When one additional truck is purchased, the reallocation results in 5 trucks for Attenborough, 9 for Breckenridge, and 8 for Cabbotsville though there has been no change in populations.",
+      "text_zh": "一个有三个城镇的县要分配 30 辆垃圾车。按人口比例，Attenborough 得 6 辆、Breckenridge 得 8 辆、Cabbotsville 得 16 辆。新购一辆车后重新分配，结果为 Attenborough 5 辆、Breckenridge 9 辆、Cabbotsville 8 辆，尽管人口没有变化。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A group of 60 dentists work for a company that runs five offices. The dentists have been apportioned to the offices by the number of patients. Office A receives 14 dentists, Office B receives 11, Office C receives 11, Office D receives 12, and Office E receives 12. When a new dentist joins the group, the new apportionment gives the following: A 14, B 11, C 11, D 12, and E 13.</div>",
+      "zh": "<div data-type=\"question-stem\">60 名牙医在一家经营五个办事处的公司工作，按患者人数分配到各办事处：A 14 名、B 11 名、C 11 名、D 12 名、E 12 名。新加入一名牙医后，新分配为：A 14、B 11、C 11、D 12、E 13。</div>",
+      "text_en": "A group of 60 dentists work for a company that runs five offices. The dentists have been apportioned to the offices by the number of patients. Office A receives 14 dentists, Office B receives 11, Office C receives 11, Office D receives 12, and Office E receives 12. When a new dentist joins the group, the new apportionment gives the following: A 14, B 11, C 11, D 12, and E 13.",
+      "text_zh": "60 名牙医在一家经营五个办事处的公司工作，按患者人数分配到各办事处：A 14 名、B 11 名、C 11 名、D 12 名、E 12 名。新加入一名牙医后，新分配为：A 14、B 11、C 11、D 12、E 13。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A company with locations in three cities plans to give 200 achievement awards that shall be apportioned to the three cities by population. City A with 9,150 employees is allotted 61 awards, City B with 6,040 employees is allotted 40 awards, and City C with 14,810 employees is allotted 99 awards to distribute. Then it is discovered that the number of employees is out of date. The awards are reallocated based on the new populations: City A with 9,180; City B with 6,040; and City C with 14,930. It turns out that the apportionment remains the same.</div>",
+      "zh": "<div data-type=\"question-stem\">一家在三个城市设点的公司计划按人口向三市发放 200 份成就奖：A 市 9,150 名员工分得 61 份，B 市 6,040 名分得 40 份，C 市 14,810 名分得 99 份。随后发现员工数已过时，按新人口（A 9,180、B 6,040、C 14,930）重新分配，结果分配方案保持不变。</div>",
+      "text_en": "A company with locations in three cities plans to give 200 achievement awards that shall be apportioned to the three cities by population. City A with 9,150 employees is allotted 61 awards, City B with 6,040 employees is allotted 40 awards, and City C with 14,810 employees is allotted 99 awards to distribute. Then it is discovered that the number of employees is out of date. The awards are reallocated based on the new populations: City A with 9,180; City B with 6,040; and City C with 14,930. It turns out that the apportionment remains the same.",
+      "text_zh": "一家在三个城市设点的公司计划按人口向三市发放 200 份成就奖：A 市 9,150 名员工分得 61 份，B 市 6,040 名分得 40 份，C 市 14,810 名分得 99 份。随后发现员工数已过时，按新人口（A 9,180、B 6,040、C 14,930）重新分配，结果分配方案保持不变。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A soccer club must apportion soccer balls to the teams among four age brackets based on the number of teams in each bracket. Bracket U8 receives 32 balls, U12 receives 46 balls, U15 receives 29 balls, and U18 receives 25 balls. Mid-season, the balls are reapportioned. U8 has decreased by 10 percent, U12 has increased by 20 percent, U15 remains the same, and U18 has increased by 10 percent. The reapportionment gives 33 balls to U8, 46 balls to U12, 29 balls to U15, and 14 balls to U18.</div>",
+      "zh": "<div data-type=\"question-stem\">一家足球俱乐部分配足球给四个年龄组的球队，按各组球队数分配：U8 得 32 个、U12 得 46 个、U15 得 29 个、U18 得 25 个。赛季中重新分配：U8 减少 10%，U12 增加 20%，U15 不变，U18 增加 10%；新分配为 U8 33 个、U12 46 个、U15 29 个、U18 14 个。</div>",
+      "text_en": "A soccer club must apportion soccer balls to the teams among four age brackets based on the number of teams in each bracket. Bracket U8 receives 32 balls, U12 receives 46 balls, U15 receives 29 balls, and U18 receives 25 balls. Mid-season, the balls are reapportioned. U8 has decreased by 10 percent, U12 has increased by 20 percent, U15 remains the same, and U18 has increased by 10 percent. The reapportionment gives 33 balls to U8, 46 balls to U12, 29 balls to U15, and 14 balls to U18.",
+      "text_zh": "一家足球俱乐部分配足球给四个年龄组的球队，按各组球队数分配：U8 得 32 个、U12 得 46 个、U15 得 29 个、U18 得 25 个。赛季中重新分配：U8 减少 10%，U12 增加 20%，U15 不变，U18 增加 10%；新分配为 U8 33 个、U12 46 个、U15 29 个、U18 14 个。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">READ (Reading Education Assistance Dogs) trains and certifies therapy animals to serve in classrooms and help children develop a love of reading in a low-stress environment. Suppose that 20 therapy teams are apportioned to three schools based on their populations. When the population of School A decreases by 10 percent, the population of School B increases by 10 percent, and the population of School C remains constant, the apportionment remains the same.</div>",
+      "zh": "<div data-type=\"question-stem\">READ（阅读辅助犬）训练并认证治疗动物，在教室中服务，帮助孩子在低压力环境中培养阅读兴趣。假设按三所学校人口分配 20 支治疗团队。当 A 校人口减少 10%、B 校增加 10%、C 校不变时，分配结果保持不变。</div>",
+      "text_en": "READ (Reading Education Assistance Dogs) trains and certifies therapy animals to serve in classrooms and help children develop a love of reading in a low-stress environment. Suppose that 20 therapy teams are apportioned to three schools based on their populations. When the population of School A decreases by 10 percent, the population of School B increases by 10 percent, and the population of School C remains constant, the apportionment remains the same.",
+      "text_zh": "READ（阅读辅助犬）训练并认证治疗动物，在教室中服务，帮助孩子在低压力环境中培养阅读兴趣。假设按三所学校人口分配 20 支治疗团队。当 A 校人口减少 10%、B 校增加 10%、C 校不变时，分配结果保持不变。"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A charity organization has 851 volunteers in Country A and 3449 volunteers in Country B. There are 43 lead organizers that must be apportioned to the two locations. Country A receives 9 while Country B receives 34. When the operations are expanded to Country C with 725 volunteers, 7 new lead organizers are added to the team. When the lead organizers are reapportioned, Country A receives 9, Country B receives 34, and Country C receives 7 lead organizers.</div>",
+      "zh": "<div data-type=\"question-stem\">一家慈善机构在 A 国有 851 名志愿者、B 国有 3449 名志愿者，须把 43 名牵头组织者分配到两地：A 国 9 名、B 国 34 名。业务扩展到有 725 名志愿者的 C 国时，团队新增 7 名牵头组织者；重新分配后 A 国 9 名、B 国 34 名、C 国 7 名。</div>",
+      "text_en": "A charity organization has 851 volunteers in Country A and 3449 volunteers in Country B. There are 43 lead organizers that must be apportioned to the two locations. Country A receives 9 while Country B receives 34. When the operations are expanded to Country C with 725 volunteers, 7 new lead organizers are added to the team. When the lead organizers are reapportioned, Country A receives 9, Country B receives 34, and Country C receives 7 lead organizers.",
+      "text_zh": "一家慈善机构在 A 国有 851 名志愿者、B 国有 3449 名志愿者，须把 43 名牵头组织者分配到两地：A 国 9 名、B 国 34 名。业务扩展到有 725 名志愿者的 C 国时，团队新增 7 名牵头组织者；重新分配后 A 国 9 名、B 国 34 名、C 国 7 名。"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A country has two states. There are 22 seats in the legislature. State A has 4 seats, and State B has 18 seats. When State C joins the union, the number of representatives is increased by five. Under the new apportionment, State A receives 3 seats, State B receives 19 seats, and State C receives 5 seats.</div>",
+      "zh": "<div data-type=\"question-stem\">一个国家有两个州，议会共 22 席：A 州 4 席，B 州 18 席。C 州加入联邦后代表人数增加 5 席。新分配为 A 州 3 席、B 州 19 席、C 州 5 席。</div>",
+      "text_en": "A country has two states. There are 22 seats in the legislature. State A has 4 seats, and State B has 18 seats. When State C joins the union, the number of representatives is increased by five. Under the new apportionment, State A receives 3 seats, State B receives 19 seats, and State C receives 5 seats.",
+      "text_zh": "一个国家有两个州，议会共 22 席：A 州 4 席，B 州 18 席。C 州加入联邦后代表人数增加 5 席。新分配为 A 州 3 席、B 州 19 席、C 州 5 席。"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In the Garunga Solar System, there are four inhabited planets. Three of the planets are members of the United Association of Garungan Planets (UAGP). The UAGP has 67 seats. Planet Angluertka has 40 seats, planet Bangluertka has 27 seats, and planet Clangluertka has 13 seats. When planet Danggluertka decides to join the UAGP, 14 seats are added to accommodate them proportionately. The new allocation of seats gives 40 seats to Angluertka, 26 seats to Bangluertka, 14 seats to Clangluertka, and 14 seats to Danggluertka.</div>",
+      "zh": "<div data-type=\"question-stem\">在加隆加（Garunga）太阳系中有四颗宜居行星，其中三颗是加隆加行星联合协会（UAGP）成员。UAGP 共有 67 席：安格卢尔特卡星 40 席、班格卢尔特卡星 27 席、克兰格卢尔特卡星 13 席。当丹格卢尔特卡星决定加入 UAGP 时，按比例增加 14 席；新的席位分配为安格卢尔特卡 40 席、班格卢尔特卡 26 席、克兰格卢尔特卡 14 席、丹格卢尔特卡 14 席。</div>",
+      "text_en": "In the Garunga Solar System, there are four inhabited planets. Three of the planets are members of the United Association of Garungan Planets (UAGP). The UAGP has 67 seats. Planet Angluertka has 40 seats, planet Bangluertka has 27 seats, and planet Clangluertka has 13 seats. When planet Danggluertka decides to join the UAGP, 14 seats are added to accommodate them proportionately. The new allocation of seats gives 40 seats to Angluertka, 26 seats to Bangluertka, 14 seats to Clangluertka, and 14 seats to Danggluertka.",
+      "text_zh": "在加隆加（Garunga）太阳系中有四颗宜居行星，其中三颗是加隆加行星联合协会（UAGP）成员。UAGP 共有 67 席：安格卢尔特卡星 40 席、班格卢尔特卡星 27 席、克兰格卢尔特卡星 13 席。当丹格卢尔特卡星决定加入 UAGP 时，按比例增加 14 席；新的席位分配为安格卢尔特卡 40 席、班格卢尔特卡 26 席、克兰格卢尔特卡 14 席、丹格卢尔特卡 14 席。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When the number of seats changed from 147 to 148, the standard quotas changed from A 44.24, B 17.35, C 37.12, and D 48.29 to A 45.54, B 17.47, C 37.37, and D 48.62.\n<ol type=\"a\">\n<li>How did the increase in seats impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">当席位从 147 增至 148 时，标准配额由 A 44.24、B 17.35、C 37.12、D 48.29 变为 A 45.54、B 17.47、C 37.37、D 48.62。<ol type=\"a\">\n<li>席位增加如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "When the number of seats changed from 147 to 148, the standard quotas changed from A 44.24, B 17.35, C 37.12, and D 48.29 to A 45.54, B 17.47, C 37.37, and D 48.62. How did the increase in seats impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "当席位从 147 增至 148 时，标准配额由 A 44.24、B 17.35、C 37.12、D 48.29 变为 A 45.54、B 17.47、C 37.37、D 48.62。 席位增加如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When the number of seats changed from 126 to 127, the standard quotas changed from A 9.57, B 29.49, C 33.89, D 28.43, and E 24.61 to A 9.65, B 29.72, C 34.16, D 38.66, and E 24.81.\n<ol type=\"a\">\n<li>How did the increase in seats impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">当席位从 126 增至 127 时，标准配额由 A 9.57、B 29.49、C 33.89、D 28.43、E 24.61 变为 A 9.65、B 29.72、C 34.16、D 38.66、E 24.81。<ol type=\"a\">\n<li>席位增加如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "When the number of seats changed from 126 to 127, the standard quotas changed from A 9.57, B 29.49, C 33.89, D 28.43, and E 24.61 to A 9.65, B 29.72, C 34.16, D 38.66, and E 24.81. How did the increase in seats impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "当席位从 126 增至 127 时，标准配额由 A 9.57、B 29.49、C 33.89、D 28.43、E 24.61 变为 A 9.65、B 29.72、C 34.16、D 38.66、E 24.81。 席位增加如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When the number of seats changed from 25 to 26, the standard quotas changed from A 2.21, B 5.25, C 11.27, and D 6.27 to A 2.30, B 5.46, C 11.72, and D 6.52.\n<ol type=\"a\">\n<li>How did the increase in seats impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">当席位从 25 增至 26 时，标准配额由 A 2.21、B 5.25、C 11.27、D 6.27 变为 A 2.30、B 5.46、C 11.72、D 6.52。<ol type=\"a\">\n<li>席位增加如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "When the number of seats changed from 25 to 26, the standard quotas changed from A 2.21, B 5.25, C 11.27, and D 6.27 to A 2.30, B 5.46, C 11.72, and D 6.52. How did the increase in seats impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "当席位从 25 增至 26 时，标准配额由 A 2.21、B 5.25、C 11.27、D 6.27 变为 A 2.30、B 5.46、C 11.72、D 6.52。 席位增加如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When the number of seats changed from 25 to 26, the standard quotas changed from A 2.43, B 5.42, and C 8.15 to A 2.46, B 5.47, and C 8.07.\n<ol type=\"a\">\n<li>How did the increase in seats impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">当席位从 25 增至 26 时，标准配额由 A 2.43、B 5.42、C 8.15 变为 A 2.46、B 5.47、C 8.07。<ol type=\"a\">\n<li>席位增加如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "When the number of seats changed from 25 to 26, the standard quotas changed from A 2.43, B 5.42, and C 8.15 to A 2.46, B 5.47, and C 8.07. How did the increase in seats impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "当席位从 25 增至 26 时，标准配额由 A 2.43、B 5.42、C 8.15 变为 A 2.46、B 5.47、C 8.07。 席位增加如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size is 18. When the population of State A increases by 11.76 percent, State B increases by 16.22 percent, and State C increases by 12.18 percent, the standard quotas change from A 2.46, B 6.00, and C 9.53 to A 2.41, B 6.25, and C 9.34.\n<ol type=\"a\">\n<li>How did the change in populations impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">议席总数为 18。当 A 州人口增长 11.76%、B 州增长 16.22%、C 州增长 12.18% 时，标准配额由 A 2.46、B 6.00、C 9.53 变为 A 2.41、B 6.25、C 9.34。<ol type=\"a\">\n<li>人口变化如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size is 18. When the population of State A increases by 11.76 percent, State B increases by 16.22 percent, and State C increases by 12.18 percent, the standard quotas change from A 2.46, B 6.00, and C 9.53 to A 2.41, B 6.25, and C 9.34. How did the change in populations impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "议席总数为 18。当 A 州人口增长 11.76%、B 州增长 16.22%、C 州增长 12.18% 时，标准配额由 A 2.46、B 6.00、C 9.53 变为 A 2.41、B 6.25、C 9.34。 人口变化如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size is 100. When the population of State A increases by 20 percent, State B increases by 10 percent, State C increases by 30 percent, and the populations of States D, E, and F remain the same. The standard quotas change from A 12.50, B 25.00, C 9.38, D 18.75, E 12.50 and F 21.88 to A 13.91, B 25.51, C 11.30, D 17.39, E 11.59, and F 20.29.\n<ol type=\"a\">\n<li>How did the change in populations impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">议席总数为 100。当 A 州人口增长 20%、B 州增长 10%、C 州增长 30%，而 D、E、F 三州人口不变时，标准配额由 A 12.50、B 25.00、C 9.38、D 18.75、E 12.50、F 21.88 变为 A 13.91、B 25.51、C 11.30、D 17.39、E 11.59、F 20.29。<ol type=\"a\">\n<li>人口变化如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size is 100. When the population of State A increases by 20 percent, State B increases by 10 percent, State C increases by 30 percent, and the populations of States D, E, and F remain the same. The standard quotas change from A 12.50, B 25.00, C 9.38, D 18.75, E 12.50 and F 21.88 to A 13.91, B 25.51, C 11.30, D 17.39, E 11.59, and F 20.29. How did the change in populations impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "议席总数为 100。当 A 州人口增长 20%、B 州增长 10%、C 州增长 30%，而 D、E、F 三州人口不变时，标准配额由 A 12.50、B 25.00、C 9.38、D 18.75、E 12.50、F 21.88 变为 A 13.91、B 25.51、C 11.30、D 17.39、E 11.59、F 20.29。 人口变化如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size is 17. When the population of State A increases by 12.73 percent, State B increases by 15.63 percent, and State C increases by 12.90 percent, the standard quotas change from A 2.53, B 5.90, and C 8.57 to A 2.51, B 5.99, and C 8.50.\n<ol type=\"a\">\n<li>How did the change in populations impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">议席总数为 17。当 A 州人口增长 12.73%、B 州增长 15.63%、C 州增长 12.90% 时，标准配额由 A 2.53、B 5.90、C 8.57 变为 A 2.51、B 5.99、C 8.50。<ol type=\"a\">\n<li>人口变化如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size is 17. When the population of State A increases by 12.73 percent, State B increases by 15.63 percent, and State C increases by 12.90 percent, the standard quotas change from A 2.53, B 5.90, and C 8.57 to A 2.51, B 5.99, and C 8.50. How did the change in populations impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "议席总数为 17。当 A 州人口增长 12.73%、B 州增长 15.63%、C 州增长 12.90% 时，标准配额由 A 2.53、B 5.90、C 8.57 变为 A 2.51、B 5.99、C 8.50。 人口变化如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size is 38 seats. When the population of State A increases by 6.60 percent, State B increases by 1.44 percent, and State C increases by 1.40 percent, the standard quotas change from A 18.82, B 14.65, and C 4.53 to A 19.59, B 14.29, and C 4.41.\n<ol type=\"a\">\n<li>How did the change in populations impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">议席总数为 38。当 A 州人口增长 6.60%、B 州增长 1.44%、C 州增长 1.40% 时，标准配额由 A 18.82、B 14.65、C 4.53 变为 A 19.59、B 14.29、C 4.41。<ol type=\"a\">\n<li>人口变化如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size is 38 seats. When the population of State A increases by 6.60 percent, State B increases by 1.44 percent, and State C increases by 1.40 percent, the standard quotas change from A 18.82, B 14.65, and C 4.53 to A 19.59, B 14.29, and C 4.41. How did the change in populations impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "议席总数为 38。当 A 州人口增长 6.60%、B 州增长 1.44%、C 州增长 1.40% 时，标准配额由 A 18.82、B 14.65、C 4.53 变为 A 19.59、B 14.29、C 4.41。 人口变化如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size is 24 seats. When the population of State A increases by 28 percent, State B increases by 26 percent, and State C increases by 15 percent, the standard quotas change from A 3.38, B 6.32, and C 14.30 to A 3.63, B 6.67, and C 13.71.\n<ol type=\"a\">\n<li>How did the change in populations impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">议席总数为 24。当 A 州人口增长 28%、B 州增长 26%、C 州增长 15% 时，标准配额由 A 3.38、B 6.32、C 14.30 变为 A 3.63、B 6.67、C 13.71。<ol type=\"a\">\n<li>人口变化如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size is 24 seats. When the population of State A increases by 28 percent, State B increases by 26 percent, and State C increases by 15 percent, the standard quotas change from A 3.38, B 6.32, and C 14.30 to A 3.63, B 6.67, and C 13.71. How did the change in populations impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "议席总数为 24。当 A 州人口增长 28%、B 州增长 26%、C 州增长 15% 时，标准配额由 A 3.38、B 6.32、C 14.30 变为 A 3.63、B 6.67、C 13.71。 人口变化如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size was 60. There were three states with standard quotas of A 4.18, B 15.38, and C 40.44. A fourth state was annexed, and the house size was increased to 65. The new standard quotas are A 4.17, B 15.33, C 40.32, and D 5.18.\n<ol type=\"a\">\n<li>How did the additional state impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">原议席总数为 60，三个州的标准配额为 A 4.18、B 15.38、C 40.44。并入第四个州后议席总数增至 65，新标准配额为 A 4.17、B 15.33、C 40.32、D 5.18。<ol type=\"a\">\n<li>新增一州如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size was 60. There were three states with standard quotas of A 4.18, B 15.38, and C 40.44. A fourth state was annexed, and the house size was increased to 65. The new standard quotas are A 4.17, B 15.33, C 40.32, and D 5.18. How did the additional state impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "原议席总数为 60，三个州的标准配额为 A 4.18、B 15.38、C 40.44。并入第四个州后议席总数增至 65，新标准配额为 A 4.17、B 15.33、C 40.32、D 5.18。 新增一州如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size was 50. There were three states with standard quotas of A 9.41, B 24.42, and C 16.17. A fourth state was annexed, and the house size was increased to 66. The new standard quotas are A 9.36, B 24.30, C 16.09, and D 16.25.\n<ol type=\"a\">\n<li>How did the additional state impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">原议席总数为 50，三个州的标准配额为 A 9.41、B 24.42、C 16.17。并入第四个州后议席总数增至 66，新标准配额为 A 9.36、B 24.30、C 16.09、D 16.25。<ol type=\"a\">\n<li>新增一州如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size was 50. There were three states with standard quotas of A 9.41, B 24.42, and C 16.17. A fourth state was annexed, and the house size was increased to 66. The new standard quotas are A 9.36, B 24.30, C 16.09, and D 16.25. How did the additional state impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "原议席总数为 50，三个州的标准配额为 A 9.41、B 24.42、C 16.17。并入第四个州后议席总数增至 66，新标准配额为 A 9.36、B 24.30、C 16.09、D 16.25。 新增一州如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size was 27. There were three states with standard quotas of A 6.39, B 11.40, and C 9.21. A fourth state was annexed, and the house size was increased to 35. The new standard quotas are A 6.38, B 11.37, C 9.19, and D 8.06.\n<ol type=\"a\">\n<li>How did the additional state impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">原议席总数为 27，三个州的标准配额为 A 6.39、B 11.40、C 9.21。并入第四个州后议席总数增至 35，新标准配额为 A 6.38、B 11.37、C 9.19、D 8.06。<ol type=\"a\">\n<li>新增一州如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size was 27. There were three states with standard quotas of A 6.39, B 11.40, and C 9.21. A fourth state was annexed, and the house size was increased to 35. The new standard quotas are A 6.38, B 11.37, C 9.19, and D 8.06. How did the additional state impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "原议席总数为 27，三个州的标准配额为 A 6.39、B 11.40、C 9.21。并入第四个州后议席总数增至 35，新标准配额为 A 6.38、B 11.37、C 9.19、D 8.06。 新增一州如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The house size was 100. There were three states with standard quotas of A 26.09, B 30.43, and C 43.48. A fourth state was annexed, and the house size was increased to 122. The new standard quotas are A 26.14, B 30.50, C 43.57, and D 21.78.\n<ol type=\"a\">\n<li>How did the additional state impact the apportionment?</li>\n<li>Is this apportionment an example of a paradox? Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">原议席总数为 100，三个州的标准配额为 A 26.09、B 30.43、C 43.48。并入第四个州后议席总数增至 122，新标准配额为 A 26.14、B 30.50、C 43.57、D 21.78。<ol type=\"a\">\n<li>新增一州如何影响名额分配？</li>\n<li>此名额分配是否为悖论的例子？说明理由。</li>\n</ol></div>",
+      "text_en": "The house size was 100. There were three states with standard quotas of A 26.09, B 30.43, and C 43.48. A fourth state was annexed, and the house size was increased to 122. The new standard quotas are A 26.14, B 30.50, C 43.57, and D 21.78. How did the additional state impact the apportionment? Is this apportionment an example of a paradox? Justify your answer.",
+      "text_zh": "原议席总数为 100，三个州的标准配额为 A 26.09、B 30.43、C 43.48。并入第四个州后议席总数增至 122，新标准配额为 A 26.14、B 30.50、C 43.57、D 21.78。 新增一州如何影响名额分配？ 此名额分配是否为悖论的例子？说明理由。"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States A, B, and C.\n<ol type=\"a\">\n<li>Determine the apportionment for States A, B, and C with the original house size using the Hamilton method.</li>\n<li>Determine the apportionment for States A, B, and C with the updated house size using the Hamilton method.</li>\n<li>Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 A、B、C 三州。<ol type=\"a\">\n<li>按原议席总数用汉密尔顿法确定 A、B、C 三州的分配。</li>\n<li>按新议席总数用汉密尔顿法确定 A、B、C 三州的分配。</li>\n<li>议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States A, B, and C. Determine the apportionment for States A, B, and C with the original house size using the Hamilton method. Determine the apportionment for States A, B, and C with the updated house size using the Hamilton method. Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.",
+      "text_zh": "考虑 A、B、C 三州。 按原议席总数用汉密尔顿法确定 A、B、C 三州的分配。 按新议席总数用汉密尔顿法确定 A、B、C 三州的分配。 议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States D, E, F, and G.\n<ol type=\"a\">\n<li>Determine the apportionment for States D, E, F, and G with the original house size using the Hamilton method.</li>\n<li>Determine the apportionment for States D, E, F, and G with the updated house size using the Hamilton method.</li>\n<li>Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 D、E、F、G 四州。<ol type=\"a\">\n<li>按原议席总数用汉密尔顿法确定 D、E、F、G 四州的分配。</li>\n<li>按新议席总数用汉密尔顿法确定 D、E、F、G 四州的分配。</li>\n<li>议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States D, E, F, and G. Determine the apportionment for States D, E, F, and G with the original house size using the Hamilton method. Determine the apportionment for States D, E, F, and G with the updated house size using the Hamilton method. Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.",
+      "text_zh": "考虑 D、E、F、G 四州。 按原议席总数用汉密尔顿法确定 D、E、F、G 四州的分配。 按新议席总数用汉密尔顿法确定 D、E、F、G 四州的分配。 议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States H, I, J, K, and L.\n<ol type=\"a\">\n<li>Determine the apportionment for States H, I, J, K, and L with the original house size using the Hamilton method.</li>\n<li>Determine the apportionment for States H, I, J, K, and L with the updated house size using the Hamilton method.</li>\n<li>Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 H、I、J、K、L 五州。<ol type=\"a\">\n<li>按原议席总数用汉密尔顿法确定 H、I、J、K、L 五州的分配。</li>\n<li>按新议席总数用汉密尔顿法确定 H、I、J、K、L 五州的分配。</li>\n<li>议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States H, I, J, K, and L. Determine the apportionment for States H, I, J, K, and L with the original house size using the Hamilton method. Determine the apportionment for States H, I, J, K, and L with the updated house size using the Hamilton method. Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.",
+      "text_zh": "考虑 H、I、J、K、L 五州。 按原议席总数用汉密尔顿法确定 H、I、J、K、L 五州的分配。 按新议席总数用汉密尔顿法确定 H、I、J、K、L 五州的分配。 议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States P, Q, and R.\n<ol type=\"a\">\n<li>Determine the apportionment for States P, Q, and R with the original house size using the Hamilton method.</li>\n<li>Determine the apportionment for States P, Q, and R with the updated house size using the Hamilton method.</li>\n<li>Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 P、Q、R 三州。<ol type=\"a\">\n<li>按原议席总数用汉密尔顿法确定 P、Q、R 三州的分配。</li>\n<li>按新议席总数用汉密尔顿法确定 P、Q、R 三州的分配。</li>\n<li>议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States P, Q, and R. Determine the apportionment for States P, Q, and R with the original house size using the Hamilton method. Determine the apportionment for States P, Q, and R with the updated house size using the Hamilton method. Does the change in the house size and use of the Hamilton method cause the Alabama paradox? Explain your reasoning.",
+      "text_zh": "考虑 P、Q、R 三州。 按原议席总数用汉密尔顿法确定 P、Q、R 三州的分配。 按新议席总数用汉密尔顿法确定 P、Q、R 三州的分配。 议席总数变化并使用汉密尔顿法是否导致亚拉巴马悖论？说明理由。"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calculate the population growth rates <math alttext=\"d\">\n  <mi>d</mi>\n</math>, <math alttext=\"e\">\n  <mi>e</mi>\n</math>, and <math alttext=\"f\">\n  <mi>f</mi>\n</math> for States D, E, and F. Give answer as a percentage rounded to one decimal place.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 D、E、F 三州的人口增长率<math alttext=\"d\">\n  <mi>d</mi>\n</math>、<math alttext=\"e\">\n  <mi>e</mi>\n</math>和<math alttext=\"f\">\n  <mi>f</mi>\n</math>。答案以百分比表示，保留一位小数。</div>",
+      "text_en": "Calculate the population growth rates d , e , and f for States D, E, and F. Give answer as a percentage rounded to one decimal place.",
+      "text_zh": "计算 D、E、F 三州的人口增长率 d 、 e 和 f 。答案以百分比表示，保留一位小数。"
+    },
+    {
+      "id": "blk-00133",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calculate the population growth rates <math alttext=\"p\">\n  <mi>p</mi>\n</math>, <math alttext=\"q\">\n  <mi>q</mi>\n</math>, <math alttext=\"r\">\n  <mi>r</mi>\n</math>, and <math alttext=\"s\">\n  <mi>s</mi>\n</math> for States P, Q, R, and S. Give answer as a percentage rounded to one decimal place.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 P、Q、R、S 四州的人口增长率<math alttext=\"p\">\n  <mi>p</mi>\n</math>、<math alttext=\"q\">\n  <mi>q</mi>\n</math>、<math alttext=\"r\">\n  <mi>r</mi>\n</math>和<math alttext=\"s\">\n  <mi>s</mi>\n</math>。答案以百分比表示，保留一位小数。</div>",
+      "text_en": "Calculate the population growth rates p , q , r , and s for States P, Q, R, and S. Give answer as a percentage rounded to one decimal place.",
+      "text_zh": "计算 P、Q、R、S 四州的人口增长率 p 、 q 、 r 和 s 。答案以百分比表示，保留一位小数。"
+    },
+    {
+      "id": "blk-00135",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calculate the population growth rates <math alttext=\"x\">\n  <mi>x</mi>\n</math>, <math alttext=\"y\">\n  <mi>y</mi>\n</math>, and <math alttext=\"z\">\n  <mi>z</mi>\n</math> for States X, Y, and Z. Give answer as a percentage rounded to one decimal place.</div>",
+      "zh": "<div data-type=\"question-stem\">计算 X、Y、Z 三州的人口增长率<math alttext=\"x\">\n  <mi>x</mi>\n</math>、<math alttext=\"y\">\n  <mi>y</mi>\n</math>和<math alttext=\"z\">\n  <mi>z</mi>\n</math>。答案以百分比表示，保留一位小数。</div>",
+      "text_en": "Calculate the population growth rates x , y , and z for States X, Y, and Z. Give answer as a percentage rounded to one decimal place.",
+      "text_zh": "计算 X、Y、Z 三州的人口增长率 x 、 y 和 z 。答案以百分比表示，保留一位小数。"
+    },
+    {
+      "id": "blk-00137",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States A, B, and C.\n<ol type=\"a\">\n<li>Determine the Hamilton apportionment for States A, B, and C with the original population.</li>\n<li>Determine the Hamilton apportionment for States A, B, and C with the updated population.</li>\n<li>Does the increase in population of States A, B, and C from the original population to the updated population and the use of the Hamilton method cause the population paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 A、B、C 三州。<ol type=\"a\">\n<li>按原人口用汉密尔顿法确定 A、B、C 三州的分配。</li>\n<li>按新人口用汉密尔顿法确定 A、B、C 三州的分配。</li>\n<li>从原人口到新人口的增长并使用汉密尔顿法是否导致人口悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States A, B, and C. Determine the Hamilton apportionment for States A, B, and C with the original population. Determine the Hamilton apportionment for States A, B, and C with the updated population. Does the increase in population of States A, B, and C from the original population to the updated population and the use of the Hamilton method cause the population paradox? Explain your reasoning.",
+      "text_zh": "考虑 A、B、C 三州。 按原人口用汉密尔顿法确定 A、B、C 三州的分配。 按新人口用汉密尔顿法确定 A、B、C 三州的分配。 从原人口到新人口的增长并使用汉密尔顿法是否导致人口悖论？说明理由。"
+    },
+    {
+      "id": "blk-00139",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States D, E, and F.\n<ol type=\"a\">\n<li>Determine the Hamilton apportionment for States D, E, and F with the original population.</li>\n<li>Determine the Hamilton apportionment for States D, E, and F with the updated population.</li>\n<li>Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 D、E、F 三州。<ol type=\"a\">\n<li>按原人口用汉密尔顿法确定 D、E、F 三州的分配。</li>\n<li>按新人口用汉密尔顿法确定 D、E、F 三州的分配。</li>\n<li>人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States D, E, and F. Determine the Hamilton apportionment for States D, E, and F with the original population. Determine the Hamilton apportionment for States D, E, and F with the updated population. Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.",
+      "text_zh": "考虑 D、E、F 三州。 按原人口用汉密尔顿法确定 D、E、F 三州的分配。 按新人口用汉密尔顿法确定 D、E、F 三州的分配。 人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。"
+    },
+    {
+      "id": "blk-00141",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States G, H, and I.\n<ol type=\"a\">\n<li>Determine the Hamilton apportionment for States G, H, and I with the original population.</li>\n<li>Determine the Hamilton apportionment for States G, H, and I with the updated population.</li>\n<li>Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 G、H、I 三州。<ol type=\"a\">\n<li>按原人口用汉密尔顿法确定 G、H、I 三州的分配。</li>\n<li>按新人口用汉密尔顿法确定 G、H、I 三州的分配。</li>\n<li>人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States G, H, and I. Determine the Hamilton apportionment for States G, H, and I with the original population. Determine the Hamilton apportionment for States G, H, and I with the updated population. Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.",
+      "text_zh": "考虑 G、H、I 三州。 按原人口用汉密尔顿法确定 G、H、I 三州的分配。 按新人口用汉密尔顿法确定 G、H、I 三州的分配。 人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。"
+    },
+    {
+      "id": "blk-00143",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States X, Y, and Z.\n<ol type=\"a\">\n<li>Determine the Hamilton apportionment for States X, Y, and Z with the original population.</li>\n<li>Determine the Hamilton apportionment for States X, Y, and Z with the updated population.</li>\n<li>Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 X、Y、Z 三州。<ol type=\"a\">\n<li>按原人口用汉密尔顿法确定 X、Y、Z 三州的分配。</li>\n<li>按新人口用汉密尔顿法确定 X、Y、Z 三州的分配。</li>\n<li>人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States X, Y, and Z. Determine the Hamilton apportionment for States X, Y, and Z with the original population. Determine the Hamilton apportionment for States X, Y, and Z with the updated population. Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.",
+      "text_zh": "考虑 X、Y、Z 三州。 按原人口用汉密尔顿法确定 X、Y、Z 三州的分配。 按新人口用汉密尔顿法确定 X、Y、Z 三州的分配。 人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。"
+    },
+    {
+      "id": "blk-00145",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States P, Q, R, and S.\n<ol type=\"a\">\n<li>Determine the Hamilton apportionment for States P, Q, R, and S with the original population.</li>\n<li>Determine the Hamilton apportionment for States P, Q, R, and S with the updated population.</li>\n<li>Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 P、Q、R、S 四州。<ol type=\"a\">\n<li>按原人口用汉密尔顿法确定 P、Q、R、S 四州的分配。</li>\n<li>按新人口用汉密尔顿法确定 P、Q、R、S 四州的分配。</li>\n<li>人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。</li>\n</ol></div>",
+      "text_en": "Consider States P, Q, R, and S. Determine the Hamilton apportionment for States P, Q, R, and S with the original population. Determine the Hamilton apportionment for States P, Q, R, and S with the updated population. Does the increase in population and the use of the Hamilton method cause the population paradox? Explain your reasoning.",
+      "text_zh": "考虑 P、Q、R、S 四州。 按原人口用汉密尔顿法确定 P、Q、R、S 四州的分配。 按新人口用汉密尔顿法确定 P、Q、R、S 四州的分配。 人口增长并使用汉密尔顿法是否导致人口悖论？说明理由。"
+    },
+    {
+      "id": "blk-00147",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States A, B, and C.\n<ol type=\"a\">\n<li>Calculate the standard divisor based on the original house size.</li>\n<li>Use the Hamilton method to apportion the seats.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 A、B、C 三州。<ol type=\"a\">\n<li>按原议席总数计算标准除数。</li>\n<li>用汉密尔顿法分配席位。</li>\n</ol></div>",
+      "text_en": "Consider States A, B, and C. Calculate the standard divisor based on the original house size. Use the Hamilton method to apportion the seats.",
+      "text_zh": "考虑 A、B、C 三州。 按原议席总数计算标准除数。 用汉密尔顿法分配席位。"
+    },
+    {
+      "id": "blk-00149",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States E, F, and G.\n<ol type=\"a\">\n<li>Calculate the standard divisor based on the original house size.</li>\n<li>Use the Hamilton method to apportion the seats.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 E、F、G 三州。<ol type=\"a\">\n<li>按原议席总数计算标准除数。</li>\n<li>用汉密尔顿法分配席位。</li>\n</ol></div>",
+      "text_en": "Consider States E, F, and G. Calculate the standard divisor based on the original house size. Use the Hamilton method to apportion the seats.",
+      "text_zh": "考虑 E、F、G 三州。 按原议席总数计算标准除数。 用汉密尔顿法分配席位。"
+    },
+    {
+      "id": "blk-00151",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States P and Q.\n<ol type=\"a\">\n<li>Calculate the standard divisor based on the original house size.</li>\n<li>Use the Hamilton method to apportion the seats.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 P、Q 两州。<ol type=\"a\">\n<li>按原议席总数计算标准除数。</li>\n<li>用汉密尔顿法分配席位。</li>\n</ol></div>",
+      "text_en": "Consider States P and Q. Calculate the standard divisor based on the original house size. Use the Hamilton method to apportion the seats.",
+      "text_zh": "考虑 P、Q 两州。 按原议席总数计算标准除数。 用汉密尔顿法分配席位。"
+    },
+    {
+      "id": "blk-00153",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider States K and L.\n<ol type=\"a\">\n<li>Calculate the standard divisor based on the original house size.</li>\n<li>Use the Hamilton method to apportion the seats.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">考虑 K、L 两州。<ol type=\"a\">\n<li>按原议席总数计算标准除数。</li>\n<li>用汉密尔顿法分配席位。</li>\n</ol></div>",
+      "text_en": "Consider States K and L. Calculate the standard divisor based on the original house size. Use the Hamilton method to apportion the seats.",
+      "text_zh": "考虑 K、L 两州。 按原议席总数计算标准除数。 用汉密尔顿法分配席位。"
+    },
+    {
+      "id": "blk-00155",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that States A, B, and C annex State D and increase the house size proportionately.\n<ol type=\"a\">\n<li>Calculate the standard divisor based on the new house size.</li>\n<li>Use the Hamilton method to reapportion the seats.</li>\n<li>Does the new-states paradox occur?</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">假设 A、B、C 三州兼并 D 州并按比例增加议席总数。<ol type=\"a\">\n<li>按新议席总数计算标准除数。</li>\n<li>用汉密尔顿法重新分配席位。</li>\n<li>是否出现新州悖论？</li>\n</ol></div>",
+      "text_en": "Suppose that States A, B, and C annex State D and increase the house size proportionately. Calculate the standard divisor based on the new house size. Use the Hamilton method to reapportion the seats. Does the new-states paradox occur?",
+      "text_zh": "假设 A、B、C 三州兼并 D 州并按比例增加议席总数。 按新议席总数计算标准除数。 用汉密尔顿法重新分配席位。 是否出现新州悖论？"
+    },
+    {
+      "id": "blk-00157",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that States E, F, and G annex State H and increase the house size proportionately.\n<ol type=\"a\">\n<li>Determine the new house size, <math alttext=\"h\">\n  <mi>h</mi>\n</math>, that is necessary.</li>\n<li>Calculate the standard divisor based on the new house size.</li>\n<li>Use the Hamilton method to reapportion the seats.</li>\n<li>Does the new-states paradox occur?</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">假设 E、F、G 三州兼并 H 州并按比例增加议席总数。<ol type=\"a\">\n<li>确定所需的新议席总数<math alttext=\"h\">\n  <mi>h</mi>\n</math>。</li>\n<li>按新议席总数计算标准除数。</li>\n<li>用汉密尔顿法重新分配席位。</li>\n<li>是否出现新州悖论？</li>\n</ol></div>",
+      "text_en": "Suppose that States E, F, and G annex State H and increase the house size proportionately. Determine the new house size, h , that is necessary. Calculate the standard divisor based on the new house size. Use the Hamilton method to reapportion the seats. Does the new-states paradox occur?",
+      "text_zh": "假设 E、F、G 三州兼并 H 州并按比例增加议席总数。 确定所需的新议席总数 h 。 按新议席总数计算标准除数。 用汉密尔顿法重新分配席位。 是否出现新州悖论？"
+    },
+    {
+      "id": "blk-00159",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that States P and Q annex State R and increase the house size proportionately.\n<ol type=\"a\">\n<li>Determine the new house size, <math alttext=\"r\">\n  <mi>r</mi>\n</math>, that is necessary.</li>\n<li>Calculate the standard divisor based on the new house size.</li>\n<li>Use the Hamilton method to reapportion the seats.</li>\n<li>Does the new-states paradox occur?</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">假设 P、Q 两州兼并 R 州并按比例增加议席总数。<ol type=\"a\">\n<li>确定所需的新议席总数<math alttext=\"r\">\n  <mi>r</mi>\n</math>。</li>\n<li>按新议席总数计算标准除数。</li>\n<li>用汉密尔顿法重新分配席位。</li>\n<li>是否出现新州悖论？</li>\n</ol></div>",
+      "text_en": "Suppose that States P and Q annex State R and increase the house size proportionately. Determine the new house size, r , that is necessary. Calculate the standard divisor based on the new house size. Use the Hamilton method to reapportion the seats. Does the new-states paradox occur?",
+      "text_zh": "假设 P、Q 两州兼并 R 州并按比例增加议席总数。 确定所需的新议席总数 r 。 按新议席总数计算标准除数。 用汉密尔顿法重新分配席位。 是否出现新州悖论？"
+    },
+    {
+      "id": "blk-00161",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that States K and L annex State M and increase the house size proportionately.\n<ol type=\"a\">\n<li>Determine the new house size, <math alttext=\"m\">\n  <mi>m</mi>\n</math>, that is necessary.</li>\n<li>Calculate the standard divisor based on the new house size.</li>\n<li>Use the Hamilton method to reapportion the seats.</li>\n<li>Does the new-states paradox occur?</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">假设 K、L 两州兼并 M 州并按比例增加议席总数。<ol type=\"a\">\n<li>确定所需的新议席总数<math alttext=\"m\">\n  <mi>m</mi>\n</math>。</li>\n<li>按新议席总数计算标准除数。</li>\n<li>用汉密尔顿法重新分配席位。</li>\n<li>是否出现新州悖论？</li>\n</ol></div>",
+      "text_en": "Suppose that States K and L annex State M and increase the house size proportionately. Determine the new house size, m , that is necessary. Calculate the standard divisor based on the new house size. Use the Hamilton method to reapportion the seats. Does the new-states paradox occur?",
+      "text_zh": "假设 K、L 两州兼并 M 州并按比例增加议席总数。 确定所需的新议席总数 m 。 按新议席总数计算标准除数。 用汉密尔顿法重新分配席位。 是否出现新州悖论？"
+    },
+    {
+      "id": "blk-00163",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that States T, U, and V annex State W and increase the house size proportionately.\n<ol type=\"a\">\n<li>Calculate the standard divisor based on the original house size and only States T, U, and V.</li>\n<li>Use the Hamilton method to apportion the seats to T, U, and V.</li>\n<li>Determine the new house size when State W is annexed.</li>\n<li>Calculate the standard divisor based on the new house size.</li>\n<li>Use the Hamilton method to reapportion the seats.</li>\n<li>Does the new-states paradox occur? (Refer to part b.)</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\">假设 T、U、V 三州兼并 W 州并按比例增加议席总数。<ol type=\"a\">\n<li>按原议席总数及仅 T、U、V 三州计算标准除数。</li>\n<li>用汉密尔顿法把席位分给 T、U、V。</li>\n<li>确定并入 W 州后的新议席总数。</li>\n<li>按新议席总数计算标准除数。</li>\n<li>用汉密尔顿法重新分配席位。</li>\n<li>是否出现新州悖论？（参见第 b 问。）</li>\n</ol></div>",
+      "text_en": "Suppose that States T, U, and V annex State W and increase the house size proportionately. Calculate the standard divisor based on the original house size and only States T, U, and V. Use the Hamilton method to apportion the seats to T, U, and V. Determine the new house size when State W is annexed. Calculate the standard divisor based on the new house size. Use the Hamilton method to reapportion the seats. Does the new-states paradox occur? (Refer to part b.)",
+      "text_zh": "假设 T、U、V 三州兼并 W 州并按比例增加议席总数。 按原议席总数及仅 T、U、V 三州计算标准除数。 用汉密尔顿法把席位分给 T、U、V。 确定并入 W 州后的新议席总数。 按新议席总数计算标准除数。 用汉密尔顿法重新分配席位。 是否出现新州悖论？（参见第 b 问。）"
+    },
+    {
+      "id": "blk-00165",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><p>Suppose 24 seats are apportioned to States A, B, and C with populations of 16, 15, and 125 respectively. Then the populations of States A, B, and C change to 17, 15, and 126 respectively.</p>\n<ol type=\"a\">\n<li>Demonstrate that the population paradox occurs when the Hamilton method is used.</li>\n<li>Determine whether the population paradox occurs when the Webster method is used. Justify your answer.</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\"><p>假设把 24 席分给人口分别为 16、15、125 的 A、B、C 三州，随后三州人口变为 17、15、126。</p>\n<ol type=\"a\">\n<li>证明使用汉密尔顿法时会出现人口悖论。</li>\n<li>判断使用韦伯斯特法时是否出现人口悖论，并说明理由。</li>\n</ol></div>",
+      "text_en": "Suppose 24 seats are apportioned to States A, B, and C with populations of 16, 15, and 125 respectively. Then the populations of States A, B, and C change to 17, 15, and 126 respectively. Demonstrate that the population paradox occurs when the Hamilton method is used. Determine whether the population paradox occurs when the Webster method is used. Justify your answer.",
+      "text_zh": "假设把 24 席分给人口分别为 16、15、125 的 A、B、C 三州，随后三州人口变为 17、15、126。 证明使用汉密尔顿法时会出现人口悖论。 判断使用韦伯斯特法时是否出现人口悖论，并说明理由。"
+    },
+    {
+      "id": "blk-00167",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that 10 seats are apportioned to States A, B, and C with populations 6, 6, and 2 respectively. Then the number of seats is increased to 11. Demonstrate that the Alabama paradox occurs when the Hamilton method is used.</div>",
+      "zh": "<div data-type=\"question-stem\">假设把 10 席分给人口分别为 6、6、2 的 A、B、C 三州，随后席位数增至 11。证明使用汉密尔顿法时会出现亚拉巴马悖论。</div>",
+      "text_en": "Suppose that 10 seats are apportioned to States A, B, and C with populations 6, 6, and 2 respectively. Then the number of seats is increased to 11. Demonstrate that the Alabama paradox occurs when the Hamilton method is used.",
+      "text_zh": "假设把 10 席分给人口分别为 6、6、2 的 A、B、C 三州，随后席位数增至 11。证明使用汉密尔顿法时会出现亚拉巴马悖论。"
+    }
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "11-2-fairness-in-voting-methods",
+  "title": {
+    "en": "11.2 Fairness in Voting Methods",
+    "zh": "投票方法的公平性"
+  },
+  "chapter": "",
+  "chapter_title": "11 Voting and Apportionment",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/11-2-fairness-in-voting-methods",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-2-fairness-in-voting-methods",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.2 Fairness in Voting Methods</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.2 投票方法的公平性</span></h2>",
+      "text_en": " 11.2 Fairness in Voting Methods",
+      "text_zh": "11.2 投票方法的公平性"
+    },
+    {
+      "id": "page_d49636a4-186a-43a6-b8d4-f6e5453a9660_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_d49636a4-186a-43a6-b8d4-f6e5453a9660_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Fairness in Voting Methods</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_d49636a4-186a-43a6-b8d4-f6e5453a9660_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">投票方法的公平性</span></h2>",
+      "text_en": "11.2 Fairness in Voting Methods",
+      "text_zh": "11.2 投票方法的公平性"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A photo shows two men casting their vote in polling booths.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A photo shows two men casting their vote in polling booths.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dfb1fc360565194eca44f881ee11bb58034a914a\" data-media-type=\"image/jpg\" alt=\"A photo shows two men casting their vote in polling booths.\" width=\"1052\" height=\"700\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dfb1fc360565194eca44f881ee11bb58034a914a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Citizens strive to ensure their voting system is fair. (credit: “Governor Votes Early” by Maryland GovPics/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A photo shows two men casting their vote in polling booths.\">\n    <button type=\"button\" aria-label=\"放大查看图片：A photo shows two men casting their vote in polling booths.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dfb1fc360565194eca44f881ee11bb58034a914a\" data-media-type=\"image/jpg\" alt=\"A photo shows two men casting their vote in polling booths.\" width=\"1052\" height=\"700\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dfb1fc360565194eca44f881ee11bb58034a914a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">公民们努力确保投票制度公平。（来源：“Governor Votes Early”，作者 Maryland GovPics/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.10 Citizens strive to ensure their voting system is fair. (credit: “Governor Votes Early” by Maryland GovPics/Flickr, CC BY 2.0)",
+      "text_zh": "图 11.10 公民们努力确保投票制度公平。（来源：“Governor Votes Early”，作者 Maryland GovPics/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Compare and contrast fairness of voting using majority criterion.</li>\n    <li>Compare and contrast fairness of voting using head-to-head criterion.</li>\n    <li>Compare and contrast fairness of voting using monotonicity criterion.</li>\n    <li>Compare and contrast fairness of voting using irrelevant alternatives criterion.</li>\n    <li>Apply Arrow’s Impossibility Theorem when evaluating voting fairness.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>用多数准则比较并对照投票的公平性。</li><li>用两两对决准则比较并对照投票的公平性。</li><li>用单调性准则比较并对照投票的公平性。</li><li>用无关备选方案准则比较并对照投票的公平性。</li><li>运用阿罗不可能性定理评估投票公平性。</li></ol>",
+      "text_en": "Compare and contrast fairness of voting using majority criterion. Compare and contrast fairness of voting using head-to-head criterion. Compare and contrast fairness of voting using monotonicity criterion. Compare and contrast fairness of voting using irrelevant alternatives criterion. Apply Arrow’s Impossibility Theorem when evaluating voting fairness.",
+      "text_zh": "用多数准则比较并对照投票的公平性。 用两两对决准则比较并对照投票的公平性。 用单调性准则比较并对照投票的公平性。 用无关备选方案准则比较并对照投票的公平性。 运用阿罗不可能性定理评估投票公平性。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Now that we’ve covered a variety of voting methods and discussed their differences and similarities, you might be leaning toward one method over another. You will need to convince the other founders of Imaginaria that your preference will be the best for the country. Before your collaborators approve the inclusion of a voting method in the constitution, they will want to know that the voting method is a fair method. In this section, we will formally define the characteristics of a fair system. We will analyze each voting previously discussed to determine which characteristics of fairness they have, and which they do not. In order to guarantee one ideal, we must often sacrifice others.</p>",
+      "zh": "<p id=\"para-00002\">我们已经介绍了多种投票方法，并讨论了它们的异同，此时你可能更倾向某一种。你需要说服幻想国其他创建者，说明你的偏好对国家最有利。在合作者同意把某种投票方法写入宪法之前，他们会希望确认这种方法是公平的。本节将正式定义公平制度应具备的特征，并逐一分析前面讨论过的投票方法，看它们具备哪些公平特征、欠缺哪些。为了保证一个理想，往往不得不牺牲另一些。</p>",
+      "text_en": "Now that we’ve covered a variety of voting methods and discussed their differences and similarities, you might be leaning toward one method over another. You will need to convince the other founders of Imaginaria that your preference will be the best for the country. Before your collaborators approve the inclusion of a voting method in the constitution, they will want to know that the voting method is a fair method. In this section, we will formally define the characteristics of a fair system. We will analyze each voting previously discussed to determine which characteristics of fairness they have, and which they do not. In order to guarantee one ideal, we must often sacrifice others.",
+      "text_zh": "我们已经介绍了多种投票方法，并讨论了它们的异同，此时你可能更倾向某一种。你需要说服幻想国其他创建者，说明你的偏好对国家最有利。在合作者同意把某种投票方法写入宪法之前，他们会希望确认这种方法是公平的。本节将正式定义公平制度应具备的特征，并逐一分析前面讨论过的投票方法，看它们具备哪些公平特征、欠缺哪些。为了保证一个理想，往往不得不牺牲另一些。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Majority Criterion</h3>",
+      "zh": "<h3 data-type=\"title\">多数准则</h3>",
+      "text_en": "The Majority Criterion",
+      "text_zh": "多数准则"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">One of the most fundamental concepts in voting is the idea that most voters should be in favor of a candidate for a candidate to win, and that a candidate should not win without majority support. This concept is known as the <span data-type=\"term\" id=\"term-0001\" group-by=\"m\">majority criterion</span>.</p>",
+      "zh": "<p id=\"para-00003\">投票中最基本的概念之一，是候选人要获胜应有多数选民支持，而不应在没有多数支持的情况下当选。这一概念称为<span data-type=\"term\" id=\"term-0001\" group-by=\"m\">多数准则</span>。</p>",
+      "text_en": "One of the most fundamental concepts in voting is the idea that most voters should be in favor of a candidate for a candidate to win, and that a candidate should not win without majority support. This concept is known as the majority criterion .",
+      "text_zh": "投票中最基本的概念之一，是候选人要获胜应有多数选民支持，而不应在没有多数支持的情况下当选。这一概念称为 多数准则 。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">With respect to the four main ranked voting methods we have discussed—plurality, ranked-choice, pairwise comparison, and the Borda count method—we will explore two important questions:</p>",
+      "zh": "<p id=\"para-00005\">对于我们讨论过的四种主要排序投票法——相对多数、排序选择、两两比较和波达计数法——我们将探讨两个重要问题：</p>",
+      "text_en": "With respect to the four main ranked voting methods we have discussed—plurality, ranked-choice, pairwise comparison, and the Borda count method—we will explore two important questions:",
+      "text_zh": "对于我们讨论过的四种主要排序投票法——相对多数、排序选择、两两比较和波达计数法——我们将探讨两个重要问题："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>Which of these voting systems satisfy the majority criterion and which do not?</li>\n    <li>Is it always “fair” for a voting system to satisfy the majority criterion?</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\"><li>这些投票制度中哪些满足多数准则，哪些不满足？</li><li>投票制度满足多数准则是否总是“公平”？</li></ol>",
+      "text_en": "Which of these voting systems satisfy the majority criterion and which do not? Is it always “fair” for a voting system to satisfy the majority criterion?",
+      "text_zh": "这些投票制度中哪些满足多数准则，哪些不满足？ 投票制度满足多数准则是否总是“公平”？"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Keep in mind that this criterion only applies when one of the candidates has a majority. So, the examples we will analyze will be based on scenarios in which a single candidate has more than 50 percent of the vote.</p>",
+      "zh": "<p id=\"para-00006\">请记住，该准则仅在某位候选人获得多数票时才适用。因此，下面分析的例子都以单一候选人得票超过 50% 为前提。</p>",
+      "text_en": "Keep in mind that this criterion only applies when one of the candidates has a majority. So, the examples we will analyze will be based on scenarios in which a single candidate has more than 50 percent of the vote.",
+      "text_zh": "请记住，该准则仅在某位候选人获得多数票时才适用。因此，下面分析的例子都以单一候选人得票超过 50% 为前提。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Roommates Choose Fast Food</h4>",
+      "zh": "<h4 data-type=\"title\">室友选快餐</h4>",
+      "text_en": "Roommates Choose Fast Food",
+      "text_zh": "室友选快餐"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">It’s final exams week and seven college students are hungry. They must get food, but from which drive thru? Their preferences are listed in the table below. The majority have listed McDonald’s as their top choice. Let’s calculate what the results of the election will be using various voting methods.</p>",
+      "zh": "<p id=\"para-00007\">期末考试周到了，七名大学生饿坏了。他们得去吃点东西，可该去哪家免下车餐厅呢？他们的偏好列于下表。多数人把麦当劳列为第一选择。让我们用各种投票方法计算选举结果。</p>",
+      "text_en": "It’s final exams week and seven college students are hungry. They must get food, but from which drive thru? Their preferences are listed in the table below. The majority have listed McDonald’s as their top choice. Let’s calculate what the results of the election will be using various voting methods.",
+      "text_zh": "期末考试周到了，七名大学生饿坏了。他们得去吃点东西，可该去哪家免下车餐厅呢？他们的偏好列于下表。多数人把麦当劳列为第一选择。让我们用各种投票方法计算选举结果。"
+    },
+    {
+      "id": "list-00003",
+      "tag": "ol",
+      "en": "<ol id=\"list-00003\" type=\"1\">\n    <li>Which restaurant is the winner using the plurality voting method?</li>\n    <li>Which restaurant is the winner using the ranked-choice voting method?</li>\n    <li>Does the majority criterion apply? If so, for which of voting method(s), if any, did the majority criterion fail?</li></ol>",
+      "zh": "<ol id=\"list-00003\" type=\"1\"><li>用相对多数投票法，哪家餐厅获胜？</li><li>用排序选择投票法，哪家餐厅获胜？</li><li>多数准则是否适用？若适用，哪些投票方法（如有）违反了多数准则？</li></ol>",
+      "text_en": "Which restaurant is the winner using the plurality voting method? Which restaurant is the winner using the ranked-choice voting method? Does the majority criterion apply? If so, for which of voting method(s), if any, did the majority criterion fail?",
+      "text_zh": "用相对多数投票法，哪家餐厅获胜？ 用排序选择投票法，哪家餐厅获胜？ 多数准则是否适用？若适用，哪些投票方法（如有）违反了多数准则？"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "p",
+      "en": "<p>Use the information in the table to answer the following questions.</p>",
+      "zh": "<p>利用表中的信息回答以下问题。</p>",
+      "text_en": "Use the information in the table to answer the following questions.",
+      "text_zh": "利用表中的信息回答以下问题。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which option is the winner when using the plurality voting method?</div>",
+      "zh": "<div data-type=\"question-stem\">用相对多数投票法，哪个选项获胜？</div>",
+      "text_en": "Which option is the winner when using the plurality voting method?",
+      "text_zh": "用相对多数投票法，哪个选项获胜？"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which option is the winner when using the ranked-choice voting method?</div>",
+      "zh": "<div data-type=\"question-stem\">用排序选择投票法，哪个选项获胜？</div>",
+      "text_en": "Which option is the winner when using the ranked-choice voting method?",
+      "text_zh": "用排序选择投票法，哪个选项获胜？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the majority criterion apply? If so, for which voting method(s), if any, did the majority criterion fail?</div>",
+      "zh": "<div data-type=\"question-stem\">多数准则是否适用？若适用，哪些投票方法（如有）违反了多数准则？</div>",
+      "text_en": "Does the majority criterion apply? If so, for which voting method(s), if any, did the majority criterion fail?",
+      "text_zh": "多数准则是否适用？若适用，哪些投票方法（如有）违反了多数准则？"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">From <a href=\"11-2-fairness-in-voting-methods#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.16\">Example 11.16</a>, it appears that the plurality and ranked-choice voting methods satisfy the majority criterion. In general, the majority candidate always wins in a plurality election because the candidate that has more than half of the votes has more votes than any other candidate. The same is true for ranked-choice voting; and there will never be a need for a second round when there is a majority candidate. Let’s examine how some of the other voting methods stand up to the majority criterion.</p>",
+      "zh": "<p id=\"para-00012\">从<a href=\"11-2-fairness-in-voting-methods#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.16\">例 11.16</a>看来，相对多数投票与排序选择投票都满足多数准则。一般而言，多数候选人在相对多数选举中总能获胜，因为得票过半者的票数多于任何其他候选人。排序选择投票也是如此：只要存在多数候选人，就永远不需要第二轮。让我们看看其他投票方法在多数准则下的表现。</p>",
+      "text_en": "From Example 11.16 , it appears that the plurality and ranked-choice voting methods satisfy the majority criterion. In general, the majority candidate always wins in a plurality election because the candidate that has more than half of the votes has more votes than any other candidate. The same is true for ranked-choice voting; and there will never be a need for a second round when there is a majority candidate. Let’s examine how some of the other voting methods stand up to the majority criterion.",
+      "text_zh": "从 例 11.16 看来，相对多数投票与排序选择投票都满足多数准则。一般而言，多数候选人在相对多数选举中总能获胜，因为得票过半者的票数多于任何其他候选人。排序选择投票也是如此：只要存在多数候选人，就永远不需要第二轮。让我们看看其他投票方法在多数准则下的表现。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Roommates Choose Fast Food</h4>",
+      "zh": "<h4 data-type=\"title\">室友选快餐</h4>",
+      "text_en": "Roommates Choose Fast Food",
+      "text_zh": "室友选快餐"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Those seven college students are hungry again! Their preferences haven’t changed, as shown below. Let’s calculate if the results change when we use different voting methods.</p>",
+      "zh": "<p id=\"para-00013\">这七名大学生又饿了！他们的偏好没有变化，如下表所示。让我们看看换用不同投票方法后结果是否改变。</p>",
+      "text_en": "Those seven college students are hungry again! Their preferences haven’t changed, as shown below. Let’s calculate if the results change when we use different voting methods.",
+      "text_zh": "这七名大学生又饿了！他们的偏好没有变化，如下表所示。让我们看看换用不同投票方法后结果是否改变。"
+    },
+    {
+      "id": "list-00005",
+      "tag": "ol",
+      "en": "<ol id=\"list-00005\" type=\"1\">\n    <li>Which restaurant is the winner using the pairwise comparison voting method?</li>\n    <li>Which restaurant is the winner using the Borda count voting method?</li>\n    <li>Does the majority criterion apply? If so, for which voting method(s), if any, did the majority criterion fail?</li></ol>",
+      "zh": "<ol id=\"list-00005\" type=\"1\"><li>用两两比较投票法，哪家餐厅获胜？</li><li>用波达计数投票法，哪家餐厅获胜？</li><li>多数准则是否适用？若适用，哪些投票方法（如有）违反了多数准则？</li></ol>",
+      "text_en": "Which restaurant is the winner using the pairwise comparison voting method? Which restaurant is the winner using the Borda count voting method? Does the majority criterion apply? If so, for which voting method(s), if any, did the majority criterion fail?",
+      "text_zh": "用两两比较投票法，哪家餐厅获胜？ 用波达计数投票法，哪家餐厅获胜？ 多数准则是否适用？若适用，哪些投票方法（如有）违反了多数准则？"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\"><a href=\"11-2-fairness-in-voting-methods#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.17\">Example 11.17</a> demonstrates a concept that we also saw in <a href=\"11-1-voting-methods\" aria-label=\"Go to Borda Count Voting\" data-page-slug=\"11-1-voting-methods\" data-page-uuid=\"91031584-74b3-4327-ad1f-f12f21835af9\" data-page-fragment=\"sect-00007\">Borda Count Voting</a>—the Borda method frequently favors the compromise candidate over the divisive candidate. This can happen even when the divisive candidate has a majority, as it did in this example. Although a majority of the voters were in favor of McDonald’s, a significant minority was strongly opposed to McDonald’s, ranking it last. Since the Borda score includes all rankings, this strong opposition has an impact on the outcome of the election.</p>",
+      "zh": "<p id=\"para-00015\"><a href=\"11-2-fairness-in-voting-methods#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.17\">例 11.17</a>展示了我们在<a href=\"11-1-voting-methods\" aria-label=\"Go to Borda Count Voting\" data-page-slug=\"11-1-voting-methods\" data-page-uuid=\"91031584-74b3-4327-ad1f-f12f21835af9\" data-page-fragment=\"sect-00007\">波达计数投票</a>中也见过的概念——波达法常常偏爱折中候选人而非分歧候选人。即使分歧候选人拥有多数票，这种情况也可能发生，本例正是如此。虽然多数选民支持麦当劳，但相当多的少数选民强烈反对麦当劳，将其排在最后。由于波达得分包含所有排名，这种强烈反对会影响选举结果。</p>",
+      "text_en": "Example 11.17 demonstrates a concept that we also saw in Borda Count Voting —the Borda method frequently favors the compromise candidate over the divisive candidate. This can happen even when the divisive candidate has a majority, as it did in this example. Although a majority of the voters were in favor of McDonald’s, a significant minority was strongly opposed to McDonald’s, ranking it last. Since the Borda score includes all rankings, this strong opposition has an impact on the outcome of the election.",
+      "text_zh": "例 11.17 展示了我们在 波达计数投票 中也见过的概念——波达法常常偏爱折中候选人而非分歧候选人。即使分歧候选人拥有多数票，这种情况也可能发生，本例正是如此。虽然多数选民支持麦当劳，但相当多的少数选民强烈反对麦当劳，将其排在最后。由于波达得分包含所有排名，这种强烈反对会影响选举结果。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Pairwise comparison will always satisfy the majority criterion because the candidate with the majority of first-place votes wins each pairwise matchup. While it is possible for the majority candidate to win by the Borda count method, it is not guaranteed. So, the Borda method fails the majority criterion. A summary of each voting method as it relates to the majority criterion is found in the following table.</p>",
+      "zh": "<p id=\"para-00017\">两两比较法总能满足多数准则，因为拥有多数第一选择票的候选人在每一场两两对抗中都能获胜。多数候选人也有可能凭波达计数法获胜，但并无保证。因此，波达法不满足多数准则。下表汇总了各投票方法与多数准则的关系。</p>",
+      "text_en": "Pairwise comparison will always satisfy the majority criterion because the candidate with the majority of first-place votes wins each pairwise matchup. While it is possible for the majority candidate to win by the Borda count method, it is not guaranteed. So, the Borda method fails the majority criterion. A summary of each voting method as it relates to the majority criterion is found in the following table.",
+      "text_zh": "两两比较法总能满足多数准则，因为拥有多数第一选择票的候选人在每一场两两对抗中都能获胜。多数候选人也有可能凭波达计数法获胜，但并无保证。因此，波达法不满足多数准则。下表汇总了各投票方法与多数准则的关系。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">If you prefer the Borda method, you might argue that its failure to satisfy the majority criterion is actually one of its strengths. As we saw in <a href=\"11-2-fairness-in-voting-methods#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.16\">Example 11.16</a> and <a href=\"11-2-fairness-in-voting-methods#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.17\">Example 11.17</a>, the majority have the power to vote for their own benefit at the expense of the minority. While four students were very enthusiastic about McDonald’s, three students were strongly opposed to McDonald’s. It is reasonable to say that the better option would be Burger King, the compromise candidate, which everyone ranked highly and no one strongly opposed. The Borda method is designed to favor a candidate that is acceptable to the population as a whole. In this way, the Borda method avoids a downfall of strict majority rule known as the <span data-type=\"term\" id=\"term-0002\" group-by=\"t\">tyranny of the majority</span>, which occurs when a minority of a population is treated unfairly because their situation is different from the situation of the majority.</p>",
+      "zh": "<p id=\"para-00018\">如果你偏爱波达法，可能会认为它不满足多数准则反而是优点。正如我们在<a href=\"11-2-fairness-in-voting-methods#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.16\">例 11.16</a>与<a href=\"11-2-fairness-in-voting-methods#exam-00002\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.17\">例 11.17</a>中所见，多数派有权以牺牲少数派为代价为自己谋利。四名学生非常喜欢麦当劳，三名学生则强烈反对。有理由认为更好的选择是折中候选人汉堡王：每个人都给它较高排名，也没有人强烈反对。波达法的设计初衷就是推举全体民众都能接受的候选人。这样，波达法避免了严格多数规则的一个弊病，即<span data-type=\"term\" id=\"term-0002\" group-by=\"t\">多数暴政</span>：当少数群体因其处境与多数不同而被不公对待时，便出现多数暴政。</p>",
+      "text_en": "If you prefer the Borda method, you might argue that its failure to satisfy the majority criterion is actually one of its strengths. As we saw in Example 11.16 and Example 11.17 , the majority have the power to vote for their own benefit at the expense of the minority. While four students were very enthusiastic about McDonald’s, three students were strongly opposed to McDonald’s. It is reasonable to say that the better option would be Burger King, the compromise candidate, which everyone ranked highly and no one strongly opposed. The Borda method is designed to favor a candidate that is acceptable to the population as a whole. In this way, the Borda method avoids a downfall of strict majority rule known as the tyranny of the majority , which occurs when a minority of a population is treated unfairly because their situation is different from the situation of the majority.",
+      "text_zh": "如果你偏爱波达法，可能会认为它不满足多数准则反而是优点。正如我们在 例 11.16 与 例 11.17 中所见，多数派有权以牺牲少数派为代价为自己谋利。四名学生非常喜欢麦当劳，三名学生则强烈反对。有理由认为更好的选择是折中候选人汉堡王：每个人都给它较高排名，也没有人强烈反对。波达法的设计初衷就是推举全体民众都能接受的候选人。这样，波达法避免了严格多数规则的一个弊病，即 多数暴政 ：当少数群体因其处境与多数不同而被不公对待时，便出现多数暴政。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">The people of Imaginaria should know that the power of the majority to vote their will has serious implications for other groups. For example, according to the UCLA School of Law Williams Institute, the LGBTQ+ community in the United States makes up approximately 4.5 percent of the population. When elections occur that include issues that affect the LGBTQ+ community, members of the LGBTQ+ community depend on the 95.5 percent of the population who do not identify as LGBTQ+ to consider their perspectives when voting on issues such as same-sex marriage, the use of public restrooms by transgender people, and adoption by same-sex couples.</p>",
+      "zh": "<p id=\"para-00020\">幻想国民应当明白，多数派按自己意志投票的权力对其他群体影响深远。例如，据加州大学洛杉矶分校法学院威廉姆斯研究所统计，美国 LGBTQ+ 群体约占总人口的 4.5%。在涉及该群体议题的选举中，LGBTQ+ 成员只能依靠不认同自己为 LGBTQ+ 的 95.5% 人口，在同性婚姻、跨性别人士使用公共洗手间以及同性伴侣收养等议题上投票时考虑他们的立场。</p>",
+      "text_en": "The people of Imaginaria should know that the power of the majority to vote their will has serious implications for other groups. For example, according to the UCLA School of Law Williams Institute, the LGBTQ+ community in the United States makes up approximately 4.5 percent of the population. When elections occur that include issues that affect the LGBTQ+ community, members of the LGBTQ+ community depend on the 95.5 percent of the population who do not identify as LGBTQ+ to consider their perspectives when voting on issues such as same-sex marriage, the use of public restrooms by transgender people, and adoption by same-sex couples.",
+      "text_zh": "幻想国民应当明白，多数派按自己意志投票的权力对其他群体影响深远。例如，据加州大学洛杉矶分校法学院威廉姆斯研究所统计，美国 LGBTQ+ 群体约占总人口的 4.5%。在涉及该群体议题的选举中，LGBTQ+ 成员只能依靠不认同自己为 LGBTQ+ 的 95.5% 人口，在同性婚姻、跨性别人士使用公共洗手间以及同性伴侣收养等议题上投票时考虑他们的立场。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Robert Dahl</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">罗伯特·达尔</h4>",
+      "text_en": "Robert Dahl",
+      "text_zh": "罗伯特·达尔"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Three Branches of Government</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">三权分立</h4>",
+      "text_en": "Three Branches of Government",
+      "text_zh": "三权分立"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Head-to-Head Criterion</h3>",
+      "zh": "<h3 data-type=\"title\">两两对决准则</h3>",
+      "text_en": "Head-to-Head Criterion",
+      "text_zh": "两两对决准则"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Another fairness criterion you must consider as you select a voting method for Imaginaria is the <span data-type=\"term\" id=\"term-0004\" group-by=\"C\">Condorcet criterion</span>, also known as the head-to-head criterion. An election method satisfies the Condorcet criterion provided that the Condorcet candidate wins the election whenever a Condorcet candidate exists. A <span data-type=\"term\" id=\"term-0005\" group-by=\"C\">Condorcet method</span> is any voting method that satisfies the Condorcet criterion.</p>",
+      "zh": "<p id=\"para-00024\">为幻想国选择投票方法时，你还须考虑另一条公平准则：<span data-type=\"term\" id=\"term-0004\" group-by=\"C\">孔多塞准则</span>，又称两两对决准则。只要存在孔多塞候选人，某选举方法就能让该候选人当选，便称其满足孔多塞准则。<span data-type=\"term\" id=\"term-0005\" group-by=\"C\">孔多塞方法</span>指任何满足孔多塞准则的投票方法。</p>",
+      "text_en": "Another fairness criterion you must consider as you select a voting method for Imaginaria is the Condorcet criterion , also known as the head-to-head criterion. An election method satisfies the Condorcet criterion provided that the Condorcet candidate wins the election whenever a Condorcet candidate exists. A Condorcet method is any voting method that satisfies the Condorcet criterion.",
+      "text_zh": "为幻想国选择投票方法时，你还须考虑另一条公平准则： 孔多塞准则 ，又称两两对决准则。只要存在孔多塞候选人，某选举方法就能让该候选人当选，便称其满足孔多塞准则。 孔多塞方法 指任何满足孔多塞准则的投票方法。"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Recall from <a href=\"11-1-voting-methods\" aria-label=\"Go to Three Key Questions\" data-page-slug=\"11-1-voting-methods\" data-page-uuid=\"91031584-74b3-4327-ad1f-f12f21835af9\" data-page-fragment=\"sect-00010\">Three Key Questions</a> that not every election has a Condorcet candidate; the Condorcet criterion will not apply to every election. Also recall that a Condorcet candidate cannot lose an election by pairwise comparison. So, the pairwise comparison voting method is said to satisfy the Condorcet criterion.</p>",
+      "zh": "<p id=\"para-00027\">回顾<a href=\"11-1-voting-methods\" aria-label=\"Go to Three Key Questions\" data-page-slug=\"11-1-voting-methods\" data-page-uuid=\"91031584-74b3-4327-ad1f-f12f21835af9\" data-page-fragment=\"sect-00010\">三个关键问题</a>可知，并非每场选举都有孔多塞候选人；孔多塞准则并不适用于所有选举。还须记得，孔多塞候选人在两两比较中不可能落败。因此，两两比较投票法被认为满足孔多塞准则。</p>",
+      "text_en": "Recall from Three Key Questions that not every election has a Condorcet candidate; the Condorcet criterion will not apply to every election. Also recall that a Condorcet candidate cannot lose an election by pairwise comparison. So, the pairwise comparison voting method is said to satisfy the Condorcet criterion.",
+      "text_zh": "回顾 三个关键问题 可知，并非每场选举都有孔多塞候选人；孔多塞准则并不适用于所有选举。还须记得，孔多塞候选人在两两比较中不可能落败。因此，两两比较投票法被认为满足孔多塞准则。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Spending Tax Refund</h4>",
+      "zh": "<h4 data-type=\"title\">如何使用退税</h4>",
+      "text_en": "Spending Tax Refund",
+      "text_zh": "如何使用退税"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">A survey asked a random sample of 100 people in the United States to rank their priorities for spending their tax refund. The options were (V) go on vacation, (S) put into savings, (D) pay off debt, or (T) other. The pairwise comparison matrix for the results is in <a href=\"11-2-fairness-in-voting-methods#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 11.11\">Figure 11.11</a>. Determine whether the Condorcet criterion applies.</p>",
+      "zh": "<p id=\"para-00028\">一项调查随机抽取美国 100 人，请他们为退税用途排序：选项有 (V) 去度假、(S) 存起来、(D) 还清债务、(T) 其他。结果的比较矩阵见<a href=\"11-2-fairness-in-voting-methods#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 11.11\">图 11.11</a>。判断孔多塞准则是否适用。</p>",
+      "text_en": "A survey asked a random sample of 100 people in the United States to rank their priorities for spending their tax refund. The options were (V) go on vacation, (S) put into savings, (D) pay off debt, or (T) other. The pairwise comparison matrix for the results is in Figure 11.11 . Determine whether the Condorcet criterion applies.",
+      "text_zh": "一项调查随机抽取美国 100 人，请他们为退税用途排序：选项有 (V) 去度假、(S) 存起来、(D) 还清债务、(T) 其他。结果的比较矩阵见 图 11.11 。判断孔多塞准则是否适用。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table of tax refund spending shows the options between go on vacation (V), put into savings (S), pay off debt (D), and other (T). The data given in the table are as follows. The table shows four rows and five columns. The column headers are Runner and Opponent, V, S, D, and T. Column one shows V wins, S wins, D wins, and T wins. Column two shows Nil, S V 67 (Blue), D V 63 (Green), and T V 0 (Grey). Column three shows V S 33 (Blue), Nil, D S 64 (Blue), and T S 0 (Green). Column four shows V D 37 (Green), S D 36 (Blue), Nil, and T D 4 (Blue). Column five shows V T 100 (Yellow), S T 100 (Green), D T 96 (Blue), and Nil. The last row of column two is struck off. The first and fourth rows of column three are struck off. The first, second, and fourth rows of column four are struck off.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A table of tax refund spending shows the options between go on vacation (V), put into savings (S), pay off debt (D), and other (T). The data given in the table are as follows. The table shows four rows and five columns. The column headers are Runner and Opponent, V, S, D, and T. Column one shows V wins, S wins, D wins, and T wins. Column two shows Nil, S V 67 (Blue), D V 63 (Green), and T V 0 (Grey). Column three shows V S 33 (Blue), Nil, D S 64 (Blue), and T S 0 (Green). Column four shows V D 37 (Green), S D 36 (Blue), Nil, and T D 4 (Blue). Column five shows V T 100 (Yellow), S T 100 (Green), D T 96 (Blue), and Nil. The last row of column two is struck off. The first and fourth rows of column three are struck off. The first, second, and fourth rows of column four are struck off.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0acfec784220ef8605f9823b02f95f4719dcc66f\" data-media-type=\"image/jpg\" alt=\"A table of tax refund spending shows the options between go on vacation (V), put into savings (S), pay off debt (D), and other (T). The data given in the table are as follows. The table shows four rows and five columns. The column headers are Runner and Opponent, V, S, D, and T. Column one shows V wins, S wins, D wins, and T wins. Column two shows Nil, S V 67 (Blue), D V 63 (Green), and T V 0 (Grey). Column three shows V S 33 (Blue), Nil, D S 64 (Blue), and T S 0 (Green). Column four shows V D 37 (Green), S D 36 (Blue), Nil, and T D 4 (Blue). Column five shows V T 100 (Yellow), S T 100 (Green), D T 96 (Blue), and Nil. The last row of column two is struck off. The first and fourth rows of column three are struck off. The first, second, and fourth rows of column four are struck off.\" width=\"827\" height=\"461\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0acfec784220ef8605f9823b02f95f4719dcc66f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Pairwise Comparison Matrix for Tax Refund Spending</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table of tax refund spending shows the options between go on vacation (V), put into savings (S), pay off debt (D), and other (T). The data given in the table are as follows. The table shows four rows and five columns. The column headers are Runner and Opponent, V, S, D, and T. Column one shows V wins, S wins, D wins, and T wins. Column two shows Nil, S V 67 (Blue), D V 63 (Green), and T V 0 (Grey). Column three shows V S 33 (Blue), Nil, D S 64 (Blue), and T S 0 (Green). Column four shows V D 37 (Green), S D 36 (Blue), Nil, and T D 4 (Blue). Column five shows V T 100 (Yellow), S T 100 (Green), D T 96 (Blue), and Nil. The last row of column two is struck off. The first and fourth rows of column three are struck off. The first, second, and fourth rows of column four are struck off.\">\n    <button type=\"button\" aria-label=\"放大查看图片：A table of tax refund spending shows the options between go on vacation (V), put into savings (S), pay off debt (D), and other (T). The data given in the table are as follows. The table shows four rows and five columns. The column headers are Runner and Opponent, V, S, D, and T. Column one shows V wins, S wins, D wins, and T wins. Column two shows Nil, S V 67 (Blue), D V 63 (Green), and T V 0 (Grey). Column three shows V S 33 (Blue), Nil, D S 64 (Blue), and T S 0 (Green). Column four shows V D 37 (Green), S D 36 (Blue), Nil, and T D 4 (Blue). Column five shows V T 100 (Yellow), S T 100 (Green), D T 96 (Blue), and Nil. The last row of column two is struck off. The first and fourth rows of column three are struck off. The first, second, and fourth rows of column four are struck off.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0acfec784220ef8605f9823b02f95f4719dcc66f\" data-media-type=\"image/jpg\" alt=\"A table of tax refund spending shows the options between go on vacation (V), put into savings (S), pay off debt (D), and other (T). The data given in the table are as follows. The table shows four rows and five columns. The column headers are Runner and Opponent, V, S, D, and T. Column one shows V wins, S wins, D wins, and T wins. Column two shows Nil, S V 67 (Blue), D V 63 (Green), and T V 0 (Grey). Column three shows V S 33 (Blue), Nil, D S 64 (Blue), and T S 0 (Green). Column four shows V D 37 (Green), S D 36 (Blue), Nil, and T D 4 (Blue). Column five shows V T 100 (Yellow), S T 100 (Green), D T 96 (Blue), and Nil. The last row of column two is struck off. The first and fourth rows of column three are struck off. The first, second, and fourth rows of column four are struck off.\" width=\"827\" height=\"461\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0acfec784220ef8605f9823b02f95f4719dcc66f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">退税支出两两比较矩阵</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.11 Pairwise Comparison Matrix for Tax Refund Spending",
+      "text_zh": "图 11.11 退税支出两两比较矩阵"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Spending Tax Refund</h4>",
+      "zh": "<h4 data-type=\"title\">如何使用退税</h4>",
+      "text_en": "Spending Tax Refund",
+      "text_zh": "如何使用退税"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">Let’s return to the survey about tax refund spending from <a href=\"11-2-fairness-in-voting-methods#exam-00003\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.18\">Example 11.18</a>. We know that the Condorcet criterion applies because Option D, “Pay off debt,” is a Condorcet candidate, which wins every pairwise match up.</p>",
+      "zh": "<p id=\"para-00031\">回到<a href=\"11-2-fairness-in-voting-methods#exam-00003\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.18\">例 11.18</a>中关于退税用途的调查。我们知道孔多塞准则适用，因为选项 D“还清债务”是孔多塞候选人，在每场两两对抗中都获胜。</p>",
+      "text_en": "Let’s return to the survey about tax refund spending from Example 11.18 . We know that the Condorcet criterion applies because Option D, “Pay off debt,” is a Condorcet candidate, which wins every pairwise match up.",
+      "text_zh": "回到 例 11.18 中关于退税用途的调查。我们知道孔多塞准则适用，因为选项 D“还清债务”是孔多塞候选人，在每场两两对抗中都获胜。"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Use the information in the ballot summary from the table below to find the winner and determine whether the Condorcet criterion is satisfied in this election when each of the following voting methods are used.</p>",
+      "zh": "<p id=\"para-00032\">利用下表中选票汇总的信息，分别用下列各种投票方法找出胜者，并判断孔多塞准则在此次选举中是否得到满足。</p>",
+      "text_en": "Use the information in the ballot summary from the table below to find the winner and determine whether the Condorcet criterion is satisfied in this election when each of the following voting methods are used.",
+      "text_zh": "利用下表中选票汇总的信息，分别用下列各种投票方法找出胜者，并判断孔多塞准则在此次选举中是否得到满足。"
+    },
+    {
+      "id": "list-00019",
+      "tag": "ol",
+      "en": "<ol id=\"list-00019\" type=\"1\">\n    <li>Plurality</li>\n    <li>Ranked-choice voting</li>\n    <li>Borda count</li></ol>",
+      "zh": "<ol id=\"list-00019\" type=\"1\"><li>相对多数</li><li>排序选择投票</li><li>波达计数</li></ol>",
+      "text_en": "Plurality Ranked-choice voting Borda count",
+      "text_zh": "相对多数 排序选择投票 波达计数"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">As we have seen, the plurality method, ranked-choice voting, and the Borda count method each fail the Condorcet criterion in some circumstances. Of the four main ranked voting methods we have discussed, only the pairwise comparison method satisfies the Condorcet criterion every time. A summary of each voting method as it relates to the Condorcet criterion is found in the following table.</p>",
+      "zh": "<p id=\"para-00042\">如我们所见，相对多数法、排序选择投票与波达计数法在某些情况下都不满足孔多塞准则。在我们讨论的四种主要排序投票法中，只有两两比较法始终满足孔多塞准则。下表汇总了各投票方法与孔多塞准则的关系。</p>",
+      "text_en": "As we have seen, the plurality method, ranked-choice voting, and the Borda count method each fail the Condorcet criterion in some circumstances. Of the four main ranked voting methods we have discussed, only the pairwise comparison method satisfies the Condorcet criterion every time. A summary of each voting method as it relates to the Condorcet criterion is found in the following table.",
+      "text_zh": "如我们所见，相对多数法、排序选择投票与波达计数法在某些情况下都不满足孔多塞准则。在我们讨论的四种主要排序投票法中，只有两两比较法始终满足孔多塞准则。下表汇总了各投票方法与孔多塞准则的关系。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Monotonicity Criterion</h3>",
+      "zh": "<h3 data-type=\"title\">单调性准则</h3>",
+      "text_en": "Monotonicity Criterion",
+      "text_zh": "单调性准则"
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\">The citizens of Imaginaria might be surprised to learn that it is possible for a voter to cause a candidate to lose by ranking that candidate higher on their ballot. Is that fair? Most voters would say, “Absolutely not!!” This is an example of a violation of the fairness criterion called the <strong>monotonicity criterion</strong>, which is satisfied when no candidate is harmed by up-ranking nor helped by down-ranking, provided all other votes remain the same.</p>",
+      "zh": "<p id=\"para-00043\">幻想国民可能会惊讶地发现，选民把某位候选人的排名提高，反而可能导致该候选人落败。这公平吗？大多数选民会说：“绝对不公平！”这违反了称为<strong>单调性准则</strong>的公平准则：在其他选票不变的前提下，若提升某候选人的排名不会使其受损、降低其排名也不会使其获益，则称该准则得到满足。</p>",
+      "text_en": "The citizens of Imaginaria might be surprised to learn that it is possible for a voter to cause a candidate to lose by ranking that candidate higher on their ballot. Is that fair? Most voters would say, “Absolutely not!!” This is an example of a violation of the fairness criterion called the monotonicity criterion , which is satisfied when no candidate is harmed by up-ranking nor helped by down-ranking, provided all other votes remain the same.",
+      "text_zh": "幻想国民可能会惊讶地发现，选民把某位候选人的排名提高，反而可能导致该候选人落败。这公平吗？大多数选民会说：“绝对不公平！”这违反了称为 单调性准则 的公平准则：在其他选票不变的前提下，若提升某候选人的排名不会使其受损、降低其排名也不会使其获益，则称该准则得到满足。"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">Consider a scenario in which voters are permitted a first round that is not binding, and then they may change their vote before the second round. Such a first round can be called a “straw poll.” Now, let’s suppose that a particular candidate won the straw poll. After that, several voters are convinced to increase their support, or <span data-type=\"term\" id=\"term-0006\" group-by=\"u\">up-rank</span>, that winning candidate and no voters decrease that support. It is reasonable to expect that the winner of the first round will also win the second. Similarly, if some of the voters decide to decrease their support, or <span data-type=\"term\" id=\"term-0007\" group-by=\"d\">down-rank</span>, a losing candidate, it is reasonable to expect that candidate will still lose in the second round.</p>",
+      "zh": "<p id=\"para-00044\">设想这样一种情形：允许选民进行一轮不具约束力的投票，随后可在第二轮前改变投票。这样第一轮可称为“非正式投票”（straw poll）。现在假设某位候选人在非正式投票中获胜。此后，若干选民被说服提高对这位胜出候选人的支持，即<span data-type=\"term\" id=\"term-0006\" group-by=\"u\">提升排名</span>，且没有选民降低支持。理应预期第一轮的胜者也会赢得第二轮。类似地，若部分选民决定降低对某位落败候选人的支持，即<span data-type=\"term\" id=\"term-0007\" group-by=\"d\">降低排名</span>，理应预期该候选人仍在第二轮落败。</p>",
+      "text_en": "Consider a scenario in which voters are permitted a first round that is not binding, and then they may change their vote before the second round. Such a first round can be called a “straw poll.” Now, let’s suppose that a particular candidate won the straw poll. After that, several voters are convinced to increase their support, or up-rank , that winning candidate and no voters decrease that support. It is reasonable to expect that the winner of the first round will also win the second. Similarly, if some of the voters decide to decrease their support, or down-rank , a losing candidate, it is reasonable to expect that candidate will still lose in the second round.",
+      "text_zh": "设想这样一种情形：允许选民进行一轮不具约束力的投票，随后可在第二轮前改变投票。这样第一轮可称为“非正式投票”（straw poll）。现在假设某位候选人在非正式投票中获胜。此后，若干选民被说服提高对这位胜出候选人的支持，即 提升排名 ，且没有选民降低支持。理应预期第一轮的胜者也会赢得第二轮。类似地，若部分选民决定降低对某位落败候选人的支持，即 降低排名 ，理应预期该候选人仍在第二轮落败。"
+    },
+    {
+      "id": "para-00048",
+      "tag": "p",
+      "en": "<p id=\"para-00048\">You might be wondering why it’s called the monotonicity criterion. In mathematics, the term monotonicity refers to the quality of always increasing or always decreasing. For example, a person’s age is monotonic because it always increases, whereas a person’s weight is not monotonic because it can increase or decrease. If the only changes to the votes for a particular candidate after a straw poll are in one direction, this change is considered monotonic.</p>",
+      "zh": "<p id=\"para-00048\">你或许会好奇为何叫单调性准则。数学中“单调性”指始终增加或始终减少的性质。例如，人的年龄是单调的，因为只增不减；体重则不是单调的，因为可增可减。若非正式投票后，对某位候选人选票的变化只朝一个方向，这种变化就视为单调的。</p>",
+      "text_en": "You might be wondering why it’s called the monotonicity criterion. In mathematics, the term monotonicity refers to the quality of always increasing or always decreasing. For example, a person’s age is monotonic because it always increases, whereas a person’s weight is not monotonic because it can increase or decrease. If the only changes to the votes for a particular candidate after a straw poll are in one direction, this change is considered monotonic.",
+      "text_zh": "你或许会好奇为何叫单调性准则。数学中“单调性”指始终增加或始终减少的性质。例如，人的年龄是单调的，因为只增不减；体重则不是单调的，因为可增可减。若非正式投票后，对某位候选人选票的变化只朝一个方向，这种变化就视为单调的。"
+    },
+    {
+      "id": "para-00049",
+      "tag": "p",
+      "en": "<p id=\"para-00049\">If you are going to make an informed decision about which voting method to use in Imaginaria, you need to know which of the four main ranked voting methods we have discussed—plurality, ranked-choice, pairwise comparison, and the Borda count method—satisfy the monotonicity criterion.</p>",
+      "zh": "<p id=\"para-00049\">若要为幻想国理性选择投票方法，就需要知道我们讨论过的四种主要排序投票法——相对多数、排序选择、两两比较与波达计数法——中哪些满足单调性准则。</p>",
+      "text_en": "If you are going to make an informed decision about which voting method to use in Imaginaria, you need to know which of the four main ranked voting methods we have discussed—plurality, ranked-choice, pairwise comparison, and the Borda count method—satisfy the monotonicity criterion.",
+      "text_zh": "若要为幻想国理性选择投票方法，就需要知道我们讨论过的四种主要排序投票法——相对多数、排序选择、两两比较与波达计数法——中哪些满足单调性准则。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Favorite Dog Breed by Plurality</h4>",
+      "zh": "<h4 data-type=\"title\">以相对多数选出最受欢迎的犬种</h4>",
+      "text_en": "Favorite Dog Breed by Plurality",
+      "text_zh": "以相对多数选出最受欢迎的犬种"
+    },
+    {
+      "id": "para-00050",
+      "tag": "p",
+      "en": "<p id=\"para-00050\">The local animal shelter is having a vote-by-donation charity event. For a $10 donation, an individual can complete a ranked ballot indicating their favorite large dog breed: standard poodle, golden retriever, Labrador retriever, or bulldog. Use the summary of ballots below to answer each question.</p>",
+      "zh": "<p id=\"para-00050\">当地动物收容所正在举办“投票捐赠”慈善活动。捐 10 美元即可填写一张排序选票，标出自己最喜欢的大型犬品种：标准贵宾犬、金毛寻回犬、拉布拉多寻回犬或斗牛犬。利用下面的选票汇总回答各题。</p>",
+      "text_en": "The local animal shelter is having a vote-by-donation charity event. For a $10 donation, an individual can complete a ranked ballot indicating their favorite large dog breed: standard poodle, golden retriever, Labrador retriever, or bulldog. Use the summary of ballots below to answer each question.",
+      "text_zh": "当地动物收容所正在举办“投票捐赠”慈善活动。捐 10 美元即可填写一张排序选票，标出自己最喜欢的大型犬品种：标准贵宾犬、金毛寻回犬、拉布拉多寻回犬或斗牛犬。利用下面的选票汇总回答各题。"
+    },
+    {
+      "id": "list-00009",
+      "tag": "ol",
+      "en": "<ol id=\"list-00009\" type=\"1\">\n    <li>Determine the winner of the election by plurality.</li>\n    <li>Suppose that the 53 voters in the second column increased their ranking of the winner by 1. Determine the winner by plurality with the new rankings.</li>\n    <li>Does this election violate the monotonicity criterion?</li>\n    <li>Do you think the result of part 3 is also true for plurality voting and the monotonicity criterion in general? Why or why not?</li></ol>",
+      "zh": "<ol id=\"list-00009\" type=\"1\"><li>用相对多数法确定选举胜者。</li><li>假设第二列的 53 位选民将胜者的排名提高 1 位。按新排名用相对多数法确定胜者。</li><li>此次选举是否违反单调性准则？</li><li>你认为第 3 问的结论对相对多数投票与单调性准则一般而言也成立吗？为什么？</li></ol>",
+      "text_en": "Determine the winner of the election by plurality. Suppose that the 53 voters in the second column increased their ranking of the winner by 1. Determine the winner by plurality with the new rankings. Does this election violate the monotonicity criterion? Do you think the result of part 3 is also true for plurality voting and the monotonicity criterion in general? Why or why not?",
+      "text_zh": "用相对多数法确定选举胜者。 假设第二列的 53 位选民将胜者的排名提高 1 位。按新排名用相对多数法确定胜者。 此次选举是否违反单调性准则？ 你认为第 3 问的结论对相对多数投票与单调性准则一般而言也成立吗？为什么？"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election by Borda count.</div>",
+      "zh": "<div data-type=\"question-stem\">用波达计数法确定选举胜者。</div>",
+      "text_en": "Determine the winner of the election by Borda count.",
+      "text_zh": "用波达计数法确定选举胜者。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that the 61 voters in the third column increased their ranking of the winner by 1. Determine the winner by Borda count with the new rankings.</div>",
+      "zh": "<div data-type=\"question-stem\">假设第三列的 61 位选民将胜者的排名提高 1 位。按新排名用波达计数法确定胜者。</div>",
+      "text_en": "Suppose that the 61 voters in the third column increased their ranking of the winner by 1. Determine the winner by Borda count with the new rankings.",
+      "text_zh": "假设第三列的 61 位选民将胜者的排名提高 1 位。按新排名用波达计数法确定胜者。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this election violate the monotonicity criterion?</div>",
+      "zh": "<div data-type=\"question-stem\">此次选举是否违反单调性准则？</div>",
+      "text_en": "Does this election violate the monotonicity criterion?",
+      "text_zh": "此次选举是否违反单调性准则？"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Do you think the result of part 3 is true for Borda count and the monotonicity criterion in general? Why or why not?</div>",
+      "zh": "<div data-type=\"question-stem\">你认为第 3 问的结论对波达计数法与单调性准则一般而言也成立吗？为什么？</div>",
+      "text_en": "Do you think the result of part 3 is true for Borda count and the monotonicity criterion in general? Why or why not?",
+      "text_zh": "你认为第 3 问的结论对波达计数法与单调性准则一般而言也成立吗？为什么？"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Monotonicity Criterion in a Pairwise Comparison Election</h4>",
+      "zh": "<h4 data-type=\"title\">两两比较选举中的单调性准则</h4>",
+      "text_en": "Monotonicity Criterion in a Pairwise Comparison Election",
+      "text_zh": "两两比较选举中的单调性准则"
+    },
+    {
+      "id": "para-00053",
+      "tag": "p",
+      "en": "<p id=\"para-00053\">Earlier, we discovered that the summary of ranked ballots shown in the table below results in the pairwise comparison matrix in <a href=\"11-2-fairness-in-voting-methods#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 11.12\">Figure 11.12</a>. Use this information to answer the questions.</p>",
+      "zh": "<p id=\"para-00053\">前面我们发现，下表所示的排序选票汇总得到<a href=\"11-2-fairness-in-voting-methods#fig-00013\" class=\"autogenerated-content\" aria-label=\"View Figure 11.12\">图 11.12</a>中的两两比较矩阵。利用这些信息回答问题。</p>",
+      "text_en": "Earlier, we discovered that the summary of ranked ballots shown in the table below results in the pairwise comparison matrix in Figure 11.12 . Use this information to answer the questions.",
+      "text_zh": "前面我们发现，下表所示的排序选票汇总得到 图 11.12 中的两两比较矩阵。利用这些信息回答问题。"
+    },
+    {
+      "id": "fig-00013",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table of sample summary for ranked ballots shows the comparison between four options Option A, Option B, Option C, and Option D. The data given in the table are as follows. The table shows four rows and six columns. The column headers are Runner and Opponent, Option A, Option B, Option C, Option D, and Points. Column one shows Option A wins, Option B wins, Option C wins, and Option D wins. Column two shows Nil, B A 185, C A 185, and D A 185. Column three shows A B 225, Nil, C B 90, and D B 95. Column four shows A C 225, B C 320, Nil, and D C 210. Column five shows A D 225, B D 315, C D 200, and Nil. Column six shows 3, 2, 0, and 1. The last three rows on column two are struck off. The last two rows on column three are struck off. The third row on column five is struck off. \">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A table of sample summary for ranked ballots shows the comparison between four options Option A, Option B, Option C, and Option D. The data given in the table are as follows. The table shows four rows and six columns. The column headers are Runner and Opponent, Option A, Option B, Option C, Option D, and Points. Column one shows Option A wins, Option B wins, Option C wins, and Option D wins. Column two shows Nil, B A 185, C A 185, and D A 185. Column three shows A B 225, Nil, C B 90, and D B 95. Column four shows A C 225, B C 320, Nil, and D C 210. Column five shows A D 225, B D 315, C D 200, and Nil. Column six shows 3, 2, 0, and 1. The last three rows on column two are struck off. The last two rows on column three are struck off. The third row on column five is struck off. \" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5115462ddd16d77a6d373970f994bbc1ac7f6be3\" data-media-type=\"image/jpg\" alt=\"A table of sample summary for ranked ballots shows the comparison between four options Option A, Option B, Option C, and Option D. The data given in the table are as follows. The table shows four rows and six columns. The column headers are Runner and Opponent, Option A, Option B, Option C, Option D, and Points. Column one shows Option A wins, Option B wins, Option C wins, and Option D wins. Column two shows Nil, B A 185, C A 185, and D A 185. Column three shows A B 225, Nil, C B 90, and D B 95. Column four shows A C 225, B C 320, Nil, and D C 210. Column five shows A D 225, B D 315, C D 200, and Nil. Column six shows 3, 2, 0, and 1. The last three rows on column two are struck off. The last two rows on column three are struck off. The third row on column five is struck off. \" width=\"1170\" height=\"627\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5115462ddd16d77a6d373970f994bbc1ac7f6be3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Analyzed Pairwise Comparison Matrix for Sample Summary of Ranked Ballots</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00013\"><figure data-id=\"fig-00013\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A table of sample summary for ranked ballots shows the comparison between four options Option A, Option B, Option C, and Option D. The data given in the table are as follows. The table shows four rows and six columns. The column headers are Runner and Opponent, Option A, Option B, Option C, Option D, and Points. Column one shows Option A wins, Option B wins, Option C wins, and Option D wins. Column two shows Nil, B A 185, C A 185, and D A 185. Column three shows A B 225, Nil, C B 90, and D B 95. Column four shows A C 225, B C 320, Nil, and D C 210. Column five shows A D 225, B D 315, C D 200, and Nil. Column six shows 3, 2, 0, and 1. The last three rows on column two are struck off. The last two rows on column three are struck off. The third row on column five is struck off. \">\n    <button type=\"button\" aria-label=\"放大查看图片：A table of sample summary for ranked ballots shows the comparison between four options Option A, Option B, Option C, and Option D. The data given in the table are as follows. The table shows four rows and six columns. The column headers are Runner and Opponent, Option A, Option B, Option C, Option D, and Points. Column one shows Option A wins, Option B wins, Option C wins, and Option D wins. Column two shows Nil, B A 185, C A 185, and D A 185. Column three shows A B 225, Nil, C B 90, and D B 95. Column four shows A C 225, B C 320, Nil, and D C 210. Column five shows A D 225, B D 315, C D 200, and Nil. Column six shows 3, 2, 0, and 1. The last three rows on column two are struck off. The last two rows on column three are struck off. The third row on column five is struck off. \" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5115462ddd16d77a6d373970f994bbc1ac7f6be3\" data-media-type=\"image/jpg\" alt=\"A table of sample summary for ranked ballots shows the comparison between four options Option A, Option B, Option C, and Option D. The data given in the table are as follows. The table shows four rows and six columns. The column headers are Runner and Opponent, Option A, Option B, Option C, Option D, and Points. Column one shows Option A wins, Option B wins, Option C wins, and Option D wins. Column two shows Nil, B A 185, C A 185, and D A 185. Column three shows A B 225, Nil, C B 90, and D B 95. Column four shows A C 225, B C 320, Nil, and D C 210. Column five shows A D 225, B D 315, C D 200, and Nil. Column six shows 3, 2, 0, and 1. The last three rows on column two are struck off. The last two rows on column three are struck off. The third row on column five is struck off. \" width=\"1170\" height=\"627\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5115462ddd16d77a6d373970f994bbc1ac7f6be3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">排序选票示例汇总的分析后两两比较矩阵</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.12 Analyzed Pairwise Comparison Matrix for Sample Summary of Ranked Ballots",
+      "text_zh": "图 11.12 排序选票示例汇总的分析后两两比较矩阵"
+    },
+    {
+      "id": "list-00011",
+      "tag": "ol",
+      "en": "<ol id=\"list-00011\" type=\"1\">\n    <li>Determine the winner of the election by the pairwise comparison method.</li>\n    <li>Suppose that the 95 voters in the first column increased their ranking of the winner by 1. Determine the winner by the pairwise comparison method with the new rankings.</li>\n    <li>Does this election violate the monotonicity criterion?</li>\n    <li>Do you think the result of part 3 is true for the pairwise comparison method and the monotonicity criterion in general? Why or why not?</li></ol>",
+      "zh": "<ol id=\"list-00011\" type=\"1\"><li>用两两比较法确定选举胜者。</li><li>假设第一列的 95 位选民将胜者的排名提高 1 位。按新排名用两两比较法确定胜者。</li><li>此次选举是否违反单调性准则？</li><li>你认为第 3 问的结论对两两比较法与单调性准则一般而言也成立吗？为什么？</li></ol>",
+      "text_en": "Determine the winner of the election by the pairwise comparison method. Suppose that the 95 voters in the first column increased their ranking of the winner by 1. Determine the winner by the pairwise comparison method with the new rankings. Does this election violate the monotonicity criterion? Do you think the result of part 3 is true for the pairwise comparison method and the monotonicity criterion in general? Why or why not?",
+      "text_zh": "用两两比较法确定选举胜者。 假设第一列的 95 位选民将胜者的排名提高 1 位。按新排名用两两比较法确定胜者。 此次选举是否违反单调性准则？ 你认为第 3 问的结论对两两比较法与单调性准则一般而言也成立吗？为什么？"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election by the ranked-choice method.</div>",
+      "zh": "<div data-type=\"question-stem\">用排序选择法确定选举胜者。</div>",
+      "text_en": "Determine the winner of the election by the ranked-choice method.",
+      "text_zh": "用排序选择法确定选举胜者。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Suppose that the 24 voters in the last column of  the table increased their ranking of the winner by 1. Determine the winner by the ranked-choice method with the new rankings.</div>",
+      "zh": "<div data-type=\"question-stem\">假设表格最后一列的 24 位选民将胜者的排名提高 1 位。按新排名用排序选择法确定胜者。</div>",
+      "text_en": "Suppose that the 24 voters in the last column of the table increased their ranking of the winner by 1. Determine the winner by the ranked-choice method with the new rankings.",
+      "text_zh": "假设表格最后一列的 24 位选民将胜者的排名提高 1 位。按新排名用排序选择法确定胜者。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this election violate the monotonicity criterion?</div>",
+      "zh": "<div data-type=\"question-stem\">此次选举是否违反单调性准则？</div>",
+      "text_en": "Does this election violate the monotonicity criterion?",
+      "text_zh": "此次选举是否违反单调性准则？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Do you think the result in question 3 is true for the ranked-choice method and the monotonicity criterion in general? Why or why not?</div>",
+      "zh": "<div data-type=\"question-stem\">你认为第 3 问的结论对排序选择法与单调性准则一般而言也成立吗？为什么？</div>",
+      "text_en": "Do you think the result in question 3 is true for the ranked-choice method and the monotonicity criterion in general? Why or why not?",
+      "text_zh": "你认为第 3 问的结论对排序选择法与单调性准则一般而言也成立吗？为什么？"
+    },
+    {
+      "id": "para-00056",
+      "tag": "p",
+      "en": "<p id=\"para-00056\">The last few examples illustrate that the plurality method, pairwise comparison voting, and the Borda count method each satisfy the monotonicity criterion. Of the four main ranked voting methods we have discussed, only the ranked-choice method violates the monotonicity criterion. A summary of each voting method as it relates to the Condorcet criterion is found in the table below.</p>",
+      "zh": "<p id=\"para-00056\">最近几个例子表明，相对多数法、两两比较投票与波达计数法各自都满足单调性准则。在我们讨论的四种主要排序投票法中，只有排序选择法违反单调性准则。下表汇总了各投票方法与孔多塞准则的关系。</p>",
+      "text_en": "The last few examples illustrate that the plurality method, pairwise comparison voting, and the Borda count method each satisfy the monotonicity criterion. Of the four main ranked voting methods we have discussed, only the ranked-choice method violates the monotonicity criterion. A summary of each voting method as it relates to the Condorcet criterion is found in the table below.",
+      "text_zh": "最近几个例子表明，相对多数法、两两比较投票与波达计数法各自都满足单调性准则。在我们讨论的四种主要排序投票法中，只有排序选择法违反单调性准则。下表汇总了各投票方法与孔多塞准则的关系。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Irrelevant Alternatives Criterion</h3>",
+      "zh": "<h3 data-type=\"title\">无关备选方案准则</h3>",
+      "text_en": "Irrelevant Alternatives Criterion",
+      "text_zh": "无关备选方案准则"
+    },
+    {
+      "id": "para-00057",
+      "tag": "p",
+      "en": "<p id=\"para-00057\">We have covered a lot about voting fairness, but there is one more fairness criterion that you and the other Imaginarians should know. Consider this well-known anecdote that is sometimes attributed to the American philosopher Sidney Morgenbesser:</p>",
+      "zh": "<p id=\"para-00057\">关于投票公平性我们已经讲了很多，但你和其他幻想国民还应了解另一条公平准则。先看一则常被认为出自美国哲学家西德尼·摩根贝瑟（Sidney Morgenbesser）的著名轶事：</p>",
+      "text_en": "We have covered a lot about voting fairness, but there is one more fairness criterion that you and the other Imaginarians should know. Consider this well-known anecdote that is sometimes attributed to the American philosopher Sidney Morgenbesser:",
+      "text_zh": "关于投票公平性我们已经讲了很多，但你和其他幻想国民还应了解另一条公平准则。先看一则常被认为出自美国哲学家西德尼·摩根贝瑟（Sidney Morgenbesser）的著名轶事："
+    },
+    {
+      "id": "para-00058",
+      "tag": "p",
+      "en": "<p id=\"para-00058\">A man is told by his waiter that the dessert options this evening are blueberry pie or apple pie. The man orders the apple pie. The waiter returns and tells him that there is also a third option, cherry pie. The man says, “In that case, I would like the blueberry pie.” (<em data-effect=\"italics\">Gaming the Vote: Why Elections Aren’t Fair (and What We Can Do About It)</em>, William Pound stone, p. 50, ISBN 0-8090-4893-0)</p>",
+      "zh": "<p id=\"para-00058\">一位男士听服务员说今晚的甜点有蓝莓派或苹果派，便点了苹果派。服务员回来说还有第三种选择——樱桃派。男士于是说：“那样的话，我要蓝莓派。”（<em data-effect=\"italics\">《操控选票：选举为何不公平以及我们能做些什么》</em>，威廉·庞德斯通著，第 50 页，ISBN 0-8090-4893-0）</p>",
+      "text_en": "A man is told by his waiter that the dessert options this evening are blueberry pie or apple pie. The man orders the apple pie. The waiter returns and tells him that there is also a third option, cherry pie. The man says, “In that case, I would like the blueberry pie.” ( Gaming the Vote: Why Elections Aren’t Fair (and What We Can Do About It) , William Pound stone, p. 50, ISBN 0-8090-4893-0)",
+      "text_zh": "一位男士听服务员说今晚的甜点有蓝莓派或苹果派，便点了苹果派。服务员回来说还有第三种选择——樱桃派。男士于是说：“那样的话，我要蓝莓派。”（ 《操控选票：选举为何不公平以及我们能做些什么》 ，威廉·庞德斯通著，第 50 页，ISBN 0-8090-4893-0）"
+    },
+    {
+      "id": "para-00059",
+      "tag": "p",
+      "en": "<p id=\"para-00059\">This story illustrates the concept of the Irrelevant Alternatives Criterion, also known as the <strong>Independence of Irrelevant Alternatives Criterion (IIA</strong><strong>),</strong> which means that the introduction or removal of a third candidate should not change or reverse the rankings of the original two candidates relative to one another. In particular, if a losing candidate is removed from the race or if a new candidate is added, the winner of the race should not change.</p>",
+      "zh": "<p id=\"para-00059\">这则故事说明了无关备选方案准则的概念，又称<strong>无关备选方案独立性准则（IIA</strong><strong>）</strong>：引入或移除第三位候选人不应改变或颠倒原有两位候选人之间的相对排名。特别地，若一位落败候选人退出，或新增一位候选人，原有胜者不应改变。</p>",
+      "text_en": "This story illustrates the concept of the Irrelevant Alternatives Criterion, also known as the Independence of Irrelevant Alternatives Criterion (IIA ), which means that the introduction or removal of a third candidate should not change or reverse the rankings of the original two candidates relative to one another. In particular, if a losing candidate is removed from the race or if a new candidate is added, the winner of the race should not change.",
+      "text_zh": "这则故事说明了无关备选方案准则的概念，又称 无关备选方案独立性准则（IIA ） ：引入或移除第三位候选人不应改变或颠倒原有两位候选人之间的相对排名。特别地，若一位落败候选人退出，或新增一位候选人，原有胜者不应改变。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Apple, Blueberry, or Cherry?</h4>",
+      "zh": "<h4 data-type=\"title\">苹果派、蓝莓派还是樱桃派？</h4>",
+      "text_en": "Apple, Blueberry, or Cherry?",
+      "text_zh": "苹果派、蓝莓派还是樱桃派？"
+    },
+    {
+      "id": "para-00061",
+      "tag": "p",
+      "en": "<p id=\"para-00061\">Suppose that 30 students in a class are going to vote on whether to have apple, blueberry, or cherry pie. Use the summary of ranked ballots in below to answer each question.</p>",
+      "zh": "<p id=\"para-00061\">假设班上有 30 名学生要投票决定吃苹果派、蓝莓派还是樱桃派。利用下面的排序选票汇总回答各题。</p>",
+      "text_en": "Suppose that 30 students in a class are going to vote on whether to have apple, blueberry, or cherry pie. Use the summary of ranked ballots in below to answer each question.",
+      "text_zh": "假设班上有 30 名学生要投票决定吃苹果派、蓝莓派还是樱桃派。利用下面的排序选票汇总回答各题。"
+    },
+    {
+      "id": "list-00013",
+      "tag": "ol",
+      "en": "<ol id=\"list-00013\" type=\"1\">\n    <li>Determine the winner of the election by plurality.</li>\n    <li>Which candidate would win a plurality election if cherry pie were removed from the ballot?</li>\n    <li>Does this election violate the IIA?</li></ol>",
+      "zh": "<ol id=\"list-00013\" type=\"1\"><li>用相对多数法确定选举胜者。</li><li>若把樱桃派从选票中移除，相对多数选举中谁会获胜？</li><li>此次选举是否违反 IIA？</li></ol>",
+      "text_en": "Determine the winner of the election by plurality. Which candidate would win a plurality election if cherry pie were removed from the ballot? Does this election violate the IIA?",
+      "text_zh": "用相对多数法确定选举胜者。 若把樱桃派从选票中移除，相对多数选举中谁会获胜？ 此次选举是否违反 IIA？"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p>The local animal shelter is having another vote-by-donation charity event! This time, for a $10 donation, an individual can complete a ranked ballot indicating their favorite small dog breed, miniature, from the ones provided: miniature poodle, Yorkshire terrier, or Chihuahua. Use the summary of ballots below to answer each question.</p>",
+      "zh": "<p>当地动物收容所又举办“投票捐赠”慈善活动！这次捐 10 美元可填写排序选票，从所给选项中选出最喜欢的小型犬：迷你贵宾犬、约克夏梗或吉娃娃。利用下面的选票汇总回答各题。</p>",
+      "text_en": "The local animal shelter is having another vote-by-donation charity event! This time, for a $10 donation, an individual can complete a ranked ballot indicating their favorite small dog breed, miniature, from the ones provided: miniature poodle, Yorkshire terrier, or Chihuahua. Use the summary of ballots below to answer each question.",
+      "text_zh": "当地动物收容所又举办“投票捐赠”慈善活动！这次捐 10 美元可填写排序选票，从所给选项中选出最喜欢的小型犬：迷你贵宾犬、约克夏梗或吉娃娃。利用下面的选票汇总回答各题。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election by the ranked-choice method.</div>",
+      "zh": "<div data-type=\"question-stem\">用排序选择法确定选举胜者。</div>",
+      "text_en": "Determine the winner of the election by the ranked-choice method.",
+      "text_zh": "用排序选择法确定选举胜者。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election if poodles are removed from the ballot.</div>",
+      "zh": "<div data-type=\"question-stem\">若把贵宾犬从选票中移除，谁会获胜？</div>",
+      "text_en": "Determine the winner of the election if poodles are removed from the ballot.",
+      "text_zh": "若把贵宾犬从选票中移除，谁会获胜？"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this election violate IIA?</div>",
+      "zh": "<div data-type=\"question-stem\">此次选举是否违反 IIA？</div>",
+      "text_en": "Does this election violate IIA?",
+      "text_zh": "此次选举是否违反 IIA？"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Best Fourth Wall Breaking Stare on The Office</h4>",
+      "zh": "<h4 data-type=\"title\">《办公室》中最精彩的“打破第四面墙”凝视</h4>",
+      "text_en": "Best Fourth Wall Breaking Stare on The Office",
+      "text_zh": "《办公室》中最精彩的“打破第四面墙”凝视"
+    },
+    {
+      "id": "para-00064",
+      "tag": "p",
+      "en": "<p id=\"para-00064\">The NBC sitcom <em data-effect=\"italics\">The Office</em> ran for nine years and has been one of the most popular streamed television shows of all time. One of the trademarks of the show was that characters would often break the fourth wall to communicate with the audience just by staring directly into the camera. In fact, there is a <a href=\"https://openstax.org/r/theofficestaremachine\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to website dedicated to &quot;The Office stares&quot;\">website dedicated to \"<em data-effect=\"italics\">The Office</em> stares\"</a> where you can watch over 700 of these stares!\n    Suppose that 36 fans were asked which character had the best \"<em data-effect=\"italics\">The Office</em> stare.\" Use the ballot summary in below to answer each question.</p>",
+      "zh": "<p id=\"para-00064\">NBC 情景喜剧<em data-effect=\"italics\">《办公室》</em>播出了九年，是有史以来最受欢迎的流播电视节目之一。该剧的标志之一是角色常常直视镜头、打破第四面墙与观众交流。事实上，有一个<a href=\"https://openstax.org/r/theofficestaremachine\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to website dedicated to &quot;The Office stares&quot;\">专门收录“<em data-effect=\"italics\">《办公室》</em>凝视”</a>”的网站，可观看 700 多次这样的凝视！假设请 36 位粉丝选出哪位角色的“<em data-effect=\"italics\">《办公室》</em>凝视”最精彩。利用下方的选票汇总回答各题。</p>",
+      "text_en": "The NBC sitcom The Office ran for nine years and has been one of the most popular streamed television shows of all time. One of the trademarks of the show was that characters would often break the fourth wall to communicate with the audience just by staring directly into the camera. In fact, there is a website dedicated to \" The Office stares\" where you can watch over 700 of these stares! Suppose that 36 fans were asked which character had the best \" The Office stare.\" Use the ballot summary in below to answer each question.",
+      "text_zh": "NBC 情景喜剧 《办公室》 播出了九年，是有史以来最受欢迎的流播电视节目之一。该剧的标志之一是角色常常直视镜头、打破第四面墙与观众交流。事实上，有一个 专门收录“ 《办公室》 凝视” ”的网站，可观看 700 多次这样的凝视！假设请 36 位粉丝选出哪位角色的“ 《办公室》 凝视”最精彩。利用下方的选票汇总回答各题。"
+    },
+    {
+      "id": "list-00015",
+      "tag": "ol",
+      "en": "<ol id=\"list-00015\" type=\"1\">\n    <li>Determine the winner of the election by the pairwise comparison method.</li>\n    <li>Determine the winner of the election by the pairwise comparison method if Michael Scott is removed from the ballot.</li>\n    <li>Does this election violate IIA?</li></ol>",
+      "zh": "<ol id=\"list-00015\" type=\"1\"><li>用两两比较法确定选举胜者。</li><li>若把迈克尔·斯科特（Michael Scott）从选票中移除，用两两比较法确定胜者。</li><li>此次选举是否违反 IIA？</li></ol>",
+      "text_en": "Determine the winner of the election by the pairwise comparison method. Determine the winner of the election by the pairwise comparison method if Michael Scott is removed from the ballot. Does this election violate IIA?",
+      "text_zh": "用两两比较法确定选举胜者。 若把迈克尔·斯科特（Michael Scott）从选票中移除，用两两比较法确定胜者。 此次选举是否违反 IIA？"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election by the Borda count method.</div>",
+      "zh": "<div data-type=\"question-stem\">用波达计数法确定选举胜者。</div>",
+      "text_en": "Determine the winner of the election by the Borda count method.",
+      "text_zh": "用波达计数法确定选举胜者。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election by the Borda count method if Michael Scott is removed from the ballot.</div>",
+      "zh": "<div data-type=\"question-stem\">若把迈克尔·斯科特从选票中移除，用波达计数法确定胜者。</div>",
+      "text_en": "Determine the winner of the election by the Borda count method if Michael Scott is removed from the ballot.",
+      "text_zh": "若把迈克尔·斯科特从选票中移除，用波达计数法确定胜者。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this election violate IIA?</div>",
+      "zh": "<div data-type=\"question-stem\">此次选举是否违反 IIA？</div>",
+      "text_en": "Does this election violate IIA?",
+      "text_zh": "此次选举是否违反 IIA？"
+    },
+    {
+      "id": "para-00069",
+      "tag": "p",
+      "en": "<p id=\"para-00069\">We have seen that all four of the main voting systems we are working with fail the Irrelevant Alternatives Criterion (IIA). A summary of each voting method as it relates to the IIA criterion is found in the table below.</p>",
+      "zh": "<p id=\"para-00069\">我们已经看到，所用的四种主要投票制度全部不满足无关备选方案准则（IIA）。下表汇总了各投票方法与 IIA 准则的关系。</p>",
+      "text_en": "We have seen that all four of the main voting systems we are working with fail the Irrelevant Alternatives Criterion (IIA). A summary of each voting method as it relates to the IIA criterion is found in the table below.",
+      "text_zh": "我们已经看到，所用的四种主要投票制度全部不满足无关备选方案准则（IIA）。下表汇总了各投票方法与 IIA 准则的关系。"
+    },
+    {
+      "id": "para-00070",
+      "tag": "p",
+      "en": "<p id=\"para-00070\"><strong>Electronic Voting: Does Your Vote Count?</strong></p>",
+      "zh": "<p id=\"para-00070\">电子投票：你的一票算数吗？</p>",
+      "text_en": "Electronic Voting: Does Your Vote Count?",
+      "text_zh": "电子投票：你的一票算数吗？"
+    },
+    {
+      "id": "para-00071",
+      "tag": "p",
+      "en": "<p id=\"para-00071\">In order for an election to be fair, voting must be accessible to everyone and every vote must be counted. When hundreds of thousands to millions of votes must be collected and counted in a short period of time, deciding it can be challenging to be on counting procedures that are accurate and secure. Electronic voting machines or even Internet voting can speed up the process, but how reliable are these methods? This has been a subject for debate for years.</p>",
+      "zh": "<p id=\"para-00071\">要保证选举公平，投票必须人人可及，且每一票都必须计入。当需要在短时间内收集并统计数十万乃至数百万张选票时，要确保计票程序准确、安全颇具挑战。电子投票机乃至互联网投票可以加快流程，但这些方法有多可靠？多年来这一直是争论的话题。</p>",
+      "text_en": "In order for an election to be fair, voting must be accessible to everyone and every vote must be counted. When hundreds of thousands to millions of votes must be collected and counted in a short period of time, deciding it can be challenging to be on counting procedures that are accurate and secure. Electronic voting machines or even Internet voting can speed up the process, but how reliable are these methods? This has been a subject for debate for years.",
+      "text_zh": "要保证选举公平，投票必须人人可及，且每一票都必须计入。当需要在短时间内收集并统计数十万乃至数百万张选票时，要确保计票程序准确、安全颇具挑战。电子投票机乃至互联网投票可以加快流程，但这些方法有多可靠？多年来这一直是争论的话题。"
+    },
+    {
+      "id": "para-00072",
+      "tag": "p",
+      "en": "<p id=\"para-00072\">In a press release on August 3, 2007, California Secretary of State Debra Bowen explained the results of an extensive review of electronic voting systems in her state. She said that transparency and auditability were key. She went on to say, “I think voters and counties are the victims of a federal certification process that hasn’t done an adequate job of ensuring that the systems made available to them are secure, accurate, reliable and accessible. Congress enacted the Help America Vote Act, which pushed many counties into buying electronic systems that—as we’ve seen for some time and we saw again in the independent UC review—were not properly reviewed or tested to ensure that they protected the integrity of the vote.” Secretary Bowden subsequently ordered that voting machines must have tighter security to be used in California. (DB07:042, Secretary of State Debra Bowen Moves to Strengthen Voter Confidence in Election Security Following Top-to-Bottom Review of Voting Systems, <a href=\"https://sos.ca.gov/elections\" aria-label=\"Go to https://sos.ca.gov/elections\" data-bare-link=\"true\">https://sos.ca.gov/elections</a>.) In some instances, the use of electronic voting in parliamentary elections has been discontinued completely for security reasons. For example, according to the National Democratic Institute, the Netherlands returned to all paper ballots and hand counting in 2006. Will you use voting machines or Internet voting in Imaginaria?</p>",
+      "zh": "<p id=\"para-00072\">2007 年 8 月 3 日，加利福尼亚州州务卿黛布拉·鲍恩（Debra Bowen）在一份新闻稿中说明了对本州电子投票系统广泛审查的结果。她指出，透明度和可审计性是关键。她还说：“我认为选民和各县是联邦认证程序的受害者，该程序未能充分确保所提供的系统安全、准确、可靠且可用。国会通过了《帮助美国投票法案》，促使许多县采购电子系统——正如我们一段时间以来所见，也在此次加州大学独立审查中再次看到——这些系统并未经过适当审查或测试，无法保障投票的完整性。”鲍恩州务卿随后下令，投票机必须加强安全性才能在加州使用。（DB07:042，州务卿黛布拉·鲍恩在对投票系统进行自上而下的审查后采取措施增强选民对选举安全的信心，<a href=\"https://sos.ca.gov/elections\" aria-label=\"Go to https://sos.ca.gov/elections\" data-bare-link=\"true\">https://sos.ca.gov/elections</a>。）在某些情况下，出于安全考虑，议会选举已完全停用电子投票。例如，据国家民主研究所称，荷兰于 2006 年恢复全部使用纸质选票与人工计票。你会在幻想国使用投票机或互联网投票吗？</p>",
+      "text_en": "In a press release on August 3, 2007, California Secretary of State Debra Bowen explained the results of an extensive review of electronic voting systems in her state. She said that transparency and auditability were key. She went on to say, “I think voters and counties are the victims of a federal certification process that hasn’t done an adequate job of ensuring that the systems made available to them are secure, accurate, reliable and accessible. Congress enacted the Help America Vote Act, which pushed many counties into buying electronic systems that—as we’ve seen for some time and we saw again in the independent UC review—were not properly reviewed or tested to ensure that they protected the integrity of the vote.” Secretary Bowden subsequently ordered that voting machines must have tighter security to be used in California. (DB07:042, Secretary of State Debra Bowen Moves to Strengthen Voter Confidence in Election Security Following Top-to-Bottom Review of Voting Systems, https://sos.ca.gov/elections .) In some instances, the use of electronic voting in parliamentary elections has been discontinued completely for security reasons. For example, according to the National Democratic Institute, the Netherlands returned to all paper ballots and hand counting in 2006. Will you use voting machines or Internet voting in Imaginaria?",
+      "text_zh": "2007 年 8 月 3 日，加利福尼亚州州务卿黛布拉·鲍恩（Debra Bowen）在一份新闻稿中说明了对本州电子投票系统广泛审查的结果。她指出，透明度和可审计性是关键。她还说：“我认为选民和各县是联邦认证程序的受害者，该程序未能充分确保所提供的系统安全、准确、可靠且可用。国会通过了《帮助美国投票法案》，促使许多县采购电子系统——正如我们一段时间以来所见，也在此次加州大学独立审查中再次看到——这些系统并未经过适当审查或测试，无法保障投票的完整性。”鲍恩州务卿随后下令，投票机必须加强安全性才能在加州使用。（DB07:042，州务卿黛布拉·鲍恩在对投票系统进行自上而下的审查后采取措施增强选民对选举安全的信心， https://sos.ca.gov/elections 。）在某些情况下，出于安全考虑，议会选举已完全停用电子投票。例如，据国家民主研究所称，荷兰于 2006 年恢复全部使用纸质选票与人工计票。你会在幻想国使用投票机或互联网投票吗？"
+    },
+    {
+      "id": "para-00073",
+      "tag": "p",
+      "en": "<p id=\"para-00073\">So far, every one of the voting methods we have analyzed has failed one or more of the fairness criteria in one election or another.</p>",
+      "zh": "<p id=\"para-00073\">迄今为止，我们分析的每一种投票方法都曾在某场选举中不满足至少一条公平准则。</p>",
+      "text_en": "So far, every one of the voting methods we have analyzed has failed one or more of the fairness criteria in one election or another.",
+      "text_zh": "迄今为止，我们分析的每一种投票方法都曾在某场选举中不满足至少一条公平准则。"
+    },
+    {
+      "id": "para-00074",
+      "tag": "p",
+      "en": "<p id=\"para-00074\">You might be wondering if there is a voting system you could recommend for Imaginaria that satisfies all the fairness criteria. If there is one, it remains to be discovered and it is not a voting system that is based solely on preference rankings. In 1972, Harvard Professor of Economics Kenneth J. Arrow received the Nobel Prize in Economics for proving <span data-type=\"term\" id=\"term-0008\" group-by=\"A\">Arrow’s Impossibility Theorem</span>, which states that any voting system, either existing or yet to be created, in which the only information available is the preference rankings of the candidates, will fail to satisfy at least one of the following fairness criteria: the majority criterion, the Condorcet criterion, the monotonicity criterion, and the independence of irrelevant alternatives criterion. This theorem only applies to a specific category of voting systems—those for which the preference ranking is the only information collected. There are other types of voting systems to which the Impossibility Theorem does not apply. For example, there is a class of voting systems called <span data-type=\"term\" id=\"term-0009\" group-by=\"C\">Cardinal voting systems</span> that allow for rating the candidates in some way.</p>",
+      "zh": "<p id=\"para-00074\">你或许想知道，是否有某种投票制度可以推荐给幻想国并同时满足所有公平准则。即便存在，也有待发现，而且它不是仅基于偏好排序的投票制度。1972 年，哈佛大学经济学教授肯尼斯·J·阿罗因证明<span data-type=\"term\" id=\"term-0008\" group-by=\"A\">阿罗不可能性定理</span>而获诺贝尔经济学奖。该定理指出：任何现有或尚未创设的投票制度，只要可获取的信息仅限于选民的偏好排序，就必然无法满足以下至少一条公平准则——多数准则、孔多塞准则、单调性准则和无关备选方案独立性准则。该定理只适用于特定类别的投票制度，即只收集偏好排序的制度。还有另一类投票制度不受不可能性定理约束。例如，有一类称为<span data-type=\"term\" id=\"term-0009\" group-by=\"C\">基数投票制</span>的制度，允许以某种方式给候选人评分。</p>",
+      "text_en": "You might be wondering if there is a voting system you could recommend for Imaginaria that satisfies all the fairness criteria. If there is one, it remains to be discovered and it is not a voting system that is based solely on preference rankings. In 1972, Harvard Professor of Economics Kenneth J. Arrow received the Nobel Prize in Economics for proving Arrow’s Impossibility Theorem , which states that any voting system, either existing or yet to be created, in which the only information available is the preference rankings of the candidates, will fail to satisfy at least one of the following fairness criteria: the majority criterion, the Condorcet criterion, the monotonicity criterion, and the independence of irrelevant alternatives criterion. This theorem only applies to a specific category of voting systems—those for which the preference ranking is the only information collected. There are other types of voting systems to which the Impossibility Theorem does not apply. For example, there is a class of voting systems called Cardinal voting systems that allow for rating the candidates in some way.",
+      "text_zh": "你或许想知道，是否有某种投票制度可以推荐给幻想国并同时满足所有公平准则。即便存在，也有待发现，而且它不是仅基于偏好排序的投票制度。1972 年，哈佛大学经济学教授肯尼斯·J·阿罗因证明 阿罗不可能性定理 而获诺贝尔经济学奖。该定理指出：任何现有或尚未创设的投票制度，只要可获取的信息仅限于选民的偏好排序，就必然无法满足以下至少一条公平准则——多数准则、孔多塞准则、单调性准则和无关备选方案独立性准则。该定理只适用于特定类别的投票制度，即只收集偏好排序的制度。还有另一类投票制度不受不可能性定理约束。例如，有一类称为 基数投票制 的制度，允许以某种方式给候选人评分。"
+    },
+    {
+      "id": "para-00077",
+      "tag": "p",
+      "en": "<p id=\"para-00077\">“Rating” is different from “ranking” because a voter can give different candidates the same rating. Consider the five-star rating systems used by various industries, or the thumbs up/thumbs down rating system used on YouTube. Could there be a Cardinal voting system that does not violate any of the fairness criteria we have discussed? It’s possible, but more research must be done in order to prove it.</p>",
+      "zh": "<p id=\"para-00077\">“评分”不同于“排名”，因为选民可以给不同候选人相同的评分。想想各行各业使用的五星评级，或 YouTube 使用的点赞/点踩评级。是否存在不违反我们讨论过的任何公平准则的基数投票制？有可能，但仍需更多研究加以证明。</p>",
+      "text_en": "“Rating” is different from “ranking” because a voter can give different candidates the same rating. Consider the five-star rating systems used by various industries, or the thumbs up/thumbs down rating system used on YouTube. Could there be a Cardinal voting system that does not violate any of the fairness criteria we have discussed? It’s possible, but more research must be done in order to prove it.",
+      "text_zh": "“评分”不同于“排名”，因为选民可以给不同候选人相同的评分。想想各行各业使用的五星评级，或 YouTube 使用的点赞/点踩评级。是否存在不违反我们讨论过的任何公平准则的基数投票制？有可能，但仍需更多研究加以证明。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Kenneth J. Arrow</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">肯尼斯·J·阿罗</h4>",
+      "text_en": "Kenneth J. Arrow",
+      "text_zh": "肯尼斯·J·阿罗"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which fairness criterion is violated by all four of the main ranked voting methods presented in this chapter?</div>",
+      "zh": "<div data-type=\"question-stem\">本章介绍的全部四种主要排序投票法都违反了哪一条公平准则？</div>",
+      "text_en": "Which fairness criterion is violated by all four of the main ranked voting methods presented in this chapter?",
+      "text_zh": "本章介绍的全部四种主要排序投票法都违反了哪一条公平准则？"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four main ranked voting methods presented in this chapter satisfies the Condorcet criterion?</div>",
+      "zh": "<div data-type=\"question-stem\">本章介绍的全部四种主要排序投票法中，哪一种满足孔多塞准则？</div>",
+      "text_en": "Which of the four main ranked voting methods presented in this chapter satisfies the Condorcet criterion?",
+      "text_zh": "本章介绍的全部四种主要排序投票法中，哪一种满足孔多塞准则？"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four main ranked voting methods presented in this section violates the majority criterion?</div>",
+      "zh": "<div data-type=\"question-stem\">本节介绍的全部四种主要排序投票法中，哪一种违反多数准则？</div>",
+      "text_en": "Which of the four main ranked voting methods presented in this section violates the majority criterion?",
+      "text_zh": "本节介绍的全部四种主要排序投票法中，哪一种违反多数准则？"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four main ranked voting methods presented in this section violates the monotonicity criterion?</div>",
+      "zh": "<div data-type=\"question-stem\">本节介绍的全部四种主要排序投票法中，哪一种违反单调性准则？</div>",
+      "text_en": "Which of the four main ranked voting methods presented in this section violates the monotonicity criterion?",
+      "text_zh": "本节介绍的全部四种主要排序投票法中，哪一种违反单调性准则？"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">According to Arrow’s Impossibility Theorem, which of the four main ranked voting methods presented in this chapter violate at least one of the fairness criteria?</div>",
+      "zh": "<div data-type=\"question-stem\">根据阿罗不可能性定理，本章介绍的全部四种主要排序投票法中，哪些至少违反一条公平准则？</div>",
+      "text_en": "According to Arrow’s Impossibility Theorem, which of the four main ranked voting methods presented in this chapter violate at least one of the fairness criteria?",
+      "text_zh": "根据阿罗不可能性定理，本章介绍的全部四种主要排序投票法中，哪些至少违反一条公平准则？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine whether the following statement is true or false and explain your reasoning: Any ranked election that violates the majority criterion also violates the Condorcet criterion.</div>",
+      "zh": "<div data-type=\"question-stem\">判断下列说法的正误并说明理由：任何违反多数准则的排序选举也违反孔多塞准则。</div>",
+      "text_en": "Determine whether the following statement is true or false and explain your reasoning: Any ranked election that violates the majority criterion also violates the Condorcet criterion.",
+      "text_zh": "判断下列说法的正误并说明理由：任何违反多数准则的排序选举也违反孔多塞准则。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine whether the following statement is true or false and explain your reasoning: Any ranked election that violates the Condorcet criterion also violates the majority criterion.</div>",
+      "zh": "<div data-type=\"question-stem\">判断下列说法的正误并说明理由：任何违反孔多塞准则的排序选举也违反多数准则。</div>",
+      "text_en": "Determine whether the following statement is true or false and explain your reasoning: Any ranked election that violates the Condorcet criterion also violates the majority criterion.",
+      "text_zh": "判断下列说法的正误并说明理由：任何违反孔多塞准则的排序选举也违反多数准则。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does Arrow’s Impossibility Theorem apply to approval voting? Why or why not?</div>",
+      "zh": "<div data-type=\"question-stem\">阿罗不可能性定理适用于认可投票吗？为什么？</div>",
+      "text_en": "Does Arrow’s Impossibility Theorem apply to approval voting? Why or why not?",
+      "text_zh": "阿罗不可能性定理适用于认可投票吗？为什么？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Arrow’s Impossibility Theorem guarantees that ranked voting systems always lead to unfair elections.</div>",
+      "zh": "<div data-type=\"question-stem\">阿罗不可能性定理保证排序投票制总是导致不公平的选举。</div>",
+      "text_en": "Arrow’s Impossibility Theorem guarantees that ranked voting systems always lead to unfair elections.",
+      "text_zh": "阿罗不可能性定理保证排序投票制总是导致不公平的选举。"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Approval voting is in the class of voting systems called Cardinal Voting systems.</div>",
+      "zh": "<div data-type=\"question-stem\">认可投票属于称为基数投票制的那一类投票制度。</div>",
+      "text_en": "Approval voting is in the class of voting systems called Cardinal Voting systems.",
+      "text_zh": "认可投票属于称为基数投票制的那一类投票制度。"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 11.2 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 11.2 节 练习</span></h3>",
+      "text_en": "Section 11.2 Exercises",
+      "text_zh": "第 11.2 节 练习"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a plurality election, the candidates have the following vote counts: A 125, B 132, C 149, D 112. The pairwise matchup points for each candidate would have been: A 1, B 3, C 1, D 1.</div>",
+      "zh": "<div data-type=\"question-stem\">在一次相对多数选举中，各候选人得票如下：A 125，B 132，C 149，D 112。各候选人的两两对抗得分分别为：A 1，B 3，C 1，D 1。</div>",
+      "text_en": "In a plurality election, the candidates have the following vote counts: A 125, B 132, C 149, D 112. The pairwise matchup points for each candidate would have been: A 1, B 3, C 1, D 1.",
+      "text_zh": "在一次相对多数选举中，各候选人得票如下：A 125，B 132，C 149，D 112。各候选人的两两对抗得分分别为：A 1，B 3，C 1，D 1。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a Borda count election, the candidates have the following Borda scores: A 1245, B 1360, C 787. Candidate A received 55 percent of the first-place rankings.</div>",
+      "zh": "<div data-type=\"question-stem\">在一次波达计数选举中，各候选人的波达得分为：A 1245，B 1360，C 787。候选人 A 获得 55% 的第一选择排名。</div>",
+      "text_en": "In a Borda count election, the candidates have the following Borda scores: A 1245, B 1360, C 787. Candidate A received 55 percent of the first-place rankings.",
+      "text_zh": "在一次波达计数选举中，各候选人的波达得分为：A 1245，B 1360，C 787。候选人 A 获得 55% 的第一选择排名。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a pairwise comparison election, the four candidates initially received the following points for winning matchups: A 2, B <math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>,\n<math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>, C 1, D  <math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>. When candidate C dropped out of the election, the remaining candidates received: A 1, B  <math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>, D <math alttext=\"\\frac{1}{2}\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">在一次两两比较选举中，四位候选人最初的对阵得分为：A 2、B <math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>、<math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>、C 1、D <math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>。当候选人 C 退出后，其余候选人的得分为：A 1、B <math alttext=\"1\\frac{1}{2}\">\n  <mn>1</mn>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>、D <math alttext=\"\\frac{1}{2}\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>。</div>",
+      "text_en": "In a pairwise comparison election, the four candidates initially received the following points for winning matchups: A 2, B 1 1 2 , 1 1 2 , C 1, D 1 1 2 . When candidate C dropped out of the election, the remaining candidates received: A 1, B 1 1 2 , D 1 2 .",
+      "text_zh": "在一次两两比较选举中，四位候选人最初的对阵得分为：A 2、B 1 1 2 、 1 1 2 、C 1、D 1 1 2 。当候选人 C 退出后，其余候选人的得分为：A 1、B 1 1 2 、D 1 2 。"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a Borda count election, the candidates have the following Borda scores: A 15, B 11, C 12, D 16. The pairwise matchup points for the same voter profiles would have been: A 2, B 0, C 1, D 3.</div>",
+      "zh": "<div data-type=\"question-stem\">在一次波达计数选举中，各候选人的波达得分为：A 15，B 11，C 12，D 16。同一选民偏好下的两两对抗得分为：A 2，B 0，C 1，D 3。</div>",
+      "text_en": "In a Borda count election, the candidates have the following Borda scores: A 15, B 11, C 12, D 16. The pairwise matchup points for the same voter profiles would have been: A 2, B 0, C 1, D 3.",
+      "text_zh": "在一次波达计数选举中，各候选人的波达得分为：A 15，B 11，C 12，D 16。同一选民偏好下的两两对抗得分为：A 2，B 0，C 1，D 3。"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a Borda count election, the candidates have the following Borda scores: A 15, B 11, C 12, D 16. When Candidate E was added to the ballot, the Borda scores became: A 25, B 21, C 15, D 24, E 18.</div>",
+      "zh": "<div data-type=\"question-stem\">在一次波达计数选举中，各候选人的波达得分为：A 15，B 11，C 12，D 16。当候选人 E 加入选票后，波达得分变为：A 25，B 21，C 15，D 24，E 18。</div>",
+      "text_en": "In a Borda count election, the candidates have the following Borda scores: A 15, B 11, C 12, D 16. When Candidate E was added to the ballot, the Borda scores became: A 25, B 21, C 15, D 24, E 18.",
+      "text_zh": "在一次波达计数选举中，各候选人的波达得分为：A 15，B 11，C 12，D 16。当候选人 E 加入选票后，波达得分变为：A 25，B 21，C 15，D 24，E 18。"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a pairwise comparison election, Candidate C was a Condorcet candidate in a straw poll. When the actual election took place, several voters up-ranked Candidate C on their ballots, but no other changes were made to the voter preferences, and Candidate B won the election.</div>",
+      "zh": "<div data-type=\"question-stem\">在一次两两比较选举中，候选人 C 在非正式投票中是孔多塞候选人。正式选举时，若干选民提高了对候选人 C 的排名，选民偏好没有其他变动，结果候选人 B 获胜。</div>",
+      "text_en": "In a pairwise comparison election, Candidate C was a Condorcet candidate in a straw poll. When the actual election took place, several voters up-ranked Candidate C on their ballots, but no other changes were made to the voter preferences, and Candidate B won the election.",
+      "text_zh": "在一次两两比较选举中，候选人 C 在非正式投票中是孔多塞候选人。正式选举时，若干选民提高了对候选人 C 的排名，选民偏好没有其他变动，结果候选人 B 获胜。"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election using the plurality method.</div>",
+      "zh": "<div data-type=\"question-stem\">用相对多数法确定选举胜者。</div>",
+      "text_en": "Determine the winner of the election using the plurality method.",
+      "text_zh": "用相对多数法确定选举胜者。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner by pairwise comparison.</div>",
+      "zh": "<div data-type=\"question-stem\">用两两比较法确定胜者。</div>",
+      "text_en": "Determine the winner by pairwise comparison.",
+      "text_zh": "用两两比较法确定胜者。"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Is there a Condorcet candidate?</div>",
+      "zh": "<div data-type=\"question-stem\">是否有孔多塞候选人？</div>",
+      "text_en": "Is there a Condorcet candidate?",
+      "text_zh": "是否有孔多塞候选人？"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this plurality election violate the Condorcet criterion? Justify your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">此次相对多数选举是否违反孔多塞准则？说明理由。</div>",
+      "text_en": "Does this plurality election violate the Condorcet criterion? Justify your answer.",
+      "text_zh": "此次相对多数选举是否违反孔多塞准则？说明理由。"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Candidate C is removed from the ballot, which candidate wins by plurality?</div>",
+      "zh": "<div data-type=\"question-stem\">若把候选人 C 从选票中移除，谁会凭相对多数获胜？</div>",
+      "text_en": "If Candidate C is removed from the ballot, which candidate wins by plurality?",
+      "text_zh": "若把候选人 C 从选票中移除，谁会凭相对多数获胜？"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this plurality violate the IIA? Explain your reasoning.</div>",
+      "zh": "<div data-type=\"question-stem\">此次相对多数选举是否违反 IIA？说明理由。</div>",
+      "text_en": "Does this plurality violate the IIA? Explain your reasoning.",
+      "text_zh": "此次相对多数选举是否违反 IIA？说明理由。"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner of the election using the ranked-choice method.</div>",
+      "zh": "<div data-type=\"question-stem\">用排序选择法确定选举胜者。</div>",
+      "text_en": "Determine the winner of the election using the ranked-choice method.",
+      "text_zh": "用排序选择法确定选举胜者。"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the winner by pairwise comparison.</div>",
+      "zh": "<div data-type=\"question-stem\">用两两比较法确定胜者。</div>",
+      "text_en": "Determine the winner by pairwise comparison.",
+      "text_zh": "用两两比较法确定胜者。"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Is there a Condorcet candidate?</div>",
+      "zh": "<div data-type=\"question-stem\">是否有孔多塞候选人？</div>",
+      "text_en": "Is there a Condorcet candidate?",
+      "text_zh": "是否有孔多塞候选人？"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this ranked-choice election violate the Condorcet criterion? Justify your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">此次排序选择选举是否违反孔多塞准则？说明理由。</div>",
+      "text_en": "Does this ranked-choice election violate the Condorcet criterion? Justify your answer.",
+      "text_zh": "此次排序选择选举是否违反孔多塞准则？说明理由。"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If the four voters in the last column rank Candidate C ahead of A, which candidate wins by the ranked-choice method?</div>",
+      "zh": "<div data-type=\"question-stem\">若最后一列的四位选民把候选人 C 排在 A 之前，用排序选择法谁会获胜？</div>",
+      "text_en": "If the four voters in the last column rank Candidate C ahead of A, which candidate wins by the ranked-choice method?",
+      "text_zh": "若最后一列的四位选民把候选人 C 排在 A 之前，用排序选择法谁会获胜？"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does this ranked-choice election violate the monotonicity criterion? Explain your reasoning.</div>",
+      "zh": "<div data-type=\"question-stem\">此次排序选择选举是否违反单调性准则？说明理由。</div>",
+      "text_en": "Does this ranked-choice election violate the monotonicity criterion? Explain your reasoning.",
+      "text_zh": "此次排序选择选举是否违反单调性准则？说明理由。"
+    }
+  ]
+}

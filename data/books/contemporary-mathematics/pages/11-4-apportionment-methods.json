@@ -1,0 +1,1399 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "11-4-apportionment-methods",
+  "title": {
+    "en": "11.4 Apportionment Methods",
+    "zh": "名额分配方法"
+  },
+  "chapter": "",
+  "chapter_title": "11 Voting and Apportionment",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/11-4-apportionment-methods",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-4-apportionment-methods",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.4 Apportionment Methods</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.4 名额分配方法</span></h2>",
+      "text_en": " 11.4 Apportionment Methods",
+      "text_zh": "11.4 名额分配方法"
+    },
+    {
+      "id": "page_c6ba4735-5472-4e8a-bcce-f8bcb5349637_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_c6ba4735-5472-4e8a-bcce-f8bcb5349637_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Apportionment Methods</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_c6ba4735-5472-4e8a-bcce-f8bcb5349637_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">名额分配方法</span></h2>",
+      "text_en": "11.4 Apportionment Methods",
+      "text_zh": "11.4 名额分配方法"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A photo shows several children seated in a classroom working on laptop computers.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A photo shows several children seated in a classroom working on laptop computers.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e2057e83fc3ee79c90564abfce9abf40f03a14f5\" data-media-type=\"image/jpg\" alt=\"A photo shows several children seated in a classroom working on laptop computers.\" width=\"800\" height=\"533\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e2057e83fc3ee79c90564abfce9abf40f03a14f5\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.16</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Schoolchildren depend on apportionment of resources like laptops among schools and classroom. (credit: “Richmond Public Schools” by Virginia Department of Education/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A photo shows several children seated in a classroom working on laptop computers.\">\n    <button type=\"button\" aria-label=\"放大查看图片：A photo shows several children seated in a classroom working on laptop computers.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e2057e83fc3ee79c90564abfce9abf40f03a14f5\" data-media-type=\"image/jpg\" alt=\"A photo shows several children seated in a classroom working on laptop computers.\" width=\"800\" height=\"533\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e2057e83fc3ee79c90564abfce9abf40f03a14f5\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.16</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">学童依赖笔记本电脑等资源在学校与班级之间的合理分配。（来源：“Richmond Public Schools”，弗吉尼亚州教育部/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.16 Schoolchildren depend on apportionment of resources like laptops among schools and classroom. (credit: “Richmond Public Schools” by Virginia Department of Education/Flickr, CC BY 2.0)",
+      "text_zh": "图 11.16 学童依赖笔记本电脑等资源在学校与班级之间的合理分配。（来源：“Richmond Public Schools”，弗吉尼亚州教育部/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00002\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Describe and interpret the apportionment problem.</li>\n    <li>Apply Hamilton’s Method.</li>\n    <li>Describe and interpret the quota rule.</li>\n    <li>Apply Jefferson’s Method.</li>\n    <li>Apply Adams’s Method.</li>\n    <li>Apply Webster’s Method.</li>\n    <li>Compare and contrast apportionment methods.</li>\n    <li>Identify and contrast flaws in various apportionment methods.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>描述并解释名额分配问题。</li><li>应用汉密尔顿法。</li><li>描述并解释配额规则。</li><li>应用杰斐逊法。</li><li>应用亚当斯法。</li><li>应用韦伯斯特法。</li><li>比较并对照各种名额分配方法。</li><li>找出并对照各种名额分配方法的缺陷。</li></ol>",
+      "text_en": "Describe and interpret the apportionment problem. Apply Hamilton’s Method. Describe and interpret the quota rule. Apply Jefferson’s Method. Apply Adams’s Method. Apply Webster’s Method. Compare and contrast apportionment methods. Identify and contrast flaws in various apportionment methods.",
+      "text_zh": "描述并解释名额分配问题。 应用汉密尔顿法。 描述并解释配额规则。 应用杰斐逊法。 应用亚当斯法。 应用韦伯斯特法。 比较并对照各种名额分配方法。 找出并对照各种名额分配方法的缺陷。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">A Closer Look at the Apportionment Problem</h3>",
+      "zh": "<h3 data-type=\"title\">深入审视名额分配问题</h3>",
+      "text_en": "A Closer Look at the Apportionment Problem",
+      "text_zh": "深入审视名额分配问题"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In <a href=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem\" aria-label=\"Go to Standard Divisors, Standard Quotas, and the Apportionment Problem\" data-page-slug=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem\" data-page-uuid=\"08e5606c-6301-4b4e-8f81-8f44b64d21cc\" data-page-fragment=\"sect-00001\">Standard Divisors, Standard Quotas, and the Apportionment Problem</a> we calculated the standard divisor and the standard quotas in various apportionment scenarios. The results of those calculations routinely led to fractions and decimals of units. However, the seats in the House of Representatives, laptops in a classroom, or a variety of other resources, are indivisible, meaning they cannot be divided up into fractional parts. This leaves a decision to be made. For example, if the standard quota for the number of laptops to be distributed to a classroom is 12.44 units, how do we deal with the fractional part of 0.44? It is unclear if the classroom should receive 12 units, 13 units, or some other value. Let’s try traditional rounding to the nearest whole number value.</p>",
+      "zh": "<p id=\"para-00003\">在<a href=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem\" aria-label=\"Go to Standard Divisors, Standard Quotas, and the Apportionment Problem\" data-page-slug=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem\" data-page-uuid=\"08e5606c-6301-4b4e-8f81-8f44b64d21cc\" data-page-fragment=\"sect-00001\">标准除数、标准配额与名额分配问题</a>中，我们计算了各种名额分配情境下的标准除数与标准配额。这些计算结果常常带着小数。然而，众议院席位、教室里的笔记本电脑或各种其他资源都是不可分的，即不能拆成小数部分。这就留下一个需要决定的问题。例如，若某间教室应分得的笔记本电脑标准配额为 12.44，该如何处理 0.44 这个小数部分？这间教室该得 12 台、13 台还是其他数量？我们先尝试按传统四舍五入到最接近的整数。</p>",
+      "text_en": "In Standard Divisors, Standard Quotas, and the Apportionment Problem we calculated the standard divisor and the standard quotas in various apportionment scenarios. The results of those calculations routinely led to fractions and decimals of units. However, the seats in the House of Representatives, laptops in a classroom, or a variety of other resources, are indivisible, meaning they cannot be divided up into fractional parts. This leaves a decision to be made. For example, if the standard quota for the number of laptops to be distributed to a classroom is 12.44 units, how do we deal with the fractional part of 0.44? It is unclear if the classroom should receive 12 units, 13 units, or some other value. Let’s try traditional rounding to the nearest whole number value.",
+      "text_zh": "在 标准除数、标准配额与名额分配问题 中，我们计算了各种名额分配情境下的标准除数与标准配额。这些计算结果常常带着小数。然而，众议院席位、教室里的笔记本电脑或各种其他资源都是不可分的，即不能拆成小数部分。这就留下一个需要决定的问题。例如，若某间教室应分得的笔记本电脑标准配额为 12.44，该如何处理 0.44 这个小数部分？这间教室该得 12 台、13 台还是其他数量？我们先尝试按传统四舍五入到最接近的整数。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Installing Emergency Lights</h4>",
+      "zh": "<h4 data-type=\"title\">安装应急灯</h4>",
+      "text_en": "Installing Emergency Lights",
+      "text_zh": "安装应急灯"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">The board of trustees of a college has recently approved the installation of 70 new emergency blue lights in three parking lots. The number of lights in each lot will be proportionate to the size of the parking lot, which is to be measured in acres. The total number of acres is 34; so the standard divisor is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>70</mn></mrow></mfrac><mo>≈</mo><mn>0.4857</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>70</mn></mrow></mfrac><mo>≈</mo><mn>0.4857</mn></mrow></annotation-xml></semantics></math></span>. The standard quota for each lot is listed in the table below. Use this information to answer each question.</p>",
+      "zh": "<p id=\"para-00004\">某学院董事会最近批准在三个停车场安装 70 盏新的蓝色应急灯。各停车场的灯数按面积（以英亩计）成比例分配，总面积为 34 英亩，因此标准除数为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>70</mn></mrow></mfrac><mo>≈</mo><mn>0.4857</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>34</mn></mrow><mrow><mn>70</mn></mrow></mfrac><mo>≈</mo><mn>0.4857</mn></mrow></annotation-xml></semantics></math></span>。各停车场的标准配额列于下表。利用这些信息回答各题。</p>",
+      "text_en": "The board of trustees of a college has recently approved the installation of 70 new emergency blue lights in three parking lots. The number of lights in each lot will be proportionate to the size of the parking lot, which is to be measured in acres. The total number of acres is 34; so the standard divisor is 34 70 ≈ 0.4857 34 70 ≈ 0.4857 . The standard quota for each lot is listed in the table below. Use this information to answer each question.",
+      "text_zh": "某学院董事会最近批准在三个停车场安装 70 盏新的蓝色应急灯。各停车场的灯数按面积（以英亩计）成比例分配，总面积为 34 英亩，因此标准除数为 34 70 ≈ 0.4857 34 70 ≈ 0.4857 。各停车场的标准配额列于下表。利用这些信息回答各题。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>Use traditional rounding to determine the number of lights assigned to each lot.</li>\n    <li>Find the sum of the values from part 1.</li>\n    <li>Does the sum found in part 2 equal the number of lights available?</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\"><li>用传统四舍五入法确定每个停车场分得的灯数。</li><li>求第 1 问中各数值之和。</li><li>第 2 问所得之和是否等于可分配的灯数？</li></ol>",
+      "text_en": "Use traditional rounding to determine the number of lights assigned to each lot. Find the sum of the values from part 1. Does the sum found in part 2 equal the number of lights available?",
+      "text_zh": "用传统四舍五入法确定每个停车场分得的灯数。 求第 1 问中各数值之和。 第 2 问所得之和是否等于可分配的灯数？"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use traditional rounding to determine the number of laptops assigned to each classroom.</div>",
+      "zh": "<div data-type=\"question-stem\">用传统四舍五入法确定每间教室分得的笔记本电脑数。</div>",
+      "text_en": "Use traditional rounding to determine the number of laptops assigned to each classroom.",
+      "text_zh": "用传统四舍五入法确定每间教室分得的笔记本电脑数。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the sum of the values from part 1.</div>",
+      "zh": "<div data-type=\"question-stem\">求第 1 问中各数值之和。</div>",
+      "text_en": "Find the sum of the values from part 1.",
+      "text_zh": "求第 1 问中各数值之和。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the sum found in part 2 equal the number of laptops available?</div>",
+      "zh": "<div data-type=\"question-stem\">第 2 问所得之和是否等于可分配的笔记本电脑数？</div>",
+      "text_en": "Does the sum found in part 2 equal the number of laptops available?",
+      "text_zh": "第 2 问所得之和是否等于可分配的笔记本电脑数？"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\"><a href=\"11-4-apportionment-methods#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.31\">Example 11.31</a> demonstrates that we cannot successfully apportion indivisible resources by rounding off each standard quota using traditional rounding. This leaves us with a problem. What is a fair way to distribute the fractional parts of the standard quotas? We will refer to this as the <strong>apportionment problem</strong>. Several methods for making this decision will be discussed.</p>",
+      "zh": "<p id=\"para-00007\"><a href=\"11-4-apportionment-methods#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.31\">例 11.31</a>说明，用传统四舍五入法把每个标准配额取整，无法成功分配不可分资源。这带来一个问题：怎样公平地分配标准配额的小数部分？我们称之为<strong>名额分配问题</strong>。下面将讨论若干种作出这一决定的方法。</p>",
+      "text_en": "Example 11.31 demonstrates that we cannot successfully apportion indivisible resources by rounding off each standard quota using traditional rounding. This leaves us with a problem. What is a fair way to distribute the fractional parts of the standard quotas? We will refer to this as the apportionment problem . Several methods for making this decision will be discussed.",
+      "text_zh": "例 11.31 说明，用传统四舍五入法把每个标准配额取整，无法成功分配不可分资源。这带来一个问题：怎样公平地分配标准配额的小数部分？我们称之为 名额分配问题 。下面将讨论若干种作出这一决定的方法。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">A-10C Thunderbolt II Aircraft</h4>",
+      "zh": "<h4 data-type=\"title\">A-10C“雷电 II”攻击机</h4>",
+      "text_en": "A-10C Thunderbolt II Aircraft",
+      "text_zh": "A-10C“雷电 II”攻击机"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">In 2015, the U.S. Air Force had a fleet of approximately 281 A-10C Thunderbolt II aircraft. Suppose that the Air Force administration wanted to distribute 27 aircrafts across six bases based on the number of qualified pilots stationed at those bases. Use the information in the table below to answer each question.</p>",
+      "zh": "<p id=\"para-00010\">2015 年，美国空军拥有约 281 架 A-10C“雷电 II”攻击机。假设空军管理部门希望按各基地驻扎的合格飞行员人数，将 27 架飞机分配到六个基地。利用下表中的信息回答各题。</p>",
+      "text_en": "In 2015, the U.S. Air Force had a fleet of approximately 281 A-10C Thunderbolt II aircraft. Suppose that the Air Force administration wanted to distribute 27 aircrafts across six bases based on the number of qualified pilots stationed at those bases. Use the information in the table below to answer each question.",
+      "text_zh": "2015 年，美国空军拥有约 281 架 A-10C“雷电 II”攻击机。假设空军管理部门希望按各基地驻扎的合格飞行员人数，将 27 架飞机分配到六个基地。利用下表中的信息回答各题。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>Identify the states, the seats, and the state population (the basis for the apportionment) in this scenario.</li>\n    <li>Find the standard divisor for the apportionment of the aircraft. Round to four decimal places as needed. Include the units.</li>\n    <li>Find each Air Force base’s standard quota for the apportionment of the aircraft. Round to the nearest hundredth as needed. What are the units?</li>\n    <li>How does this example demonstrate the apportionment problem? Will traditional rounding solve the problem?</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\"><li>指出此情境中的州、席位与州人口（名额分配的依据）。</li><li>求飞机分配的标准除数，必要时保留四位小数并注明单位。</li><li>求各空军基地分配飞机的标准配额，必要时保留到百分位。单位是什么？</li><li>本例如何体现名额分配问题？传统四舍五入能解决吗？</li></ol>",
+      "text_en": "Identify the states, the seats, and the state population (the basis for the apportionment) in this scenario. Find the standard divisor for the apportionment of the aircraft. Round to four decimal places as needed. Include the units. Find each Air Force base’s standard quota for the apportionment of the aircraft. Round to the nearest hundredth as needed. What are the units? How does this example demonstrate the apportionment problem? Will traditional rounding solve the problem?",
+      "text_zh": "指出此情境中的州、席位与州人口（名额分配的依据）。 求飞机分配的标准除数，必要时保留四位小数并注明单位。 求各空军基地分配飞机的标准配额，必要时保留到百分位。单位是什么？ 本例如何体现名额分配问题？传统四舍五入能解决吗？"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The reading coach at an elementary school has 13 gift cards to distribute to their three students as a reward for time spent reading. When they calculated the standard quota for each student based on the number of minutes they student had read, the results were: 4.49 gift cards, 4.03 gift cards, and 4.48 gift cards. How does this demonstrate the apportionment problem?</div>",
+      "zh": "<div data-type=\"question-stem\">一所小学的阅读辅导老师有 13 张礼品卡，按学生阅读分钟数分给三名学生作为奖励。按各学生阅读分钟数计算的标准配额为：4.49 张、4.03 张和 4.48 张。这如何体现名额分配问题？</div>",
+      "text_en": "The reading coach at an elementary school has 13 gift cards to distribute to their three students as a reward for time spent reading. When they calculated the standard quota for each student based on the number of minutes they student had read, the results were: 4.49 gift cards, 4.03 gift cards, and 4.48 gift cards. How does this demonstrate the apportionment problem?",
+      "text_zh": "一所小学的阅读辅导老师有 13 张礼品卡，按学生阅读分钟数分给三名学生作为奖励。按各学生阅读分钟数计算的标准配额为：4.49 张、4.03 张和 4.48 张。这如何体现名额分配问题？"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Hamilton's Method of Apportionment</h3>",
+      "zh": "<h3 data-type=\"title\">汉密尔顿名额分配法</h3>",
+      "text_en": "Hamilton's Method of Apportionment",
+      "text_zh": "汉密尔顿名额分配法"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">One of the problems encountered when standard quotas are transformed into whole numbers using traditional rounding is that it is possible for the sum of the values to be greater than the number of seats available. A reasonable way to avoid this is to always round down, even when the first decimal place is five or greater. For example, a standard quota of 12.33 and a standard quota of 12.99 would both round down to 12. This is called the <span data-type=\"term\" id=\"term-0006\" group-by=\"l\">lower quota</span>.</p>",
+      "zh": "<p id=\"para-00013\">用传统四舍五入把标准配额化为整数时，遇到的一个问题是有可能使各数值之和大于可用席位数。避免这种情况的一个合理办法是始终向下取整，即使第一位小数是 5 或更大。例如，标准配额 12.33 与 12.99 都向下取整为 12。这称为<span data-type=\"term\" id=\"term-0006\" group-by=\"l\">下配额</span>。</p>",
+      "text_en": "One of the problems encountered when standard quotas are transformed into whole numbers using traditional rounding is that it is possible for the sum of the values to be greater than the number of seats available. A reasonable way to avoid this is to always round down, even when the first decimal place is five or greater. For example, a standard quota of 12.33 and a standard quota of 12.99 would both round down to 12. This is called the lower quota .",
+      "text_zh": "用传统四舍五入把标准配额化为整数时，遇到的一个问题是有可能使各数值之和大于可用席位数。避免这种情况的一个合理办法是始终向下取整，即使第一位小数是 5 或更大。例如，标准配额 12.33 与 12.99 都向下取整为 12。这称为 下配额 。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Lower Quota for Apportionment of Aircraft</h4>",
+      "zh": "<h4 data-type=\"title\">飞机分配的下配额</h4>",
+      "text_en": "Lower Quota for Apportionment of Aircraft",
+      "text_zh": "飞机分配的下配额"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">The Air Force administration wants to distribute 27 aircrafts across six bases based on the number of qualified pilots stationed at those bases. The standard quotas for each base are listed in the table below. Use this information to answer the questions.</p>",
+      "zh": "<p id=\"para-00015\">空军管理部门希望按各基地驻扎的合格飞行员人数，将 27 架飞机分配到六个基地。各基地的标准配额列于下表。利用这些信息回答问题。</p>",
+      "text_en": "The Air Force administration wants to distribute 27 aircrafts across six bases based on the number of qualified pilots stationed at those bases. The standard quotas for each base are listed in the table below. Use this information to answer the questions.",
+      "text_zh": "空军管理部门希望按各基地驻扎的合格飞行员人数，将 27 架飞机分配到六个基地。各基地的标准配额列于下表。利用这些信息回答问题。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n    <li>Give the lower quota for each Air Force base.</li>\n    <li>Find the sum of the lower quotas. By how much does this sum fall short of the actual number of aircraft?</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\"><li>给出每个空军基地的下配额。</li><li>求各下配额之和，它比实际飞机数少多少？</li></ol>",
+      "text_en": "Give the lower quota for each Air Force base. Find the sum of the lower quotas. By how much does this sum fall short of the actual number of aircraft?",
+      "text_zh": "给出每个空军基地的下配额。 求各下配额之和，它比实际飞机数少多少？"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Give the lower quota for each parking lot.</div>",
+      "zh": "<div data-type=\"question-stem\">给出每个停车场的标准下配额。</div>",
+      "text_en": "Give the lower quota for each parking lot.",
+      "text_zh": "给出每个停车场的标准下配额。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the sum of the lower quotas.</div>",
+      "zh": "<div data-type=\"question-stem\">求各下配额之和。</div>",
+      "text_en": "Find the sum of the lower quotas.",
+      "text_zh": "求各下配额之和。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">By how much does this sum fall short of the actual number of emergency lights?</div>",
+      "zh": "<div data-type=\"question-stem\">该总和比实际应急灯数少多少？</div>",
+      "text_en": "By how much does this sum fall short of the actual number of emergency lights?",
+      "text_zh": "该总和比实际应急灯数少多少？"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Steps for Hamilton’s Method of Apportionment</h3>",
+      "zh": "<h3 data-type=\"title\">汉密尔顿名额分配法的步骤</h3>",
+      "text_en": "Steps for Hamilton’s Method of Apportionment",
+      "text_zh": "汉密尔顿名额分配法的步骤"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">There are five steps we follow when applying Hamilton’s Method of apportionment:</p>",
+      "zh": "<p id=\"para-00001\">应用汉密尔顿名额分配法时，遵循以下五个步骤：</p>",
+      "text_en": "There are five steps we follow when applying Hamilton’s Method of apportionment:",
+      "text_zh": "应用汉密尔顿名额分配法时，遵循以下五个步骤："
+    },
+    {
+      "id": "list-00017",
+      "tag": "ol",
+      "en": "<ol id=\"list-00017\" type=\"1\">\n    <li>Find the standard divisor.</li>\n    <li>Find each state’s standard quota.</li>\n    <li>Give each state the state’s lower quota (with each state receiving at least 1 seat).</li>\n    <li>Give each remaining seat one at a time to the states with the largest fractional parts of their standard quotas until no seats remain.</li>\n    <li>Check the solution by confirming that the sum of the modified quotas equals the house size.</li></ol>",
+      "zh": "<ol id=\"list-00017\" type=\"1\"><li>求标准除数。</li><li>求各州的标准配额。</li><li>给各州分配其下配额（每州至少 1 席）。</li><li>按标准配额小数部分从大到小的顺序，每次把剩余的一个席位分给一个州，直至席位分完。</li><li>通过确认修正配额之和等于议席总数来检验结果。</li></ol>",
+      "text_en": "Find the standard divisor. Find each state’s standard quota. Give each state the state’s lower quota (with each state receiving at least 1 seat). Give each remaining seat one at a time to the states with the largest fractional parts of their standard quotas until no seats remain. Check the solution by confirming that the sum of the modified quotas equals the house size.",
+      "text_zh": "求标准除数。 求各州的标准配额。 给各州分配其下配额（每州至少 1 席）。 按标准配额小数部分从大到小的顺序，每次把剩余的一个席位分给一个州，直至席位分完。 通过确认修正配额之和等于议席总数来检验结果。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hawaiian School Districts</h4>",
+      "zh": "<h4 data-type=\"title\">夏威夷学区</h4>",
+      "text_en": "Hawaiian School Districts",
+      "text_zh": "夏威夷学区"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Suppose that the Hawaii State Department of Education has a budget for 616 schools and is doing a research study to determine the equitable number of schools to have in each of the five counties based on the residents under 19 years old, This data is provided in the table below. Using the Hamilton method, calculate how many schools would be funded in each state.</p>",
+      "zh": "<p id=\"para-00025\">假设夏威夷州教育部有 616 所学校的预算，正在根据 19 岁以下居民人数开展研究，以确定五个县各自应公平分得多少所学校，数据见下表。用汉密尔顿法计算每个州（县）将获资助的学校数。</p>",
+      "text_en": "Suppose that the Hawaii State Department of Education has a budget for 616 schools and is doing a research study to determine the equitable number of schools to have in each of the five counties based on the residents under 19 years old, This data is provided in the table below. Using the Hamilton method, calculate how many schools would be funded in each state.",
+      "text_zh": "假设夏威夷州教育部有 616 所学校的预算，正在根据 19 岁以下居民人数开展研究，以确定五个县各自应公平分得多少所学校，数据见下表。用汉密尔顿法计算每个州（县）将获资助的学校数。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In the country of Imaginaria, there will be four states: Fictionville, Pretendstead, Illusionham, and Mythbury. Suppose there will be 35 seats in the legislature of Imaginaria. Use Hamilton’s method of apportionment to determine the number of seats in each state based on the populations in the following table.\n<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">\n</th><th scope=\"col\">Fictionville</th>\n<th scope=\"col\">Pretendstead</th>\n<th scope=\"col\">Illusionham</th>\n<th scope=\"col\">Mythbury</th>\n<th scope=\"col\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>Population</b></td>\n<td>71,000</td>\n<td>117,000</td>\n<td>211,000</td>\n<td>1,194,000</td>\n<td>1,593,000</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "zh": "<div data-type=\"question-stem\">在幻想国（Imaginaria）这个国家里，将由四个州组成：虚构镇（Fictionville）、假装城（Pretendstead）、幻象郡（Illusionham）与神话堡（Mythbury）。假设幻想国立法机构共有 35 个席位。请根据下表中的人口，用汉密尔顿名额分配法确定各州的席位数。<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">\n</th><th scope=\"col\">虚构镇</th>\n<th scope=\"col\">假装城</th>\n<th scope=\"col\">幻象郡</th>\n<th scope=\"col\">神话堡</th>\n<th scope=\"col\">合计</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>人口</b></td>\n<td>71,000</td>\n<td>117,000</td>\n<td>211,000</td>\n<td>1,194,000</td>\n<td>1,593,000</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "text_en": "In the country of Imaginaria, there will be four states: Fictionville, Pretendstead, Illusionham, and Mythbury. Suppose there will be 35 seats in the legislature of Imaginaria. Use Hamilton’s method of apportionment to determine the number of seats in each state based on the populations in the following table. Fictionville Pretendstead Illusionham Mythbury Total Population 71,000 117,000 211,000 1,194,000 1,593,000",
+      "text_zh": "在幻想国（Imaginaria）这个国家里，将由四个州组成：虚构镇（Fictionville）、假装城（Pretendstead）、幻象郡（Illusionham）与神话堡（Mythbury）。假设幻想国立法机构共有 35 个席位。请根据下表中的人口，用汉密尔顿名额分配法确定各州的席位数。 虚构镇 假装城 幻象郡 神话堡 合计 人口 71,000 117,000 211,000 1,194,000 1,593,000"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Apportionment Calculators</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">名额分配计算器</h4>",
+      "text_en": "Apportionment Calculators",
+      "text_zh": "名额分配计算器"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Check out websites such as <a href=\"https://openstax.org/r/hamilton-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a> for a free Hamilton apportionment calculator.</p>",
+      "zh": "<p id=\"para-00032\">可以访问诸如<a href=\"https://openstax.org/r/hamilton-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a>等网站，使用免费的汉密尔顿名额分配计算器。</p>",
+      "text_en": "Check out websites such as Ms. Hearn Math for a free Hamilton apportionment calculator.",
+      "text_zh": "可以访问诸如 Ms. Hearn Math 等网站，使用免费的汉密尔顿名额分配计算器。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Quota Rule</h3>",
+      "zh": "<h3 data-type=\"title\">配额规则</h3>",
+      "text_en": "The Quota Rule",
+      "text_zh": "配额规则"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">A characteristic of an apportionment that is considered favorable is when the final quota values all either result from rounding down or rounding up from the standard quotas. The value that results from rounding down is called the lower quota, and the value that results from rounding up is called the <span data-type=\"term\" id=\"term-0007\" group-by=\"u\">upper quota</span>.</p>",
+      "zh": "<p id=\"para-00034\">名额分配中一个被认为可取的特征，是最终配额都由标准配额向下取整或向上取整得到。向下取整所得的值称为下配额，向上取整所得的值称为<span data-type=\"term\" id=\"term-0007\" group-by=\"u\">上配额</span>。</p>",
+      "text_en": "A characteristic of an apportionment that is considered favorable is when the final quota values all either result from rounding down or rounding up from the standard quotas. The value that results from rounding down is called the lower quota, and the value that results from rounding up is called the upper quota .",
+      "text_zh": "名额分配中一个被认为可取的特征，是最终配额都由标准配额向下取整或向上取整得到。向下取整所得的值称为下配额，向上取整所得的值称为 上配额 。"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">As we explore more methods of apportionment, we will consider whether they satisfy the quota rule. If a scenario exists in which a particular apportionment allocates a value greater than the upper quota or less than the lower quota, then that apportionment violates the quota rule and the apportionment method that was used violates the quota rule.</p>",
+      "zh": "<p id=\"para-00037\">在探讨更多名额分配方法时，我们将考察它们是否满足配额规则。若存在某种情境使某名额分配方法分给某州的数值大于上配额或小于下配额，则该分配违反配额规则，所用方法也违反配额规则。</p>",
+      "text_en": "As we explore more methods of apportionment, we will consider whether they satisfy the quota rule. If a scenario exists in which a particular apportionment allocates a value greater than the upper quota or less than the lower quota, then that apportionment violates the quota rule and the apportionment method that was used violates the quota rule.",
+      "text_zh": "在探讨更多名额分配方法时，我们将考察它们是否满足配额规则。若存在某种情境使某名额分配方法分给某州的数值大于上配额或小于下配额，则该分配违反配额规则，所用方法也违反配额规则。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Which Apportionment Method Satisfies the Quota Rule?</h4>",
+      "zh": "<h4 data-type=\"title\">哪种名额分配方法满足配额规则？</h4>",
+      "text_en": "Which Apportionment Method Satisfies the Quota Rule?",
+      "text_zh": "哪种名额分配方法满足配额规则？"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">Several apportionment methods have been used to allocate 125 seats to ten states and the results are shown in the table below. Determine which apportionments do not satisfy the quota rule and justify your answer.</p>",
+      "zh": "<p id=\"para-00038\">若干种名额分配方法曾被用于把 125 个席位分给十个州，结果见下表。判断哪些分配不满足配额规则并说明理由。</p>",
+      "text_en": "Several apportionment methods have been used to allocate 125 seats to ten states and the results are shown in the table below. Determine which apportionments do not satisfy the quota rule and justify your answer.",
+      "text_zh": "若干种名额分配方法曾被用于把 125 个席位分给十个州，结果见下表。判断哪些分配不满足配额规则并说明理由。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Apportionment Method V has been used to allocate 125 seats to ten states as shown in the table below. Determine whether the apportionment satisfies the quota rule and justify your answer.\n<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr><th scope=\"col\">\n</th><th scope=\"col\">State A</th>\n<th scope=\"col\">State B</th>\n<th scope=\"col\">State C</th>\n<th scope=\"col\">State D</th>\n<th scope=\"col\">State E</th>\n<th scope=\"col\">State F</th>\n<th scope=\"col\">State G</th>\n</tr>\n<tr>\n<td><b>Standard Quota</b></td>\n<td>41.26</td>\n<td>10.70</td>\n<td>16.00</td>\n<td>13.11</td>\n<td>17.00</td>\n<td>5.77</td>\n<td>2.64</td>\n</tr>\n<tr>\n<td><b>Lower Quota</b></td>\n<td>41</td>\n<td>10</td>\n<td>16</td>\n<td>13</td>\n<td>17</td>\n<td>5</td>\n<td>2</td>\n</tr>\n<tr>\n<td><b>Upper Quota</b></td>\n<td>42</td>\n<td>11</td>\n<td>17</td>\n<td>14</td>\n<td>18</td>\n<td>6</td>\n<td>3</td>\n</tr>\n<tr>\n<td><b>Method V</b></td>\n<td>42</td>\n<td>11</td>\n<td>17</td>\n<td>13</td>\n<td>18</td>\n<td>4</td>\n<td>2</td>\n</tr>\n</thead></table></div></div>",
+      "zh": "<div data-type=\"question-stem\">方法 V 已被用于将 125 个席位分配给十个州，如下表所示。判断该方法是否满足配额规则。<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr><th scope=\"col\"></th><th scope=\"col\">州 A</th>\n<th scope=\"col\">州 B</th>\n<th scope=\"col\">州 C</th>\n<th scope=\"col\">州 D</th>\n<th scope=\"col\">州 E</th>\n<th scope=\"col\">州 F</th>\n<th scope=\"col\">州 G</th>\n</tr>\n<tr>\n<td><b>标准配额</b></td>\n<td>41.26</td>\n<td>10.70</td>\n<td>16.00</td>\n<td>13.11</td>\n<td>17.00</td>\n<td>5.77</td>\n<td>2.64</td>\n</tr>\n<tr>\n<td><b>下配额</b></td>\n<td>41</td>\n<td>10</td>\n<td>16</td>\n<td>13</td>\n<td>17</td>\n<td>5</td>\n<td>2</td>\n</tr>\n<tr>\n<td><b>上配额</b></td>\n<td>42</td>\n<td>11</td>\n<td>17</td>\n<td>14</td>\n<td>18</td>\n<td>6</td>\n<td>3</td>\n</tr>\n<tr>\n<td><b>方法 V</b></td>\n<td>42</td>\n<td>11</td>\n<td>17</td>\n<td>13</td>\n<td>18</td>\n<td>4</td>\n<td>2</td>\n</tr>\n</thead></table></div></div>",
+      "text_en": "Apportionment Method V has been used to allocate 125 seats to ten states as shown in the table below. Determine whether the apportionment satisfies the quota rule and justify your answer. State A State B State C State D State E State F State G Standard Quota 41.26 10.70 16.00 13.11 17.00 5.77 2.64 Lower Quota 41 10 16 13 17 5 2 Upper Quota 42 11 17 14 18 6 3 Method V 42 11 17 13 18 4 2",
+      "text_zh": "方法 V 已被用于将 125 个席位分配给十个州，如下表所示。判断该方法是否满足配额规则。 州 A 州 B 州 C 州 D 州 E 州 F 州 G 标准配额 41.26 10.70 16.00 13.11 17.00 5.77 2.64 下配额 41 10 16 13 17 5 2 上配额 42 11 17 14 18 6 3 方法 V 42 11 17 13 18 4 2"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">It is possible for an apportionment method to satisfy the quota rule in some scenarios but violate it in others. However, because the Hamilton method always begins with the lower quota and either adds one to it or keeps it the same, the final Hamilton quota will always consist of values that are either lower quota values or upper quota values. When an apportionment method has this characteristic, it is said to satisfy the quota rule. So, we can say:</p>",
+      "zh": "<p id=\"para-00041\">一种名额分配方法可能在某些情境下满足配额规则，却在另一些情境下违反它。不过，由于汉密尔顿法总是从下配额出发，要么加 1、要么保持不变，最终汉密尔顿配额总是下配额或上配额。具有这一特征的方法被称为满足配额规则。因此可以说：</p>",
+      "text_en": "It is possible for an apportionment method to satisfy the quota rule in some scenarios but violate it in others. However, because the Hamilton method always begins with the lower quota and either adds one to it or keeps it the same, the final Hamilton quota will always consist of values that are either lower quota values or upper quota values. When an apportionment method has this characteristic, it is said to satisfy the quota rule. So, we can say:",
+      "text_zh": "一种名额分配方法可能在某些情境下满足配额规则，却在另一些情境下违反它。不过，由于汉密尔顿法总是从下配额出发，要么加 1、要么保持不变，最终汉密尔顿配额总是下配额或上配额。具有这一特征的方法被称为满足配额规则。因此可以说："
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\"><strong>The Hamilton method of apportionment satisfies the quota rule.</strong></p>",
+      "zh": "<p id=\"para-00042\">汉密尔顿名额分配法满足配额规则。</p>",
+      "text_en": "The Hamilton method of apportionment satisfies the quota rule.",
+      "text_zh": "汉密尔顿名额分配法满足配额规则。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Jefferson’s Method of Apportionment</h3>",
+      "zh": "<h3 data-type=\"title\">杰斐逊名额分配法</h3>",
+      "text_en": "Jefferson’s Method of Apportionment",
+      "text_zh": "杰斐逊名额分配法"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">Another approach to dealing with the fractional parts of the standard quotas is to modify the standard divisor so that the total of the resulting modified lower quotas is the necessary number of seats. This is the approach used by Jefferson.</p>",
+      "zh": "<p id=\"para-00044\">处理标准配额小数部分的另一种思路是调整标准除数，使由此得到的修正下配额之和恰好等于所需席位数。这正是杰斐逊采用的方法。</p>",
+      "text_en": "Another approach to dealing with the fractional parts of the standard quotas is to modify the standard divisor so that the total of the resulting modified lower quotas is the necessary number of seats. This is the approach used by Jefferson.",
+      "text_zh": "处理标准配额小数部分的另一种思路是调整标准除数，使由此得到的修正下配额之和恰好等于所需席位数。这正是杰斐逊采用的方法。"
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">In Jefferson’s method, the change to the standard divisor is made so that the total of the modified lower quotas equals the house size. The change in the standard divisor to get the modified divisor is relatively small. There is not a formula for this. The modified divisor is found by “guess and check.” It is important to remember that <em data-effect=\"italics\">increasing</em> the divisor <em data-effect=\"italics\">decreases</em> the quotas, but <em data-effect=\"italics\">decreasing</em> the divisor <em data-effect=\"italics\">increases</em> the quotas. So, if you need a larger quota, try reducing the divisor, and if you need a smaller quota, try increasing the divisor.</p>",
+      "zh": "<p id=\"para-00046\">在杰斐逊法中，调整标准除数是为了使修正下配额之和等于议席总数。为得到修正除数而对标准除数所作的改动相对较小，并没有公式可循，而是通过“试猜并检验”找到。务必记住：<em data-effect=\"italics\">增大</em>除数会<em data-effect=\"italics\">减小</em>配额，而<em data-effect=\"italics\">减小</em>除数会<em data-effect=\"italics\">增大</em>配额。所以，若需要更大的配额，就试着减小除数；若需要更小的配额，就试着增大除数。</p>",
+      "text_en": "In Jefferson’s method, the change to the standard divisor is made so that the total of the modified lower quotas equals the house size. The change in the standard divisor to get the modified divisor is relatively small. There is not a formula for this. The modified divisor is found by “guess and check.” It is important to remember that increasing the divisor decreases the quotas, but decreasing the divisor increases the quotas. So, if you need a larger quota, try reducing the divisor, and if you need a smaller quota, try increasing the divisor.",
+      "text_zh": "在杰斐逊法中，调整标准除数是为了使修正下配额之和等于议席总数。为得到修正除数而对标准除数所作的改动相对较小，并没有公式可循，而是通过“试猜并检验”找到。务必记住： 增大 除数会 减小 配额，而 减小 除数会 增大 配额。所以，若需要更大的配额，就试着减小除数；若需要更小的配额，就试着增大除数。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Modifying a Standard Divisor</h4>",
+      "zh": "<h4 data-type=\"title\">调整标准除数</h4>",
+      "text_en": "Modifying a Standard Divisor",
+      "text_zh": "调整标准除数"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\">Suppose the population of a state is 50 and the standard divisor is 12.5.</p>",
+      "zh": "<p id=\"para-00047\">假设某州人口为 50，标准除数为 12.5。</p>",
+      "text_en": "Suppose the population of a state is 50 and the standard divisor is 12.5.",
+      "text_zh": "假设某州人口为 50，标准除数为 12.5。"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\" type=\"1\">\n    <li>Find the state’s standard quota.</li>\n    <li>Increase the standard divisor by 2 units and use the modified divisor to determine the modified quota for the state.</li>\n    <li>Decrease the modified divisor from part 2 by 1.5 units and use the new modified divisor to determine the modified quota for the state.</li>\n    <li>Choose any value of divisor between the value of the modified divisor from part 2 and the value of the modified divisor from part 3 and use it to determine the modified quota for the state.</li>\n    <li>Which modified quota was the largest, the modified quota from part 2, from part 3, or from part 4? Explain why.</li></ol>",
+      "zh": "<ol id=\"list-00008\" type=\"1\"><li>求该州的标准配额。</li><li>把标准除数增加 2，用修正除数求该州的修正配额。</li><li>把第 2 问的修正除数减少 1.5，用新的修正除数求该州的修正配额。</li><li>在第 2 问与第 3 问的修正除数之间任取一个除数，用它求该州的修正配额。</li><li>第 2、3、4 问中哪个修正配额最大？解释原因。</li></ol>",
+      "text_en": "Find the state’s standard quota. Increase the standard divisor by 2 units and use the modified divisor to determine the modified quota for the state. Decrease the modified divisor from part 2 by 1.5 units and use the new modified divisor to determine the modified quota for the state. Choose any value of divisor between the value of the modified divisor from part 2 and the value of the modified divisor from part 3 and use it to determine the modified quota for the state. Which modified quota was the largest, the modified quota from part 2, from part 3, or from part 4? Explain why.",
+      "text_zh": "求该州的标准配额。 把标准除数增加 2，用修正除数求该州的修正配额。 把第 2 问的修正除数减少 1.5，用新的修正除数求该州的修正配额。 在第 2 问与第 3 问的修正除数之间任取一个除数，用它求该州的修正配额。 第 2、3、4 问中哪个修正配额最大？解释原因。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the state’s standard quota.</div>",
+      "zh": "<div data-type=\"question-stem\">求该州的标准配额。</div>",
+      "text_en": "Find the state’s standard quota.",
+      "text_zh": "求该州的标准配额。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Decrease the standard divisor by 0.200 units and use the modified divisor to determine the modified quota for the state.</div>",
+      "zh": "<div data-type=\"question-stem\">把标准除数减少 0.200，用修正除数求该州的修正配额。</div>",
+      "text_en": "Decrease the standard divisor by 0.200 units and use the modified divisor to determine the modified quota for the state.",
+      "text_zh": "把标准除数减少 0.200，用修正除数求该州的修正配额。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Increase the modified divisor from part 2 by 0.100 units and use the new modified divisor to determine the modified quota for the state.</div>",
+      "zh": "<div data-type=\"question-stem\">把第 2 问的修正除数增加 0.100，用新的修正除数求该州的修正配额。</div>",
+      "text_en": "Increase the modified divisor from part 2 by 0.100 units and use the new modified divisor to determine the modified quota for the state.",
+      "text_zh": "把第 2 问的修正除数增加 0.100，用新的修正除数求该州的修正配额。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Choose any value of divisor between the value of the modified divisor from part 2 and the value of the modified divisor from part 3 and use it to determine the modified quota for the state.</div>",
+      "zh": "<div data-type=\"question-stem\">在第 2 问与第 3 问的修正除数之间任取一个除数，用它求该州的修正配额。</div>",
+      "text_en": "Choose any value of divisor between the value of the modified divisor from part 2 and the value of the modified divisor from part 3 and use it to determine the modified quota for the state.",
+      "text_zh": "在第 2 问与第 3 问的修正除数之间任取一个除数，用它求该州的修正配额。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which modified quota was the smallest, the modified quota from part 2, from part 3, or from part 4? Explain why.</div>",
+      "zh": "<div data-type=\"question-stem\">第 2、3、4 问中哪个修正配额最小？解释原因。</div>",
+      "text_en": "Which modified quota was the smallest, the modified quota from part 2, from part 3, or from part 4? Explain why.",
+      "text_zh": "第 2、3、4 问中哪个修正配额最小？解释原因。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Steps for Jefferson’s Method of Apportionment</h3>",
+      "zh": "<h3 data-type=\"title\">杰斐逊名额分配法的步骤</h3>",
+      "text_en": "Steps for Jefferson’s Method of Apportionment",
+      "text_zh": "杰斐逊名额分配法的步骤"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">We take four steps to apply Jefferson’s Method of apportionment:</p>",
+      "zh": "<p id=\"para-00008\">应用杰斐逊名额分配法需按以下四个步骤进行：</p>",
+      "text_en": "We take four steps to apply Jefferson’s Method of apportionment:",
+      "text_zh": "应用杰斐逊名额分配法需按以下四个步骤进行："
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\"><strong>Step 1:</strong> Find the standard divisor.</p>",
+      "zh": "<p id=\"para-00019\"><strong>第 1 步：</strong>求标准除数。</p>",
+      "text_en": "Step 1: Find the standard divisor.",
+      "text_zh": "第 1 步： 求标准除数。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\"><strong>Step 2:</strong> Find each state’s quota. This will be the standard quota the first time Step 2 is completed and the standard divisor is used, but Step 2 may be repeated as needed using a modified divisor and resulting in modified quotas.</p>",
+      "zh": "<p id=\"para-00020\"><strong>第 2 步：</strong>求各州的配额。第一次完成第 2 步时使用标准除数，所得即标准配额；但第 2 步可按需使用修正除数，得到修正配额。</p>",
+      "text_en": "Step 2: Find each state’s quota. This will be the standard quota the first time Step 2 is completed and the standard divisor is used, but Step 2 may be repeated as needed using a modified divisor and resulting in modified quotas.",
+      "text_zh": "第 2 步： 求各州的配额。第一次完成第 2 步时使用标准除数，所得即标准配额；但第 2 步可按需使用修正除数，得到修正配额。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\"><strong>Step 3:</strong> Find the states’ lower quotas (with each state receiving at least one seat), and their sum.</p>",
+      "zh": "<p id=\"para-00021\"><strong>第 3 步：</strong>求各州的下配额（每州至少 1 席）及其总和。</p>",
+      "text_en": "Step 3: Find the states’ lower quotas (with each state receiving at least one seat), and their sum.",
+      "text_zh": "第 3 步： 求各州的下配额（每州至少 1 席）及其总和。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\"><strong>Step 4:</strong> If the sum from Step 3 equals the number of seats, the apportionment is complete. If the sum of the lower quotas is less than the number of seats, reduce the standard divisor. If the sum of the lower quotas is greater than the number of seats, increase the standard divisor. Return to Step 2 using the modified divisor.</p>",
+      "zh": "<p id=\"para-00022\"><strong>第 4 步：</strong>若第 3 步所得之和等于席位数，名额分配完成。若下配额之和小于席位数，则减小标准除数；若大于席位数，则增大标准除数。使用修正除数返回第 2 步。</p>",
+      "text_en": "Step 4: If the sum from Step 3 equals the number of seats, the apportionment is complete. If the sum of the lower quotas is less than the number of seats, reduce the standard divisor. If the sum of the lower quotas is greater than the number of seats, increase the standard divisor. Return to Step 2 using the modified divisor.",
+      "text_zh": "第 4 步： 若第 3 步所得之和等于席位数，名额分配完成。若下配额之和小于席位数，则减小标准除数；若大于席位数，则增大标准除数。使用修正除数返回第 2 步。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hawaiian State Representative Districts</h4>",
+      "zh": "<h4 data-type=\"title\">夏威夷州众议员选区</h4>",
+      "text_en": "Hawaiian State Representative Districts",
+      "text_zh": "夏威夷州众议员选区"
+    },
+    {
+      "id": "para-00055",
+      "tag": "p",
+      "en": "<p id=\"para-00055\">Suppose that the Hawaii State Department of Education has a budget for 616 schools and is doing a research study to determine the equitable number of schools to have in each of five counties based on the residents under the age of 19. With the data in the table below, apply Jefferson’s method to apportion the schools to the counties.</p>",
+      "zh": "<p id=\"para-00055\">假设夏威夷州教育部有 616 所学校的预算，正在根据 19 岁以下居民人数开展研究，以确定五个县各自应公平分得多少所学校。利用下表中的数据进行杰斐逊法分配。</p>",
+      "text_en": "Suppose that the Hawaii State Department of Education has a budget for 616 schools and is doing a research study to determine the equitable number of schools to have in each of five counties based on the residents under the age of 19. With the data in the table below, apply Jefferson’s method to apportion the schools to the counties.",
+      "text_zh": "假设夏威夷州教育部有 616 所学校的预算，正在根据 19 岁以下居民人数开展研究，以确定五个县各自应公平分得多少所学校。利用下表中的数据进行杰斐逊法分配。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Let’s return to the Imaginarian states of Fictionville, Pretendstead, Illusionham, and Mythbury. Suppose that there are going to be 35 seats in the legislature. This time use Jefferson’s method of apportionment to determine the number of seats in each state based on the populations in the table below. How many seats would each state receive?\n<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">\n</th><th scope=\"col\">Fictionville</th>\n<th scope=\"col\">Pretendstead</th>\n<th scope=\"col\">Illusionham</th>\n<th scope=\"col\">Mythbury</th>\n<th scope=\"col\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>Population</b></td>\n<td>71,000</td>\n<td>117,000</td>\n<td>211,000</td>\n<td>1,194,000</td>\n<td>1,593,000</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "zh": "<div data-type=\"question-stem\">回到幻想国的四个州——虚构镇、假装城、幻象郡与神话堡。假设立法机构共有 35 个席位。这次用杰斐逊名额分配法根据下表人口确定各州席位数。各州将获得多少席位？<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">\n</th><th scope=\"col\">虚构镇</th>\n<th scope=\"col\">假装城</th>\n<th scope=\"col\">幻象郡</th>\n<th scope=\"col\">神话堡</th>\n<th scope=\"col\">合计</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>人口</b></td>\n<td>71,000</td>\n<td>117,000</td>\n<td>211,000</td>\n<td>1,194,000</td>\n<td>1,593,000</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "text_en": "Let’s return to the Imaginarian states of Fictionville, Pretendstead, Illusionham, and Mythbury. Suppose that there are going to be 35 seats in the legislature. This time use Jefferson’s method of apportionment to determine the number of seats in each state based on the populations in the table below. How many seats would each state receive? Fictionville Pretendstead Illusionham Mythbury Total Population 71,000 117,000 211,000 1,194,000 1,593,000",
+      "text_zh": "回到幻想国的四个州——虚构镇、假装城、幻象郡与神话堡。假设立法机构共有 35 个席位。这次用杰斐逊名额分配法根据下表人口确定各州席位数。各州将获得多少席位？ 虚构镇 假装城 幻象郡 神话堡 合计 人口 71,000 117,000 211,000 1,194,000 1,593,000"
+    },
+    {
+      "id": "para-00066",
+      "tag": "p",
+      "en": "<p id=\"para-00066\">Notice that, in this apportionment, Mythbury received more than the upper quota. Since this apportionment of representatives to Imaginarian states by Jefferson’s method does not satisfy the quota rule, we say that:</p>",
+      "zh": "<p id=\"para-00066\">注意，在此分配中神话堡所得超过了上配额。由于用杰斐逊法向幻想国各州分配代表席位不满足配额规则，因此可以说：</p>",
+      "text_en": "Notice that, in this apportionment, Mythbury received more than the upper quota. Since this apportionment of representatives to Imaginarian states by Jefferson’s method does not satisfy the quota rule, we say that:",
+      "text_zh": "注意，在此分配中神话堡所得超过了上配额。由于用杰斐逊法向幻想国各州分配代表席位不满足配额规则，因此可以说："
+    },
+    {
+      "id": "para-00067",
+      "tag": "p",
+      "en": "<p id=\"para-00067\"><strong>Jefferson’s method violates the quota rule.</strong></p>",
+      "zh": "<p id=\"para-00067\">杰斐逊法违反配额规则。</p>",
+      "text_en": "Jefferson’s method violates the quota rule.",
+      "text_zh": "杰斐逊法违反配额规则。"
+    },
+    {
+      "id": "para-00068",
+      "tag": "p",
+      "en": "<p id=\"para-00068\">We have discussed two apportionment methods: one that satisfies the quota rule and one that does not. Before you decide which method to use in Imaginaria, there are a couple more options to consider.</p>",
+      "zh": "<p id=\"para-00068\">我们已讨论了两种名额分配方法：一种满足配额规则，另一种不满足。在为幻想国选定方法之前，还有几个选项值得考虑。</p>",
+      "text_en": "We have discussed two apportionment methods: one that satisfies the quota rule and one that does not. Before you decide which method to use in Imaginaria, there are a couple more options to consider.",
+      "text_zh": "我们已讨论了两种名额分配方法：一种满足配额规则，另一种不满足。在为幻想国选定方法之前，还有几个选项值得考虑。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Apportionment Calculators</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">名额分配计算器</h4>",
+      "text_en": "Apportionment Calculators",
+      "text_zh": "名额分配计算器"
+    },
+    {
+      "id": "para-00070",
+      "tag": "p",
+      "en": "<p id=\"para-00070\">It is possible to create Excel spreadsheets that complete the calculations necessary to complete a Jefferson Apportionment. In some cases, this work has already been done and posted online. Check out websites such <a href=\"https://openstax.org/r/jefferson-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a> for a free Jefferson apportionment calculator.</p>",
+      "zh": "<p id=\"para-00070\">可以制作 Excel 电子表格来完成杰斐逊名额分配所需的计算。有些工作已完成并发布在网上。可以访问诸如<a href=\"https://openstax.org/r/jefferson-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a>等网站，使用免费的杰斐逊名额分配计算器。</p>",
+      "text_en": "It is possible to create Excel spreadsheets that complete the calculations necessary to complete a Jefferson Apportionment. In some cases, this work has already been done and posted online. Check out websites such Ms. Hearn Math for a free Jefferson apportionment calculator.",
+      "text_zh": "可以制作 Excel 电子表格来完成杰斐逊名额分配所需的计算。有些工作已完成并发布在网上。可以访问诸如 Ms. Hearn Math 等网站，使用免费的杰斐逊名额分配计算器。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Adams’s Method of Apportionment</h3>",
+      "zh": "<h3 data-type=\"title\">亚当斯名额分配法</h3>",
+      "text_en": "Adams’s Method of Apportionment",
+      "text_zh": "亚当斯名额分配法"
+    },
+    {
+      "id": "para-00072",
+      "tag": "p",
+      "en": "<p id=\"para-00072\">Adams’s method of apportionment is another method of apportionment that is based on a modified divisor. However, instead of basing the changes on the sum of the lower quotas, as Jefferson did, Adams used the upper quotas.</p>",
+      "zh": "<p id=\"para-00072\">亚当斯名额分配法也是一种基于修正除数的方法。不过，与杰斐逊依据下配额之和进行调整不同，亚当斯依据的是上配额。</p>",
+      "text_en": "Adams’s method of apportionment is another method of apportionment that is based on a modified divisor. However, instead of basing the changes on the sum of the lower quotas, as Jefferson did, Adams used the upper quotas.",
+      "text_zh": "亚当斯名额分配法也是一种基于修正除数的方法。不过，与杰斐逊依据下配额之和进行调整不同，亚当斯依据的是上配额。"
+    },
+    {
+      "id": "para-00073",
+      "tag": "p",
+      "en": "<p id=\"para-00073\">To apply Adams’s Method of apportionment, there are four steps we follow:</p>",
+      "zh": "<p id=\"para-00073\">应用亚当斯名额分配法需按以下四个步骤进行：</p>",
+      "text_en": "To apply Adams’s Method of apportionment, there are four steps we follow:",
+      "text_zh": "应用亚当斯名额分配法需按以下四个步骤进行："
+    },
+    {
+      "id": "list-00019",
+      "tag": "ol",
+      "en": "<ol id=\"list-00019\" type=\"1\">\n    <li>Find the standard divisor.</li>\n    <li>Find each state’s quota. This will be the standard quota the first time Step 2 is completed, and the standard divisor is used, but Step 2 may be repeated as needed using a modified divisor and resulting in modified quotas.</li>\n    <li>Find the states’ upper quotas and their sum.</li>\n    <li>If the sum from Step 3 equals the number of seats, the apportionment is complete. If the sum of the upper quotas is less than the number of seats, reduce the standard divisor. If the sum of the upper quotas is greater than the number of seats, increase the standard divisor. Return to Step 2 using the modified divisor.</li></ol>",
+      "zh": "<ol id=\"list-00019\" type=\"1\"><li>求标准除数。</li><li>求各州的配额。第一次完成第 2 步时使用标准除数，所得即标准配额；但第 2 步可按需使用修正除数，得到修正配额。</li><li>求各州的上配额及其总和。</li><li>若第 3 步所得之和等于席位数，名额分配完成。若上配额之和小于席位数，则减小标准除数；若大于席位数，则增大标准除数。使用修正除数返回第 2 步。</li></ol>",
+      "text_en": "Find the standard divisor. Find each state’s quota. This will be the standard quota the first time Step 2 is completed, and the standard divisor is used, but Step 2 may be repeated as needed using a modified divisor and resulting in modified quotas. Find the states’ upper quotas and their sum. If the sum from Step 3 equals the number of seats, the apportionment is complete. If the sum of the upper quotas is less than the number of seats, reduce the standard divisor. If the sum of the upper quotas is greater than the number of seats, increase the standard divisor. Return to Step 2 using the modified divisor.",
+      "text_zh": "求标准除数。 求各州的配额。第一次完成第 2 步时使用标准除数，所得即标准配额；但第 2 步可按需使用修正除数，得到修正配额。 求各州的上配额及其总和。 若第 3 步所得之和等于席位数，名额分配完成。若上配额之和小于席位数，则减小标准除数；若大于席位数，则增大标准除数。使用修正除数返回第 2 步。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hawaiian School Districts</h4>",
+      "zh": "<h4 data-type=\"title\">夏威夷学区</h4>",
+      "text_en": "Hawaiian School Districts",
+      "text_zh": "夏威夷学区"
+    },
+    {
+      "id": "para-00078",
+      "tag": "p",
+      "en": "<p id=\"para-00078\">As in earlier examples, suppose that the Hawaii State Department of Education has a budget for 616 schools and is doing a research study to determine the equitable number of schools to have in each of the five counties based on the residents under the age of 19. Use the data in the following table and the Adams method to apportion the schools to the counties.</p>",
+      "zh": "<p id=\"para-00078\">与前面的例子一样，假设夏威夷州教育部有 616 所学校的预算，正在根据 19 岁以下居民人数确定五个县各自应分得的学校数。利用下表数据，用亚当斯法把学校分配给各县。</p>",
+      "text_en": "As in earlier examples, suppose that the Hawaii State Department of Education has a budget for 616 schools and is doing a research study to determine the equitable number of schools to have in each of the five counties based on the residents under the age of 19. Use the data in the following table and the Adams method to apportion the schools to the counties.",
+      "text_zh": "与前面的例子一样，假设夏威夷州教育部有 616 所学校的预算，正在根据 19 岁以下居民人数确定五个县各自应分得的学校数。利用下表数据，用亚当斯法把学校分配给各县。"
+    },
+    {
+      "id": "para-00089",
+      "tag": "p",
+      "en": "<p id=\"para-00089\">In this apportionment, Mythbury received less than the state’s lower quota. So, this apportionment is an example of a scenario in which the Adams’s method violates the quota rule.</p>",
+      "zh": "<p id=\"para-00089\">在此分配中，神话堡所得少于该州的下配额。因此，这一分配是亚当斯法违反配额规则的一个例子。</p>",
+      "text_en": "In this apportionment, Mythbury received less than the state’s lower quota. So, this apportionment is an example of a scenario in which the Adams’s method violates the quota rule.",
+      "text_zh": "在此分配中，神话堡所得少于该州的下配额。因此，这一分配是亚当斯法违反配额规则的一个例子。"
+    },
+    {
+      "id": "para-00090",
+      "tag": "p",
+      "en": "<p id=\"para-00090\"><strong>Adams’s method of apportionment violates the quota rule.</strong></p>",
+      "zh": "<p id=\"para-00090\">亚当斯名额分配法违反配额规则。</p>",
+      "text_en": "Adams’s method of apportionment violates the quota rule.",
+      "text_zh": "亚当斯名额分配法违反配额规则。"
+    },
+    {
+      "id": "para-00091",
+      "tag": "p",
+      "en": "<p id=\"para-00091\">So far, only Hamilton’s method satisfies the quota rule, but there is one more apportionment method you should consider for Imaginaria.</p>",
+      "zh": "<p id=\"para-00091\">到目前为止，只有汉密尔顿法满足配额规则，但为幻想国还应考虑另一种名额分配方法。</p>",
+      "text_en": "So far, only Hamilton’s method satisfies the quota rule, but there is one more apportionment method you should consider for Imaginaria.",
+      "text_zh": "到目前为止，只有汉密尔顿法满足配额规则，但为幻想国还应考虑另一种名额分配方法。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Apportionment Calculators</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">名额分配计算器</h4>",
+      "text_en": "Apportionment Calculators",
+      "text_zh": "名额分配计算器"
+    },
+    {
+      "id": "para-00093",
+      "tag": "p",
+      "en": "<p id=\"para-00093\">Check out websites such as <a href=\"https://openstax.org/r/adams-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a> for a free Adams Method apportionment calculator.</p>",
+      "zh": "<p id=\"para-00093\">可以访问诸如<a href=\"https://openstax.org/r/adams-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a>等网站，使用免费的亚当斯法名额分配计算器。</p>",
+      "text_en": "Check out websites such as Ms. Hearn Math for a free Adams Method apportionment calculator.",
+      "text_zh": "可以访问诸如 Ms. Hearn Math 等网站，使用免费的亚当斯法名额分配计算器。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Webster’s Method of Apportionment</h3>",
+      "zh": "<h3 data-type=\"title\">韦伯斯特名额分配法</h3>",
+      "text_en": "Webster’s Method of Apportionment",
+      "text_zh": "韦伯斯特名额分配法"
+    },
+    {
+      "id": "para-00095",
+      "tag": "p",
+      "en": "<p id=\"para-00095\">Webster’s method of apportionment is another method of apportionment that is based on a modified divisor. However, instead of basing the changes on the sum of the lower quotas, as Jefferson did or the sum of the upper quotas as Adams did, Webster used traditional rounding.</p>",
+      "zh": "<p id=\"para-00095\">韦伯斯特名额分配法也是一种基于修正除数的方法。不过，它既不像杰斐逊那样依据下配额之和，也不像亚当斯那样依据上配额之和，而是采用传统四舍五入。</p>",
+      "text_en": "Webster’s method of apportionment is another method of apportionment that is based on a modified divisor. However, instead of basing the changes on the sum of the lower quotas, as Jefferson did or the sum of the upper quotas as Adams did, Webster used traditional rounding.",
+      "text_zh": "韦伯斯特名额分配法也是一种基于修正除数的方法。不过，它既不像杰斐逊那样依据下配额之和，也不像亚当斯那样依据上配额之和，而是采用传统四舍五入。"
+    },
+    {
+      "id": "para-00096",
+      "tag": "p",
+      "en": "<p id=\"para-00096\">To apply Webster’s method of apportionment, there are four steps we take:</p>",
+      "zh": "<p id=\"para-00096\">应用韦伯斯特名额分配法需按以下四个步骤进行：</p>",
+      "text_en": "To apply Webster’s method of apportionment, there are four steps we take:",
+      "text_zh": "应用韦伯斯特名额分配法需按以下四个步骤进行："
+    },
+    {
+      "id": "list-00020",
+      "tag": "ol",
+      "en": "<ol id=\"list-00020\" type=\"1\">\n    <li>Find the standard divisor.</li>\n    <li>Find each state’s quota. This will be the standard quota the first time Step 2 is completed, and the standard divisor is used, but Step 2 may be repeated as needed using a modified divisor and resulting in modified quotas.</li>\n    <li>Round each state’s quota to the nearest whole number and find the sum of these values.</li>\n    <li>If the sum of the rounded quotas equals the number of seats, the apportionment is complete. If the sum of the rounded quotas is less than the number of seats, reduce the divisor. If the sum of the rounded quotas is greater than the number of seats, increase the divisor. Return to Step 2 using the modified divisor.</li></ol>",
+      "zh": "<ol id=\"list-00020\" type=\"1\"><li>求标准除数。</li><li>求各州的配额。第一次完成第 2 步时使用标准除数，所得即标准配额；但第 2 步可按需使用修正除数，得到修正配额。</li><li>把各州配额按传统四舍五入到最接近的整数，并求这些数值之和。</li><li>若四舍五入后配额之和等于席位数，名额分配完成。若小于席位数则减小除数；若大于席位数则增大除数。使用修正除数返回第 2 步。</li></ol>",
+      "text_en": "Find the standard divisor. Find each state’s quota. This will be the standard quota the first time Step 2 is completed, and the standard divisor is used, but Step 2 may be repeated as needed using a modified divisor and resulting in modified quotas. Round each state’s quota to the nearest whole number and find the sum of these values. If the sum of the rounded quotas equals the number of seats, the apportionment is complete. If the sum of the rounded quotas is less than the number of seats, reduce the divisor. If the sum of the rounded quotas is greater than the number of seats, increase the divisor. Return to Step 2 using the modified divisor.",
+      "text_zh": "求标准除数。 求各州的配额。第一次完成第 2 步时使用标准除数，所得即标准配额；但第 2 步可按需使用修正除数，得到修正配额。 把各州配额按传统四舍五入到最接近的整数，并求这些数值之和。 若四舍五入后配额之和等于席位数，名额分配完成。若小于席位数则减小除数；若大于席位数则增大除数。使用修正除数返回第 2 步。"
+    },
+    {
+      "id": "para-00101",
+      "tag": "p",
+      "en": "<p id=\"para-00101\">When using Webster’s method, just as with Jefferson’s method, the modified divisors you use may be different from what another person chooses, but final apportionment values will be the same.</p>",
+      "zh": "<p id=\"para-00101\">使用韦伯斯特法时，与杰斐逊法一样，不同人选取的修正除数可能不同，但最终的名额分配结果相同。</p>",
+      "text_en": "When using Webster’s method, just as with Jefferson’s method, the modified divisors you use may be different from what another person chooses, but final apportionment values will be the same.",
+      "text_zh": "使用韦伯斯特法时，与杰斐逊法一样，不同人选取的修正除数可能不同，但最终的名额分配结果相同。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hawaiian School Districts</h4>",
+      "zh": "<h4 data-type=\"title\">夏威夷学区</h4>",
+      "text_en": "Hawaiian School Districts",
+      "text_zh": "夏威夷学区"
+    },
+    {
+      "id": "para-00102",
+      "tag": "p",
+      "en": "<p id=\"para-00102\">Use the data in the table below to apportion 616 schools to Hawaiian counties. This time, use Webster’s method.</p>",
+      "zh": "<p id=\"para-00102\">利用下表数据，用韦伯斯特法把 616 所学校分配给夏威夷各县。</p>",
+      "text_en": "Use the data in the table below to apportion 616 schools to Hawaiian counties. This time, use Webster’s method.",
+      "text_zh": "利用下表数据，用韦伯斯特法把 616 所学校分配给夏威夷各县。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><p>If you use Webster’s method to apportion 35 legislative seats to the 4 states of Imaginaria, Fictionville, Pretendstead, Illusionham, and Mythbury, with the populations given in the table below, what is the resulting apportionment?</p>\n<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">\n</th><th scope=\"col\">Fictionville</th>\n<th scope=\"col\">Pretendstead</th>\n<th scope=\"col\">Illusionham</th>\n<th scope=\"col\">Mythbury</th>\n<th scope=\"col\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>Population</b></td>\n<td>71,000</td>\n<td>117,000</td>\n<td>211,000</td>\n<td>1,194,000</td>\n<td>1,593,000</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "zh": "<div data-type=\"question-stem\"><p>若用韦伯斯特法按下表人口把 35 个立法席位分配给幻想国的四个州——虚构镇、假装城、幻象郡与神话堡，所得分配结果是什么？</p>\n<div class=\"os-table\"><table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\">\n</th><th scope=\"col\">虚构镇</th>\n<th scope=\"col\">假装城</th>\n<th scope=\"col\">幻象郡</th>\n<th scope=\"col\">神话堡</th>\n<th scope=\"col\">合计</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>人口</b></td>\n<td>71,000</td>\n<td>117,000</td>\n<td>211,000</td>\n<td>1,194,000</td>\n<td>1,593,000</td>\n</tr>\n</tbody>\n</table></div></div>",
+      "text_en": "If you use Webster’s method to apportion 35 legislative seats to the 4 states of Imaginaria, Fictionville, Pretendstead, Illusionham, and Mythbury, with the populations given in the table below, what is the resulting apportionment? Fictionville Pretendstead Illusionham Mythbury Total Population 71,000 117,000 211,000 1,194,000 1,593,000",
+      "text_zh": "若用韦伯斯特法按下表人口把 35 个立法席位分配给幻想国的四个州——虚构镇、假装城、幻象郡与神话堡，所得分配结果是什么？ 虚构镇 假装城 幻象郡 神话堡 合计 人口 71,000 117,000 211,000 1,194,000 1,593,000"
+    },
+    {
+      "id": "para-00116",
+      "tag": "p",
+      "en": "<p id=\"para-00116\">So far, we know that the Hamilton method satisfies the quota rule, while the Jefferson and Adams methods do not. The apportionments in the Example and Your Turn above\n    are both scenarios in which the Webster method satisfies the quota rule. Does it always? We have a little more work to do to find out. However, one thing is clear. Not all apportionment methods have the same results. Before you make such an important decision for Imaginaria, it’s important to think about the differences in the apportionments that result from these four methods. How will the differences affect the citizens of Imaginaria?</p>",
+      "zh": "<p id=\"para-00116\">目前我们知道汉密尔顿法满足配额规则，而杰斐逊法与亚当斯法不满足。上面的例题与“轮到你了”中，韦伯斯特法都满足配额规则。它是否总是如此？我们还有一点工作要做才能确定。但有一点很清楚：并非所有名额分配方法都给出相同结果。在为幻想国作出如此重要的决定之前，必须思考这四种方法所得分配之间的差异，以及这些差异将如何影响幻想国民。</p>",
+      "text_en": "So far, we know that the Hamilton method satisfies the quota rule, while the Jefferson and Adams methods do not. The apportionments in the Example and Your Turn above are both scenarios in which the Webster method satisfies the quota rule. Does it always? We have a little more work to do to find out. However, one thing is clear. Not all apportionment methods have the same results. Before you make such an important decision for Imaginaria, it’s important to think about the differences in the apportionments that result from these four methods. How will the differences affect the citizens of Imaginaria?",
+      "text_zh": "目前我们知道汉密尔顿法满足配额规则，而杰斐逊法与亚当斯法不满足。上面的例题与“轮到你了”中，韦伯斯特法都满足配额规则。它是否总是如此？我们还有一点工作要做才能确定。但有一点很清楚：并非所有名额分配方法都给出相同结果。在为幻想国作出如此重要的决定之前，必须思考这四种方法所得分配之间的差异，以及这些差异将如何影响幻想国民。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Apportionment Calculators</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">名额分配计算器</h4>",
+      "text_en": "Apportionment Calculators",
+      "text_zh": "名额分配计算器"
+    },
+    {
+      "id": "para-00117",
+      "tag": "p",
+      "en": "<p id=\"para-00117\">Check out websites such as <a href=\"https://openstax.org/r/webster-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a> for a free Webster Method apportionment calculator.</p>",
+      "zh": "<p id=\"para-00117\">可以访问诸如<a href=\"https://openstax.org/r/webster-calculator\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Ms. Hearn Math\">Ms. Hearn Math</a>等网站，使用免费的韦伯斯特法名额分配计算器。</p>",
+      "text_en": "Check out websites such as Ms. Hearn Math for a free Webster Method apportionment calculator.",
+      "text_zh": "可以访问诸如 Ms. Hearn Math 等网站，使用免费的韦伯斯特法名额分配计算器。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Comparing Apportionment Methods</h3>",
+      "zh": "<h3 data-type=\"title\">比较各种名额分配方法</h3>",
+      "text_en": "Comparing Apportionment Methods",
+      "text_zh": "比较各种名额分配方法"
+    },
+    {
+      "id": "para-00119",
+      "tag": "p",
+      "en": "<p id=\"para-00119\">Recall that the four apportionment methods discussed in this chapter differ in two main ways:</p>",
+      "zh": "<p id=\"para-00119\">回顾本章讨论的四种名额分配方法，它们主要在两个方面有所不同：</p>",
+      "text_en": "Recall that the four apportionment methods discussed in this chapter differ in two main ways:",
+      "text_zh": "回顾本章讨论的四种名额分配方法，它们主要在两个方面有所不同："
+    },
+    {
+      "id": "list-00010",
+      "tag": "ul",
+      "en": "<ul id=\"list-00010\">\n    <li>Whether or not a modified divisor is used</li>\n    <li>The type of rounding of the quotas that is used</li></ul>",
+      "zh": "<ul id=\"list-00010\"><li>是否使用修正除数</li><li>对配额采用的取整方式</li></ul>",
+      "text_en": "Whether or not a modified divisor is used The type of rounding of the quotas that is used",
+      "text_zh": "是否使用修正除数 对配额采用的取整方式"
+    },
+    {
+      "id": "para-00120",
+      "tag": "p",
+      "en": "<p id=\"para-00120\">How might these differences affect Imaginarians? In the next two examples, we will compare the results when different apportionment methods are applied to the same scenario.</p>",
+      "zh": "<p id=\"para-00120\">这些差异会如何影响幻想国民？在接下来的两个例子中，我们将比较把不同名额分配方法用于同一情境时的结果。</p>",
+      "text_en": "How might these differences affect Imaginarians? In the next two examples, we will compare the results when different apportionment methods are applied to the same scenario.",
+      "text_zh": "这些差异会如何影响幻想国民？在接下来的两个例子中，我们将比较把不同名额分配方法用于同一情境时的结果。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hawaiian School Districts with Different Apportionment Methods</h4>",
+      "zh": "<h4 data-type=\"title\">用不同名额分配方法分配夏威夷学区</h4>",
+      "text_en": "Hawaiian School Districts with Different Apportionment Methods",
+      "text_zh": "用不同名额分配方法分配夏威夷学区"
+    },
+    {
+      "id": "para-00121",
+      "tag": "p",
+      "en": "<p id=\"para-00121\">Let’s use the results from <a href=\"11-4-apportionment-methods#exam-00004\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.34\">Example 11.34</a>, <a href=\"11-4-apportionment-methods#exam-00007\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.37\">Example 11.37</a>, <a href=\"11-4-apportionment-methods#exam-00008\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.38\">Example 11.38</a>, and <a href=\"11-4-apportionment-methods#exam-00009\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.39\">Example 11.39</a> to compare the four apportionment methods we have discussed. The following table summarizes the results of the results of the Hamilton, Jefferson, Adams and Webster methods when applied to the apportionment of 616 schools to Hawaiian counties.</p>",
+      "zh": "<p id=\"para-00121\">利用<a href=\"11-4-apportionment-methods#exam-00004\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.34\">例 11.34</a>、<a href=\"11-4-apportionment-methods#exam-00007\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.37\">例 11.37</a>、<a href=\"11-4-apportionment-methods#exam-00008\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.38\">例 11.38</a>与<a href=\"11-4-apportionment-methods#exam-00009\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.39\">例 11.39</a>的结果，比较我们讨论过的四种名额分配方法。下表汇总了汉密尔顿法、杰斐逊法、亚当斯法与韦伯斯特法用于把 616 所学校分配给夏威夷各县的结果。</p>",
+      "text_en": "Let’s use the results from Example 11.34 , Example 11.37 , Example 11.38 , and Example 11.39 to compare the four apportionment methods we have discussed. The following table summarizes the results of the results of the Hamilton, Jefferson, Adams and Webster methods when applied to the apportionment of 616 schools to Hawaiian counties.",
+      "text_zh": "利用 例 11.34 、 例 11.37 、 例 11.38 与 例 11.39 的结果，比较我们讨论过的四种名额分配方法。下表汇总了汉密尔顿法、杰斐逊法、亚当斯法与韦伯斯特法用于把 616 所学校分配给夏威夷各县的结果。"
+    },
+    {
+      "id": "list-00011",
+      "tag": "ol",
+      "en": "<ol id=\"list-00011\" type=\"1\">\n    <li>Do any of the apportionment methods result in the same apportionment? If so, which ones?</li>\n    <li>Which apportionment method would the citizens of the largest county likely favor most and least? Justify your answer.</li>\n    <li>As a group, which apportionment method would the citizens of the other four counties likely favor most and least? Justify your answer.</li></ol>",
+      "zh": "<ol id=\"list-00011\" type=\"1\"><li>是否有若干名额分配方法给出相同结果？若有，是哪几种？</li><li>人口最多的县居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。</li><li>作为整体，其余四个县的居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。</li></ol>",
+      "text_en": "Do any of the apportionment methods result in the same apportionment? If so, which ones? Which apportionment method would the citizens of the largest county likely favor most and least? Justify your answer. As a group, which apportionment method would the citizens of the other four counties likely favor most and least? Justify your answer.",
+      "text_zh": "是否有若干名额分配方法给出相同结果？若有，是哪几种？ 人口最多的县居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。 作为整体，其余四个县的居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which apportionment method would the citizens of the largest state likely favor most and least? Justify your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">人口最多的州居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。</div>",
+      "text_en": "Which apportionment method would the citizens of the largest state likely favor most and least? Justify your answer.",
+      "text_zh": "人口最多的州居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">As a group, which apportionment method would the citizens of the other three states likely favor most and least? Justify your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">作为整体，其余三个州的居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。</div>",
+      "text_en": "As a group, which apportionment method would the citizens of the other three states likely favor most and least? Justify your answer.",
+      "text_zh": "作为整体，其余三个州的居民最可能最赞成和最不赞成哪种名额分配方法？说明理由。"
+    },
+    {
+      "id": "para-00124",
+      "tag": "p",
+      "en": "<p id=\"para-00124\">The Adams method favored the smaller states and the Jefferson method favored the larger states in the previous example, but is this the case in general?</p>",
+      "zh": "<p id=\"para-00124\">在上例中，亚当斯法偏爱小州，杰斐逊法偏爱大州，但一般而言是否如此？</p>",
+      "text_en": "The Adams method favored the smaller states and the Jefferson method favored the larger states in the previous example, but is this the case in general?",
+      "text_zh": "在上例中，亚当斯法偏爱小州，杰斐逊法偏爱大州，但一般而言是否如此？"
+    },
+    {
+      "id": "para-00125",
+      "tag": "p",
+      "en": "<p id=\"para-00125\">Since the Jefferson method begins with the lower quotas, any adjustment to the quotas will be an increase. As you have seen, this is accomplished by using a modified divisor that is smaller than the standard divisor. The next example compares the impact of a decreasing divisor on the modified quotas of large states to the impact of the same size decrease on small states.</p>",
+      "zh": "<p id=\"para-00125\">由于杰斐逊法从下配额出发，对配额的任何调整都是增加。如你所见，这是通过使用小于标准除数的修正除数实现的。下一个例子比较除数减小同样幅度对大州修正配额的影响与对小州的影响。</p>",
+      "text_en": "Since the Jefferson method begins with the lower quotas, any adjustment to the quotas will be an increase. As you have seen, this is accomplished by using a modified divisor that is smaller than the standard divisor. The next example compares the impact of a decreasing divisor on the modified quotas of large states to the impact of the same size decrease on small states.",
+      "text_zh": "由于杰斐逊法从下配额出发，对配额的任何调整都是增加。如你所见，这是通过使用小于标准除数的修正除数实现的。下一个例子比较除数减小同样幅度对大州修正配额的影响与对小州的影响。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Effect of Decreasing Divisors on Modified Quotas</h4>",
+      "zh": "<h4 data-type=\"title\">除数减小对修正配额的影响</h4>",
+      "text_en": "Effect of Decreasing Divisors on Modified Quotas",
+      "text_zh": "除数减小对修正配额的影响"
+    },
+    {
+      "id": "para-00126",
+      "tag": "p",
+      "en": "<p id=\"para-00126\">The following table displays the effect of reducing the size of the divisor. Observe the effect this has on the modified quotas of smaller states versus larger states and use the table answer each question.</p>",
+      "zh": "<p id=\"para-00126\">下表展示了减小除数的影响。观察它对小州与大州修正配额的不同影响，并利用表格回答各题。</p>",
+      "text_en": "The following table displays the effect of reducing the size of the divisor. Observe the effect this has on the modified quotas of smaller states versus larger states and use the table answer each question.",
+      "text_zh": "下表展示了减小除数的影响。观察它对小州与大州修正配额的不同影响，并利用表格回答各题。"
+    },
+    {
+      "id": "list-00013",
+      "tag": "ol",
+      "en": "<ol id=\"list-00013\" type=\"1\">\n    <li>When the divisor decreases from 10,500 to 10,000, how many representatives are gained by each state based on the lower quota?</li>\n    <li>When the divisor decreases from 10,000 to 9,500, how many representatives are gained by each state based on the lower quota?</li>\n    <li>Which state gains the most representatives each time the divisor is decreased?</li></ol>",
+      "zh": "<ol id=\"list-00013\" type=\"1\"><li>当除数从 10,500 降到 10,000 时，按下配额各州各增加多少名代表？</li><li>当除数从 10,000 降到 9,500 时，按下配额各州各增加多少名代表？</li><li>每次减小除数时，哪个州增加的代表最多？</li></ol>",
+      "text_en": "When the divisor decreases from 10,500 to 10,000, how many representatives are gained by each state based on the lower quota? When the divisor decreases from 10,000 to 9,500, how many representatives are gained by each state based on the lower quota? Which state gains the most representatives each time the divisor is decreased?",
+      "text_zh": "当除数从 10,500 降到 10,000 时，按下配额各州各增加多少名代表？ 当除数从 10,000 降到 9,500 时，按下配额各州各增加多少名代表？ 每次减小除数时，哪个州增加的代表最多？"
+    },
+    {
+      "id": "para-00128",
+      "tag": "p",
+      "en": "<p id=\"para-00128\">This example demonstrates that the Jefferson method is biased toward states with larger populations because the modified divisor is smaller than the standard divisor. On the other hand, the Adams’s method, which begins with the upper quotas, must increase the standard divisor in order to reduce the quotas. Once again, the effect on the number of seats is greater for the larger states, but this time they are decreased. This means that the Adams’s method favors states with smaller populations.</p>",
+      "zh": "<p id=\"para-00128\">本例表明，杰斐逊法偏向人口较多的州，因为修正除数小于标准除数。另一方面，从上配额出发的亚当斯法必须增大标准除数才能减少配额。同样，对大州席位数的影响更大，但这次是减少。这意味着亚当斯法偏爱人口较少的州。</p>",
+      "text_en": "This example demonstrates that the Jefferson method is biased toward states with larger populations because the modified divisor is smaller than the standard divisor. On the other hand, the Adams’s method, which begins with the upper quotas, must increase the standard divisor in order to reduce the quotas. Once again, the effect on the number of seats is greater for the larger states, but this time they are decreased. This means that the Adams’s method favors states with smaller populations.",
+      "text_zh": "本例表明，杰斐逊法偏向人口较多的州，因为修正除数小于标准除数。另一方面，从上配额出发的亚当斯法必须增大标准除数才能减少配额。同样，对大州席位数的影响更大，但这次是减少。这意味着亚当斯法偏爱人口较少的州。"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Flaws in Apportionment Methods</h3>",
+      "zh": "<h3 data-type=\"title\">名额分配方法的缺陷</h3>",
+      "text_en": "Flaws in Apportionment Methods",
+      "text_zh": "名额分配方法的缺陷"
+    },
+    {
+      "id": "para-00134",
+      "tag": "p",
+      "en": "<p id=\"para-00134\">As we have seen, different apportionment methods can have the same results in some scenarios but different results in others. Citizens of states which receive fewer seats with a particular apportionment method will view the apportionment method as flawed and argue in favor of a different method. This inevitably creates debates regarding the use of one method over another. Methods that favor larger states are likely to be challenged by smaller states, methods that favor smaller states are likely to be challenged by larger states, and methods that violate the quota rule are likely to be challenged by states of any size depending on the circumstances.</p>",
+      "zh": "<p id=\"para-00134\">如我们所见，不同名额分配方法在某些情境下结果相同，在另一些情境下结果不同。采用某种方法时分得较少席位的州民会认为该方法有缺陷，并主张换用别的方法。这必然引发关于选用何种方法的争论。偏爱大州的方法可能受到小州质疑，偏爱小州的方法可能受到大州质疑，而违反配额规则的方法则可能视情形受到任何规模州的质疑。</p>",
+      "text_en": "As we have seen, different apportionment methods can have the same results in some scenarios but different results in others. Citizens of states which receive fewer seats with a particular apportionment method will view the apportionment method as flawed and argue in favor of a different method. This inevitably creates debates regarding the use of one method over another. Methods that favor larger states are likely to be challenged by smaller states, methods that favor smaller states are likely to be challenged by larger states, and methods that violate the quota rule are likely to be challenged by states of any size depending on the circumstances.",
+      "text_zh": "如我们所见，不同名额分配方法在某些情境下结果相同，在另一些情境下结果不同。采用某种方法时分得较少席位的州民会认为该方法有缺陷，并主张换用别的方法。这必然引发关于选用何种方法的争论。偏爱大州的方法可能受到小州质疑，偏爱小州的方法可能受到大州质疑，而违反配额规则的方法则可能视情形受到任何规模州的质疑。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Suppose that the State of Hawaii House of Representatives had 51 representatives, each with their own district. Imagine that redistricting were underway, and the representative districts were to be apportioned to each of five counties based on population. The following table shows the apportionment that would result from the use of the Jefferson, Adams, and Webster methods of apportionment.</p>",
+      "zh": "<p id=\"para-00009\">假设夏威夷州众议院有 51 名议员，每人各有一个选区。设想正在重新划分选区，要按人口把议员选区分配给五个县。下表给出了分别采用杰斐逊法、亚当斯法与韦伯斯特法所得到的分配结果。</p>",
+      "text_en": "Suppose that the State of Hawaii House of Representatives had 51 representatives, each with their own district. Imagine that redistricting were underway, and the representative districts were to be apportioned to each of five counties based on population. The following table shows the apportionment that would result from the use of the Jefferson, Adams, and Webster methods of apportionment.",
+      "text_zh": "假设夏威夷州众议院有 51 名议员，每人各有一个选区。设想正在重新划分选区，要按人口把议员选区分配给五个县。下表给出了分别采用杰斐逊法、亚当斯法与韦伯斯特法所得到的分配结果。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">From the table, you can see that Hawaii, Kalawao, and Maui receive the same number of seats regardless of the method used. However, citizens of Honolulu would likely reject the Adams and Webster methods arguing that they violate the quota rule. Similarly, citizens of Kauai would probably reject the Jefferson method based on the argument that it unfairly favors the larger states. This scenario demonstrates that the Adams and Webster methods violate the quota rule, but the Jefferson method also violates the quota rule at times. <strong>The Hamilton method is the only method that satisfies the quota rule in all scenarios.</strong> It also consistently favors neither larger nor smaller states. Unfortunately, it can have some strange and results in certain circumstances, which you will see in the next section.</p>",
+      "zh": "<p id=\"para-00014\">由表可见，无论采用哪种方法，夏威夷县、卡拉瓦奥县与毛伊县所得席位相同。然而，檀香山居民很可能拒绝亚当斯法与韦伯斯特法，理由是二者违反配额规则。类似地，考艾岛居民可能以不公地偏爱大州为由拒绝杰斐逊法。这一情形表明亚当斯法与韦伯斯特法违反配额规则，但杰斐逊法有时也违反配额规则。<strong>汉密尔顿法是所有情境下唯一满足配额规则的方法。</strong>它也始终不偏向大州或小州。遗憾的是，在某些情形下它会产生一些奇特的结果，你将在下一节看到。</p>",
+      "text_en": "From the table, you can see that Hawaii, Kalawao, and Maui receive the same number of seats regardless of the method used. However, citizens of Honolulu would likely reject the Adams and Webster methods arguing that they violate the quota rule. Similarly, citizens of Kauai would probably reject the Jefferson method based on the argument that it unfairly favors the larger states. This scenario demonstrates that the Adams and Webster methods violate the quota rule, but the Jefferson method also violates the quota rule at times. The Hamilton method is the only method that satisfies the quota rule in all scenarios. It also consistently favors neither larger nor smaller states. Unfortunately, it can have some strange and results in certain circumstances, which you will see in the next section.",
+      "text_zh": "由表可见，无论采用哪种方法，夏威夷县、卡拉瓦奥县与毛伊县所得席位相同。然而，檀香山居民很可能拒绝亚当斯法与韦伯斯特法，理由是二者违反配额规则。类似地，考艾岛居民可能以不公地偏爱大州为由拒绝杰斐逊法。这一情形表明亚当斯法与韦伯斯特法违反配额规则，但杰斐逊法有时也违反配额规则。 汉密尔顿法是所有情境下唯一满足配额规则的方法。 它也始终不偏向大州或小州。遗憾的是，在某些情形下它会产生一些奇特的结果，你将在下一节看到。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Gerrymandering: A Subtle Way to Impact Apportionment</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">杰利蝾螈：影响名额分配的微妙方式</h4>",
+      "text_en": "Gerrymandering: A Subtle Way to Impact Apportionment",
+      "text_zh": "杰利蝾螈：影响名额分配的微妙方式"
+    },
+    {
+      "id": "para-00140",
+      "tag": "p",
+      "en": "<p id=\"para-00140\">In addition to your choice of voting method and your choice of apportionment method, there is another important decision to make which could potentially have a huge impact on the fairness of elections in Imaginaria—the creation of electoral districts. In example above, we imagined that there were 51 state legislators in Hawaii, each representing their own district. But how did the legislators decide on the boundaries for these districts? Typically, boundaries are drawn so that each district has approximately the same number of residents, but the percentage of residents in each district with a particular political affiliation can swing the power from one group to another. When the districts are drawn to impact the power of a political party, ethnic or racial group, or other group, this is called gerrymandering. For example, districts can be drawn so that a particular group is spread thinly across districts, increasing the likelihood that they will not have strong representation.</p>",
+      "zh": "<p id=\"para-00140\">除了选择投票方法与名额分配方法，还有一项重要决定可能极大影响幻想国选举的公平性——选区的划分。上例中，我们设想夏威夷有 51 名州议员，每人代表一个选区。但议员们如何确定这些选区的边界？通常，边界的画法会让每个选区居民数大致相同，但各选区中具有特定政治倾向的居民比例，却可能把权力从一派转到另一派。当选区划分旨在影响某政党、族裔或种族群体及其他群体的权力时，称为杰利蝾螈（gerrymandering）。例如，可以把选区画成让某一群体被稀薄地分散在各选区，从而降低他们获得有力代表的可能性。</p>",
+      "text_en": "In addition to your choice of voting method and your choice of apportionment method, there is another important decision to make which could potentially have a huge impact on the fairness of elections in Imaginaria—the creation of electoral districts. In example above, we imagined that there were 51 state legislators in Hawaii, each representing their own district. But how did the legislators decide on the boundaries for these districts? Typically, boundaries are drawn so that each district has approximately the same number of residents, but the percentage of residents in each district with a particular political affiliation can swing the power from one group to another. When the districts are drawn to impact the power of a political party, ethnic or racial group, or other group, this is called gerrymandering. For example, districts can be drawn so that a particular group is spread thinly across districts, increasing the likelihood that they will not have strong representation.",
+      "text_zh": "除了选择投票方法与名额分配方法，还有一项重要决定可能极大影响幻想国选举的公平性——选区的划分。上例中，我们设想夏威夷有 51 名州议员，每人代表一个选区。但议员们如何确定这些选区的边界？通常，边界的画法会让每个选区居民数大致相同，但各选区中具有特定政治倾向的居民比例，却可能把权力从一派转到另一派。当选区划分旨在影响某政党、族裔或种族群体及其他群体的权力时，称为杰利蝾螈（gerrymandering）。例如，可以把选区画成让某一群体被稀薄地分散在各选区，从而降低他们获得有力代表的可能性。"
+    },
+    {
+      "id": "fig-00027",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00027\"><figure data-id=\"fig-00027\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"An illustration shows a cartoon map of Gerry-Mander in the Boston Gazette Newspaper.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An illustration shows a cartoon map of Gerry-Mander in the Boston Gazette Newspaper.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/26a9a163efaf408fb50b41017ee364d5ac48b95f\" data-media-type=\"image/jpg\" alt=\"An illustration shows a cartoon map of Gerry-Mander in the Boston Gazette Newspaper.\" width=\"3048\" height=\"1715\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/26a9a163efaf408fb50b41017ee364d5ac48b95f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.17</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This cartoon map conveys the idea that the drawing of the map may impact election outcomes. (credit: “The Gerry Mander”/Wikimedia Commons, Public Domain)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00027\"><figure data-id=\"fig-00027\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"An illustration shows a cartoon map of Gerry-Mander in the Boston Gazette Newspaper.\">\n    <button type=\"button\" aria-label=\"放大查看图片：An illustration shows a cartoon map of Gerry-Mander in the Boston Gazette Newspaper.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/26a9a163efaf408fb50b41017ee364d5ac48b95f\" data-media-type=\"image/jpg\" alt=\"An illustration shows a cartoon map of Gerry-Mander in the Boston Gazette Newspaper.\" width=\"3048\" height=\"1715\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/26a9a163efaf408fb50b41017ee364d5ac48b95f\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.17</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">这幅漫画地图传达了选区划分可能影响选举结果的观点。（来源：“The Gerrymander”，公有领域）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.17 This cartoon map conveys the idea that the drawing of the map may impact election outcomes. (credit: “The Gerry Mander”/Wikimedia Commons, Public Domain)",
+      "text_zh": "图 11.17 这幅漫画地图传达了选区划分可能影响选举结果的观点。（来源：“The Gerrymander”，公有领域）"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Jonathan Mattingly</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">乔纳森·马丁利</h4>",
+      "text_en": "Jonathan Mattingly",
+      "text_zh": "乔纳森·马丁利"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four apportionment methods discussed in this section does not use a modified divisor?</div>",
+      "zh": "<div data-type=\"question-stem\">本节讨论的四种名额分配方法中，哪一种不使用修正除数？</div>",
+      "text_en": "Which of the four apportionment methods discussed in this section does not use a modified divisor?",
+      "text_zh": "本节讨论的四种名额分配方法中，哪一种不使用修正除数？"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four apportionment methods discussed in this section satisfies the quota rule?</div>",
+      "zh": "<div data-type=\"question-stem\">本节讨论的四种名额分配方法中，哪一种满足配额规则？</div>",
+      "text_en": "Which of the four apportionment methods discussed in this section satisfies the quota rule?",
+      "text_zh": "本节讨论的四种名额分配方法中，哪一种满足配额规则？"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four apportionment methods discussed in this section is biased toward states with larger populations?</div>",
+      "zh": "<div data-type=\"question-stem\">本节讨论的四种名额分配方法中，哪一种偏向人口较多的州？</div>",
+      "text_en": "Which of the four apportionment methods discussed in this section is biased toward states with larger populations?",
+      "text_zh": "本节讨论的四种名额分配方法中，哪一种偏向人口较多的州？"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four apportionment methods discussed in this section begin the apportionment with a state’s upper quota and adjust down?</div>",
+      "zh": "<div data-type=\"question-stem\">本节讨论的四种名额分配方法中，哪一种从某州的上配额开始分配并向下调整？</div>",
+      "text_en": "Which of the four apportionment methods discussed in this section begin the apportionment with a state’s upper quota and adjust down?",
+      "text_zh": "本节讨论的四种名额分配方法中，哪一种从某州的上配额开始分配并向下调整？"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four apportionment methods discussed in this section begin the apportionment with a state’s lower quota and adjust up?</div>",
+      "zh": "<div data-type=\"question-stem\">本节讨论的四种名额分配方法中，哪一种从某州的下配额开始分配并向上调整？</div>",
+      "text_en": "Which of the four apportionment methods discussed in this section begin the apportionment with a state’s lower quota and adjust up?",
+      "text_zh": "本节讨论的四种名额分配方法中，哪一种从某州的下配额开始分配并向上调整？"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four apportionment methods discussed in this section use traditional rounding?</div>",
+      "zh": "<div data-type=\"question-stem\">本节讨论的四种名额分配方法中，哪一种使用传统四舍五入？</div>",
+      "text_en": "Which of the four apportionment methods discussed in this section use traditional rounding?",
+      "text_zh": "本节讨论的四种名额分配方法中，哪一种使用传统四舍五入？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the change from a standard divisor to a modified divisor tend to change the number of seats for larger or smaller states more?</div>",
+      "zh": "<div data-type=\"question-stem\">从标准除数改为修正除数，对大州还是小州的席位数影响更大？</div>",
+      "text_en": "Does the change from a standard divisor to a modified divisor tend to change the number of seats for larger or smaller states more?",
+      "text_zh": "从标准除数改为修正除数，对大州还是小州的席位数影响更大？"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 11.4 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 11.4 节 练习</span></h3>",
+      "text_en": "Section 11.4 Exercises",
+      "text_zh": "第 11.4 节 练习"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Round the standard quota for each state in Scenario X using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用传统四舍五入法对情境 X 中各州的标准配额取整。求修正配额之和，该和与议席总数之差是多少？</div>",
+      "text_en": "Round the standard quota for each state in Scenario X using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?",
+      "text_zh": "用传统四舍五入法对情境 X 中各州的标准配额取整。求修正配额之和，该和与议席总数之差是多少？"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Round the standard quota for each state in Scenario Y using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用传统四舍五入法对情境 Y 中各州的标准配额取整。求修正配额之和，该和与议席总数之差是多少？</div>",
+      "text_en": "Round the standard quota for each state in Scenario Y using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?",
+      "text_zh": "用传统四舍五入法对情境 Y 中各州的标准配额取整。求修正配额之和，该和与议席总数之差是多少？"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Round the standard quota for each state in Scenario Z using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用传统四舍五入法对情境 Z 中各州的标准配额取整。求修正配额之和，该和与议席总数之差是多少？</div>",
+      "text_en": "Round the standard quota for each state in Scenario Z using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?",
+      "text_zh": "用传统四舍五入法对情境 Z 中各州的标准配额取整。求修正配额之和，该和与议席总数之差是多少？"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the lower quota for each state in Scenario Y. If each state is allocated its lower quota, how many seats remain to be allocated?</div>",
+      "zh": "<div data-type=\"question-stem\">求情境 Y 中各州的下配额。若每州分得其下配额，还剩多少席位待分配？</div>",
+      "text_en": "Find the lower quota for each state in Scenario Y. If each state is allocated its lower quota, how many seats remain to be allocated?",
+      "text_zh": "求情境 Y 中各州的下配额。若每州分得其下配额，还剩多少席位待分配？"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the lower quota for each state in Scenario X. If each state is allocated its lower quota, how many seats remain to be allocated?</div>",
+      "zh": "<div data-type=\"question-stem\">求情境 X 中各州的下配额。若每州分得其下配额，还剩多少席位待分配？</div>",
+      "text_en": "Find the lower quota for each state in Scenario X. If each state is allocated its lower quota, how many seats remain to be allocated?",
+      "text_zh": "求情境 X 中各州的下配额。若每州分得其下配额，还剩多少席位待分配？"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the lower quota for each state in Scenario Z. If each state is allocated its lower quota, how many seats remain to be allocated?</div>",
+      "zh": "<div data-type=\"question-stem\">求情境 Z 中各州的下配额。若每州分得其下配额，还剩多少席位待分配？</div>",
+      "text_en": "Find the lower quota for each state in Scenario Z. If each state is allocated its lower quota, how many seats remain to be allocated?",
+      "text_zh": "求情境 Z 中各州的下配额。若每州分得其下配额，还剩多少席位待分配？"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the upper quota for each state in Scenario X and determine how much the sum of the upper quotas exceeds the house size.</div>",
+      "zh": "<div data-type=\"question-stem\">求情境 X 中各州的上配额，并确定上配额之和比议席总数多多少。</div>",
+      "text_en": "Find the upper quota for each state in Scenario X and determine how much the sum of the upper quotas exceeds the house size.",
+      "text_zh": "求情境 X 中各州的上配额，并确定上配额之和比议席总数多多少。"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the upper quota for each state in Scenario Y and determine how much the sum of the upper quotas exceeds the house size.</div>",
+      "zh": "<div data-type=\"question-stem\">求情境 Y 中各州的上配额，并确定上配额之和比议席总数多多少。</div>",
+      "text_en": "Find the upper quota for each state in Scenario Y and determine how much the sum of the upper quotas exceeds the house size.",
+      "text_zh": "求情境 Y 中各州的上配额，并确定上配额之和比议席总数多多少。"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the upper quota for each state in Scenario Z and determine how much the sum of the upper quotas exceeds the house size.</div>",
+      "zh": "<div data-type=\"question-stem\">求情境 Z 中各州的上配额，并确定上配额之和比议席总数多多少。</div>",
+      "text_en": "Find the upper quota for each state in Scenario Z and determine how much the sum of the upper quotas exceeds the house size.",
+      "text_zh": "求情境 Z 中各州的上配额，并确定上配额之和比议席总数多多少。"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the Hamilton apportionment for Scenario Y.</div>",
+      "zh": "<div data-type=\"question-stem\">确定情境 Y 的汉密尔顿分配结果。</div>",
+      "text_en": "Determine the Hamilton apportionment for Scenario Y.",
+      "text_zh": "确定情境 Y 的汉密尔顿分配结果。"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the Hamilton apportionment for Scenario X.</div>",
+      "zh": "<div data-type=\"question-stem\">确定情境 X 的汉密尔顿分配结果。</div>",
+      "text_en": "Determine the Hamilton apportionment for Scenario X.",
+      "text_zh": "确定情境 X 的汉密尔顿分配结果。"
+    },
+    {
+      "id": "blk-00133",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the Hamilton apportionment for Scenario Z.</div>",
+      "zh": "<div data-type=\"question-stem\">确定情境 Z 的汉密尔顿分配结果。</div>",
+      "text_en": "Determine the Hamilton apportionment for Scenario Z.",
+      "text_zh": "确定情境 Z 的汉密尔顿分配结果。"
+    },
+    {
+      "id": "blk-00135",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the apportionment resulting from method X satisfy the quota rule? Why or why not?</div>",
+      "zh": "<div data-type=\"question-stem\">方法 X 所得分配是否满足配额规则？为什么？</div>",
+      "text_en": "Does the apportionment resulting from method X satisfy the quota rule? Why or why not?",
+      "text_zh": "方法 X 所得分配是否满足配额规则？为什么？"
+    },
+    {
+      "id": "blk-00137",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the apportionment resulting from method Z satisfy the quota rule? Why or why not?</div>",
+      "zh": "<div data-type=\"question-stem\">方法 Z 所得分配是否满足配额规则？为什么？</div>",
+      "text_en": "Does the apportionment resulting from method Z satisfy the quota rule? Why or why not?",
+      "text_zh": "方法 Z 所得分配是否满足配额规则？为什么？"
+    },
+    {
+      "id": "blk-00139",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the apportionment resulting from method Y satisfy the quota rule? Why or why not?</div>",
+      "zh": "<div data-type=\"question-stem\">方法 Y 所得分配是否满足配额规则？为什么？</div>",
+      "text_en": "Does the apportionment resulting from method Y satisfy the quota rule? Why or why not?",
+      "text_zh": "方法 Y 所得分配是否满足配额规则？为什么？"
+    },
+    {
+      "id": "blk-00141",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Modify the standard quota for each state using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用传统四舍五入法调整各州标准配额。求修正配额之和，该和与议席总数之差是多少？</div>",
+      "text_en": "Modify the standard quota for each state using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?",
+      "text_zh": "用传统四舍五入法调整各州标准配额。求修正配额之和，该和与议席总数之差是多少？"
+    },
+    {
+      "id": "blk-00143",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard lower quota for each state. If each state is allocated its lower quota, how many seats remain to be allocated?</div>",
+      "zh": "<div data-type=\"question-stem\">求各州的标准下配额。若每州分得其下配额，还剩多少席位待分配？</div>",
+      "text_en": "Find the standard lower quota for each state. If each state is allocated its lower quota, how many seats remain to be allocated?",
+      "text_zh": "求各州的标准下配额。若每州分得其下配额，还剩多少席位待分配？"
+    },
+    {
+      "id": "blk-00145",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard upper quota for each state and determine how much the sum of the upper quotas exceeds the house size.</div>",
+      "zh": "<div data-type=\"question-stem\">求各州的标准上配额，并确定上配额之和比议席总数多多少。</div>",
+      "text_en": "Find the standard upper quota for each state and determine how much the sum of the upper quotas exceeds the house size.",
+      "text_zh": "求各州的标准上配额，并确定上配额之和比议席总数多多少。"
+    },
+    {
+      "id": "blk-00147",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Hamilton method to apportion the artifacts.</div>",
+      "zh": "<div data-type=\"question-stem\">用汉密尔顿法分配这些文物。</div>",
+      "text_en": "Use the Hamilton method to apportion the artifacts.",
+      "text_zh": "用汉密尔顿法分配这些文物。"
+    },
+    {
+      "id": "blk-00149",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified lower quota for each state using a modified divisor of 2,000. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 2,000 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified lower quota for each state using a modified divisor of 2,000. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 2,000 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00151",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified lower quota for each state using a modified divisor of 2,100. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 2,100 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified lower quota for each state using a modified divisor of 2,100. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 2,100 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00153",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Jefferson method to apportion the artifacts. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.</div>",
+      "zh": "<div data-type=\"question-stem\">用杰斐逊法分配这些文物。判断是否需要调整除数；若需要，给出修正除数的值。</div>",
+      "text_en": "Use the Jefferson method to apportion the artifacts. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.",
+      "text_zh": "用杰斐逊法分配这些文物。判断是否需要调整除数；若需要，给出修正除数的值。"
+    },
+    {
+      "id": "blk-00155",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the Jefferson method result in an apportionment that satisfies or violates the quota rule in this scenario?</div>",
+      "zh": "<div data-type=\"question-stem\">在此情境下，杰斐逊法所得分配满足还是违反配额规则？</div>",
+      "text_en": "Does the Jefferson method result in an apportionment that satisfies or violates the quota rule in this scenario?",
+      "text_zh": "在此情境下，杰斐逊法所得分配满足还是违反配额规则？"
+    },
+    {
+      "id": "blk-00157",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified upper quota for each state using a modified divisor of 2,250. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 2,250 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified upper quota for each state using a modified divisor of 2,250. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 2,250 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00159",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified upper quota for each state using a modified divisor of 2,150. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 2,150 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified upper quota for each state using a modified divisor of 2,150. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 2,150 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00161",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Adams method to apportion the artifacts. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.</div>",
+      "zh": "<div data-type=\"question-stem\">用亚当斯法分配这些文物。判断是否需要调整除数；若需要，给出修正除数的值。</div>",
+      "text_en": "Use the Adams method to apportion the artifacts. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.",
+      "text_zh": "用亚当斯法分配这些文物。判断是否需要调整除数；若需要，给出修正除数的值。"
+    },
+    {
+      "id": "blk-00163",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the Adams method result in an apportionment that satisfies or violates the quota rule in this scenario?</div>",
+      "zh": "<div data-type=\"question-stem\">在此情境下，亚当斯法所得分配满足还是违反配额规则？</div>",
+      "text_en": "Does the Adams method result in an apportionment that satisfies or violates the quota rule in this scenario?",
+      "text_zh": "在此情境下，亚当斯法所得分配满足还是违反配额规则？"
+    },
+    {
+      "id": "blk-00165",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which method of apportionment, Jefferson or Adams, is a resident of Birnin T'Chaka likely to prefer? Justify your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">伯宁·特查卡（Birnin T'Chaka）的居民更可能偏好杰斐逊法还是亚当斯法？说明理由。</div>",
+      "text_en": "Which method of apportionment, Jefferson or Adams, is a resident of Birnin T'Chaka likely to prefer? Justify your answer.",
+      "text_zh": "伯宁·特查卡（Birnin T'Chaka）的居民更可能偏好杰斐逊法还是亚当斯法？说明理由。"
+    },
+    {
+      "id": "blk-00167",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Webster method to apportion the artifacts. Determine whether it is necessary to modify the divisor. If so,indicate the value of the modified divisor.</div>",
+      "zh": "<div data-type=\"question-stem\">用韦伯斯特法分配这些文物。判断是否需要调整除数；若需要，给出修正除数的值。</div>",
+      "text_en": "Use the Webster method to apportion the artifacts. Determine whether it is necessary to modify the divisor. If so,indicate the value of the modified divisor.",
+      "text_zh": "用韦伯斯特法分配这些文物。判断是否需要调整除数；若需要，给出修正除数的值。"
+    },
+    {
+      "id": "blk-00169",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the Webster method result in an apportionment that satisfies or violates the quota rule in this scenario?</div>",
+      "zh": "<div data-type=\"question-stem\">在此情境下，韦伯斯特法所得分配满足还是违反配额规则？</div>",
+      "text_en": "Does the Webster method result in an apportionment that satisfies or violates the quota rule in this scenario?",
+      "text_zh": "在此情境下，韦伯斯特法所得分配满足还是违反配额规则？"
+    },
+    {
+      "id": "blk-00171",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Which of the four methods of apportionment from this section (Hamilton, Jefferson, Adams, or Webster) are the residents of Birnin S'Yan likely to prefer? Justify your answer.</div>",
+      "zh": "<div data-type=\"question-stem\">本节四种名额分配方法（汉密尔顿、杰斐逊、亚当斯或韦伯斯特）中，伯宁·西扬（Birnin S'Yan）的居民最可能偏好哪一种？说明理由。</div>",
+      "text_en": "Which of the four methods of apportionment from this section (Hamilton, Jefferson, Adams, or Webster) are the residents of Birnin S'Yan likely to prefer? Justify your answer.",
+      "text_zh": "本节四种名额分配方法（汉密尔顿、杰斐逊、亚当斯或韦伯斯特）中，伯宁·西扬（Birnin S'Yan）的居民最可能偏好哪一种？说明理由。"
+    },
+    {
+      "id": "blk-00173",
+      "tag": "p",
+      "en": "<p>Children from five families—the Chorro family, the Eswaran family, the Javernick family, the Lahde family, and the Stolly family—joined a town Easter egg hunt. When they returned with their baskets, they had 827 eggs! They decided to share their eggs amongst the families based on the number of children in each family. Use the population and standard quota information in the table below for the following exercises.</p>",
+      "zh": "<p>来自五个家庭——乔罗家、埃斯瓦兰家、雅弗尼克家、拉赫德家与斯托利家的孩子参加了全镇复活节找彩蛋活动。他们提着篮子回来时，一共找到 827 个彩蛋！他们决定按每家孩子人数在几家之间分配彩蛋。以下练习请使用下表中的人口与标准配额信息。</p>",
+      "text_en": "Children from five families—the Chorro family, the Eswaran family, the Javernick family, the Lahde family, and the Stolly family—joined a town Easter egg hunt. When they returned with their baskets, they had 827 eggs! They decided to share their eggs amongst the families based on the number of children in each family. Use the population and standard quota information in the table below for the following exercises.",
+      "text_zh": "来自五个家庭——乔罗家、埃斯瓦兰家、雅弗尼克家、拉赫德家与斯托利家的孩子参加了全镇复活节找彩蛋活动。他们提着篮子回来时，一共找到 827 个彩蛋！他们决定按每家孩子人数在几家之间分配彩蛋。以下练习请使用下表中的人口与标准配额信息。"
+    },
+    {
+      "id": "blk-00177",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Modify the standard quota for each state using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用传统四舍五入法调整各州标准配额。求修正配额之和，该和与议席总数之差是多少？</div>",
+      "text_en": "Modify the standard quota for each state using traditional rounding. Find the sum of the modified quotas. What is the difference between the sum and the house size?",
+      "text_zh": "用传统四舍五入法调整各州标准配额。求修正配额之和，该和与议席总数之差是多少？"
+    },
+    {
+      "id": "blk-00179",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard lower quota for each state. If each state is allocated its lower quota, how many seats remain to be allocated?</div>",
+      "zh": "<div data-type=\"question-stem\">求各州的标准下配额。若每州分得其下配额，还剩多少席位待分配？</div>",
+      "text_en": "Find the standard lower quota for each state. If each state is allocated its lower quota, how many seats remain to be allocated?",
+      "text_zh": "求各州的标准下配额。若每州分得其下配额，还剩多少席位待分配？"
+    },
+    {
+      "id": "blk-00181",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard upper quota for each state, and determine how much the sum of the upper quotas exceeds the house size.</div>",
+      "zh": "<div data-type=\"question-stem\">求各州的标准上配额，并确定上配额之和比议席总数多多少。</div>",
+      "text_en": "Find the standard upper quota for each state, and determine how much the sum of the upper quotas exceeds the house size.",
+      "text_zh": "求各州的标准上配额，并确定上配额之和比议席总数多多少。"
+    },
+    {
+      "id": "blk-00183",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Hamilton method to apportion the Easter eggs.</div>",
+      "zh": "<div data-type=\"question-stem\">用汉密尔顿法分配复活节彩蛋。</div>",
+      "text_en": "Use the Hamilton method to apportion the Easter eggs.",
+      "text_zh": "用汉密尔顿法分配复活节彩蛋。"
+    },
+    {
+      "id": "blk-00185",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified lower quota for each state using a modified divisor of 0.01800. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 0.01800 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified lower quota for each state using a modified divisor of 0.01800. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 0.01800 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00187",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified lower quota for each state using a modified divisor of 0.01810. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 0.01810 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified lower quota for each state using a modified divisor of 0.01810. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 0.01810 求各州的修正下配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00189",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Jefferson method to apportion the Easter eggs. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.</div>",
+      "zh": "<div data-type=\"question-stem\">用杰斐逊法分配复活节彩蛋。判断是否需要调整除数；若需要，给出修正除数的值。</div>",
+      "text_en": "Use the Jefferson method to apportion the Easter eggs. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.",
+      "text_zh": "用杰斐逊法分配复活节彩蛋。判断是否需要调整除数；若需要，给出修正除数的值。"
+    },
+    {
+      "id": "blk-00191",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the Jefferson method result in an apportionment that satisfies or violates the quota rule in this scenario?</div>",
+      "zh": "<div data-type=\"question-stem\">在此情境下，杰斐逊法所得分配满足还是违反配额规则？</div>",
+      "text_en": "Does the Jefferson method result in an apportionment that satisfies or violates the quota rule in this scenario?",
+      "text_zh": "在此情境下，杰斐逊法所得分配满足还是违反配额规则？"
+    },
+    {
+      "id": "blk-00193",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified upper quota for each state using a modified divisor of 0.0182. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 0.0182 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified upper quota for each state using a modified divisor of 0.0182. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 0.0182 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00195",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the modified upper quota for each state using a modified divisor of 0.01816. Is the sum of the modified quotas too high, too low, or equal to the house size?</div>",
+      "zh": "<div data-type=\"question-stem\">用修正除数 0.01816 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？</div>",
+      "text_en": "Find the modified upper quota for each state using a modified divisor of 0.01816. Is the sum of the modified quotas too high, too low, or equal to the house size?",
+      "text_zh": "用修正除数 0.01816 求各州的修正上配额。修正配额之和是过高、过低还是等于议席总数？"
+    },
+    {
+      "id": "blk-00197",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Adams method to apportion the Easter eggs. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.</div>",
+      "zh": "<div data-type=\"question-stem\">用亚当斯法分配复活节彩蛋。判断是否需要调整除数；若需要，给出修正除数的值。</div>",
+      "text_en": "Use the Adams method to apportion the Easter eggs. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.",
+      "text_zh": "用亚当斯法分配复活节彩蛋。判断是否需要调整除数；若需要，给出修正除数的值。"
+    },
+    {
+      "id": "blk-00199",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the Adams method result in an apportionment that satisfies or violates the quota rule in this scenario?</div>",
+      "zh": "<div data-type=\"question-stem\">在此情境下，亚当斯法所得分配满足还是违反配额规则？</div>",
+      "text_en": "Does the Adams method result in an apportionment that satisfies or violates the quota rule in this scenario?",
+      "text_zh": "在此情境下，亚当斯法所得分配满足还是违反配额规则？"
+    },
+    {
+      "id": "blk-00201",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the Webster method to apportion the Easter eggs. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.</div>",
+      "zh": "<div data-type=\"question-stem\">用韦伯斯特法分配复活节彩蛋。判断是否需要调整除数；若需要，给出修正除数的值。</div>",
+      "text_en": "Use the Webster method to apportion the Easter eggs. Determine whether it is necessary to modify the divisor. If so, indicate the value of the modified divisor.",
+      "text_zh": "用韦伯斯特法分配复活节彩蛋。判断是否需要调整除数；若需要，给出修正除数的值。"
+    },
+    {
+      "id": "blk-00203",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does the Webster method result in an apportionment that satisfies or violates the quota rule in this scenario?</div>",
+      "zh": "<div data-type=\"question-stem\">在此情境下，韦伯斯特法所得分配满足还是违反配额规则？</div>",
+      "text_en": "Does the Webster method result in an apportionment that satisfies or violates the quota rule in this scenario?",
+      "text_zh": "在此情境下，韦伯斯特法所得分配满足还是违反配额规则？"
+    },
+    {
+      "id": "blk-00205",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Hamilton’s Method</div>",
+      "zh": "<div data-type=\"question-stem\">汉密尔顿法</div>",
+      "text_en": "Hamilton’s Method",
+      "text_zh": "汉密尔顿法"
+    },
+    {
+      "id": "blk-00207",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Jefferson’s Method</div>",
+      "zh": "<div data-type=\"question-stem\">杰斐逊法</div>",
+      "text_en": "Jefferson’s Method",
+      "text_zh": "杰斐逊法"
+    },
+    {
+      "id": "blk-00209",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Adams's Method</div>",
+      "zh": "<div data-type=\"question-stem\">亚当斯法</div>",
+      "text_en": "Adams's Method",
+      "text_zh": "亚当斯法"
+    },
+    {
+      "id": "blk-00211",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Webster’s Method</div>",
+      "zh": "<div data-type=\"question-stem\">韦伯斯特法</div>",
+      "text_en": "Webster’s Method",
+      "text_zh": "韦伯斯特法"
+    },
+    {
+      "id": "blk-00213",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Notice that the apportionments found in questions 46, 47, 48, and 49 all satisfy the quota rule. Does this contradict the statement, “The Jefferson, Adams, and Webster methods of apportionment all violate the quota rule”? Why or why not?</div>",
+      "zh": "<div data-type=\"question-stem\">注意，第 46、47、48、49 题所得分配都满足配额规则。这是否与“杰斐逊法、亚当斯法与韦伯斯特法都违反配额规则”的说法矛盾？为什么？</div>",
+      "text_en": "Notice that the apportionments found in questions 46, 47, 48, and 49 all satisfy the quota rule. Does this contradict the statement, “The Jefferson, Adams, and Webster methods of apportionment all violate the quota rule”? Why or why not?",
+      "text_zh": "注意，第 46、47、48、49 题所得分配都满足配额规则。这是否与“杰斐逊法、亚当斯法与韦伯斯特法都违反配额规则”的说法矛盾？为什么？"
+    }
+  ]
+}

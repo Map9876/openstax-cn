@@ -1,0 +1,727 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "11-3-standard-divisors-standard-quotas-and-the-apportionment-problem",
+  "title": {
+    "en": "11.3 Standard Divisors, Standard Quotas, and the Apportionment Problem",
+    "zh": "标准除数、标准配额与名额分配问题"
+  },
+  "chapter": "",
+  "chapter_title": "11 Voting and Apportionment",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/11-3-standard-divisors-standard-quotas-and-the-apportionment-problem",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-3-standard-divisors-standard-quotas-and-the-apportionment-problem",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.3 Standard Divisors, Standard Quotas, and the Apportionment Problem</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.3 标准除数、标准配额与名额分配问题</span></h2>",
+      "text_en": " 11.3 Standard Divisors, Standard Quotas, and the Apportionment Problem",
+      "text_zh": "11.3 标准除数、标准配额与名额分配问题"
+    },
+    {
+      "id": "page_08e5606c-6301-4b4e-8f81-8f44b64d21cc_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_08e5606c-6301-4b4e-8f81-8f44b64d21cc_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Standard Divisors, Standard Quotas, and the Apportionment Problem</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_08e5606c-6301-4b4e-8f81-8f44b64d21cc_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">11.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">标准除数、标准配额与名额分配问题</span></h2>",
+      "text_en": "11.3 Standard Divisors, Standard Quotas, and the Apportionment Problem",
+      "text_zh": "11.3 标准除数、标准配额与名额分配问题"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A photo shows a cake with one slice cut out and placed on a plate.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A photo shows a cake with one slice cut out and placed on a plate.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3de1add16d09148d11f88d7f6981e49de00c103e\" data-media-type=\"image/png\" alt=\"A photo shows a cake with one slice cut out and placed on a plate.\" width=\"800\" height=\"542\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3de1add16d09148d11f88d7f6981e49de00c103e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">11.15</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Every person at a party gets their fair slice of the cake. (credit: “apple spice cake” by Mark Bonica/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A photo shows a cake with one slice cut out and placed on a plate.\">\n    <button type=\"button\" aria-label=\"放大查看图片：A photo shows a cake with one slice cut out and placed on a plate.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3de1add16d09148d11f88d7f6981e49de00c103e\" data-media-type=\"image/png\" alt=\"A photo shows a cake with one slice cut out and placed on a plate.\" width=\"800\" height=\"542\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3de1add16d09148d11f88d7f6981e49de00c103e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">11.15</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">聚会的每个人都分到公平的一块蛋糕。（来源：“apple spice cake”，作者 Mark Bonica/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 11.15 Every person at a party gets their fair slice of the cake. (credit: “apple spice cake” by Mark Bonica/Flickr, CC BY 2.0)",
+      "text_zh": "图 11.15 聚会的每个人都分到公平的一块蛋糕。（来源：“apple spice cake”，作者 Mark Bonica/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Analyze the apportionment problem and applications to representation.</li>\n    <li>Evaluate applications of standard divisors.</li>\n    <li>Evaluate applications of standard quotas.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\"><li>分析名额分配问题及其在代议制中的应用。</li><li>评估标准除数的应用。</li><li>评估标准配额的应用。</li></ol>",
+      "text_en": "Analyze the apportionment problem and applications to representation. Evaluate applications of standard divisors. Evaluate applications of standard quotas.",
+      "text_zh": "分析名额分配问题及其在代议制中的应用。 评估标准除数的应用。 评估标准配额的应用。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Apportionment Problem</h3>",
+      "zh": "<h3 data-type=\"title\">名额分配问题</h3>",
+      "text_en": "The Apportionment Problem",
+      "text_zh": "名额分配问题"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In the new democracy of Imaginaria, there are four states: Fictionville, Pretendstead, Illusionham, and Mythbury. Each state will have representatives in the Imaginarian Legislature. You might now have an agreement on which voting method your citizens will use to elect representatives. However, before that process can even begin, you must decided on how many representatives each state will receive. This decision will present its own challenges.</p>",
+      "zh": "<p id=\"para-00002\">在新建立的幻想国民主制度中，有四个州：虚构镇（Fictionville）、假装城（Pretendstead）、幻象郡（Illusionham）与神话堡（Mythbury）。每个州都将在幻想国立法机构中拥有代表。现在你们或许已就公民选举代表所用的投票方法达成一致。然而，在这一过程开始之前，必须先决定每个州能获得多少名代表。这个决定本身就会带来挑战。</p>",
+      "text_en": "In the new democracy of Imaginaria, there are four states: Fictionville, Pretendstead, Illusionham, and Mythbury. Each state will have representatives in the Imaginarian Legislature. You might now have an agreement on which voting method your citizens will use to elect representatives. However, before that process can even begin, you must decided on how many representatives each state will receive. This decision will present its own challenges.",
+      "text_zh": "在新建立的幻想国民主制度中，有四个州：虚构镇（Fictionville）、假装城（Pretendstead）、幻象郡（Illusionham）与神话堡（Mythbury）。每个州都将在幻想国立法机构中拥有代表。现在你们或许已就公民选举代表所用的投票方法达成一致。然而，在这一过程开始之前，必须先决定每个州能获得多少名代表。这个决定本身就会带来挑战。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">When sharing your birthday cake, it’s only fair that everyone gets the same portion size, right? You were portioning the cake by dividing it up equally and giving everyone a slice. A great thing about cake is that you can slice it any way you want, but how do you <span data-type=\"term\" id=\"term-0001\" group-by=\"a\">apportion</span>, or divide and distribute, items that can't be sliced? Suppose that you have a box of 16 Ring Pops™, gem-shaped lollipops on a plastic ring. You are going to share the box with four other kids. Dividing the 16 Ring Pops™ among the group of five leads to a problem; after each person in the group gets three Ring Pops™, there is still one left! Who gets the last one? The <span data-type=\"term\" id=\"term-0002\" group-by=\"a\">apportionment problem</span> is how to fairly divide, or apportion, available resources that must be distributed to the recipients in whole, not fractional, parts.</p>",
+      "zh": "<p id=\"para-00003\">分生日蛋糕时，人人分到相同大小的份额才公平，对吧？你是把蛋糕等分，给每人一块。蛋糕的好处是可以任意切分，但对于不能切分的物品，该如何<span data-type=\"term\" id=\"term-0001\" group-by=\"a\">分配</span>，即划分并分发呢？假设有一盒 16 个 Ring Pops™ 环形棒棒糖，你要和另外四个孩子一起分享。把 16 个棒棒糖分给五个人会遇到难题：每人分到三个后，还剩一个！最后一个归谁？<span data-type=\"term\" id=\"term-0002\" group-by=\"a\">名额分配问题</span>指的是如何把必须以整体（而非分数）形式分发给接收者的可用资源公平地划分或分配。</p>",
+      "text_en": "When sharing your birthday cake, it’s only fair that everyone gets the same portion size, right? You were portioning the cake by dividing it up equally and giving everyone a slice. A great thing about cake is that you can slice it any way you want, but how do you apportion , or divide and distribute, items that can't be sliced? Suppose that you have a box of 16 Ring Pops™, gem-shaped lollipops on a plastic ring. You are going to share the box with four other kids. Dividing the 16 Ring Pops™ among the group of five leads to a problem; after each person in the group gets three Ring Pops™, there is still one left! Who gets the last one? The apportionment problem is how to fairly divide, or apportion, available resources that must be distributed to the recipients in whole, not fractional, parts.",
+      "text_zh": "分生日蛋糕时，人人分到相同大小的份额才公平，对吧？你是把蛋糕等分，给每人一块。蛋糕的好处是可以任意切分，但对于不能切分的物品，该如何 分配 ，即划分并分发呢？假设有一盒 16 个 Ring Pops™ 环形棒棒糖，你要和另外四个孩子一起分享。把 16 个棒棒糖分给五个人会遇到难题：每人分到三个后，还剩一个！最后一个归谁？ 名额分配问题 指的是如何把必须以整体（而非分数）形式分发给接收者的可用资源公平地划分或分配。"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">The apportionment problem applies to many aspects of life, including the representatives in the Imaginarian legislature. The table below provides a short list of examples of resources that must be apportioned in whole parts, and the recipients of those resources.</p>",
+      "zh": "<p id=\"para-00006\">名额分配问题适用于生活的许多方面，包括幻想国立法机构的代表席位。下表简要列出了若干必须以整体分配的资源及其接收者。</p>",
+      "text_en": "The apportionment problem applies to many aspects of life, including the representatives in the Imaginarian legislature. The table below provides a short list of examples of resources that must be apportioned in whole parts, and the recipients of those resources.",
+      "text_zh": "名额分配问题适用于生活的许多方面，包括幻想国立法机构的代表席位。下表简要列出了若干必须以整体分配的资源及其接收者。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Fair division of a resource is not necessarily equal division of the resource like when distributing cake slices. When distributing airport terminals amongst airlines, there are many factors to consider such as the size of the airline, the number and types of aircraft they have, and the demand for the service. In most cases, fairness is defined as being <span data-type=\"term\" id=\"term-0003\" group-by=\"p\">proportional</span>; two quantities are proportional if they have the same relative size. In the case of the Covid-19 vaccine, the expectation would be that countries with larger populations get more doses of the vaccine. In the Imaginarian legislature, the expectation may be that the states with larger populations will receive the larger number of representatives. This concept is referred to as a <span data-type=\"term\" id=\"term-0004\" group-by=\"p\">part-to-part ratio</span>.</p>",
+      "zh": "<p id=\"para-00007\">资源的公平分配不一定是等量分配，比如分蛋糕时是等量的。在把机场航站楼分配给航空公司时，需要考虑许多因素，如公司规模、飞机数量与机型以及服务需求。多数情况下，公平被定义为<span data-type=\"term\" id=\"term-0003\" group-by=\"p\">成比例的</span>：若两个量具有相同的相对大小，则二者成比例。以新冠疫苗为例，人们预期人口更多的国家获得更多剂疫苗；在幻想国立法机构中，人们可能预期人口更多的州获得更多代表席位。这一概念称为<span data-type=\"term\" id=\"term-0004\" group-by=\"p\">部分对部分比率</span>。</p>",
+      "text_en": "Fair division of a resource is not necessarily equal division of the resource like when distributing cake slices. When distributing airport terminals amongst airlines, there are many factors to consider such as the size of the airline, the number and types of aircraft they have, and the demand for the service. In most cases, fairness is defined as being proportional ; two quantities are proportional if they have the same relative size. In the case of the Covid-19 vaccine, the expectation would be that countries with larger populations get more doses of the vaccine. In the Imaginarian legislature, the expectation may be that the states with larger populations will receive the larger number of representatives. This concept is referred to as a part-to-part ratio .",
+      "text_zh": "资源的公平分配不一定是等量分配，比如分蛋糕时是等量的。在把机场航站楼分配给航空公司时，需要考虑许多因素，如公司规模、飞机数量与机型以及服务需求。多数情况下，公平被定义为 成比例的 ：若两个量具有相同的相对大小，则二者成比例。以新冠疫苗为例，人们预期人口更多的国家获得更多剂疫苗；在幻想国立法机构中，人们可能预期人口更多的州获得更多代表席位。这一概念称为 部分对部分比率 。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">Suppose that a supermarket has a special on pies, two for $5. The first customer purchases four pies for $10, and the second customer purchases eight pies for $20. The dollar to pie ratio for the first customer is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span> and the dollar to pie ratio for the second customer is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span>. So, the dollar to pie ratio is constant. Although the customers do not spend the same amount of money, the amount each spent was proportional to the number of pies purchased.</p>",
+      "zh": "<p id=\"para-00010\">假设超市促销馅饼，5 美元两个。第一位顾客花 10 美元买了四个，第二位顾客花 20 美元买了八个。第一位顾客的美元与馅饼之比为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span>，第二位为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span>。因此美元与馅饼之比是常数。尽管两位顾客花费不同，但各自的花费与所购馅饼数量成比例。</p>",
+      "text_en": "Suppose that a supermarket has a special on pies, two for $5. The first customer purchases four pies for $10, and the second customer purchases eight pies for $20. The dollar to pie ratio for the first customer is 10 dollars 4 pies = 2.5 dollars per pie 10 dollars 4 pies = 2.5 dollars per pie and the dollar to pie ratio for the second customer is 20 dollars 5 pies = 2.5 dollars per pie 20 dollars 5 pies = 2.5 dollars per pie . So, the dollar to pie ratio is constant. Although the customers do not spend the same amount of money, the amount each spent was proportional to the number of pies purchased.",
+      "text_zh": "假设超市促销馅饼，5 美元两个。第一位顾客花 10 美元买了四个，第二位顾客花 20 美元买了八个。第一位顾客的美元与馅饼之比为 10 dollars 4 pies = 2.5 dollars per pie 10 dollars 4 pies = 2.5 dollars per pie ，第二位为 20 dollars 5 pies = 2.5 dollars per pie 20 dollars 5 pies = 2.5 dollars per pie 。因此美元与馅饼之比是常数。尽管两位顾客花费不同，但各自的花费与所购馅饼数量成比例。"
+    },
+    {
+      "id": "para-00079",
+      "tag": "p",
+      "en": "<p id=\"para-00079\">Now suppose that the supermarket changed the special to $5 for the first pie, and $2 for each additional pie. In that case, four pies would cost <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>3</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>11</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>3</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>11</mn></mrow></annotation-xml></semantics></math></span>, while 8 pies would cost <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>7</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>19</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>7</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>19</mn></mrow></annotation-xml></semantics></math></span>. The dollar to pie ratios would be <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>11</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.75</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>11</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.75</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>19</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>8</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.375</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>19</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>8</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.375</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span>, respectively. This special does not result in a constant part to part ratio. The dollars spent are not proportional to the number of pies purchased.</p>",
+      "zh": "<p id=\"para-00079\">现在假设超市改为第一个馅饼 5 美元，之后每个 2 美元。那样四个馅饼要花<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>3</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>11</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>3</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>11</mn></mrow></annotation-xml></semantics></math></span>，八个馅饼要花<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>7</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>19</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>$</mtext><mn>5</mn><mo>+</mo><mn>7</mn><mrow><mo>(</mo><mrow><mtext>$</mtext><mn>2</mn></mrow><mo>)</mo></mrow><mo>=</mo><mtext>$</mtext><mn>19</mn></mrow></annotation-xml></semantics></math></span>。美元与馅饼之比分别为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>11</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.75</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>11</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.75</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span>和<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>19</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>8</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.375</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>19</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow><mrow><mn>8</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.375</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span>。该促销不产生恒定的部分对部分比率，花费与所购馅饼数量不成比例。</p>",
+      "text_en": "Now suppose that the supermarket changed the special to $5 for the first pie, and $2 for each additional pie. In that case, four pies would cost $ 5 + 3 ( $ 2 ) = $ 11 $ 5 + 3 ( $ 2 ) = $ 11 , while 8 pies would cost $ 5 + 7 ( $ 2 ) = $ 19 $ 5 + 7 ( $ 2 ) = $ 19 . The dollar to pie ratios would be 11 dollars 4 pies = 2.75 dollars per pie 11 dollars 4 pies = 2.75 dollars per pie and 19 dollars 8 pies = 2.375 dollars per pie 19 dollars 8 pies = 2.375 dollars per pie , respectively. This special does not result in a constant part to part ratio. The dollars spent are not proportional to the number of pies purchased.",
+      "text_zh": "现在假设超市改为第一个馅饼 5 美元，之后每个 2 美元。那样四个馅饼要花 $ 5 + 3 ( $ 2 ) = $ 11 $ 5 + 3 ( $ 2 ) = $ 11 ，八个馅饼要花 $ 5 + 7 ( $ 2 ) = $ 19 $ 5 + 7 ( $ 2 ) = $ 19 。美元与馅饼之比分别为 11 dollars 4 pies = 2.75 dollars per pie 11 dollars 4 pies = 2.75 dollars per pie 和 19 dollars 8 pies = 2.375 dollars per pie 19 dollars 8 pies = 2.375 dollars per pie 。该促销不产生恒定的部分对部分比率，花费与所购馅饼数量不成比例。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\"><a href=\"https://openstax.org/r/ratios_proportions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to What Is a Ratio?\">What Is a Ratio?</a></p>",
+      "zh": "<p id=\"para-00014\">什么是比率？</p>",
+      "text_en": "What Is a Ratio?",
+      "text_zh": "什么是比率？"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Ratio of Faculty to Students at a College</h4>",
+      "zh": "<h4 data-type=\"title\">某学院教师与学生之比</h4>",
+      "text_en": "Ratio of Faculty to Students at a College",
+      "text_zh": "某学院教师与学生之比"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">The following table provides a comparison of the number of faculty members in each department at a particular college to the student head count in that department and the number of class sections in that department in the Spring semester. Use this information to answer the questions.</p>",
+      "zh": "<p id=\"para-00016\">下表比较了某学院春季学期各系的教师人数、该系学生人数与班级数。利用这些信息回答问题。</p>",
+      "text_en": "The following table provides a comparison of the number of faculty members in each department at a particular college to the student head count in that department and the number of class sections in that department in the Spring semester. Use this information to answer the questions.",
+      "text_zh": "下表比较了某学院春季学期各系的教师人数、该系学生人数与班级数。利用这些信息回答问题。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>Determine the ratios for each department: S to C, C to T, S to T, F to P</li>\n    <li>What are the units of the ratios that you found?</li>\n    <li>Which of these pairs, if any, has a constant part to part ratio? State the ratio.</li>\n    <li>Does it appear that the total number of faculty positions were allocated to each department based on student head count, the number of class sections, or neither? Justify your answer.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\"><li>求各系的比率：S 对 C、C 对 T、S 对 T、F 对 P。</li><li>你所求比率的单位是什么？</li><li>这些配对中（如有）哪一对具有恒定的部分对部分比率？写出该比率。</li><li>各系教师岗位总数看起来是按学生人数、班级数分配，还是两者都不是？说明理由。</li></ol>",
+      "text_en": "Determine the ratios for each department: S to C, C to T, S to T, F to P What are the units of the ratios that you found? Which of these pairs, if any, has a constant part to part ratio? State the ratio. Does it appear that the total number of faculty positions were allocated to each department based on student head count, the number of class sections, or neither? Justify your answer.",
+      "text_zh": "求各系的比率：S 对 C、C 对 T、S 对 T、F 对 P。 你所求比率的单位是什么？ 这些配对中（如有）哪一对具有恒定的部分对部分比率？写出该比率。 各系教师岗位总数看起来是按学生人数、班级数分配，还是两者都不是？说明理由。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">There are some useful relationships between quantities that are proportional to each other. When there is a constant ratio between two quantities, the one quantity can be found by multiplying the other by that ratio. Remember the supermarket special on pies, 2 pies for $5? The ratio of dollars to pies is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace>\n    <mtext>dollars</mtext></mrow><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace>\n    <mtext>dollars</mtext></mrow><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span> and the ratio of pies to dollars is<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mfrac><mo>=</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mfrac><mo>=</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext></mrow></annotation-xml></semantics></math></span>. These two values are reciprocals of each other, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>2.5</mn></mrow></mfrac><mo>=</mo><mn>0.4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>2.5</mn></mrow></mfrac><mo>=</mo><mn>0.4</mn></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>0.4</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>0.4</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn></mrow></annotation-xml></semantics></math></span>. This means that multiplying by one has the same effect as dividing by the other. This also means that knowing either constant ratio allows us to calculate the price given the number of pies. To find the cost of 20 pies, multiply by the ratio of dollars to pies or divide by the ratio of pies to dollars.</p>",
+      "zh": "<p id=\"para-00019\">彼此成比例的量之间有一些有用的关系。当两个量之间存在恒定比率时，可用另一个量乘以该比率求出其中一个量。还记得超市 5 美元两个馅饼的促销吗？美元对馅饼的比率为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace>\n    <mtext>dollars</mtext></mrow><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace>\n    <mtext>dollars</mtext></mrow><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow></mfrac><mo>=</mo><mn>2.5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext></mrow></annotation-xml></semantics></math></span>，馅饼对美元的比率为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mfrac><mo>=</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>2</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mfrac><mo>=</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext></mrow></annotation-xml></semantics></math></span>。这两个值互为倒数：<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>2.5</mn></mrow></mfrac><mo>=</mo><mn>0.4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>2.5</mn></mrow></mfrac><mo>=</mo><mn>0.4</mn></mrow></annotation-xml></semantics></math></span>与<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mn>1</mn><mrow><mn>0.4</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mn>1</mn><mrow><mn>0.4</mn></mrow></mfrac><mo>=</mo><mn>2.5</mn></mrow></annotation-xml></semantics></math></span>。这意味着乘以其中一个与除以另一个效果相同。因此，知道任一恒定比率，就能在给定馅饼数量时算出价格。要求 20 个馅饼的价格，可乘以美元对馅饼的比率，或除以馅饼对美元的比率。</p>",
+      "text_en": "There are some useful relationships between quantities that are proportional to each other. When there is a constant ratio between two quantities, the one quantity can be found by multiplying the other by that ratio. Remember the supermarket special on pies, 2 pies for $5? The ratio of dollars to pies is 5 dollars 2 pies = 2.5 dollars per pie 5 dollars 2 pies = 2.5 dollars per pie and the ratio of pies to dollars is 2 pies 5 dollars = 0.4 pies per dollar 2 pies 5 dollars = 0.4 pies per dollar . These two values are reciprocals of each other, 1 2.5 = 0.4 1 2.5 = 0.4 and 1 0.4 = 2.5 1 0.4 = 2.5 . This means that multiplying by one has the same effect as dividing by the other. This also means that knowing either constant ratio allows us to calculate the price given the number of pies. To find the cost of 20 pies, multiply by the ratio of dollars to pies or divide by the ratio of pies to dollars.",
+      "text_zh": "彼此成比例的量之间有一些有用的关系。当两个量之间存在恒定比率时，可用另一个量乘以该比率求出其中一个量。还记得超市 5 美元两个馅饼的促销吗？美元对馅饼的比率为 5 dollars 2 pies = 2.5 dollars per pie 5 dollars 2 pies = 2.5 dollars per pie ，馅饼对美元的比率为 2 pies 5 dollars = 0.4 pies per dollar 2 pies 5 dollars = 0.4 pies per dollar 。这两个值互为倒数： 1 2.5 = 0.4 1 2.5 = 0.4 与 1 0.4 = 2.5 1 0.4 = 2.5 。这意味着乘以其中一个与除以另一个效果相同。因此，知道任一恒定比率，就能在给定馅饼数量时算出价格。要求 20 个馅饼的价格，可乘以美元对馅饼的比率，或除以馅饼对美元的比率。"
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li><math display=\"inline\"><semantics><mrow><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>×</mo><mn>2.50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>×</mo><mn>2.50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>÷</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>÷</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></annotation-xml></semantics></math></li></ul>",
+      "zh": "<ul id=\"list-00005\">\n    <li><math display=\"inline\"><semantics><mrow><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>×</mo><mn>2.50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>×</mo><mn>2.50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars per pie</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>÷</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>20</mn><mspace width=\"0.28em\"></mspace><mtext>pies</mtext><mo>÷</mo><mn>0.4</mn><mspace width=\"0.28em\"></mspace><mtext>pies per dollar</mtext><mo>=</mo><mn>50</mn><mspace width=\"0.28em\"></mspace><mtext>dollars</mtext></mrow></annotation-xml></semantics></math></li></ul>",
+      "text_en": "20 pies × 2.50 dollars per pie = 50 dollars 20 pies × 2.50 dollars per pie = 50 dollars 20 pies ÷ 0.4 pies per dollar = 50 dollars 20 pies ÷ 0.4 pies per dollar = 50 dollars",
+      "text_zh": "20 pies × 2.50 dollars per pie = 50 dollars 20 pies × 2.50 dollars per pie = 50 dollars 20 pies ÷ 0.4 pies per dollar = 50 dollars 20 pies ÷ 0.4 pies per dollar = 50 dollars"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">These patterns are true in general.</p>",
+      "zh": "<p id=\"para-00020\">这些规律普遍成立。</p>",
+      "text_en": "These patterns are true in general.",
+      "text_zh": "这些规律普遍成立。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">Let <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span> be a particular item and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span> another such that there is a constant ratio of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span> to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00021\">设<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span>为某种物品，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span>为另一种物品，且<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span>对<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span>存在恒定比率。</p>",
+      "text_en": "Let A A be a particular item and B B another such that there is a constant ratio of A A to B B",
+      "text_zh": "设 A A 为某种物品， B B 为另一种物品，且 A A 对 B B 存在恒定比率。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\">\n    <li><math display=\"inline\"><semantics><mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></li></ul>",
+      "zh": "<ul id=\"list-00006\">\n    <li><math display=\"inline\"><semantics><mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math>且<math display=\"inline\"><semantics><mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext><mo>=</mo><mfrac><mn>1</mn><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mo>=</mo><mrow><mo>(</mo><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></li></ul>",
+      "text_en": "ratio of B 's to A 's = 1 ratio of A 's to B 's ratio of B 's to A 's = 1 ratio of A 's to B 's and ratio of A 's to B 's = 1 ratio of B 's to A 's ratio of A 's to B 's = 1 ratio of B 's to A 's units of A = ( units of B ) × ( ratio of A 's to B 's ) = units of B ratio of B 's to A 's units of A = ( units of B ) × ( ratio of A 's to B 's ) = units of B ratio of B 's to A 's units of B = ( units of A ) × ( ratio of B 's to A 's ) = units of A ratio of A 's to B 's units of B = ( units of A ) × ( ratio of B 's to A 's ) = units of A ratio of A 's to B 's",
+      "text_zh": "ratio of B 's to A 's = 1 ratio of A 's to B 's ratio of B 's to A 's = 1 ratio of A 's to B 's 且 ratio of A 's to B 's = 1 ratio of B 's to A 's ratio of A 's to B 's = 1 ratio of B 's to A 's units of A = ( units of B ) × ( ratio of A 's to B 's ) = units of B ratio of B 's to A 's units of A = ( units of B ) × ( ratio of A 's to B 's ) = units of B ratio of B 's to A 's units of B = ( units of A ) × ( ratio of B 's to A 's ) = units of A ratio of A 's to B 's units of B = ( units of A ) × ( ratio of B 's to A 's ) = units of A ratio of A 's to B 's"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Ratio of Faculty to Students at a College</h4>",
+      "zh": "<h4 data-type=\"title\">某学院教师与学生之比</h4>",
+      "text_en": "Ratio of Faculty to Students at a College",
+      "text_zh": "某学院教师与学生之比"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Refer to the information given in <a href=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.24\">Example 11.24</a>.</p>",
+      "zh": "<p id=\"para-00022\">参照<a href=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem#exam-00001\" class=\"autogenerated-content\" aria-label=\"Go to Example 11.24\">例 11.24</a>中给出的信息。</p>",
+      "text_en": "Refer to the information given in Example 11.24 .",
+      "text_zh": "参照 例 11.24 中给出的信息。"
+    },
+    {
+      "id": "list-00007",
+      "tag": "ol",
+      "en": "<ol id=\"list-00007\" type=\"1\">\n    <li>If there are 32 class sections each semester in the Fine Art department, and the same ratio is used to determine the number of faculty members, how many faculty members would you expect to see in the Fine Art department?</li>\n    <li>If the Health Sciences department has 6 full-time faculty members, how many part-time faculty members are in the department?</li></ol>",
+      "zh": "<ol id=\"list-00007\" type=\"1\"><li>若美术系每学期开设 32 个班级，且按相同比率确定教师人数，预期美术系会有多少名教师？</li><li>若健康科学系有 6 名全职教师，该系有多少名兼职教师？</li></ol>",
+      "text_en": "If there are 32 class sections each semester in the Fine Art department, and the same ratio is used to determine the number of faculty members, how many faculty members would you expect to see in the Fine Art department? If the Health Sciences department has 6 full-time faculty members, how many part-time faculty members are in the department?",
+      "text_zh": "若美术系每学期开设 32 个班级，且按相同比率确定教师人数，预期美术系会有多少名教师？ 若健康科学系有 6 名全职教师，该系有多少名兼职教师？"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "p",
+      "en": "<p>Refer again to the table providing information on classroom capacities and pencil distribution.</p>",
+      "zh": "<p>再次参照给出教室容量与铅笔分配信息的表格。</p>",
+      "text_en": "Refer again to the table providing information on classroom capacities and pencil distribution.",
+      "text_zh": "再次参照给出教室容量与铅笔分配信息的表格。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the number of pencils that would be allocated to a classroom F with 28 desks by multiplying the number of desks by the ratio of pencils to desks.</div>",
+      "zh": "<div data-type=\"question-stem\">用桌数乘以铅笔对桌数的比率，求有 28 张桌子的 F 教室应分到多少支铅笔。</div>",
+      "text_en": "Determine the number of pencils that would be allocated to a classroom F with 28 desks by multiplying the number of desks by the ratio of pencils to desks.",
+      "text_zh": "用桌数乘以铅笔对桌数的比率，求有 28 张桌子的 F 教室应分到多少支铅笔。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the number of pencils that would be allocated to a classroom F with 28 desks by dividing the number of desks by the ratio of desks to pencils.</div>",
+      "zh": "<div data-type=\"question-stem\">用桌数除以桌数对铅笔的比率，求有 28 张桌子的 F 教室应分到多少支铅笔。</div>",
+      "text_en": "Determine the number of pencils that would be allocated to a classroom F with 28 desks by dividing the number of desks by the ratio of desks to pencils.",
+      "text_zh": "用桌数除以桌数对铅笔的比率，求有 28 张桌子的 F 教室应分到多少支铅笔。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Assuming pencils continued to be distributed in the same manner, if there were another classroom, G, that received 51 pencils, how many desks would we expect to find in the room?</div>",
+      "zh": "<div data-type=\"question-stem\">假设铅笔继续按同样方式分配，若另有一间 G 教室分到 51 支铅笔，预计该教室有多少张桌子？</div>",
+      "text_en": "Assuming pencils continued to be distributed in the same manner, if there were another classroom, G, that received 51 pencils, how many desks would we expect to find in the room?",
+      "text_zh": "假设铅笔继续按同样方式分配，若另有一间 G 教室分到 51 支铅笔，预计该教室有多少张桌子？"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">The apportionment application that will be important to the founders of Imaginaria occurs in <span data-type=\"term\" id=\"term-0005\" group-by=\"r\">representative democracies</span> in which elected persons represent a group. The United Kingdom, France, and India each have a parliament, and the United States has a Congress, just as Imaginaria will have a legislature! The citizens of a country must decide what portion of the representatives each group, such as a state or province or even a political party, will have. A larger portion of representatives means greater influence over policy.</p>",
+      "zh": "<p id=\"para-00025\">对幻想国创建者而言重要的名额分配应用出现在<span data-type=\"term\" id=\"term-0005\" group-by=\"r\">代议制民主</span>中，即由当选者代表一个群体。英国、法国和印度都有议会，美国有国会，正如幻想国将设有立法机构！一国公民必须决定各群体（如州、省乃至政党）应占多大比例的代表份额。代表份额越大，对政策的影响力就越大。</p>",
+      "text_en": "The apportionment application that will be important to the founders of Imaginaria occurs in representative democracies in which elected persons represent a group. The United Kingdom, France, and India each have a parliament, and the United States has a Congress, just as Imaginaria will have a legislature! The citizens of a country must decide what portion of the representatives each group, such as a state or province or even a political party, will have. A larger portion of representatives means greater influence over policy.",
+      "text_zh": "对幻想国创建者而言重要的名额分配应用出现在 代议制民主 中，即由当选者代表一个群体。英国、法国和印度都有议会，美国有国会，正如幻想国将设有立法机构！一国公民必须决定各群体（如州、省乃至政党）应占多大比例的代表份额。代表份额越大，对政策的影响力就越大。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Ratio of U.S. Representatives to State Population</h4>",
+      "zh": "<h4 data-type=\"title\">美国众议员席位与州人口之比</h4>",
+      "text_en": "Ratio of U.S. Representatives to State Population",
+      "text_zh": "美国众议员席位与州人口之比"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\"><a href=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem#table-00004\" class=\"autogenerated-content\" aria-label=\"View Table 11.4\">Table 11.4</a> contains a list of the five U.S. states with the greatest number of representatives in the U.S. House of Representatives, along with the population of that state in 2021. Use the information in the table to answer the questions.</p>",
+      "zh": "<p id=\"para-00026\"><a href=\"11-3-standard-divisors-standard-quotas-and-the-apportionment-problem#table-00004\" class=\"autogenerated-content\" aria-label=\"View Table 11.4\">表 11.4</a>列出了美国众议院代表席位最多的五个州及其 2021 年人口。利用表中信息回答问题。</p>",
+      "text_en": "Table 11.4 contains a list of the five U.S. states with the greatest number of representatives in the U.S. House of Representatives, along with the population of that state in 2021. Use the information in the table to answer the questions.",
+      "text_zh": "表 11.4 列出了美国众议院代表席位最多的五个州及其 2021 年人口。利用表中信息回答问题。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "table",
+      "en": "<table data-summary=\" \" data-id=\"table-00004\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">State</th>\n    <th scope=\"col\">Representative Seats</th>\n    <th scope=\"col\">State Population</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td>(CA) California</td>\n    <td>53</td>\n    <td>39,613,000</td>\n    </tr>\n    <tr>\n    <td>(TX) Texas</td>\n    <td>36</td>\n    <td>29,730,300</td>\n    </tr>\n    <tr>\n    <td>(NY) New York</td>\n    <td>27</td>\n    <td>19,300,000</td>\n    </tr>\n    <tr>\n    <td>(FL) Florida</td>\n    <td>27</td>\n    <td>21,944,600</td>\n    </tr>\n    <tr>\n    <td>(PA) Pennsylvania</td>\n    <td>18</td>\n    <td>12,804,100</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-summary=\" \" data-id=\"table-00004\"><colgroup><col data-width=\"1*\"><col data-width=\"1*\"><col data-width=\"1*\"></colgroup><thead>\n    <tr>\n    <th scope=\"col\">州</th>\n    <th scope=\"col\">众议员席位</th>\n    <th scope=\"col\">州人口</th>\n    </tr>\n    </thead><tbody>\n    <tr>\n    <td>(CA) 加利福尼亚</td>\n    <td>53</td>\n    <td>39,613,000</td>\n    </tr>\n    <tr>\n    <td>(TX) 得克萨斯</td>\n    <td>36</td>\n    <td>29,730,300</td>\n    </tr>\n    <tr>\n    <td>(NY) 纽约</td>\n    <td>27</td>\n    <td>19,300,000</td>\n    </tr>\n    <tr>\n    <td>(FL) 佛罗里达</td>\n    <td>27</td>\n    <td>21,944,600</td>\n    </tr>\n    <tr>\n    <td>(PA) 宾夕法尼亚</td>\n    <td>18</td>\n    <td>12,804,100</td>\n    </tr>\n    </tbody>",
+      "text_en": "State Representative Seats State Population (CA) California 53 39,613,000 (TX) Texas 36 29,730,300 (NY) New York 27 19,300,000 (FL) Florida 27 21,944,600 (PA) Pennsylvania 18 12,804,100",
+      "text_zh": "州 众议员席位 州人口 (CA) 加利福尼亚 53 39,613,000 (TX) 得克萨斯 36 29,730,300 (NY) 纽约 27 19,300,000 (FL) 佛罗里达 27 21,944,600 (PA) 宾夕法尼亚 18 12,804,100"
+    },
+    {
+      "id": "list-00009",
+      "tag": "ol",
+      "en": "<ol id=\"list-00009\" type=\"1\">\n    <li>What is the ratio of State Population to Representative Seats for each state to the nearest hundred thousand?</li>\n    <li>What is the ratio of Representative Seats to State Population for each state rounded to seven decimal places?</li>\n    <li>What is the ratio of Representative Seats to State Population for each state rounded to six decimal places?</li>\n    <li>Does there appear to be a constant ratio? Justify your answer.</li></ol>",
+      "zh": "<ol id=\"list-00009\" type=\"1\"><li>各州州人口与众议员席位之比（精确到十万位）是多少？</li><li>各州众议员席位与州人口之比（保留七位小数）是多少？</li><li>各州众议员席位与州人口之比（保留六位小数）是多少？</li><li>是否存在恒定比率？说明理由。</li></ol>",
+      "text_en": "What is the ratio of State Population to Representative Seats for each state to the nearest hundred thousand? What is the ratio of Representative Seats to State Population for each state rounded to seven decimal places? What is the ratio of Representative Seats to State Population for each state rounded to six decimal places? Does there appear to be a constant ratio? Justify your answer.",
+      "text_zh": "各州州人口与众议员席位之比（精确到十万位）是多少？ 各州众议员席位与州人口之比（保留七位小数）是多少？ 各州众议员席位与州人口之比（保留六位小数）是多少？ 是否存在恒定比率？说明理由。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the ratio of State Population to Representative Seats for each state to the nearest hundred thousand?</div>",
+      "zh": "<div data-type=\"question-stem\">各州州人口与众议员席位之比（精确到十万位）是多少？</div>",
+      "text_en": "What is the ratio of State Population to Representative Seats for each state to the nearest hundred thousand?",
+      "text_zh": "各州州人口与众议员席位之比（精确到十万位）是多少？"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the ratio of Representative Seats to State Population for each state rounded to seven decimal places?</div>",
+      "zh": "<div data-type=\"question-stem\">各州众议员席位与州人口之比（保留七位小数）是多少？</div>",
+      "text_en": "What is the ratio of Representative Seats to State Population for each state rounded to seven decimal places?",
+      "text_zh": "各州众议员席位与州人口之比（保留七位小数）是多少？"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the ratio of Representative Seats to State Population for each state rounded to six decimal places?</div>",
+      "zh": "<div data-type=\"question-stem\">各州众议员席位与州人口之比（保留六位小数）是多少？</div>",
+      "text_en": "What is the ratio of Representative Seats to State Population for each state rounded to six decimal places?",
+      "text_zh": "各州众议员席位与州人口之比（保留六位小数）是多少？"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does there appear to be a constant ratio? Are the results similar to the top five states?</div>",
+      "zh": "<div data-type=\"question-stem\">是否存在恒定比率？结果是否与前五个州相似？</div>",
+      "text_en": "Does there appear to be a constant ratio? Are the results similar to the top five states?",
+      "text_zh": "是否存在恒定比率？结果是否与前五个州相似？"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">The Standard Divisor</h3>",
+      "zh": "<h3 data-type=\"title\">标准除数</h3>",
+      "text_en": "The Standard Divisor",
+      "text_zh": "标准除数"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">There are two houses of congress in the United States: the Senate and the House of Representatives. Each state has two senators, but the number of representatives depends on the population of the state. The number of representative seats in the U.S. House of Representatives is currently set by law to be 435. In order to distribute the seats fairly to each state, the ratio of the population of the U.S. to the number of representative seats must be calculated. The ratio of the total population to the house size is called the <span data-type=\"term\" id=\"term-0006\" group-by=\"s\">standard divisor</span>, and it is the number of members of the total population represented by one seat.</p>",
+      "zh": "<p id=\"para-00032\">美国国会有两院：参议院和众议院。每州有两名参议员，但众议员人数取决于该州人口。美国众议院的议席总数目前由法律规定为 435。为公平地把席位分配给各州，必须计算美国总人口与众议员席位数的比率。总人口与议席总数之比称为<span data-type=\"term\" id=\"term-0006\" group-by=\"s\">标准除数</span>，它表示一个席位所代表的总人口数。</p>",
+      "text_en": "There are two houses of congress in the United States: the Senate and the House of Representatives. Each state has two senators, but the number of representatives depends on the population of the state. The number of representative seats in the U.S. House of Representatives is currently set by law to be 435. In order to distribute the seats fairly to each state, the ratio of the population of the U.S. to the number of representative seats must be calculated. The ratio of the total population to the house size is called the standard divisor , and it is the number of members of the total population represented by one seat.",
+      "text_zh": "美国国会有两院：参议院和众议院。每州有两名参议员，但众议员人数取决于该州人口。美国众议院的议席总数目前由法律规定为 435。为公平地把席位分配给各州，必须计算美国总人口与众议员席位数的比率。总人口与议席总数之比称为 标准除数 ，它表示一个席位所代表的总人口数。"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Although apportionment applies to many other scenarios, such as the pencil distribution during the SAT, the terminology of apportionment is based on the House of Representatives scenario. Thus, several government-related terms take on a more general meaning. The <strong>states</strong> are the recipients of the apportioned resource, the <strong>seats</strong> are the units of the resource being apportioned, the <strong>house size</strong> is the total number of seats to be apportioned, the <strong>state population</strong> is the measurement of the state's size, and the <strong>total population</strong> is the sum of the state populations.</p>",
+      "zh": "<p id=\"para-00033\">尽管名额分配还适用于许多其他场景，例如 SAT 考试中的铅笔分配，但相关术语源自众议院席位分配。因此，若干与政府相关的术语具有了更一般的含义。<strong>州</strong>是所分配资源的接收者，<strong>席位</strong>是被分配资源的单位，<strong>议席总数</strong>是待分配席位总数，<strong>州人口</strong>是对该州规模的度量，而<strong>总人口</strong>是各州人口之和。</p>",
+      "text_en": "Although apportionment applies to many other scenarios, such as the pencil distribution during the SAT, the terminology of apportionment is based on the House of Representatives scenario. Thus, several government-related terms take on a more general meaning. The states are the recipients of the apportioned resource, the seats are the units of the resource being apportioned, the house size is the total number of seats to be apportioned, the state population is the measurement of the state's size, and the total population is the sum of the state populations.",
+      "text_zh": "尽管名额分配还适用于许多其他场景，例如 SAT 考试中的铅笔分配，但相关术语源自众议院席位分配。因此，若干与政府相关的术语具有了更一般的含义。 州 是所分配资源的接收者， 席位 是被分配资源的单位， 议席总数 是待分配席位总数， 州人口 是对该州规模的度量，而 总人口 是各州人口之和。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">The Standard Divisor of the U.S. House of Representatives 2021</h4>",
+      "zh": "<h4 data-type=\"title\">2021 年美国众议院的标准除数</h4>",
+      "text_en": "The Standard Divisor of the U.S. House of Representatives 2021",
+      "text_zh": "2021 年美国众议院的标准除数"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">By the end of the first U.S. Congress in 1791, there were 13 states, 65 representative seats, and approximately 3,929,214 citizens. Find the standard divisor rounded to the nearest tenth.</div>",
+      "zh": "<div data-type=\"question-stem\">到 1791 年第一届美国国会结束时，共有 13 个州、65 个众议员席位，约 3,929,214 名公民。求标准除数，四舍五入到十分位。</div>",
+      "text_en": "By the end of the first U.S. Congress in 1791, there were 13 states, 65 representative seats, and approximately 3,929,214 citizens. Find the standard divisor rounded to the nearest tenth.",
+      "text_zh": "到 1791 年第一届美国国会结束时，共有 13 个州、65 个众议员席位，约 3,929,214 名公民。求标准除数，四舍五入到十分位。"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">Whether the standard divisor is less than, equal to, or greater than 1 depends on the ratio of the population to the number of seats.</p>",
+      "zh": "<p id=\"para-00044\">标准除数小于、等于还是大于 1，取决于人口与席位数之比。</p>",
+      "text_en": "Whether the standard divisor is less than, equal to, or greater than 1 depends on the ratio of the population to the number of seats.",
+      "text_zh": "标准除数小于、等于还是大于 1，取决于人口与席位数之比。"
+    },
+    {
+      "id": "list-00011",
+      "tag": "ul",
+      "en": "<ul id=\"list-00011\">\n    <li>The standard divisor will be equal to 1 if the total population is equal to the number of seats. This would mean that each member of the population is allocated their own personal seat.</li>\n    <li>The standard divisor will be a number between 0 and 1 when the total population is less than the number of seats. This means that each member of the population is allocated more than one seat.</li>\n    <li>The standard divisor will be a number greater than 1when the total population is greater than the number of seats. This means that a certain number of members of the population will share 1 seat.</li></ul>",
+      "zh": "<ul id=\"list-00011\"><li>若总人口等于席位数，标准除数等于 1。这意味着人口中每个成员都分到一个专属席位。</li><li>若总人口少于席位数，标准除数介于 0 与 1 之间。这意味着人口中每个成员分到不止一个席位。</li><li>若总人口多于席位数，标准除数大于 1。这意味着一定数量的人口成员共同分享 1 个席位。</li></ul>",
+      "text_en": "The standard divisor will be equal to 1 if the total population is equal to the number of seats. This would mean that each member of the population is allocated their own personal seat. The standard divisor will be a number between 0 and 1 when the total population is less than the number of seats. This means that each member of the population is allocated more than one seat. The standard divisor will be a number greater than 1when the total population is greater than the number of seats. This means that a certain number of members of the population will share 1 seat.",
+      "text_zh": "若总人口等于席位数，标准除数等于 1。这意味着人口中每个成员都分到一个专属席位。 若总人口少于席位数，标准除数介于 0 与 1 之间。这意味着人口中每个成员分到不止一个席位。 若总人口多于席位数，标准除数大于 1。这意味着一定数量的人口成员共同分享 1 个席位。"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\">If the population is five children and the house consists of five pieces of candy, the standard divisor is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></annotation-xml></semantics></math></span> meaning each child gets one candy. If the population is five children and ten pieces of candy, the standard divisor is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>0.5</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>0.5</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></annotation-xml></semantics></math></span> meaning that each child gets more than one candy. If the population is five children and four pieces of candy, the standard divisor is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1.25</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1.25</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></annotation-xml></semantics></math></span> meaning that each child gets less than one candy.</p>",
+      "zh": "<p id=\"para-00045\">若人口是五个孩子，待分配的物品是五块糖，标准除数为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></annotation-xml></semantics></math></span>，即每个孩子分到一块糖。若人口是五个孩子、十块糖，标准除数为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>0.5</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>10</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>0.5</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></annotation-xml></semantics></math></span>，即每个孩子分到不止一块糖。若人口是五个孩子、四块糖，标准除数为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1.25</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac><mrow><mn>5</mn><mspace width=\"0.28em\"></mspace><mtext>children</mtext></mrow><mrow><mn>4</mn><mspace width=\"0.28em\"></mspace><mtext>candies</mtext></mrow></mfrac><mo>=</mo><mn>1.25</mn><mspace width=\"0.28em\"></mspace><mtext>child per candy</mtext></mrow></annotation-xml></semantics></math></span>，即每个孩子分到不到一块糖。</p>",
+      "text_en": "If the population is five children and the house consists of five pieces of candy, the standard divisor is 5 children 5 candies = 1 child per candy 5 children 5 candies = 1 child per candy meaning each child gets one candy. If the population is five children and ten pieces of candy, the standard divisor is 5 children 10 candies = 0.5 child per candy 5 children 10 candies = 0.5 child per candy meaning that each child gets more than one candy. If the population is five children and four pieces of candy, the standard divisor is 5 children 4 candies = 1.25 child per candy 5 children 4 candies = 1.25 child per candy meaning that each child gets less than one candy.",
+      "text_zh": "若人口是五个孩子，待分配的物品是五块糖，标准除数为 5 children 5 candies = 1 child per candy 5 children 5 candies = 1 child per candy ，即每个孩子分到一块糖。若人口是五个孩子、十块糖，标准除数为 5 children 10 candies = 0.5 child per candy 5 children 10 candies = 0.5 child per candy ，即每个孩子分到不止一块糖。若人口是五个孩子、四块糖，标准除数为 5 children 4 candies = 1.25 child per candy 5 children 4 candies = 1.25 child per candy ，即每个孩子分到不到一块糖。"
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">If the seats in the Imaginarian legislature are distributed to the states based on population, then the house size will be less than the population and we should expect the standard divisor to be a number greater than 1.</p>",
+      "zh": "<p id=\"para-00046\">若幻想国立法机构的席位按人口分配给各州，则议席总数将小于人口，因此标准除数应大于 1。</p>",
+      "text_en": "If the seats in the Imaginarian legislature are distributed to the states based on population, then the house size will be less than the population and we should expect the standard divisor to be a number greater than 1.",
+      "text_zh": "若幻想国立法机构的席位按人口分配给各州，则议席总数将小于人口，因此标准除数应大于 1。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">School Resource Officers in Brevard County, Florida</h4>",
+      "zh": "<h4 data-type=\"title\">佛罗里达州布里瓦德县的校园资源警员</h4>",
+      "text_en": "School Resource Officers in Brevard County, Florida",
+      "text_zh": "佛罗里达州布里瓦德县的校园资源警员"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\">The public schools in a certain county have been allotted 349 school resource officers to be distributed among 327 public schools attended by approximately 271,500 students.</p>",
+      "zh": "<p id=\"para-00047\">某县的公立学校共获配 349 名校园资源警员，将分配给 327 所公立学校，在校学生约 271,500 人。</p>",
+      "text_en": "The public schools in a certain county have been allotted 349 school resource officers to be distributed among 327 public schools attended by approximately 271,500 students.",
+      "text_zh": "某县的公立学校共获配 349 名校园资源警员，将分配给 327 所公立学校，在校学生约 271,500 人。"
+    },
+    {
+      "id": "list-00012",
+      "tag": "ol",
+      "en": "<ol id=\"list-00012\" type=\"1\">\n    <li>Identify the states, seats, house size, state population, and total population in this apportionment scenario.</li>\n    <li>Describe the ratio the standard divisor represents in this scenario and calculate the standard divisor to the nearest tenth.</li></ol>",
+      "zh": "<ol id=\"list-00012\" type=\"1\"><li>指出此名额分配情境中的州、席位、议席总数、州人口与总人口。</li><li>说明标准除数在此情境中所代表的比率，并计算标准除数，四舍五入到十分位。</li></ol>",
+      "text_en": "Identify the states, seats, house size, state population, and total population in this apportionment scenario. Describe the ratio the standard divisor represents in this scenario and calculate the standard divisor to the nearest tenth.",
+      "text_zh": "指出此名额分配情境中的州、席位、议席总数、州人口与总人口。 说明标准除数在此情境中所代表的比率，并计算标准除数，四舍五入到十分位。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Identify the states, seats, house size, state population, and total population in this apportionment scenario.</div>",
+      "zh": "<div data-type=\"question-stem\">指出此名额分配情境中的州、席位、议席总数、州人口与总人口。</div>",
+      "text_en": "Identify the states, seats, house size, state population, and total population in this apportionment scenario.",
+      "text_zh": "指出此名额分配情境中的州、席位、议席总数、州人口与总人口。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Describe the ratio the standard divisor represents in this scenario and calculate the standard divisor to four decimal places.</div>",
+      "zh": "<div data-type=\"question-stem\">说明标准除数在此情境中所代表的比率，并计算标准除数，保留四位小数。</div>",
+      "text_en": "Describe the ratio the standard divisor represents in this scenario and calculate the standard divisor to four decimal places.",
+      "text_zh": "说明标准除数在此情境中所代表的比率，并计算标准除数，保留四位小数。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> The Standard Quota</h3>",
+      "zh": "<h3 data-type=\"title\">标准配额</h3>",
+      "text_en": "The Standard Quota",
+      "text_zh": "标准配额"
+    },
+    {
+      "id": "para-00050",
+      "tag": "p",
+      "en": "<p id=\"para-00050\">Once the standard divisor for the Imaginarian legislature is calculated, the next task is to determine the number of seats that each state should receive, which is referred to as the state’s <span data-type=\"term\" id=\"term-0007\" group-by=\"s\">standard quota</span>. Unless all the states have the same population, each state will receive a different number of seats because the quantities will be proportionate to the state populations. To determine those amounts, we will use an idea we learned earlier. Recall that, when the number of units of item <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span> is proportionate to the number of units of item <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span>, we have: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00050\">算出幻想国立法机构的标准除数后，下一步是确定每个州应得多少席位，称为该州的<span data-type=\"term\" id=\"term-0007\" group-by=\"s\">标准配额</span>。除非各州人口相同，否则各州分得的席位数不同，因为这些数量与各州人口成比例。为确定这些数量，我们使用前面学过的思路。回顾：当物品<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span>的单位数与物品<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span>的单位数成比例时，有：<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mo>=</mo><mfrac><mrow><mtext>units of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi></mrow><mrow><mtext>ratio of</mtext><mspace width=\"0.28em\"></mspace><mi>B</mi><mtext>'s to</mtext><mspace width=\"0.28em\"></mspace><mi>A</mi><mtext>'s</mtext></mrow></mfrac></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Once the standard divisor for the Imaginarian legislature is calculated, the next task is to determine the number of seats that each state should receive, which is referred to as the state’s standard quota . Unless all the states have the same population, each state will receive a different number of seats because the quantities will be proportionate to the state populations. To determine those amounts, we will use an idea we learned earlier. Recall that, when the number of units of item A A is proportionate to the number of units of item B B , we have: units of A = units of B ratio of B 's to A 's units of A = units of B ratio of B 's to A 's",
+      "text_zh": "算出幻想国立法机构的标准除数后，下一步是确定每个州应得多少席位，称为该州的 标准配额 。除非各州人口相同，否则各州分得的席位数不同，因为这些数量与各州人口成比例。为确定这些数量，我们使用前面学过的思路。回顾：当物品 A A 的单位数与物品 B B 的单位数成比例时，有： units of A = units of B ratio of B 's to A 's units of A = units of B ratio of B 's to A 's"
+    },
+    {
+      "id": "para-00051",
+      "tag": "p",
+      "en": "<p id=\"para-00051\">In this case, we are trying to calculate the number of seats a state should be apportioned, the state’s standard quota. So <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span> So <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span> would refer to seats allocated to a particular state, while <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span> would refer to the state population. This means that the ratio of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span> to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span> is the ratio of the total population to house size, which is the standard divisor. So in apportionment terms, we have the following formula.</p>",
+      "zh": "<p id=\"para-00051\">本例中，我们要计算一个州应分得的席位数，即该州的标准配额。因此<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span>指分配给某一特定州的席位，而<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span>指该州人口。这意味着<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>B</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>B</mi></annotation-xml></semantics></math></span>与<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>A</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>A</mi></annotation-xml></semantics></math></span>之比等于总人口与议席总数之比，即标准除数。因此，用名额分配术语表示，有如下公式。</p>",
+      "text_en": "In this case, we are trying to calculate the number of seats a state should be apportioned, the state’s standard quota. So A A So A A would refer to seats allocated to a particular state, while B B would refer to the state population. This means that the ratio of B B to A A is the ratio of the total population to house size, which is the standard divisor. So in apportionment terms, we have the following formula.",
+      "text_zh": "本例中，我们要计算一个州应分得的席位数，即该州的标准配额。因此 A A 指分配给某一特定州的席位，而 B B 指该州人口。这意味着 B B 与 A A 之比等于总人口与议席总数之比，即标准除数。因此，用名额分配术语表示，有如下公式。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">The Standard Quota of the U.S. House of Representatives 2021</h4>",
+      "zh": "<h4 data-type=\"title\">2021 年美国众议院的标准配额</h4>",
+      "text_en": "The Standard Quota of the U.S. House of Representatives 2021",
+      "text_zh": "2021 年美国众议院的标准配额"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">By the end of the first U.S. Congress in 1791, there were 13 states, 65 representative seats, and approximately 3,929,214 citizens. In that year, the state of Delaware had a population of approximately 59,000. people. Use this information and the standard divisor you found in Your Turn 11.27 to find Delaware's standard quota rounded to two decimal places.</div>",
+      "zh": "<div data-type=\"question-stem\">到 1791 年第一届美国国会结束时，共有 13 个州、65 个众议员席位，约 3,929,214 名公民。当年特拉华州人口约 59,000 人。利用这些信息及你在“轮到你了 11.27”中求出的标准除数，求特拉华州的标准配额，保留两位小数。</div>",
+      "text_en": "By the end of the first U.S. Congress in 1791, there were 13 states, 65 representative seats, and approximately 3,929,214 citizens. In that year, the state of Delaware had a population of approximately 59,000. people. Use this information and the standard divisor you found in Your Turn 11.27 to find Delaware's standard quota rounded to two decimal places.",
+      "text_zh": "到 1791 年第一届美国国会结束时，共有 13 个州、65 个众议员席位，约 3,929,214 名公民。当年特拉华州人口约 59,000 人。利用这些信息及你在“轮到你了 11.27”中求出的标准除数，求特拉华州的标准配额，保留两位小数。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Apportionment of Laptops in a Science Department</h4>",
+      "zh": "<h4 data-type=\"title\">科学系笔记本电脑的分配</h4>",
+      "text_en": "Apportionment of Laptops in a Science Department",
+      "text_zh": "科学系笔记本电脑的分配"
+    },
+    {
+      "id": "para-00057",
+      "tag": "p",
+      "en": "<p id=\"para-00057\">The science department of a high school has received a grant for 34 laptops. They plan to apportion them among their six classrooms based on each classroom’s student capacity. Use the values in the table below to find the standard quota for each classroom.</p>",
+      "zh": "<p id=\"para-00057\">一所高中的科学系获得 34 台笔记本电脑的拨款。他们计划按各教室的学生容量在六间教室之间分配。利用下表中的数值求每间教室的标准配额。</p>",
+      "text_en": "The science department of a high school has received a grant for 34 laptops. They plan to apportion them among their six classrooms based on each classroom’s student capacity. Use the values in the table below to find the standard quota for each classroom.",
+      "text_zh": "一所高中的科学系获得 34 台笔记本电脑的拨款。他们计划按各教室的学生容量在六间教室之间分配。利用下表中的数值求每间教室的标准配额。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">This year the Hernandez family and the Higgins family were joined by the Ho family for Halloween trick-or-treating. The Hernandez family has three children, the Higgins family has four children, and the Ho family has two children. This time, they collected 527 pieces of candy, which they are going to apportion based on the number of children. Find the standard quota for each family. Round all values to four decimal places. If traditional rounding methods are applied to determine the actual number whole number values of pieces of candy received by each family, do the values sum to 527?</div>",
+      "zh": "<div data-type=\"question-stem\">今年 Hernandez 家、Higgins 家和 Ho 家一起过万圣节讨糖。Hernandez 家有三个孩子，Higgins 家有四个，Ho 家有两个。这次他们共收集了 527 块糖，打算按孩子人数分配。求每家的标准配额，所有数值保留四位小数。若按传统四舍五入法确定每家实际得到的整块糖数，这些数值之和是否等于 527？</div>",
+      "text_en": "This year the Hernandez family and the Higgins family were joined by the Ho family for Halloween trick-or-treating. The Hernandez family has three children, the Higgins family has four children, and the Ho family has two children. This time, they collected 527 pieces of candy, which they are going to apportion based on the number of children. Find the standard quota for each family. Round all values to four decimal places. If traditional rounding methods are applied to determine the actual number whole number values of pieces of candy received by each family, do the values sum to 527?",
+      "text_zh": "今年 Hernandez 家、Higgins 家和 Ho 家一起过万圣节讨糖。Hernandez 家有三个孩子，Higgins 家有四个，Ho 家有两个。这次他们共收集了 527 块糖，打算按孩子人数分配。求每家的标准配额，所有数值保留四位小数。若按传统四舍五入法确定每家实际得到的整块糖数，这些数值之和是否等于 527？"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 11.3 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">第 11.3 节 练习</span></h3>",
+      "text_en": "Section 11.3 Exercises",
+      "text_zh": "第 11.3 节 练习"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A parent has 25 pieces of candy to split among their four children. They will earn the candy based on how many minutes of chores they children did this week.</div>",
+      "zh": "<div data-type=\"question-stem\">一位家长有 25 块糖要分给四个孩子，按本周每个孩子做家务的分钟数分配。</div>",
+      "text_en": "A parent has 25 pieces of candy to split among their four children. They will earn the candy based on how many minutes of chores they children did this week.",
+      "text_zh": "一位家长有 25 块糖要分给四个孩子，按本周每个孩子做家务的分钟数分配。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The board of trustees of a college has recently approved the installation of 70 new emergency blue lights in five parking lots. The number of lights in each lot will be proportionate to the size of the parking lot, which is to be measured in acres.</div>",
+      "zh": "<div data-type=\"question-stem\">某学院董事会最近批准在五个停车场安装 70 盏新的蓝色应急灯。各停车场的灯数按停车场面积（以英亩计）成比例分配。</div>",
+      "text_en": "The board of trustees of a college has recently approved the installation of 70 new emergency blue lights in five parking lots. The number of lights in each lot will be proportionate to the size of the parking lot, which is to be measured in acres.",
+      "text_zh": "某学院董事会最近批准在五个停车场安装 70 盏新的蓝色应急灯。各停车场的灯数按停车场面积（以英亩计）成比例分配。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The reading coach at an elementary school has 52 prizes to distribute to students as a reward for time spent reading.</div>",
+      "zh": "<div data-type=\"question-stem\">一所小学的阅读辅导老师有 52 份奖品，按学生阅读时长分发给学生作为奖励。</div>",
+      "text_en": "The reading coach at an elementary school has 52 prizes to distribute to students as a reward for time spent reading.",
+      "text_zh": "一所小学的阅读辅导老师有 52 份奖品，按学生阅读时长分发给学生作为奖励。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">“Top officials from Operation Warp Speed, the [U.S.] government’s program to fast-track the development and delivery of COVID-19 vaccines, announced they’ve allocated 6.4 million doses of COVID-19 vaccines to states based on their total populations.” <i>(The Coronavirus Crisis</i>, by Pien Huang, Shots Health News From NPR, npr.org, November 24, 2020)</div>",
+      "zh": "<div data-type=\"question-stem\">“‘闪电行动’（Operation Warp Speed，美国政府加快新冠疫苗研发与交付的计划）的高级官员宣布，已按各州总人口向其分配 640 万剂新冠疫苗。”<i>《新冠危机》</i>，作者 Pien Huang，NPR 健康新闻 Shots，npr.org，2020 年 11 月 24 日）</div>",
+      "text_en": "“Top officials from Operation Warp Speed, the [U.S.] government’s program to fast-track the development and delivery of COVID-19 vaccines, announced they’ve allocated 6.4 million doses of COVID-19 vaccines to states based on their total populations.” (The Coronavirus Crisis , by Pien Huang, Shots Health News From NPR, npr.org, November 24, 2020)",
+      "text_zh": "“‘闪电行动’（Operation Warp Speed，美国政府加快新冠疫苗研发与交付的计划）的高级官员宣布，已按各州总人口向其分配 640 万剂新冠疫苗。” 《新冠危机》 ，作者 Pien Huang，NPR 健康新闻 Shots，npr.org，2020 年 11 月 24 日）"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Refer to question 4, except suppose that the COVID-19 vaccine allocations were based on the most vulnerable population, residents aged 65 and over.</div>",
+      "zh": "<div data-type=\"question-stem\">参照第 4 题，但假设新冠疫苗的分配依据是最脆弱人群，即 65 岁及以上的居民。</div>",
+      "text_en": "Refer to question 4, except suppose that the COVID-19 vaccine allocations were based on the most vulnerable population, residents aged 65 and over.",
+      "text_zh": "参照第 4 题，但假设新冠疫苗的分配依据是最脆弱人群，即 65 岁及以上的居民。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The total population is 2,235 automobiles, and the number of seats is 14 warehouses.</div>",
+      "zh": "<div data-type=\"question-stem\">总人口为 2,235 辆汽车，席位数为 14 个仓库。</div>",
+      "text_en": "The total population is 2,235 automobiles, and the number of seats is 14 warehouses.",
+      "text_zh": "总人口为 2,235 辆汽车，席位数为 14 个仓库。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The total population is 135 hospitals, and the number of seats is 200 respirators.</div>",
+      "zh": "<div data-type=\"question-stem\">总人口为 135 家医院，席位数为 200 台呼吸机。</div>",
+      "text_en": "The total population is 135 hospitals, and the number of seats is 200 respirators.",
+      "text_zh": "总人口为 135 家医院，席位数为 200 台呼吸机。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The state population is eight residents in a unit, and the standard divisor is 1.75 residents per parking space.</div>",
+      "zh": "<div data-type=\"question-stem\">某州人口为某一单位内的 8 位居民，标准除数为每个停车位 1.75 位居民。</div>",
+      "text_en": "The state population is eight residents in a unit, and the standard divisor is 1.75 residents per parking space.",
+      "text_zh": "某州人口为某一单位内的 8 位居民，标准除数为每个停车位 1.75 位居民。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The state population is 52 ICU patients each week, and the number of seats is 6.5 patients per respirator.</div>",
+      "zh": "<div data-type=\"question-stem\">某州人口为每周 52 名重症监护病人，席位数为每台呼吸机 6.5 名病人。</div>",
+      "text_en": "The state population is 52 ICU patients each week, and the number of seats is 6.5 patients per respirator.",
+      "text_zh": "某州人口为每周 52 名重症监护病人，席位数为每台呼吸机 6.5 名病人。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The  total population is 145 basketball players, the number of seats is 62 trophies, and the state population is 14 basketball players on Team Tigers.</div>",
+      "zh": "<div data-type=\"question-stem\">总人口为 145 名篮球运动员，席位数为 62 座奖杯，某州人口为老虎队（Team Tigers）的 14 名篮球运动员。</div>",
+      "text_en": "The total population is 145 basketball players, the number of seats is 62 trophies, and the state population is 14 basketball players on Team Tigers.",
+      "text_zh": "总人口为 145 名篮球运动员，席位数为 62 座奖杯，某州人口为老虎队（Team Tigers）的 14 名篮球运动员。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The  total population is 12 giraffes, the number of seats is nine water troughs, and the state population is three giraffes in Enclosure C.</div>",
+      "zh": "<div data-type=\"question-stem\">总人口为 12 只长颈鹿，席位数为 9 个饮水槽，某州人口为 C 围栏中的 3 只长颈鹿。</div>",
+      "text_en": "The total population is 12 giraffes, the number of seats is nine water troughs, and the state population is three giraffes in Enclosure C.",
+      "text_zh": "总人口为 12 只长颈鹿，席位数为 9 个饮水槽，某州人口为 C 围栏中的 3 只长颈鹿。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p>For the following exercises, use the table below, which shows student head count, class section, and total faculty in each of four college departments.</p>",
+      "zh": "<p>以下练习请使用下表，表中给出了某学院四个系的学生人数、班级数与教师总数。</p>",
+      "text_en": "For the following exercises, use the table below, which shows student head count, class section, and total faculty in each of four college departments.",
+      "text_zh": "以下练习请使用下表，表中给出了某学院四个系的学生人数、班级数与教师总数。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine  the F to T ratios for each department rounded to four decimal places as needed. What are the units?</div>",
+      "zh": "<div data-type=\"question-stem\">求各系的 F 对 T 比率，必要时保留四位小数。单位是什么？</div>",
+      "text_en": "Determine the F to T ratios for each department rounded to four decimal places as needed. What are the units?",
+      "text_zh": "求各系的 F 对 T 比率，必要时保留四位小数。单位是什么？"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the C to F ratios for each department rounded to four decimal places as needed. What are the units?</div>",
+      "zh": "<div data-type=\"question-stem\">求各系的 C 对 F 比率，必要时保留四位小数。单位是什么？</div>",
+      "text_en": "Determine the C to F ratios for each department rounded to four decimal places as needed. What are the units?",
+      "text_zh": "求各系的 C 对 F 比率，必要时保留四位小数。单位是什么？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the F to T ratio for the college overall? Include units. How does it compare to the F to T ratios for individual departments?</div>",
+      "zh": "<div data-type=\"question-stem\">全院总体的 F 对 T 比率是多少？注明单位。它与各系的 F 对 T 比率相比如何？</div>",
+      "text_en": "What is the F to T ratio for the college overall? Include units. How does it compare to the F to T ratios for individual departments?",
+      "text_zh": "全院总体的 F 对 T 比率是多少？注明单位。它与各系的 F 对 T 比率相比如何？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the overall C to F ratio? Include units. How does it compare to the C to F ratios for individual departments?</div>",
+      "zh": "<div data-type=\"question-stem\">全院总体的 C 对 F 比率是多少？注明单位。它与各系的 C 对 F 比率相比如何？</div>",
+      "text_en": "What is the overall C to F ratio? Include units. How does it compare to the C to F ratios for individual departments?",
+      "text_zh": "全院总体的 C 对 F 比率是多少？注明单位。它与各系的 C 对 F 比率相比如何？"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does there appear to be a constant F to T ratio? If so, what is the ratio? If not, what implications does this have about the different departments?</div>",
+      "zh": "<div data-type=\"question-stem\">是否存在恒定的 F 对 T 比率？若有，该比率是多少？若没有，这对各系意味着什么？</div>",
+      "text_en": "Does there appear to be a constant F to T ratio? If so, what is the ratio? If not, what implications does this have about the different departments?",
+      "text_zh": "是否存在恒定的 F 对 T 比率？若有，该比率是多少？若没有，这对各系意味着什么？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Does there appear to be a constant C to F ratio? If so, what is the ratio? If not, what implications does this have about the different departments?</div>",
+      "zh": "<div data-type=\"question-stem\">是否存在恒定的 C 对 F 比率？若有，该比率是多少？若没有，这对各系意味着什么？</div>",
+      "text_en": "Does there appear to be a constant C to F ratio? If so, what is the ratio? If not, what implications does this have about the different departments?",
+      "text_zh": "是否存在恒定的 C 对 F 比率？若有，该比率是多少？若没有，这对各系意味着什么？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If the departments are the states, the students are the population, and the faculty members are the seats, use the College Overall column to determine the standard divisor for the apportionment of the faculty rounded to two decimal places as needed. Include the units.</div>",
+      "zh": "<div data-type=\"question-stem\">若各系为州、学生为人口、教师为席位，请使用“全院总计”列确定教师名额分配的标准除数，必要时保留两位小数并注明单位。</div>",
+      "text_en": "If the departments are the states, the students are the population, and the faculty members are the seats, use the College Overall column to determine the standard divisor for the apportionment of the faculty rounded to two decimal places as needed. Include the units.",
+      "text_zh": "若各系为州、学生为人口、教师为席位，请使用“全院总计”列确定教师名额分配的标准除数，必要时保留两位小数并注明单位。"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If the departments are the states, the classes are the population, and the faculty members are the seats, use the Overall College column to determine the standard divisor rounded to two decimal places as needed. Include the units.</div>",
+      "zh": "<div data-type=\"question-stem\">若各系为州、班级为人口、教师为席位，请使用“全院总计”列确定标准除数，必要时保留两位小数并注明单位。</div>",
+      "text_en": "If the departments are the states, the classes are the population, and the faculty members are the seats, use the Overall College column to determine the standard divisor rounded to two decimal places as needed. Include the units.",
+      "text_zh": "若各系为州、班级为人口、教师为席位，请使用“全院总计”列确定标准除数，必要时保留两位小数并注明单位。"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the standard divisor from question 18 to find the standard quota for each department rounded to two decimal places as needed. What are the units?</div>",
+      "zh": "<div data-type=\"question-stem\">用第 18 题的标准除数求各系的标准配额，必要时保留两位小数。单位是什么？</div>",
+      "text_en": "Use the standard divisor from question 18 to find the standard quota for each department rounded to two decimal places as needed. What are the units?",
+      "text_zh": "用第 18 题的标准除数求各系的标准配额，必要时保留两位小数。单位是什么？"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Use the standard divisor from question 19 to find the standard quota for each department rounded to two decimal places as needed.</div>",
+      "zh": "<div data-type=\"question-stem\">用第 19 题的标准除数求各系的标准配额，必要时保留两位小数。</div>",
+      "text_en": "Use the standard divisor from question 19 to find the standard quota for each department rounded to two decimal places as needed.",
+      "text_zh": "用第 19 题的标准除数求各系的标准配额，必要时保留两位小数。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "p",
+      "en": "<p>For the following exercises, use this information: Children from five families—the Chorro family, the Eswaran family, the Javernick family, the Lahde family, and the Stolly family—joined a town-wide Easter egg hunt. When they returned with their baskets, they had 827 eggs! They decided to share their eggs among the families based on the number of children in each family, as shown in the table below.</p>",
+      "zh": "<p>以下练习请使用此信息：来自五个家庭——乔罗（Chorro）家、埃斯瓦兰（Eswaran）家、雅弗尼克（Javernick）家、拉赫德（Lahde）家与斯托利（Stolly）家的孩子参加了全镇的复活节找彩蛋活动。他们提着篮子回来时，一共找到 827 个彩蛋！他们决定按每家孩子人数在几家之间分配彩蛋，如下表所示。</p>",
+      "text_en": "For the following exercises, use this information: Children from five families—the Chorro family, the Eswaran family, the Javernick family, the Lahde family, and the Stolly family—joined a town-wide Easter egg hunt. When they returned with their baskets, they had 827 eggs! They decided to share their eggs among the families based on the number of children in each family, as shown in the table below.",
+      "text_zh": "以下练习请使用此信息：来自五个家庭——乔罗（Chorro）家、埃斯瓦兰（Eswaran）家、雅弗尼克（Javernick）家、拉赫德（Lahde）家与斯托利（Stolly）家的孩子参加了全镇的复活节找彩蛋活动。他们提着篮子回来时，一共找到 827 个彩蛋！他们决定按每家孩子人数在几家之间分配彩蛋，如下表所示。"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Identify the states, the seats, and the state population (the basis for the apportionment) in this scenario.</div>",
+      "zh": "<div data-type=\"question-stem\">指出此情境中的州、席位与州人口（名额分配的依据）。</div>",
+      "text_en": "Identify the states, the seats, and the state population (the basis for the apportionment) in this scenario.",
+      "text_zh": "指出此情境中的州、席位与州人口（名额分配的依据）。"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the standard divisor for the apportionment of the Easter eggs. Round to five decimal places as needed. Include the units.</div>",
+      "zh": "<div data-type=\"question-stem\">求复活节彩蛋分配的标准除数，必要时保留五位小数并注明单位。</div>",
+      "text_en": "Find the standard divisor for the apportionment of the Easter eggs. Round to five decimal places as needed. Include the units.",
+      "text_zh": "求复活节彩蛋分配的标准除数，必要时保留五位小数并注明单位。"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find each family’s standard quota for the apportionment of the Easter eggs. Round to the nearest hundredth as needed. What are the units?</div>",
+      "zh": "<div data-type=\"question-stem\">求每家分配复活节彩蛋的标准配额，必要时保留到百分位。单位是什么？</div>",
+      "text_en": "Find each family’s standard quota for the apportionment of the Easter eggs. Round to the nearest hundredth as needed. What are the units?",
+      "text_zh": "求每家分配复活节彩蛋的标准配额，必要时保留到百分位。单位是什么？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the sum of the standard quotas from exercise 34. Is the sum reasonably close to the number of Easter eggs available for distribution?</div>",
+      "zh": "<div data-type=\"question-stem\">求第 34 题中各标准配额之和。该总和与待分配的彩蛋总数是否相当接近？</div>",
+      "text_en": "Find the sum of the standard quotas from exercise 34. Is the sum reasonably close to the number of Easter eggs available for distribution?",
+      "text_zh": "求第 34 题中各标准配额之和。该总和与待分配的彩蛋总数是否相当接近？"
+    }
+  ]
+}
