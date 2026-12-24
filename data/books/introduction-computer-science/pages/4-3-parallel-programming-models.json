@@ -1,0 +1,319 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "4-3-parallel-programming-models",
+  "title": {
+    "en": "4.3 Parallel Programming Models",
+    "zh": "4.3 并行编程模型"
+  },
+  "chapter": "",
+  "chapter_title": "4 Linguistic Realization of Algorithms: Low-Level Programming Languages",
+  "unit": "Realizations of Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/4-3-parallel-programming-models",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-4-3-parallel-programming-models",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.3 Parallel Programming Models</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.3 并行编程模型</span></h2>",
+      "text_en": " 4.3 Parallel Programming Models",
+      "text_zh": "4.3 并行编程模型"
+    },
+    {
+      "id": "page_80bc2c09-3fae-4a9d-bdcb-29121e05190b_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_80bc2c09-3fae-4a9d-bdcb-29121e05190b_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">4.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Parallel Programming Models</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_80bc2c09-3fae-4a9d-bdcb-29121e05190b_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">4.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">并行编程模型</span></h2>",
+      "text_en": "4.3 Parallel Programming Models",
+      "text_zh": "4.3 并行编程模型"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Define parallel computing and related terminology</li>\n    <li>Discuss parallel programming approaches</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>定义并行计算及相关术语</li><li>讨论并行编程方法</li></ul>",
+      "text_en": "Define parallel computing and related terminology Discuss parallel programming approaches",
+      "text_zh": "定义并行计算及相关术语 讨论并行编程方法"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">So far, our programs have run on a single at a time and the assumption is that the underlying machine only supported a single GPU core. A CPU <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">core</span> is a chip consisting of billions of transistors that function according to an instruction or opcode. It is like a single processor. While there is a lot that we can do with these single-core programs, there is also a need for programs to run in parallel, meaning that they execute code on multiple CPUs, cores, or computers at the same time. In parallel programming, bigger tasks are split into smaller ones, and they are processed in parallel, sharing the same memory. Parallel programming is trending toward being increasingly needed and widespread as time goes on. Many computers now come equipped with a <span data-type=\"term\" id=\"term-00002\" group-by=\"g\">graphics processing unit (GPU)</span>, which is a massively parallel processor that supplements a CPU. GPUs were originally designed for rendering real-time graphics in video games and are sometimes called “video cards.” A typical GPU has thousands of cores, although each is weaker than a CPU core. Parallel techniques are essential for making use of GPUs.</p>",
+      "zh": "<p id=\"para-00002\">到目前为止，我们的程序一次只在一个单元上运行，并假定底层机器仅支持单个 GPU 核心。CPU <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">核（核心）</span>是由数十亿个晶体管组成的芯片，按指令或操作码工作，类似于单个处理器。虽然用这些单核程序能做很多事，但也确实需要程序并行运行，即在多个 CPU、核心或计算机上同时执行代码。在并行编程中，较大的任务被拆分为较小的任务，并行处理并共享同一内存。随着时间推移，并行编程的需求日益增加、应用日益广泛。如今许多计算机都配备<span data-type=\"term\" id=\"term-00002\" group-by=\"g\">图形处理单元（GPU）</span>，它是补充 CPU 的大规模并行处理器。GPU 最初为电子游戏中的实时图形渲染而设计，有时也称「显卡」。典型 GPU 有数千个核心，尽管每个核心都比 CPU 核心弱。要利用 GPU，并行技术必不可少。</p>",
+      "text_en": "So far, our programs have run on a single at a time and the assumption is that the underlying machine only supported a single GPU core. A CPU core is a chip consisting of billions of transistors that function according to an instruction or opcode. It is like a single processor. While there is a lot that we can do with these single-core programs, there is also a need for programs to run in parallel, meaning that they execute code on multiple CPUs, cores, or computers at the same time. In parallel programming, bigger tasks are split into smaller ones, and they are processed in parallel, sharing the same memory. Parallel programming is trending toward being increasingly needed and widespread as time goes on. Many computers now come equipped with a graphics processing unit (GPU) , which is a massively parallel processor that supplements a CPU. GPUs were originally designed for rendering real-time graphics in video games and are sometimes called “video cards.” A typical GPU has thousands of cores, although each is weaker than a CPU core. Parallel techniques are essential for making use of GPUs.",
+      "text_zh": "到目前为止，我们的程序一次只在一个单元上运行，并假定底层机器仅支持单个 GPU 核心。CPU 核（核心） 是由数十亿个晶体管组成的芯片，按指令或操作码工作，类似于单个处理器。虽然用这些单核程序能做很多事，但也确实需要程序并行运行，即在多个 CPU、核心或计算机上同时执行代码。在并行编程中，较大的任务被拆分为较小的任务，并行处理并共享同一内存。随着时间推移，并行编程的需求日益增加、应用日益广泛。如今许多计算机都配备 图形处理单元（GPU） ，它是补充 CPU 的大规模并行处理器。GPU 最初为电子游戏中的实时图形渲染而设计，有时也称「显卡」。典型 GPU 有数千个核心，尽管每个核心都比 CPU 核心弱。要利用 GPU，并行技术必不可少。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Parallel Computing Overview</h3>",
+      "zh": "<h3 data-type=\"title\">并行计算概述</h3>",
+      "text_en": "Parallel Computing Overview",
+      "text_zh": "并行计算概述"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">In the 20th century, a computer typically had only one processor. Now, a CPU chip typically holds not just one processor, but multiple processors built into a single computer chip. Each individual processor built into a CPU is a core. A <span data-type=\"term\" id=\"term-00003\" group-by=\"m\">multicore</span> processor is a CPU chip that has multiple cores. Multicore CPUs are prevalent; smartphones and budget PCs typically have two to four cores, and high-end PCs have eight or more cores. The trend is for these core counts to increase over time.</p>",
+      "zh": "<p id=\"para-00003\">20 世纪，一台计算机通常只有一个处理器。如今，一块 CPU 芯片上往往不止一个处理器，而是多个处理器集成在单一芯片中。CPU 内每个独立处理器就是一个核心。<span data-type=\"term\" id=\"term-00003\" group-by=\"m\">多核</span>处理器是包含多个核心的 CPU 芯片。多核 CPU 十分普遍：智能手机与入门级 PC 通常有 2 至 4 核，高端 PC 有 8 核或更多。核心数量还在随时间增加。</p>",
+      "text_en": "In the 20th century, a computer typically had only one processor. Now, a CPU chip typically holds not just one processor, but multiple processors built into a single computer chip. Each individual processor built into a CPU is a core. A multicore processor is a CPU chip that has multiple cores. Multicore CPUs are prevalent; smartphones and budget PCs typically have two to four cores, and high-end PCs have eight or more cores. The trend is for these core counts to increase over time.",
+      "text_zh": "20 世纪，一台计算机通常只有一个处理器。如今，一块 CPU 芯片上往往不止一个处理器，而是多个处理器集成在单一芯片中。CPU 内每个独立处理器就是一个核心。 多核 处理器是包含多个核心的 CPU 芯片。多核 CPU 十分普遍：智能手机与入门级 PC 通常有 2 至 4 核，高端 PC 有 8 核或更多。核心数量还在随时间增加。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">By default, a program runs on one core at a time. That means that a four-core computer can run up to four programs at full speed at the same time. That capability is occasionally useful, but more often a user wants a single high-demand program to make full use of their computer. This is the case with productivity software, games, embedded systems, and Web server software. For this to work, the program needs to be coded in a way that explicitly divides work among multiple cores.</p>",
+      "zh": "<p id=\"para-00004\">默认情况下，程序一次只在一个核心上运行。这意味着四核计算机可同时全速运行最多四个程序。这种能力偶尔有用，但更多时候用户希望单个高负载程序充分利用整台计算机，例如生产力软件、游戏、嵌入式系统和 Web 服务器软件。为此，程序必须以显式把工作分配到多个核心的方式编写。</p>",
+      "text_en": "By default, a program runs on one core at a time. That means that a four-core computer can run up to four programs at full speed at the same time. That capability is occasionally useful, but more often a user wants a single high-demand program to make full use of their computer. This is the case with productivity software, games, embedded systems, and Web server software. For this to work, the program needs to be coded in a way that explicitly divides work among multiple cores.",
+      "text_zh": "默认情况下，程序一次只在一个核心上运行。这意味着四核计算机可同时全速运行最多四个程序。这种能力偶尔有用，但更多时候用户希望单个高负载程序充分利用整台计算机，例如生产力软件、游戏、嵌入式系统和 Web 服务器软件。为此，程序必须以显式把工作分配到多个核心的方式编写。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Fundamentally, in order to use multiple cores, a program needs to work in “parallel.” That means that multiple cores are working together at the same time (<a href=\"4-3-parallel-programming-models#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 4.30\">Figure 4.30</a>). A real-world example of parallel work is a factory assembly line. If an assembly line has twenty workers, then at any given moment twenty people are working in parallel. This concept of parallel work also applies to software. The parallelism concepts discussed here are:</p>",
+      "zh": "<p id=\"para-00005\">从根本上说，要使用多个核心，程序必须以「并行」方式工作，即多个核心同时协同工作（<a href=\"4-3-parallel-programming-models#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 4.30\">图 4.30</a>）。现实世界中并行工作的例子是工厂装配线：如果一条装配线有二十名工人，那么任一时刻都有二十人在并行工作。这一并行工作的概念同样适用于软件。这里讨论的并行概念包括：</p>",
+      "text_en": "Fundamentally, in order to use multiple cores, a program needs to work in “parallel.” That means that multiple cores are working together at the same time ( Figure 4.30 ). A real-world example of parallel work is a factory assembly line. If an assembly line has twenty workers, then at any given moment twenty people are working in parallel. This concept of parallel work also applies to software. The parallelism concepts discussed here are:",
+      "text_zh": "从根本上说，要使用多个核心，程序必须以「并行」方式工作，即多个核心同时协同工作（ 图 4.30 ）。现实世界中并行工作的例子是工厂装配线：如果一条装配线有二十名工人，那么任一时刻都有二十人在并行工作。这一并行工作的概念同样适用于软件。这里讨论的并行概念包括："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li><span data-type=\"term\" id=\"term-00004\" group-by=\"p\">parallel computer</span>: a multiple-processor system that supports parallel programming.</li>\n    <li><span data-type=\"term\" id=\"term-00005\" group-by=\"p\">parallel computing</span>: the practice of making productive use of parallel computers.</li>\n    <li><span data-type=\"term\" id=\"term-00006\" group-by=\"p\">parallel programming</span>: a computer programming technique that provides for executing code in parallel on multiple processors.</li></ul>",
+      "zh": "<ul id=\"list-00002\"><li><span data-type=\"term\" id=\"term-00004\" group-by=\"p\">并行计算机</span>：支持并行编程的多处理器系统。</li><li><span data-type=\"term\" id=\"term-00005\" group-by=\"p\">并行计算</span>：有效利用并行计算机的实践。</li><li><span data-type=\"term\" id=\"term-00006\" group-by=\"p\">并行编程</span>：在多个处理器上并行执行代码的计算机编程技术。</li></ul>",
+      "text_en": "parallel computer : a multiple-processor system that supports parallel programming. parallel computing : the practice of making productive use of parallel computers. parallel programming : a computer programming technique that provides for executing code in parallel on multiple processors.",
+      "text_zh": "并行计算机 ：支持并行编程的多处理器系统。 并行计算 ：有效利用并行计算机的实践。 并行编程 ：在多个处理器上并行执行代码的计算机编程技术。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Diagram displaying Parallel computing and Serial computing.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Diagram displaying Parallel computing and Serial computing.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4e143d8a7474fa9e7400538df3ec98f39d1b49e5\" data-media-type=\"image/jpeg\" alt=\"Diagram displaying Parallel computing and Serial computing.\" width=\"1154\" height=\"957\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4e143d8a7474fa9e7400538df3ec98f39d1b49e5\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.30</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This diagram illustrates how multiple computer programs can be executed as tasks on a multi-core machine either in parallel on separate individual cores using parallel computing or in sequence (on a single or on multiple cores) using serial computing. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"展示并行计算与串行计算的示意图。\">\n <button type=\"button\" aria-label=\"点击放大图片：展示并行计算与串行计算的示意图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4e143d8a7474fa9e7400538df3ec98f39d1b49e5\" data-media-type=\"image/jpeg\" alt=\"展示并行计算与串行计算的示意图。\" width=\"1154\" height=\"957\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4e143d8a7474fa9e7400538df3ec98f39d1b49e5\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">4.30</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">此图说明多个计算机程序作为任务在多核机器上如何执行：既可通过并行计算在各自独立的核心上并行执行，也可通过串行计算按顺序（在单个或多个核心上）执行。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 4.30 This diagram illustrates how multiple computer programs can be executed as tasks on a multi-core machine either in parallel on separate individual cores using parallel computing or in sequence (on a single or on multiple cores) using serial computing. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 4.30 此图说明多个计算机程序作为任务在多核机器上如何执行：既可通过并行计算在各自独立的核心上并行执行，也可通过串行计算按顺序（在单个或多个核心上）执行。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">There are two related but distinct terms that we should define at this point: <span data-type=\"term\" id=\"term-00007\" group-by=\"c\">concurrent programming</span>, which refers to any situation where multiple programs or tasks are running simultaneously, regardless of whether they are using multiple processors or sharing one processor; and <span data-type=\"term\" id=\"term-00008\" group-by=\"d\">distributed computing</span>, which is a more specific form of parallel programming where processors are working together in parallel, but the processors are in multiple connected computers, not a single computer. Concurrent programming is a broader term than parallel programming, while distributed computing usually refers to massively parallel programs that run on hundreds or thousands of servers, usually at large companies such as Amazon, Google, the NSA, and the NIH.</p>",
+      "zh": "<p id=\"para-00006\">此时还应界定两个相关但不同的术语：<span data-type=\"term\" id=\"term-00007\" group-by=\"c\">并发编程</span>指多个程序或任务同时运行的任何情形，无论它们使用多个处理器还是共享一个处理器；<span data-type=\"term\" id=\"term-00008\" group-by=\"d\">分布式计算</span>则是并行编程中更具体的一种形式，其中处理器并行协同工作，但这些处理器位于多台互联的计算机中，而非单台计算机。并发编程比并行编程更宽泛，而分布式计算通常指运行在数百或数千台服务器上的大规模并行程序，这些服务器往往属于 Amazon、Google、美国国家安全局（NSA）与美国国立卫生研究院（NIH）等大型机构。</p>",
+      "text_en": "There are two related but distinct terms that we should define at this point: concurrent programming , which refers to any situation where multiple programs or tasks are running simultaneously, regardless of whether they are using multiple processors or sharing one processor; and distributed computing , which is a more specific form of parallel programming where processors are working together in parallel, but the processors are in multiple connected computers, not a single computer. Concurrent programming is a broader term than parallel programming, while distributed computing usually refers to massively parallel programs that run on hundreds or thousands of servers, usually at large companies such as Amazon, Google, the NSA, and the NIH.",
+      "text_zh": "此时还应界定两个相关但不同的术语： 并发编程 指多个程序或任务同时运行的任何情形，无论它们使用多个处理器还是共享一个处理器； 分布式计算 则是并行编程中更具体的一种形式，其中处理器并行协同工作，但这些处理器位于多台互联的计算机中，而非单台计算机。并发编程比并行编程更宽泛，而分布式计算通常指运行在数百或数千台服务器上的大规模并行程序，这些服务器往往属于 Amazon、Google、美国国家安全局（NSA）与美国国立卫生研究院（NIH）等大型机构。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">GPU Applications</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">GPU 应用</span></h4>",
+      "text_en": "GPU Applications",
+      "text_zh": "GPU 应用"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">GPUs are high-performance parallel processors. Some major applications of GPUs include cryptocurrency mining, video games, and the dashboard computers embedded in automobiles. In 2021, there was a shortage of GPUs due to a “perfect storm” of world events. The COVID-19 pandemic complicated manufacturing, limiting the rate at which GPUs could be built. In response to the pandemic, demand for computers increased, as many workers were forced to work from home. Demand for video games also increased as people sought indoor entertainment. At the same time, cryptocurrency prices went up, which stimulated interest in mining cryptocurrency, so even more people tried to buy GPUs at the same time.</p>",
+      "zh": "<p id=\"para-00007\">GPU 是高性能并行处理器。其主要应用包括加密货币挖矿、电子游戏以及汽车中嵌入的仪表盘计算机。2021 年，一系列世界事件叠加造成 GPU 短缺。COVID-19 疫情使制造复杂化，限制了 GPU 的生产速度。为应对疫情，许多员工被迫居家办公，计算机需求随之上升。人们寻求室内娱乐，电子游戏需求也增加了。与此同时，加密货币价格上涨，激发了挖矿兴趣，于是又有更多人同时争购 GPU。</p>",
+      "text_en": "GPUs are high-performance parallel processors. Some major applications of GPUs include cryptocurrency mining, video games, and the dashboard computers embedded in automobiles. In 2021, there was a shortage of GPUs due to a “perfect storm” of world events. The COVID-19 pandemic complicated manufacturing, limiting the rate at which GPUs could be built. In response to the pandemic, demand for computers increased, as many workers were forced to work from home. Demand for video games also increased as people sought indoor entertainment. At the same time, cryptocurrency prices went up, which stimulated interest in mining cryptocurrency, so even more people tried to buy GPUs at the same time.",
+      "text_zh": "GPU 是高性能并行处理器。其主要应用包括加密货币挖矿、电子游戏以及汽车中嵌入的仪表盘计算机。2021 年，一系列世界事件叠加造成 GPU 短缺。COVID-19 疫情使制造复杂化，限制了 GPU 的生产速度。为应对疫情，许多员工被迫居家办公，计算机需求随之上升。人们寻求室内娱乐，电子游戏需求也增加了。与此同时，加密货币价格上涨，激发了挖矿兴趣，于是又有更多人同时争购 GPU。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">All these events caused a severe shortage. Customers encountered long waiting lists for GPUs, or found that they were unavailable entirely. Scalpers sold GPUs at a substantial upcharge. Some people were unable to buy video games, or computers they needed to complete work. The shortages affected heavy industry; automobile manufacturers had to idle their factories, which impacted the factory workers’ livelihoods, and triggered a shortage in automobiles.</p>",
+      "zh": "<p id=\"para-00008\">所有这一切导致了严重短缺。消费者要么面临漫长的 GPU 等待名单，要么根本买不到。黄牛以大幅加价转售 GPU。有些人买不到电子游戏或完成工作所需的计算机。短缺还波及重工业：汽车制造商不得不让工厂停工，影响了工厂工人的生计，并引发汽车供应短缺。</p>",
+      "text_en": "All these events caused a severe shortage. Customers encountered long waiting lists for GPUs, or found that they were unavailable entirely. Scalpers sold GPUs at a substantial upcharge. Some people were unable to buy video games, or computers they needed to complete work. The shortages affected heavy industry; automobile manufacturers had to idle their factories, which impacted the factory workers’ livelihoods, and triggered a shortage in automobiles.",
+      "text_zh": "所有这一切导致了严重短缺。消费者要么面临漫长的 GPU 等待名单，要么根本买不到。黄牛以大幅加价转售 GPU。有些人买不到电子游戏或完成工作所需的计算机。短缺还波及重工业：汽车制造商不得不让工厂停工，影响了工厂工人的生计，并引发汽车供应短缺。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">This situation pitted knowledge workers, gamers, market speculators, and manufacturers against each other in a struggle for scarce resources.</p>",
+      "zh": "<p id=\"para-00009\">这种局面让知识工作者、游戏玩家、市场投机者和制造商为争夺稀缺资源而相互角力。</p>",
+      "text_en": "This situation pitted knowledge workers, gamers, market speculators, and manufacturers against each other in a struggle for scarce resources.",
+      "text_zh": "这种局面让知识工作者、游戏玩家、市场投机者和制造商为争夺稀缺资源而相互角力。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">To what degree is this a problem? Do computing professionals have a responsibility to offer a technical solution, such as a technological alternative to GPUs? Do they have a responsibility to anticipate these kinds of unintended consequences? How should policy makers handle a shortage for a critical resource?</p>",
+      "zh": "<p id=\"para-00010\">这在多大程度上算一个问题？计算专业人员是否有责任提供技术方案，例如 GPU 的技术替代方案？他们是否有责任预判这类意外后果？政策制定者又应如何应对关键资源短缺？</p>",
+      "text_en": "To what degree is this a problem? Do computing professionals have a responsibility to offer a technical solution, such as a technological alternative to GPUs? Do they have a responsibility to anticipate these kinds of unintended consequences? How should policy makers handle a shortage for a critical resource?",
+      "text_zh": "这在多大程度上算一个问题？计算专业人员是否有责任提供技术方案，例如 GPU 的技术替代方案？他们是否有责任预判这类意外后果？政策制定者又应如何应对关键资源短缺？"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Parallel Programming</h3>",
+      "zh": "<h3 data-type=\"title\">并行编程</h3>",
+      "text_en": "Parallel Programming",
+      "text_zh": "并行编程"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Parallel programming involves writing code that divides a program’s task into parts, works in parallel on different processors, has the processors report back when they are done, and stops in an orderly fashion. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"C\">C</span> was not designed with parallel programming in mind, so we need to use third-party libraries for parallel programming in C. Some newer languages were designed with parallel programming facilities from the start.</p>",
+      "zh": "<p id=\"para-00012\">并行编程涉及编写这样的代码：把程序的任务拆分成若干部分，在不同处理器上并行工作，让处理器完成后汇报，并有序停止。<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00009\" group-by=\"C\">C</span> 在设计时并未考虑并行编程，因此在 C 中做并行编程需要使用第三方库。一些较新的语言从一开始就内置了并行编程设施。</p>",
+      "text_en": "Parallel programming involves writing code that divides a program’s task into parts, works in parallel on different processors, has the processors report back when they are done, and stops in an orderly fashion. C was not designed with parallel programming in mind, so we need to use third-party libraries for parallel programming in C. Some newer languages were designed with parallel programming facilities from the start.",
+      "text_zh": "并行编程涉及编写这样的代码：把程序的任务拆分成若干部分，在不同处理器上并行工作，让处理器完成后汇报，并有序停止。 C 在设计时并未考虑并行编程，因此在 C 中做并行编程需要使用第三方库。一些较新的语言从一开始就内置了并行编程设施。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Parallel Programming Models and Languages</h4>",
+      "zh": "<h4 data-type=\"title\">并行编程模型与语言</h4>",
+      "text_en": "Parallel Programming Models and Languages",
+      "text_zh": "并行编程模型与语言"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">A parallel <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"p\">programming model</span> is a high-level conception of how the programmer can control processors and the data that moves between them.</p>",
+      "zh": "<p id=\"para-00013\">并行<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"p\">编程模型</span>是对程序员如何控制处理器及处理器间流动数据的高层构想。</p>",
+      "text_en": "A parallel programming model is a high-level conception of how the programmer can control processors and the data that moves between them.",
+      "text_zh": "并行 编程模型 是对程序员如何控制处理器及处理器间流动数据的高层构想。"
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>Shared Memory: In the <span data-type=\"term\" id=\"term-00011\" group-by=\"s\">shared memory</span> programming model, processes/tasks share a common address space, which they read and write to asynchronously. Various mechanisms such as locks/semaphores are used to control access to the shared memory, resolve contentions and to prevent race conditions and deadlocks. One example is SHMEM.</li>\n    <li>Threads: This programming model is a type of shared memory programming. A <span data-type=\"term\" id=\"term-00012\" group-by=\"t\">thread</span> is a single “heavyweight” process can have multiple \"lightweight\", concurrent execution paths. A simple example of a thread includes a chat feature, video, or audio in an application like Microsoft Teams. Examples include Pthreads, OpenMP, Microsoft Threads, Java and Python threads, and CUDA threads for GPUs.</li>\n    <li>Message Passing: A parallel programming approach where separate processes communicate only by sending messages, not sharing memory. Each set of tasks use their own local memory during computation. Multiple tasks can reside on the same physical machine and/or across an arbitrary number of machines. One example is the <span data-type=\"term\" id=\"term-00013\" group-by=\"M\">Message Passing Interface (MPI)</span> that was first developed in the 1990s.</li>\n    <li>Hybrid Model: A hybrid model combines more than one of the previously described programming models; currently, a common example of a hybrid model is the combination of the MPI with the threads model. Other examples of hybrid models include MPI with CPU-GPU using CUDA, MPI with Pthreads, and MPI with non-GPU.</li></ul>",
+      "zh": "<ul id=\"list-00003\"><li><strong>共享内存：</strong>在<span data-type=\"term\" id=\"term-00011\" group-by=\"s\">共享内存</span>编程模型中，进程／任务共享一个公共地址空间，并异步读写该空间。各种机制（如锁／信号量）用于控制对共享内存的访问、解决争用并防止竞态条件与死锁。SHMEM 便是一例。</li><li><strong>线程：</strong>该编程模型是共享内存编程的一种。<span data-type=\"term\" id=\"term-00012\" group-by=\"t\">线程</span>是单个「重量级」进程内可以存在的多条「轻量级」并发执行路径。线程的一个简单例子是 Microsoft Teams 等应用中的聊天、视频或音频功能。示例包括 Pthreads、OpenMP、Microsoft Threads、Java 与 Python 线程，以及用于 GPU 的 CUDA 线程。</li><li><strong>消息传递：</strong>一种并行编程方法，其中各独立进程仅通过发送消息通信，而不共享内存。每组任务在计算时使用各自的本地内存。多个任务可位于同一物理机器上，也可分布在任意数量的机器上。一个例子是 20 世纪 90 年代首次开发的<span data-type=\"term\" id=\"term-00013\" group-by=\"M\">消息传递接口（MPI）</span>。</li><li><strong>混合模型：</strong>混合模型组合了上述不止一种编程模型；目前常见的混合模型是 MPI 与线程模型的结合。其他混合模型示例包括 MPI 与基于 CUDA 的 CPU-GPU 结合、MPI 与 Pthreads 结合，以及 MPI 与非 GPU 结合。</li></ul>",
+      "text_en": "Shared Memory: In the shared memory programming model, processes/tasks share a common address space, which they read and write to asynchronously. Various mechanisms such as locks/semaphores are used to control access to the shared memory, resolve contentions and to prevent race conditions and deadlocks. One example is SHMEM. Threads: This programming model is a type of shared memory programming. A thread is a single “heavyweight” process can have multiple \"lightweight\", concurrent execution paths. A simple example of a thread includes a chat feature, video, or audio in an application like Microsoft Teams. Examples include Pthreads, OpenMP, Microsoft Threads, Java and Python threads, and CUDA threads for GPUs. Message Passing: A parallel programming approach where separate processes communicate only by sending messages, not sharing memory. Each set of tasks use their own local memory during computation. Multiple tasks can reside on the same physical machine and/or across an arbitrary number of machines. One example is the Message Passing Interface (MPI) that was first developed in the 1990s. Hybrid Model: A hybrid model combines more than one of the previously described programming models; currently, a common example of a hybrid model is the combination of the MPI with the threads model. Other examples of hybrid models include MPI with CPU-GPU using CUDA, MPI with Pthreads, and MPI with non-GPU.",
+      "text_zh": "共享内存： 在 共享内存 编程模型中，进程／任务共享一个公共地址空间，并异步读写该空间。各种机制（如锁／信号量）用于控制对共享内存的访问、解决争用并防止竞态条件与死锁。SHMEM 便是一例。 线程： 该编程模型是共享内存编程的一种。 线程 是单个「重量级」进程内可以存在的多条「轻量级」并发执行路径。线程的一个简单例子是 Microsoft Teams 等应用中的聊天、视频或音频功能。示例包括 Pthreads、OpenMP、Microsoft Threads、Java 与 Python 线程，以及用于 GPU 的 CUDA 线程。 消息传递： 一种并行编程方法，其中各独立进程仅通过发送消息通信，而不共享内存。每组任务在计算时使用各自的本地内存。多个任务可位于同一物理机器上，也可分布在任意数量的机器上。一个例子是 20 世纪 90 年代首次开发的 消息传递接口（MPI） 。 混合模型： 混合模型组合了上述不止一种编程模型；目前常见的混合模型是 MPI 与线程模型的结合。其他混合模型示例包括 MPI 与基于 CUDA 的 CPU-GPU 结合、MPI 与 Pthreads 结合，以及 MPI 与非 GPU 结合。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">To program in parallel, you can extend <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"c\">compiler</span>s (i.e., translate sequential programs into parallel programs), extend languages (i.e., add parallel operations on top of sequential language), add a parallel language layer on top of sequential language, and define a totally new parallel language and compiler system. The extend language strategy (2) is the most popular, and MPI/OpenMP are examples.</p>",
+      "zh": "<p id=\"para-00014\">要进行并行编程，可以扩展<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"c\">编译器</span>（即把顺序程序翻译为并行程序）、扩展语言（即在顺序语言之上增加并行操作）、在顺序语言之上添加并行语言层，或定义全新的并行语言与编译器系统。扩展语言策略（第 2 种）最流行，MPI/OpenMP 即为其例。</p>",
+      "text_en": "To program in parallel, you can extend compiler s (i.e., translate sequential programs into parallel programs), extend languages (i.e., add parallel operations on top of sequential language), add a parallel language layer on top of sequential language, and define a totally new parallel language and compiler system. The extend language strategy (2) is the most popular, and MPI/OpenMP are examples.",
+      "text_zh": "要进行并行编程，可以扩展 编译器 （即把顺序程序翻译为并行程序）、扩展语言（即在顺序语言之上增加并行操作）、在顺序语言之上添加并行语言层，或定义全新的并行语言与编译器系统。扩展语言策略（第 2 种）最流行，MPI/OpenMP 即为其例。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Multi-Threading Parallel Programming</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">多线程并行编程</span></h4>",
+      "text_en": "Multi-Threading Parallel Programming",
+      "text_zh": "多线程并行编程"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Why is it important at this time for application developers to turn to the multi-threading parallel programming paradigm and new emerging computing technologies for their application needs?</p>",
+      "zh": "<p id=\"para-00015\">当前应用开发者为什么有必要为满足应用需求而转向多线程并行编程范式和新兴计算技术？</p>",
+      "text_en": "Why is it important at this time for application developers to turn to the multi-threading parallel programming paradigm and new emerging computing technologies for their application needs?",
+      "text_zh": "当前应用开发者为什么有必要为满足应用需求而转向多线程并行编程范式和新兴计算技术？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Designing Parallel Programs</h4>",
+      "zh": "<h4 data-type=\"title\">设计并行程序</h4>",
+      "text_en": "Designing Parallel Programs",
+      "text_zh": "设计并行程序"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Designing and developing parallel programs has historically been a very manual process. The programmer is typically responsible for both identifying and actually implementing parallelism. Developing parallel code is often a time-consuming, complex, error-prone, and iterative process. For a number of years now, various tools have been available to assist the programmer with converting serial programs into parallel programs. The most common type of tool used to automatically parallelize a serial program is a parallelizing compiler or pre-processor. A parallelizing compiler generally works in two different ways: fully automatic or programmer directed.</p>",
+      "zh": "<p id=\"para-00016\">从历史上看，设计与开发并行程序是一个高度手工的过程。程序员通常既要识别并行性，又要亲自实现它。开发并行代码往往耗时、复杂、易错且需反复迭代。多年来，已有各种工具帮助程序员把串行程序转换为并行程序。用于自动并行化串行程序的最常见工具是并行化编译器或预处理器。并行化编译器通常有两种工作方式：全自动或程序员指导。</p>",
+      "text_en": "Designing and developing parallel programs has historically been a very manual process. The programmer is typically responsible for both identifying and actually implementing parallelism. Developing parallel code is often a time-consuming, complex, error-prone, and iterative process. For a number of years now, various tools have been available to assist the programmer with converting serial programs into parallel programs. The most common type of tool used to automatically parallelize a serial program is a parallelizing compiler or pre-processor. A parallelizing compiler generally works in two different ways: fully automatic or programmer directed.",
+      "text_zh": "从历史上看，设计与开发并行程序是一个高度手工的过程。程序员通常既要识别并行性，又要亲自实现它。开发并行代码往往耗时、复杂、易错且需反复迭代。多年来，已有各种工具帮助程序员把串行程序转换为并行程序。用于自动并行化串行程序的最常见工具是并行化编译器或预处理器。并行化编译器通常有两种工作方式：全自动或程序员指导。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">In the fully automatic method, the compiler analyzes the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"s\">source code</span> and identifies opportunities for parallelism. The analysis includes identifying inhibitors to parallelism, and it may determine whether the parallelism would actually improve performance. Loops (do, for) are the most frequent target for automatic parallelization.</p>",
+      "zh": "<p id=\"para-00017\">在全自动方法中，编译器分析<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00015\" group-by=\"s\">源代码</span>并识别可并行化的机会。分析包括找出阻碍并行化的因素，并可能判断并行化是否真能提升性能。循环（do、for）是自动并行化最常见的目标。</p>",
+      "text_en": "In the fully automatic method, the compiler analyzes the source code and identifies opportunities for parallelism. The analysis includes identifying inhibitors to parallelism, and it may determine whether the parallelism would actually improve performance. Loops (do, for) are the most frequent target for automatic parallelization.",
+      "text_zh": "在全自动方法中，编译器分析 源代码 并识别可并行化的机会。分析包括找出阻碍并行化的因素，并可能判断并行化是否真能提升性能。循环（do、for）是自动并行化最常见的目标。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">In the programmer-directed method, the programmer explicitly tells the compiler how to parallelize the code using \"compiler directives\" or possibly compiler flags. This approach may be used in conjunction with some degree of automatic parallelization. The most common compiler-generated parallelization is done using on-node shared memory and threads.</p>",
+      "zh": "<p id=\"para-00018\">在程序员指导方法中，程序员使用「编译器指令」或可能的编译器标志，显式告诉编译器如何并行化代码。这种方法可与一定程度的自动并行化结合使用。最常见的编译器生成的并行化基于节点内共享内存与线程。</p>",
+      "text_en": "In the programmer-directed method, the programmer explicitly tells the compiler how to parallelize the code using \"compiler directives\" or possibly compiler flags. This approach may be used in conjunction with some degree of automatic parallelization. The most common compiler-generated parallelization is done using on-node shared memory and threads.",
+      "text_zh": "在程序员指导方法中，程序员使用「编译器指令」或可能的编译器标志，显式告诉编译器如何并行化代码。这种方法可与一定程度的自动并行化结合使用。最常见的编译器生成的并行化基于节点内共享内存与线程。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">If you are beginning with an existing serial code and have time or budget constraints, then automatic parallelization may be the answer. However, there are several important caveats that apply to automatic parallelization: wrong results may be produced, performance may actually degrade, it can be much less flexible than manual parallelization, is limited to a subset (mostly loops) of code, and it may actually not parallelize code if the compiler analysis suggests there are inhibitors or the code is too complex.</p>",
+      "zh": "<p id=\"para-00019\">如果你从现有串行代码出发，且时间或预算有限，自动并行化可能是一种答案。但自动并行化有若干重要注意事项：可能产生错误结果，性能实际上可能下降，其灵活性可能远低于手工并行化，仅适用于代码的一个子集（主要是循环），而且如果编译器分析表明存在阻碍因素或代码过于复杂，它可能根本不会并行化代码。</p>",
+      "text_en": "If you are beginning with an existing serial code and have time or budget constraints, then automatic parallelization may be the answer. However, there are several important caveats that apply to automatic parallelization: wrong results may be produced, performance may actually degrade, it can be much less flexible than manual parallelization, is limited to a subset (mostly loops) of code, and it may actually not parallelize code if the compiler analysis suggests there are inhibitors or the code is too complex.",
+      "text_zh": "如果你从现有串行代码出发，且时间或预算有限，自动并行化可能是一种答案。但自动并行化有若干重要注意事项：可能产生错误结果，性能实际上可能下降，其灵活性可能远低于手工并行化，仅适用于代码的一个子集（主要是循环），而且如果编译器分析表明存在阻碍因素或代码过于复杂，它可能根本不会并行化代码。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">The first step in developing parallel software is to (1) understand the problem that you wish to solve in parallel. Next steps include (2) partitioning, or breaking the problem into discrete \"chunks\" of work; (3) identifying the need for communications between tasks; (4) synchronizing the sequence of work and the tasks being performed; (5) identifying data dependencies between program statements; (6) performing load balancing to distributing approximately equal amounts of work among tasks so that all tasks are kept busy all of the time; (7) establishing granularity as the qualitative measure of the ratio of computation to communication; (8) managing I/O operations that are generally regarded as inhibitors to parallelism; (9) debugging (a technique where the program is read through line-by-line to check for any bugs) parallel code; and (10) analyzing and tuning parallel program performance. <a href=\"4-3-parallel-programming-models#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 4.31\">Figure 4.31</a> shows these steps.</p>",
+      "zh": "<p id=\"para-00020\">开发并行软件的第一步是 (1) 理解你希望并行求解的问题。后续步骤包括：(2) 划分，即把问题拆成离散的工作「块」；(3) 确定任务间是否需要通信；(4) 同步工作顺序与正在执行的任务；(5) 识别程序语句间的数据依赖；(6) 进行负载平衡，在任务间分配大致相等的工作量，使所有任务始终保持忙碌；(7) 确定粒度，作为计算量与通信量之比的定性度量；(8) 管理通常被视为并行化阻碍因素的 I/O 操作；(9) 调试（逐行通读程序以检查缺陷的技术）并行代码；(10) 分析并调优并行程序性能。<a href=\"4-3-parallel-programming-models#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 4.31\">图 4.31</a> 展示了这些步骤。</p>",
+      "text_en": "The first step in developing parallel software is to (1) understand the problem that you wish to solve in parallel. Next steps include (2) partitioning, or breaking the problem into discrete \"chunks\" of work; (3) identifying the need for communications between tasks; (4) synchronizing the sequence of work and the tasks being performed; (5) identifying data dependencies between program statements; (6) performing load balancing to distributing approximately equal amounts of work among tasks so that all tasks are kept busy all of the time; (7) establishing granularity as the qualitative measure of the ratio of computation to communication; (8) managing I/O operations that are generally regarded as inhibitors to parallelism; (9) debugging (a technique where the program is read through line-by-line to check for any bugs) parallel code; and (10) analyzing and tuning parallel program performance. Figure 4.31 shows these steps.",
+      "text_zh": "开发并行软件的第一步是 (1) 理解你希望并行求解的问题。后续步骤包括：(2) 划分，即把问题拆成离散的工作「块」；(3) 确定任务间是否需要通信；(4) 同步工作顺序与正在执行的任务；(5) 识别程序语句间的数据依赖；(6) 进行负载平衡，在任务间分配大致相等的工作量，使所有任务始终保持忙碌；(7) 确定粒度，作为计算量与通信量之比的定性度量；(8) 管理通常被视为并行化阻碍因素的 I/O 操作；(9) 调试（逐行通读程序以检查缺陷的技术）并行代码；(10) 分析并调优并行程序性能。 图 4.31 展示了这些步骤。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Flowchart displaying Steps for developing parallel software.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Flowchart displaying Steps for developing parallel software.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5361c7d653be8ac1112bb178efec6dbe2b0e944\" data-media-type=\"image/jpeg\" alt=\"Flowchart displaying Steps for developing parallel software.\" width=\"695\" height=\"1078\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5361c7d653be8ac1112bb178efec6dbe2b0e944\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.31</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Developing parallel software follows ten important steps. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"流程图：开发并行软件的步骤。\">\n <button type=\"button\" aria-label=\"点击放大图片：流程图：开发并行软件的步骤。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c5361c7d653be8ac1112bb178efec6dbe2b0e944\" data-media-type=\"image/jpeg\" alt=\"流程图：开发并行软件的步骤。\" width=\"695\" height=\"1078\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c5361c7d653be8ac1112bb178efec6dbe2b0e944\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">4.31</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">开发并行软件遵循十个重要步骤。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 4.31 Developing parallel software follows ten important steps. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 4.31 开发并行软件遵循十个重要步骤。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using C with MPI and OpenMP Parallel Libraries</h4>",
+      "zh": "<h4 data-type=\"title\">在 C 中使用 MPI 与 OpenMP 并行库</h4>",
+      "text_en": "Using C with MPI and OpenMP Parallel Libraries",
+      "text_zh": "在 C 中使用 MPI 与 OpenMP 并行库"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">We focus here on how parallel programs can be written in the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"C\">C</span> language using an API, which is the most popular method. Some <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"p\">programming language</span>s support <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"p\">parallel programming</span> and may also be used to program parallel applications using message passing features that are built into the language itself. A <span data-type=\"term\" id=\"term-00019\" group-by=\"m\">message passing</span> feature is a parallel programming approach where separate processes communicate only by sending messages, not sharing memory. The <span data-type=\"term\" id=\"term-00020\" group-by=\"s\">symmetric multiprocessor (SMP)</span> model applies when programming multiple processors that are practically identical. <span data-type=\"term\" id=\"term-00021\" group-by=\"O\">OpenMP</span> is a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"l\">library</span> for parallel programming in the SMP model. When programming with OpenMP, all <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"t\">threads</span> share memory and data. OpenMP supports C, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"C\">C++</span> and Fortran. The OpenMP <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"f\">function</span>s are included in a header file called omp.h. An OpenMP program has sections that are sequential and sections that are parallel. In general, an OpenMP program starts with a sequential section in which it sets up the environment, initializes the variables, and so on. When run, an OpenMP program will use one thread in the sequential sections, and several threads in the parallel sections. The <span data-type=\"term\" id=\"term-00026\" group-by=\"p\">parent thread</span> is the thread that runs from the program beginning through end, and starts and manages child threads. A <span data-type=\"term\" id=\"term-00027\" group-by=\"c\">child thread</span> is started by the parent thread and only runs for a limited period in a parallel section. A section of code that is to be executed in parallel is marked by a special directive that will cause child threads to form. Each thread executes the parallel section of the code independently. When a thread finishes, it joins the parent. When all threads finish, the parent continues with code following the parallel section.</p>",
+      "zh": "<p id=\"para-00022\">这里重点介绍如何通过 API 用 <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00016\" group-by=\"C\">C</span> 语言编写并行程序，这是最流行的方法。部分<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"p\">编程语言</span>本身支持<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"p\">并行编程</span>，也可利用语言内置的消息传递特性编写并行应用。<span data-type=\"term\" id=\"term-00019\" group-by=\"m\">消息传递</span>特性是一种并行编程方法，各独立进程仅通过发送消息通信，而不共享内存。<span data-type=\"term\" id=\"term-00020\" group-by=\"s\">对称多处理（SMP）</span>模型适用于对多个几乎相同的处理器进行编程。<span data-type=\"term\" id=\"term-00021\" group-by=\"O\">OpenMP</span> 是用于 SMP 模型并行编程的<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"l\">库</span>。使用 OpenMP 编程时，所有<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"t\">线程</span>共享内存与数据。OpenMP 支持 C、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00024\" group-by=\"C\">C++</span> 和 Fortran。OpenMP <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"f\">函数</span>包含在名为 omp.h 的头文件中。OpenMP 程序既有顺序段，也有并行段。一般而言，OpenMP 程序从顺序段开始，在其中设置环境、初始化变量等。运行时，OpenMP 程序在顺序段使用一个线程，在并行段使用多个线程。<span data-type=\"term\" id=\"term-00026\" group-by=\"p\">父线程</span>是从程序开始运行到结束的线程，负责启动和管理子线程。<span data-type=\"term\" id=\"term-00027\" group-by=\"c\">子线程</span>由父线程启动，只在并行段中运行一段有限时间。要并行执行的代码段用一条特殊指令标记，该指令会促使子线程形成。每个线程独立执行该代码的并行段。线程完成后汇合到父线程；所有线程结束后，父线程继续执行并行段之后的代码。</p>",
+      "text_en": "We focus here on how parallel programs can be written in the C language using an API, which is the most popular method. Some programming language s support parallel programming and may also be used to program parallel applications using message passing features that are built into the language itself. A message passing feature is a parallel programming approach where separate processes communicate only by sending messages, not sharing memory. The symmetric multiprocessor (SMP) model applies when programming multiple processors that are practically identical. OpenMP is a library for parallel programming in the SMP model. When programming with OpenMP, all threads share memory and data. OpenMP supports C, C++ and Fortran. The OpenMP function s are included in a header file called omp.h. An OpenMP program has sections that are sequential and sections that are parallel. In general, an OpenMP program starts with a sequential section in which it sets up the environment, initializes the variables, and so on. When run, an OpenMP program will use one thread in the sequential sections, and several threads in the parallel sections. The parent thread is the thread that runs from the program beginning through end, and starts and manages child threads. A child thread is started by the parent thread and only runs for a limited period in a parallel section. A section of code that is to be executed in parallel is marked by a special directive that will cause child threads to form. Each thread executes the parallel section of the code independently. When a thread finishes, it joins the parent. When all threads finish, the parent continues with code following the parallel section.",
+      "text_zh": "这里重点介绍如何通过 API 用 C 语言编写并行程序，这是最流行的方法。部分 编程语言 本身支持 并行编程 ，也可利用语言内置的消息传递特性编写并行应用。 消息传递 特性是一种并行编程方法，各独立进程仅通过发送消息通信，而不共享内存。 对称多处理（SMP） 模型适用于对多个几乎相同的处理器进行编程。 OpenMP 是用于 SMP 模型并行编程的 库 。使用 OpenMP 编程时，所有 线程 共享内存与数据。OpenMP 支持 C、 C++ 和 Fortran。OpenMP 函数 包含在名为 omp.h 的头文件中。OpenMP 程序既有顺序段，也有并行段。一般而言，OpenMP 程序从顺序段开始，在其中设置环境、初始化变量等。运行时，OpenMP 程序在顺序段使用一个线程，在并行段使用多个线程。 父线程 是从程序开始运行到结束的线程，负责启动和管理子线程。 子线程 由父线程启动，只在并行段中运行一段有限时间。要并行执行的代码段用一条特殊指令标记，该指令会促使子线程形成。每个线程独立执行该代码的并行段。线程完成后汇合到父线程；所有线程结束后，父线程继续执行并行段之后的代码。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Artificial Neural Networks</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">人工神经网络</span></h4>",
+      "text_en": "Artificial Neural Networks",
+      "text_zh": "人工神经网络"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">The field of artificial intelligence makes heavy use of parallel computing. Artificial neural networks (ANNs) are a widely-used technology that simulates the flow of impulses through nerve cells in a brain. An ANN needs to be “trained” by feeding it many examples of the kinds of inputs and outputs that it will deal with. This training process benefits greatly from parallel programming. A typical ANN has thousands of simulated cells, and is trained on thousands of examples. This makes for millions, or even billions, of computations; parallel computing is a great benefit because this training process can be performed in parallel. Hardware manufacturers, including NVIDIA, Intel, and Tesla, have even created GPU-based computers specifically for the task of training ANNs. <a href=\"4-3-parallel-programming-models#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 4.32\">Figure 4.32</a> illustrates the model of a neural network.</p>",
+      "zh": "<p id=\"para-00023\">人工智能领域大量使用并行计算。人工神经网络（ANN）是一项广泛应用的技术，模拟神经冲动在大脑神经细胞间的流动。ANN 需要通过向其输入大量它将处理的输入输出样例来「训练」。这一训练过程极大受益于并行编程。典型的 ANN 含有数千个模拟细胞，并用数千个样例训练，由此产生数百万甚至数十亿次计算；由于训练过程可以并行执行，并行计算带来巨大收益。包括 NVIDIA、Intel 与 Tesla 在内的硬件制造商甚至专门制造了基于 GPU、用于训练 ANN 的计算机。<a href=\"4-3-parallel-programming-models#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 4.32\">图 4.32</a> 展示了神经网络模型。</p>",
+      "text_en": "The field of artificial intelligence makes heavy use of parallel computing. Artificial neural networks (ANNs) are a widely-used technology that simulates the flow of impulses through nerve cells in a brain. An ANN needs to be “trained” by feeding it many examples of the kinds of inputs and outputs that it will deal with. This training process benefits greatly from parallel programming. A typical ANN has thousands of simulated cells, and is trained on thousands of examples. This makes for millions, or even billions, of computations; parallel computing is a great benefit because this training process can be performed in parallel. Hardware manufacturers, including NVIDIA, Intel, and Tesla, have even created GPU-based computers specifically for the task of training ANNs. Figure 4.32 illustrates the model of a neural network.",
+      "text_zh": "人工智能领域大量使用并行计算。人工神经网络（ANN）是一项广泛应用的技术，模拟神经冲动在大脑神经细胞间的流动。ANN 需要通过向其输入大量它将处理的输入输出样例来「训练」。这一训练过程极大受益于并行编程。典型的 ANN 含有数千个模拟细胞，并用数千个样例训练，由此产生数百万甚至数十亿次计算；由于训练过程可以并行执行，并行计算带来巨大收益。包括 NVIDIA、Intel 与 Tesla 在内的硬件制造商甚至专门制造了基于 GPU、用于训练 ANN 的计算机。 图 4.32 展示了神经网络模型。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Diagram of Artificial Neural networks: Input layer, Hidden Layers, Output layer.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Diagram of Artificial Neural networks: Input layer, Hidden Layers, Output layer.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a8714c0d66c9be6951a446a4dc8a971710681434\" data-media-type=\"image/jpeg\" alt=\"Diagram of Artificial Neural networks: Input layer, Hidden Layers, Output layer.\" width=\"1544\" height=\"1009\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a8714c0d66c9be6951a446a4dc8a971710681434\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.32</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The figure illustrates a fully connected set of layers in an ANN. In this case, computing the value maintained by each node requires combining values provided by all the node’s input nodes, which explains why training ANNs requires so many computations if all nodes are fully connected to other nodes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"人工神经网络示意图：输入层、隐藏层、输出层。\">\n <button type=\"button\" aria-label=\"点击放大图片：人工神经网络示意图：输入层、隐藏层、输出层。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a8714c0d66c9be6951a446a4dc8a971710681434\" data-media-type=\"image/jpeg\" alt=\"人工神经网络示意图：输入层、隐藏层、输出层。\" width=\"1544\" height=\"1009\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a8714c0d66c9be6951a446a4dc8a971710681434\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">4.32</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">此图展示 ANN 中一组全连接的层。在这种情况下，计算每个节点所维持的值需要组合该节点所有输入节点提供的值；这解释了当所有节点彼此全连接时，训练 ANN 为何需要如此多的计算。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 4.32 The figure illustrates a fully connected set of layers in an ANN. In this case, computing the value maintained by each node requires combining values provided by all the node’s input nodes, which explains why training ANNs requires so many computations if all nodes are fully connected to other nodes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 4.32 此图展示 ANN 中一组全连接的层。在这种情况下，计算每个节点所维持的值需要组合该节点所有输入节点提供的值；这解释了当所有节点彼此全连接时，训练 ANN 为何需要如此多的计算。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    }
+  ]
+}

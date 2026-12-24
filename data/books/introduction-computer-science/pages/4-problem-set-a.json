@@ -1,0 +1,79 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "4-problem-set-a",
+  "title": {
+    "en": "Problem Set A",
+    "zh": "习题集 A"
+  },
+  "chapter": "",
+  "chapter_title": "4 Linguistic Realization of Algorithms: Low-Level Programming Languages",
+  "unit": "Realizations of Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/4-problem-set-a",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-4-problem-set-a",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">Problem Set A</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">习题集 A</span></h2>",
+      "text_en": " Problem Set A",
+      "text_zh": "习题集 A"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">\n    <span class=\"os-text\">Problem Set A</span></h3>",
+      "zh": "<h3 data-type=\"title\">\n <span class=\"os-text\">习题集 A</span></h3>",
+      "text_en": "Problem Set A",
+      "text_zh": "习题集 A"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><p>For each of the following programming languages: investigate the language. Is the language low-level, middle-level, or high-level? Which of the paradigms covered in this section apply to the language (imperative, declarative, functional, structured, procedural, object-oriented)? Cite your sources.</p>\n<ol style=\"list-style-type:upper-alpha\">\n<li>Kotlin</li>\n<li>Lisp</li>\n<li>PASCAL</li>\n</ol></div>",
+      "zh": "<div data-type=\"question-stem\"><p>针对下列每种编程语言：研究该语言。它属于低级、中级还是高级语言？本节所讲的哪些范式适用于该语言（命令式、声明式、函数式、结构化、过程式、面向对象）？请注明资料来源。</p>\n<ol style=\"list-style-type:upper-alpha\">\n<li>Kotlin</li>\n<li>Lisp</li>\n<li>PASCAL</li>\n</ol></div>",
+      "text_en": "For each of the following programming languages: investigate the language. Is the language low-level, middle-level, or high-level? Which of the paradigms covered in this section apply to the language (imperative, declarative, functional, structured, procedural, object-oriented)? Cite your sources. Kotlin Lisp PASCAL",
+      "text_zh": "针对下列每种编程语言：研究该语言。它属于低级、中级还是高级语言？本节所讲的哪些范式适用于该语言（命令式、声明式、函数式、结构化、过程式、面向对象）？请注明资料来源。 Kotlin Lisp PASCAL"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain how levels of abstraction affect speed of development and speed of execution.</div>",
+      "zh": "<div data-type=\"question-stem\">解释抽象层次如何影响开发速度与执行速度。</div>",
+      "text_en": "Explain how levels of abstraction affect speed of development and speed of execution.",
+      "text_zh": "解释抽象层次如何影响开发速度与执行速度。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain how a compiler assists in providing abstractions for high-level languages.</div>",
+      "zh": "<div data-type=\"question-stem\">解释编译器如何帮助高级语言提供抽象。</div>",
+      "text_en": "Explain how a compiler assists in providing abstractions for high-level languages.",
+      "text_zh": "解释编译器如何帮助高级语言提供抽象。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Write a module titled “triangle operations” that has two functions: one to compute the area of a triangle given a base and height and one to compute the perimeter of the triangle given three sides. Then, write a main function that iterates three times, increasing each variable by one, and then calls each function.</div>",
+      "zh": "<div data-type=\"question-stem\">编写一个名为「三角形运算」的模块，包含两个函数：一个根据底和高计算三角形面积，另一个根据三条边计算三角形周长。然后编写一个 main 函数，循环三次，每次将各变量加一，并分别调用这两个函数。</div>",
+      "text_en": "Write a module titled “triangle operations” that has two functions: one to compute the area of a triangle given a base and height and one to compute the perimeter of the triangle given three sides. Then, write a main function that iterates three times, increasing each variable by one, and then calls each function.",
+      "text_zh": "编写一个名为「三角形运算」的模块，包含两个函数：一个根据底和高计算三角形面积，另一个根据三条边计算三角形周长。然后编写一个 main 函数，循环三次，每次将各变量加一，并分别调用这两个函数。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">OpenMP provides the <code class=\"c\" data-lang=\"c\">omp_get_thread_num()</code> function in the header file <code class=\"c\" data-lang=\"c\">omp.h</code>. To get the number of total running threads in the parallel block, you can use function <code class=\"c\" data-lang=\"c\">omp_get_num_threads</code>. How can you modify this program to ensure that only one thread executes the “Greetings from process” <code class=\"python\" data-lang=\"python\">printf</code> statement?\n<pre class=\"c\" data-lang=\"c\"><span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;stdio.h&gt;</span></span>\n<span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;omp.h&gt;</span></span>\n \n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">main</span><span class=\"hljs-params\">()</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">pragma</span> omp parallel num_threads(3)</span>\n&nbsp;&nbsp;{\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> id = omp_get_thread_num();\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> data = id;\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> total = omp_get_num_threads();\n&nbsp;&nbsp;<span class=\"hljs-built_in\">printf</span>(<span class=\"hljs-string\">\"Greetings from process %d out of %d with Data %d\\n\"</span>, id, total, data);\n&nbsp;&nbsp;}\n&nbsp;&nbsp;<span class=\"hljs-built_in\">printf</span>(<span class=\"hljs-string\">\"parallel for ends.\\n\"</span>);\n&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}\n</pre></div>",
+      "zh": "<div data-type=\"question-stem\">OpenMP 在头文件 <code class=\"c\" data-lang=\"c\">omp.h</code> 中提供了 <code class=\"c\" data-lang=\"c\">omp_get_thread_num()</code> 函数。要获取并行块中运行线程的总数，可使用 <code class=\"c\" data-lang=\"c\">omp_get_num_threads</code> 函数。如何修改下面这个程序，以确保只有一个线程执行「Greetings from process」这条 <code class=\"python\" data-lang=\"python\">printf</code> 语句？\n<pre class=\"c\" data-lang=\"c\"><span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;stdio.h&gt;</span></span>\n<span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;omp.h&gt;</span></span>\n \n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">main</span><span class=\"hljs-params\">()</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">pragma</span> omp parallel num_threads(3)</span>\n&nbsp;&nbsp;{\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> id = omp_get_thread_num();\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> data = id;\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> total = omp_get_num_threads();\n&nbsp;&nbsp;<span class=\"hljs-built_in\">printf</span>(<span class=\"hljs-string\">\"Greetings from process %d out of %d with Data %d\\n\"</span>, id, total, data);\n&nbsp;&nbsp;}\n&nbsp;&nbsp;<span class=\"hljs-built_in\">printf</span>(<span class=\"hljs-string\">\"parallel for ends.\\n\"</span>);\n&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}\n</pre></div>",
+      "text_en": "OpenMP provides the omp_get_thread_num() function in the header file omp.h . To get the number of total running threads in the parallel block, you can use function omp_get_num_threads . How can you modify this program to ensure that only one thread executes the “Greetings from process” printf statement? # include &lt;stdio.h&gt; # include &lt;omp.h&gt; int main () { &nbsp;&nbsp; # pragma omp parallel num_threads(3) &nbsp;&nbsp;{ &nbsp;&nbsp; int id = omp_get_thread_num(); &nbsp;&nbsp; int data = id; &nbsp;&nbsp; int total = omp_get_num_threads(); &nbsp;&nbsp; printf ( \"Greetings from process %d out of %d with Data %d\\n\" , id, total, data); &nbsp;&nbsp;} &nbsp;&nbsp; printf ( \"parallel for ends.\\n\" ); &nbsp;&nbsp; return 0 ; }",
+      "text_zh": "OpenMP 在头文件 omp.h 中提供了 omp_get_thread_num() 函数。要获取并行块中运行线程的总数，可使用 omp_get_num_threads 函数。如何修改下面这个程序，以确保只有一个线程执行「Greetings from process」这条 printf 语句？ # include &lt;stdio.h&gt; # include &lt;omp.h&gt; int main () { &nbsp;&nbsp; # pragma omp parallel num_threads(3) &nbsp;&nbsp;{ &nbsp;&nbsp; int id = omp_get_thread_num(); &nbsp;&nbsp; int data = id; &nbsp;&nbsp; int total = omp_get_num_threads(); &nbsp;&nbsp; printf ( \"Greetings from process %d out of %d with Data %d\\n\" , id, total, data); &nbsp;&nbsp;} &nbsp;&nbsp; printf ( \"parallel for ends.\\n\" ); &nbsp;&nbsp; return 0 ; }"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Read the <a href=\"https://openstax.org/r/76PSA1\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"Go to documentation on device drivers\">documentation on device drivers</a> and implement the various examples provided.</div>",
+      "zh": "<div data-type=\"question-stem\">阅读<a href=\"https://openstax.org/r/76PSA1\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"前往设备驱动程序文档\">设备驱动程序文档</a>并实现其中提供的各个示例。</div>",
+      "text_en": "Read the documentation on device drivers and implement the various examples provided.",
+      "text_zh": "阅读 设备驱动程序文档 并实现其中提供的各个示例。"
+    }
+  ]
+}

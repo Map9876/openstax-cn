@@ -1,0 +1,13 @@
+{
+  "title_zh": "习题集 A",
+  "blocks": {
+    "title-4-problem-set-a": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">习题集 A</span></h2>",
+    "blk-00001": "<h3 data-type=\"title\">\n <span class=\"os-text\">习题集 A</span></h3>",
+    "blk-00003": "<div data-type=\"question-stem\"><p>针对下列每种编程语言：研究该语言。它属于低级、中级还是高级语言？本节所讲的哪些范式适用于该语言（命令式、声明式、函数式、结构化、过程式、面向对象）？请注明资料来源。</p>\n<ol style=\"list-style-type:upper-alpha\">\n<li>Kotlin</li>\n<li>Lisp</li>\n<li>PASCAL</li>\n</ol></div>",
+    "blk-00005": "<div data-type=\"question-stem\">解释抽象层次如何影响开发速度与执行速度。</div>",
+    "blk-00007": "<div data-type=\"question-stem\">解释编译器如何帮助高级语言提供抽象。</div>",
+    "blk-00009": "<div data-type=\"question-stem\">编写一个名为「三角形运算」的模块，包含两个函数：一个根据底和高计算三角形面积，另一个根据三条边计算三角形周长。然后编写一个 main 函数，循环三次，每次将各变量加一，并分别调用这两个函数。</div>",
+    "blk-00011": "<div data-type=\"question-stem\">OpenMP 在头文件 <code class=\"c\" data-lang=\"c\">omp.h</code> 中提供了 <code class=\"c\" data-lang=\"c\">omp_get_thread_num()</code> 函数。要获取并行块中运行线程的总数，可使用 <code class=\"c\" data-lang=\"c\">omp_get_num_threads</code> 函数。如何修改下面这个程序，以确保只有一个线程执行「Greetings from process」这条 <code class=\"python\" data-lang=\"python\">printf</code> 语句？\n<pre class=\"c\" data-lang=\"c\"><span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;stdio.h&gt;</span></span>\n<span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">include</span> <span class=\"hljs-meta-string\">&lt;omp.h&gt;</span></span>\n \n<span class=\"hljs-function\"><span class=\"hljs-keyword\">int</span> <span class=\"hljs-title\">main</span><span class=\"hljs-params\">()</span> </span>{\n&nbsp;&nbsp;<span class=\"hljs-meta\">#<span class=\"hljs-meta-keyword\">pragma</span> omp parallel num_threads(3)</span>\n&nbsp;&nbsp;{\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> id = omp_get_thread_num();\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> data = id;\n&nbsp;&nbsp;<span class=\"hljs-keyword\">int</span> total = omp_get_num_threads();\n&nbsp;&nbsp;<span class=\"hljs-built_in\">printf</span>(<span class=\"hljs-string\">\"Greetings from process %d out of %d with Data %d\\n\"</span>, id, total, data);\n&nbsp;&nbsp;}\n&nbsp;&nbsp;<span class=\"hljs-built_in\">printf</span>(<span class=\"hljs-string\">\"parallel for ends.\\n\"</span>);\n&nbsp;&nbsp;<span class=\"hljs-keyword\">return</span> <span class=\"hljs-number\">0</span>;\n}\n</pre></div>",
+    "blk-00013": "<div data-type=\"question-stem\">阅读<a href=\"https://openstax.org/r/76PSA1\" rel=\"noopener nofollow\" target=\"_blank\" aria-label=\"前往设备驱动程序文档\">设备驱动程序文档</a>并实现其中提供的各个示例。</div>"
+  }
+}
