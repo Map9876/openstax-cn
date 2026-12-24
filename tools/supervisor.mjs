@@ -76,7 +76,7 @@ const allWakesFailed = wakeComments.length > 0 && wakeComments.every((c) =>
   (c.statuses?.npc || []).flatMap((x) => x.statuses || []).every((x) => x.state === 'error'));
 // 构建已结束（success/error/cancel）即不再占用派工锁；状况由 idleMin 判断
 const failedBuild = builds.some((x) => x.event === 'issue.comment@npc' && x.status === 'error'
-  && minutesAgo(x.createTime) <= Math.max(staleMin, 10)
+  && minutesAgo(x.createTime) <= Math.max(staleMin * 3, 30)
   && /Translator|【派工】|【监督唤醒】/.test(String(x.title || '')));
 const latestAction = actions
   .filter((x) => x.npc_name === 'Translator' && Number(x.iid) === issue && x.work_mode === 1)
@@ -90,12 +90,12 @@ const lastWake = (sup.state?.last_wake_at || '');
 const cooldownMin = Number(sup.cooldown_minutes || staleMin);
 const recentWake = comments.some((c) => (c.body || '').includes(wakeTag)
   && minutesAgo(c.created_at) < cooldownMin);
+const expectedCode = `SUP-${issue}-${next.id}`;
 // 已发出但未成功落盘签发凭据的唤醒：不可重复发帖，应只补写凭据
 const orphanWake = [...comments].reverse().find((c) => (c.body || '').includes(wakeTag)
   && (c.body || '').includes(expectedCode)
   && minutesAgo(c.created_at) < Math.max(cooldownMin * 3, 60)
   && !(c.statuses?.npc || []).flatMap((x) => x.statuses || []).some((x) => x.state === 'error'));
-const expectedCode = `SUP-${issue}-${next.id}`;
 
 const status = {
   checked_at: now(), issue, batch: next.id,
