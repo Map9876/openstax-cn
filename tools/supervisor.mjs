@@ -103,6 +103,16 @@ if (status.in_flight || (!failedBuild && idleMin <= staleMin) || recentWake) {
 }
 
 const deltas = JSON.parse(read('docs/ops/supervisor.json') || '{}');
+const persist = () => {
+  run('git', ['fetch', 'origin', 'main']);
+  run('git', ['checkout', '-B', 'main', 'origin/main']);
+  saveJson('docs/ops/supervisor.json', receipt);
+  run('git', ['add', 'docs/ops/supervisor.json']);
+  if (run('git', ['diff', '--cached', '--name-only']).trim()) {
+    run('git', ['commit', '-m', `chore(supervisor): wake ${next.id} on #${issue}`]);
+    run('git', ['push', 'origin', 'HEAD:main']);
+  }
+};
 const trDir = path.join(root, 'data/translations', next.book);
 const done = (next.slugs || []).filter((s) => fs.existsSync(path.join(trDir, `${s}.json`))).length;
 const code = `SUP-${issue}-${next.id}`;
@@ -136,10 +146,5 @@ const observed = (list(api('GET', 'npc-observability/actions?page_size=100'), ''
   .sort((a, b) => ts(a.create_time) - ts(b.create_time))[0];
 receipt.last_wake.create_time = observed?.create_time || created.created_at;
 if (observed?.sn) receipt.last_wake.sn = observed.sn;
-saveJson('docs/ops/supervisor.json', receipt);
-run('git', ['add', 'docs/ops/supervisor.json']);
-if (run('git', ['diff', '--cached', '--name-only']).trim()) {
-  run('git', ['commit', '-m', `chore(supervisor): wake ${next.id} on #${issue}`]);
-  run('git', ['push', '--force-with-lease', 'origin', 'HEAD:main']);
-}
+persist();
 console.log(`supervisor: woke Translator on #${issue} (${next.id}, idle=${status.idle_minutes}m, comment=${created.id})`);

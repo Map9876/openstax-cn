@@ -84,7 +84,8 @@ if (isWake) {
     const inFlight = builds.some((x) => x.event === 'issue.comment@npc' && /Translator|监督唤醒/.test(String(x.title || ''))
       && (x.status === 'pending' || x.status === 'running' || x.status === 'in_progress')
       && minutesAgo(x.createTime) < 180);
-    if (!inFlight && failedBuild) {
+    // 构建失败即锁已释放，允许新评论唤醒（hit 已按 comment_id 时间窗去重）
+    if (!inFlight && (failedBuild || hit.length === 0)) {
       console.log(`dispatch-gate: allow supervisor wake retry ${next.id} on #${activeIssue} (comment=${commentId})`);
       process.exit(0);
     }

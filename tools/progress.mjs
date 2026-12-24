@@ -125,7 +125,7 @@ const persistState = () => {
   run('git', ['add', ...files]);
   if (run('git', ['diff', '--cached', '--name-only']).trim()) {
     run('git', ['commit', '-m', `chore(progress): sync state ${queue.current || 'idle'} on #${queue.issue}`]);
-    run('git', ['push', '--force-with-lease', 'origin', 'HEAD:main']);
+    run('git', ['push', 'origin', 'HEAD:main']);
     console.log(`progress: state committed to main (issue=#${queue.issue})`);
   } else {
     console.log('progress: state unchanged on main');
