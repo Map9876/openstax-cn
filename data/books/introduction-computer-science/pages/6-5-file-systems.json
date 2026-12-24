@@ -1,0 +1,327 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "6-5-file-systems",
+  "title": {
+    "en": "6.5 File Systems",
+    "zh": "6.5 文件系统"
+  },
+  "chapter": "",
+  "chapter_title": "6 Infrastructure Abstraction Layer: Operating Systems",
+  "unit": "Realizations of Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/6-5-file-systems",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-6-5-file-systems",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">6.5 File Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">6.5 文件系统</span></h2>",
+      "text_en": " 6.5 File Systems",
+      "text_zh": "6.5 文件系统"
+    },
+    {
+      "id": "page_8f90b720-7738-4585-99ee-2b6efb55a68c_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_8f90b720-7738-4585-99ee-2b6efb55a68c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">6.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">File Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_8f90b720-7738-4585-99ee-2b6efb55a68c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">6.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">文件系统</span></h2>",
+      "text_en": "6.5 File Systems",
+      "text_zh": "6.5 文件系统"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Explain features of various file systems</li>\n    <li>Discuss file system structures and layers</li></ul>",
+      "zh": "<ul id=\"list-00001\"> <li>解释各种文件系统的特性</li> <li>讨论文件系统的结构与层次</li></ul>",
+      "text_en": "Explain features of various file systems Discuss file system structures and layers",
+      "text_zh": "解释各种文件系统的特性 讨论文件系统的结构与层次"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In this module, we learn about files, file management, disk devices, file systems, file system interface, and distributed file systems.</p>",
+      "zh": "<p id=\"para-00002\">在本模块中，我们学习文件、文件管理、磁盘设备、文件系统、文件系统接口以及分布式文件系统。</p>",
+      "text_en": "In this module, we learn about files, file management, disk devices, file systems, file system interface, and distributed file systems.",
+      "text_zh": "在本模块中，我们学习文件、文件管理、磁盘设备、文件系统、文件系统接口以及分布式文件系统。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Files, File Systems, Directories, and File Management</h3>",
+      "zh": "<h3 data-type=\"title\">文件、文件系统、目录与文件管理</h3>",
+      "text_en": "Files, File Systems, Directories, and File Management",
+      "text_zh": "文件、文件系统、目录与文件管理"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">A <span data-type=\"term\" id=\"term-00001\" group-by=\"f\">file</span> is a collection of related information that is stored on a storage instrument such as a disk or secondary/virtual storage. It is the smallest storage unit from the user’s perspective. The file name includes two parts: name and extension (e.g., filename.txt). Each extension is for a specific purpose such as .exe (in Windows OS) to run a program and .txt for text files.</p>",
+      "zh": "<p id=\"para-00003\"><span data-type=\"term\" id=\"term-00001\" group-by=\"f\">文件</span>是存储在磁盘或辅存/虚拟存储等存储设备上的一组相关信息。从用户角度看，它是最小的存储单位。文件名包括两部分：名称与扩展名（如 filename.txt）。每种扩展名都有特定用途，例如 .exe（在 Windows 操作系统中）用于运行程序，.txt 用于文本文件。</p>",
+      "text_en": "A file is a collection of related information that is stored on a storage instrument such as a disk or secondary/virtual storage. It is the smallest storage unit from the user’s perspective. The file name includes two parts: name and extension (e.g., filename.txt). Each extension is for a specific purpose such as .exe (in Windows OS) to run a program and .txt for text files.",
+      "text_zh": "文件 是存储在磁盘或辅存/虚拟存储等存储设备上的一组相关信息。从用户角度看，它是最小的存储单位。文件名包括两部分：名称与扩展名（如 filename.txt）。每种扩展名都有特定用途，例如 .exe（在 Windows 操作系统中）用于运行程序，.txt 用于文本文件。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">A <span data-type=\"term\" id=\"term-00002\" group-by=\"f\">file system</span> is responsible for defining file names, storing files on a storage device, and retrieving files from a storage device. When designing a file system for managing many files, some issues to consider are as follows: most files are small so per-file overheads must be low; most of the disk space is in large files; many of the I/O operations are for large files so performance must be good for large files; files may grow unpredictably over time; users want to use text names to refer to files.</p>",
+      "zh": "<p id=\"para-00004\"><span data-type=\"term\" id=\"term-00002\" group-by=\"f\">文件系统</span>负责定义文件名、在存储设备上保存文件以及从存储设备检索文件。设计用于管理大量文件的文件系统时，需考虑以下问题：多数文件很小，因此每个文件的开销必须低；大部分磁盘空间被大文件占用；许多 I/O 操作针对大文件，因此对大文件的性能必须良好；文件可能随时间不可预测地增长；用户希望用文本名称来指代文件。</p>",
+      "text_en": "A file system is responsible for defining file names, storing files on a storage device, and retrieving files from a storage device. When designing a file system for managing many files, some issues to consider are as follows: most files are small so per-file overheads must be low; most of the disk space is in large files; many of the I/O operations are for large files so performance must be good for large files; files may grow unpredictably over time; users want to use text names to refer to files.",
+      "text_zh": "文件系统 负责定义文件名、在存储设备上保存文件以及从存储设备检索文件。设计用于管理大量文件的文件系统时，需考虑以下问题：多数文件很小，因此每个文件的开销必须低；大部分磁盘空间被大文件占用；许多 I/O 操作针对大文件，因此对大文件的性能必须良好；文件可能随时间不可预测地增长；用户希望用文本名称来指代文件。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Special disk structures called directories are used to map names to support hierarchical directory structures. A <span data-type=\"term\" id=\"term-00003\" group-by=\"d\">directory</span> is a set of files that is managed by the OS, and it also contains all the required information about the files, such as attributes, location, and ownership. The UNIX/Linux approach is as follows: directories are stored on disk just like regular files except with extra information to indicate that it is a directory. Each directory contains &lt;name, address&gt; pairs. The file referred to by the address may be another directory; hence, we can have nested and hierarchical directory structures.</p>",
+      "zh": "<p id=\"para-00005\">称为目录的特殊磁盘结构用于映射名称，以支持层次化目录结构。<span data-type=\"term\" id=\"term-00003\" group-by=\"d\">目录</span>是由操作系统管理的一组文件，还包含关于这些文件的全部必需信息，如属性、位置和所有权。UNIX/Linux 的方式如下：目录与普通文件一样存储在磁盘上，只是带有额外信息以表明其为目录。每个目录包含 &lt;名称，地址&gt; 对。地址所指的文件可能是另一个目录，因此可以形成嵌套的层次化目录结构。</p>",
+      "text_en": "Special disk structures called directories are used to map names to support hierarchical directory structures. A directory is a set of files that is managed by the OS, and it also contains all the required information about the files, such as attributes, location, and ownership. The UNIX/Linux approach is as follows: directories are stored on disk just like regular files except with extra information to indicate that it is a directory. Each directory contains &lt;name, address&gt; pairs. The file referred to by the address may be another directory; hence, we can have nested and hierarchical directory structures.",
+      "text_zh": "称为目录的特殊磁盘结构用于映射名称，以支持层次化目录结构。 目录 是由操作系统管理的一组文件，还包含关于这些文件的全部必需信息，如属性、位置和所有权。UNIX/Linux 的方式如下：目录与普通文件一样存储在磁盘上，只是带有额外信息以表明其为目录。每个目录包含 &lt;名称，地址&gt; 对。地址所指的文件可能是另一个目录，因此可以形成嵌套的层次化目录结构。"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">The problems facing modern file systems include disk management, naming, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"p\">protection</span>. File systems are often trying to improve access to files by minimizing seeks, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\">sharing</span> space between users, and making efficient use of disk space. A system’s ability to reduce faults and ensure that the information in the system survives OS crashes and hardware failures is called its <span data-type=\"term\" id=\"term-00006\" group-by=\"r\">reliability</span>. In addition to improving reliability, a file system should guarantee a high level of protection by maintaining <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"i\">isolation</span> between users and controlling the sharing of resources.</p>",
+      "zh": "<p id=\"para-00006\">现代文件系统面临的问题包括磁盘管理、命名与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"p\">保护</span>。文件系统通常试图通过减少寻道、在用户间<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\">共享</span>空间以及高效利用磁盘空间来改善文件访问。系统减少故障并确保系统信息在操作系统崩溃与硬件失效后仍得以保全的能力，称为<span data-type=\"term\" id=\"term-00006\" group-by=\"r\">可靠性</span>。除提高可靠性外，文件系统还应通过在用户之间保持<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"i\">隔离</span>并控制资源共享，保证高水平的保护。</p>",
+      "text_en": "The problems facing modern file systems include disk management, naming, and protection . File systems are often trying to improve access to files by minimizing seeks, sharing space between users, and making efficient use of disk space. A system’s ability to reduce faults and ensure that the information in the system survives OS crashes and hardware failures is called its reliability . In addition to improving reliability, a file system should guarantee a high level of protection by maintaining isolation between users and controlling the sharing of resources.",
+      "text_zh": "现代文件系统面临的问题包括磁盘管理、命名与 保护 。文件系统通常试图通过减少寻道、在用户间 共享 空间以及高效利用磁盘空间来改善文件访问。系统减少故障并确保系统信息在操作系统崩溃与硬件失效后仍得以保全的能力，称为 可靠性 。除提高可靠性外，文件系统还应通过在用户之间保持 隔离 并控制资源共享，保证高水平的保护。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Disk Devices</h4>",
+      "zh": "<h4 data-type=\"title\">磁盘设备</h4>",
+      "text_en": "Disk Devices",
+      "text_zh": "磁盘设备"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">File System Architectures</h3>",
+      "zh": "<h3 data-type=\"title\">文件系统架构</h3>",
+      "text_en": "File System Architectures",
+      "text_zh": "文件系统架构"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Operating systems use various methods to locate files by their names, and the methodology often depends on their underlying file system architecture. To illustrate these concepts, here are some examples from UNIX-like systems and Windows:</p>",
+      "zh": "<p id=\"para-00008\">操作系统使用多种方法按名称定位文件，具体方法往往取决于其底层文件系统架构。为说明这些概念，下面举出类 UNIX 系统与 Windows 中的几个例子：</p>",
+      "text_en": "Operating systems use various methods to locate files by their names, and the methodology often depends on their underlying file system architecture. To illustrate these concepts, here are some examples from UNIX-like systems and Windows:",
+      "text_zh": "操作系统使用多种方法按名称定位文件，具体方法往往取决于其底层文件系统架构。为说明这些概念，下面举出类 UNIX 系统与 Windows 中的几个例子："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li>UNIX/Linux (Inodes): In UNIX-like systems, the file system uses a structure called an <span data-type=\"term\" id=\"term-00013\" group-by=\"i\">inode</span> to represent files and directories. An inode contains metadata about a file or directory but not its name. The name-to-inode mapping is stored in directories, which are special files that list names of files and their corresponding inodes. When searching for a file by name, the OS starts at the root directory and follows the path specified in the file name. Each part of the path is looked up in the current directory’s list of names and their associated inodes. The OS reads the directory file, finds the name, and retrieves the inode number, which then leads to the inode itself. The inode provides the location of the data blocks, allowing the OS to access the file’s data. This process may involve multiple steps if the file is in a nested directory structure.</li>\n    <li>Windows (File Allocation Table and NTFS): In File Allocation Table (FAT) format, files are located using a table that maps file names to the clusters (blocks) on the disk where their data is stored. The FAT is essentially a list, with each entry containing the location of the next part of the file. This creates a chain that the OS follows to read the entire file. In New Technology File System (NTFS), files are located using a Master File Table (MFT), and each file and directory on an NTFS volume has an entry in the MFT containing data, including the file name, size, time stamps, permissions, and the locations of the file’s data on disk. When searching for a file, the OS consults the MFT to find the entry corresponding to the file name, which then provides the information necessary to access the file’s data.</li></ul>",
+      "zh": "<ul id=\"list-00002\">\n <li>UNIX/Linux（索引节点）：在类 UNIX 系统中，文件系统使用称为 <span data-type=\"term\" id=\"term-00013\" group-by=\"i\">inode（索引节点）</span>的结构表示文件和目录。inode 包含关于文件或目录的元数据，但不包含其名称。名称到 inode 的映射存放在目录中，目录是列出文件名及其对应 inode 的特殊文件。按名称查找文件时，操作系统从根目录出发，沿文件名指定的路径查找。路径的每一部分都在当前目录的名称及其关联 inode 列表中查找。操作系统读取目录文件，找到该名称并取出 inode 编号，进而定位到 inode 本身。inode 提供数据块的位置，使操作系统能够访问文件数据。若文件位于嵌套目录结构中，此过程可能涉及多个步骤。</li>\n <li>Windows（文件分配表与 NTFS）：在文件分配表（FAT）格式中，文件通过一张把文件名映射到磁盘上存储其数据的簇（块）的表来定位。FAT 本质上是一个列表，每项包含文件下一部分的位置，从而形成一条链，操作系统沿该链读取整个文件。在新技文件系统（NTFS）中，文件通过主文件表（MFT）定位；NTFS 卷上的每个文件和目录在 MFT 中都有一条记录，包含文件名、大小、时间戳、权限以及文件数据在磁盘上的位置等数据。查找文件时，操作系统查阅 MFT 找到与文件名对应的记录，进而获得访问文件数据所需的信息。</li></ul>",
+      "text_en": "UNIX/Linux (Inodes): In UNIX-like systems, the file system uses a structure called an inode to represent files and directories. An inode contains metadata about a file or directory but not its name. The name-to-inode mapping is stored in directories, which are special files that list names of files and their corresponding inodes. When searching for a file by name, the OS starts at the root directory and follows the path specified in the file name. Each part of the path is looked up in the current directory’s list of names and their associated inodes. The OS reads the directory file, finds the name, and retrieves the inode number, which then leads to the inode itself. The inode provides the location of the data blocks, allowing the OS to access the file’s data. This process may involve multiple steps if the file is in a nested directory structure. Windows (File Allocation Table and NTFS): In File Allocation Table (FAT) format, files are located using a table that maps file names to the clusters (blocks) on the disk where their data is stored. The FAT is essentially a list, with each entry containing the location of the next part of the file. This creates a chain that the OS follows to read the entire file. In New Technology File System (NTFS), files are located using a Master File Table (MFT), and each file and directory on an NTFS volume has an entry in the MFT containing data, including the file name, size, time stamps, permissions, and the locations of the file’s data on disk. When searching for a file, the OS consults the MFT to find the entry corresponding to the file name, which then provides the information necessary to access the file’s data.",
+      "text_zh": "UNIX/Linux（索引节点）：在类 UNIX 系统中，文件系统使用称为 inode（索引节点） 的结构表示文件和目录。inode 包含关于文件或目录的元数据，但不包含其名称。名称到 inode 的映射存放在目录中，目录是列出文件名及其对应 inode 的特殊文件。按名称查找文件时，操作系统从根目录出发，沿文件名指定的路径查找。路径的每一部分都在当前目录的名称及其关联 inode 列表中查找。操作系统读取目录文件，找到该名称并取出 inode 编号，进而定位到 inode 本身。inode 提供数据块的位置，使操作系统能够访问文件数据。若文件位于嵌套目录结构中，此过程可能涉及多个步骤。 Windows（文件分配表与 NTFS）：在文件分配表（FAT）格式中，文件通过一张把文件名映射到磁盘上存储其数据的簇（块）的表来定位。FAT 本质上是一个列表，每项包含文件下一部分的位置，从而形成一条链，操作系统沿该链读取整个文件。在新技文件系统（NTFS）中，文件通过主文件表（MFT）定位；NTFS 卷上的每个文件和目录在 MFT 中都有一条记录，包含文件名、大小、时间戳、权限以及文件数据在磁盘上的位置等数据。查找文件时，操作系统查阅 MFT 找到与文件名对应的记录，进而获得访问文件数据所需的信息。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">As you may recall, files represent values stored on disk and directories represent file metadata. File systems define operations on objects such as create, read, and write, and they may also provide higher-level services such as accounting and quotas, incremental backup indexing or search, file versioning, and encryption. A <span data-type=\"term\" id=\"term-00014\" group-by=\"q\">quota</span> is the amount of space to store files based on the available memory space. Quotas are used to protect the system from unnecessary load and help in organizing the data in the storage. An <span data-type=\"term\" id=\"term-00015\" group-by=\"i\">incremental backup</span> is a backup image containing the pages that have been updated from the time of the previous backup. The method that converts the data into secret code that hides the data’s true meaning is called <span data-type=\"term\" id=\"term-00016\" group-by=\"e\">encryption</span>. The system that allows a file to exist in several versions at the same time, which gives the user complete control over file creation as in the file versioning example, is called <span data-type=\"term\" id=\"term-00017\" group-by=\"f\">file versioning</span> (<a href=\"6-5-file-systems#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 6.33\">Figure 6.33</a>).</p>",
+      "zh": "<p id=\"para-00009\">如你所知，文件表示存储在磁盘上的值，目录表示文件元数据。文件系统定义对对象（如创建、读取和写入）的操作，还可能提供更高层服务，如计费与配额、增量备份索引或搜索、文件版本控制以及加密。<span data-type=\"term\" id=\"term-00014\" group-by=\"q\">配额</span>是根据可用存储空间确定的、用于存储文件的空间量。配额用于保护系统免受不必要负载，并帮助组织存储中的数据。<span data-type=\"term\" id=\"term-00015\" group-by=\"i\">增量备份</span>是仅包含自上次备份以来已更新页面的备份映像。将数据转换为隐藏其真实含义的密文的方法称为<span data-type=\"term\" id=\"term-00016\" group-by=\"e\">加密</span>。允许一个文件同时存在多个版本、使用户对文件创建拥有完全控制权的系统称为<span data-type=\"term\" id=\"term-00017\" group-by=\"f\">文件版本控制</span>，如文件版本控制示例所示（<a href=\"6-5-file-systems#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 6.33\">图 6.33</a>）。</p>",
+      "text_en": "As you may recall, files represent values stored on disk and directories represent file metadata. File systems define operations on objects such as create, read, and write, and they may also provide higher-level services such as accounting and quotas, incremental backup indexing or search, file versioning, and encryption. A quota is the amount of space to store files based on the available memory space. Quotas are used to protect the system from unnecessary load and help in organizing the data in the storage. An incremental backup is a backup image containing the pages that have been updated from the time of the previous backup. The method that converts the data into secret code that hides the data’s true meaning is called encryption . The system that allows a file to exist in several versions at the same time, which gives the user complete control over file creation as in the file versioning example, is called file versioning ( Figure 6.33 ).",
+      "text_zh": "如你所知，文件表示存储在磁盘上的值，目录表示文件元数据。文件系统定义对对象（如创建、读取和写入）的操作，还可能提供更高层服务，如计费与配额、增量备份索引或搜索、文件版本控制以及加密。 配额 是根据可用存储空间确定的、用于存储文件的空间量。配额用于保护系统免受不必要负载，并帮助组织存储中的数据。 增量备份 是仅包含自上次备份以来已更新页面的备份映像。将数据转换为隐藏其真实含义的密文的方法称为 加密 。允许一个文件同时存在多个版本、使用户对文件创建拥有完全控制权的系统称为 文件版本控制 ，如文件版本控制示例所示（ 图 6.33 ）。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A diagram shows file versioning. It reads Initial version: Doc Version 1 -> Doc Version 2 -> Doc Version 3 -> Doc Version 4.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A diagram shows file versioning. It reads Initial version: Doc Version 1 -> Doc Version 2 -> Doc Version 3 -> Doc Version 4.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/290a7eaa6c726d405b1518fac2fc8b4d12b17826\" data-media-type=\"image/jpeg\" alt=\"A diagram shows file versioning. It reads Initial version: Doc Version 1 -> Doc Version 2 -> Doc Version 3 -> Doc Version 4.\" width=\"938\" height=\"296\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/290a7eaa6c726d405b1518fac2fc8b4d12b17826\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">6.33</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In file versioning, the OS saves all copies of a file (in this case, a doc or document file) . (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"一张示意图，展示文件版本控制：初始版本：Doc 版本 1 -&gt; Doc 版本 2 -&gt; Doc 版本 3 -&gt; Doc 版本 4。\">\n <button type=\"button\" aria-label=\"点击放大图片：一张示意图，展示文件版本控制：初始版本：Doc 版本 1 -&gt; Doc 版本 2 -&gt; Doc 版本 3 -&gt; Doc 版本 4。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/290a7eaa6c726d405b1518fac2fc8b4d12b17826\" data-media-type=\"image/jpeg\" alt=\"一张示意图，展示文件版本控制：初始版本：Doc 版本 1 -&gt; Doc 版本 2 -&gt; Doc 版本 3 -&gt; Doc 版本 4。\" width=\"938\" height=\"296\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/290a7eaa6c726d405b1518fac2fc8b4d12b17826\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">6.33</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在文件版本控制中，操作系统保存文件的所有副本（本例中为 doc 或文档文件）。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Doc Version 2 -> Doc Version 3 -> Doc Version 4.\"> Doc Version 2 -> Doc Version 3 -> Doc Version 4.\" class=\"image-button-wrapper\"> Doc Version 2 -> Doc Version 3 -> Doc Version 4.\" width=\"938\" height=\"296\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/290a7eaa6c726d405b1518fac2fc8b4d12b17826\"> Figure 6.33 In file versioning, the OS saves all copies of a file (in this case, a doc or document file) . (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 6.33 在文件版本控制中，操作系统保存文件的所有副本（本例中为 doc 或文档文件）。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">File systems are concerned with lower-level characteristics such as performance and failure resilience. Both performance and failure resilience may be strongly affected by hardware characteristics.</p>",
+      "zh": "<p id=\"para-00010\">文件系统关注性能与故障恢复能力等较底层特性，而这两者都可能受到硬件特性的显著影响。</p>",
+      "text_en": "File systems are concerned with lower-level characteristics such as performance and failure resilience. Both performance and failure resilience may be strongly affected by hardware characteristics.",
+      "text_zh": "文件系统关注性能与故障恢复能力等较底层特性，而这两者都可能受到硬件特性的显著影响。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">File System Interface</h4>",
+      "zh": "<h4 data-type=\"title\">文件系统接口</h4>",
+      "text_en": "File System Interface",
+      "text_zh": "文件系统接口"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">In general, the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"f\">file system</span> interface defines standard operations such as file (or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"d\">directory</span>) creation and deletion, manipulation of files and directories, copy, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"l\">lock</span>. Remember the various file attributes are name, type, size, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"p\">protection</span>. The file system uses these attributes to provide system calls for the following operations:</p>",
+      "zh": "<p id=\"para-00011\">一般而言，<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00018\" group-by=\"f\">文件系统</span>接口定义标准操作，如文件（或<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00019\" group-by=\"d\">目录</span>）的创建与删除、文件与目录的操作、复制以及<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"l\">加锁</span>。请记住，文件的各种属性包括名称、类型、大小和<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"p\">保护</span>。文件系统利用这些属性，为以下操作提供系统调用：</p>",
+      "text_en": "In general, the file system interface defines standard operations such as file (or directory ) creation and deletion, manipulation of files and directories, copy, and lock . Remember the various file attributes are name, type, size, and protection . The file system uses these attributes to provide system calls for the following operations:",
+      "text_zh": "一般而言， 文件系统 接口定义标准操作，如文件（或 目录 ）的创建与删除、文件与目录的操作、复制以及 加锁 。请记住，文件的各种属性包括名称、类型、大小和 保护 。文件系统利用这些属性，为以下操作提供系统调用："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>Create: Find a space for the file in the disk and enter the new file information in the directory.</li>\n    <li>Write: Search the directory for a specific file and start writing from where the writing pointer is pointing to.</li>\n    <li>Read: Specify the name of the file and start reading from where the reading pointer is pointing to.</li>\n    <li>Seek: Search for the specific byte position in the file.</li>\n    <li>Delete: Search for the file in the directory and erase the file from the directory.</li>\n    <li>Truncate: Reset the file length to zero and release the allocated space for the file.</li>\n    <li>Append: Add new information to the end of the file.</li>\n    <li>Copy: Create a new file and read the data from an old file, then write it to the new one.</li></ul>",
+      "zh": "<ul id=\"list-00003\">\n <li>创建：在磁盘上为文件寻找空间，并在目录中登记新文件信息。</li>\n <li>写入：在目录中搜索指定文件，并从写入指针所指位置开始写入。</li>\n <li>读取：指定文件名，并从读取指针所指位置开始读取。</li>\n <li>定位：查找文件中的特定字节位置。</li>\n <li>删除：在目录中搜索该文件，并从目录中擦除该文件。</li>\n <li>截断：将文件长度重置为零并释放为该文件分配的空间。</li>\n <li>追加：在文件末尾添加新信息。</li>\n <li>复制：创建一个新文件，从旧文件读取数据，再写入新文件。</li></ul>",
+      "text_en": "Create: Find a space for the file in the disk and enter the new file information in the directory. Write: Search the directory for a specific file and start writing from where the writing pointer is pointing to. Read: Specify the name of the file and start reading from where the reading pointer is pointing to. Seek: Search for the specific byte position in the file. Delete: Search for the file in the directory and erase the file from the directory. Truncate: Reset the file length to zero and release the allocated space for the file. Append: Add new information to the end of the file. Copy: Create a new file and read the data from an old file, then write it to the new one.",
+      "text_zh": "创建：在磁盘上为文件寻找空间，并在目录中登记新文件信息。 写入：在目录中搜索指定文件，并从写入指针所指位置开始写入。 读取：指定文件名，并从读取指针所指位置开始读取。 定位：查找文件中的特定字节位置。 删除：在目录中搜索该文件，并从目录中擦除该文件。 截断：将文件长度重置为零并释放为该文件分配的空间。 追加：在文件末尾添加新信息。 复制：创建一个新文件，从旧文件读取数据，再写入新文件。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">If multiple processes are trying to open a file at the same time, then there is a role for file management that should be applied—namely, lock.</p>",
+      "zh": "<p id=\"para-00012\">若多个进程试图同时打开同一文件，就需要应用一种文件管理手段，即加锁。</p>",
+      "text_en": "If multiple processes are trying to open a file at the same time, then there is a role for file management that should be applied—namely, lock.",
+      "text_zh": "若多个进程试图同时打开同一文件，就需要应用一种文件管理手段，即加锁。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Inodes</h4>",
+      "zh": "<h4 data-type=\"title\">索引节点</h4>",
+      "text_en": "Inodes",
+      "text_zh": "索引节点"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">As mentioned earlier, inodes are OS data structures used to represent information about files and folders stored on disk along with file data and kept in memory when the file is open. An <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"i\">inode</span> contains information including file size, sectors occupied by file, access times (e.g., last read and last write), and access information (e.g., owner id and group id). In Linux, whenever the system creates a new file, it gives it an inode unique number called <span data-type=\"term\" id=\"term-00023\" group-by=\"i\">i-number</span>. Internally, the OS uses the i-number as an identifier for the file—in effect, as its name. When a file is open, its inode is kept in main memory. When the file is closed, the inode is stored back to disk. If you are using Linux, you can check the total number of inodes on disk using the df command and –i option, as shown in <a href=\"6-5-file-systems#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 6.34\">Figure 6.34</a>.</p>",
+      "zh": "<p id=\"para-00014\">如前所述，inode 是操作系统用来表示磁盘上文件与文件夹信息的数据结构，与文件数据一同保存，并在文件打开时驻留内存。<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"i\">inode</span> 包含文件大小、文件占用的扇区、访问时间（如最后读取和最后写入时间）以及访问信息（如所有者 ID 和组 ID）等。在 Linux 中，系统每创建一个新文件，都会赋予它一个唯一的 inode 编号，称为<span data-type=\"term\" id=\"term-00023\" group-by=\"i\">i 号</span>。在内部，操作系统把 i 号用作文件的标识符，实际上就是它的名字。文件打开时，其 inode 保存在主存中；文件关闭时，inode 被写回磁盘。如果你使用 Linux，可用 df 命令加 –i 选项查看磁盘上的 inode 总数，如<a href=\"6-5-file-systems#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 6.34\">图 6.34</a>所示。</p>",
+      "text_en": "As mentioned earlier, inodes are OS data structures used to represent information about files and folders stored on disk along with file data and kept in memory when the file is open. An inode contains information including file size, sectors occupied by file, access times (e.g., last read and last write), and access information (e.g., owner id and group id). In Linux, whenever the system creates a new file, it gives it an inode unique number called i-number . Internally, the OS uses the i-number as an identifier for the file—in effect, as its name. When a file is open, its inode is kept in main memory. When the file is closed, the inode is stored back to disk. If you are using Linux, you can check the total number of inodes on disk using the df command and –i option, as shown in Figure 6.34 .",
+      "text_zh": "如前所述，inode 是操作系统用来表示磁盘上文件与文件夹信息的数据结构，与文件数据一同保存，并在文件打开时驻留内存。 inode 包含文件大小、文件占用的扇区、访问时间（如最后读取和最后写入时间）以及访问信息（如所有者 ID 和组 ID）等。在 Linux 中，系统每创建一个新文件，都会赋予它一个唯一的 inode 编号，称为 i 号 。在内部，操作系统把 i 号用作文件的标识符，实际上就是它的名字。文件打开时，其 inode 保存在主存中；文件关闭时，inode 被写回磁盘。如果你使用 Linux，可用 df 命令加 –i 选项查看磁盘上的 inode 总数，如 图 6.34 所示。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"The following is shown: $df –i/dev/sda; Output: Filesystem /dev/sda, Inodes 1624000, IUsed 128000, IFree 1496000, IUse% 9%.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of The following is shown: $df –i/dev/sda; Output: Filesystem /dev/sda, Inodes 1624000, IUsed 128000, IFree 1496000, IUse% 9%.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f34561453b7c2e16d698a32e4b6cb4d962dfcb81\" data-media-type=\"image/jpeg\" alt=\"The following is shown: $df –i/dev/sda; Output: Filesystem /dev/sda, Inodes 1624000, IUsed 128000, IFree 1496000, IUse% 9%.\" width=\"960\" height=\"331\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f34561453b7c2e16d698a32e4b6cb4d962dfcb81\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">6.34</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In the Linux OS, the total number of inodes on the directory /dev/sda can be viewed using the command df and the option –i. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"图中显示：$df –i/dev/sda；输出：Filesystem /dev/sda，Inodes 1624000，IUsed 128000，IFree 1496000，IUse% 9%。\">\n <button type=\"button\" aria-label=\"点击放大图片：图中显示：$df –i/dev/sda；输出：Filesystem /dev/sda，Inodes 1624000，IUsed 128000，IFree 1496000，IUse% 9%。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f34561453b7c2e16d698a32e4b6cb4d962dfcb81\" data-media-type=\"image/jpeg\" alt=\"图中显示：$df –i/dev/sda；输出：Filesystem /dev/sda，Inodes 1624000，IUsed 128000，IFree 1496000，IUse% 9%。\" width=\"960\" height=\"331\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f34561453b7c2e16d698a32e4b6cb4d962dfcb81\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">6.34</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在 Linux 操作系统中，可使用 df 命令加 –i 选项查看目录 /dev/sda 上的索引节点总数。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 6.34 In the Linux OS, the total number of inodes on the directory /dev/sda can be viewed using the command df and the option –i. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 6.34 在 Linux 操作系统中，可使用 df 命令加 –i 选项查看目录 /dev/sda 上的索引节点总数。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Distributed File Systems</h4>",
+      "zh": "<h4 data-type=\"title\">分布式文件系统</h4>",
+      "text_en": "Distributed File Systems",
+      "text_zh": "分布式文件系统"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">A <span data-type=\"term\" id=\"term-00026\" group-by=\"d\">distributed file system (DFS)</span> is a file system that is distributed on multiple file servers or multiple locations that support network-wide <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"s\">sharing</span> of files and devices. The presentation of a DFS is similar to the traditional view (i.e., client is using a file system). The main idea of a DFS is that it uses a namespace, which means all clients see a single namespace where files and directories are shared across the network. In a DFS, clients can read and write files on a remote machine as if they were accessing their local disks. A DFS provides an abstraction over physical disks that is akin to the abstraction <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"v\">virtual memory</span> provides over physical memory (<a href=\"6-5-file-systems#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 6.35\">Figure 6.35</a>).</p>",
+      "zh": "<p id=\"para-00016\"><span data-type=\"term\" id=\"term-00026\" group-by=\"d\">分布式文件系统（DFS）</span>是分布在多台文件服务器或多个位置、支持网络范围内文件与设备<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"s\">共享</span>的文件系统。DFS 的呈现方式与传统视图类似（即客户端正在使用文件系统）。DFS 的主要思想是使用单一命名空间，所有客户端看到的是同一个命名空间，文件和目录在整个网络中共享。在 DFS 中，客户端可以像访问本地磁盘一样读写远程机器上的文件。DFS 在物理磁盘之上提供了类似于<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"v\">虚拟内存</span>在物理内存之上所提供的抽象（<a href=\"6-5-file-systems#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 6.35\">图 6.35</a>）。</p>",
+      "text_en": "A distributed file system (DFS) is a file system that is distributed on multiple file servers or multiple locations that support network-wide sharing of files and devices. The presentation of a DFS is similar to the traditional view (i.e., client is using a file system). The main idea of a DFS is that it uses a namespace, which means all clients see a single namespace where files and directories are shared across the network. In a DFS, clients can read and write files on a remote machine as if they were accessing their local disks. A DFS provides an abstraction over physical disks that is akin to the abstraction virtual memory provides over physical memory ( Figure 6.35 ).",
+      "text_zh": "分布式文件系统（DFS） 是分布在多台文件服务器或多个位置、支持网络范围内文件与设备 共享 的文件系统。DFS 的呈现方式与传统视图类似（即客户端正在使用文件系统）。DFS 的主要思想是使用单一命名空间，所有客户端看到的是同一个命名空间，文件和目录在整个网络中共享。在 DFS 中，客户端可以像访问本地磁盘一样读写远程机器上的文件。DFS 在物理磁盘之上提供了类似于 虚拟内存 在物理内存之上所提供的抽象（ 图 6.35 ）。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A diagram shows a distributed file system architecture. It includes End User &lt;-&gt; DFS Server &lt;-&gt;Disk/Local Storage &lt;-&gt; Cloud.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A diagram shows a distributed file system architecture. It includes End User &lt;-&gt; DFS Server &lt;-&gt;Disk/Local Storage &lt;-&gt; Cloud.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/04e0be543daf500e0fef8c58df091e7cbd44ea27\" data-media-type=\"image/jpeg\" alt=\"A diagram shows a distributed file system architecture. It includes End User &lt;-&gt; DFS Server &lt;-&gt;Disk/Local Storage &lt;-&gt; Cloud.\" width=\"1277\" height=\"532\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/04e0be543daf500e0fef8c58df091e7cbd44ea27\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">6.35</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In a distributed file system architecture, the DFS server works like a middleman between the end user and the data, which can be in any storage format. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"一张示意图，展示分布式文件系统架构，包括最终用户 &lt;-&gt; DFS 服务器 &lt;-&gt; 磁盘/本地存储 &lt;-&gt; 云。\">\n <button type=\"button\" aria-label=\"点击放大图片：一张示意图，展示分布式文件系统架构，包括最终用户 &lt;-&gt; DFS 服务器 &lt;-&gt; 磁盘/本地存储 &lt;-&gt; 云。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/04e0be543daf500e0fef8c58df091e7cbd44ea27\" data-media-type=\"image/jpeg\" alt=\"一张示意图，展示分布式文件系统架构，包括最终用户 &lt;-&gt; DFS 服务器 &lt;-&gt; 磁盘/本地存储 &lt;-&gt; 云。\" width=\"1277\" height=\"532\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/04e0be543daf500e0fef8c58df091e7cbd44ea27\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">6.35</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在分布式文件系统架构中，DFS 服务器充当最终用户与数据之间的中间人，数据可采用任意存储格式。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 6.35 In a distributed file system architecture, the DFS server works like a middleman between the end user and the data, which can be in any storage format. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 6.35 在分布式文件系统架构中，DFS 服务器充当最终用户与数据之间的中间人，数据可采用任意存储格式。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">DFS technologies like Google’s GFS (Google File System), Apache Hadoop’s HDFS (Hadoop Distributed File System), and Apache Spark’s RDDs (Resilient Distributed Datasets) have revolutionized the way we handle and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"p\">process</span> large volumes of data. These systems are designed to accommodate High Throughput Computing (HTC), complementing the capabilities of High-Performance Computing (HPC) by focusing on the efficient processing of vast datasets across clusters of computers.</p>",
+      "zh": "<p id=\"para-00017\">Google 的 GFS（Google File System）、Apache Hadoop 的 HDFS（Hadoop Distributed File System）以及 Apache Spark 的 RDD（弹性分布式数据集）等 DFS 技术，彻底改变了我们<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"p\">处理</span>与加工海量数据的方式。这些系统专为高吞吐计算（HTC）设计，通过聚焦跨计算机集群高效处理超大数据集，补充了高性能计算（HPC）的能力。</p>",
+      "text_en": "DFS technologies like Google’s GFS (Google File System), Apache Hadoop’s HDFS (Hadoop Distributed File System), and Apache Spark’s RDDs (Resilient Distributed Datasets) have revolutionized the way we handle and process large volumes of data. These systems are designed to accommodate High Throughput Computing (HTC), complementing the capabilities of High-Performance Computing (HPC) by focusing on the efficient processing of vast datasets across clusters of computers.",
+      "text_zh": "Google 的 GFS（Google File System）、Apache Hadoop 的 HDFS（Hadoop Distributed File System）以及 Apache Spark 的 RDD（弹性分布式数据集）等 DFS 技术，彻底改变了我们 处理 与加工海量数据的方式。这些系统专为高吞吐计算（HTC）设计，通过聚焦跨计算机集群高效处理超大数据集，补充了高性能计算（HPC）的能力。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ul",
+      "en": "<ul id=\"list-00004\">\n    <li>Google File System (GFS) is a prime example of a DFS that is highly optimized for large-scale data processing. It is designed to provide high fault tolerance while running on low-cost commodity hardware.</li>\n    <li>Hadoop Distributed File System (HDFS) follows a similar principle but is open-source and commonly associated with the Hadoop ecosystem. It’s designed to store very large files across machines in a large cluster and to stream those files at high bandwidth to user applications. By breaking down files into blocks and distributing them across a network of computers, HDFS can process data in parallel, significantly speeding up computations and data analysis tasks.</li>\n    <li>Resilient Distributed Datasets (RDDs) in Apache Spark are a further step in distributed computing, offering an abstraction that represents read-only collection of objects partitioned across a set of machines that can be rebuilt if a partition is lost. Spark’s use of RDDs allows it to process data in-memory, which is much faster than the disk-based processing used by Hadoop, making Spark an excellent choice for applications requiring quick iterations over large datasets.</li></ul>",
+      "zh": "<ul id=\"list-00004\">\n <li>Google 文件系统（GFS）是专为大规模数据处理高度优化的典型 DFS，设计目标是在低成本商用硬件上运行时提供高容错能力。</li>\n <li>Hadoop 分布式文件系统（HDFS）遵循类似原理，但为开源实现，通常与 Hadoop 生态关联。它设计用于跨大型集群中的机器存储超大文件，并以高带宽向用户应用流式传输这些文件。通过将文件拆分为数据块并分布到计算机网络上，HDFS 能够并行处理数据，显著加速计算与数据分析任务。</li>\n <li>Apache Spark 中的弹性分布式数据集（RDD）是分布式计算的更进一步，它提供一种抽象，表示跨一组机器分区的只读对象集合，若某个分区丢失可重建。Spark 使用 RDD 支持内存处理，比 Hadoop 基于磁盘的处理快得多，因此非常适合需要对大型数据集快速迭代的应用。</li></ul>",
+      "text_en": "Google File System (GFS) is a prime example of a DFS that is highly optimized for large-scale data processing. It is designed to provide high fault tolerance while running on low-cost commodity hardware. Hadoop Distributed File System (HDFS) follows a similar principle but is open-source and commonly associated with the Hadoop ecosystem. It’s designed to store very large files across machines in a large cluster and to stream those files at high bandwidth to user applications. By breaking down files into blocks and distributing them across a network of computers, HDFS can process data in parallel, significantly speeding up computations and data analysis tasks. Resilient Distributed Datasets (RDDs) in Apache Spark are a further step in distributed computing, offering an abstraction that represents read-only collection of objects partitioned across a set of machines that can be rebuilt if a partition is lost. Spark’s use of RDDs allows it to process data in-memory, which is much faster than the disk-based processing used by Hadoop, making Spark an excellent choice for applications requiring quick iterations over large datasets.",
+      "text_zh": "Google 文件系统（GFS）是专为大规模数据处理高度优化的典型 DFS，设计目标是在低成本商用硬件上运行时提供高容错能力。 Hadoop 分布式文件系统（HDFS）遵循类似原理，但为开源实现，通常与 Hadoop 生态关联。它设计用于跨大型集群中的机器存储超大文件，并以高带宽向用户应用流式传输这些文件。通过将文件拆分为数据块并分布到计算机网络上，HDFS 能够并行处理数据，显著加速计算与数据分析任务。 Apache Spark 中的弹性分布式数据集（RDD）是分布式计算的更进一步，它提供一种抽象，表示跨一组机器分区的只读对象集合，若某个分区丢失可重建。Spark 使用 RDD 支持内存处理，比 Hadoop 基于磁盘的处理快得多，因此非常适合需要对大型数据集快速迭代的应用。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">To facilitate the communication necessary in these distributed environments, protocols such as Remote Procedure Call (RPC) and Distributed Hash Tables (DHTs) are employed. RPC is a protocol that a program can use to request a service from another program located in another computer in another network without having to understand the network’s details. DHTs are a class of decentralized distributed systems that provide a lookup service similar to a hash table; keys are mapped to nodes, and a node can retrieve the content associated with a given key.</p>",
+      "zh": "<p id=\"para-00018\">为促进这些分布式环境中必需的通信，系统采用远程过程调用（RPC）与分布式哈希表（DHT）等协议。RPC 是一种协议，程序可借助它向位于另一网络中另一台计算机上的另一个程序请求服务，而无需了解网络细节。DHT 是一类去中心化分布式系统，提供类似哈希表的查找服务：键被映射到节点，节点可检索与给定键关联的内容。</p>",
+      "text_en": "To facilitate the communication necessary in these distributed environments, protocols such as Remote Procedure Call (RPC) and Distributed Hash Tables (DHTs) are employed. RPC is a protocol that a program can use to request a service from another program located in another computer in another network without having to understand the network’s details. DHTs are a class of decentralized distributed systems that provide a lookup service similar to a hash table; keys are mapped to nodes, and a node can retrieve the content associated with a given key.",
+      "text_zh": "为促进这些分布式环境中必需的通信，系统采用远程过程调用（RPC）与分布式哈希表（DHT）等协议。RPC 是一种协议，程序可借助它向位于另一网络中另一台计算机上的另一个程序请求服务，而无需了解网络细节。DHT 是一类去中心化分布式系统，提供类似哈希表的查找服务：键被映射到节点，节点可检索与给定键关联的内容。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Beyond these, the concept of N-Tier distributed file systems, such as the Network File System (NFS), plays a foundational role. NFS allows a system to share directories and files with others over a network. By using NFS, users and programs can access files on remote systems almost as if they were local files.</p>",
+      "zh": "<p id=\"para-00019\">除此之外，N 层分布式文件系统（如网络文件系统 NFS）的概念也发挥着基础性作用。NFS 允许一个系统通过网络与其他系统共享目录和文件。借助 NFS，用户与程序访问远程系统上的文件几乎就像访问本地文件一样。</p>",
+      "text_en": "Beyond these, the concept of N-Tier distributed file systems, such as the Network File System (NFS), plays a foundational role. NFS allows a system to share directories and files with others over a network. By using NFS, users and programs can access files on remote systems almost as if they were local files.",
+      "text_zh": "除此之外，N 层分布式文件系统（如网络文件系统 NFS）的概念也发挥着基础性作用。NFS 允许一个系统通过网络与其他系统共享目录和文件。借助 NFS，用户与程序访问远程系统上的文件几乎就像访问本地文件一样。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">The basic abstraction of a remote file system is via open, close, read, and write. As it comes to naming, the names are location transparent. Location transparency hides the location where in the network the file is stored. The procedure that allows multiple copies of a file to exist in the network is called <span data-type=\"term\" id=\"term-00030\" group-by=\"r\">replication</span>. This improves performance and availability. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00031\" group-by=\"D\">DFS</span> handles the updates, checks if clients are working on separate copies, and performs reconciliation.</p>",
+      "zh": "<p id=\"para-00020\">远程文件系统的基本抽象通过打开、关闭、读取和写入实现。在命名方面，名称具有位置透明性，即隐藏文件在网络中的存储位置。允许文件在网络中存在多个副本的过程称为<span data-type=\"term\" id=\"term-00030\" group-by=\"r\">复制</span>，它可提升性能与可用性。<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00031\" group-by=\"D\">DFS</span> 负责处理更新、检查客户端是否在不同副本上工作并执行协调一致。</p>",
+      "text_en": "The basic abstraction of a remote file system is via open, close, read, and write. As it comes to naming, the names are location transparent. Location transparency hides the location where in the network the file is stored. The procedure that allows multiple copies of a file to exist in the network is called replication . This improves performance and availability. DFS handles the updates, checks if clients are working on separate copies, and performs reconciliation.",
+      "text_zh": "远程文件系统的基本抽象通过打开、关闭、读取和写入实现。在命名方面，名称具有位置透明性，即隐藏文件在网络中的存储位置。允许文件在网络中存在多个副本的过程称为 复制 ，它可提升性能与可用性。 DFS 负责处理更新、检查客户端是否在不同副本上工作并执行协调一致。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Flash Memory</h4>",
+      "zh": "<h4 data-type=\"title\">闪存</h4>",
+      "text_en": "Flash Memory",
+      "text_zh": "闪存"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Flash memory is used for general storage and the transfer of data between computers and other digital products. Many of today’s storage devices, such as SSDs, utilize flash memory, which offers considerable performance improvements over traditional mechanical hard disk drives (HDDs). The performance improvements of flash-based storage devices like SSDs come from their ability to access data much faster than mechanical drives. Here’s why:</p>",
+      "zh": "<p id=\"para-00022\">闪存用于通用存储以及计算机与其他数字产品之间的数据传输。当今许多存储设备（如 SSD）都使用闪存，相比传统机械硬盘（HDD），其性能有显著提升。SSD 等基于闪存的存储设备之所以性能更佳，在于它们访问数据的速度远快于机械驱动器。原因如下：</p>",
+      "text_en": "Flash memory is used for general storage and the transfer of data between computers and other digital products. Many of today’s storage devices, such as SSDs, utilize flash memory, which offers considerable performance improvements over traditional mechanical hard disk drives (HDDs). The performance improvements of flash-based storage devices like SSDs come from their ability to access data much faster than mechanical drives. Here’s why:",
+      "text_zh": "闪存用于通用存储以及计算机与其他数字产品之间的数据传输。当今许多存储设备（如 SSD）都使用闪存，相比传统机械硬盘（HDD），其性能有显著提升。SSD 等基于闪存的存储设备之所以性能更佳，在于它们访问数据的速度远快于机械驱动器。原因如下："
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li>No moving parts: Unlike HDDs that use rotating disks and read/write heads, SSDs have no mechanical parts. This not only increases durability, but also means that data can be read from and written to the drive much faster.</li>\n    <li>Random access: Flash memory allows random access to any location on the storage, making it much quicker at reading data that is scattered across the drive. HDDs need to physically move the read/write head to the data location, which takes more time.</li>\n    <li>Faster read and write speeds: SSDs can handle rapid read and write operations. This is especially beneficial for applications that require quick access to large amounts of data, such as video editing, gaming, and high-speed databases.</li>\n    <li>Lower latency: Because they lack a physical read/write head that needs to be positioned, SSDs significantly reduce the time it takes for a storage device to begin transferring data following an I/O request.</li>\n    <li>Improved durability and reliability: With no moving parts to wear out or fail, SSDs are generally more reliable and can better withstand being dropped or subjected to sudden impacts.</li>\n    <li>Lower power consumption: SSDs consume less power, which can contribute to longer battery life in laptops and less energy use in data centers.</li></ul>",
+      "zh": "<ul id=\"list-00005\">\n <li>无活动部件：与使用旋转盘片和读写头旋转的 HDD 不同，SSD 没有机械部件。这不仅提高耐用性，也意味着数据的读写速度快得多。</li>\n <li>随机访问：闪存允许随机访问存储上的任意位置，因此读取分散在驱动器各处的数据要快得多。HDD 必须物理移动读写头到数据所在位置，耗时更多。</li>\n <li>更快的读写速度：SSD 可处理高速读写操作，这对需要快速访问大量数据的应用（如视频编辑、游戏和高速数据库）尤为有利。</li>\n <li>更低延迟：由于没有需要定位的物理读写头，SSD 显著缩短了存储设备在收到 I/O 请求后开始传输数据所需的时间。</li>\n <li>更高的耐用性与可靠性：没有会磨损或失效的活动部件，SSD 通常更可靠，也更能承受跌落或突发冲击。</li>\n <li>更低功耗：SSD 耗电更少，有助于延长笔记本电脑电池续航并降低数据中心能耗。</li></ul>",
+      "text_en": "No moving parts: Unlike HDDs that use rotating disks and read/write heads, SSDs have no mechanical parts. This not only increases durability, but also means that data can be read from and written to the drive much faster. Random access: Flash memory allows random access to any location on the storage, making it much quicker at reading data that is scattered across the drive. HDDs need to physically move the read/write head to the data location, which takes more time. Faster read and write speeds: SSDs can handle rapid read and write operations. This is especially beneficial for applications that require quick access to large amounts of data, such as video editing, gaming, and high-speed databases. Lower latency: Because they lack a physical read/write head that needs to be positioned, SSDs significantly reduce the time it takes for a storage device to begin transferring data following an I/O request. Improved durability and reliability: With no moving parts to wear out or fail, SSDs are generally more reliable and can better withstand being dropped or subjected to sudden impacts. Lower power consumption: SSDs consume less power, which can contribute to longer battery life in laptops and less energy use in data centers.",
+      "text_zh": "无活动部件：与使用旋转盘片和读写头旋转的 HDD 不同，SSD 没有机械部件。这不仅提高耐用性，也意味着数据的读写速度快得多。 随机访问：闪存允许随机访问存储上的任意位置，因此读取分散在驱动器各处的数据要快得多。HDD 必须物理移动读写头到数据所在位置，耗时更多。 更快的读写速度：SSD 可处理高速读写操作，这对需要快速访问大量数据的应用（如视频编辑、游戏和高速数据库）尤为有利。 更低延迟：由于没有需要定位的物理读写头，SSD 显著缩短了存储设备在收到 I/O 请求后开始传输数据所需的时间。 更高的耐用性与可靠性：没有会磨损或失效的活动部件，SSD 通常更可靠，也更能承受跌落或突发冲击。 更低功耗：SSD 耗电更少，有助于延长笔记本电脑电池续航并降低数据中心能耗。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Global Distributed File Systems</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\"> <span class=\"os-subtitle-label\">全球分布式文件系统</span></h4>",
+      "text_en": "Global Distributed File Systems",
+      "text_zh": "全球分布式文件系统"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">Distributed <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"f\">file system</span>s enable companies that operate globally and handle vast amounts of data from many different sources and in many different ways, such as the following:</p>",
+      "zh": "<p id=\"para-00023\">分布式<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"f\">文件系统</span>使全球化运营的公司能够处理来自许多不同来源、以许多不同方式产生的海量数据，例如：</p>",
+      "text_en": "Distributed file system s enable companies that operate globally and handle vast amounts of data from many different sources and in many different ways, such as the following:",
+      "text_zh": "分布式 文件系统 使全球化运营的公司能够处理来自许多不同来源、以许多不同方式产生的海量数据，例如："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\">\n    <li>To store and manage that data in a cloud</li>\n    <li>To scale up their operations as needed</li>\n    <li>To enable users across the world to access the data seamlessly</li>\n    <li>To use encryption and other protection mechanisms to secure sensitive data</li>\n    <li>To ensure that data is regularly backed up and can be recovered if there’s a disaster</li></ul>",
+      "zh": "<ul id=\"list-00006\">\n <li>在云端存储与管理这些数据</li>\n <li>按需扩展其业务规模</li>\n <li>让全球用户无缝访问数据</li>\n <li>使用加密及其他保护机制保障敏感数据安全</li>\n <li>确保数据定期备份，并可在灾难发生时恢复</li></ul>",
+      "text_en": "To store and manage that data in a cloud To scale up their operations as needed To enable users across the world to access the data seamlessly To use encryption and other protection mechanisms to secure sensitive data To ensure that data is regularly backed up and can be recovered if there’s a disaster",
+      "text_zh": "在云端存储与管理这些数据 按需扩展其业务规模 让全球用户无缝访问数据 使用加密及其他保护机制保障敏感数据安全 确保数据定期备份，并可在灾难发生时恢复"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+# -*- coding: utf-8 -*-
+import sys, re
+sys.path.insert(0, 'tools/translations')
+from s050_core import save2, title_block, figmap, block_map, nodes
+
+slug = '6-3-processes-and-concurrency'
+B = block_map(slug)
+
+CAP = {
+ 'fig-00001': '进程的<span data-type="term" class="no-emphasis" id="term-00012" group-by="s">地址空间</span>包括栈指针（SP）和程序计数器（PC）。数据在段中保存静态数据，代码在文本段中。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00002': 'PCB 是操作系统用来存储其所跟踪的每个进程详细属性的数据结构。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00003': '在这个进程间通信（IPC）示例中，进程 P<sub>1</sub> 有一个名为“out P<sub>1</sub>”的输出，它将作为进程 P<sub>2</sub> 开始工作所需的输入。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00004': '并发处理（即操作系统同时处理多个任务）可通过三种不同类型的环境实现。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00005': '在单线程进程中，单个线程使用自己的代码、数据和文件以及自己的寄存器与栈。在多线程进程中，每个线程都有一组寄存器与栈。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00006': '进程在操作系统中的生命周期从创建进程开始，以确认完成结束。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00007': '这个上下文切换示例展示了 CPU 从执行进程 P<sub>0</sub> 切换到运行进程 P<sub>1</sub>，再切回 P<sub>0</sub> 所涉及的步骤。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00008': '进程 P<sub>1</sub> 与 P<sub>2</sub> 使用 FCFS 算法进行处理。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00009': '进程 P<sub>1</sub> 与 P<sub>2</sub> 使用 RR 算法进行处理。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+ 'fig-00010': '进程 P<sub>1</sub> 从时刻 1 开始使用打印机，并将在时刻 2 完成打印。进程 P<sub>2</sub> 在 P<sub>1</sub> 打印期间也尝试打印，操作系统将使用互斥机制阻止 P<sub>2</sub> 启动，直到 P<sub>1</sub> 结束。（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）',
+}
+ALT = {
+ 'fig-00001': '一张示意图，展示进程的地址空间，包括栈（动态分配内存）、堆（动态分配内存）、静态数据（数据段）和代码（文本段）。',
+ 'fig-00002': '一张示意图，展示 PCB 数据结构：进程 ID、进程状态（指向父/子进程的指针）、程序计数器、栈指针、寄存器、地址空间、用户与组 ID、打开文件列表、进程优先级、计费信息、进程 I/O 状态、退出码值。',
+ 'fig-00003': '一张示意图，显示：输入 -> 进程 P1 –out P1-> 进程 P2 –out P2->；输入 -> 进程 P3 –out P3->。',
+ 'fig-00004': '一张展示并发处理的示意图，包含三棵树：多道程序设计环境、多处理环境和分布式处理环境。',
+ 'fig-00005': '一对示意图，分别展示单线程进程与多线程进程。',
+ 'fig-00006': '一张示意图，展示进程在操作系统中的生命周期，包括运行、就绪、阻塞。',
+ 'fig-00007': '一张示意图，展示 CPU 从执行进程 P0 切换到运行进程 P1 再切回 P0 时上下文切换的各步骤。',
+ 'fig-00008': '一张示意图，显示进程 P1（执行时间 = 3）、进程 P2（执行时间 = 2），以及时刻 t0、t3、t5。',
+ 'fig-00009': '一张示意图，显示进程 P1（执行时间 = 3，已处理时间 = 2）、进程 P2（执行时间 = 2，已处理时间 = 2）、进程 P3（执行时间 = 3，已处理时间 = 1），以及时刻 t0、t2、t4、t5。',
+ 'fig-00010': '一张示意图，显示进程 P1 从时刻 1 开始使用打印机并将在时刻 2 完成打印；P1 打印期间 P2 尝试打印，操作系统将用互斥机制阻止 P2 启动，直到 P1 结束。',
+}
+
+H = {
+ 'blk-00001': '<h3 data-type="title">学习目标</h3>',
+ 'blk-00003': '<h3 data-type="title">进程</h3>',
+ 'blk-00005': '<h4 data-type="title" class="os-subtitle">   <span class="os-subtitle-label">幕后探秘</span></h4>',
+ 'blk-00007': '<h4 data-type="title">进程管理</h4>',
+ 'blk-00009': '<h4 data-type="title">进程间通信</h4>',
+ 'blk-00011': '<h4 data-type="title">流、管道与套接字</h4>',
+ 'blk-00013': '<h3 data-type="title">并发</h3>',
+ 'blk-00015': '<h4 data-type="title">线程</h4>',
+ 'blk-00017': '<h4 data-type="title">调度/分派</h4>',
+ 'blk-00019': '<h4 data-type="title">同步</h4>',
+ 'blk-00021': '<h4 data-type="title" class="os-subtitle">   <span class="os-subtitle-label">多任务处理</span></h4>',
+ 'blk-00023': '<h4 data-type="title">分配</h4>',
+ 'page_6b33208b-7bc6-4eec-b3a7-bb4bc693c5fd_titlecreatedbycookbook': '<h2 data-type="document-title" id="page_6b33208b-7bc6-4eec-b3a7-bb4bc693c5fd_titlecreatedbycookbook" data-rex-keep="true"><span class="os-number">6.3</span>\n<span class="os-divider"> </span>\n<span data-type="" itemprop="" class="os-text">进程与并发</span></h2>',
+ 'para-00001': '<p id="para-00001">学完本节后，你将能够：</p>',
+ 'list-00001': '<ul id="list-00001">     <li>解释什么是进程以及它们如何与操作系统交互</li>     <li>讨论操作系统如何管理并发</li></ul>',
+ 'para-00002': '<p id="para-00002">如前所述，操作系统把需要执行的工作划分为进程。让每个<span data-type="term" class="no-emphasis" id="term-00001" group-by="p">进程</span>都等待当前进程完成会浪费时间。相反，操作系统同时（即并发地）执行多项任务。当多个处理器同时执行指令时能够提升性能的计算模型称为<span data-type="term" id="term-00002" group-by="c">并发处理</span>。本模块通过深入剖析进程管理与<span data-type="term" class="no-emphasis" id="term-00003" group-by="i">进程间通信</span>（<span data-type="term" class="no-emphasis" id="term-00004" group-by="I">IPC</span>）、线程、<span data-type="term" class="no-emphasis" id="term-00005" group-by="s">调度</span>与分派，以及<span data-type="term" class="no-emphasis" id="term-00006" group-by="s">同步</span>，来学习进程与并发。</p>',
+ 'para-00003': '<p id="para-00003">回顾一下，进程是操作系统中的基本概念，表示正在执行的程序的一个实例。它是操作系统用来提供程序运行所需环境的抽象。谈到程序时，我们通常指存储在磁盘上的一组指令；这些指令是被动的，本身不会做任何事。然而，当程序被载入计算机内存并开始执行时，它就成为一个称为进程的活跃实体。这种转变对任何计算任务都至关重要，它使程序从静态状态转变为可执行动作、处理数据并与其他进程交互的活跃状态。</p>',
+ 'para-00004': '<p id="para-00004">如今我们在智能手机或笔记本上使用的多数应用都采用 IPC 与客户端—服务器架构。因此，了解这些应用的幕后机制十分重要，以防它们突然停止工作。</p>',
+ 'para-00006': '<p id="para-00006">一个进程至少由<span data-type="term" class="no-emphasis" id="term-00007" group-by="a">地址空间</span>、<span data-type="term" class="no-emphasis" id="term-00008" group-by="C">CPU</span> 状态和一组操作系统资源构成。进程的地址空间如<a href="6-3-processes-and-concurrency#fig-00001" class="autogenerated-content" aria-label="查看图 6.15">图 6.15</a>所示。如本章前面所学，地址空间包含对应运行程序的指令代码以及运行程序所需的数据。数据可以是<span data-type="term" id="term-00009" group-by="s">静态数据</span>（在程序运行期间不变化），也可以是<span data-type="term" id="term-00010" group-by="h">堆数据</span>（为元素集合服务，采用树或栈数据结构）。<span data-type="term" id="term-00011" group-by="C">CPU 状态</span>由程序计数器、栈指针（SP）和通用寄存器组成。PC 是位于处理器中保存下一条指令地址的 CPU <span data-type="term" class="no-emphasis" id="term-00013" group-by="r">寄存器</span>。<span data-type="term" id="term-00014" group-by="s">栈指针（SP）</span>是指示最后加入栈的项所在位置的寄存器。<span data-type="term" id="term-00015" group-by="g">通用寄存器（GPR）</span>是用于存放操作数和指针的额外寄存器；指令主要在程序被中断时从 GPR 读写参数值。操作系统资源有很多，如 CPU、网络连接、文件存储、I/O 和声音通道。地址空间、CPU 状态与操作系统资源，就是运行程序或在程序被中断时恢复运行所需的全部内容。</p>',
+ 'para-00007': '<p id="para-00007">操作系统进程命名空间的细节因具体操作系统而异，但一般而言，进程的名称称为<span data-type="term" id="term-00016" group-by="p">进程标识符（PID）</span>，为整数类型。PID 命名空间是标识进程的一组唯一编号。PID 命名空间对系统全局有效，同一时刻只有一个进程拥有某个特定 PID。可以创建<span data-type="term" class="no-emphasis" id="term-00017" group-by="c">容器</span>来隔离进程，只提供运行和操作该进程所需的文件与配置。这种隔离的进程环境有助于在不同系统间获得更高的安全性、一致性与可移植性。PID 命名空间使容器能够支持挂起一组进程并在内存中恢复另一组进程等功能。操作系统维护一种称为<span data-type="term" id="term-00018" group-by="p">进程控制块（PCB）</span>或进程描述符的数据结构，以跟踪进程状态并存储由 PID 标识的关于进程的全部信息。如<a href="6-3-processes-and-concurrency#fig-00002" class="autogenerated-content" aria-label="查看图 6.16">图 6.16</a>所示，PCB 包含作为进程元数据的信息，如 PID、进程状态、父进程 ID（PPID）、执行状态、PC、SP、寄存器、<span data-type="term" class="no-emphasis" id="term-00019" group-by="a">地址空间</span>信息和用户 ID（uid）。</p>',
+ 'para-00008': '<p id="para-00008">假设有一个进程需要用户输入。由于在等待输入期间操作系统不使用任何 <span data-type="term" class="no-emphasis" id="term-00020" group-by="C">CPU</span>，它会在 PCB 中把该进程标记为挂起。当用户输入完成后，进程在 PCB 中的状态随之改变。进程不运行时，操作系统把与该进程执行状态相关的全部细节保存在 PCB 中。<span data-type="term" class="no-emphasis" id="term-00021" group-by="C">CPU 状态</span>（如 PC、SP、GPR）在执行挂起时从硬件寄存器转存到 PCB 中。当<span data-type="term" class="no-emphasis" id="term-00022" group-by="p">进程</span>运行时，其状态分布在 PCB 与 CPU 之间。</p>',
+ 'para-00009': '<p id="para-00009">下面给出一个 Linux 示例，说明在使用 C 语言 fork 命令从父主进程创建子进程时如何使用 PID：</p>',
+ 'para-00010': '<p id="para-00010">进程提供<span data-type="term" class="no-emphasis" id="term-00023" group-by="i">隔离</span>以保证高水平的<span data-type="term" class="no-emphasis" id="term-00024" group-by="p">保护</span>，但有时这些进程需要通信与协作。这通过<span data-type="term" id="term-00025" group-by="i">进程间通信（IPC）</span>实现，它是一种<span data-type="term" class="no-emphasis" id="term-00026" group-by="m">机制</span>，使运行在<span data-type="term" class="no-emphasis" id="term-00027" group-by="o">操作系统</span>上的不同进程能够彼此交换数据，从而通信与协作。如<a href="6-3-processes-and-concurrency#fig-00003" class="autogenerated-content" aria-label="查看图 6.17">图 6.17</a>所示，IPC 允许一个进程 P<sub>1</sub> 向另一个进程 P<sub>2</sub> 提供输入，同时还有第三个进程 P<sub>3</sub> 在运行。</p>',
+ 'para-00012': '<p id="para-00012">IPC 有多种机制使进程能够相互通信，例如管道、共享内存和套接字。<span data-type="term" id="term-00028" group-by="p">管道</span>（有时称为命名管道）是两个进程之间使用特定名称与标准 I/O 操作的数据通信方法，因而允许在<span data-type="term" class="no-emphasis" id="term-00029" group-by="f">文件系统</span>内进行数据传输。共享内存使进程无需中间媒介即可通信。套接字是使用互联网协议在同一网络中不同机器之间发送与接收数据的端点。</p>',
+ 'para-00014': '<p id="para-00014">多个活动与进程同时发生——换言之，操作系统一次处理多个任务——称为<span data-type="term" id="term-00033" group-by="c">并发</span>。并发处理可通过多道程序设计环境、多处理环境或分布式处理环境实现（<a href="6-3-processes-and-concurrency#fig-00004" class="autogenerated-content" aria-label="查看图 6.18">图 6.18</a>）。在多道程序设计环境中，多个任务共享一个处理器。在多处理环境中，使用两个或更多具有共享内存的处理器。在分布式处理环境中，两台或更多计算机通过通信网络连接，处理器之间没有共享内存（即每台计算机都有自己的内存）。多处理通过并行运行任务来加速处理，而分布式计算环境通常用于实现客户端—服务器或对等架构。如前所述，线程也是实现并发的一种方式，本节还将进一步探讨。然而，真正的并行只能通过多个处理器同时执行多个线程来实现。</p>',
+ 'para-00016': '<p id="para-00016">如本章前面所讨论，进程表示运行中的程序，而线程使程序能够同时做多件事。<span data-type="term" class="no-emphasis" id="term-00034" group-by="p">进程</span>是由操作系统执行的程序实例。每个进程都有自己的内存空间与资源。操作系统为每个被执行的程序创建一个新进程，并为其分配所需资源，例如特定大小的内存和 <span data-type="term" class="no-emphasis" id="term-00035" group-by="C">CPU</span> 时间。进程可以有一个或多个线程，每个<span data-type="term" class="no-emphasis" id="term-00036" group-by="t">线程</span>都有自己的上下文，但同一进程内的所有线程共享相同资源。</p>',
+ 'para-00017': '<p id="para-00017">线程是操作系统的并发单位，也是虚拟 CPU 核的抽象。每个线程都是按特定顺序执行一组指令的基本执行单元。线程是轻量级进程，与同一进程中的其他线程共享操作系统资源（如内存和 I/O）。线程由操作系统<span data-type="term" class="no-emphasis" id="term-00037" group-by="k">内核</span>创建，每个线程都有自己的<span data-type="term" class="no-emphasis" id="term-00038" group-by="r">寄存器</span>栈。给定进程中的所有线程<span data-type="term" class="no-emphasis" id="term-00039" group-by="s">共享</span>同一内存空间。线程本质上是在进程范围内运行的执行路径。</p>',
+ 'para-00018': '<p id="para-00018">例如，看看当今的 Web 浏览器。浏览器中每个打开的标签页都是独立的进程，拥有自己的<span data-type="term" class="no-emphasis" id="term-00040" group-by="a">地址空间</span>，但在一个标签页内部可能同时发生多项事务。用户可以滚动并操作网页，同时后台播放视频。此时，一个线程可负责管理用户交互，另一个线程则负责管理网页上的视频播放。</p>',
+ 'para-00019': '<p id="para-00019">在 IBM 与 DEC 大型机所用操作系统的早期版本中，<span data-type="term" class="no-emphasis" id="term-00041" group-by="c">并发</span>是通过分时实现的。也就是说，单个任务由带有单个线程的单个进程完成，这种进程一次只允许一个用户处理或运行作业。这种旧处理方式完成单个任务需要更多资源，如内存和处理器。到 20 世纪 70 年代末，更主流的做法是<span data-type="term" id="term-00042" group-by="m">多任务处理</span>，它使操作系统能够利用时间片同时运行多个进程。<span data-type="term" id="term-00043" group-by="t">时间片</span>是分配给进程用于 CPU 执行的一小段时间，对应于在抢占式多任务 CPU 中进程获准运行的时间段。在这种情况下，调度程序在每个时间片运行一次各个进程。抢占式多任务方式不足以改善操作系统性能，因此二十年后，操作系统仍支持使用多个线程的多任务处理。<a href="6-3-processes-and-concurrency#fig-00005" class="autogenerated-content" aria-label="查看图 6.19">图 6.19</a>展示了单线程进程与多线程进程。</p>',
+ 'para-00020': '<p id="para-00020">程序运行时，在<span data-type="term" class="no-emphasis" id="term-00044" group-by="O">操作系统</span>中作为一个进程运作。该进程可以同时执行多个线程，从而在同一应用环境内并行执行任务。线程的管理与运行方式如下：</p>',
+ 'para-00021': '<p id="para-00021">调度任务并确定何时使用哪些资源是操作系统的核心职责，也是操作系统实现<span data-type="term" class="no-emphasis" id="term-00045" group-by="c">并发处理</span>的手段。</p>',
+ 'para-00022': '<p id="para-00022">操作系统每秒可将 CPU 从进程切换到进程数十万次，在当今硬件上只需几微秒。选择下一个要运行的<span data-type="term" class="no-emphasis" id="term-00046" group-by="p">进程</span>称为调度；处理将当前运行进程从 CPU 移出并根据特定策略选择另一进程的活动也称为调度。在操作系统中，进程可处于若干状态之一。这些状态构成进程生命周期，理解它们对于掌握 <span data-type="term" class="no-emphasis" id="term-00048" group-by="O">操作系统</span>如何管理进程至关重要。各状态的具体名称与数量可能因操作系统而异，但基本概念相同或非常相似。每个进程都有一个执行状态，表明它当前正在做什么，可能是：</p>',
+ 'list-00003': '<ul id="list-00003">\n    <li>就绪：等待分配核心</li>\n    <li>运行：正在核心上执行</li>\n    <li>阻塞（也称“等待”）：等待某事件，因此不具备获得核心的资格</li></ul>',
+ 'para-00023': '<p id="para-00023"><a href="6-3-processes-and-concurrency#fig-00006" class="autogenerated-content" aria-label="查看图 6.20">图 6.20</a>表示进程在操作系统中的生命周期。它从创建进程开始，产生一个新进程并将其置于<span data-type="term" class="no-emphasis" id="term-00049" group-by="r">就绪态</span>。在此状态下，进程已载入内存并准备运行，但等待 <span data-type="term" class="no-emphasis" id="term-00050" group-by="C">CPU</span> 空闲。调度程序分派该进程时，它转入<span data-type="term" class="no-emphasis" id="term-00051" group-by="r">运行态</span>，积极执行其指令。如果进程被中断，它回到就绪态，再次等待运行机会。某些事件（如 I/O 请求或缺页）会使运行中的进程陷入陷阱或<span data-type="term" class="no-emphasis" id="term-00052" group-by="e">异常</span>。此时进程进入<span data-type="term" class="no-emphasis" id="term-00053" group-by="b">阻塞态</span>，因为直到所等待的事件（如 I/O 操作完成）发生前它无法继续。等待事件结束后，进程可离开阻塞态重新进入就绪态，再次等待 CPU 时间。</p>',
+ 'para-00024': '<p id="para-00024">当进程执行完毕或被终止时，它进入终止态。但终止并不一定意味着进程立即从系统中移除，它可能进入僵尸态。在此状态下，进程已完成工作，但仍占用进程表中的一项，实际上处于悬置状态，直到父进程确认其完成。这种确认使操作系统能够彻底清理剩余信息，正式结束进程的生命周期。</p>',
+ 'para-00025': '<p id="para-00025">如前所述，每个进程由一个唯一标识符<span data-type="term" class="no-emphasis" id="term-00054" group-by="P">进程标识符（PID）</span>表示。操作系统把进程封装在称为<span data-type="term" class="no-emphasis" id="term-00055" group-by="p">进程控制块</span>（<span data-type="term" class="no-emphasis" id="term-00056" group-by="P">PCB</span>）的数据结构中，其中包含关于进程的信息，如当前状态（可能是运行态、就绪态或阻塞态）。PCB 定义<span data-type="term" class="no-emphasis" id="term-00057" group-by="r">寄存器</span>状态、<span data-type="term" class="no-emphasis" id="term-00058" group-by="p">进程 ID</span>、执行时间、内存空间以及其他信息。操作系统<span data-type="term" class="no-emphasis" id="term-00059" group-by="k">内核</span>的<span data-type="term" class="no-emphasis" id="term-00060" group-by="s">调度</span>函数负责维护 PCB 内容，并根据指定优先级调度进程交由 CPU 执行。</p>',
+ 'para-00026': '<p id="para-00026">操作系统另一项<span data-type="term" class="no-emphasis" id="term-00061" group-by="p">策略</span>决策是决定是否分配内存和 I/O 等非 CPU 资源。由于 PCB 是数据结构，它们位于操作系统内存中。创建进程时，操作系统为其分配一个 PCB；初始化 PCB 后，再执行与 PCB 无关的其他工作，如将 PCB 放入正确的队列。进程执行期间，操作系统将进程的 PCB 在队列之间移动。进程终止后，PCB 可能保留一段时间，最终由操作系统释放。</p>',
+ 'para-00027': '<p id="para-00027">将 <span data-type="term" class="no-emphasis" id="term-00062" group-by="C">CPU</span> 从一个进程切换到另一个进程的操作称为<span data-type="term" id="term-00063" group-by="c">上下文切换</span>。上下文切换是计算机 CPU 从一项任务切换到另一项任务、同时确保任务互不冲突所遵循的过程。在<a href="6-3-processes-and-concurrency#fig-00007" class="autogenerated-content" aria-label="查看图 6.21">图 6.21</a>中，进程 P<sub>0</sub> 处于<span data-type="term" class="no-emphasis" id="term-00064" group-by="r">运行态</span>，进程 P<sub>1</sub> 处于<span data-type="term" class="no-emphasis" id="term-00065" group-by="r">就绪态</span>。发生中断时，P<sub>0</sub> 必须从运行态切换到就绪态，P<sub>1</sub> 必须从就绪态切换到运行态。为此，操作系统执行以下步骤：把 P<sub>0</sub> 的上下文保存到 PCB<sub>0</sub>，将 P<sub>0</sub> 切换出就绪状态，选择 P<sub>1</sub> 执行，最后更新 P<sub>1</sub> 的 PCB<sub>1</sub>。</p>',
+ 'para-00028': '<p id="para-00028">如你所知，调度是在请求的资源超过可立即授予的资源时，确定哪个处于就绪态的进程应转入运行态以及按何种顺序处理这些请求的行为。例子包括处理器调度（一个处理器、多个线程）和<span data-type="term" class="no-emphasis" id="term-00066" group-by="v">虚拟内存</span>系统中的内存调度。</p>',
+ 'para-00029': '<p id="para-00029">良好的调度算法能最小化响应时间、高效利用资源（即通过让核心和磁盘保持忙碌、尽量减少上下文切换来实现充分复用），并通过公平分配 CPU 周期体现公平性。理想情况下，调度算法不应影响系统产生的结果。最优<span data-type="term" class="no-emphasis" id="term-00067" group-by="s">调度</span>方案需要预测未来的能力，因此自适应算法成为首选。</p>',
+ 'para-00030': '<p id="para-00030">简单调度算法的例子包括：</p>',
+ 'para-00031': '<p id="para-00031">并发编程中的同步对于确保多个线程或进程协同工作、互不干扰对共享资源的操作至关重要。借助锁、条件变量和信号量等机制，开发者可以设计出既高效又安全的系统，避免数据竞争与死锁等问题。协调多个使用共享状态的并发活动的一种方式称为<span data-type="term" id="term-00072" group-by="s">同步</span>，它自动把操作组合在一起以保证线程间协作。为确保同一时刻只有一个<span data-type="term" class="no-emphasis" id="term-00073" group-by="t">线程</span>执行某项任务，我们可以使用称为<span data-type="term" id="term-00074" group-by="m">互斥</span>的程序机制，防止同时访问共享资源。<span data-type="term" id="term-00075" group-by="c">临界区</span>是一次只能由一个线程执行的一段代码，同一时刻只有一个线程能进入该代码段。临界区是互斥的结果；临界区与互斥实际上是描述同一事物的两种方式。临界区是若同时执行就可能产生错误结果的指令序列。需要互斥来确保一个<span data-type="term" class="no-emphasis" id="term-00076" group-by="p">进程</span>在另一个并发进程位于其临界区时不能进入自己的临界区。<a href="6-3-processes-and-concurrency#fig-00010" class="autogenerated-content" aria-label="查看图 6.24">图 6.24</a>展示了进程 P<sub>1</sub> 与进程 P<sub>2</sub> 的示例。在时刻 1，进程 P<sub>1</sub> 通过向共享打印机打印进入临界区，并将在时刻 2 完成打印。P<sub>1</sub> 打印期间，P<sub>2</sub> 尝试打印，但操作系统会阻塞 P<sub>2</sub>，直至 P<sub>1</sub> 到达时刻 2。</p>',
+ 'para-00032': '<p id="para-00032"><span data-type="term" id="term-00077" group-by="l">锁</span>是用于强制互斥的同步<span data-type="term" class="no-emphasis" id="term-00078" group-by="m">机制</span>。线程进入临界区前必须获得锁；如果锁已被其他线程持有，尝试的线程将阻塞直到锁可用。另一种同步机制<span data-type="term" id="term-00079" group-by="c">条件变量</span>与锁配合使用，使线程能够等待某些条件变为真。锁提供对资源的独占访问，而条件变量帮助线程等待特定状态出现。</p>',
+ 'para-00033': '<p id="para-00033">同步难题的一个经典例子是生产者/消费者问题：生产者生成数据并放入缓冲区，消费者从缓冲区取出数据加以处理。在生产者/消费者场景中，若缓冲区为空，消费者可能在条件变量上等待；生产者向缓冲区加入一项后则发信号通知该变量。该场景的关键问题包括确保生产者不向已满的缓冲区添加数据，以及消费者不试图从空缓冲区取出数据。锁和条件变量等同步工具用于解决这些问题。当一组线程永远阻塞、彼此等待释放资源时，就会发生<span data-type="term" id="term-00080" group-by="d">死锁</span>。例如，<span data-type="term" class="no-emphasis" id="term-00081" group-by="t">线程</span> A 持有锁 1 并等待获取锁 2，而线程 B 持有锁 2 并等待获取锁 1。避免死锁需要精心设计，例如按一致顺序获取锁或使用超时机制。</p>',
+ 'para-00034': '<p id="para-00034"><span data-type="term" class="no-emphasis" id="term-00082" group-by="s">同步</span>中使用的其他工具包括：</p>',
+ 'list-00005': '<ul id="list-00005">\n    <li>信号量：与锁类似，但允许多个线程访问有限数量的资源</li>\n    <li>栅栏：使多个线程等待，直到全部到达执行中的某个点后才允许任何线程继续</li>\n    <li>读写锁：允许多个读者并发访问资源，但要求写者独占访问</li>\n    <li>邮箱：直接连接两个进程的专用通道，允许二者交换数据；邮箱的行为类似队列，但使用信号量实现受控的自动访问，且仅按先进先出（FIFO）顺序运行。</li></ul>',
+ 'para-00035': '<p id="para-00035">当今计算机一次运行多个程序的能力，对各行业的生产力都有巨大影响。在并发编程中，管理多个线程或进程之间的共享资源，对于维护数据完整性与防止竞态条件至关重要。一个常见场景是生产者—消费者问题：一个或多个线程（生产者）生成数据，其他线程（消费者）消费数据。为避免冲突，需采用锁和条件变量等同步机制。锁有助于确保一次只有一个线程访问代码的<span data-type="term" class="no-emphasis" id="term-00083" group-by="c">临界区</span>。在生产者—消费者问题中，锁可用于保护共享数据结构，防止多个线程同时访问并确保数据一致性。</p>',
+ 'para-00036': '<p id="para-00036">条件变量是另一种同步工具，使线程能够协调各自活动。在生产者与消费者的语境下，条件变量可在有数据可供消费或有空间可供生产时发出信号。线程可利用这些信号高效等待或通知其他线程共享资源的状态。锁与条件变量的结合，为同步生产者与消费者之间的复杂交互提供了强大手段，确保对共享资源的有序访问。</p>',
+ 'para-00038': '<p id="para-00038">通过提供一组资源请求并确定哪些进程应获得哪些资源以最高效地利用资源，从而定义数据如何存储在内存中的方法称为<span data-type="term" id="term-00086" group-by="a">分配</span>。与<span data-type="term" class="no-emphasis" id="term-00087" group-by="s">调度</span>类似，分配也是操作系统就如何利用资源以支持<span data-type="term" class="no-emphasis" id="term-00088" group-by="c">并发</span>所做的一类决策。分配主要有三种形式：连续分配、链接分配和索引分配。</p>',
+}
+
+# complex list/figure-embedded blocks: translate text nodes in order
+def tn(slug, bid, zh_nodes):
+    en = B[bid]['en']
+    z = nodes(en, zh_nodes)
+    return z
+
+L2 = [
+ '线程创建：进程通过使用特定的系统调用向操作系统请求创建线程，例如 UNIX/Linux 中的 pthread_create 或 Windows 中的 CreateThread。线程创建后，各自从程序代码中指定的起点开始执行，该起点通常是传给线程创建调用的函数。',
+ '执行与调度：线程创建后，由操作系统调度程序安排执行并分配 CPU 时间。调度可以是抢占式的（由操作系统决定何时在线程间切换），也可以是协作式的（线程主动让出控制权以允许其他线程运行）。',
+ '共享与隔离：线程共享同一进程的资源（如内存和文件句柄），使线程间通信与数据共享比独立进程之间更高效。不过，每个线程在自己的执行路径中运行，各有自己的栈、程序计数器和寄存器集合，以跟踪其执行状态。',
+ '同步：为安全管理对共享资源的访问并确保数据一致性，线程常使用互斥锁、信号量和条件变量等同步机制。这些工具有助于防止竞态条件，即操作结果取决于其他不可控事件的顺序或时机。',
+ '完成：当线程退出其起始函数时（正常返回或被自身及其他线程显式终止），即完成执行。完成后，专门分配给该线程的资源由操作系统清理。',
+]
+H['list-00002'] = nodes(B['list-00002']['en'], L2)
+
+# embedded figures inside list-00004 need Figure-label/alt/label translations
+Z = figmap(slug, CAP, alt_zh=ALT)
+Z['list-00004'] = open('/tmp/s050_63_l4.txt', encoding='utf-8').read()
+Z.update(H)
+Z['title-' + slug] = title_block(slug, '6.3 进程与并发')
+assert set(Z) == set(B), (set(B)-set(Z), set(Z)-set(B))
+save2(slug, '6.3 进程与并发', Z)
