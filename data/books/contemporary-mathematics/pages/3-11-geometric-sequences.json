@@ -1,0 +1,783 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "3-11-geometric-sequences",
+  "title": {
+    "en": "3.11 Geometric Sequences",
+    "zh": "3.11 等比数列"
+  },
+  "chapter": "",
+  "chapter_title": "3 Real Number Systems and Number Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/3-11-geometric-sequences",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-3-11-geometric-sequences",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.11 Geometric Sequences</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.11 Geometric Sequences</span></h2>",
+      "text_en": " 3.11 Geometric Sequences",
+      "text_zh": "3.11 Geometric Sequences"
+    },
+    {
+      "id": "page_7b2dec25-25d2-4ae8-a9e0-e7524ea4efd8_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_7b2dec25-25d2-4ae8-a9e0-e7524ea4efd8_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.11</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Geometric Sequences</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_7b2dec25-25d2-4ae8-a9e0-e7524ea4efd8_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.11</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">等比数列</span></h2>",
+      "text_en": "3.11 Geometric Sequences",
+      "text_zh": "3.11 等比数列"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00001\">\n    <span data-type=\"media\" data-alt=\"A person's hand is shown writing in a checkbook. Nearby on the table are a wallet, credit cards, and other checks.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A person's hand is shown writing in a checkbook. Nearby on the table are a wallet, credit cards, and other checks.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4f55b9e2649dfa5e892a63ce3ce28305c5477b02\" data-media-type=\"image/jpg\" alt=\"A person's hand is shown writing in a checkbook. Nearby on the table are a wallet, credit cards, and other checks.\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4f55b9e2649dfa5e892a63ce3ce28305c5477b02\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.49</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Savings grows in a geometric sequence. (credit: modification of “A big part of financial freedom is having your heart and mind free from worry about the what-ifs of life. – Suze Orman” by Morgan/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00001\">\n    <span data-type=\"media\" data-alt=\"一只手正在支票簿上书写，桌上还有钱包、信用卡和其他支票。\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A person's hand is shown writing in a checkbook. Nearby on the table are a wallet, credit cards, and other checks.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4f55b9e2649dfa5e892a63ce3ce28305c5477b02\" data-media-type=\"image/jpg\" alt=\"一只手正在支票簿上书写，桌上还有钱包、信用卡和其他支票。\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4f55b9e2649dfa5e892a63ce3ce28305c5477b02\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.49</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">储蓄按等比数列增长。（图片来源：改编自 Suze Orman 名言，Morgan/Flickr，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.49 Savings grows in a geometric sequence. (credit: modification of “A big part of financial freedom is having your heart and mind free from worry about the what-ifs of life. – Suze Orman” by Morgan/Flickr, CC BY 2.0)",
+      "text_zh": "图 3.49 储蓄按等比数列增长。（图片来源：改编自 Suze Orman 名言，Morgan/Flickr，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Identify geometric sequences.</li>\n    <li>Find a given term in a geometric sequence.</li>\n    <li>Find the <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math>th term of a geometric sequence.</li>\n    <li>Find the sum of a finite geometric sequence.</li>\n    <li>Use geometric sequences to solve real-world applications.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    识别等比数列。</li>\n    求等比数列中的指定项。</li>\n    求等比数列的第 n 项。</li>\n    求有限等比数列的和。</li>\n    用等比数列解决实际问题。</li></ol>",
+      "text_en": "Identify geometric sequences. Find a given term in a geometric sequence. Find the n n th term of a geometric sequence. Find the sum of a finite geometric sequence. Use geometric sequences to solve real-world applications.",
+      "text_zh": "识别等比数列。 求等比数列中的指定项。 求等比数列的第 n 项。 求有限等比数列的和。 用等比数列解决实际问题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">One of the concerns when investing is the <span data-type=\"term\" id=\"term-00001\" group-by=\"d\">doubling time</span>, which is length of time it takes for the value of the investment to be twice, or double, that of its starting value. A shorter doubling times means the investment gets bigger, sooner. For example, if you invest $200 in an account with an 8-year doubling time, then in 8 years the value of the account will be double the starting amount, or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mi mathvariant=\"normal\">$</mi><mn>200</mn><mo>=</mo><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mi mathvariant=\"normal\">$</mi><mn>200</mn><mo>=</mo><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow></annotation-xml></semantics></math></span>. After another 8 years (for a total of 16 years) the investment would be twice its value after the first 8 years, or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>×</mo><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mo>×</mo><mrow><mo>(</mo><mrow><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow><mo>)</mo></mrow><mo>=</mo><mi mathvariant=\"normal\">$</mi><mn>800</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>×</mo><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow><mo>)</mo></mrow><mo>=</mo><mn>2</mn><mo>×</mo><mrow><mo>(</mo><mrow><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow><mo>)</mo></mrow><mo>=</mo><mi mathvariant=\"normal\">$</mi><mn>800</mn></mrow></annotation-xml></semantics></math></span>. Every 8 years, the investment would double again, so after the third 8-year period, the investment would be worth <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>×</mo><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow><mo>)</mo></mrow><mo>=</mo><mi mathvariant=\"normal\">$</mi><mn>1,600</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>×</mo><mi mathvariant=\"normal\">$</mi><mn>400</mn></mrow><mo>)</mo></mrow><mo>=</mo><mi mathvariant=\"normal\">$</mi><mn>1,600</mn></mrow></annotation-xml></semantics></math></span>. This process exhibits exponential growth, an application of geometric sequences, which is explored in this section.</p>",
+      "zh": "<p id=\"para-00002\">投资时关心的一个概念是<span data-type=\"term\" id=\"term-00001\" group-by=\"d\">倍增时间</span>，即投资价值增长到初始值两倍所需的时间。倍增时间越短，投资增长得越快。例如，把 200 美元存入倍增时间为 8 年的账户，8 年后账户价值为初始金额的两倍，即 2 × $200 = $400；再过 8 年又翻倍至 $800。</p>",
+      "text_en": "One of the concerns when investing is the doubling time , which is length of time it takes for the value of the investment to be twice, or double, that of its starting value. A shorter doubling times means the investment gets bigger, sooner. For example, if you invest $200 in an account with an 8-year doubling time, then in 8 years the value of the account will be double the starting amount, or 2 × $ 200 = $ 400 2 × $ 200 = $ 400 . After another 8 years (for a total of 16 years) the investment would be twice its value after the first 8 years, or 2 × ( 2 × $ 400 ) = 2 × ( $ 400 ) = $ 800 2 × ( 2 × $ 400 ) = 2 × ( $ 400 ) = $ 800 . Every 8 years, the investment would double again, so after the third 8-year period, the investment would be worth 2 × 2 × ( 2 × $ 400 ) = $ 1,600 2 × 2 × ( 2 × $ 400 ) = $ 1,600 . This process exhibits exponential growth, an application of geometric sequences, which is explored in this section.",
+      "text_zh": "投资时关心的一个概念是 倍增时间 ，即投资价值增长到初始值两倍所需的时间。倍增时间越短，投资增长得越快。例如，把 200 美元存入倍增时间为 8 年的账户，8 年后账户价值为初始金额的两倍，即 2 × $200 = $400；再过 8 年又翻倍至 $800。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Identifying Geometric Sequences</h3>",
+      "zh": "<h3 data-type=\"title\">求出ing 等比数列</h3>",
+      "text_en": "Identifying Geometric Sequences",
+      "text_zh": "求出ing 等比数列"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">We know what a sequence is, but what makes a sequence a geometric sequence? In an arithmetic sequence, each term is the previous term plus the constant difference. So, you add a (possibly negative) number at each step. In a <span data-type=\"term\" id=\"term-00002\" group-by=\"g\">geometric sequence</span>, though, each term is the previous term multiplied by the same specified value, called the <span data-type=\"term\" id=\"term-00003\" group-by=\"c\">common ratio</span>. In the sequence <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>{</mo> <mrow><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>48</mn><mo>,</mo><mn>96</mn><mo>,</mo><mn>192</mn><mo>,</mo><mn>384</mn><mo>,</mo><mn>728</mn><mo>,</mo><mn>1456</mn></mrow> <mo>}</mo></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>{</mo> <mrow><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>48</mn><mo>,</mo><mn>96</mn><mo>,</mo><mn>192</mn><mo>,</mo><mn>384</mn><mo>,</mo><mn>728</mn><mo>,</mo><mn>1456</mn></mrow> <mo>}</mo></mrow></mrow></annotation-xml></semantics></math></span> the common ratio is 2. To see the difference between an arithmetic sequence and geometric sequence, examine these two sequences (<a href=\"3-11-geometric-sequences#fig-00002\" aria-label=\"Go to Figures 3.52\">Figures 3.52</a> and <a href=\"3-11-geometric-sequences#fig-00003\" aria-label=\"Go to 3.53\">3.53</a>).</p>",
+      "zh": "<p id=\"para-00006\">我们已知数列是什么，但怎样的数列才是等比数列？在等差数列中，每一项等于前一项加公差，即每步加上一个（可能为负的）数。而在<span data-type=\"term\" id=\"term-00002\" group-by=\"g\">等比数列</span>中，每一项等于前一项乘以同一个定值，称为<span data-type=\"term\" id=\"term-00003\" group-by=\"c\">公比</span>。在数列 {3, 6, 12, 24, 48, 96, 192, 384, 728, 1456} 中，每一项是前一项乘 2（图 3.50 与图 3.51 展示了等差数列与等比数列的区别）。</p>",
+      "text_en": "We know what a sequence is, but what makes a sequence a geometric sequence? In an arithmetic sequence, each term is the previous term plus the constant difference. So, you add a (possibly negative) number at each step. In a geometric sequence , though, each term is the previous term multiplied by the same specified value, called the common ratio . In the sequence { 3 , 6 , 12 , 24 , 48 , 96 , 192 , 384 , 728 , 1456 } { 3 , 6 , 12 , 24 , 48 , 96 , 192 , 384 , 728 , 1456 } the common ratio is 2. To see the difference between an arithmetic sequence and geometric sequence, examine these two sequences ( Figures 3.52 and 3.53 ).",
+      "text_zh": "我们已知数列是什么，但怎样的数列才是等比数列？在等差数列中，每一项等于前一项加公差，即每步加上一个（可能为负的）数。而在 等比数列 中，每一项等于前一项乘以同一个定值，称为 公比 。在数列 {3, 6, 12, 24, 48, 96, 192, 384, 728, 1456} 中，每一项是前一项乘 2（图 3.50 与图 3.51 展示了等差数列与等比数列的区别）。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00002\">\n    <span data-type=\"media\" data-alt=\"A sequence of numbers. The numbers are as follows: 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, and 63. Hops labeled plus 5 from each number points to the next number from left to right.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A sequence of numbers. The numbers are as follows: 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, and 63. Hops labeled plus 5 from each number points to the next number from left to right.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/94c9e851312a53e0b77a2c38851b78aedc9c7bc0\" data-media-type=\"image/jpg\" alt=\"A sequence of numbers. The numbers are as follows: 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, and 63. Hops labeled plus 5 from each number points to the next number from left to right.\" width=\"737\" height=\"123\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/94c9e851312a53e0b77a2c38851b78aedc9c7bc0\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.50</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Arithmetic sequence</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00002\">\n    <span data-type=\"media\" data-alt=\"数列 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, 63，相邻项之间以“+5”的箭头连接。\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A sequence of numbers. The numbers are as follows: 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, and 63. Hops labeled plus 5 from each number points to the next number from left to right.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/94c9e851312a53e0b77a2c38851b78aedc9c7bc0\" data-media-type=\"image/jpg\" alt=\"数列 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, 63，相邻项之间以“+5”的箭头连接。\" width=\"737\" height=\"123\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/94c9e851312a53e0b77a2c38851b78aedc9c7bc0\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.50</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">等差数列</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.50 Arithmetic sequence",
+      "text_zh": "图 3.50 等差数列"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Each term in this arithmetic sequence is the previous term plus 5.</p>",
+      "zh": "<p id=\"para-00007\">这个等差数列中每一项是前一项加 5。</p>",
+      "text_en": "Each term in this arithmetic sequence is the previous term plus 5.",
+      "text_zh": "这个等差数列中每一项是前一项加 5。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00003\">\n    <span data-type=\"media\" data-alt=\"A sequence of numbers. The numbers are as follows: 3, 6, 12, 24, 48, 96, 192, 384, 728, and 1456. Hops labeled times 2 from each number points to the next number from left to right.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A sequence of numbers. The numbers are as follows: 3, 6, 12, 24, 48, 96, 192, 384, 728, and 1456. Hops labeled times 2 from each number points to the next number from left to right.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5d9923d99e465d411a1e78667334d5c9684a3f2c\" data-media-type=\"image/jpg\" alt=\"A sequence of numbers. The numbers are as follows: 3, 6, 12, 24, 48, 96, 192, 384, 728, and 1456. Hops labeled times 2 from each number points to the next number from left to right.\" width=\"695\" height=\"123\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5d9923d99e465d411a1e78667334d5c9684a3f2c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.51</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Geometric sequence</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00003\">\n    <span data-type=\"media\" data-alt=\"数列 3, 6, 12, 24, 48, 96, 192, 384, 728, 1456，相邻项之间以“×2”的箭头连接。\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A sequence of numbers. The numbers are as follows: 3, 6, 12, 24, 48, 96, 192, 384, 728, and 1456. Hops labeled times 2 from each number points to the next number from left to right.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5d9923d99e465d411a1e78667334d5c9684a3f2c\" data-media-type=\"image/jpg\" alt=\"数列 3, 6, 12, 24, 48, 96, 192, 384, 728, 1456，相邻项之间以“×2”的箭头连接。\" width=\"695\" height=\"123\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5d9923d99e465d411a1e78667334d5c9684a3f2c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.51</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">等比数列</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.51 Geometric sequence",
+      "text_zh": "图 3.51 等比数列"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Each term in this geometric sequence is the previous term times 2.</p>",
+      "zh": "<p id=\"para-00009\">这个等比数列中每一项是前一项乘 2。</p>",
+      "text_en": "Each term in this geometric sequence is the previous term times 2.",
+      "text_zh": "这个等比数列中每一项是前一项乘 2。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">In the sequence <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>{</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>48</mn><mo>,</mo><mn>96</mn><mo>,</mo><mn>192</mn><mo>,</mo><mn>384</mn><mo>,</mo><mn>728</mn><mo>,</mo><mn>1456</mn><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>{</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>48</mn><mo>,</mo><mn>96</mn><mo>,</mo><mn>192</mn><mo>,</mo><mn>384</mn><mo>,</mo><mn>728</mn><mo>,</mo><mn>1456</mn><mo>}</mo></mrow></annotation-xml></semantics></math></span>, the numbers get big fairly quickly, and stay positive. However, that’s not always the case with geometric sequences. Depending on the value of the common ratio, the terms could increase each time (like in the one shown in <a href=\"3-11-geometric-sequences#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 3.51\">Figure 3.51</a>), or the terms can get smaller each time, or the terms can alternate between positive and negative values. It all depends on the value of the common ratio, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00010\">在数列 {3, 6, 12, 24, 48, 96, 192, 384, 728, 1456} 中，数值很快变大并保持为正。但等比数列并非总是如此：根据公比取值，各项可能逐次增大（如图 3.51），也可能逐次变小，或在正负之间交替。</p>",
+      "text_en": "In the sequence { 3 , 6 , 12 , 24 , 48 , 96 , 192 , 384 , 728 , 1456 } { 3 , 6 , 12 , 24 , 48 , 96 , 192 , 384 , 728 , 1456 } , the numbers get big fairly quickly, and stay positive. However, that’s not always the case with geometric sequences. Depending on the value of the common ratio, the terms could increase each time (like in the one shown in Figure 3.51 ), or the terms can get smaller each time, or the terms can alternate between positive and negative values. It all depends on the value of the common ratio, r r .",
+      "text_zh": "在数列 {3, 6, 12, 24, 48, 96, 192, 384, 728, 1456} 中，数值很快变大并保持为正。但等比数列并非总是如此：根据公比取值，各项可能逐次增大（如图 3.51），也可能逐次变小，或在正负之间交替。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Consider this geometric sequence:</p>",
+      "zh": "<p id=\"para-00011\">看下面这个等比数列：</p>",
+      "text_en": "Consider this geometric sequence:",
+      "text_zh": "看下面这个等比数列："
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Each term is the previous term times 5, which means the common ratio is 5. This common ratio is larger than 1, and so the terms increase each time. Now, look at this geometric sequence:</p>",
+      "zh": "<p id=\"para-00012\">每一项是前一项乘 5，故公比为 5。该公比大于 1，因此各项逐次增大。再看下面这个等比数列：</p>",
+      "text_en": "Each term is the previous term times 5, which means the common ratio is 5. This common ratio is larger than 1, and so the terms increase each time. Now, look at this geometric sequence:",
+      "text_zh": "每一项是前一项乘 5，故公比为 5。该公比大于 1，因此各项逐次增大。再看下面这个等比数列："
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Each term is the previous term times −3, and the sign of the terms alternate from positive to negative. Then, there’s this geometric sequence:</p>",
+      "zh": "<p id=\"para-00013\">每一项是前一项乘 −3，各项符号正负交替。还有下面这个等比数列：</p>",
+      "text_en": "Each term is the previous term times −3, and the sign of the terms alternate from positive to negative. Then, there’s this geometric sequence:",
+      "text_zh": "每一项是前一项乘 −3，各项符号正负交替。还有下面这个等比数列："
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">Each term is the previous term times <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mfrac><mn>1</mn><mn>3</mn></mfrac></annotation-xml></semantics></math></span>, and the terms decrease each time. What we should take away from these three examples is if the common ratio is a positive number larger than 1, then the sequence increases. If the common ratio is a negative number, then the sign of the terms alternates between positive and negative. If the common ratio is between 0 and 1, then the terms decrease.</p>",
+      "zh": "<p id=\"para-00014\">每一项是前一项乘 1/3，因此各项逐次减小。从这三个例子可得：公比为大于 1 的正数时数列递增；公比为负数时符号正负交替；公比在 0 与 1 之间时各项递减。</p>",
+      "text_en": "Each term is the previous term times 1 3 1 3 , and the terms decrease each time. What we should take away from these three examples is if the common ratio is a positive number larger than 1, then the sequence increases. If the common ratio is a negative number, then the sign of the terms alternates between positive and negative. If the common ratio is between 0 and 1, then the terms decrease.",
+      "text_zh": "每一项是前一项乘 1/3，因此各项逐次减小。从这三个例子可得：公比为大于 1 的正数时数列递增；公比为负数时符号正负交替；公比在 0 与 1 之间时各项递减。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Two special cases of geometric sequences are when the constant ratio is 1 and when the common ratio is 0. When the constant ratio is 1, every term of the sequence is the same, as in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>{</mo> <mrow><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn></mrow><mo>}</mo></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>{</mo> <mrow><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn></mrow><mo>}</mo></mrow></mrow></annotation-xml></semantics></math></span>. This is referred to as a <span data-type=\"term\" id=\"term-00004\" group-by=\"c\">constant sequence</span>. When the constant ratio is 0, the first term can be any number, but every term after the first term is 0, as in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>{</mo><mo>−</mo><mn>43.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>{</mo><mo>−</mo><mn>43.2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>}</mo></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00015\">等比数列有两个特例：公比为 1 与公比为 0。公比为 1 时各项都相同，如 {3, 3, 3, 3, 3, 3, 3, 3, 3}，称为常数列。公比为 0 时首项可为任意数，但此后各项均为 0，如 {−43.2, 0, 0, 0, 0, 0, 0}。</p>",
+      "text_en": "Two special cases of geometric sequences are when the constant ratio is 1 and when the common ratio is 0. When the constant ratio is 1, every term of the sequence is the same, as in { 3 , 3 , 3 , 3 , 3 , 3 , 3 , 3 , 3 } { 3 , 3 , 3 , 3 , 3 , 3 , 3 , 3 , 3 } . This is referred to as a constant sequence . When the constant ratio is 0, the first term can be any number, but every term after the first term is 0, as in { − 43.2 , 0 , 0 , 0 , 0 , 0 , 0 , 0 } { − 43.2 , 0 , 0 , 0 , 0 , 0 , 0 , 0 } .",
+      "text_zh": "等比数列有两个特例：公比为 1 与公比为 0。公比为 1 时各项都相同，如 {3, 3, 3, 3, 3, 3, 3, 3, 3}，称为常数列。公比为 0 时首项可为任意数，但此后各项均为 0，如 {−43.2, 0, 0, 0, 0, 0, 0}。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Identifying Geometric Sequences</h4>",
+      "zh": "<h4 data-type=\"title\">求出ing 等比数列</h4>",
+      "text_en": "Identifying Geometric Sequences",
+      "text_zh": "求出ing 等比数列"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">For each sequence, determine if the sequence is a geometric sequence. If so, identify the common ratio.</p>",
+      "zh": "<p id=\"para-00016\">判断下列数列是否为等比数列；若是，指出公比。</p>",
+      "text_en": "For each sequence, determine if the sequence is a geometric sequence. If so, identify the common ratio.",
+      "text_zh": "判断下列数列是否为等比数列；若是，指出公比。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li><math display=\"inline\"><semantics><mrow><mo>{</mo><mn>5</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>80</mn><mo>,</mo><mn>320</mn><mo>,</mo><mn>1,280</mn><mo>,</mo><mn>5,120</mn><mo>,</mo><mn>20,480</mn><mo>,</mo><mn>...</mn><mo>}</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>{</mo><mn>5</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>80</mn><mo>,</mo><mn>320</mn><mo>,</mo><mn>1,280</mn><mo>,</mo><mn>5,120</mn><mo>,</mo><mn>20,480</mn><mo>,</mo><mn>...</mn><mo>}</mo></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mo>{</mo><mo>−</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mo>−</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>33</mn><mo>}</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mo>{</mo><mo>−</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mo>−</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>33</mn><mo>}</mo></annotation-xml></semantics></math></li>\n    <li><math display=\"inline\"><semantics><mrow><mrow><mo>{</mo> <mrow><mn>4</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>,</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>,</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>,</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>,</mo><mn>...</mn></mrow> <mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>{</mo> <mrow><mn>4</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>,</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>,</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>,</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>,</mo><mn>...</mn></mrow> <mo>}</mo></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    { 5 , 20 , 80 , 320 , 1,280 , 5,120 , 20,480 , ... }</li>\n    { − 3 , 6 , − 12 , 24 , 11 , 33 }</li>\n    { 4 , 2 , 1 , 1 2 , 1 4 , 1 8 , ... }</li></ol>",
+      "text_en": "{ 5 , 20 , 80 , 320 , 1,280 , 5,120 , 20,480 , ... } { 5 , 20 , 80 , 320 , 1,280 , 5,120 , 20,480 , ... } { − 3 , 6 , − 12 , 24 , 11 , 33 } { − 3 , 6 , − 12 , 24 , 11 , 33 } { 4 , 2 , 1 , 1 2 , 1 4 , 1 8 , ... } { 4 , 2 , 1 , 1 2 , 1 4 , 1 8 , ... }",
+      "text_zh": "{ 5 , 20 , 80 , 320 , 1,280 , 5,120 , 20,480 , ... } { − 3 , 6 , − 12 , 24 , 11 , 33 } { 4 , 2 , 1 , 1 2 , 1 4 , 1 8 , ... }"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ { - 1, - 5, - 25, - 125, - 625, - 3125,,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>5</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>25</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>125</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>625</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>3125</mn>\n      <mo>,</mo>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">{ − 1 , − 5 , − 25 , − 125 , − 625 , − 3125 , … }</div>",
+      "text_en": "{ − 1 , − 5 , − 25 , − 125 , − 625 , − 3125 , , . . . }",
+      "text_zh": "{ − 1 , − 5 , − 25 , − 125 , − 625 , − 3125 , … }"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ { - 3,6, - 12,24,11,33} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>−<!-- &#8722; --></mo>\n      <mn>3</mn>\n      <mo>,</mo>\n      <mn>6</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>12</mn>\n      <mo>,</mo>\n      <mn>24</mn>\n      <mo>,</mo>\n      <mn>11</mn>\n      <mo>,</mo>\n      <mn>33</mn>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">{ − 3 , 6 , − 12 , 24 , 11 , 33 }</div>",
+      "text_en": "{ − 3 , 6 , − 12 , 24 , 11 , 33 }",
+      "text_zh": "{ − 3 , 6 , − 12 , 24 , 11 , 33 }"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ { - 500,50, - 5,\\frac{1}{2}, - \\frac{1}{{20}},...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>−<!-- &#8722; --></mo>\n      <mn>500</mn>\n      <mo>,</mo>\n      <mn>50</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>5</mn>\n      <mo>,</mo>\n      <mfrac>\n        <mn>1</mn>\n        <mn>2</mn>\n      </mfrac>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mfrac>\n        <mn>1</mn>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <mn>20</mn>\n        </mrow>\n      </mfrac>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">{ − 500 , 50 , − 5 , 1/2 , − 1/20 , … }</div>",
+      "text_en": "{ − 500 , 50 , − 5 , 1 2 , − 1 20 , . . . }",
+      "text_zh": "{ − 500 , 50 , − 5 , 1/2 , − 1/20 , … }"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">As with arithmetic sequences, the first term of a geometric sequence is labeled <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>. The number that is multiplied by each term is called the common ratio and is denoted <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span>. So, if the first term is known, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><msub> <mi>a</mi> <mn>1</mn></msub></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub> <mi>a</mi> <mn>1</mn></msub></mrow></annotation-xml></semantics></math></span>, and the common ratio is known, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span>, then the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mtext>th</mtext></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mtext>th</mtext></annotation-xml></semantics></math></span> term, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mi>n</mi></msub></annotation-xml></semantics></math></span>, can be calculated with the formula <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><msup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><msup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00018\">与等差数列一样，等比数列首项记作 a₁；逐项乘上的数称为公比，记作 r。若已知首项 a₁ 与公比 r，则第 n 项可用公式 aₙ = a₁ rⁿ⁻¹ 求出。</p>",
+      "text_en": "As with arithmetic sequences, the first term of a geometric sequence is labeled a 1 a 1 . The number that is multiplied by each term is called the common ratio and is denoted r r . So, if the first term is known, a 1 a 1 , and the common ratio is known, r r , then the n th n th term, a n a n , can be calculated with the formula a n = a 1 r n − 1 a n = a 1 r n − 1 .",
+      "text_zh": "与等差数列一样，等比数列首项记作 a₁；逐项乘上的数称为公比，记作 r。若已知首项 a₁ 与公比 r，则第 n 项可用公式 aₙ = a₁ rⁿ⁻¹ 求出。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Return to the sequence <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>{</mo> <mrow><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>48</mn><mo>,</mo><mn>96</mn><mo>,</mo><mn>192</mn><mo>,</mo><mn>384</mn><mo>,</mo><mn>728</mn><mo>,</mo><mn>...</mn></mrow> <mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>{</mo> <mrow><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>48</mn><mo>,</mo><mn>96</mn><mo>,</mo><mn>192</mn><mo>,</mo><mn>384</mn><mo>,</mo><mn>728</mn><mo>,</mo><mn>...</mn></mrow> <mo>}</mo></mrow></annotation-xml></semantics></math></span>. We observe that the first term is 3, so <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn></annotation-xml></semantics></math></span>. We also found that the common ratio is 2, so <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi><mo>=</mo><mn>2</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi><mo>=</mo><mn>2</mn></annotation-xml></semantics></math></span>. The table below shows how any term can be calculated using just <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mn>1</mn></msub></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00020\">回到数列 {3, 6, 12, 24, 48, 96, 192, 384, 728, …}：首项为 3，即 a₁ = 3；公比为 2，即 r = 2。下表说明如何仅用 a₁ 与 r 求任意一项。</p>",
+      "text_en": "Return to the sequence { 3 , 6 , 12 , 24 , 48 , 96 , 192 , 384 , 728 , ... } { 3 , 6 , 12 , 24 , 48 , 96 , 192 , 384 , 728 , ... } . We observe that the first term is 3, so a 1 = 3 a 1 = 3 . We also found that the common ratio is 2, so r = 2 r = 2 . The table below shows how any term can be calculated using just a 1 a 1 and r r .",
+      "text_zh": "回到数列 {3, 6, 12, 24, 48, 96, 192, 384, 728, …}：首项为 3，即 a₁ = 3；公比为 2，即 r = 2。下表说明如何仅用 a₁ 与 r 求任意一项。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining the Value of a Specific Term in a Geometric Sequence</h4>",
+      "zh": "<h4 data-type=\"title\">求等比数列中指定项的值</h4>",
+      "text_en": "Determining the Value of a Specific Term in a Geometric Sequence",
+      "text_zh": "求等比数列中指定项的值"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">In the following geometric sequences, determine the indicated term of the geometric sequence with a given first term and common ratio.</p>",
+      "zh": "<p id=\"para-00021\">在下列等比数列中，根据给定首项与公比求指定项：</p>",
+      "text_en": "In the following geometric sequences, determine the indicated term of the geometric sequence with a given first term and common ratio.",
+      "text_zh": "在下列等比数列中，根据给定首项与公比求指定项："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n    <li>Determine the <math display=\"inline\"><semantics><mrow><mn>9</mn><mrow><mtext>th</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mn>9</mn><mrow><mtext>th</mtext></mrow></annotation-xml></semantics></math> term of the geometric sequence with <math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>×</mo><mn>6</mn></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mn>1</mn></msub><mo>×</mo><mn>6</mn></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mi>r</mi><mo>=</mo><mn>3</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi><mo>=</mo><mn>3</mn></annotation-xml></semantics></math>.</li>\n    <li>Determine the <math display=\"inline\"><semantics><mrow><mn>11</mn><mrow><mtext>th</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mn>11</mn><mrow><mtext>th</mtext></mrow></annotation-xml></semantics></math> term of the geometric sequence with <math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow><mi>r</mi><mo>=</mo><mo>−</mo><mn>5</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi><mo>=</mo><mo>−</mo><mn>5</mn></annotation-xml></semantics></math>.</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n    求首项 a₁ = 6、公比 r = 3 的等比数列第 9 项。</li>\n    求首项 a₁ = 2、公比 r = −5 的等比数列第 11 项。</li></ol>",
+      "text_en": "Determine the 9 th 9 th term of the geometric sequence with a 1 × 6 a 1 × 6 and r = 3 r = 3 . Determine the 11 th 11 th term of the geometric sequence with a 1 = 2 a 1 = 2 and r = − 5 r = − 5 .",
+      "text_zh": "求首项 a₁ = 6、公比 r = 3 的等比数列第 9 项。 求首项 a₁ = 2、公比 r = −5 的等比数列第 11 项。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the <math alttext=\"12\\text{th}\">\n  <mn>12</mn>\n  <mtext>th</mtext>\n</math> term of the geometric sequence with <math alttext=\"{a_1} = 3072\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>3072</mn>\n</math> and <math alttext=\"r = \\frac{1}{2}\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">求首项 a₁ = 3072、公比 r = 1/2 的等比数列第 12 项。</div>",
+      "text_en": "Determine the 12 th term of the geometric sequence with a 1 = 3072 and r = 1 2 .",
+      "text_zh": "求首项 a₁ = 3072、公比 r = 1/2 的等比数列第 12 项。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Determine the <math alttext=\"5\\text{th}\">\n  <mn>5</mn>\n  <mtext>th</mtext>\n</math> term of the geometric sequence with <math alttext=\"{a_1} = 0.5\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>0.5</mn>\n</math> and <math alttext=\"r = 8\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>8</mn>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">求首项 a₁ = 0.5、公比 r = 8 的等比数列第 5 项。</div>",
+      "text_en": "Determine the 5 th term of the geometric sequence with a 1 = 0.5 and r = 8 .",
+      "text_zh": "求首项 a₁ = 0.5、公比 r = 8 的等比数列第 5 项。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding the Sum of a Finite Geometric Sequence</h3>",
+      "zh": "<h3 data-type=\"title\">求有限等比数列的和</h3>",
+      "text_en": "Finding the Sum of a Finite Geometric Sequence",
+      "text_zh": "求有限等比数列的和"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">As with arithmetic sequences, it is possible to add the terms of the geometric sequence. Like arithmetic sequences, the formula for the finite sum of the terms of a geometric sequence has a straightforward formula.</p>",
+      "zh": "<p id=\"para-00025\">与等差数列一样，也可以把等比数列的各项相加。 与等差数列类似，有限等比数列求和也有简洁的公式。</p>",
+      "text_en": "As with arithmetic sequences, it is possible to add the terms of the geometric sequence. Like arithmetic sequences, the formula for the finite sum of the terms of a geometric sequence has a straightforward formula.",
+      "text_zh": "与等差数列一样，也可以把等比数列的各项相加。 与等差数列类似，有限等比数列求和也有简洁的公式。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating the Sum of a Finite Geometric Sequence</h4>",
+      "zh": "<h4 data-type=\"title\">计算有限等比数列的和</h4>",
+      "text_en": "Calculating the Sum of a Finite Geometric Sequence",
+      "text_zh": "计算有限等比数列的和"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n    <li>What is the sum of the first 13 terms of the geometric sequence with first term <math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>5</mn></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>5</mn></annotation-xml></semantics></math> and common ratio <math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>=</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>=</mo><mn>3</mn></mrow></annotation-xml></semantics></math>?</li>\n    <li>What is the sum of the first 7 terms of the geometric sequence with first term <math display=\"inline\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>16</mn></mrow><annotation-xml encoding=\"MathML-Content\"><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>16</mn></annotation-xml></semantics></math> and common ratio <math display=\"inline\"><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mn>1</mn><mn>8</mn></mfrac></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi><mo>=</mo><mfrac><mn>1</mn><mn>8</mn></mfrac></annotation-xml></semantics></math>?</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n    首项 a₁ = 5、公比 r = 3 的等比数列前 13 项之和是多少？</li>\n    首项 a₁ = 16、公比 r = 1/8 的等比数列前 7 项之和是多少？</li></ol>",
+      "text_en": "What is the sum of the first 13 terms of the geometric sequence with first term a 1 = 5 a 1 = 5 and common ratio r = 3 r = 3 ? What is the sum of the first 7 terms of the geometric sequence with first term a 1 = 16 a 1 = 16 and common ratio r = 1 8 r = 1 8 ?",
+      "text_zh": "首项 a₁ = 5、公比 r = 3 的等比数列前 13 项之和是多少？ 首项 a₁ = 16、公比 r = 1/8 的等比数列前 7 项之和是多少？"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the sum of the first 10 terms of the geometric sequence with first term <math alttext=\"{a_1} = 7\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>7</mn>\n</math> and common ratio <math alttext=\"r = 6\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>6</mn>\n</math>?</div>",
+      "zh": "<div data-type=\"question-stem\">首项 a₁ = 7、公比 r = 6 的等比数列前 10 项之和是多少？</div>",
+      "text_en": "What is the sum of the first 10 terms of the geometric sequence with first term a 1 = 7 and common ratio r = 6 ?",
+      "text_zh": "首项 a₁ = 7、公比 r = 6 的等比数列前 10 项之和是多少？"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the sum of the first 6 terms of the geometric sequence with first term <math alttext=\"{a_1} = 27\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>27</mn>\n</math> and common ratio <math alttext=\"r = \\frac{1}{3}\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>?</div>",
+      "zh": "<div data-type=\"question-stem\">首项 a₁ = 27、公比 r = 1/3 的等比数列前 6 项之和是多少？</div>",
+      "text_en": "What is the sum of the first 6 terms of the geometric sequence with first term a 1 = 27 and common ratio r = 1 3 ?",
+      "text_zh": "首项 a₁ = 27、公比 r = 1/3 的等比数列前 6 项之和是多少？"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Geometric Sequences to Solve Real-World Applications</h3>",
+      "zh": "<h3 data-type=\"title\">用等比数列解决实际问题</h3>",
+      "text_en": "Using Geometric Sequences to Solve Real-World Applications",
+      "text_zh": "用等比数列解决实际问题"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Geometric sequences have a multitude of applications, one of which is compound interest. Compound interest is something that happens to money deposited into an account, be it savings or an individual retirement account, or IRA. The interest on the account is calculated and added to the account at regular intervals. This means the interest that was earned later gains its own interest. This allows the money to grow faster. If that interest is added every month, we say it is compounded monthly. If the interest is added daily, then we say it is compounded daily. The amount of money that is deposited into the account is called the principal and is denoted <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>P</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>P</mi></annotation-xml></semantics></math></span>. The account earns money on that principal. The amount it earns is a percentage of the money in the account. The interest rate, expressed as a decimal, is denoted <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00030\">等比数列有众多应用，其中之一是复利。存入账户（储蓄账户或个人退休账户 IRA）的利息按固定周期计算并加入账户，后来赚到的利息还会再生利息，因此资金增长更快。若利息按年复利，则账户余额构成等比数列。</p>",
+      "text_en": "Geometric sequences have a multitude of applications, one of which is compound interest. Compound interest is something that happens to money deposited into an account, be it savings or an individual retirement account, or IRA. The interest on the account is calculated and added to the account at regular intervals. This means the interest that was earned later gains its own interest. This allows the money to grow faster. If that interest is added every month, we say it is compounded monthly. If the interest is added daily, then we say it is compounded daily. The amount of money that is deposited into the account is called the principal and is denoted P P . The account earns money on that principal. The amount it earns is a percentage of the money in the account. The interest rate, expressed as a decimal, is denoted r r .",
+      "text_zh": "等比数列有众多应用，其中之一是复利。存入账户（储蓄账户或个人退休账户 IRA）的利息按固定周期计算并加入账户，后来赚到的利息还会再生利息，因此资金增长更快。若利息按年复利，则账户余额构成等比数列。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\"> Calculating Interest Compounded Yearly</h4>",
+      "zh": "<h4 data-type=\"title\"> 计算按年复利的利息</h4>",
+      "text_en": "Calculating Interest Compounded Yearly",
+      "text_zh": "计算按年复利的利息"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Sophia deposited $4,000 in an account that earns 5.5% interest compounded yearly. After 20 years, Sophia withdrew all the money in the account to pay for her child’s college. How much money was in the account when Sophia withdrew the money?</div>",
+      "zh": "<div data-type=\"question-stem\">索菲亚把 4,000 美元存入年利率 5.5%、按年复利的账户。20 年后她取出全部款项支付孩子的大学费用，取款时账户里有多少钱？</div>",
+      "text_en": "Sophia deposited $4,000 in an account that earns 5.5% interest compounded yearly. After 20 years, Sophia withdrew all the money in the account to pay for her child’s college. How much money was in the account when Sophia withdrew the money?",
+      "text_zh": "索菲亚把 4,000 美元存入年利率 5.5%、按年复利的账户。20 年后她取出全部款项支付孩子的大学费用，取款时账户里有多少钱？"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Another application of geometric sequences is exponential growth. This arises in biology quite frequently, especially in relation to bacterial cultures, but also with other organism population models. In bacterial cultures, the time it takes the population to double is often recorded. This time to double is the same, regardless of how big the population gets. So, if the population doubles after 3 hours, it doubles again after another 3 hours, and again after another 3 hours, and so on. Put into geometric sequence language, it has a common ratio of 2.</p>",
+      "zh": "<p id=\"para-00035\">等比数列的另一应用是指数增长，在生物学中十分常见，尤其是细菌培养及其他种群模型。细菌种群倍增所需时间通常恒定：若 3 小时后翻倍，再过 3 小时又翻倍，如此往复。用等比数列的语言说，其公比为 2。</p>",
+      "text_en": "Another application of geometric sequences is exponential growth. This arises in biology quite frequently, especially in relation to bacterial cultures, but also with other organism population models. In bacterial cultures, the time it takes the population to double is often recorded. This time to double is the same, regardless of how big the population gets. So, if the population doubles after 3 hours, it doubles again after another 3 hours, and again after another 3 hours, and so on. Put into geometric sequence language, it has a common ratio of 2.",
+      "text_zh": "等比数列的另一应用是指数增长，在生物学中十分常见，尤其是细菌培养及其他种群模型。细菌种群倍增所需时间通常恒定：若 3 小时后翻倍，再过 3 小时又翻倍，如此往复。用等比数列的语言说，其公比为 2。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Doubling a Bacterial Culture</h4>",
+      "zh": "<h4 data-type=\"title\">细菌培养的倍增</h4>",
+      "text_en": "Doubling a Bacterial Culture",
+      "text_zh": "细菌培养的倍增"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">When <i>Streptococcus lactis</i> (<i>S. lactis</i>) is in a milk culture at 37°C, the population of <i>S. lactis</i> doubles in number every 30 minutes. If the culture began with 15 organisms, how many <i>S. lactis</i> bacteria are present in the culture after 20 hours?</div>",
+      "zh": "<div data-type=\"question-stem\">当乳酸乳球菌（Streptococcus lactis，S. lactis）在 37°C 牛奶培养基中时，数量每 30 分钟翻倍。若初始有 15 个菌体，20 小时后有多少个 S. lactis 细菌？</div>",
+      "text_en": "When Streptococcus lactis ( S. lactis ) is in a milk culture at 37°C, the population of S. lactis doubles in number every 30 minutes. If the culture began with 15 organisms, how many S. lactis bacteria are present in the culture after 20 hours?",
+      "text_zh": "当乳酸乳球菌（Streptococcus lactis，S. lactis）在 37°C 牛奶培养基中时，数量每 30 分钟翻倍。若初始有 15 个菌体，20 小时后有多少个 S. lactis 细菌？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Applying the Sum of a Finite Geometric Sequence</h4>",
+      "zh": "<h4 data-type=\"title\">有限等比数列求和的应用</h4>",
+      "text_en": "Applying the Sum of a Finite Geometric Sequence",
+      "text_zh": "有限等比数列求和的应用"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You have a square 1 meter on each side. You begin by coloring one half of the square blue. Then you color half the remaining area blue. Then you color half the remaining area blue once more. At each step, you color half the remaining area. What is the total area you have colored blue after performing this process 15 times?</div>",
+      "zh": "<div data-type=\"question-stem\">有一个边长 1 米的正方形：先把一半涂蓝，再把剩余面积的一半涂蓝，如此反复，每步都把剩余面积的一半涂蓝。重复 15 次后，涂成蓝色的总面积是多少？</div>",
+      "text_en": "You have a square 1 meter on each side. You begin by coloring one half of the square blue. Then you color half the remaining area blue. Then you color half the remaining area blue once more. At each step, you color half the remaining area. What is the total area you have colored blue after performing this process 15 times?",
+      "text_zh": "有一个边长 1 米的正方形：先把一半涂蓝，再把剩余面积的一半涂蓝，如此反复，每步都把剩余面积的一半涂蓝。重复 15 次后，涂成蓝色的总面积是多少？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Find the common ratio of the geometric sequence {3, −30, 300, −3,000, …}.</div>",
+      "zh": "<div data-type=\"question-stem\">求等比数列 {3, −30, 300, −3,000, …}.</div>",
+      "text_en": "Find the common ratio of the geometric sequence {3, −30, 300, −3,000, …}.",
+      "text_zh": "求等比数列 {3, −30, 300, −3,000, …}."
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In a geometric sequence, the first term is 10 and the common ratio is 1.5. What is the 15th term?</div>",
+      "zh": "<div data-type=\"question-stem\">等比数列首项为 10，公比为 1.5，第 15 项是多少？</div>",
+      "text_en": "In a geometric sequence, the first term is 10 and the common ratio is 1.5. What is the 15th term?",
+      "text_zh": "等比数列首项为 10，公比为 1.5，第 15 项是多少？"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the sum of the first 100 terms of the geometric sequence with first term 4 and common ratio 0.3?</div>",
+      "zh": "<div data-type=\"question-stem\">首项为 4、公比为 0.3 的等比数列前 100 项之和是多少？</div>",
+      "text_en": "What is the sum of the first 100 terms of the geometric sequence with first term 4 and common ratio 0.3?",
+      "text_zh": "首项为 4、公比为 0.3 的等比数列前 100 项之和是多少？"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">$15,000 is deposited in an account the yields 4.2% interest compounded annually. How much is in the account after 17 years?</div>",
+      "zh": "<div data-type=\"question-stem\">$15,000 存入年利率 4.2%、按年复利的账户，17 年后账户里有多少钱？</div>",
+      "text_en": "$15,000 is deposited in an account the yields 4.2% interest compounded annually. How much is in the account after 17 years?",
+      "text_zh": "$15,000 存入年利率 4.2%、按年复利的账户，17 年后账户里有多少钱？"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 3.11 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">3.11 节习题</span></h3>",
+      "text_en": "Section 3.11 Exercises",
+      "text_zh": "3.11 节习题"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {3,7,11,15,25,100,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>3</mn>\n      <mo>,</mo>\n      <mn>7</mn>\n      <mo>,</mo>\n      <mn>11</mn>\n      <mo>,</mo>\n      <mn>15</mn>\n      <mo>,</mo>\n      <mn>25</mn>\n      <mo>,</mo>\n      <mn>100</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {3,7,11,15,25,100,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>3</mn>\n      <mo>,</mo>\n      <mn>7</mn>\n      <mo>,</mo>\n      <mn>11</mn>\n      <mo>,</mo>\n      <mn>15</mn>\n      <mo>,</mo>\n      <mn>25</mn>\n      <mo>,</mo>\n      <mn>100</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 3 , 7 , 11 , 15 , 25 , 100 , . . . }",
+      "text_zh": "{ 3 , 7 , 11 , 15 , 25 , 100 , . . . }"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {2,4,8,16,32,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n      <mo>,</mo>\n      <mn>4</mn>\n      <mo>,</mo>\n      <mn>8</mn>\n      <mo>,</mo>\n      <mn>16</mn>\n      <mo>,</mo>\n      <mn>32</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {2,4,8,16,32,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n      <mo>,</mo>\n      <mn>4</mn>\n      <mo>,</mo>\n      <mn>8</mn>\n      <mo>,</mo>\n      <mn>16</mn>\n      <mo>,</mo>\n      <mn>32</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 2 , 4 , 8 , 16 , 32 , . . . }",
+      "text_zh": "{ 2 , 4 , 8 , 16 , 32 , . . . }"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {9,0.9,0.09,0.009,0.00009,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>9</mn>\n      <mo>,</mo>\n      <mn>0.9</mn>\n      <mo>,</mo>\n      <mn>0.09</mn>\n      <mo>,</mo>\n      <mn>0.009</mn>\n      <mo>,</mo>\n      <mn>0.00009</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {9,0.9,0.09,0.009,0.00009,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>9</mn>\n      <mo>,</mo>\n      <mn>0.9</mn>\n      <mo>,</mo>\n      <mn>0.09</mn>\n      <mo>,</mo>\n      <mn>0.009</mn>\n      <mo>,</mo>\n      <mn>0.00009</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 9 , 0.9 , 0.09 , 0.009 , 0.00009 , . . . }",
+      "text_zh": "{ 9 , 0.9 , 0.09 , 0.009 , 0.00009 , . . . }"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {\\text{262,144},\\text{65,536},\\text{16,384},\\text{4,096},\\text{1,024},...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>262,144</mtext>\n      <mo>,</mo>\n      <mtext>65,536</mtext>\n      <mo>,</mo>\n      <mtext>16,384</mtext>\n      <mo>,</mo>\n      <mtext>4,096</mtext>\n      <mo>,</mo>\n      <mtext>1,024</mtext>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {\\text{262,144},\\text{65,536},\\text{16,384},\\text{4,096},\\text{1,024},...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>262,144</mtext>\n      <mo>,</mo>\n      <mtext>65,536</mtext>\n      <mo>,</mo>\n      <mtext>16,384</mtext>\n      <mo>,</mo>\n      <mtext>4,096</mtext>\n      <mo>,</mo>\n      <mtext>1,024</mtext>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 262,144 , 65,536 , 16,384 , 4,096 , 1,024 , . . . }",
+      "text_zh": "{ 262,144 , 65,536 , 16,384 , 4,096 , 1,024 , . . . }"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {14,19,24,29,34,50,60} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n      <mo>,</mo>\n      <mn>19</mn>\n      <mo>,</mo>\n      <mn>24</mn>\n      <mo>,</mo>\n      <mn>29</mn>\n      <mo>,</mo>\n      <mn>34</mn>\n      <mo>,</mo>\n      <mn>50</mn>\n      <mo>,</mo>\n      <mn>60</mn>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {14,19,24,29,34,50,60} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>14</mn>\n      <mo>,</mo>\n      <mn>19</mn>\n      <mo>,</mo>\n      <mn>24</mn>\n      <mo>,</mo>\n      <mn>29</mn>\n      <mo>,</mo>\n      <mn>34</mn>\n      <mo>,</mo>\n      <mn>50</mn>\n      <mo>,</mo>\n      <mn>60</mn>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 14 , 19 , 24 , 29 , 34 , 50 , 60 }",
+      "text_zh": "{ 14 , 19 , 24 , 29 , 34 , 50 , 60 }"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {3.9,2.3,0.7, - 0.9, - 2.5, - 4.1, - 5.7,..} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>3.9</mn>\n      <mo>,</mo>\n      <mn>2.3</mn>\n      <mo>,</mo>\n      <mn>0.7</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.9</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>2.5</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>4.1</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>5.7</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {3.9,2.3,0.7, - 0.9, - 2.5, - 4.1, - 5.7,..} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>3.9</mn>\n      <mo>,</mo>\n      <mn>2.3</mn>\n      <mo>,</mo>\n      <mn>0.7</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.9</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>2.5</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>4.1</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>5.7</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 3.9 , 2.3 , 0.7 , − 0.9 , − 2.5 , − 4.1 , − 5.7 , . . }",
+      "text_zh": "{ 3.9 , 2.3 , 0.7 , − 0.9 , − 2.5 , − 4.1 , − 5.7 , . . }"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {4, - 8,16, - 32,64, - 128,256,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>4</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>8</mn>\n      <mo>,</mo>\n      <mn>16</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>32</mn>\n      <mo>,</mo>\n      <mn>64</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>128</mn>\n      <mo>,</mo>\n      <mn>256</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {4, - 8,16, - 32,64, - 128,256,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>4</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>8</mn>\n      <mo>,</mo>\n      <mn>16</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>32</mn>\n      <mo>,</mo>\n      <mn>64</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>128</mn>\n      <mo>,</mo>\n      <mn>256</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 4 , − 8 , 16 , − 32 , 64 , − 128 , 256 , . . . }",
+      "text_zh": "{ 4 , − 8 , 16 , − 32 , 64 , − 128 , 256 , . . . }"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {8, - 4,2, - 1,0.5, - 0.25,0.125, - 0.0625,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>4</mn>\n      <mo>,</mo>\n      <mn>2</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n      <mo>,</mo>\n      <mn>0.5</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.25</mn>\n      <mo>,</mo>\n      <mn>0.125</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.0625</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {8, - 4,2, - 1,0.5, - 0.25,0.125, - 0.0625,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>4</mn>\n      <mo>,</mo>\n      <mn>2</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>1</mn>\n      <mo>,</mo>\n      <mn>0.5</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.25</mn>\n      <mo>,</mo>\n      <mn>0.125</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.0625</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 8 , − 4 , 2 , − 1 , 0.5 , − 0.25 , 0.125 , − 0.0625 , . . . }",
+      "text_zh": "{ 8 , − 4 , 2 , − 1 , 0.5 , − 0.25 , 0.125 , − 0.0625 , . . . }"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {3,6,12,24,48,96,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>3</mn>\n      <mo>,</mo>\n      <mn>6</mn>\n      <mo>,</mo>\n      <mn>12</mn>\n      <mo>,</mo>\n      <mn>24</mn>\n      <mo>,</mo>\n      <mn>48</mn>\n      <mo>,</mo>\n      <mn>96</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {3,6,12,24,48,96,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>3</mn>\n      <mo>,</mo>\n      <mn>6</mn>\n      <mo>,</mo>\n      <mn>12</mn>\n      <mo>,</mo>\n      <mn>24</mn>\n      <mo>,</mo>\n      <mn>48</mn>\n      <mo>,</mo>\n      <mn>96</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 3 , 6 , 12 , 24 , 48 , 96 , . . . }",
+      "text_zh": "{ 3 , 6 , 12 , 24 , 48 , 96 , . . . }"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {8,24,72,216,648,1944,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>,</mo>\n      <mn>24</mn>\n      <mo>,</mo>\n      <mn>72</mn>\n      <mo>,</mo>\n      <mn>216</mn>\n      <mo>,</mo>\n      <mn>648</mn>\n      <mo>,</mo>\n      <mn>1944</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {8,24,72,216,648,1944,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>8</mn>\n      <mo>,</mo>\n      <mn>24</mn>\n      <mo>,</mo>\n      <mn>72</mn>\n      <mo>,</mo>\n      <mn>216</mn>\n      <mo>,</mo>\n      <mn>648</mn>\n      <mo>,</mo>\n      <mn>1944</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 8 , 24 , 72 , 216 , 648 , 1944 , . . . }",
+      "text_zh": "{ 8 , 24 , 72 , 216 , 648 , 1944 , . . . }"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {15,3,0.6,0.12,0.024,0.0048,0.00096,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n      <mo>,</mo>\n      <mn>3</mn>\n      <mo>,</mo>\n      <mn>0.6</mn>\n      <mo>,</mo>\n      <mn>0.12</mn>\n      <mo>,</mo>\n      <mn>0.024</mn>\n      <mo>,</mo>\n      <mn>0.0048</mn>\n      <mo>,</mo>\n      <mn>0.00096</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {15,3,0.6,0.12,0.024,0.0048,0.00096,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>15</mn>\n      <mo>,</mo>\n      <mn>3</mn>\n      <mo>,</mo>\n      <mn>0.6</mn>\n      <mo>,</mo>\n      <mn>0.12</mn>\n      <mo>,</mo>\n      <mn>0.024</mn>\n      <mo>,</mo>\n      <mn>0.0048</mn>\n      <mo>,</mo>\n      <mn>0.00096</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 15 , 3 , 0.6 , 0.12 , 0.024 , 0.0048 , 0.00096 , . . . }",
+      "text_zh": "{ 15 , 3 , 0.6 , 0.12 , 0.024 , 0.0048 , 0.00096 , . . . }"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {52,26,13,6.5,3.25,1.625,0.8125,0.40265...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>52</mn>\n      <mo>,</mo>\n      <mn>26</mn>\n      <mo>,</mo>\n      <mn>13</mn>\n      <mo>,</mo>\n      <mn>6.5</mn>\n      <mo>,</mo>\n      <mn>3.25</mn>\n      <mo>,</mo>\n      <mn>1.625</mn>\n      <mo>,</mo>\n      <mn>0.8125</mn>\n      <mo>,</mo>\n      <mn>0.40265...</mn>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {52,26,13,6.5,3.25,1.625,0.8125,0.40265...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>52</mn>\n      <mo>,</mo>\n      <mn>26</mn>\n      <mo>,</mo>\n      <mn>13</mn>\n      <mo>,</mo>\n      <mn>6.5</mn>\n      <mo>,</mo>\n      <mn>3.25</mn>\n      <mo>,</mo>\n      <mn>1.625</mn>\n      <mo>,</mo>\n      <mn>0.8125</mn>\n      <mo>,</mo>\n      <mn>0.40265...</mn>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 52 , 26 , 13 , 6.5 , 3.25 , 1.625 , 0.8125 , 0.40265... }",
+      "text_zh": "{ 52 , 26 , 13 , 6.5 , 3.25 , 1.625 , 0.8125 , 0.40265... }"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {18, - 18,18, - 18,18 - 18,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mn>18</mn>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {18, - 18,18, - 18,18 - 18,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>18</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mn>18</mn>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 18 , − 18 , 18 , − 18 , 18 − 18 , . . . }",
+      "text_zh": "{ 18 , − 18 , 18 , − 18 , 18 − 18 , . . . }"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {48, - 12,3 - 0.75,0.1875, - 0.046875,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>48</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>12</mn>\n      <mo>,</mo>\n      <mn>3</mn>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.75</mn>\n      <mo>,</mo>\n      <mn>0.1875</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.046875</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left\\{ {48, - 12,3 - 0.75,0.1875, - 0.046875,...} \\right\\}\">\n  <mrow>\n    <mo>{</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>48</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>12</mn>\n      <mo>,</mo>\n      <mn>3</mn>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.75</mn>\n      <mo>,</mo>\n      <mn>0.1875</mn>\n      <mo>,</mo>\n      <mo>−<!-- &#8722; --></mo>\n      <mn>0.046875</mn>\n      <mo>,</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n      <mo>.</mo>\n    </mrow>\n    <mo>}</mo>\n  </mrow>\n</math></div>",
+      "text_en": "{ 48 , − 12 , 3 − 0.75 , 0.1875 , − 0.046875 , . . . }",
+      "text_zh": "{ 48 , − 12 , 3 − 0.75 , 0.1875 , − 0.046875 , . . . }"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 5\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, <math alttext=\"r = 3\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, find <math alttext=\"{a_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 5\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, <math alttext=\"r = 3\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, 求 <math alttext=\"{a_6}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>6</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 5 , r = 3 , find a 6 .",
+      "text_zh": "a 1 = 5 , r = 3 , 求 a 6 ."
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{b_1} = 7\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>7</mn>\n</math>, <math alttext=\"r = 9\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>9</mn>\n</math>, find <math alttext=\"{b_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{b_1} = 7\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>7</mn>\n</math>, <math alttext=\"r = 9\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>9</mn>\n</math>, 求 <math alttext=\"{b_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "b 1 = 7 , r = 9 , find b 5 .",
+      "text_zh": "b 1 = 7 , r = 9 , 求 b 5 ."
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{c_1} = 11\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>c</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math>, <math alttext=\"r = 4\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>4</mn>\n</math>, find <math alttext=\"{c_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>c</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{c_1} = 11\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>c</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math>, <math alttext=\"r = 4\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>4</mn>\n</math>, 求 <math alttext=\"{c_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>c</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "c 1 = 11 , r = 4 , find c 12 .",
+      "text_zh": "c 1 = 11 , r = 4 , 求 c 12 ."
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 2\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>2</mn>\n</math>, <math alttext=\"r = 7\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>7</mn>\n</math>, find <math alttext=\"{a_9}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>9</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 2\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>2</mn>\n</math>, <math alttext=\"r = 7\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>7</mn>\n</math>, 求 <math alttext=\"{a_9}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>9</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 2 , r = 7 , find a 9 .",
+      "text_zh": "a 1 = 2 , r = 7 , 求 a 9 ."
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{t_1} = 100\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>t</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>100</mn>\n</math>, <math alttext=\"r = \\frac{1}{5}\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>, find <math alttext=\"{t_{10}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>t</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{t_1} = 100\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>t</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>100</mn>\n</math>, <math alttext=\"r = \\frac{1}{5}\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>, 求 <math alttext=\"{t_{10}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>t</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "t 1 = 100 , r = 1 5 , find t 10 .",
+      "text_zh": "t 1 = 100 , r = 1 5 , 求 t 10 ."
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{b_1} = 56\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>56</mn>\n</math>, <math alttext=\"r = 0.25\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>0.25</mn>\n</math>, find <math alttext=\"{b_{15}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>15</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{b_1} = 56\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>56</mn>\n</math>, <math alttext=\"r = 0.25\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>0.25</mn>\n</math>, 求 <math alttext=\"{b_{15}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>15</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "b 1 = 56 , r = 0.25 , find b 15 .",
+      "text_zh": "b 1 = 56 , r = 0.25 , 求 b 15 ."
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{b_1} = 13\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>13</mn>\n</math>, <math alttext=\"r =  - 2\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>2</mn>\n</math>, find <math alttext=\"{b_{10}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{b_1} = 13\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>13</mn>\n</math>, <math alttext=\"r =  - 2\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>2</mn>\n</math>, 求 <math alttext=\"{b_{10}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>b</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "b 1 = 13 , r = − 2 , find b 10 .",
+      "text_zh": "b 1 = 13 , r = − 2 , 求 b 10 ."
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 11\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math>, <math alttext=\"r =  - 3\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>3</mn>\n</math>, find <math alttext=\"{a_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 11\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>11</mn>\n</math>, <math alttext=\"r =  - 3\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>3</mn>\n</math>, 求 <math alttext=\"{a_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 11 , r = − 3 , find a 12 .",
+      "text_zh": "a 1 = 11 , r = − 3 , 求 a 12 ."
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 12\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>12</mn>\n</math>, <math alttext=\"r =  - \\frac{1}{3}\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>, find <math alttext=\"{a_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 12\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>12</mn>\n</math>, <math alttext=\"r =  - \\frac{1}{3}\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>, 求 <math alttext=\"{a_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 12 , r = − 1 3 , find a 8 .",
+      "text_zh": "a 1 = 12 , r = − 1 3 , 求 a 8 ."
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 100\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>100</mn>\n</math>, <math alttext=\"r =  - 10\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>10</mn>\n</math>, find <math alttext=\"{a_{15}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>15</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 100\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>100</mn>\n</math>, <math alttext=\"r =  - 10\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>10</mn>\n</math>, 求 <math alttext=\"{a_{15}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>15</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 100 , r = − 10 , find a 15 .",
+      "text_zh": "a 1 = 100 , r = − 10 , 求 a 15 ."
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 3\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, <math alttext=\"r = 4\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>4</mn>\n</math>, calculate <math alttext=\"{s_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 3\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, <math alttext=\"r = 4\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>4</mn>\n</math>, 计算 <math alttext=\"{s_5}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>5</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 3 , r = 4 , calculate s 5 .",
+      "text_zh": "a 1 = 3 , r = 4 , 计算 s 5 ."
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 5\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, <math alttext=\"r = 3\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, calculate <math alttext=\"{s_9}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>9</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 5\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, <math alttext=\"r = 3\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, 计算 <math alttext=\"{s_9}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>9</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 5 , r = 3 , calculate s 9 .",
+      "text_zh": "a 1 = 5 , r = 3 , 计算 s 9 ."
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 4\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>4</mn>\n</math>, <math alttext=\"r = 5\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, calculate <math alttext=\"{s_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 4\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>4</mn>\n</math>, <math alttext=\"r = 5\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, 计算 <math alttext=\"{s_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 4 , r = 5 , calculate s 8 .",
+      "text_zh": "a 1 = 4 , r = 5 , 计算 s 8 ."
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 48\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>48</mn>\n</math>, <math alttext=\"r = 2\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>2</mn>\n</math>, calculate <math alttext=\"{s_{11}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>11</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 48\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>48</mn>\n</math>, <math alttext=\"r = 2\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>2</mn>\n</math>, 计算 <math alttext=\"{s_{11}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>11</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 48 , r = 2 , calculate s 11 .",
+      "text_zh": "a 1 = 48 , r = 2 , 计算 s 11 ."
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 450\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>450</mn>\n</math>, <math alttext=\"r = 0.5\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>0.5</mn>\n</math>, calculate <math alttext=\"{s_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 450\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>450</mn>\n</math>, <math alttext=\"r = 0.5\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>0.5</mn>\n</math>, 计算 <math alttext=\"{s_{12}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>12</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 450 , r = 0.5 , calculate s 12 .",
+      "text_zh": "a 1 = 450 , r = 0.5 , 计算 s 12 ."
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 300\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>300</mn>\n</math>, <math alttext=\"r = 0.25\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>0.25</mn>\n</math>, calculate <math alttext=\"{s_{10}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 300\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>300</mn>\n</math>, <math alttext=\"r = 0.25\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>0.25</mn>\n</math>, 计算 <math alttext=\"{s_{10}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>10</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 300 , r = 0.25 , calculate s 10 .",
+      "text_zh": "a 1 = 300 , r = 0.25 , 计算 s 10 ."
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 3\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, <math alttext=\"r =  - 2\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>2</mn>\n</math>, calculate <math alttext=\"{s_{11}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>11</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 3\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>, <math alttext=\"r =  - 2\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>2</mn>\n</math>, 计算 <math alttext=\"{s_{11}}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mn>11</mn>\n      </mrow>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 3 , r = − 2 , calculate s 11 .",
+      "text_zh": "a 1 = 3 , r = − 2 , 计算 s 11 ."
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 5\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, <math alttext=\"r =  - 4\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>4</mn>\n</math>, calculate <math alttext=\"{s_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"{a_1} = 5\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>a</mi>\n      <mn>1</mn>\n    </msub>\n  </mrow>\n  <mo>=</mo>\n  <mn>5</mn>\n</math>, <math alttext=\"r =  - 4\">\n  <mi>r</mi>\n  <mo>=</mo>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>4</mn>\n</math>, 计算 <math alttext=\"{s_8}\">\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <msub>\n      <mi>s</mi>\n      <mn>8</mn>\n    </msub>\n  </mrow>\n</math>.</div>",
+      "text_en": "a 1 = 5 , r = − 4 , calculate s 8 .",
+      "text_zh": "a 1 = 5 , r = − 4 , 计算 s 8 ."
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>Lactobacilius acidophilus</i> (<i>L. acidophilus</i>) is a bacterium that grows in milk. In optimal conditions, its population doubles every 26 minutes. If a culture starts with 20 <i>L. acidophilus</i> bacteria, how many bacteria will there be after 390 minutes? Hint: This means the 26-minute time period has occurred 15 times.</div>",
+      "zh": "<div data-type=\"question-stem\">嗜酸乳杆菌（Lactobacilius acidophilus，L. acidophilus）在最佳条件下每 26 分钟数量翻倍。若培养初始有 20 个细菌，390 分钟后有多少细菌？提示：即 26 分钟的时间段经历了 15 次。</div>",
+      "text_en": "Lactobacilius acidophilus ( L. acidophilus ) is a bacterium that grows in milk. In optimal conditions, its population doubles every 26 minutes. If a culture starts with 20 L. acidophilus bacteria, how many bacteria will there be after 390 minutes? Hint: This means the 26-minute time period has occurred 15 times.",
+      "text_zh": "嗜酸乳杆菌（Lactobacilius acidophilus，L. acidophilus）在最佳条件下每 26 分钟数量翻倍。若培养初始有 20 个细菌，390 分钟后有多少细菌？提示：即 26 分钟的时间段经历了 15 次。"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><i>Bacillus megaterium</i> (<i>B. megaterium</i>) is a bacterium that grows in sucrose salts. In optimal conditions, its population doubles every 25 minutes. If a culture starts with 30 <i>B. megaterium</i> bacteria, how many bacteria will there be after 1,000 minutes? Hint: This means the 25-minute time period has occurred 40 times.</div>",
+      "zh": "<div data-type=\"question-stem\">巨大芽孢杆菌（Bacillus megaterium，B. megaterium）在最佳条件下每 25 分钟数量翻倍。若培养初始有 30 个细菌，1,000 分钟后有多少细菌？提示：即 25 分钟的时间段经历了 40 次。</div>",
+      "text_en": "Bacillus megaterium ( B. megaterium ) is a bacterium that grows in sucrose salts. In optimal conditions, its population doubles every 25 minutes. If a culture starts with 30 B. megaterium bacteria, how many bacteria will there be after 1,000 minutes? Hint: This means the 25-minute time period has occurred 40 times.",
+      "text_zh": "巨大芽孢杆菌（Bacillus megaterium，B. megaterium）在最佳条件下每 25 分钟数量翻倍。若培养初始有 30 个细菌，1,000 分钟后有多少细菌？提示：即 25 分钟的时间段经历了 40 次。"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Alex and Jill deposit $4,000 in an account bearing 5% interest compounded yearly. If they do not deposit any more money in that account, how much will it be worth in 30 years?</div>",
+      "zh": "<div data-type=\"question-stem\">亚历克斯和吉尔把 4,000 美元存入年利率 5%、按年复利的账户。若此后不再存钱，30 年后账户值多少钱？</div>",
+      "text_en": "Alex and Jill deposit $4,000 in an account bearing 5% interest compounded yearly. If they do not deposit any more money in that account, how much will it be worth in 30 years?",
+      "text_zh": "亚历克斯和吉尔把 4,000 美元存入年利率 5%、按年复利的账户。若此后不再存钱，30 年后账户值多少钱？"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Kerry and Megan deposit $6,000 dollars in and account bearing 4% compounded yearly. If they do not deposit any more money in that account, how much will be in the account after 40 years?</div>",
+      "zh": "<div data-type=\"question-stem\">凯里和梅根把 6,000 美元存入年利率 4%、按年复利的账户。若此后不再存钱，40 年后账户里有多少钱？</div>",
+      "text_en": "Kerry and Megan deposit $6,000 dollars in and account bearing 4% compounded yearly. If they do not deposit any more money in that account, how much will be in the account after 40 years?",
+      "text_zh": "凯里和梅根把 6,000 美元存入年利率 4%、按年复利的账户。若此后不再存钱，40 年后账户里有多少钱？"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You decide to color a square that measures 1 m on each side in a very particular manner. You first cut the square in half vertically. You color one side of the square with purple. On the side of the square that was not colored, you draw a line dividing that region horizontally exactly in half. You color the lower half blue. Now, you cut the remaining quarter of the square precisely in half with a vertical line. You color the left side red. You repeat this process 12 times. After you color that 12th piece, what is the total area you have colored?</div>",
+      "zh": "<div data-type=\"question-stem\">你决定用一种特定方式给边长 1 米的正方形涂色：先把正方形竖直切成两半，把其中一半涂紫；在未涂色的一半上画水平线二等分，把下半涂蓝；再用竖直线把剩下的四分之一二等分，把左半涂红。你重复这一过程 12 次，涂完第 12 块后，涂色的总面积是多少？</div>",
+      "text_en": "You decide to color a square that measures 1 m on each side in a very particular manner. You first cut the square in half vertically. You color one side of the square with purple. On the side of the square that was not colored, you draw a line dividing that region horizontally exactly in half. You color the lower half blue. Now, you cut the remaining quarter of the square precisely in half with a vertical line. You color the left side red. You repeat this process 12 times. After you color that 12th piece, what is the total area you have colored?",
+      "text_zh": "你决定用一种特定方式给边长 1 米的正方形涂色：先把正方形竖直切成两半，把其中一半涂紫；在未涂色的一半上画水平线二等分，把下半涂蓝；再用竖直线把剩下的四分之一二等分，把左半涂红。你重复这一过程 12 次，涂完第 12 块后，涂色的总面积是多少？"
+    },
+    {
+      "id": "blk-00133",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Consider the geometric sequence with first term 0.9 and common ratio of 0.1. What is the sum of the first 5 terms?</div>",
+      "zh": "<div data-type=\"question-stem\">首项 0.9、公比 0.1 的等比数列前 5 项之和是多少？</div>",
+      "text_en": "Consider the geometric sequence with first term 0.9 and common ratio of 0.1. What is the sum of the first 5 terms?",
+      "text_zh": "首项 0.9、公比 0.1 的等比数列前 5 项之和是多少？"
+    },
+    {
+      "id": "blk-00135",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Repeat Exercise 38, for the sum of the first 10 terms.</div>",
+      "zh": "<div data-type=\"question-stem\">仿照习题 38，求前 10 项之和。</div>",
+      "text_en": "Repeat Exercise 38, for the sum of the first 10 terms.",
+      "text_zh": "仿照习题 38，求前 10 项之和。"
+    },
+    {
+      "id": "blk-00137",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Returning to Kerry and Megan (Exercise 36), what would their account be worth if their account was compounded monthly?</div>",
+      "zh": "<div data-type=\"question-stem\">回到凯里和梅根（习题 36），若改为按月复利，账户价值是多少？</div>",
+      "text_en": "Returning to Kerry and Megan (Exercise 36), what would their account be worth if their account was compounded monthly?",
+      "text_zh": "回到凯里和梅根（习题 36），若改为按月复利，账户价值是多少？"
+    },
+    {
+      "id": "blk-00139",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Returning to Alex and Jill (Exercise 35), what would their account be worth if their account was compounded monthly?</div>",
+      "zh": "<div data-type=\"question-stem\">回到亚历克斯和吉尔（习题 35），若改为按月复利，账户价值是多少？</div>",
+      "text_en": "Returning to Alex and Jill (Exercise 35), what would their account be worth if their account was compounded monthly?",
+      "text_zh": "回到亚历克斯和吉尔（习题 35），若改为按月复利，账户价值是多少？"
+    },
+    {
+      "id": "blk-00141",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Imagine your family tree. You have two parents. Your parents have two parents: your grandparents. And so on. How many great-great-great-great-grandparents do you have? Hint: This would be six generations back.</div>",
+      "zh": "<div data-type=\"question-stem\">想象你的家族树：你有 2 位父母，父母各有 2 位父母（祖父母和外祖父母），依此类推。你有多少位高祖父母（往上六代）？提示：即往上推六代。</div>",
+      "text_en": "Imagine your family tree. You have two parents. Your parents have two parents: your grandparents. And so on. How many great-great-great-great-grandparents do you have? Hint: This would be six generations back.",
+      "text_zh": "想象你的家族树：你有 2 位父母，父母各有 2 位父母（祖父母和外祖父母），依此类推。你有多少位高祖父母（往上六代）？提示：即往上推六代。"
+    },
+    {
+      "id": "blk-00143",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Imagine your family tree. You have two parents. Your parents have two parents: your grandparents. And so on. How many great (20 times) grandparents do you have? Hint: This would be 22 generations back.</div>",
+      "zh": "<div data-type=\"question-stem\">想象你的家族树：每往上一代祖先数量翻倍。你有多少位向上 20 代的祖先？提示：即往上推 22 代。</div>",
+      "text_en": "Imagine your family tree. You have two parents. Your parents have two parents: your grandparents. And so on. How many great (20 times) grandparents do you have? Hint: This would be 22 generations back.",
+      "text_zh": "想象你的家族树：每往上一代祖先数量翻倍。你有多少位向上 20 代的祖先？提示：即往上推 22 代。"
+    }
+  ]
+}

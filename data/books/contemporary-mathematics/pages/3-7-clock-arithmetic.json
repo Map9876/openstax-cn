@@ -1,0 +1,607 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "3-7-clock-arithmetic",
+  "title": {
+    "en": "3.7 Clock Arithmetic",
+    "zh": "3.7 钟表算术"
+  },
+  "chapter": "",
+  "chapter_title": "3 Real Number Systems and Number Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/3-7-clock-arithmetic",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-3-7-clock-arithmetic",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.7 Clock Arithmetic</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">3.7 Clock Arithmetic</span></h2>",
+      "text_en": " 3.7 Clock Arithmetic",
+      "text_zh": "3.7 Clock Arithmetic"
+    },
+    {
+      "id": "page_5cc525d7-a218-44ce-9183-5913f6238fae_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_5cc525d7-a218-44ce-9183-5913f6238fae_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Clock Arithmetic</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_5cc525d7-a218-44ce-9183-5913f6238fae_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">3.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">钟表算术</span></h2>",
+      "text_en": "3.7 Clock Arithmetic",
+      "text_zh": "3.7 钟表算术"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00001\">\n    <span data-type=\"media\" data-alt=\"Three hands are shown. Two are working on a single laptop while a third holds a credit card.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three hands are shown. Two are working on a single laptop while a third holds a credit card.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/64a7e076ded14b168c542dd532142d91239605ba\" data-media-type=\"image/jpg\" alt=\"Three hands are shown. Two are working on a single laptop while a third holds a credit card.\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/64a7e076ded14b168c542dd532142d91239605ba\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.40</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">If a credit card number is entered incorrectly, error checking algorithms will often catch the mistake. (credit: modification of work “Senior couple at home checking finance on credit card from above” by Nenad Stojkovic/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00001\">\n    <span data-type=\"media\" data-alt=\"画面中有三只手：两只操作一台笔记本电脑，另一只拿着信用卡。\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Three hands are shown. Two are working on a single laptop while a third holds a credit card.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/64a7e076ded14b168c542dd532142d91239605ba\" data-media-type=\"image/jpg\" alt=\"画面中有三只手：两只操作一台笔记本电脑，另一只拿着信用卡。\" width=\"1000\" height=\"464\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/64a7e076ded14b168c542dd532142d91239605ba\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.40</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">如果信用卡号输入有误，检错算法通常能发现错误。（图片来源：改编自 Nenad Stojkovic/Flickr 作品“Senior couple at home checking finance on credit card from above”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.40 If a credit card number is entered incorrectly, error checking algorithms will often catch the mistake. (credit: modification of work “Senior couple at home checking finance on credit card from above” by Nenad Stojkovic/Flickr, CC BY 2.0)",
+      "text_zh": "图 3.40 如果信用卡号输入有误，检错算法通常能发现错误。（图片来源：改编自 Nenad Stojkovic/Flickr 作品“Senior couple at home checking finance on credit card from above”，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\" type=\"1\">\n    <li>Add, subtract, and multiply using clock arithmetic.</li>\n    <li>Apply clock arithmetic to calculate real-world applications.</li></ol>",
+      "zh": "<ol id=\"list-00001\" type=\"1\">\n    用钟表算术进行加、减、乘运算。</li>\n    运用钟表算术解决实际问题。</li></ol>",
+      "text_en": "Add, subtract, and multiply using clock arithmetic. Apply clock arithmetic to calculate real-world applications.",
+      "text_zh": "用钟表算术进行加、减、乘运算。 运用钟表算术解决实际问题。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Online shopping requires you to enter your credit card number, which is then sent electronically to the vendor. Using an ATM involves sliding your bank card into a reader, which then reads, sends, and verifies your card. Swiping or tapping for a purchase in a brick–and-mortar store is how your card sends its information to the machine, which is then communicated to the store’s computer and your credit card company. This information is read, recorded, and transferred many times. Each instance provides one more opportunity for error to creep into the process, a misrecorded digit, transposed digits, or missing digits. Fortunately, these card numbers have a built-in error checking system that relies on modular arithmetic, which is often referred to as clock arithmetic. In this section, we explore clock, or modular, arithmetic.</p>",
+      "zh": "<p id=\"para-00002\">网上购物需要输入信用卡号，随后以电子方式发送给商家。使用自动取款机时，要把银行卡插入读卡器，由它读取、发送并验证卡片信息。在实体店刷卡或挥卡付款时，卡片把信息发给终端，再传送至商店计算机和信用卡公司。这些信息会被多次读取、记录和传输。每一次处理都可能产生差错，因此需要检错算法。</p>",
+      "text_en": "Online shopping requires you to enter your credit card number, which is then sent electronically to the vendor. Using an ATM involves sliding your bank card into a reader, which then reads, sends, and verifies your card. Swiping or tapping for a purchase in a brick–and-mortar store is how your card sends its information to the machine, which is then communicated to the store’s computer and your credit card company. This information is read, recorded, and transferred many times. Each instance provides one more opportunity for error to creep into the process, a misrecorded digit, transposed digits, or missing digits. Fortunately, these card numbers have a built-in error checking system that relies on modular arithmetic, which is often referred to as clock arithmetic. In this section, we explore clock, or modular, arithmetic.",
+      "text_zh": "网上购物需要输入信用卡号，随后以电子方式发送给商家。使用自动取款机时，要把银行卡插入读卡器，由它读取、发送并验证卡片信息。在实体店刷卡或挥卡付款时，卡片把信息发给终端，再传送至商店计算机和信用卡公司。这些信息会被多次读取、记录和传输。每一次处理都可能产生差错，因此需要检错算法。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Adding, Subtracting, and Multiplying Using Clock Arithmetic</h3>",
+      "zh": "<h3 data-type=\"title\">用钟表算术进行加、减、乘运算</h3>",
+      "text_en": "Adding, Subtracting, and Multiplying Using Clock Arithmetic",
+      "text_zh": "用钟表算术进行加、减、乘运算"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">When we do arithmetic, numbers can become larger and larger. But when we work with time, specifically with clocks, the numbers cycle back on themselves. It will never be 49 o’clock. Once 12 o’clock is reached, we go back to 1 and repeat the numbers. If it's 11 AM and someone says, “See you in four hours,” you know that 11 AM plus 4 hours is 3 PM, not 15 AM (ignoring military time for now). Math worked on the clock, where numbers restart after passing 12, is called <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">clock arithmetic</span>.</p>",
+      "zh": "<p id=\"para-00004\">做普通算术时，数值会越来越大。但处理时间尤其是钟面上的时间时，数字会循环回到自身：永远不会有 49 点。到 12 点之后就回到 1，重新循环。若上午 11 点有人说“四小时后见”，你知道上午 11 点加 4 小时是下午 3 点，而不是上午 15 点（暂不考虑 24 小时制）。这种在钟面上进行、超过 12 后数字重新开始的运算称为钟表算术。</p>",
+      "text_en": "When we do arithmetic, numbers can become larger and larger. But when we work with time, specifically with clocks, the numbers cycle back on themselves. It will never be 49 o’clock. Once 12 o’clock is reached, we go back to 1 and repeat the numbers. If it's 11 AM and someone says, “See you in four hours,” you know that 11 AM plus 4 hours is 3 PM, not 15 AM (ignoring military time for now). Math worked on the clock, where numbers restart after passing 12, is called clock arithmetic .",
+      "text_zh": "做普通算术时，数值会越来越大。但处理时间尤其是钟面上的时间时，数字会循环回到自身：永远不会有 49 点。到 12 点之后就回到 1，重新循环。若上午 11 点有人说“四小时后见”，你知道上午 11 点加 4 小时是下午 3 点，而不是上午 15 点（暂不考虑 24 小时制）。这种在钟面上进行、超过 12 后数字重新开始的运算称为钟表算术。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Clock arithmetic hinges on the number 12. Each cycle of 12 hours returns to the original time (<a href=\"3-7-clock-arithmetic#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.41\">Figure 3.41</a>). Imagine going around the clock one full time. Twelve hours pass, but the time is the same. So, if it is 3:00, 14 hours later and two hours later both read the same on the clock, 5:00. Adding 14 hours and adding 2 hours are identical. As is adding 26 hours. And adding 38 hours.</p>",
+      "zh": "<p id=\"para-00005\">钟表算术以 12 为模。 每经过 12 小时就回到原来的时刻 (<a href=\"3-7-clock-arithmetic#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 3.41\">图 3.41</a>). 设想沿钟面转满一圈。 过了 12 小时，钟面时刻不变。 因此，若现在是 3:00，14 小时后和 2 小时后的钟面读数相同，都是 5:00。 加 14 小时与加 2 小时效果相同。 加 26 小时、加 38 小时也一样。</p>",
+      "text_en": "Clock arithmetic hinges on the number 12. Each cycle of 12 hours returns to the original time ( Figure 3.41 ). Imagine going around the clock one full time. Twelve hours pass, but the time is the same. So, if it is 3:00, 14 hours later and two hours later both read the same on the clock, 5:00. Adding 14 hours and adding 2 hours are identical. As is adding 26 hours. And adding 38 hours.",
+      "text_zh": "钟表算术以 12 为模。 每经过 12 小时就回到原来的时刻 ( 图 3.41 ). 设想沿钟面转满一圈。 过了 12 小时，钟面时刻不变。 因此，若现在是 3:00，14 小时后和 2 小时后的钟面读数相同，都是 5:00。 加 14 小时与加 2 小时效果相同。 加 26 小时、加 38 小时也一样。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00002\">\n    <span data-type=\"media\" data-alt=\"An analog clock with the hour hand pointing to 3. A clockwise arrow around the clock is labeled 12 hours later.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An analog clock with the hour hand pointing to 3. A clockwise arrow around the clock is labeled 12 hours later.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/38cf24bd0f842c5540c1783a6e1f590249170e0d\" data-media-type=\"image/jpg\" alt=\"An analog clock with the hour hand pointing to 3. A clockwise arrow around the clock is labeled 12 hours later.\" width=\"334\" height=\"228\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/38cf24bd0f842c5540c1783a6e1f590249170e0d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.41</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Clock showing 3:00 with arrow going around the clock one full time, or 12 hours</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure class=\"numbered ui-has-child-figcaption\" data-id=\"fig-00002\">\n    <span data-type=\"media\" data-alt=\"指针式时钟，时针指向 3，顺时针箭头绕钟面一圈，标为 12 小时后。\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An analog clock with the hour hand pointing to 3. A clockwise arrow around the clock is labeled 12 hours later.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/38cf24bd0f842c5540c1783a6e1f590249170e0d\" data-media-type=\"image/jpg\" alt=\"指针式时钟，时针指向 3，顺时针箭头绕钟面一圈，标为 12 小时后。\" width=\"334\" height=\"228\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/38cf24bd0f842c5540c1783a6e1f590249170e0d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.41</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">显示 3:00 的钟面，带一圈 12 小时的顺时针箭头</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.41 Clock showing 3:00 with arrow going around the clock one full time, or 12 hours",
+      "text_zh": "图 3.41 显示 3:00 的钟面，带一圈 12 小时的顺时针箭头"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">What do 2, 14, 26, and 38 have in common in relation to 12? When they are divided by 12, they each have a remainder of 2. That's the key. When you add a number of hours to a specific time on the clock, first divide the number of hours being added by 12 and determine the remainder. Add that remainder to the time on the clock to know what time it will be.</p>",
+      "zh": "<p id=\"para-00006\">2、14、26、38 相对于 12 有什么共同点？ 它们除以 12 的余数都是 2。 这就是关键。 把若干小时加到钟面某一时刻时，先把所加小时数除以 12 求余数。 把这个余数加到当前时刻，即得到之后的时刻。</p>",
+      "text_en": "What do 2, 14, 26, and 38 have in common in relation to 12? When they are divided by 12, they each have a remainder of 2. That's the key. When you add a number of hours to a specific time on the clock, first divide the number of hours being added by 12 and determine the remainder. Add that remainder to the time on the clock to know what time it will be.",
+      "text_zh": "2、14、26、38 相对于 12 有什么共同点？ 它们除以 12 的余数都是 2。 这就是关键。 把若干小时加到钟面某一时刻时，先把所加小时数除以 12 求余数。 把这个余数加到当前时刻，即得到之后的时刻。"
+    },
+    {
+      "id": "para-00048",
+      "tag": "p",
+      "en": "<p id=\"para-00048\">A good visualization is to wrap a number line around the clock, with the 0 at the starting time. Then each time 12 on the number line passes, the number line passes the starting spot on the clock. This is referred to as <span data-type=\"term\" id=\"term-00002\" group-by=\"m\">modulo 12</span> arithmetic. Even though the process says to divide the number being added by 12, first perform the addition; the result will be the same if you add the numbers first, and then divide by 12 and determine the remainder.</p>",
+      "zh": "<p id=\"para-00048\">一个直观的做法是把数轴绕在钟面上，让 0 对准起始时刻。数轴每经过一个 12，就再次经过钟面上的起点。这称为模 12 算术。虽然步骤说把所加的数除以 12，但先做加法结果也一样：先把各数相加，再除以 12 求余数。</p>",
+      "text_en": "A good visualization is to wrap a number line around the clock, with the 0 at the starting time. Then each time 12 on the number line passes, the number line passes the starting spot on the clock. This is referred to as modulo 12 arithmetic. Even though the process says to divide the number being added by 12, first perform the addition; the result will be the same if you add the numbers first, and then divide by 12 and determine the remainder.",
+      "text_zh": "一个直观的做法是把数轴绕在钟面上，让 0 对准起始时刻。数轴每经过一个 12，就再次经过钟面上的起点。这称为模 12 算术。虽然步骤说把所加的数除以 12，但先做加法结果也一样：先把各数相加，再除以 12 求余数。"
+    },
+    {
+      "id": "para-00049",
+      "tag": "p",
+      "en": "<p id=\"para-00049\">In general terms, let <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> be a positive integer. Then <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> modulo 12, written (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> mod 12), is the remainder when <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> is divided by 12. If that remainder is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>x</mi></annotation-xml></semantics></math></span>, we would write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo>=</mo><mi>x</mi></annotation-xml></semantics></math></span> (mod 12).</p>",
+      "zh": "<p id=\"para-00049\">一般地，设 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 为正整数，则 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 模 12（记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>&#160;</mo><mi>m</mi><mi>o</mi><mi>d</mi><mo>&#160;</mo><mn>12</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo> mod </mo><mn>12</mn></annotation-xml></semantics></math></span>）是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 除以 12 的余数。若余数为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>x</mi></annotation-xml></semantics></math></span>，则记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>x</mi><mo>&#160;</mo><mo>(</mo><mi>m</mi><mi>o</mi><mi>d</mi><mo>&#160;</mo><mn>12</mn><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo>=</mo><mi>x</mi><mo> (mod </mo><mn>12</mn><mo>)</mo></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "In general terms, let n n be a positive integer. Then n n modulo 12, written ( n n mod 12), is the remainder when n n is divided by 12. If that remainder is x x , we would write n = x n = x (mod 12).",
+      "text_zh": "一般地，设 n n 为正整数，则 n n 模 12（记作 n &#160; m o d &#160; 12 n mod 12 ）是 n n 除以 12 的余数。若余数为 x x ，则记作 n = x &#160; ( m o d &#160; 12 ) n = x (mod 12 ) 。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining the Value of a Number modulo 12</h4>",
+      "zh": "<h4 data-type=\"title\">求一个数模 12 的值</h4>",
+      "text_en": "Determining the Value of a Number modulo 12",
+      "text_zh": "求一个数模 12 的值"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Find the value of the following numbers modulo 12:</p>",
+      "zh": "<p id=\"para-00008\">求下列各数模 12 的值：</p>",
+      "text_en": "Find the value of the following numbers modulo 12:",
+      "text_zh": "求下列各数模 12 的值："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n    <li>34</li>\n    <li>539</li>\n    <li>156</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n    34</li>\n    539</li>\n    156</li></ol>",
+      "text_en": "34 539 156",
+      "text_zh": "34 539 156"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">93</div>",
+      "zh": "<div data-type=\"question-stem\">93</div>",
+      "text_en": "93",
+      "text_zh": "93"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">387</div>",
+      "zh": "<div data-type=\"question-stem\">387</div>",
+      "text_en": "387",
+      "text_zh": "387"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Using Desmos to Determine the Value of a Number module 12</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">用 Desmos 求一个数模 12 的值</span></h4>",
+      "text_en": "Using Desmos to Determine the Value of a Number module 12",
+      "text_zh": "用 Desmos 求一个数模 12 的值"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Desmos may be used to determine the value of a number modulo 12. It is flexible enough to find the value of a number modulo of any other integer you want. To determine the value of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> modulo 12, type <strong>mod(<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi mathvariant=\"bold-italic\">n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi mathvariant=\"bold-italic\">n</mi></annotation-xml></semantics></math></span>,12)</strong> into Desmos. The result will be displayed immediately. This can be used to find 539 modulo 12, as shown in the <a href=\"3-7-clock-arithmetic#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 3.42\">Figure 3.42</a>.</p>",
+      "zh": "<p id=\"para-00027\">可用 Desmos 求一个数模 12 的值，也可求任意其他整数模的值。要求 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 模 12，在 Desmos 中输入 <code>mod(n,12)</code>，结果会立即显示。例如可用它求 539 模 12，如图 3.42 所示。</p>",
+      "text_en": "Desmos may be used to determine the value of a number modulo 12. It is flexible enough to find the value of a number modulo of any other integer you want. To determine the value of n n modulo 12, type mod( n n ,12) into Desmos. The result will be displayed immediately. This can be used to find 539 modulo 12, as shown in the Figure 3.42 .",
+      "text_zh": "可用 Desmos 求一个数模 12 的值，也可求任意其他整数模的值。要求 n n 模 12，在 Desmos 中输入 mod(n,12) ，结果会立即显示。例如可用它求 539 模 12，如图 3.42 所示。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Desmos screen is displayed. It reads, 539 mod 12 equals 11.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Desmos screen is displayed. It reads, 539 mod 12 equals 11.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ab5ce25434966ddce21b7f32ace08db18ea4b139\" data-media-type=\"image/jpg\" alt=\"Desmos screen is displayed. It reads, 539 mod 12 equals 11.\" width=\"1683\" height=\"249\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ab5ce25434966ddce21b7f32ace08db18ea4b139\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3.42</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Display of 539 modulo 12</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Desmos 屏幕，显示 539 mod 12 = 11。\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Desmos screen is displayed. It reads, 539 mod 12 equals 11.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ab5ce25434966ddce21b7f32ace08db18ea4b139\" data-media-type=\"image/jpg\" alt=\"Desmos 屏幕，显示 539 mod 12 = 11。\" width=\"1683\" height=\"249\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ab5ce25434966ddce21b7f32ace08db18ea4b139\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3.42</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">显示 539 模 12 的结果</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 3.42 Display of 539 modulo 12",
+      "text_zh": "图 3.42 显示 539 模 12 的结果"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Adding with Clock Arithmetic</h4>",
+      "zh": "<h4 data-type=\"title\">钟表算术中的加法</h4>",
+      "text_en": "Adding with Clock Arithmetic",
+      "text_zh": "钟表算术中的加法"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If it is 9:00 now, what time will it be in 43 hours?</div>",
+      "zh": "<div data-type=\"question-stem\">若现在是 9:00，43 小时后是几点？</div>",
+      "text_en": "If it is 9:00 now, what time will it be in 43 hours?",
+      "text_zh": "若现在是 9:00，43 小时后是几点？"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Subtracting time on the clock works in much the same way as addition. Find the value of the number of hours being subtracted modulo 12, then subtract that from the original time.</p>",
+      "zh": "<p id=\"para-00033\">钟面上的时间减法与加法非常相似。 先求所减小时数模 12 的值，再从原时刻中减去它。</p>",
+      "text_en": "Subtracting time on the clock works in much the same way as addition. Find the value of the number of hours being subtracted modulo 12, then subtract that from the original time.",
+      "text_zh": "钟面上的时间减法与加法非常相似。 先求所减小时数模 12 的值，再从原时刻中减去它。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Subtracting with Clock Arithmetic</h4>",
+      "zh": "<h4 data-type=\"title\">钟表算术中的减法</h4>",
+      "text_en": "Subtracting with Clock Arithmetic",
+      "text_zh": "钟表算术中的减法"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If it is 7:00 now, what time was it 34 hours ago?</div>",
+      "zh": "<div data-type=\"question-stem\">若现在是 7:00，34 小时前是几点？</div>",
+      "text_en": "If it is 7:00 now, what time was it 34 hours ago?",
+      "text_zh": "若现在是 7:00，34 小时前是几点？"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">Recall that clock arithmetic was referred to as modulo 12 arithmetic. Multiplying in modulo 12 also relies on the remainder when dividing by 12. To multiply modulo 12 is just to multiply the two numbers, and then determine the remainder when divided by 12.</p>",
+      "zh": "<p id=\"para-00037\">回顾一下，钟表算术也称模 12 算术。 模 12 乘法同样依赖除以 12 的余数。 模 12 相乘，就是先把两数相乘，再求积除以 12 的余数。</p>",
+      "text_en": "Recall that clock arithmetic was referred to as modulo 12 arithmetic. Multiplying in modulo 12 also relies on the remainder when dividing by 12. To multiply modulo 12 is just to multiply the two numbers, and then determine the remainder when divided by 12.",
+      "text_zh": "回顾一下，钟表算术也称模 12 算术。 模 12 乘法同样依赖除以 12 的余数。 模 12 相乘，就是先把两数相乘，再求积除以 12 的余数。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Multiplying modulo 12</h4>",
+      "zh": "<h4 data-type=\"title\">模 12 乘法</h4>",
+      "text_en": "Multiplying modulo 12",
+      "text_zh": "模 12 乘法"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is the product of 4 and 19 modulo 12?</div>",
+      "zh": "<div data-type=\"question-stem\">4 与 19 的积模 12 是多少？</div>",
+      "text_en": "What is the product of 4 and 19 modulo 12?",
+      "text_zh": "4 与 19 的积模 12 是多少？"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Calculating Real-World Applications with Clock Arithmetic</h3>",
+      "zh": "<h3 data-type=\"title\">用钟表算术解决实际问题</h3>",
+      "text_en": "Calculating Real-World Applications with Clock Arithmetic",
+      "text_zh": "用钟表算术解决实际问题"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Applying Clock Arithmetic</h4>",
+      "zh": "<h4 data-type=\"title\">钟表算术的应用</h4>",
+      "text_en": "Applying Clock Arithmetic",
+      "text_zh": "钟表算术的应用"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">You have agreed to text your friend every 3 hours while driving across the country. You began your trip at 8 AM. What time will it be when you text your friend the 15th time?</div>",
+      "zh": "<div data-type=\"question-stem\">你约定在横穿全国的驾车途中每 3 小时给朋友发一条短信。 你于上午 8 点出发。 第 15 次发短信时是几点？</div>",
+      "text_en": "You have agreed to text your friend every 3 hours while driving across the country. You began your trip at 8 AM. What time will it be when you text your friend the 15th time?",
+      "text_zh": "你约定在横穿全国的驾车途中每 3 小时给朋友发一条短信。 你于上午 8 点出发。 第 15 次发短信时是几点？"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">Clock arithmetic processes can be applied to days of the week. Every 7 days the day of the week repeats, much like every 12 hours the time on the clock repeats. The only difference will be that we work with remainders after dividing by 7. In technical terms, this is referred to as <span data-type=\"term\" id=\"term-00003\" group-by=\"m\">modulo 7</span>. More generally, let <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> be a positive integer. Then <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> modulo 7, written <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> mod 7, is the remainder when <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> is divided by 7. If that value is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>x</mi></annotation-xml></semantics></math></span>, we may write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo>=</mo><mi>x</mi></annotation-xml></semantics></math></span> (mod 7).</p>",
+      "zh": "<p id=\"para-00044\">钟表算术也可用于计算星期：每 7 天星期重复一次，正如每 12 小时钟面时刻重复一次，区别只是改用除以 7 的余数。严格地说，这称为模 7。更一般地，设 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 为正整数，则 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 模 7（记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>&#160;</mo><mi>m</mi><mi>o</mi><mi>d</mi><mo>&#160;</mo><mn>7</mn></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo> mod </mo><mn>7</mn></annotation-xml></semantics></math></span>）是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 除以 7 的余数。若该值为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>x</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>x</mi></annotation-xml></semantics></math></span>，可记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>x</mi><mo>&#160;</mo><mo>(</mo><mi>m</mi><mi>o</mi><mi>d</mi><mo>&#160;</mo><mn>7</mn><mo>)</mo></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi><mo>=</mo><mi>x</mi><mo> (mod </mo><mn>7</mn><mo>)</mo></annotation-xml></semantics></math></span>。</p>",
+      "text_en": "Clock arithmetic processes can be applied to days of the week. Every 7 days the day of the week repeats, much like every 12 hours the time on the clock repeats. The only difference will be that we work with remainders after dividing by 7. In technical terms, this is referred to as modulo 7 . More generally, let n n be a positive integer. Then n n modulo 7, written n n mod 7, is the remainder when n n is divided by 7. If that value is x x , we may write n = x n = x (mod 7).",
+      "text_zh": "钟表算术也可用于计算星期：每 7 天星期重复一次，正如每 12 小时钟面时刻重复一次，区别只是改用除以 7 的余数。严格地说，这称为模 7。更一般地，设 n n 为正整数，则 n n 模 7（记作 n &#160; m o d &#160; 7 n mod 7 ）是 n n 除以 7 的余数。若该值为 x x ，可记作 n = x &#160; ( m o d &#160; 7 ) n = x (mod 7 ) 。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Applying Clock Arithmetic to Days of the Week</h4>",
+      "zh": "<h4 data-type=\"title\">用钟表算术计算星期</h4>",
+      "text_en": "Applying Clock Arithmetic to Days of the Week",
+      "text_zh": "用钟表算术计算星期"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Your family shares the cooking duties in the home. You've agreed to prepare the meal every 5 days. The last time you prepared dinner was a Tuesday. What day of the week will it be after you've prepared the meals 20 more times?</div>",
+      "zh": "<div data-type=\"question-stem\">你家人分担做饭的任务。 你们约定每 5 天做一次饭。 上一次做晚饭是在星期二。 再做饭 20 次后是星期几？</div>",
+      "text_en": "Your family shares the cooking duties in the home. You've agreed to prepare the meal every 5 days. The last time you prepared dinner was a Tuesday. What day of the week will it be after you've prepared the meals 20 more times?",
+      "text_zh": "你家人分担做饭的任务。 你们约定每 5 天做一次饭。 上一次做晚饭是在星期二。 再做饭 20 次后是星期几？"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验你的理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验你的理解"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"7+19\">\n  <mn>7</mn>\n  <mo>+</mo>\n  <mn>19</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"7+19\">\n  <mn>7</mn>\n  <mo>+</mo>\n  <mn>19</mn>\n</math></div>",
+      "text_en": "7 + 19",
+      "text_zh": "7 + 19"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"8-31\">\n  <mn>8</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>31</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"8-31\">\n  <mn>8</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>31</mn>\n</math></div>",
+      "text_en": "8 − 31",
+      "text_zh": "8 − 31"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"5 \\times 37\">\n  <mn>5</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>37</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"5 \\times 37\">\n  <mn>5</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>37</mn>\n</math></div>",
+      "text_en": "5 × 37",
+      "text_zh": "5 × 37"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Calene calls her mother every fourth day. She calls on a Monday. What day of the week will it be on Calene's eighth time calling after that?</div>",
+      "zh": "<div data-type=\"question-stem\">卡琳每四天给母亲打一次电话，这次是星期一。此后第 8 次打电话是星期几？</div>",
+      "text_en": "Calene calls her mother every fourth day. She calls on a Monday. What day of the week will it be on Calene's eighth time calling after that?",
+      "text_zh": "卡琳每四天给母亲打一次电话，这次是星期一。此后第 8 次打电话是星期几？"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 3.7 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">3.7 节习题</span></h3>",
+      "text_en": "Section 3.7 Exercises",
+      "text_zh": "3.7 节习题"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain what modulo 12 means.</div>",
+      "zh": "<div data-type=\"question-stem\">解释模 12 的含义。</div>",
+      "text_en": "Explain what modulo 12 means.",
+      "text_zh": "解释模 12 的含义。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Explain what modulo 7 means.</div>",
+      "zh": "<div data-type=\"question-stem\">解释模 7 的含义。</div>",
+      "text_en": "Explain what modulo 7 means.",
+      "text_zh": "解释模 7 的含义。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is 75 modulo 12?</div>",
+      "zh": "<div data-type=\"question-stem\">75 模 12 是多少？</div>",
+      "text_en": "What is 75 modulo 12?",
+      "text_zh": "75 模 12 是多少？"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is 139 modulo 12?</div>",
+      "zh": "<div data-type=\"question-stem\">139 模 12 是多少？</div>",
+      "text_en": "What is 139 modulo 12?",
+      "text_zh": "139 模 12 是多少？"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is 38 modulo 7?</div>",
+      "zh": "<div data-type=\"question-stem\">38 模 7 是多少？</div>",
+      "text_en": "What is 38 modulo 7?",
+      "text_zh": "38 模 7 是多少？"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">What is 83 modulo 7?</div>",
+      "zh": "<div data-type=\"question-stem\">83 模 7 是多少？</div>",
+      "text_en": "What is 83 modulo 7?",
+      "text_zh": "83 模 7 是多少？"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"7 + 13\">\n  <mn>7</mn>\n  <mo>+</mo>\n  <mn>13</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"7 + 13\">\n  <mn>7</mn>\n  <mo>+</mo>\n  <mn>13</mn>\n</math></div>",
+      "text_en": "7 + 13",
+      "text_zh": "7 + 13"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"8 + 19\">\n  <mn>8</mn>\n  <mo>+</mo>\n  <mn>19</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"8 + 19\">\n  <mn>8</mn>\n  <mo>+</mo>\n  <mn>19</mn>\n</math></div>",
+      "text_en": "8 + 19",
+      "text_zh": "8 + 19"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"4 + 27\">\n  <mn>4</mn>\n  <mo>+</mo>\n  <mn>27</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"4 + 27\">\n  <mn>4</mn>\n  <mo>+</mo>\n  <mn>27</mn>\n</math></div>",
+      "text_en": "4 + 27",
+      "text_zh": "4 + 27"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"3 + 100\">\n  <mn>3</mn>\n  <mo>+</mo>\n  <mn>100</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"3 + 100\">\n  <mn>3</mn>\n  <mo>+</mo>\n  <mn>100</mn>\n</math></div>",
+      "text_en": "3 + 100",
+      "text_zh": "3 + 100"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"9 - 15\">\n  <mn>9</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>15</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"9 - 15\">\n  <mn>9</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>15</mn>\n</math></div>",
+      "text_en": "9 − 15",
+      "text_zh": "9 − 15"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"6 - 27\">\n  <mn>6</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>27</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"6 - 27\">\n  <mn>6</mn>\n  <mo>−<!-- &#8722; --></mo>\n  <mn>27</mn>\n</math></div>",
+      "text_en": "6 − 27",
+      "text_zh": "6 − 27"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"4 \\times 18\">\n  <mn>4</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>18</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"4 \\times 18\">\n  <mn>4</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>18</mn>\n</math></div>",
+      "text_en": "4 × 18",
+      "text_zh": "4 × 18"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"7 \\times 29\">\n  <mn>7</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>29</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"7 \\times 29\">\n  <mn>7</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>29</mn>\n</math></div>",
+      "text_en": "7 × 29",
+      "text_zh": "7 × 29"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"11 \\times 38\">\n  <mn>11</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>38</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"11 \\times 38\">\n  <mn>11</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>38</mn>\n</math></div>",
+      "text_en": "11 × 38",
+      "text_zh": "11 × 38"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"6 \\times 23\">\n  <mn>6</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>23</mn>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <math alttext=\"6 \\times 23\">\n  <mn>6</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>23</mn>\n</math></div>",
+      "text_en": "6 × 23",
+      "text_zh": "6 × 23"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">It is 8:00. What time will it be in 70 hours?</div>",
+      "zh": "<div data-type=\"question-stem\">现在是 8:00，70 小时后是几点？</div>",
+      "text_en": "It is 8:00. What time will it be in 70 hours?",
+      "text_zh": "现在是 8:00，70 小时后是几点？"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">It is a Thursday. What day of the week will it be in 100 days?</div>",
+      "zh": "<div data-type=\"question-stem\">今天是星期四，100 天后是星期几？</div>",
+      "text_en": "It is a Thursday. What day of the week will it be in 100 days?",
+      "text_zh": "今天是星期四，100 天后是星期几？"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">It is Monday. What day of the week will it be in 58 days?</div>",
+      "zh": "<div data-type=\"question-stem\">今天是星期一，58 天后是星期几？</div>",
+      "text_en": "It is Monday. What day of the week will it be in 58 days?",
+      "text_zh": "今天是星期一，58 天后是星期几？"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">It is 3:00. What time of the day will it be in 150 hours?</div>",
+      "zh": "<div data-type=\"question-stem\">现在是 3:00，150 小时后是几点？</div>",
+      "text_en": "It is 3:00. What time of the day will it be in 150 hours?",
+      "text_zh": "现在是 3:00，150 小时后是几点？"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">It is 6:00. What time was it 34 hours ago?</div>",
+      "zh": "<div data-type=\"question-stem\">现在是 6:00，34 小时前是几点？</div>",
+      "text_en": "It is 6:00. What time was it 34 hours ago?",
+      "text_zh": "现在是 6:00，34 小时前是几点？"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">It is 2:00. What time was it 100 hours ago?</div>",
+      "zh": "<div data-type=\"question-stem\">现在是 2:00，100 小时前是几点？</div>",
+      "text_en": "It is 2:00. What time was it 100 hours ago?",
+      "text_zh": "现在是 2:00，100 小时前是几点？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A trucker passes through Kokomo, Indiana, once every 9 days. They come through Kokomo on a Wednesday. What day of the week will the driver pass through Kokomo after 8 more visits?</div>",
+      "zh": "<div data-type=\"question-stem\">一名卡车司机每 9 天经过印第安纳州科科莫一次。 这次经过是在星期三。 再经过 8 次后是星期几？</div>",
+      "text_en": "A trucker passes through Kokomo, Indiana, once every 9 days. They come through Kokomo on a Wednesday. What day of the week will the driver pass through Kokomo after 8 more visits?",
+      "text_zh": "一名卡车司机每 9 天经过印第安纳州科科莫一次。 这次经过是在星期三。 再经过 8 次后是星期几？"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Jason checks his email every 5 hours. He checks it at 6 PM one day. What time of the day will it be when he checks his mail the 50th time after that 6 PM check?</div>",
+      "zh": "<div data-type=\"question-stem\">杰森每 5 小时查一次电子邮件。 某天下午 6 点查了一次。 在那次下午 6 点之后第 50 次查邮件时是几点？</div>",
+      "text_en": "Jason checks his email every 5 hours. He checks it at 6 PM one day. What time of the day will it be when he checks his mail the 50th time after that 6 PM check?",
+      "text_zh": "杰森每 5 小时查一次电子邮件。 某天下午 6 点查了一次。 在那次下午 6 点之后第 50 次查邮件时是几点？"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Mickey gets a new prescription of a drug that she needs to take every day. The prescription is for 250 days. She takes the first pill of the new bottle on a Friday. What day of the week will her prescription run out?</div>",
+      "zh": "<div data-type=\"question-stem\">米奇拿到一份新处方，需要每天服药。 处方共 250 天。 她在星期五服下新瓶的第一片药。 药吃完时是星期几？</div>",
+      "text_en": "Mickey gets a new prescription of a drug that she needs to take every day. The prescription is for 250 days. She takes the first pill of the new bottle on a Friday. What day of the week will her prescription run out?",
+      "text_zh": "米奇拿到一份新处方，需要每天服药。 处方共 250 天。 她在星期五服下新瓶的第一片药。 药吃完时是星期几？"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Zainab visits the nursing home every 5 days. She visits on a Sunday. What day of the week will it be when she visits it for the 7th time after that?</div>",
+      "zh": "<div data-type=\"question-stem\">扎伊纳布每 5 天探望一次养老院。 这次是星期日。 此后第 7 次探望是星期几？</div>",
+      "text_en": "Zainab visits the nursing home every 5 days. She visits on a Sunday. What day of the week will it be when she visits it for the 7th time after that?",
+      "text_zh": "扎伊纳布每 5 天探望一次养老院。 这次是星期日。 此后第 7 次探望是星期几？"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Micaela has to check in with her boss every 14 hours. If she checks in at 3:00, what time will it be when she checks in the 10th time after that?</div>",
+      "zh": "<div data-type=\"question-stem\">米凯拉每 14 小时要向老板汇报一次。 若她在 3:00 汇报，此后第 10 次汇报是几点？</div>",
+      "text_en": "Micaela has to check in with her boss every 14 hours. If she checks in at 3:00, what time will it be when she checks in the 10th time after that?",
+      "text_zh": "米凯拉每 14 小时要向老板汇报一次。 若她在 3:00 汇报，此后第 10 次汇报是几点？"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Tracy has an alarm set for every 4 hours. It goes off at 3:00. What time will it be when the alarm goes off the 20th time after that?</div>",
+      "zh": "<div data-type=\"question-stem\">特蕾西的闹钟每 4 小时响一次。 它在 3:00 响起，此后第 20 次响起是几点？</div>",
+      "text_en": "Tracy has an alarm set for every 4 hours. It goes off at 3:00. What time will it be when the alarm goes off the 20th time after that?",
+      "text_zh": "特蕾西的闹钟每 4 小时响一次。 它在 3:00 响起，此后第 20 次响起是几点？"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Dejan  must check his blood sugar every 5 hours. He checks his blood sugar at 4:00. What time will it be when Dejan checks their his sugar the 40th time after that?</div>",
+      "zh": "<div data-type=\"question-stem\">德扬每 5 小时须测一次血糖，他在 4:00 测了血糖，此后第 40 次测量是几点？</div>",
+      "text_en": "Dejan must check his blood sugar every 5 hours. He checks his blood sugar at 4:00. What time will it be when Dejan checks their his sugar the 40th time after that?",
+      "text_zh": "德扬每 5 小时须测一次血糖，他在 4:00 测了血糖，此后第 40 次测量是几点？"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Latanjana is in the hospital, where her blood pressure is checked every 3 hours. If her blood pressure is checked at 5:00, what time will it be when her blood pressure is checked the 13th time after that?</div>",
+      "zh": "<div data-type=\"question-stem\">拉坦贾娜住在医院，每 3 小时测一次血压。 若 5:00 测了一次，此后第 13 次测量是几点？</div>",
+      "text_en": "Latanjana is in the hospital, where her blood pressure is checked every 3 hours. If her blood pressure is checked at 5:00, what time will it be when her blood pressure is checked the 13th time after that?",
+      "text_zh": "拉坦贾娜住在医院，每 3 小时测一次血压。 若 5:00 测了一次，此后第 13 次测量是几点？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Micaela works for a sprinkler maintenance company and runs a routine check on the Harris's sprinkler system every third month. If Micaela checks the system in an April, what month will it be when Micaela returns to the Harris's for the 11th time after that?</div>",
+      "zh": "<div data-type=\"question-stem\">米凯拉在喷灌维护公司工作，每三个月例行检查哈里斯家的喷灌系统一次。 若这次检查在四月，此后第 11 次回访是几月？</div>",
+      "text_en": "Micaela works for a sprinkler maintenance company and runs a routine check on the Harris's sprinkler system every third month. If Micaela checks the system in an April, what month will it be when Micaela returns to the Harris's for the 11th time after that?",
+      "text_zh": "米凯拉在喷灌维护公司工作，每三个月例行检查哈里斯家的喷灌系统一次。 若这次检查在四月，此后第 11 次回访是几月？"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Dana runs a half marathon every 5 months. She runs one in a May. What month will it be when she runs her 8th marathon after that?</div>",
+      "zh": "<div data-type=\"question-stem\">达娜每 5 个月跑一次半程马拉松。 这次在五月，此后第 8 次马拉松是几月？</div>",
+      "text_en": "Dana runs a half marathon every 5 months. She runs one in a May. What month will it be when she runs her 8th marathon after that?",
+      "text_zh": "达娜每 5 个月跑一次半程马拉松。 这次在五月，此后第 8 次马拉松是几月？"
+    }
+  ]
+}
