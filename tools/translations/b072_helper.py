@@ -29,7 +29,7 @@ def h_block(en, text):
 
 def dl(en, term, defn):
     z = re.sub(r'(<dt>)([\s\S]*?)(</dt>)', lambda m: m.group(1) + term + m.group(3), en, count=1)
-    z = re.sub(r'(<dd[^>]*>)([\s\S]*?)(</dd>)', lambda m: m.group(1) + defn + m.group(2), z, count=1)
+    z = re.sub(r'(<dd[^>]*>)([\s\S]*?)(</dd>)', lambda m: m.group(1) + defn + m.group(3), z, count=1)
     return z
 
 def problem(en, stem, options=None):
