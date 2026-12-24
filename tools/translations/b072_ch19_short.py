@@ -1,0 +1,99 @@
+# -*- coding: utf-8 -*-
+"""B072: biology-2e 19-introduction, 19-key-terms, 19-chapter-summary, 19-visual-connection-questions."""
+import sys
+sys.path.insert(0, 'tools/translations')
+from b072_helper import by, p, ul, h_block, dl, problem, fig, save, title_block
+
+# ---------- 19-introduction ----------
+slug = '19-introduction'
+b = by(slug)
+z = {
+ 'title-' + slug: title_block(slug, '19', '引言'),
+ 'fig-ch19_00_01': fig(b['fig-ch19_00_01'],
+   caption='生物可以是单细胞的，也可以是复杂的多细胞生物。它们可能是植物、动物、真菌、细菌或古菌。这种多样性源于进化。（图片来源：“狼”：Gary Kramer 作品的修改版；“珊瑚”：William Harrigan，NOAA 作品的修改版；“河流”：Vojtěch Dostál 作品的修改版；“鱼”：Christian Mehlführer 作品的修改版；“蘑菇”：Cory Zanker 作品的修改版；“树”：Joseph Kranak 作品的修改版；“蜜蜂”：Cory Zanker 作品的修改版）',
+   alt_zh='拼贴照片展示了狼、黄瓜状原生动物、海绵、黏菌、地衣、长有藻类与树木的湖岸、带刺的狮子鱼、蘑菇、红杉以及正在花上吸食花蜜的蜜蜂。'),
+ 'blk-00001': h_block(b['blk-00001'], '章节大纲'),
+ 'blk-00003': b['blk-00003']
+   .replace('>Population Evolution<', '>种群进化<')
+   .replace('>Population Genetics<', '>种群遗传学<')
+   .replace('>Adaptive Evolution<', '>适应性进化<')
+   .replace('aria-label="Go to Section 19.1 Population Evolution"', 'aria-label="转到第 19.1 节 种群进化"')
+   .replace('aria-label="Go to Section 19.2 Population Genetics"', 'aria-label="转到第 19.2 节 种群遗传学"')
+   .replace('aria-label="Go to Section 19.3 Adaptive Evolution"', 'aria-label="转到第 19.3 节 适应性进化"'),
+ 'page_9028cc49-1b0b-41cc-87ce-a9975727e188_titlecreatedbycookbook':
+   b['page_9028cc49-1b0b-41cc-87ce-a9975727e188_titlecreatedbycookbook'].replace('>Introduction<', '>引言<'),
+}
+save(slug, '引言', z)
+
+# ---------- 19-key-terms ----------
+slug = '19-key-terms'
+b = by(slug)
+z = {
+ 'title-' + slug: title_block(slug, '19', '关键术语'),
+ 'blk-00001': h_block(b['blk-00001'], '关键术语'),
+}
+terms = [
+ ('fs-idm34018896', '适应性进化', '由于选择作用，有利等位基因频率升高、有害等位基因频率降低'),
+ ('fs-idm75628336', '等位基因频率', '（又称基因频率）特定等位基因在种群中出现的比率'),
+ ('fs-idp882352', '选型交配', '个体倾向于与表型与自己相似的个体交配'),
+ ('fs-idp49550688', '瓶颈效应', '由自然事件或灾难导致的遗传漂变被放大'),
+ ('fs-idm39570880', '渐变群', '沿生态梯度呈现的渐进地理变异'),
+ ('fs-idm89415120', '定向选择', '有利于现有变异谱系一端表型的选择'),
+ ('fs-idm34814160', '分裂选择', '有利于两个或更多不同表型的选择'),
+ ('fs-idp33453360', '进化适合度', '（又称达尔文适合度）个体生存并繁殖的能力'),
+ ('fs-idm54276000', '奠基者效应', '在种群某一部分中引发等位基因频率改变的事件，该频率不代表原始种群的典型水平'),
+ ('fs-idm77374592', '频率依赖选择', '有利于常见表型（正频率依赖选择）或稀有表型（负频率依赖选择）的选择'),
+ ('fs-idp48706992', '基因流', '由于个体或配子迁移而导致的等位基因进出种群的流动'),
+ ('fs-idp35363168', '基因库', '种群中所有个体携带的全部等位基因'),
+ ('fs-idm72605376', '遗传漂变', '偶然性对种群基因库的影响'),
+ ('fs-idp133912368', '遗传结构', '种群中各种可能基因型的分布'),
+ ('fs-idm31012784', '遗传变异性', '种群中等位基因与基因型的多样性'),
+ ('fs-idm1878256', '地理变异', '地理上相互分隔的种群之间在表型变异上的差异'),
+ ('fs-idp39115856', '好基因假说', '一种性选择理论，认为个体演化出醒目的装饰性状以展示其高效的新陈代谢或抵抗疾病的能力'),
+ ('fs-idm88834880', '累赘原理', '一种性选择理论，认为只有最适合度个体才能负担代价高昂的性状'),
+ ('fs-idp195637184', '遗传力', '种群变异中可归因于其遗传变异性的比例'),
+ ('fs-idp190040320', '诚实信号', '能真实反映个体适合度的性状'),
+ ('fs-idm74155600', '近亲繁殖', '亲缘关系很近的个体之间的交配'),
+ ('fs-idm54180768', '近交衰退', '近交种群中异常与疾病发生率升高'),
+ ('fs-idp25681552', '宏观进化', '科学家在古生物时间尺度上所观察到的更大尺度的进化变化'),
+ ('fs-idm75163296', '微观进化', '种群遗传结构的变化'),
+ ('fs-idm40380336', '现代综合论', '到 20 世纪 40 年代成型、如今科学家普遍接受的总体进化范式'),
+ ('fs-idp35596080', '非随机交配', '由于择偶或其他因素使个体与某些表型交配多于其他表型，从而引起的种群基因库变化'),
+ ('fs-idp40325696', '种群遗传学', '研究选择力如何随时间改变种群中等位基因频率的学科'),
+ ('fs-idp89495728', '种群变异', '种群中表型的分布'),
+ ('fs-idm14238608', '相对适合度', '个体相对于种群中其他个体的生存与繁殖能力'),
+ ('fs-idp59261952', '选择压力', '使某一表型优于另一表型的环境因素'),
+ ('fs-idp89332592', '性别二态性', '种群中雄性与雌性之间的表型差异'),
+ ('fs-idm34760944', '稳定性选择', '有利于平均表型的选择'),
+]
+for bid, term, defn in terms:
+    z[bid] = dl(b[bid], term, defn)
+save(slug, '关键术语', z)
+
+# ---------- 19-chapter-summary ----------
+slug = '19-chapter-summary'
+b = by(slug)
+z = {
+ 'title-' + slug: title_block(slug, '19', '章节总结'),
+ 'blk-00001': h_block(b['blk-00001'], '章节总结'),
+ 'fs-idm66419024': p('fs-idm66419024', '进化理论的现代综合论源于达尔文、华莱士和孟德尔关于进化与遗传的思想，以及更现代的种群遗传学研究。它描述种群与物种的进化，从个体之间的小尺度变化到古生物时间尺度上的大尺度变化。为了理解生物如何进化，科学家可以追踪种群的等位基因频率随时间的变化。如果等位基因频率代与代之间不同，科学家就可以断定该种群不处于哈迪-温伯格平衡，因而正在进化。'),
+ 'fs-idm33275472': p('fs-idm33275472', '遗传因素和环境因素都能引起种群的表型变异。不同等位基因可赋予不同表型，不同环境也能使个体在外貌或行为上有所不同。然而，只有编码在个体基因中的差异才能传给后代，从而成为自然选择的对象。自然选择通过选择赋予有利性状或行为的等位基因、淘汰带来不利品质的等位基因而起作用。遗传漂变源于基因谱系中某些个体碰巧比其他个体留下更多后代。当个体离开或加入种群时，基因流会改变等位基因频率。个体 DNA 的突变可能向种群引入新的变异。当个体不与群体中其他个体随机交配时，等位基因频率也会改变。'),
+ 'fs-idp165008704': p('fs-idp165008704', '由于自然选择会提高有利等位基因和性状的频率、降低有害品质的频率，因此它属于适应性进化。自然选择在个体层面起作用，挑选出总体适合度高于种群其他成员的个体。如果适合的表型彼此相似，自然选择将导致稳定性选择，使种群变异总体减少。随着环境条件变化，定向选择使种群的变异向新的、适合的表型偏移。与之相对，分裂选择通过挑选两个或更多不同表型而增加遗传变异性。'),
+ 'fs-idp39120208': p('fs-idp39120208', '其他选择类型包括频率依赖选择，即具有常见（正频率依赖选择）或稀有（负频率依赖选择）表型的个体被选中。最后，性选择源于某一性别在繁殖成功率上的变异大于另一性别。其结果是雌雄个体承受不同的选择压力，常导致两者之间演化出表型差异，即性别二态性。'),
+}
+save(slug, '章节总结', z)
+
+# ---------- 19-visual-connection-questions ----------
+slug = '19-visual-connection-questions'
+b = by(slug)
+z = {
+ 'title-' + slug: title_block(slug, '19', '视觉关联题'),
+ 'blk-00001': h_block(b['blk-00001'], '视觉关联题'),
+ 'fs-idm40395488': problem(b['fs-idm40395488'],
+   '<a href="19-1-population-evolution" class="autogenerated-content" aria-label="查看图 19.2" data-page-slug="19-1-population-evolution" data-page-uuid="38be2b01-172f-49e0-862b-dbd191e63715" data-page-fragment="fig-ch19_01_01">图 19.2</a> 在植物中，紫花颜色（V）对白花（v）为显性。如果一个 500 株植物的种群中 p = 0.8、q = 0.2，你预期有多少个体为显性纯合（VV）、杂合（Vv）和隐性纯合（vv）？预期有多少株开紫花、多少株开白花？'),
+ 'fs-idp49675680': problem(b['fs-idp49675680'],
+   '<a href="19-2-population-genetics" class="autogenerated-content" aria-label="查看图 19.4" data-page-slug="19-2-population-genetics" data-page-uuid="25fd74a6-7f4d-40d0-b2b4-89399e390346" data-page-fragment="fig-ch19_02_02">图 19.4</a> 你认为遗传漂变在岛屿上还是在大陆上发生得更快？'),
+ 'fs-idp4349280': problem(b['fs-idp4349280'],
+   '<a href="19-3-adaptive-evolution" class="autogenerated-content" aria-label="查看图 19.8" data-page-slug="19-3-adaptive-evolution" data-page-uuid="137a241c-a086-40eb-9489-2c89abe7b99d" data-page-fragment="fig-ch19_03_01">图 19.8</a> 近年来工厂变得更清洁，排放到环境中的煤烟减少。你认为这对种群中蛾类体色的分布有何影响？'),
+}
+save(slug, '视觉关联题', z)

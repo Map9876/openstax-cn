@@ -10,19 +10,20 @@ const s = raw.indexOf('<main class="page-content"');
 const e = raw.indexOf('</main>', s);
 const c = raw.match(/<div[^>]*data-type="composite-page"[^>]*>/);
 if (s < 0 || e < 0 || !c) { console.error('composite not found'); process.exit(1); }
-let body = raw.slice(c.index, e);
-// 补齐 composite-page 闭合标签
-const od = (body.match(/<div\b/g) || []).length, cd = (body.match(/<\/div>/g) || []).length;
-if (od > cd) body += '</div>'.repeat(od - cd);
-while ((body.match(/<div\b/g) || []).length < (body.match(/<\/div>/g) || []).length) body = '<div>' + body;
+// strip the outer composite-page opening <div> and its matching closing </div> from the shell
+const inner = raw.slice(c.index + c[0].length, e).trim();
+const tail = inner.lastIndexOf('</div>');
+let body = inner.slice(0, tail).replace(/<\/[a-zA-Z0-9-]+>\s*$/, '');
 
 const voidTags = new Set(['img','br','hr','meta','link','input','source','area','base','col','embed','param','track','wbr']);
+function stripComments(html) { return html.replace(/<!--[\s\S]*?-->/g, ' '); }
 function splitTop(html) {
+  html = stripComments(html);
   let depth = 0, i = 0, start = 0, out = [];
   while (i < html.length) {
     if (html[i] === '<') {
-      if (html.startsWith('<!--', i)) { i = html.indexOf('-->', i) + 3; continue; }
       if (html.startsWith('</', i)) {
+        if (depth === 0) { start = html.indexOf('>', i) + 1; i = start; continue; }
         depth--;
         if (depth === 0) { out.push(html.slice(start, i)); start = html.indexOf('>', i) + 1; i = start; continue; }
         i = html.indexOf('>', i) + 1; continue;
@@ -83,13 +84,15 @@ function walk(html, depth = 0, isRoot = false) {
       addBlock(closeTags(part), tag);
       continue;
     }
-    if (isRoot) { const innerRoot = part.slice(part.indexOf('>') + 1).replace(/<\/[a-zA-Z0-9-]+>\s*$/, ''); if (innerRoot.trim()) walk(balanced(innerRoot), depth + 1, true); continue; }
-    const inner = part.slice(part.indexOf('>') + 1).replace(/<\/[a-zA-Z0-9-]+>\s*$/, '');
+    let inner = part.slice(part.indexOf('>') + 1).replace(/<\/[a-zA-Z0-9-]+>\s*$/, '').trim();
+    const closes = (inner.match(new RegExp('</' + tag + '>', 'g')) || []).length;
+    if (tag === 'section' && closes === 0) inner += '</section>';
     if (inner.trim()) walk(balanced(inner), depth + 1);
   }
 }
-const container = body.slice(body.indexOf('>') + 1).replace(/<\/[a-zA-Z0-9-]+>\s*$/, '');
-walk(balanced(container), 0, false);
+// Drop the outer composite-page <div> and its closing tag
+const container = body;
+walk(balanced(container), 0, true);
 const seen = new Set();
 for (const b of blocks) { if (seen.has(b.id)) b.id = `blk-${String(++seq).padStart(5, '0')}`; seen.add(b.id); }
 const titleId = `title-${slug}`;
