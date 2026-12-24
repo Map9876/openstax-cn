@@ -1,0 +1,599 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "2-4-truth-tables-for-the-conditional-and-biconditional",
+  "title": {
+    "en": "2.4 Truth Tables for the Conditional and Biconditional",
+    "zh": "2.4 条件命题与双条件命题的真值表"
+  },
+  "chapter": "",
+  "chapter_title": "2 Logic",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/2-4-truth-tables-for-the-conditional-and-biconditional",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-2-4-truth-tables-for-the-conditional-and-biconditional",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.4 Truth Tables for the Conditional and Biconditional</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.4 条件命题与双条件命题的真值表</span></h2>",
+      "text_en": " 2.4 Truth Tables for the Conditional and Biconditional",
+      "text_zh": "2.4 条件命题与双条件命题的真值表"
+    },
+    {
+      "id": "page_461e16d4-3f6a-4430-86ab-578e2035da57_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_461e16d4-3f6a-4430-86ab-578e2035da57_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Truth Tables for the Conditional and Biconditional</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_461e16d4-3f6a-4430-86ab-578e2035da57_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.4</span> <span class=\"os-divider\"> </span> <span data-type=\"\" itemprop=\"\" class=\"os-text\">条件命题与双条件命题的真值表</span></h2>",
+      "text_en": "2.4 Truth Tables for the Conditional and Biconditional",
+      "text_zh": "2.4 条件命题与双条件命题的真值表"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A laptop screen shows coding.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A laptop screen shows coding.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/92f8ac1090d3c8650de8b38f2132af9b3801566c\" data-media-type=\"image/jpg\" alt=\"A laptop screen shows coding.\" width=\"800\" height=\"600\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/92f8ac1090d3c8650de8b38f2132af9b3801566c\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">If-then statements use logic to execute directions. (credit: “Coding” by Carlos Varela/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A laptop screen shows coding.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A laptop screen shows coding.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/92f8ac1090d3c8650de8b38f2132af9b3801566c\" data-media-type=\"image/jpg\" alt=\"A laptop screen shows coding.\" width=\"800\" height=\"600\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/92f8ac1090d3c8650de8b38f2132af9b3801566c\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">“如果……那么”语句利用逻辑来执行指令。（来源：Carlos Varela/Flickr 作品“Coding”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 2.10 If-then statements use logic to execute directions. (credit: “Coding” by Carlos Varela/Flickr, CC BY 2.0)",
+      "text_zh": "图 2.10 “如果……那么”语句利用逻辑来执行指令。（来源：Carlos Varela/Flickr 作品“Coding”，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\">\n      <li>Use and apply the conditional to construct a truth table.</li>\n      <li>Use and apply the biconditional to construct a truth table.</li>\n      <li>Use truth tables to determine the validity of conditional and biconditional statements.</li></ol>",
+      "zh": "<ol id=\"list-00001\">\n      <li>使用并应用条件命题构造真值表。</li>\n      <li>使用并应用双条件命题构造真值表。</li>\n      <li>用真值表判断条件命题与双条件命题的有效性。</li></ol>",
+      "text_en": "Use and apply the conditional to construct a truth table. Use and apply the biconditional to construct a truth table. Use truth tables to determine the validity of conditional and biconditional statements.",
+      "text_zh": "使用并应用条件命题构造真值表。 使用并应用双条件命题构造真值表。 用真值表判断条件命题与双条件命题的有效性。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Computer languages use if-then or if-then-else statements as decision statements:</p>",
+      "zh": "<p id=\"para-00002\">计算机语言使用 if-then 或 if-then-else 语句作为决策语句：</p>",
+      "text_en": "Computer languages use if-then or if-then-else statements as decision statements:",
+      "text_zh": "计算机语言使用 if-then 或 if-then-else 语句作为决策语句："
+    },
+    {
+      "id": "list-00010",
+      "tag": "ul",
+      "en": "<ul id=\"list-00010\">\n      <li><em data-effect=\"italics\">If</em> the hypothesis is true, <em data-effect=\"italics\">then</em> do something.</li>\n      <li>Or, <em data-effect=\"italics\">if</em> the hypothesis is true, <em data-effect=\"italics\">then</em> do something; else do something else.</li></ul>",
+      "zh": "<ul id=\"list-00010\">\n      <li><em data-effect=\"italics\">如果</em>假设为真，<em data-effect=\"italics\">那么</em>执行某操作。</li>\n      <li>或者，<em data-effect=\"italics\">如果</em>假设为真，<em data-effect=\"italics\">那么</em>执行某操作；否则执行另一操作。</li></ul>",
+      "text_en": "If the hypothesis is true, then do something. Or, if the hypothesis is true, then do something; else do something else.",
+      "text_zh": "如果 假设为真， 那么 执行某操作。 或者， 如果 假设为真， 那么 执行某操作；否则执行另一操作。"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">For example, the following representation of computer code creates an if-then-else decision statement:</p>",
+      "zh": "<p id=\"para-00005\">例如，下面这段计算机代码表示的是一个 if-then-else 决策语句：</p>",
+      "text_en": "For example, the following representation of computer code creates an if-then-else decision statement:",
+      "text_zh": "例如，下面这段计算机代码表示的是一个 if-then-else 决策语句："
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Check value of variable <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>i</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>i</mi></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00006\">检查变量 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>i</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>i</mi></annotation-xml></semantics></math></span> 的值。</p>",
+      "text_en": "Check value of variable i i .",
+      "text_zh": "检查变量 i i 的值。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>, then print \"Hello, World!\" else print \"Goodbye\".</p>",
+      "zh": "<p id=\"para-00010\">如果 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span>，则输出 \"Hello, World!\"，否则输出 \"Goodbye\"。</p>",
+      "text_en": "If i &lt; 1 i &lt; 1 , then print \"Hello, World!\" else print \"Goodbye\".",
+      "text_zh": "如果 i &lt; 1 i &lt; 1 ，则输出 \"Hello, World!\"，否则输出 \"Goodbye\"。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">In this imaginary program, the if-then statement evaluates and acts on the value of the variable <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>i</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>i</mi></annotation-xml></semantics></math></span>. For instance, if <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow></annotation-xml></semantics></math></span>, the program would consider the statement <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> as true and “Hello, World!” would appear on the computer screen. If instead, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>=</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>=</mo><mn>3</mn></mrow></annotation-xml></semantics></math></span>, the program would consider the statement <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> as false (because 3 is greater than 1), and print “Goodbye” on the screen.</p>",
+      "zh": "<p id=\"para-00007\">在这个假想程序中，if-then 语句会求值并依据变量 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>i</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>i</mi></annotation-xml></semantics></math></span> 的值采取行动。例如，若 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow></annotation-xml></semantics></math></span>，则 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> 为真，屏幕上打印 \"Hello, World!\"；若 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>=</mo><mn>3</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>=</mo><mn>3</mn></mrow></annotation-xml></semantics></math></span>，程序把 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>i</mi><mo>&lt;</mo><mn>1</mn></mrow></annotation-xml></semantics></math></span> 判为假（因为 3 大于 1），屏幕上打印 \"Goodbye\"。</p>",
+      "text_en": "In this imaginary program, the if-then statement evaluates and acts on the value of the variable i i . For instance, if i = 0 i = 0 , the program would consider the statement i &lt; 1 i &lt; 1 as true and “Hello, World!” would appear on the computer screen. If instead, i = 3 i = 3 , the program would consider the statement i &lt; 1 i &lt; 1 as false (because 3 is greater than 1), and print “Goodbye” on the screen.",
+      "text_zh": "在这个假想程序中，if-then 语句会求值并依据变量 i i 的值采取行动。例如，若 i = 0 i = 0 ，则 i &lt; 1 i &lt; 1 为真，屏幕上打印 \"Hello, World!\"；若 i = 3 i = 3 ，程序把 i &lt; 1 i &lt; 1 判为假（因为 3 大于 1），屏幕上打印 \"Goodbye\"。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">In this section, we will apply similar reasoning without the use of computer programs.</p>",
+      "zh": "<p id=\"para-00008\">本节将运用类似的推理，但无需借助计算机程序。</p>",
+      "text_en": "In this section, we will apply similar reasoning without the use of computer programs.",
+      "text_zh": "本节将运用类似的推理，但无需借助计算机程序。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">The Countess of Lovelace, Ada Lovelace, is credited with writing the first computer program. She wrote an algorithm to work with Charles Babbage’s Analytical Engine that could compute the Bernoulli numbers in 1843. In doing so, she became the first person to write a program for a machine that would produce more than just a simple calculation. The computer programming language ADA is named after her.</p>",
+      "zh": "<p id=\"para-00016\">洛夫莱斯伯爵夫人阿达·洛夫莱斯（Ada Lovelace）被誉为编写了第一个计算机程序的人。1843 年，她为查尔斯·巴贝奇的分析机编写了计算伯努利数的算法。由此，她成为第一位为能完成简单计算以外任务的机器编写程序的人。计算机编程语言 ADA 即以她的名字命名。</p>",
+      "text_en": "The Countess of Lovelace, Ada Lovelace, is credited with writing the first computer program. She wrote an algorithm to work with Charles Babbage’s Analytical Engine that could compute the Bernoulli numbers in 1843. In doing so, she became the first person to write a program for a machine that would produce more than just a simple calculation. The computer programming language ADA is named after her.",
+      "text_zh": "洛夫莱斯伯爵夫人阿达·洛夫莱斯（Ada Lovelace）被誉为编写了第一个计算机程序的人。1843 年，她为查尔斯·巴贝奇的分析机编写了计算伯努利数的算法。由此，她成为第一位为能完成简单计算以外任务的机器编写程序的人。计算机编程语言 ADA 即以她的名字命名。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Use and Apply the Conditional to Construct a Truth Table</h3>",
+      "zh": "<h3 data-type=\"title\">使用并应用条件命题构造真值表</h3>",
+      "text_en": "Use and Apply the Conditional to Construct a Truth Table",
+      "text_zh": "使用并应用条件命题构造真值表"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">A <span data-type=\"term\" id=\"term-00001\" group-by=\"c\">conditional</span> is a logical statement of the form if <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>, then <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>. The conditional statement in logic is a promise or contract. The only time the conditional, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> is false is when the contract or promise is broken.</p>",
+      "zh": "<p id=\"para-00019\"><span data-type=\"term\" id=\"term-00001\" group-by=\"c\">条件命题</span>是形如“如果 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>，那么 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>”的逻辑命题。逻辑中的条件命题是一种承诺或契约：只有在承诺或契约被违背时，条件命题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> 才为假。</p>",
+      "text_en": "A conditional is a logical statement of the form if p p , then q q . The conditional statement in logic is a promise or contract. The only time the conditional, p → q , p → q , is false is when the contract or promise is broken.",
+      "text_zh": "条件命题 是形如“如果 p p ，那么 q q ”的逻辑命题。逻辑中的条件命题是一种承诺或契约：只有在承诺或契约被违背时，条件命题 p → q , p → q , 才为假。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">For example, consider the following scenario. A child’s parent says, “If you do your homework, then you can play your video games.” The child really wants to play their video games, so they get started right away, finish within an hour, and then show their parent the completed homework. The parent thanks the child for doing a great job on their homework and allows them to play video games. Both the parent and child are happy. The contract was satisfied; true implies true is true.</p>",
+      "zh": "<p id=\"para-00003\">举例来说，孩子的家长说：“如果你做完作业，就可以玩电子游戏。”孩子很想玩游戏，于是马上动手，一小时内做完并向家长展示完成的作业。家长称赞孩子作业做得好，并允许他玩游戏，双方都很高兴。契约得到履行：真蕴涵真为真。</p>",
+      "text_en": "For example, consider the following scenario. A child’s parent says, “If you do your homework, then you can play your video games.” The child really wants to play their video games, so they get started right away, finish within an hour, and then show their parent the completed homework. The parent thanks the child for doing a great job on their homework and allows them to play video games. Both the parent and child are happy. The contract was satisfied; true implies true is true.",
+      "text_zh": "举例来说，孩子的家长说：“如果你做完作业，就可以玩电子游戏。”孩子很想玩游戏，于是马上动手，一小时内做完并向家长展示完成的作业。家长称赞孩子作业做得好，并允许他玩游戏，双方都很高兴。契约得到履行：真蕴涵真为真。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Now, suppose the child does not start their homework right away, and then struggles to complete it. They eventually finish and show it to their parent. The parent again thanks the child for completing their homework, but then informs the child that it is too late in the evening to play video games, and that they must begin to get ready for bed. Now, the child is really upset. They held up their part of the contract, but they did not receive the promised reward. The contract was broken; true implies false is false.</p>",
+      "zh": "<p id=\"para-00004\">现在假设孩子没有马上开始做作业，后来才吃力地完成，最终给家长看。家长再次感谢孩子完成作业，但告知天色已晚，必须准备睡觉，不能玩游戏了。孩子非常沮丧：他履行了自己那部分契约，却没有得到许诺的奖励。契约被打破：真蕴涵假为假。</p>",
+      "text_en": "Now, suppose the child does not start their homework right away, and then struggles to complete it. They eventually finish and show it to their parent. The parent again thanks the child for completing their homework, but then informs the child that it is too late in the evening to play video games, and that they must begin to get ready for bed. Now, the child is really upset. They held up their part of the contract, but they did not receive the promised reward. The contract was broken; true implies false is false.",
+      "text_zh": "现在假设孩子没有马上开始做作业，后来才吃力地完成，最终给家长看。家长再次感谢孩子完成作业，但告知天色已晚，必须准备睡觉，不能玩游戏了。孩子非常沮丧：他履行了自己那部分契约，却没有得到许诺的奖励。契约被打破：真蕴涵假为假。"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">So, what happens if the child does not do their homework? In this case, the hypothesis is false. No contract has been entered, therefore, no contract can be broken. If the conclusion is false, the child does not get to play video games and might not be happy, but this outcome is expected because the child did not complete their end of the bargain. They did not complete their homework. False implies false is true. The last option is not as intuitive. If the parent lets the child play video games, even if they did not do their homework, neither parent nor child are going to be upset. False implies true is true.</p>",
+      "zh": "<p id=\"para-00020\">那么，如果孩子没做作业会怎样？此时假设为假，根本没有订立契约，因此也谈不上违背契约。若结论为假，孩子不能玩游戏、可能不高兴，但这是预料之中的结果，因为他没有完成自己那一方的约定——没做作业。假蕴涵假为真。最后一种情形不太直观：即便孩子没做作业，家长仍让他玩游戏，家长和孩子都不会不高兴。假蕴涵真也为真。</p>",
+      "text_en": "So, what happens if the child does not do their homework? In this case, the hypothesis is false. No contract has been entered, therefore, no contract can be broken. If the conclusion is false, the child does not get to play video games and might not be happy, but this outcome is expected because the child did not complete their end of the bargain. They did not complete their homework. False implies false is true. The last option is not as intuitive. If the parent lets the child play video games, even if they did not do their homework, neither parent nor child are going to be upset. False implies true is true.",
+      "text_zh": "那么，如果孩子没做作业会怎样？此时假设为假，根本没有订立契约，因此也谈不上违背契约。若结论为假，孩子不能玩游戏、可能不高兴，但这是预料之中的结果，因为他没有完成自己那一方的约定——没做作业。假蕴涵假为真。最后一种情形不太直观：即便孩子没做作业，家长仍让他玩游戏，家长和孩子都不会不高兴。假蕴涵真也为真。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">The truth table for the conditional statement below summarizes these results.</p>",
+      "zh": "<p id=\"para-00009\">下面的条件命题真值表总结了这些结果。</p>",
+      "text_en": "The truth table for the conditional statement below summarizes these results.",
+      "text_zh": "下面的条件命题真值表总结了这些结果。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constructing Truth Tables for Conditional Statements</h4>",
+      "zh": "<h4 data-type=\"title\">构造条件命题的真值表</h4>",
+      "text_en": "Constructing Truth Tables for Conditional Statements",
+      "text_zh": "构造条件命题的真值表"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Assume both of the following statements are true: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>: My sibling washed the dishes, and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>: My parents paid them $5.00. Create a truth table to determine the truth value of each of the following conditional statements.</p>",
+      "zh": "<p id=\"para-00024\">假设以下两个命题都为真：<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>：我的兄弟姐妹洗了碗，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>：我父母付给他/她 5.00 美元。构造真值表，确定下列每个条件命题的真值。</p>",
+      "text_en": "Assume both of the following statements are true: p p : My sibling washed the dishes, and q q : My parents paid them $5.00. Create a truth table to determine the truth value of each of the following conditional statements.",
+      "text_zh": "假设以下两个命题都为真： p p ：我的兄弟姐妹洗了碗， q q ：我父母付给他/她 5.00 美元。构造真值表，确定下列每个条件命题的真值。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>→</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>→</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>→</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>→</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "p → q p → q p → ~ q p → ~ q ~ p → q ~ p → q",
+      "text_zh": "p → q p → q p → ~ q p → ~ q ~ p → q ~ p → q"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining Validity of Conditional Statements</h4>",
+      "zh": "<h4 data-type=\"title\">判断条件命题的有效性</h4>",
+      "text_en": "Determining Validity of Conditional Statements",
+      "text_zh": "判断条件命题的有效性"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">Construct a truth table to analyze all possible outcomes for each of the following statements then determine whether they are valid.</p>",
+      "zh": "<p id=\"para-00026\">构造真值表分析下列每个命题的所有可能结果，再判断它们是否有效。</p>",
+      "text_en": "Construct a truth table to analyze all possible outcomes for each of the following statements then determine whether they are valid.",
+      "text_zh": "构造真值表分析下列每个命题的所有可能结果，再判断它们是否有效。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "p ∧ q → ~ q p ∧ q → ~ q p → ~ p ∨ q p → ~ p ∨ q",
+      "text_zh": "p ∧ q → ~ q p ∧ q → ~ q p → ~ p ∨ q p → ~ p ∨ q"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Use and Apply the Biconditional to Construct a Truth Table</h3>",
+      "zh": "<h3 data-type=\"title\">使用并应用双条件命题构造真值表</h3>",
+      "text_en": "Use and Apply the Biconditional to Construct a Truth Table",
+      "text_zh": "使用并应用双条件命题构造真值表"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">The biconditional, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></annotation-xml></semantics></math></span>, is a two way contract; it is equivalent to the statement <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mo>∧</mo><mrow><mo>(</mo><mrow><mi>q</mi><mo>→</mo><mi>p</mi></mrow><mo>)</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mo>∧</mo><mrow><mo>(</mo><mrow><mi>q</mi><mo>→</mo><mi>p</mi></mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> A biconditional statement, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mi>q</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mi>q</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> is true whenever the truth value of the hypothesis matches the truth value of the conclusion, otherwise it is false.</p>",
+      "zh": "<p id=\"para-00028\">双条件命题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></annotation-xml></semantics></math></span> 是双向契约，等价于命题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mo>∧</mo><mrow><mo>(</mo><mrow><mi>q</mi><mo>→</mo><mi>p</mi></mrow><mo>)</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mo>∧</mo><mrow><mo>(</mo><mrow><mi>q</mi><mo>→</mo><mi>p</mi></mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span>。双条件命题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mi>q</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mi>q</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> 在假设与结论真值相同时为真，否则为假。</p>",
+      "text_en": "The biconditional, p ↔ q p ↔ q , is a two way contract; it is equivalent to the statement ( p → q ) ∧ ( q → p ) . ( p → q ) ∧ ( q → p ) . A biconditional statement, p ↔ q , p ↔ q , is true whenever the truth value of the hypothesis matches the truth value of the conclusion, otherwise it is false.",
+      "text_zh": "双条件命题 p ↔ q p ↔ q 是双向契约，等价于命题 ( p → q ) ∧ ( q → p ) . ( p → q ) ∧ ( q → p ) . 。双条件命题 p ↔ q , p ↔ q , 在假设与结论真值相同时为真，否则为假。"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">The truth table for the biconditional is summarized below.</p>",
+      "zh": "<p id=\"para-00033\">双条件命题的真值表总结如下。</p>",
+      "text_en": "The truth table for the biconditional is summarized below.",
+      "text_zh": "双条件命题的真值表总结如下。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constructing Truth Tables for Biconditional Statements</h4>",
+      "zh": "<h4 data-type=\"title\">构造双条件命题的真值表</h4>",
+      "text_en": "Constructing Truth Tables for Biconditional Statements",
+      "text_zh": "构造双条件命题的真值表"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Assume both of the following statements are true: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>: The plumber fixed the leak, and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>: The homeowner paid the plumber $150.00. Create a truth table to determine the truth value of each of the following biconditional statements.</p>",
+      "zh": "<p id=\"para-00035\">假设以下两个命题都为真：<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>：水管工修好了漏水，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>：房主付给水管工 150.00 美元。构造真值表，确定下列每个双条件命题的真值。</p>",
+      "text_en": "Assume both of the following statements are true: p p : The plumber fixed the leak, and q q : The homeowner paid the plumber $150.00. Create a truth table to determine the truth value of each of the following biconditional statements.",
+      "text_zh": "假设以下两个命题都为真： p p ：水管工修好了漏水， q q ：房主付给水管工 150.00 美元。构造真值表，确定下列每个双条件命题的真值。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>↔</mo><mtext> </mtext><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "p ↔ q p ↔ q p ↔ ~ q p ↔ ~ q ~ p ↔ ~ q ~ p ↔ ~ q",
+      "text_zh": "p ↔ q p ↔ q p ↔ ~ q p ↔ ~ q ~ p ↔ ~ q ~ p ↔ ~ q"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining Validity of Biconditional Statements</h4>",
+      "zh": "<h4 data-type=\"title\">判断双条件命题的有效性</h4>",
+      "text_en": "Determining Validity of Biconditional Statements",
+      "text_zh": "判断双条件命题的有效性"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">Construct a truth table to analyze all possible outcomes for each of the following statements, then determine whether they are valid.</p>",
+      "zh": "<p id=\"para-00039\">构造真值表分析下列每个命题的所有可能结果，再判断它们是否有效。</p>",
+      "text_en": "Construct a truth table to analyze all possible outcomes for each of the following statements, then determine whether they are valid.",
+      "text_zh": "构造真值表分析下列每个命题的所有可能结果，再判断它们是否有效。"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∨</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∨</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>p</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>p</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>r</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>r</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00008\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∨</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∨</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>p</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>→</mo><mi>q</mi><mo>↔</mo><mo>~</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>p</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>r</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi><mo>→</mo><mo>~</mo><mi>r</mi><mo>↔</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "p ∧ q ↔ p ∧ ~ q p ∧ q ↔ p ∧ ~ q p ∨ q ↔ ~ p ∨ q p ∨ q ↔ ~ p ∨ q p → q ↔ ~ q → ~ p p → q ↔ ~ q → ~ p p ∧ q → ~ r ↔ p ∧ q ∧ r p ∧ q → ~ r ↔ p ∧ q ∧ r",
+      "text_zh": "p ∧ q ↔ p ∧ ~ q p ∧ q ↔ p ∧ ~ q p ∨ q ↔ ~ p ∨ q p ∨ q ↔ ~ p ∨ q p → q ↔ ~ q → ~ p p → q ↔ ~ q → ~ p p ∧ q → ~ r ↔ p ∧ q ∧ r p ∧ q → ~ r ↔ p ∧ q ∧ r"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">In logic, a conditional statement can be thought of as a _____________.</div>",
+      "zh": "<div data-type=\"question-stem\">在逻辑中，条件命题可理解为一种 _____________。</div>",
+      "text_en": "In logic, a conditional statement can be thought of as a _____________.",
+      "text_zh": "在逻辑中，条件命题可理解为一种 _____________。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If the hypothesis, <math alttext=\"p\">\n  <mi>p</mi>\n</math>, of a conditional statement is true, the _____, <math alttext=\"q\">\n  <mi>q</mi>\n</math>, must also be true for the conditional statement <math alttext=\"p \\to q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math> to be true.</div>",
+      "zh": "<div data-type=\"question-stem\">若条件命题的假设 <math alttext=\"p\"> <mi>p</mi> </math> 为真，则要使条件命题 <math alttext=\"p \\to q\"> <mi>p</mi> <mo stretchy=\"false\">→<!-- &#8594; --></mo> <mi>q</mi> </math> 为真，_____ <math alttext=\"q\"> <mi>q</mi> </math> 也必须为真。</div>",
+      "text_en": "If the hypothesis, p , of a conditional statement is true, the _____, q , must also be true for the conditional statement p → q to be true.",
+      "text_zh": "若条件命题的假设 p 为真，则要使条件命题 p → q 为真，_____ q 也必须为真。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If the ______________ of a conditional statement is false, the conditional statement is true.</div>",
+      "zh": "<div data-type=\"question-stem\">若条件命题的 ______________ 为假，则该条件命题为真。</div>",
+      "text_en": "If the ______________ of a conditional statement is false, the conditional statement is true.",
+      "text_zh": "若条件命题的 ______________ 为假，则该条件命题为真。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The symbolic form of the _____________________ statement is <math alttext=\"p \\leftrightarrow q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mi>q</mi>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\">_____________________ 命题的符号形式是 <math alttext=\"p \\leftrightarrow q\"> <mi>p</mi> <mo stretchy=\"false\">↔<!-- &#8596; --></mo> <mi>q</mi> </math>。</div>",
+      "text_en": "The symbolic form of the _____________________ statement is p ↔ q .",
+      "text_zh": "_____________________ 命题的符号形式是 p ↔ q 。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The _____________________ statement is equivalent to the statement <math alttext=\"(p \\to q) \\wedge \\left( {q \\to p} \\right).\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∧<!-- &#8743; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>q</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>p</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>.</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\">_____________________ 命题等价于 <math alttext=\"(p \\to q) \\wedge \\left( {q \\to p} \\right).\"> <mo stretchy=\"false\">(</mo> <mi>p</mi> <mo stretchy=\"false\">→<!-- &#8594; --></mo> <mi>q</mi> <mo stretchy=\"false\">)</mo> <mo>∧<!-- &#8743; --></mo> <mrow> <mo>(</mo> <mrow class=\"MJX-TeXAtom-ORD\"> <mi>q</mi> <mo stretchy=\"false\">→<!-- &#8594; --></mo> <mi>p</mi> </mrow> <mo>)</mo> </mrow> <mo>.</mo> </math></div>",
+      "text_en": "The _____________________ statement is equivalent to the statement ( p → q ) ∧ ( q → p ) .",
+      "text_zh": "_____________________ 命题等价于 ( p → q ) ∧ ( q → p ) ."
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"p\">\n  <mi>p</mi>\n</math> if and only if <math alttext=\"q\">\n  <mi>q</mi>\n</math> is ____________ whenever the truth value of <math alttext=\"p\">\n  <mi>p</mi>\n</math> matches the truth value of <math alttext=\"q\">\n  <mi>q</mi>\n</math>, otherwise it is false.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p\"> <mi>p</mi> </math> 当且仅当 <math alttext=\"q\"> <mi>q</mi> </math> 在 <math alttext=\"p\"> <mi>p</mi> </math> 的真值与 <math alttext=\"q\"> <mi>q</mi> </math> 的真值相同时为 ____________，否则为假。</div>",
+      "text_en": "p if and only if q is ____________ whenever the truth value of p matches the truth value of q , otherwise it is false.",
+      "text_zh": "p 当且仅当 q 在 p 的真值与 q 的真值相同时为 ____________，否则为假。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 2.4 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\"><span class=\"os-text\">2.4 节习题</span></h3>",
+      "text_en": "Section 2.4 Exercises",
+      "text_zh": "2.4 节习题"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\to q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\to q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q ~ p ~ p → q T T",
+      "text_zh": "p q ~ p ~ p → q T T"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\to \\text{~}q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\to \\text{~}q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q ~ q p → ~ q T T",
+      "text_zh": "p q ~ q p → ~ q T T"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\leftrightarrow q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\leftrightarrow q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q ~ p ~ p ↔ q F T",
+      "text_zh": "p q ~ p ~ p ↔ q F T"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\leftrightarrow \\text{~}q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\leftrightarrow \\text{~}q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q ~ q p ↔ ~ q F T",
+      "text_zh": "p q ~ q p ↔ ~ q F T"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\to r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\to r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q r ~ p ~ p ∧ q ( ~ p ∧ q ) → r F T F",
+      "text_zh": "p q r ~ p ~ p ∧ q ( ~ p ∧ q ) → r F T F"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\to \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\to \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q r ~ p ~ r ~ p ∧ q ( ~ p ∧ q ) → ~ r F F F",
+      "text_zh": "p q r ~ p ~ r ~ p ∧ q ( ~ p ∧ q ) → ~ r F F F"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee q) \\leftrightarrow \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee q) \\leftrightarrow \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q r ~ p ~ r ~ p ∨ q ( ~ p ∨ q ) ↔ ~ r F F F",
+      "text_zh": "p q r ~ p ~ r ~ p ∨ q ( ~ p ∨ q ) ↔ ~ r F F F"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\leftrightarrow \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\leftrightarrow \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q r ~ p ~ r ~ p ∧ q ( ~ p ∧ q ) ↔ ~ r T F F",
+      "text_zh": "p q r ~ p ~ r ~ p ∧ q ( ~ p ∧ q ) ↔ ~ r T F F"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\to \\text{~}r\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee r) \\leftrightarrow \\left( {p \\to \\text{~}r} \\right)\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\to \\text{~}r\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee r) \\leftrightarrow \\left( {p \\to \\text{~}r} \\right)\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q r ~ p ~ r ~ p ∨ r p → ~ r ( ~ p ∨ r ) ↔ ( p → ~ r ) F F F",
+      "text_zh": "p q r ~ p ~ r ~ p ∨ r p → ~ r ( ~ p ∨ r ) ↔ ( p → ~ r ) F F F"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\to \\text{~}r\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\leftrightarrow \\left( {p \\to \\text{~}r} \\right)\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"p \\to \\text{~}r\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\leftrightarrow \\left( {p \\to \\text{~}r} \\right)\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "text_en": "p q r ~ p ~ r ~ p ∧ q p → ~ r ( ~ p ∧ q ) ↔ ( p → ~ r ) T T T",
+      "text_zh": "p q r ~ p ~ r ~ p ∧ q p → ~ r ( ~ p ∧ q ) ↔ ( p → ~ r ) T T T"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Giacomo works with Faheem, then Faheem is not a software engineer.</div>",
+      "zh": "<div data-type=\"question-stem\">如果贾科莫与法希姆一起工作，那么法希姆不是软件工程师。</div>",
+      "text_en": "If Giacomo works with Faheem, then Faheem is not a software engineer.",
+      "text_zh": "如果贾科莫与法希姆一起工作，那么法希姆不是软件工程师。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If the software application  was not completed on time, then Ann is not a project manager.</div>",
+      "zh": "<div data-type=\"question-stem\">如果软件应用没有按时完成，那么安不是项目经理。</div>",
+      "text_en": "If the software application was not completed on time, then Ann is not a project manager.",
+      "text_zh": "如果软件应用没有按时完成，那么安不是项目经理。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The software application was completed on time if and only if Giacomo worked with Faheem.</div>",
+      "zh": "<div data-type=\"question-stem\">软件应用按时完成，当且仅当贾科莫与法希姆一起工作过。</div>",
+      "text_en": "The software application was completed on time if and only if Giacomo worked with Faheem.",
+      "text_zh": "软件应用按时完成，当且仅当贾科莫与法希姆一起工作过。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Ann is not a project manager if and only if Faheem is a software engineer.</div>",
+      "zh": "<div data-type=\"question-stem\">安不是项目经理，当且仅当法希姆是软件工程师。</div>",
+      "text_en": "Ann is not a project manager if and only if Faheem is a software engineer.",
+      "text_zh": "安不是项目经理，当且仅当法希姆是软件工程师。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If the software application was completed on time, then Ann is a project manager, but Faheem is not a software engineer.</div>",
+      "zh": "<div data-type=\"question-stem\">如果软件应用按时完成，那么安是项目经理，但法希姆不是软件工程师。</div>",
+      "text_en": "If the software application was completed on time, then Ann is a project manager, but Faheem is not a software engineer.",
+      "text_zh": "如果软件应用按时完成，那么安是项目经理，但法希姆不是软件工程师。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Giacomo works with Faheem and Ann is a project manager, then the software application was completed on time.</div>",
+      "zh": "<div data-type=\"question-stem\">如果贾科莫与法希姆一起工作且安是项目经理，那么软件应用按时完成。</div>",
+      "text_en": "If Giacomo works with Faheem and Ann is a project manager, then the software application was completed on time.",
+      "text_zh": "如果贾科莫与法希姆一起工作且安是项目经理，那么软件应用按时完成。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The software application was not completed on time if and only if Faheem is a software engineer or Giacomo did not work with Faheem.</div>",
+      "zh": "<div data-type=\"question-stem\">软件应用没有按时完成，当且仅当法希姆是软件工程师或贾科莫没有与法希姆一起工作。</div>",
+      "text_en": "The software application was not completed on time if and only if Faheem is a software engineer or Giacomo did not work with Faheem.",
+      "text_zh": "软件应用没有按时完成，当且仅当法希姆是软件工程师或贾科莫没有与法希姆一起工作。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Faheem is a software engineer or Ann is not a project manager if and only if Giacomo did not work with Faheem and the software application was completed on time.</div>",
+      "zh": "<div data-type=\"question-stem\">法希姆是软件工程师或安不是项目经理，当且仅当贾科莫没有与法希姆一起工作且软件应用按时完成。</div>",
+      "text_en": "Faheem is a software engineer or Ann is not a project manager if and only if Giacomo did not work with Faheem and the software application was completed on time.",
+      "text_zh": "法希姆是软件工程师或安不是项目经理，当且仅当贾科莫没有与法希姆一起工作且软件应用按时完成。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Ann is a project manager implies Faheem is a software engineer if and only if the software application was completed on time implies Giacomo worked with Faheem.</div>",
+      "zh": "<div data-type=\"question-stem\">\\“安是项目经理蕴涵法希姆是软件工程师\\”当且仅当\\“软件应用按时完成蕴涵贾科莫与法希姆一起工作过\\”。</div>",
+      "text_en": "Ann is a project manager implies Faheem is a software engineer if and only if the software application was completed on time implies Giacomo worked with Faheem.",
+      "text_zh": "\\“安是项目经理蕴涵法希姆是软件工程师\\”当且仅当\\“软件应用按时完成蕴涵贾科莫与法希姆一起工作过\\”。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Giacomo did not work with Faheem implies that the software application was not completed on time, then Ann was not the project manager.</div>",
+      "zh": "<div data-type=\"question-stem\">如果\\“贾科莫没有与法希姆一起工作蕴涵软件应用没有按时完成\\”，那么安不是项目经理。</div>",
+      "text_en": "If Giacomo did not work with Faheem implies that the software application was not completed on time, then Ann was not the project manager.",
+      "text_zh": "如果\\“贾科莫没有与法希姆一起工作蕴涵软件应用没有按时完成\\”，那么安不是项目经理。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee \\text{~}q \\to q\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee \\text{~}q \\to q\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∨ ~ q → q",
+      "text_zh": "p ∨ ~ q → q"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}q \\to p \\wedge \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}q \\to p \\wedge \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ q → p ∧ ~ q",
+      "text_zh": "~ q → p ∧ ~ q"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {p \\to q} \\right) \\leftrightarrow q\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\left( {p \\to q} \\right) \\leftrightarrow q\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "( p → q ) ↔ q",
+      "text_zh": "( p → q ) ↔ q"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {p \\to q} \\right) \\leftrightarrow p\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\left( {p \\to q} \\right) \\leftrightarrow p\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "( p → q ) ↔ p",
+      "text_zh": "( p → q ) ↔ p"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\vee q) \\leftrightarrow \\left( {\\text{~}p \\wedge \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\vee q) \\leftrightarrow \\left( {\\text{~}p \\wedge \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "text_en": "~ ( p ∨ q ) ↔ ( ~ p ∧ ~ q )",
+      "text_zh": "~ ( p ∨ q ) ↔ ( ~ p ∧ ~ q )"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {p \\to q} \\right) \\wedge p \\to q\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\left( {p \\to q} \\right) \\wedge p \\to q\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "( p → q ) ∧ p → q",
+      "text_zh": "( p → q ) ∧ p → q"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\to q \\to r\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\to q \\to r\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "p → q → r",
+      "text_zh": "p → q → r"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\left( {p \\to q} \\right) \\wedge \\left( {q \\to r} \\right) \\leftrightarrow \\left( {p \\to r} \\right)\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∧<!-- &#8743; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>q</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\left( {p \\to q} \\right) \\wedge \\left( {q \\to r} \\right) \\leftrightarrow \\left( {p \\to r} \\right)\">\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∧<!-- &#8743; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>q</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "text_en": "( p → q ) ∧ ( q → r ) ↔ ( p → r )",
+      "text_zh": "( p → q ) ∧ ( q → r ) ↔ ( p → r )"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee (q \\wedge r) \\leftrightarrow \\left( {p \\vee q} \\right) \\wedge \\left( {p \\vee r} \\right)\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∧<!-- &#8743; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee (q \\wedge r) \\leftrightarrow \\left( {p \\vee q} \\right) \\wedge \\left( {p \\vee r} \\right)\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∧<!-- &#8743; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "text_en": "p ∨ ( q ∧ r ) ↔ ( p ∨ q ) ∧ ( p ∨ r )",
+      "text_zh": "p ∨ ( q ∧ r ) ↔ ( p ∨ q ) ∧ ( p ∨ r )"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee \\left( {q \\vee r} \\right) \\leftrightarrow \\left( {p \\vee q} \\right) \\vee r\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>q</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee \\left( {q \\vee r} \\right) \\leftrightarrow \\left( {p \\vee q} \\right) \\vee r\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>q</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo stretchy=\"false\">↔<!-- &#8596; --></mo>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "p ∨ ( q ∨ r ) ↔ ( p ∨ q ) ∨ r",
+      "text_zh": "p ∨ ( q ∨ r ) ↔ ( p ∨ q ) ∨ r"
+    }
+  ]
+}

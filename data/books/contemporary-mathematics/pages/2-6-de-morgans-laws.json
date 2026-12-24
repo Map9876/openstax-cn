@@ -1,0 +1,711 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "2-6-de-morgans-laws",
+  "title": {
+    "en": "2.6 De Morgan’s Laws",
+    "zh": "2.6 德摩根律"
+  },
+  "chapter": "",
+  "chapter_title": "2 Logic",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/2-6-de-morgans-laws",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-2-6-de-morgans-laws",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.6 De Morgan’s Laws</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.6 德摩根律</span></h2>",
+      "text_en": " 2.6 De Morgan’s Laws",
+      "text_zh": "2.6 德摩根律"
+    },
+    {
+      "id": "page_a9a212bb-83fa-4aca-b45d-ce584bb1f7bd_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_a9a212bb-83fa-4aca-b45d-ce584bb1f7bd_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">De Morgan’s Laws</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_a9a212bb-83fa-4aca-b45d-ce584bb1f7bd_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.6</span> <span class=\"os-divider\"> </span> <span data-type=\"\" itemprop=\"\" class=\"os-text\">德摩根律</span></h2>",
+      "text_en": "2.6 De Morgan’s Laws",
+      "text_zh": "2.6 德摩根律"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n   <span data-type=\"media\" data-alt=\"A landscape view of a bridge built over a body of water.\">\n   <button type=\"button\" aria-label=\"Click to enlarge image of A landscape view of a bridge built over a body of water.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/99072e83ce8c1b3050d50448fcee23f965425403\" data-media-type=\"image/jpg\" alt=\"A landscape view of a bridge built over a body of water.\" width=\"1300\" height=\"556\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/99072e83ce8c1b3050d50448fcee23f965425403\"></button>\n   </span>\n   \n   <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">De Morgan’s Laws were key to the rise of logical mathematical expression and helped serve as a bridge for the invention of the computer. (credit: modification of work “Golden Gate Bridge (San Francisco Bay, California, USA)” by James St. John/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n   <span data-type=\"media\" data-alt=\"A landscape view of a bridge built over a body of water.\">\n   <button type=\"button\" aria-label=\"Click to enlarge image of A landscape view of a bridge built over a body of water.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/99072e83ce8c1b3050d50448fcee23f965425403\" data-media-type=\"image/jpg\" alt=\"A landscape view of a bridge built over a body of water.\" width=\"1300\" height=\"556\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/99072e83ce8c1b3050d50448fcee23f965425403\"></button>\n   </span>\n   \n   <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">德摩根律是数理逻辑表达兴起的关键，也为计算机的发明架起了桥梁。（来源：James St. John/Flickr 作品“Golden Gate Bridge (San Francisco Bay, California, USA)”的修改版，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 2.12 De Morgan’s Laws were key to the rise of logical mathematical expression and helped serve as a bridge for the invention of the computer. (credit: modification of work “Golden Gate Bridge (San Francisco Bay, California, USA)” by James St. John/Flickr, CC BY 2.0)",
+      "text_zh": "图 2.12 德摩根律是数理逻辑表达兴起的关键，也为计算机的发明架起了桥梁。（来源：James St. John/Flickr 作品“Golden Gate Bridge (San Francisco Bay, California, USA)”的修改版，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\">\n   <li>Use De Morgan’s Laws to negate conjunctions and disjunctions.</li>\n   <li>Construct the negation of a conditional statement.</li>\n   <li>Use truth tables to evaluate De Morgan’s Laws.</li></ol>",
+      "zh": "<ol id=\"list-00001\">\n   <li>用德摩根律否定合取与析取。</li>\n   <li>构造条件命题的否定。</li>\n   <li>用真值表验证德摩根律。</li></ol>",
+      "text_en": "Use De Morgan’s Laws to negate conjunctions and disjunctions. Construct the negation of a conditional statement. Use truth tables to evaluate De Morgan’s Laws.",
+      "text_zh": "用德摩根律否定合取与析取。 构造条件命题的否定。 用真值表验证德摩根律。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">The contributions to logic made by Augustus De Morgan and George Boole during the 19th century acted as a bridge to the development of computers, which may be the greatest invention of the 20th century. <strong>Boolean</strong> logic is the basis for computer science and digital electronics, and without it the technological revolution of the late 20th and early 21st centuries—including the creation of computer chips, microprocessors, and the Internet—would not have been possible. Every modern computer language uses Boolean logic statements, which are translated into commands understood by the underlying electronic circuits enabling computers to operate. But how did this logic get its name?</p>",
+      "zh": "<p id=\"para-00002\">奥古斯都·德摩根与乔治·布尔在 19 世纪对逻辑学的贡献，为计算机的发展架起了桥梁——计算机或许是 20 世纪最伟大的发明。<strong>布尔</strong>逻辑是计算机科学与数字电子学的基础；没有它，20 世纪末至 21 世纪初的技术革命（包括计算机芯片、微处理器和互联网的诞生）都不可能实现。每一种现代计算机语言都使用布尔逻辑语句，这些语句被转换为底层电路可执行的命令，从而使计算机得以运行。那么，这套逻辑为何以布尔命名呢？</p>",
+      "text_en": "The contributions to logic made by Augustus De Morgan and George Boole during the 19th century acted as a bridge to the development of computers, which may be the greatest invention of the 20th century. Boolean logic is the basis for computer science and digital electronics, and without it the technological revolution of the late 20th and early 21st centuries—including the creation of computer chips, microprocessors, and the Internet—would not have been possible. Every modern computer language uses Boolean logic statements, which are translated into commands understood by the underlying electronic circuits enabling computers to operate. But how did this logic get its name?",
+      "text_zh": "奥古斯都·德摩根与乔治·布尔在 19 世纪对逻辑学的贡献，为计算机的发展架起了桥梁——计算机或许是 20 世纪最伟大的发明。 布尔 逻辑是计算机科学与数字电子学的基础；没有它，20 世纪末至 21 世纪初的技术革命（包括计算机芯片、微处理器和互联网的诞生）都不可能实现。每一种现代计算机语言都使用布尔逻辑语句，这些语句被转换为底层电路可执行的命令，从而使计算机得以运行。那么，这套逻辑为何以布尔命名呢？"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">George Boole</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\"><span class=\"os-subtitle-label\">乔治·布尔</span></h4>",
+      "text_en": "George Boole",
+      "text_zh": "乔治·布尔"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n   <span data-type=\"media\" data-alt=\"A motherboard of a computer circuit.\">\n   <button type=\"button\" aria-label=\"Click to enlarge image of A motherboard of a computer circuit.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/49f04091d3f66a8802d87f874f51ca89ecf5359a\" data-media-type=\"image/jpg\" alt=\"A motherboard of a computer circuit.\" width=\"533\" height=\"400\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/49f04091d3f66a8802d87f874f51ca89ecf5359a\"></button>\n   </span>\n   \n   <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.13</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Boole’s algebra of logic was foundational in the design of digital computer circuits. (credit: “Circuit Board” by Squeezyboy/Flickr, CC BY 2.0) </span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n   <span data-type=\"media\" data-alt=\"A motherboard of a computer circuit.\">\n   <button type=\"button\" aria-label=\"Click to enlarge image of A motherboard of a computer circuit.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/49f04091d3f66a8802d87f874f51ca89ecf5359a\" data-media-type=\"image/jpg\" alt=\"A motherboard of a computer circuit.\" width=\"533\" height=\"400\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/49f04091d3f66a8802d87f874f51ca89ecf5359a\"></button>\n   </span>\n   \n   <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2.13</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">布尔的逻辑代数是数字计算机电路设计的基础。（来源：Squeezyboy/Flickr 作品“Circuit Board”，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 2.13 Boole’s algebra of logic was foundational in the design of digital computer circuits. (credit: “Circuit Board” by Squeezyboy/Flickr, CC BY 2.0)",
+      "text_zh": "图 2.13 布尔的逻辑代数是数字计算机电路设计的基础。（来源：Squeezyboy/Flickr 作品“Circuit Board”，CC BY 2.0）"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">George Boole was born in Lincolnshire, England in 1815. He was the son of a cobbler who provided him some initial education, but Boole was mostly self-taught. He began teaching at 16 years of age, and opened his own school at the age of 20. In 1849, at the age of 34, he was appointed Professor of Mathematics at Queens College in Cork, Ireland. In 1853, he published the paper, <em data-effect=\"italics\">An Investigation of the Laws of Thought, on Which Are Founded the Mathematical Theories of Logic and Probabilities</em>, which is the treatise that the field of Boolean algebra and digital circuitry was built on.</p>",
+      "zh": "<p id=\"para-00004\">乔治·布尔于 1815 年出生在英格兰林肯郡。父亲是鞋匠，给了他最初的教育，但布尔主要靠自学成才。他 16 岁开始任教，20 岁创办了自己的学校。1849 年，34 岁的布尔被任命为爱尔兰科克市皇后学院数学教授。1853 年，他发表了论文<em data-effect=\"italics\">《思维规律的研究：逻辑与概率的数学理论之基础》</em>（An Investigation of the Laws of Thought, on Which Are Founded the Mathematical Theories of Logic and Probabilities），布尔代数与数字电路领域正是建立在这部论著之上。</p>",
+      "text_en": "George Boole was born in Lincolnshire, England in 1815. He was the son of a cobbler who provided him some initial education, but Boole was mostly self-taught. He began teaching at 16 years of age, and opened his own school at the age of 20. In 1849, at the age of 34, he was appointed Professor of Mathematics at Queens College in Cork, Ireland. In 1853, he published the paper, An Investigation of the Laws of Thought, on Which Are Founded the Mathematical Theories of Logic and Probabilities , which is the treatise that the field of Boolean algebra and digital circuitry was built on.",
+      "text_zh": "乔治·布尔于 1815 年出生在英格兰林肯郡。父亲是鞋匠，给了他最初的教育，但布尔主要靠自学成才。他 16 岁开始任教，20 岁创办了自己的学校。1849 年，34 岁的布尔被任命为爱尔兰科克市皇后学院数学教授。1853 年，他发表了论文 《思维规律的研究：逻辑与概率的数学理论之基础》 （An Investigation of the Laws of Thought, on Which Are Founded the Mathematical Theories of Logic and Probabilities），布尔代数与数字电路领域正是建立在这部论著之上。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Negation of Conjunctions and Disjunctions</h3>",
+      "zh": "<h3 data-type=\"title\">合取与析取的否定</h3>",
+      "text_en": "Negation of Conjunctions and Disjunctions",
+      "text_zh": "合取与析取的否定"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">In Chapter 1, <a href=\"1-5-set-operations-with-three-sets\" class=\"autogenerated-content\" aria-label=\"Go to Example 1.37\" data-page-slug=\"1-5-set-operations-with-three-sets\" data-page-uuid=\"94161dc9-2706-4efe-925a-9b3d114dfa93\" data-page-fragment=\"exam-00003\">Example 1.37</a> used a Venn diagram to prove <span data-type=\"term\" id=\"term-00001\" group-by=\"D\">De Morgan’s Law</span> for set complement over union. Because the complement of a set is analogous to negation and union is analogous to an <em data-effect=\"italics\">or</em> statement, there are equivalent versions of De Morgan’s Laws for logic.</p>",
+      "zh": "<p id=\"para-00006\">在第 1 章中，<a href=\"1-5-set-operations-with-three-sets\" class=\"autogenerated-content\" aria-label=\"Go to Example 1.37\" data-page-slug=\"1-5-set-operations-with-three-sets\" data-page-uuid=\"94161dc9-2706-4efe-925a-9b3d114dfa93\" data-page-fragment=\"exam-00003\">例 1.37</a>用维恩图证明了关于并集之补集的<span data-type=\"term\" id=\"term-00001\" group-by=\"D\">德摩根律</span>。由于集合的补集类似于否定，并集类似于<em data-effect=\"italics\">或</em>命题，德摩根律在逻辑中也有等价形式。</p>",
+      "text_en": "In Chapter 1, Example 1.37 used a Venn diagram to prove De Morgan’s Law for set complement over union. Because the complement of a set is analogous to negation and union is analogous to an or statement, there are equivalent versions of De Morgan’s Laws for logic.",
+      "text_zh": "在第 1 章中， 例 1.37 用维恩图证明了关于并集之补集的 德摩根律 。由于集合的补集类似于否定，并集类似于 或 命题，德摩根律在逻辑中也有等价形式。"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">De Morgan’s Law for negation of a conjunction: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00037\">合取否定的德摩根律：<math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "De Morgan’s Law for negation of a conjunction: ~ ( p ∧ q ) ≡ ~ p ∨ ~ q ~ ( p ∧ q ) ≡ ~ p ∨ ~ q",
+      "text_zh": "合取否定的德摩根律： ~ ( p ∧ q ) ≡ ~ p ∨ ~ q ~ ( p ∧ q ) ≡ ~ p ∨ ~ q 。"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">De Morgan’s Law for the negation of a disjunction: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00038\">析取否定的德摩根律：<math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext> </mtext><mo>~</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "De Morgan’s Law for the negation of a disjunction: ~ ( p ∨ q ) ≡ ~ p ∧ ~ q ~ ( p ∨ q ) ≡ ~ p ∧ ~ q",
+      "text_zh": "析取否定的德摩根律： ~ ( p ∨ q ) ≡ ~ p ∧ ~ q ~ ( p ∨ q ) ≡ ~ p ∧ ~ q 。"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">Negation of a conditional: <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext>  </mtext><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext>  </mtext><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"para-00039\">条件命题的否定：<math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext>  </mtext><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow><mtext> </mtext><mo>≡</mo><mtext>  </mtext><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "Negation of a conditional: ~ ( p → q ) ≡ p ∧ ~ q ~ ( p → q ) ≡ p ∧ ~ q",
+      "text_zh": "条件命题的否定： ~ ( p → q ) ≡ p ∧ ~ q ~ ( p → q ) ≡ p ∧ ~ q 。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">De Morgan’s Laws allow us to write the negation of conjunctions and disjunctions without using the phrase, “It is not the case that …” to indicate the parentheses. Avoiding this phrase often results in a written or verbal statement that is clearer or easier to understand.</p>",
+      "zh": "<p id=\"para-00009\">德摩根律使我们无需借助“并非……这种情况”这一短语即可写出合取与析取的否定。避免使用这一短语，往往能使书面或口头表述更清晰易懂。</p>",
+      "text_en": "De Morgan’s Laws allow us to write the negation of conjunctions and disjunctions without using the phrase, “It is not the case that …” to indicate the parentheses. Avoiding this phrase often results in a written or verbal statement that is clearer or easier to understand.",
+      "text_zh": "德摩根律使我们无需借助“并非……这种情况”这一短语即可写出合取与析取的否定。避免使用这一短语，往往能使书面或口头表述更清晰易懂。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Applying De Morgan’s Law for Negation of Conjunctions and Disjunctions</h4>",
+      "zh": "<h4 data-type=\"title\">应用德摩根律否定合取与析取</h4>",
+      "text_en": "Applying De Morgan’s Law for Negation of Conjunctions and Disjunctions",
+      "text_zh": "应用德摩根律否定合取与析取"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">Write the negation of each statement in words without using the phrase, “It is not the case that.”</p>",
+      "zh": "<p id=\"para-00010\">不用“并非……这种情况”这一短语，用文字写出下列每个命题的否定。</p>",
+      "text_en": "Write the negation of each statement in words without using the phrase, “It is not the case that.”",
+      "text_zh": "不用“并非……这种情况”这一短语，用文字写出下列每个命题的否定。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n   <li>Kristin is a biomedical engineer and Thomas is a chemical engineer.</li>\n   <li>A person had cake or they had ice cream.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n   <li>克里斯汀是生物医学工程师，托马斯是化学工程师。</li>\n   <li>某人吃了蛋糕，或者吃了冰淇淋。</li></ol>",
+      "text_en": "Kristin is a biomedical engineer and Thomas is a chemical engineer. A person had cake or they had ice cream.",
+      "text_zh": "克里斯汀是生物医学工程师，托马斯是化学工程师。 某人吃了蛋糕，或者吃了冰淇淋。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Jackie played softball or she ran track.</div>",
+      "zh": "<div data-type=\"question-stem\">杰琪打了垒球，或者参加了田径。</div>",
+      "text_en": "Jackie played softball or she ran track.",
+      "text_zh": "杰琪打了垒球，或者参加了田径。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Brandon studied for his certification exam, and he passed his exam.</div>",
+      "zh": "<div data-type=\"question-stem\">布兰登为资格认证考试做了复习，并且通过了考试。</div>",
+      "text_en": "Brandon studied for his certification exam, and he passed his exam.",
+      "text_zh": "布兰登为资格认证考试做了复习，并且通过了考试。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Negation of a Conditional Statement</h3>",
+      "zh": "<h3 data-type=\"title\">条件命题的否定</h3>",
+      "text_en": "Negation of a Conditional Statement",
+      "text_zh": "条件命题的否定"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The negation of any statement has the opposite truth values of the original statement. The <strong>negation of a conditional</strong>, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>→</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>→</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span>, is the conjunction of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> and not <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mtext> </mtext><mo>∧</mo><mo>~</mo><mi>q</mi><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mtext> </mtext><mo>∧</mo><mo>~</mo><mi>q</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> Consider the truth table below for the negation of the conditional.</p>",
+      "zh": "<p id=\"para-00012\">任何命题的否定都与原命题真值相反。<strong>条件命题的否定</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>→</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>→</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></span> 是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 与“非 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>”的合取，即 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mtext> </mtext><mo>∧</mo><mo>~</mo><mi>q</mi><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mtext> </mtext><mo>∧</mo><mo>~</mo><mi>q</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span>。请看下方的条件命题否定真值表。</p>",
+      "text_en": "The negation of any statement has the opposite truth values of the original statement. The negation of a conditional , ~ ( p → q ) ~ ( p → q ) , is the conjunction of p p and not q q , p ∧ ~ q . p ∧ ~ q . Consider the truth table below for the negation of the conditional.",
+      "text_zh": "任何命题的否定都与原命题真值相反。 条件命题的否定 ~ ( p → q ) ~ ( p → q ) 是 p p 与“非 q q ”的合取，即 p ∧ ~ q . p ∧ ~ q . 。请看下方的条件命题否定真值表。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">The only time the negation of the conditional statement is true is when <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> is true, and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span> is false. This means that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> is logically equivalent to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> as the following truth table demonstrates.</p>",
+      "zh": "<p id=\"para-00014\">条件命题的否定为真的唯一情形是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 为真而 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span> 为假。这意味着 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mrow><mo>(</mo><mrow><mi>p</mi><mo>→</mo><mi>q</mi></mrow><mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> 逻辑等价于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mo>~</mo><mi>q</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>，如下面的真值表所示。</p>",
+      "text_en": "The only time the negation of the conditional statement is true is when p p is true, and q q is false. This means that ~ ( p → q ) ~ ( p → q ) is logically equivalent to p ∧ ~ q , p ∧ ~ q , as the following truth table demonstrates.",
+      "text_zh": "条件命题的否定为真的唯一情形是 p p 为真而 q q 为假。这意味着 ~ ( p → q ) ~ ( p → q ) 逻辑等价于 p ∧ ~ q , p ∧ ~ q , ，如下面的真值表所示。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constructing the Negation of a Conditional Statement</h4>",
+      "zh": "<h4 data-type=\"title\">构造条件命题的否定</h4>",
+      "text_en": "Constructing the Negation of a Conditional Statement",
+      "text_zh": "构造条件命题的否定"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">Write the negation of each conditional statement.</p>",
+      "zh": "<p id=\"para-00015\">写出下列每个条件命题的否定。</p>",
+      "text_en": "Write the negation of each conditional statement.",
+      "text_zh": "写出下列每个条件命题的否定。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n   <li>If Adele won a Grammy, then she is a singer.</li>\n   <li>If Henrik Lundqvist played professional hockey, then he did not win the Stanley Cup.</li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n   <li>如果阿黛尔获得了格莱美奖，那么她是歌手。</li>\n   <li>如果亨里克·伦德奎斯特打过职业冰球，那么他没有赢得斯坦利杯。</li></ol>",
+      "text_en": "If Adele won a Grammy, then she is a singer. If Henrik Lundqvist played professional hockey, then he did not win the Stanley Cup.",
+      "text_zh": "如果阿黛尔获得了格莱美奖，那么她是歌手。 如果亨里克·伦德奎斯特打过职业冰球，那么他没有赢得斯坦利杯。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Edna Mode makes a new superhero costume, then it will not include a cape.</div>",
+      "zh": "<div data-type=\"question-stem\">如果伊德娜·模式设计了一套新的超级英雄服装，那么这套服装不会带披风。</div>",
+      "text_en": "If Edna Mode makes a new superhero costume, then it will not include a cape.",
+      "text_zh": "如果伊德娜·模式设计了一套新的超级英雄服装，那么这套服装不会带披风。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If I had pancakes for breakfast, then I used maple syrup.</div>",
+      "zh": "<div data-type=\"question-stem\">如果我早餐吃了薄煎饼，那么我用了枫糖浆。</div>",
+      "text_en": "If I had pancakes for breakfast, then I used maple syrup.",
+      "text_zh": "如果我早餐吃了薄煎饼，那么我用了枫糖浆。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constructing the Negation of a Conditional Statement with Quantifiers</h4>",
+      "zh": "<h4 data-type=\"title\">构造含量词的条件命题的否定</h4>",
+      "text_en": "Constructing the Negation of a Conditional Statement with Quantifiers",
+      "text_zh": "构造含量词的条件命题的否定"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Write the negation of each conditional statement.</p>",
+      "zh": "<p id=\"para-00017\">写出下列每个条件命题的否定。</p>",
+      "text_en": "Write the negation of each conditional statement.",
+      "text_zh": "写出下列每个条件命题的否定。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n   <li>If all cats purr, then my partner’s cat purrs.</li>\n   <li>If a penguin is a bird, then some birds do not fly.</li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n   <li>如果所有猫都会打呼噜，那么我伴侣的猫会打呼噜。</li>\n   <li>如果企鹅是鸟，那么有些鸟不会飞。</li></ol>",
+      "text_en": "If all cats purr, then my partner’s cat purrs. If a penguin is a bird, then some birds do not fly.",
+      "text_zh": "如果所有猫都会打呼噜，那么我伴侣的猫会打呼噜。 如果企鹅是鸟，那么有些鸟不会飞。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If some people like ice cream, then ice cream makers will make a profit.</div>",
+      "zh": "<div data-type=\"question-stem\">如果有些人喜欢冰淇淋，那么冰淇淋制造商就会盈利。</div>",
+      "text_en": "If some people like ice cream, then ice cream makers will make a profit.",
+      "text_zh": "如果有些人喜欢冰淇淋，那么冰淇淋制造商就会盈利。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Raquel cannot play video games, then nobody will play video games.</div>",
+      "zh": "<div data-type=\"question-stem\">如果拉奎尔不能玩电子游戏，那么就没有人玩电子游戏。</div>",
+      "text_en": "If Raquel cannot play video games, then nobody will play video games.",
+      "text_zh": "如果拉奎尔不能玩电子游戏，那么就没有人玩电子游戏。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Many of the properties that hold true for number systems and sets also hold true for logical statements. The following table summarizes some of the most useful properties for analyzing and constructing logical arguments. These properties can be verified using a truth table.</p>",
+      "zh": "<p id=\"para-00019\">许多对数系与集合成立的性质，对逻辑命题同样成立。下表总结了分析和构造逻辑论证时最有用的若干性质，这些性质均可用真值表验证。</p>",
+      "text_en": "Many of the properties that hold true for number systems and sets also hold true for logical statements. The following table summarizes some of the most useful properties for analyzing and constructing logical arguments. These properties can be verified using a truth table.",
+      "text_zh": "许多对数系与集合成立的性质，对逻辑命题同样成立。下表总结了分析和构造逻辑论证时最有用的若干性质，这些性质均可用真值表验证。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Negating a Conditional Statement with a Conjunction or Disjunction</h4>",
+      "zh": "<h4 data-type=\"title\">否定含合取或析取的条件命题</h4>",
+      "text_en": "Negating a Conditional Statement with a Conjunction or Disjunction",
+      "text_zh": "否定含合取或析取的条件命题"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Write the negation of each conditional statement applying De Morgan’s Law.</p>",
+      "zh": "<p id=\"para-00020\">运用德摩根律写出下列每个条件命题的否定。</p>",
+      "text_en": "Write the negation of each conditional statement applying De Morgan’s Law.",
+      "text_zh": "运用德摩根律写出下列每个条件命题的否定。"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\" type=\"1\">\n   <li>If mom needs to buy chips, then Mike had friends over and Bob was hungry.</li>\n   <li>If Juan had pizza or Chris had wings, then dad watched the game.</li></ol>",
+      "zh": "<ol id=\"list-00008\" type=\"1\">\n   <li>如果妈妈需要买薯片，那么迈克邀请了朋友来，鲍勃也饿了。</li>\n   <li>如果胡安吃了披萨，或者克里斯吃了鸡翅，那么爸爸看了比赛。</li></ol>",
+      "text_en": "If mom needs to buy chips, then Mike had friends over and Bob was hungry. If Juan had pizza or Chris had wings, then dad watched the game.",
+      "text_zh": "如果妈妈需要买薯片，那么迈克邀请了朋友来，鲍勃也饿了。 如果胡安吃了披萨，或者克里斯吃了鸡翅，那么爸爸看了比赛。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Eric needs to replace the light bulb, then Marcus left the light on all night or Dan broke the bulb.</div>",
+      "zh": "<div data-type=\"question-stem\">如果埃里克需要更换灯泡，那么马库斯整夜没关灯，或者丹弄坏了灯泡。</div>",
+      "text_en": "If Eric needs to replace the light bulb, then Marcus left the light on all night or Dan broke the bulb.",
+      "text_zh": "如果埃里克需要更换灯泡，那么马库斯整夜没关灯，或者丹弄坏了灯泡。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Trenton went to school and Regina went to work, then Merika cleaned the house.</div>",
+      "zh": "<div data-type=\"question-stem\">如果特伦顿去上学且雷吉娜去上班，那么梅里卡打扫了房子。</div>",
+      "text_en": "If Trenton went to school and Regina went to work, then Merika cleaned the house.",
+      "text_zh": "如果特伦顿去上学且雷吉娜去上班，那么梅里卡打扫了房子。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> Evaluating De Morgan’s Laws with Truth Tables</h3>",
+      "zh": "<h3 data-type=\"title\">用真值表验证德摩根律</h3>",
+      "text_en": "Evaluating De Morgan’s Laws with Truth Tables",
+      "text_zh": "用真值表验证德摩根律"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">In Chapter 1, you learned that you could prove the validity of De Morgan’s Laws using Venn diagrams. Truth tables can also be used to prove that two statements are logically equivalent. If two statements are logically equivalent, you can use the form of the statement that is clearer or more persuasive when constructing a logical argument.</p>",
+      "zh": "<p id=\"para-00022\">在第 1 章中，你学过可用维恩图证明德摩根律的有效性。真值表同样可用于证明两个命题逻辑等价。若两个命题逻辑等价，在构造逻辑论证时就可以选用更清晰或更有说服力的那种形式。</p>",
+      "text_en": "In Chapter 1, you learned that you could prove the validity of De Morgan’s Laws using Venn diagrams. Truth tables can also be used to prove that two statements are logically equivalent. If two statements are logically equivalent, you can use the form of the statement that is clearer or more persuasive when constructing a logical argument.",
+      "text_zh": "在第 1 章中，你学过可用维恩图证明德摩根律的有效性。真值表同样可用于证明两个命题逻辑等价。若两个命题逻辑等价，在构造逻辑论证时就可以选用更清晰或更有说服力的那种形式。"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">The next example will prove the validity of one of De Morgan’s Laws using a truth table. The same procedure can be applied to any two logical statement that you believe are equivalent. If the last column of the truth table is a tautology, then the two statements are logically equivalent.</p>",
+      "zh": "<p id=\"para-00023\">下一个例子将用真值表证明德摩根律之一的有效性。同样的方法可应用于任何你认为等价的两个逻辑命题。若真值表最后一列为永真式，则两个命题逻辑等价。</p>",
+      "text_en": "The next example will prove the validity of one of De Morgan’s Laws using a truth table. The same procedure can be applied to any two logical statement that you believe are equivalent. If the last column of the truth table is a tautology, then the two statements are logically equivalent.",
+      "text_zh": "下一个例子将用真值表证明德摩根律之一的有效性。同样的方法可应用于任何你认为等价的两个逻辑命题。若真值表最后一列为永真式，则两个命题逻辑等价。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verifying De Morgan’s Law for Negation of a Conjunction</h4>",
+      "zh": "<h4 data-type=\"title\">验证合取否定的德摩根律</h4>",
+      "text_en": "Verifying De Morgan’s Law for Negation of a Conjunction",
+      "text_zh": "验证合取否定的德摩根律"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Construct a truth table to verify De Morgan’s Law for the negation of a disjunction, <math alttext=\"\\text{~}\\left( {p \\vee q} \\right) \\equiv \\text{~}p \\wedge \\text{~}q\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math>, is valid.</div>",
+      "zh": "<div data-type=\"question-stem\">构造真值表，验证析取否定的德摩根律 <math alttext=\"\\text{~}\\left( {p \\vee q} \\right) \\equiv \\text{~}p \\wedge \\text{~}q\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math> 是有效的。</div>",
+      "text_en": "Construct a truth table to verify De Morgan’s Law for the negation of a disjunction, ~ ( p ∨ q ) ≡ ~ p ∧ ~ q , is valid.",
+      "text_zh": "构造真值表，验证析取否定的德摩根律 ~ ( p ∨ q ) ≡ ~ p ∧ ~ q 是有效的。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">De Morgan’s Law for the negation of a conjunction states that <math alttext=\"\\text{~}\\left( {p \\wedge q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math> is logically equivalent to ___________________.</div>",
+      "zh": "<div data-type=\"question-stem\">合取否定的德摩根律指出，<math alttext=\"\\text{~}\\left( {p \\wedge q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math> 逻辑等价于 ___________________。</div>",
+      "text_en": "De Morgan’s Law for the negation of a conjunction states that ~ ( p ∧ q ) is logically equivalent to ___________________.",
+      "text_zh": "合取否定的德摩根律指出， ~ ( p ∧ q ) 逻辑等价于 ___________________。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">De Morgan’s Law for the negation of a disjunction states that <math alttext=\"\\text{~}\\left( {p \\vee q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math> is logically equivalent to __________________.</div>",
+      "zh": "<div data-type=\"question-stem\">析取否定的德摩根律指出，<math alttext=\"\\text{~}\\left( {p \\vee q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math> 逻辑等价于 __________________。</div>",
+      "text_en": "De Morgan’s Law for the negation of a disjunction states that ~ ( p ∨ q ) is logically equivalent to __________________.",
+      "text_zh": "析取否定的德摩根律指出， ~ ( p ∨ q ) 逻辑等价于 __________________。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The negation of the conditional statement, <math alttext=\"\\text{~}\\left( {p \\to q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math>, is logically equivalent to _____________.</div>",
+      "zh": "<div data-type=\"question-stem\">条件命题的否定 <math alttext=\"\\text{~}\\left( {p \\to q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math> 逻辑等价于 _____________。</div>",
+      "text_en": "The negation of the conditional statement, ~ ( p → q ) , is logically equivalent to _____________.",
+      "text_zh": "条件命题的否定 ~ ( p → q ) 逻辑等价于 _____________。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}\\left( {\\text{~}\\left( {p \\to q} \\right)} \\right) \\equiv p \\to q\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mrow>\n        <mo>(</mo>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <mi>p</mi>\n          <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n          <mi>q</mi>\n        </mrow>\n        <mo>)</mo>\n      </mrow>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>≡<!-- &#8801; --></mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math>, which means the conditional statement is logically equivalent to <math alttext=\"\\text{~}\\left( {p \\wedge \\text{~}q} \\right).\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>.</mo>\n</math> Apply _______________________ to the statement <math alttext=\"\\text{~}\\left( {p \\wedge \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math> to show that the conditional statement <math alttext=\"p \\to q \\equiv \\text{~}p \\vee q.\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>.</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}\\left( {\\text{~}\\left( {p \\to q} \\right)} \\right) \\equiv p \\to q\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mrow>\n        <mo>(</mo>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <mi>p</mi>\n          <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n          <mi>q</mi>\n        </mrow>\n        <mo>)</mo>\n      </mrow>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>≡<!-- &#8801; --></mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n</math>，这意味着条件命题逻辑等价于 <math alttext=\"\\text{~}\\left( {p \\wedge \\text{~}q} \\right).\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>.</mo>\n</math>。对命题 <math alttext=\"\\text{~}\\left( {p \\wedge \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math> 运用 _______________________，以证明 <math alttext=\"p \\to q \\equiv \\text{~}p \\vee q.\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>.</mo>\n</math>。</div>",
+      "text_en": "~ ( ~ ( p → q ) ) ≡ p → q , which means the conditional statement is logically equivalent to ~ ( p ∧ ~ q ) . Apply _______________________ to the statement ~ ( p ∧ ~ q ) to show that the conditional statement p → q ≡ ~ p ∨ q .",
+      "text_zh": "~ ( ~ ( p → q ) ) ≡ p → q ，这意味着条件命题逻辑等价于 ~ ( p ∧ ~ q ) . 。对命题 ~ ( p ∧ ~ q ) 运用 _______________________，以证明 p → q ≡ ~ p ∨ q . 。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 2.6 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\"><span class=\"os-text\">2.6 节习题</span></h3>",
+      "text_en": "Section 2.6 Exercises",
+      "text_zh": "2.6 节习题"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(\\text{~}p \\vee q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(\\text{~}p \\vee q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( ~ p ∨ q )",
+      "text_zh": "~ ( ~ p ∨ q )"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}\\left( {\\text{~}p \\wedge \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}\\left( {\\text{~}p \\wedge \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mi>p</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "text_en": "~ ( ~ p ∧ ~ q )",
+      "text_zh": "~ ( ~ p ∧ ~ q )"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\wedge \\text{~}q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\wedge \\text{~}q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( p ∧ ~ q )",
+      "text_zh": "~ ( p ∧ ~ q )"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}\\left( {\\text{~}p \\vee \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}\\left( {\\text{~}p \\vee \\text{~}q} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mtext>~</mtext>\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "text_en": "~ ( ~ p ∨ ~ q )",
+      "text_zh": "~ ( ~ p ∨ ~ q )"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Sergei plays right wing and Patrick plays goalie.</div>",
+      "zh": "<div data-type=\"question-stem\">谢尔盖打右边锋，帕特里克当守门员。</div>",
+      "text_en": "Sergei plays right wing and Patrick plays goalie.",
+      "text_zh": "谢尔盖打右边锋，帕特里克当守门员。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Mario is a carpenter, or he is a plumber.</div>",
+      "zh": "<div data-type=\"question-stem\">马里奥是木匠，或者他是水管工。</div>",
+      "text_en": "Mario is a carpenter, or he is a plumber.",
+      "text_zh": "马里奥是木匠，或者他是水管工。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Luigi is a plumber, or he is not a video game character.</div>",
+      "zh": "<div data-type=\"question-stem\">路易吉是水管工，或者他不是电子游戏角色。</div>",
+      "text_en": "Luigi is a plumber, or he is not a video game character.",
+      "text_zh": "路易吉是水管工，或者他不是电子游戏角色。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Ralph Macchio was the original Karate Kid, and karate is not for defense only.</div>",
+      "zh": "<div data-type=\"question-stem\">拉尔夫·马基奥是初代《空手道小子》，而且空手道不只用于防身。</div>",
+      "text_en": "Ralph Macchio was the original Karate Kid, and karate is not for defense only.",
+      "text_zh": "拉尔夫·马基奥是初代《空手道小子》，而且空手道不只用于防身。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Some people like broccoli, but my siblings did not like broccoli.</div>",
+      "zh": "<div data-type=\"question-stem\">有些人喜欢西兰花，但我的兄弟姐妹们不喜欢西兰花。</div>",
+      "text_en": "Some people like broccoli, but my siblings did not like broccoli.",
+      "text_zh": "有些人喜欢西兰花，但我的兄弟姐妹们不喜欢西兰花。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">Some people do not like chocolate or all people like pizza.</div>",
+      "zh": "<div data-type=\"question-stem\">有些人不喜欢巧克力，或者所有人都喜欢披萨。</div>",
+      "text_en": "Some people do not like chocolate or all people like pizza.",
+      "text_zh": "有些人不喜欢巧克力，或者所有人都喜欢披萨。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\to q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\to q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( p → q )",
+      "text_zh": "~ ( p → q )"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\to \\text{~}q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\to \\text{~}q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( p → ~ q )",
+      "text_zh": "~ ( p → ~ q )"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(\\text{~}p \\to q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(\\text{~}p \\to q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( ~ p → q )",
+      "text_zh": "~ ( ~ p → q )"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(\\text{~}p \\to \\text{~}q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(\\text{~}p \\to \\text{~}q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( ~ p → ~ q )",
+      "text_zh": "~ ( ~ p → ~ q )"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\wedge q \\to \\text{~}r)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\wedge q \\to \\text{~}r)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( p ∧ q → ~ r )",
+      "text_zh": "~ ( p ∧ q → ~ r )"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\to q \\vee r)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\to q \\vee r)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( p → q ∨ r )",
+      "text_zh": "~ ( p → q ∨ r )"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}\\left( {p \\vee q \\to \\text{~}r} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}\\left( {p \\vee q \\to \\text{~}r} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mi>q</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "text_en": "~ ( p ∨ q → ~ r )",
+      "text_zh": "~ ( p ∨ q → ~ r )"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}\\left( {p \\to q \\wedge r} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}\\left( {p \\to q \\wedge r} \\right)\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mi>q</mi>\n      <mo>∧<!-- &#8743; --></mo>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n</math></div>",
+      "text_en": "~ ( p → q ∧ r )",
+      "text_zh": "~ ( p → q ∧ r )"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a student scores an 85 on the final exam, then they will receive an A in the class.</div>",
+      "zh": "<div data-type=\"question-stem\">如果学生在期末考试中得 85 分，那么他这门课将获得 A。</div>",
+      "text_en": "If a student scores an 85 on the final exam, then they will receive an A in the class.",
+      "text_zh": "如果学生在期末考试中得 85 分，那么他这门课将获得 A。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a person does not pass their road test, then they will not receive their driver’s license.</div>",
+      "zh": "<div data-type=\"question-stem\">如果一个人没通过路考，那么他将拿不到驾照。</div>",
+      "text_en": "If a person does not pass their road test, then they will not receive their driver’s license.",
+      "text_zh": "如果一个人没通过路考，那么他将拿不到驾照。"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a student does not do their homework, then they will not play video games.</div>",
+      "zh": "<div data-type=\"question-stem\">如果学生不做作业，那么他们就不能玩电子游戏。</div>",
+      "text_en": "If a student does not do their homework, then they will not play video games.",
+      "text_zh": "如果学生不做作业，那么他们就不能玩电子游戏。"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a commuter misses the bus, then they will not go to work today.</div>",
+      "zh": "<div data-type=\"question-stem\">如果通勤者错过了公交车，那么他们今天就不会去上班。</div>",
+      "text_en": "If a commuter misses the bus, then they will not go to work today.",
+      "text_zh": "如果通勤者错过了公交车，那么他们今天就不会去上班。"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If a racecar driver gets pulled over for speeding, then they will not make it to the track on time for the race.</div>",
+      "zh": "<div data-type=\"question-stem\">如果赛车手因超速被拦下，那么他们就无法准时赶到赛道参加比赛。</div>",
+      "text_en": "If a racecar driver gets pulled over for speeding, then they will not make it to the track on time for the race.",
+      "text_zh": "如果赛车手因超速被拦下，那么他们就无法准时赶到赛道参加比赛。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Rene Descartes was a philosopher, then he was not a mathematician.</div>",
+      "zh": "<div data-type=\"question-stem\">如果勒内·笛卡尔是哲学家，那么他就不是数学家。</div>",
+      "text_en": "If Rene Descartes was a philosopher, then he was not a mathematician.",
+      "text_zh": "如果勒内·笛卡尔是哲学家，那么他就不是数学家。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If George Boole invented Boolean algebra and Thomas Edison invented the light bulb, then Pacman is not the best video game ever.</div>",
+      "zh": "<div data-type=\"question-stem\">如果乔治·布尔发明了布尔代数，托马斯·爱迪生发明了灯泡，那么吃豆人就不是有史以来最好的电子游戏。</div>",
+      "text_en": "If George Boole invented Boolean algebra and Thomas Edison invented the light bulb, then Pacman is not the best video game ever.",
+      "text_zh": "如果乔治·布尔发明了布尔代数，托马斯·爱迪生发明了灯泡，那么吃豆人就不是有史以来最好的电子游戏。"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Jonas Salk created the polio vaccine, then his child received the vaccine or his child had polio.</div>",
+      "zh": "<div data-type=\"question-stem\">如果乔纳斯·索尔克研发了脊髓灰质炎疫苗，那么他的孩子接种了疫苗，或者他的孩子患过小儿麻痹症。</div>",
+      "text_en": "If Jonas Salk created the polio vaccine, then his child received the vaccine or his child had polio.",
+      "text_zh": "如果乔纳斯·索尔克研发了脊髓灰质炎疫苗，那么他的孩子接种了疫苗，或者他的孩子患过小儿麻痹症。"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Billie Holiday sang the blues or Cindy Lauper sang about true colors, then John Lennon was not a Beatle.</div>",
+      "zh": "<div data-type=\"question-stem\">如果比莉·哈乐黛唱过蓝调，或辛迪·劳帕唱过《真实色彩》，那么约翰·列侬就不是披头士成员。</div>",
+      "text_en": "If Billie Holiday sang the blues or Cindy Lauper sang about true colors, then John Lennon was not a Beatle.",
+      "text_zh": "如果比莉·哈乐黛唱过蓝调，或辛迪·劳帕唱过《真实色彩》，那么约翰·列侬就不是披头士成员。"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Percy Jackson is the lightning thief and Artemis Fowl is a detective, then Artemis Fowl will catch Percy Jackson.</div>",
+      "zh": "<div data-type=\"question-stem\">如果珀西·杰克逊是闪电大盗，且阿特米斯·福尔是侦探，那么阿特米斯·福尔会抓住珀西·杰克逊。</div>",
+      "text_en": "If Percy Jackson is the lightning thief and Artemis Fowl is a detective, then Artemis Fowl will catch Percy Jackson.",
+      "text_zh": "如果珀西·杰克逊是闪电大盗，且阿特米斯·福尔是侦探，那么阿特米斯·福尔会抓住珀西·杰克逊。"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If all rock stars are men, then Pat Benatar is not a rock star.</div>",
+      "zh": "<div data-type=\"question-stem\">如果所有摇滚明星都是男人，那么帕特·贝纳塔不是摇滚明星。</div>",
+      "text_en": "If all rock stars are men, then Pat Benatar is not a rock star.",
+      "text_zh": "如果所有摇滚明星都是男人，那么帕特·贝纳塔不是摇滚明星。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If Lady Gaga is a rock star, then some rock stars are women.</div>",
+      "zh": "<div data-type=\"question-stem\">如果 Lady Gaga 是摇滚明星，那么有些摇滚明星是女性。</div>",
+      "text_en": "If Lady Gaga is a rock star, then some rock stars are women.",
+      "text_zh": "如果 Lady Gaga 是摇滚明星，那么有些摇滚明星是女性。"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If yellow combined with blue makes green, then all colors are beautiful.</div>",
+      "zh": "<div data-type=\"question-stem\">如果黄色与蓝色混合得到绿色，那么所有颜色都是美丽的。</div>",
+      "text_en": "If yellow combined with blue makes green, then all colors are beautiful.",
+      "text_zh": "如果黄色与蓝色混合得到绿色，那么所有颜色都是美丽的。"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">If leopards have spots and zebras have stripes, then some animals are not monotone in color.</div>",
+      "zh": "<div data-type=\"question-stem\">如果豹子有斑点、斑马有条纹，那么有些动物的颜色并非单调。</div>",
+      "text_en": "If leopards have spots and zebras have stripes, then some animals are not monotone in color.",
+      "text_zh": "如果豹子有斑点、斑马有条纹，那么有些动物的颜色并非单调。"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\to q \\equiv \\text{~}p \\vee q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\to q \\equiv \\text{~}p \\vee q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p → q ≡ ~ p ∨ q",
+      "text_zh": "p → q ≡ ~ p ∨ q"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\to \\text{~}q \\equiv \\text{~}p \\vee \\text{~}q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\to \\text{~}q \\equiv \\text{~}p \\vee \\text{~}q\">\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p → ~ q ≡ ~ p ∨ ~ q",
+      "text_zh": "p → ~ q ≡ ~ p ∨ ~ q"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}p \\to q \\equiv p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\to q \\equiv p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n  <mi>q</mi>\n  <mo>≡<!-- &#8801; --></mo>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ p → q ≡ p ∨ q",
+      "text_zh": "~ p → q ≡ p ∨ q"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}\\left( {p \\to \\text{~}q \\vee \\text{~}r} \\right) \\equiv p \\wedge q \\wedge r\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>≡<!-- &#8801; --></mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}\\left( {p \\to \\text{~}q \\vee \\text{~}r} \\right) \\equiv p \\wedge q \\wedge r\">\n  <mtext>~</mtext>\n  <mrow>\n    <mo>(</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>p</mi>\n      <mo stretchy=\"false\">→<!-- &#8594; --></mo>\n      <mtext>~</mtext>\n      <mi>q</mi>\n      <mo>∨<!-- &#8744; --></mo>\n      <mtext>~</mtext>\n      <mi>r</mi>\n    </mrow>\n    <mo>)</mo>\n  </mrow>\n  <mo>≡<!-- &#8801; --></mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "~ ( p → ~ q ∨ ~ r ) ≡ p ∧ q ∧ r",
+      "text_zh": "~ ( p → ~ q ∨ ~ r ) ≡ p ∧ q ∧ r"
+    }
+  ]
+}

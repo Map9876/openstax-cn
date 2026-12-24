@@ -1,0 +1,839 @@
+{
+  "book": "contemporary-mathematics",
+  "slug": "2-3-constructing-truth-tables",
+  "title": {
+    "en": "2.3 Constructing Truth Tables",
+    "zh": "2.3 构造真值表"
+  },
+  "chapter": "",
+  "chapter_title": "2 Logic",
+  "unit": null,
+  "source_url": "https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-2-3-constructing-truth-tables",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.3 Constructing Truth Tables</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">2.3 构造真值表</span></h2>",
+      "text_en": " 2.3 Constructing Truth Tables",
+      "text_zh": "2.3 构造真值表"
+    },
+    {
+      "id": "page_28231445-6e03-4384-b0a7-b58d8b92581c_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_28231445-6e03-4384-b0a7-b58d8b92581c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Constructing Truth Tables</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_28231445-6e03-4384-b0a7-b58d8b92581c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">2.3</span> <span class=\"os-divider\"> </span> <span data-type=\"\" itemprop=\"\" class=\"os-text\">构造真值表</span></h2>",
+      "text_en": "2.3 Constructing Truth Tables",
+      "text_zh": "2.3 构造真值表"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A photo shows four people working together to complete a puzzle.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A photo shows four people working together to complete a puzzle.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/edd97a9a7a6c3139e74e5cd6e5b39ce55ab24efe\" data-media-type=\"image/jpg\" alt=\"A photo shows four people working together to complete a puzzle.\" width=\"800\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/edd97a9a7a6c3139e74e5cd6e5b39ce55ab24efe\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.8</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Just like solving a puzzle, a computer programmer must consider all potential solutions in order to account for each possible outcome. (credit: modification of work “Deadline Xmas 2010” by Allan Henderson/Flickr, CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A photo shows four people working together to complete a puzzle.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A photo shows four people working together to complete a puzzle.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/edd97a9a7a6c3139e74e5cd6e5b39ce55ab24efe\" data-media-type=\"image/jpg\" alt=\"A photo shows four people working together to complete a puzzle.\" width=\"800\" height=\"565\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/edd97a9a7a6c3139e74e5cd6e5b39ce55ab24efe\"></button>\n      </span>\n      \n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2.8</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">与解拼图一样，计算机程序员必须考虑所有可能的方案，以应对每一种结果。（来源：Allan Henderson/Flickr 作品“Deadline Xmas 2010”的修改版，CC BY 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 2.8 Just like solving a puzzle, a computer programmer must consider all potential solutions in order to account for each possible outcome. (credit: modification of work “Deadline Xmas 2010” by Allan Henderson/Flickr, CC BY 2.0)",
+      "text_zh": "图 2.8 与解拼图一样，计算机程序员必须考虑所有可能的方案，以应对每一种结果。（来源：Allan Henderson/Flickr 作品“Deadline Xmas 2010”的修改版，CC BY 2.0）"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">After completing this section, you should be able to:</p>",
+      "zh": "<p id=\"para-00001\">完成本节后，你应能够：</p>",
+      "text_en": "After completing this section, you should be able to:",
+      "text_zh": "完成本节后，你应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ol",
+      "en": "<ol id=\"list-00001\">\n      <li>Interpret and apply negations, conjunctions, and disjunctions.</li>\n      <li>Construct a truth table using negations, conjunctions, and disjunctions.</li>\n      <li>Construct a truth table for a compound statement and interpret its validity.</li></ol>",
+      "zh": "<ol id=\"list-00001\">\n      <li>理解并应用否定、合取与析取。</li>\n      <li>用否定、合取与析取构造真值表。</li>\n      <li>为复合命题构造真值表并判断其有效性。</li></ol>",
+      "text_en": "Interpret and apply negations, conjunctions, and disjunctions. Construct a truth table using negations, conjunctions, and disjunctions. Construct a truth table for a compound statement and interpret its validity.",
+      "text_zh": "理解并应用否定、合取与析取。 用否定、合取与析取构造真值表。 为复合命题构造真值表并判断其有效性。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Are you familiar with the Choose Your Own Adventure book series written by Edward Packard? These gamebooks allow the reader to become one of the characters and make decisions that affect what happens next, resulting in different sequences of events in the story and endings based on the choices made. Writing a computer program is a little like what it must be like to write one of these books. The programmer must consider all the possible inputs that a user can put into the program and decide what will happen in each case, then write their program to account for each of these possible outcomes.</p>",
+      "zh": "<p id=\"para-00002\">你熟悉爱德华·帕卡德（Edward Packard）所著的《选择你的冒险》（Choose Your Own Adventure）系列图书吗？这类游戏书让读者成为故事中的角色并作出决定，从而影响后续情节，依据选择产生不同的事件顺序与结局。编写计算机程序与此颇为相似：程序员必须考虑用户可能输入的所有情况，确定每种情况下会发生什么，再编写程序以覆盖每一种可能结果。</p>",
+      "text_en": "Are you familiar with the Choose Your Own Adventure book series written by Edward Packard? These gamebooks allow the reader to become one of the characters and make decisions that affect what happens next, resulting in different sequences of events in the story and endings based on the choices made. Writing a computer program is a little like what it must be like to write one of these books. The programmer must consider all the possible inputs that a user can put into the program and decide what will happen in each case, then write their program to account for each of these possible outcomes.",
+      "text_zh": "你熟悉爱德华·帕卡德（Edward Packard）所著的《选择你的冒险》（Choose Your Own Adventure）系列图书吗？这类游戏书让读者成为故事中的角色并作出决定，从而影响后续情节，依据选择产生不同的事件顺序与结局。编写计算机程序与此颇为相似：程序员必须考虑用户可能输入的所有情况，确定每种情况下会发生什么，再编写程序以覆盖每一种可能结果。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">A <span data-type=\"term\" id=\"term-00001\" group-by=\"t\">truth table</span> is a graphical tool used to analyze all the possible truth values of the component logical statements to determine the validity of a statement or argument along with all its possible outcomes. The rows of the table correspond to each possible outcome for the given logical statement identified at the top of each column. A single logical statement <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> has two possible truth values, true or false. In truth tables, a capital T will represent true values, and a capital F will represent false values.</p>",
+      "zh": "<p id=\"para-00003\"><span data-type=\"term\" id=\"term-00001\" group-by=\"t\">真值表</span>是一种图示工具，用于分析各组成逻辑命题的所有可能真值，从而确定命题或论证的有效性及其全部可能结果。表的每一行对应列首所列逻辑命题的一种可能结果。单个逻辑命题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 有两种可能真值：真或假。在真值表中，大写 T 表示真，大写 F 表示假。</p>",
+      "text_en": "A truth table is a graphical tool used to analyze all the possible truth values of the component logical statements to determine the validity of a statement or argument along with all its possible outcomes. The rows of the table correspond to each possible outcome for the given logical statement identified at the top of each column. A single logical statement p p has two possible truth values, true or false. In truth tables, a capital T will represent true values, and a capital F will represent false values.",
+      "text_zh": "真值表 是一种图示工具，用于分析各组成逻辑命题的所有可能真值，从而确定命题或论证的有效性及其全部可能结果。表的每一行对应列首所列逻辑命题的一种可能结果。单个逻辑命题 p p 有两种可能真值：真或假。在真值表中，大写 T 表示真，大写 F 表示假。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">In this section, you will use the knowledge built in <a href=\"2-1-statements-and-quantifiers\" aria-label=\"Go to Statements and Quantifiers\" data-page-slug=\"2-1-statements-and-quantifiers\" data-page-uuid=\"63308aa6-1ca4-4025-b4ca-c9914d303b00\" data-page-fragment=\"sect-00001\">Statements and Quantifiers</a> and <a href=\"2-2-compound-statements\" aria-label=\"Go to Compound Statements\" data-page-slug=\"2-2-compound-statements\" data-page-uuid=\"2ad57439-01e5-4a1e-b493-2a901f4c8972\" data-page-fragment=\"sect-00001\">Compound Statements</a> to analyze arguments and determine their truth value and validity. A logical argument is valid if its conclusion follows from its premises, regardless of whether those premises are true or false. You will then explore the truth tables for negation, conjunction, and disjunction, and use these truth tables to analyze compound logical statements containing these connectives.</p>",
+      "zh": "<p id=\"para-00004\">在本节中，你将运用<a href=\"2-1-statements-and-quantifiers\" aria-label=\"Go to Statements and Quantifiers\" data-page-slug=\"2-1-statements-and-quantifiers\" data-page-uuid=\"63308aa6-1ca4-4025-b4ca-c9914d303b00\" data-page-fragment=\"sect-00001\">命题与量词</a>和<a href=\"2-2-compound-statements\" aria-label=\"Go to Compound Statements\" data-page-slug=\"2-2-compound-statements\" data-page-uuid=\"2ad57439-01e5-4a1e-b493-2a901f4c8972\" data-page-fragment=\"sect-00001\">复合命题</a>中所学的知识来分析论证，并确定其真值与有效性。若一个逻辑论证的结论能从前提推出，则该论证有效，无论这些前提本身是真是假。随后你将考察否定、合取与析取的真值表，并用它们分析含这些联结词的复合逻辑命题。</p>",
+      "text_en": "In this section, you will use the knowledge built in Statements and Quantifiers and Compound Statements to analyze arguments and determine their truth value and validity. A logical argument is valid if its conclusion follows from its premises, regardless of whether those premises are true or false. You will then explore the truth tables for negation, conjunction, and disjunction, and use these truth tables to analyze compound logical statements containing these connectives.",
+      "text_zh": "在本节中，你将运用 命题与量词 和 复合命题 中所学的知识来分析论证，并确定其真值与有效性。若一个逻辑论证的结论能从前提推出，则该论证有效，无论这些前提本身是真是假。随后你将考察否定、合取与析取的真值表，并用它们分析含这些联结词的复合逻辑命题。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Interpret and Apply Negations, Conjunctions, and Disjunctions</h3>",
+      "zh": "<h3 data-type=\"title\">理解并应用否定、合取与析取</h3>",
+      "text_en": "Interpret and Apply Negations, Conjunctions, and Disjunctions",
+      "text_zh": "理解并应用否定、合取与析取"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">The negation of a statement will have the opposite truth value of the original statement. When <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> is true, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> is false, and when <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> is false, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> is true.</p>",
+      "zh": "<p id=\"para-00008\">命题的否定与原命题真值相反：当 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 为真时 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> 为假，当 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 为假时 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> 为真。</p>",
+      "text_en": "The negation of a statement will have the opposite truth value of the original statement. When p p is true, ~ p ~ p is false, and when p p is false, ~ p ~ p is true.",
+      "text_zh": "命题的否定与原命题真值相反：当 p p 为真时 ~ p ~ p 为假，当 p p 为假时 ~ p ~ p 为真。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Truth Value of a Negation</h4>",
+      "zh": "<h4 data-type=\"title\">求否定的真值</h4>",
+      "text_en": "Finding the Truth Value of a Negation",
+      "text_zh": "求否定的真值"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">For each logical statement, determine the truth value of its negation.</p>",
+      "zh": "<p id=\"para-00009\">对每个逻辑命题，确定其否定的真值。</p>",
+      "text_en": "For each logical statement, determine the truth value of its negation.",
+      "text_zh": "对每个逻辑命题，确定其否定的真值。"
+    },
+    {
+      "id": "list-00002",
+      "tag": "ol",
+      "en": "<ol id=\"list-00002\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math>: <math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>8.</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>8.</mn></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math>: All horses are mustangs.</li>\n      <li><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>r</mi></annotation-xml></semantics></math>: New Delhi is not the capital of India.</li></ol>",
+      "zh": "<ol id=\"list-00002\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math>: <math display=\"inline\"><semantics><mrow><mrow><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>8.</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>8.</mn></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math>：所有马都是野马。</li>\n      <li><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>r</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>r</mi></annotation-xml></semantics></math>：新德里不是印度的首都。</li></ol>",
+      "text_en": "p p : 3 + 5 = 8. 3 + 5 = 8. q q : All horses are mustangs. ~ r ~ r : New Delhi is not the capital of India.",
+      "text_zh": "p p : 3 + 5 = 8. 3 + 5 = 8. q q ：所有马都是野马。 ~ r ~ r ：新德里不是印度的首都。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"\\text~p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math>: <math alttext=\"3 \\times 5 = 14\">\n  <mn>3</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>5</mn>\n  <mo>=</mo>\n  <mn>14</mn>\n</math>.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text~p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math>：<math alttext=\"3 \\times 5 = 14\">\n  <mn>3</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>5</mn>\n  <mo>=</mo>\n  <mn>14</mn>\n</math>。</div>",
+      "text_en": "~ p : 3 × 5 = 14 .",
+      "text_zh": "~ p ： 3 × 5 = 14 。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"\\text~q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math>: Some houses are built with bricks.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text~q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math>：有些房屋是用砖建造的。</div>",
+      "text_en": "~ q : Some houses are built with bricks.",
+      "text_zh": "~ q ：有些房屋是用砖建造的。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"r\">\n  <mi>r</mi>\n</math>: Abuja is the capital of Nigeria.</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"r\">\n  <mi>r</mi>\n</math>：阿布贾是尼日利亚的首都。</div>",
+      "text_en": "r : Abuja is the capital of Nigeria.",
+      "text_zh": "r ：阿布贾是尼日利亚的首都。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">A conjunction is a logical <em data-effect=\"italics\">and</em> statement. For a conjunction to be true, both statements that make up the conjunction must be true. If at least one of the statements is false, the <em data-effect=\"italics\">and</em> statement is false.</p>",
+      "zh": "<p id=\"para-00011\">合取是逻辑<em data-effect=\"italics\">“并且”</em>命题。合取为真，要求组成它的两个命题都为真；只要其中至少一个为假，该<em data-effect=\"italics\">“并且”</em>命题就为假。</p>",
+      "text_en": "A conjunction is a logical and statement. For a conjunction to be true, both statements that make up the conjunction must be true. If at least one of the statements is false, the and statement is false.",
+      "text_zh": "合取是逻辑 “并且” 命题。合取为真，要求组成它的两个命题都为真；只要其中至少一个为假，该 “并且” 命题就为假。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Truth Value of a Conjunction</h4>",
+      "zh": "<h4 data-type=\"title\">求合取的真值</h4>",
+      "text_en": "Finding the Truth Value of a Conjunction",
+      "text_zh": "求合取的真值"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> determine the truth value of each conjunction.</p>",
+      "zh": "<p id=\"para-00012\">已知 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span>，确定下列各合取的真值。</p>",
+      "text_en": "Given p : 4 + 7 = 11 , p : 4 + 7 = 11 , q : 11 - 3 = 7 , q : 11 - 3 = 7 , and r : 7 × 11 = 77 , r : 7 × 11 = 77 , determine the truth value of each conjunction.",
+      "text_zh": "已知 p : 4 + 7 = 11 , p : 4 + 7 = 11 , q : 11 - 3 = 7 , q : 11 - 3 = 7 , 和 r : 7 × 11 = 77 , r : 7 × 11 = 77 , ，确定下列各合取的真值。"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00004\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "p ∧ q p ∧ q ~ q ∧ r ~ q ∧ r ~ p ∧ q ~ p ∧ q",
+      "text_zh": "p ∧ q p ∧ q ~ q ∧ r ~ q ∧ r ~ p ∧ q ~ p ∧ q"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\wedge q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\wedge q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∧ q",
+      "text_zh": "p ∧ q"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"q \\wedge r\">\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"q \\wedge r\">\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "q ∧ r",
+      "text_zh": "q ∧ r"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}r \\wedge p\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}r \\wedge p\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "~ r ∧ p",
+      "text_zh": "~ r ∧ p"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">A disjunction is a logical inclusive <em data-effect=\"italics\">or</em> statement, which means that a disjunction is true if one or both statements that form it are true. The only way a logical inclusive <em data-effect=\"italics\">or</em> statement is false is if both statements that form the disjunction are false.</p>",
+      "zh": "<p id=\"para-00015\">析取是逻辑相容<em data-effect=\"italics\">“或”</em>命题，即构成析取的两个命题中有一个或都为真时，析取为真。相容<em data-effect=\"italics\">“或”</em>命题为假的唯一情形是两个组成命题都为假。</p>",
+      "text_en": "A disjunction is a logical inclusive or statement, which means that a disjunction is true if one or both statements that form it are true. The only way a logical inclusive or statement is false is if both statements that form the disjunction are false.",
+      "text_zh": "析取是逻辑相容 “或” 命题，即构成析取的两个命题中有一个或都为真时，析取为真。相容 “或” 命题为假的唯一情形是两个组成命题都为假。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Truth Value of a Disjunction</h4>",
+      "zh": "<h4 data-type=\"title\">求析取的真值</h4>",
+      "text_en": "Finding the Truth Value of a Disjunction",
+      "text_zh": "求析取的真值"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> determine the truth value of each disjunction.</p>",
+      "zh": "<p id=\"para-00016\">已知 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"> </mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span>，确定下列各析取的真值。</p>",
+      "text_en": "Given p : 4 + 7 = 11 , p : 4 + 7 = 11 , q : 11 - 3 = 7 , q : 11 - 3 = 7 , and r : 7 × 11 = 77 , r : 7 × 11 = 77 , determine the truth value of each disjunction.",
+      "text_zh": "已知 p : 4 + 7 = 11 , p : 4 + 7 = 11 , q : 11 - 3 = 7 , q : 11 - 3 = 7 , 和 r : 7 × 11 = 77 , r : 7 × 11 = 77 , ，确定下列各析取的真值。"
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00006\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "p ∨ q p ∨ q ~ q ∨ r ~ q ∨ r ~ p ∨ q ~ p ∨ q",
+      "text_zh": "p ∨ q p ∨ q ~ q ∨ r ~ q ∨ r ~ p ∨ q ~ p ∨ q"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee q\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee q\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∨ q",
+      "text_zh": "p ∨ q"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}p \\vee r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\vee r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "~ p ∨ r",
+      "text_zh": "~ p ∨ r"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"q \\vee r\">\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"q \\vee r\">\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "q ∨ r",
+      "text_zh": "q ∨ r"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">In the next example, you will apply the dominance of connectives to find the truth values of compound statements containing negations, conjunctions, and disjunctions and use a table to record the results. When constructing a truth table to analyze an argument where you can determine the truth value of each component statement, the strategy is to create a table with two rows.  The first row contains the symbols representing the components that make up the compound statement. The second row contains the truth values of each component below its symbol. Include as many columns as necessary to represent the value of each compound statement. The last column includes the complete compound statement with its truth value below it.</p>",
+      "zh": "<p id=\"para-00018\">下一个例子将运用联结词的优先次序，求出含否定、合取与析取的复合命题真值，并用表格记录结果。当论证中各组成命题的真值已知时，构造真值表的策略是建立两行表格：第一行列出构成复合命题的各符号，第二行在每个符号下方列出对应真值。根据需要增加列以表示各复合命题的值，最后一列给出完整复合命题及其真值。</p>",
+      "text_en": "In the next example, you will apply the dominance of connectives to find the truth values of compound statements containing negations, conjunctions, and disjunctions and use a table to record the results. When constructing a truth table to analyze an argument where you can determine the truth value of each component statement, the strategy is to create a table with two rows. The first row contains the symbols representing the components that make up the compound statement. The second row contains the truth values of each component below its symbol. Include as many columns as necessary to represent the value of each compound statement. The last column includes the complete compound statement with its truth value below it.",
+      "text_zh": "下一个例子将运用联结词的优先次序，求出含否定、合取与析取的复合命题真值，并用表格记录结果。当论证中各组成命题的真值已知时，构造真值表的策略是建立两行表格：第一行列出构成复合命题的各符号，第二行在每个符号下方列出对应真值。根据需要增加列以表示各复合命题的值，最后一列给出完整复合命题及其真值。"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\"><a href=\"https://openstax.org/r/Truth_Values_of_Conjunctions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Logic Part 2: Truth Values of Conjunctions: Is an &quot;AND&quot; statement true or false?\">Logic Part 2: Truth Values of Conjunctions: Is an \"AND\" statement true or false?</a></p>",
+      "zh": "<p id=\"para-00019\"><a href=\"https://openstax.org/r/Truth_Values_of_Conjunctions\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Logic Part 2: Truth Values of Conjunctions: Is an &quot;AND&quot; statement true or false?\">逻辑第二部分：合取的真值——“并且”命题是真还是假？</a></p>",
+      "text_en": "Logic Part 2: Truth Values of Conjunctions: Is an \"AND\" statement true or false?",
+      "text_zh": "逻辑第二部分：合取的真值——“并且”命题是真还是假？"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Truth Value of Compound Statements</h4>",
+      "zh": "<h4 data-type=\"title\">求复合命题的真值</h4>",
+      "text_en": "Finding the Truth Value of Compound Statements",
+      "text_zh": "求复合命题的真值"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">Given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> construct a truth table to determine the truth value of each compound statement</p>",
+      "zh": "<p id=\"para-00021\">已知 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>q</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>11</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>r</mi><mo>:</mo><mi mathvariant=\"normal\"></mi><mn>7</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>77</mn><mo>,</mo></mrow></annotation-xml></semantics></math></span>，构造真值表以确定下列各复合命题的真值。</p>",
+      "text_en": "Given p : 4 + 7 = 11 , p : 4 + 7 = 11 , q : 11 - 3 = 7 , q : 11 - 3 = 7 , and r : 7 × 11 = 77 , r : 7 × 11 = 77 , construct a truth table to determine the truth value of each compound statement",
+      "text_zh": "已知 p : 4 + 7 = 11 , p : 4 + 7 = 11 , q : 11 - 3 = 7 , q : 11 - 3 = 7 , 和 r : 7 × 11 = 77 , r : 7 × 11 = 77 , ，构造真值表以确定下列各复合命题的真值。"
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00008\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo>∨</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∨</mo><mi>q</mi><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>∨</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>∨</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "~ p ∧ q ∨ r ~ p ∧ q ∨ r ~ p ∨ q ∧ r ~ p ∨ q ∧ r ~ ( p ∧ r ) ∨ q ~ ( p ∧ r ) ∨ q",
+      "text_zh": "~ p ∧ q ∨ r ~ p ∧ q ∨ r ~ p ∨ q ∧ r ~ p ∨ q ∧ r ~ ( p ∧ r ) ∨ q ~ ( p ∧ r ) ∨ q"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}q \\wedge p \\vee r\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}q \\wedge p \\vee r\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "~ q ∧ p ∨ r",
+      "text_zh": "~ q ∧ p ∨ r"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee q \\wedge \\text{~}r\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee q \\wedge \\text{~}r\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "p ∨ q ∧ ~ r",
+      "text_zh": "p ∨ q ∧ ~ r"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\wedge r) \\wedge q\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\wedge r) \\wedge q\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ ( p ∧ r ) ∧ q",
+      "text_zh": "~ ( p ∧ r ) ∧ q"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Construct Truth Tables to Analyze All Possible Outcomes</h3>",
+      "zh": "<h3 data-type=\"title\">构造真值表分析所有可能结果</h3>",
+      "text_en": "Construct Truth Tables to Analyze All Possible Outcomes",
+      "text_zh": "构造真值表分析所有可能结果"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Recall from <a href=\"2-1-statements-and-quantifiers\" aria-label=\"Go to Statements and Questions\" data-page-slug=\"2-1-statements-and-quantifiers\" data-page-uuid=\"63308aa6-1ca4-4025-b4ca-c9914d303b00\" data-page-fragment=\"sect-00001\">Statements and Questions</a> that the negation of a statement will always have the opposite truth value of the original statement; if a statement <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> is false, then its negation <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> is true, and if a statement <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> is true, then its negation <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> is false. To create a truth table for the negation of statement <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>, add a column with a heading of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span>, and for each row, input the truth value with the opposite value of the value listed in the column for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span>, as depicted in the table below.</p>",
+      "zh": "<p id=\"para-00024\">回顾<a href=\"2-1-statements-and-quantifiers\" aria-label=\"Go to Statements and Questions\" data-page-slug=\"2-1-statements-and-quantifiers\" data-page-uuid=\"63308aa6-1ca4-4025-b4ca-c9914d303b00\" data-page-fragment=\"sect-00001\">命题与量词</a>：命题的否定总与原命题真值相反，即 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 为真时 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> 为假，<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 为假时 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span> 为真。要为命题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 的否定构造真值表，可增加一列表头为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mo>~</mo><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mo>~</mo><mi>p</mi></annotation-xml></semantics></math></span>，并在每行填入与 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 列相反的真值，如下表所示。</p>",
+      "text_en": "Recall from Statements and Questions that the negation of a statement will always have the opposite truth value of the original statement; if a statement p p is false, then its negation ~ p ~ p is true, and if a statement p p is true, then its negation ~ p ~ p is false. To create a truth table for the negation of statement p p , add a column with a heading of ~ p ~ p , and for each row, input the truth value with the opposite value of the value listed in the column for p p , as depicted in the table below.",
+      "text_zh": "回顾 命题与量词 ：命题的否定总与原命题真值相反，即 p p 为真时 ~ p ~ p 为假， p p 为假时 ~ p ~ p 为真。要为命题 p p 的否定构造真值表，可增加一列表头为 ~ p ~ p ，并在每行填入与 p p 列相反的真值，如下表所示。"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Conjunctions and disjunctions are compound statements formed when two logical statements combine with the connectives “and” and “or” respectively.  How does that change the number of possible outcomes and thus determine the number of rows in our truth table? The <span data-type=\"term\" id=\"term-00002\" group-by=\"m\">multiplication principle</span>, also known as the <em data-effect=\"italics\">fundamental counting principle</em>, states that the number of ways you can select an item from a group of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> items and another item from a group with <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>m</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>m</mi></annotation-xml></semantics></math></span> items is equal to the product of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>m</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>m</mi></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>. Because each proposition <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span> has two possible outcomes, true or false, the multiplication principle states that there will be <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></annotation-xml></semantics></math></span> possible outcomes: {TT, TF, FT, FF}.</p>",
+      "zh": "<p id=\"para-00025\">合取与析取分别由两个逻辑命题用“并且”和“或”连接而成。这如何改变可能结果数、进而决定真值表的行数？<span data-type=\"term\" id=\"term-00002\" group-by=\"m\">乘法原理</span>（又称<em data-effect=\"italics\">基本计数原理</em>）指出：从一个含 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 个元素的集合中选一项，再从另一个含 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>m</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>m</mi></annotation-xml></semantics></math></span> 个元素的集合中选一项，其方式数等于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>m</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>m</mi></annotation-xml></semantics></math></span> 与 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> 的乘积。由于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span> 各有真、假两种结果，乘法原理给出 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></annotation-xml></semantics></math></span> 种可能结果：&#123;TT, TF, FT, FF&#125;。</p>",
+      "text_en": "Conjunctions and disjunctions are compound statements formed when two logical statements combine with the connectives “and” and “or” respectively. How does that change the number of possible outcomes and thus determine the number of rows in our truth table? The multiplication principle , also known as the fundamental counting principle , states that the number of ways you can select an item from a group of n n items and another item from a group with m m items is equal to the product of m m and n n . Because each proposition p p and q q has two possible outcomes, true or false, the multiplication principle states that there will be 2 × 2 = 4 2 × 2 = 4 possible outcomes: {TT, TF, FT, FF}.",
+      "text_zh": "合取与析取分别由两个逻辑命题用“并且”和“或”连接而成。这如何改变可能结果数、进而决定真值表的行数？ 乘法原理 （又称 基本计数原理 ）指出：从一个含 n n 个元素的集合中选一项，再从另一个含 m m 个元素的集合中选一项，其方式数等于 m m 与 n n 的乘积。由于 p p 和 q q 各有真、假两种结果，乘法原理给出 2 × 2 = 4 2 × 2 = 4 种可能结果：&#123;TT, TF, FT, FF&#125;。"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">The tree diagram and table in <a href=\"2-3-constructing-truth-tables#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 2.9\">Figure 2.9</a> demonstrate the four possible outcomes for two propositions <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"para-00027\"><a href=\"2-3-constructing-truth-tables#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 2.9\">图 2.9</a>中的树形图与表格展示了命题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>p</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>p</mi></annotation-xml></semantics></math></span> 与 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>q</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>q</mi></annotation-xml></semantics></math></span> 的四种可能结果。</p>",
+      "text_en": "The tree diagram and table in Figure 2.9 demonstrate the four possible outcomes for two propositions p p and q q .",
+      "text_zh": "图 2.9 中的树形图与表格展示了命题 p p 与 q q 的四种可能结果。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A horizontal flowchart and a table with five rows and three columns.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A horizontal flowchart and a table with five rows and three columns.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e2926c866bc9139c312f8542d367cb3b2bed035b\" data-media-type=\"image/jpg\" alt=\"A horizontal flowchart and a table with five rows and three columns.\" width=\"620\" height=\"406\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e2926c866bc9139c312f8542d367cb3b2bed035b\"></button>\n      </span>\n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2.9</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n      <span data-type=\"media\" data-alt=\"A horizontal flowchart and a table with five rows and three columns.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of A horizontal flowchart and a table with five rows and three columns.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e2926c866bc9139c312f8542d367cb3b2bed035b\" data-media-type=\"image/jpg\" alt=\"A horizontal flowchart and a table with five rows and three columns.\" width=\"620\" height=\"406\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e2926c866bc9139c312f8542d367cb3b2bed035b\"></button>\n      </span>\n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2.9</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 2.9",
+      "text_zh": "图 2.9"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">A conjunction is a logical <em data-effect=\"italics\">and</em> statement. For a conjunction to be true, both the statements that make up the conjunction must be true. If at least one of the statements is false, the <em data-effect=\"italics\">and</em> statement is false.</p>",
+      "zh": "<p id=\"para-00028\">合取是逻辑<em data-effect=\"italics\">“并且”</em>命题。合取为真，要求组成它的两个命题都为真；只要至少一个为假，<em data-effect=\"italics\">“并且”</em>命题就为假。</p>",
+      "text_en": "A conjunction is a logical and statement. For a conjunction to be true, both the statements that make up the conjunction must be true. If at least one of the statements is false, the and statement is false.",
+      "text_zh": "合取是逻辑 “并且” 命题。合取为真，要求组成它的两个命题都为真；只要至少一个为假， “并且” 命题就为假。"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">A disjunction is a logical inclusive <em data-effect=\"italics\">or</em> statement. Which means that a disjunction is true if one or both statements that make it are true. The only way a logical inclusive <em data-effect=\"italics\">or</em> statement is false is if both statements that make up the disjunction are false.</p>",
+      "zh": "<p id=\"para-00029\">析取是逻辑相容<em data-effect=\"italics\">“或”</em>命题，即构成析取的两个命题中有一个或都为真时，析取为真；为其假的唯一情形是两个组成命题都为假。</p>",
+      "text_en": "A disjunction is a logical inclusive or statement. Which means that a disjunction is true if one or both statements that make it are true. The only way a logical inclusive or statement is false is if both statements that make up the disjunction are false.",
+      "text_zh": "析取是逻辑相容 “或” 命题，即构成析取的两个命题中有一个或都为真时，析取为真；为其假的唯一情形是两个组成命题都为假。"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\"><a href=\"https://openstax.org/r/opL9I4tZCC0\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Logic Part 4: Truth Values of Compound Statements with &quot;and&quot;, &quot;or&quot;, and &quot;not&quot;\">Logic Part 4: Truth Values of Compound Statements with \"and\", \"or\", and \"not\"</a></p>",
+      "zh": "<p id=\"para-00030\"><a href=\"https://openstax.org/r/opL9I4tZCC0\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Logic Part 4: Truth Values of Compound Statements with &quot;and&quot;, &quot;or&quot;, and &quot;not&quot;\">逻辑第四部分：含“并且”“或”“非”的复合命题真值</a></p>",
+      "text_en": "Logic Part 4: Truth Values of Compound Statements with \"and\", \"or\", and \"not\"",
+      "text_zh": "逻辑第四部分：含“并且”“或”“非”的复合命题真值"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constructing Truth Tables to Analyze Compound Statements</h4>",
+      "zh": "<h4 data-type=\"title\">构造真值表分析复合命题</h4>",
+      "text_en": "Constructing Truth Tables to Analyze Compound Statements",
+      "text_zh": "构造真值表分析复合命题"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Construct a truth table to analyze all possible outcomes for each of the following arguments.</p>",
+      "zh": "<p id=\"para-00032\">构造真值表以分析下列每个论证的所有可能结果。</p>",
+      "text_en": "Construct a truth table to analyze all possible outcomes for each of the following arguments.",
+      "text_zh": "构造真值表以分析下列每个论证的所有可能结果。"
+    },
+    {
+      "id": "list-00010",
+      "tag": "ol",
+      "en": "<ol id=\"list-00010\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo stretchy=\"false\">(</mo><mi>p</mi><mi mathvariant=\"normal\"></mi><mo>∨</mo><mo>~</mo><mi>q</mi><mo stretchy=\"false\">)</mo><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo stretchy=\"false\">(</mo><mi>p</mi><mi mathvariant=\"normal\"></mi><mo>∨</mo><mo>~</mo><mi>q</mi><mo stretchy=\"false\">)</mo><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00010\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>p</mi><mo>∨</mo><mo>~</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo stretchy=\"false\">(</mo><mi>p</mi><mi mathvariant=\"normal\"></mi><mo>∨</mo><mo>~</mo><mi>q</mi><mo stretchy=\"false\">)</mo><mo>∧</mo><mi>r</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo stretchy=\"false\">(</mo><mi>p</mi><mi mathvariant=\"normal\"></mi><mo>∨</mo><mo>~</mo><mi>q</mi><mo stretchy=\"false\">)</mo><mo>∧</mo><mi>r</mi></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "p ∨ ~ q p ∨ ~ q ~ ( p ∧ q ) ~ ( p ∧ q ) ( p ∨ ~ q ) ∧ r ( p ∨ ~ q ) ∧ r",
+      "text_zh": "p ∨ ~ q p ∨ ~ q ~ ( p ∧ q ) ~ ( p ∧ q ) ( p ∨ ~ q ) ∧ r ( p ∨ ~ q ) ∧ r"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p∧\\text{~}q\">\n  <mi>p</mi>\n  <mo>∧</mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p∧\\text{~}q\">\n  <mi>p</mi>\n  <mo>∧</mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∧ ~ q",
+      "text_zh": "p ∧ ~ q"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p∨q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∨</mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p∨q)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∨</mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( p ∨ q )",
+      "text_zh": "~ ( p ∨ q )"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"(p∧\\text{~}q)∨r\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧</mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨</mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"(p∧\\text{~}q)∨r\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧</mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨</mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "( p ∧ ~ q ) ∨ r",
+      "text_zh": "( p ∧ ~ q ) ∨ r"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> Determine the Validity of a Truth Table for a Compound Statement</h3>",
+      "zh": "<h3 data-type=\"title\">判断复合命题真值表的有效性</h3>",
+      "text_en": "Determine the Validity of a Truth Table for a Compound Statement",
+      "text_zh": "判断复合命题真值表的有效性"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">A logical statement is <span data-type=\"term\" id=\"term-00004\" group-by=\"v\">valid</span> if it is always true regardless of the truth values of its component parts. To test the validity of a compound statement, construct a truth table to analyze all possible outcomes.  If the last column, representing the complete statement, contains only true values, the statement is valid.</p>",
+      "zh": "<p id=\"para-00035\">若一个逻辑命题无论其组成部分取何真值都恒为真，则称它是<span data-type=\"term\" id=\"term-00004\" group-by=\"v\">有效的</span>。检验复合命题的有效性时，构造真值表分析所有可能结果；若代表完整命题的最后一列全为真值 T，则该命题有效。</p>",
+      "text_en": "A logical statement is valid if it is always true regardless of the truth values of its component parts. To test the validity of a compound statement, construct a truth table to analyze all possible outcomes. If the last column, representing the complete statement, contains only true values, the statement is valid.",
+      "text_zh": "若一个逻辑命题无论其组成部分取何真值都恒为真，则称它是 有效的 。检验复合命题的有效性时，构造真值表分析所有可能结果；若代表完整命题的最后一列全为真值 T，则该命题有效。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Determining the Validity of Compound Statements</h4>",
+      "zh": "<h4 data-type=\"title\">判断复合命题的有效性</h4>",
+      "text_en": "Determining the Validity of Compound Statements",
+      "text_zh": "判断复合命题的有效性"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">Construct a truth table to determine the validity of each of the following statements.</p>",
+      "zh": "<p id=\"para-00037\">构造真值表，判断下列每个命题是否有效。</p>",
+      "text_en": "Construct a truth table to determine the validity of each of the following statements.",
+      "text_zh": "构造真值表，判断下列每个命题是否有效。"
+    },
+    {
+      "id": "list-00012",
+      "tag": "ol",
+      "en": "<ol id=\"list-00012\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>p</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>p</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li></ol>",
+      "zh": "<ol id=\"list-00012\" type=\"1\">\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mi>p</mi><mo>∧</mo><mi>q</mi></mrow></annotation-xml></semantics></math></li>\n      <li><math display=\"inline\"><semantics><mrow><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>p</mi><mo stretchy=\"false\">)</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mo>~</mo><mo stretchy=\"false\">(</mo><mi>p</mi><mo>∧</mo><mo>~</mo><mi>p</mi><mo stretchy=\"false\">)</mo></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "~ p ∧ q ~ p ∧ q ~ ( p ∧ ~ p ) ~ ( p ∧ ~ p )",
+      "text_zh": "~ p ∧ q ~ p ∧ q ~ ( p ∧ ~ p ) ~ ( p ∧ ~ p )"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee \\text{~}p\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee \\text{~}p\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "p ∨ ~ p",
+      "text_zh": "p ∨ ~ p"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}p \\vee \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\vee \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ p ∨ ~ q",
+      "text_zh": "~ p ∨ ~ q"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Check Your Understanding</h3>",
+      "zh": "<h3 data-type=\"title\">检验理解</h3>",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检验理解"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A logical argument is _____ if its conclusion follows from its premises.</div>",
+      "zh": "<div data-type=\"question-stem\">若逻辑论证的结论可由前提推出，则该论证是 _____。</div>",
+      "text_en": "A logical argument is _____ if its conclusion follows from its premises.",
+      "text_zh": "若逻辑论证的结论可由前提推出，则该论证是 _____。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A logical statement is valid if it is always _____.</div>",
+      "zh": "<div data-type=\"question-stem\">若逻辑命题恒为 _____，则它是有效的。</div>",
+      "text_en": "A logical statement is valid if it is always _____.",
+      "text_zh": "若逻辑命题恒为 _____，则它是有效的。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">A _____ _____ is a tool used to analyze all the possible outcomes for a logical statement.</div>",
+      "zh": "<div data-type=\"question-stem\">_____ _____ 是用于分析逻辑命题所有可能结果的工具。</div>",
+      "text_en": "A _____ _____ is a tool used to analyze all the possible outcomes for a logical statement.",
+      "text_zh": "_____ _____ 是用于分析逻辑命题所有可能结果的工具。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">The truth table for the conjunction, <math alttext=\"p \\wedge q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math>, has _____ rows of truth values.</div>",
+      "zh": "<div data-type=\"question-stem\">合取 <math alttext=\"p \\wedge q\"> <mi>p</mi> <mo>∧<!-- &#8743; --></mo> <mi>q</mi> </math> 的真值表有 _____ 行真值。</div>",
+      "text_en": "The truth table for the conjunction, p ∧ q , has _____ rows of truth values.",
+      "text_zh": "合取 p ∧ q 的真值表有 _____ 行真值。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>The truth table for the negation of a logical statement, <span class=\"os-math-in-para\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></span>, has _____ rows of truth values.</p></div>",
+      "zh": "<div data-type=\"question-stem\"><p>逻辑命题的否定 <span class=\"os-math-in-para\"><math alttext=\"\\text{~}p\"> <mtext>~</mtext> <mi>p</mi> </math></span> 的真值表有 _____ 行真值。</p></div>",
+      "text_en": "The truth table for the negation of a logical statement, ~ p , has _____ rows of truth values.",
+      "text_zh": "逻辑命题的否定 ~ p 的真值表有 _____ 行真值。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">Section 2.3 Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\"><span class=\"os-text\">2.3 节习题</span></h3>",
+      "text_en": "Section 2.3 Exercises",
+      "text_zh": "2.3 节习题"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"p\">\n  <mi>p</mi>\n</math>: <math alttext=\"7 \\times 3 = 21\">\n  <mn>7</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>3</mn>\n  <mo>=</mo>\n  <mn>21</mn>\n</math>. What is the truth value of <math alttext=\"\\text~p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math> ?</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p\">\n  <mi>p</mi>\n</math>：<math alttext=\"7 \\times 3 = 21\">\n  <mn>7</mn>\n  <mo>×<!-- &#215; --></mo>\n  <mn>3</mn>\n  <mo>=</mo>\n  <mn>21</mn>\n</math>。<math alttext=\"\\text~p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math> 的真值是什么？</div>",
+      "text_en": "p : 7 × 3 = 21 . What is the truth value of ~ p ?",
+      "text_zh": "p ： 7 × 3 = 21 。 ~ p 的真值是什么？"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"q\">\n  <mi>q</mi>\n</math>: The sun revolves around the Earth. What is the truth value of <math alttext=\"\\text~q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math> ?</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"q\">\n  <mi>q</mi>\n</math>：太阳绕地球转。<math alttext=\"\\text~q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math> 的真值是什么？</div>",
+      "text_en": "q : The sun revolves around the Earth. What is the truth value of ~ q ?",
+      "text_zh": "q ：太阳绕地球转。 ~ q 的真值是什么？"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"\\text~r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math>: The acceleration of gravity is <math alttext=\"9.81\\,\">\n  <mn>9.81</mn>\n  <mspace width=\"thinmathspace\"></mspace>\n</math>m/sec<sup>2</sup>. What is the truth value of <math alttext=\"r\">\n  <mi>r</mi>\n</math>?</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text~r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math>：重力加速度为 <math alttext=\"9.81\\,\">\n  <mn>9.81</mn>\n  <mspace width=\"thinmathspace\"></mspace>\n</math>m/sec<sup>2</sup>。<math alttext=\"r\">\n  <mi>r</mi>\n</math> 的真值是什么？</div>",
+      "text_en": "~ r : The acceleration of gravity is 9.81 m/sec 2 . What is the truth value of r ?",
+      "text_zh": "~ r ：重力加速度为 9.81 m/sec 2 。 r 的真值是什么？"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"s\">\n  <mi>s</mi>\n</math>: Dan Brown is not the author of the book, <i>The Davinci Code.</i> What is the truth value of <math alttext=\"\\text~{\\text(\\text{~}s)}\">\n  <mtext>~</mtext>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>(</mtext>\n    <mtext>~</mtext>\n    <mi>s</mi>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math> ?</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"s\">\n  <mi>s</mi>\n</math>：丹·布朗不是《达·芬奇密码》一书的作者。<math alttext=\"\\text~{\\text(\\text{~}s)}\">\n  <mtext>~</mtext>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>(</mtext>\n    <mtext>~</mtext>\n    <mi>s</mi>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math> 的真值是什么？</div>",
+      "text_en": "s : Dan Brown is not the author of the book, The Davinci Code. What is the truth value of ~ ( ~ s ) ?",
+      "text_zh": "s ：丹·布朗不是《达·芬奇密码》一书的作者。 ~ ( ~ s ) 的真值是什么？"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\"><math alttext=\"t\">\n  <mi>t</mi>\n</math>: Broccoli is a vegetable. What is the truth value of <math alttext=\"\\text~{\\text(\\text{~}t)}\">\n  <mtext>~</mtext>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>(</mtext>\n    <mtext>~</mtext>\n    <mi>t</mi>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math> ?</div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"t\">\n  <mi>t</mi>\n</math>：西兰花是一种蔬菜。<math alttext=\"\\text~{\\text(\\text{~}t)}\">\n  <mtext>~</mtext>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mtext>(</mtext>\n    <mtext>~</mtext>\n    <mi>t</mi>\n    <mo stretchy=\"false\">)</mo>\n  </mrow>\n</math> 的真值是什么？</div>",
+      "text_en": "t : Broccoli is a vegetable. What is the truth value of ~ ( ~ t ) ?",
+      "text_zh": "t ：西兰花是一种蔬菜。 ~ ( ~ t ) 的真值是什么？"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text~q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text~q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ q",
+      "text_zh": "~ q"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\wedge q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\wedge q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∧ q",
+      "text_zh": "p ∧ q"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee q\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee q\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∨ q",
+      "text_zh": "p ∨ q"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}p \\vee \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\vee \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ p ∨ ~ q",
+      "text_zh": "~ p ∨ ~ q"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\wedge \\text{~}q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\wedge \\text{~}q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∧ ~ q",
+      "text_zh": "p ∧ ~ q"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\wedge r\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\wedge r\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "p ∧ r",
+      "text_zh": "p ∧ r"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"q \\wedge r\">\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"q \\wedge r\">\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "q ∧ r",
+      "text_zh": "q ∧ r"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"q \\wedge \\text{~}r\">\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"q \\wedge \\text{~}r\">\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "q ∧ ~ r",
+      "text_zh": "q ∧ ~ r"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"q \\vee \\text{~}r\">\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"q \\vee \\text{~}r\">\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "q ∨ ~ r",
+      "text_zh": "q ∨ ~ r"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(p \\wedge r)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(p \\wedge r)\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ ( p ∧ r )",
+      "text_zh": "~ ( p ∧ r )"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"p \\vee q \\wedge r\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\vee q \\wedge r\">\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "p ∨ q ∧ r",
+      "text_zh": "p ∨ q ∧ r"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}p \\vee (q \\wedge r)\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\vee (q \\wedge r)\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "~ p ∨ ( q ∧ r )",
+      "text_zh": "~ p ∨ ( q ∧ r )"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(q \\wedge r) \\vee \\text{~}p\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(q \\wedge r) \\vee \\text{~}p\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "~ ( q ∧ r ) ∨ ~ p",
+      "text_zh": "~ ( q ∧ r ) ∨ ~ p"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"q \\vee r \\vee p\">\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"q \\vee r \\vee p\">\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "q ∨ r ∨ p",
+      "text_zh": "q ∨ r ∨ p"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}q \\wedge r \\wedge p\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}q \\wedge r \\wedge p\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "~ q ∧ r ∧ p",
+      "text_zh": "~ q ∧ r ∧ p"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee q) \\wedge r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee q) \\wedge r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T</td>\n<td>T</td>\n<td>T</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div></div>",
+      "text_en": "p q r ~ p ~ p ∨ q ( ~ p ∨ q ) ∧ r T T T",
+      "text_zh": "p q r ~ p ~ p ∨ q ( ~ p ∨ q ) ∧ r T T T"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\wedge r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\wedge q) \\wedge r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>T</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div></div>",
+      "text_en": "p q r ~ p ~ p ∧ q ( ~ p ∧ q ) ∧ r F T F",
+      "text_zh": "p q r ~ p ~ p ∧ q ( ~ p ∧ q ) ∧ r F T F"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math><math alttext=\"(\\text{~}p \\wedge q)\\vee \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\wedge q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math><math alttext=\"(\\text{~}p \\wedge q)\\vee \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div></div>",
+      "text_en": "p q r ~ p ~ r ~ p ∧ q ( ~ p ∧ q ) ∨ ~ r F F F",
+      "text_zh": "p q r ~ p ~ r ~ p ∧ q ( ~ p ∧ q ) ∨ ~ r F F F"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee q) \\vee \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div>",
+      "zh": "<div data-type=\"question-stem\">\n  <div class=\"os-table\">\n    <table class=\"unnumbered\">\n<thead>\n<tr>\n<th scope=\"col\"><math alttext=\"p\">\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"q\">\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"r\">\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}r\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"\\text{~}p \\vee q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></th>\n<th scope=\"col\"><math alttext=\"(\\text{~}p \\vee q) \\vee \\text{~}r\">\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>r</mi>\n</math></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F</td>\n<td>F</td>\n<td>F</td>\n<td>\n</td><td>\n</td><td>\n</td><td>\n</td></tr>\n</tbody>\n</table>\n  </div></div></div>",
+      "text_en": "p q r ~ p ~ r ~ p ∨ q ( ~ p ∨ q ) ∨ ~ r F F F",
+      "text_zh": "p q r ~ p ~ r ~ p ∨ q ( ~ p ∨ q ) ∨ ~ r F F F"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}r \\wedge q \\wedge p\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}r \\wedge q \\wedge p\">\n  <mtext>~</mtext>\n  <mi>r</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "~ r ∧ q ∧ p",
+      "text_zh": "~ r ∧ q ∧ p"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}(q \\wedge p) \\vee r\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}(q \\wedge p) \\vee r\">\n  <mtext>~</mtext>\n  <mo stretchy=\"false\">(</mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>p</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "~ ( q ∧ p ) ∨ r",
+      "text_zh": "~ ( q ∧ p ) ∨ r"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}p \\vee q \\wedge r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\vee q \\wedge r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "~ p ∨ q ∧ r",
+      "text_zh": "~ p ∨ q ∧ r"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <math alttext=\"\\text{~}p \\vee \\text{~}q \\vee r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\vee \\text{~}q \\vee r\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "~ p ∨ ~ q ∨ r",
+      "text_zh": "~ p ∨ ~ q ∨ r"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"\\text{~}q \\wedge q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}q \\wedge q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ q ∧ q",
+      "text_zh": "~ q ∧ q"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"\\text{~}p \\vee \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\vee \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ p ∨ ~ q",
+      "text_zh": "~ p ∨ ~ q"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"\\text{~}p \\wedge \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}p \\wedge \\text{~}q\">\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ p ∧ ~ q",
+      "text_zh": "~ p ∧ ~ q"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"p \\wedge q \\vee r\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\wedge q \\vee r\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>r</mi>\n</math></div>",
+      "text_en": "p ∧ q ∨ r",
+      "text_zh": "p ∧ q ∨ r"
+    },
+    {
+      "id": "blk-00133",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"\\text{~}q \\vee q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"\\text{~}q \\vee q\">\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "~ q ∨ q",
+      "text_zh": "~ q ∨ q"
+    },
+    {
+      "id": "blk-00135",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"p \\wedge \\text{~}q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\wedge \\text{~}q\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n</math></div>",
+      "text_en": "p ∧ ~ q",
+      "text_zh": "p ∧ ~ q"
+    },
+    {
+      "id": "blk-00137",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"p \\wedge q \\vee \\text{~}p\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"p \\wedge q \\vee \\text{~}p\">\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo>∨<!-- &#8744; --></mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n</math></div>",
+      "text_en": "p ∧ q ∨ ~ p",
+      "text_zh": "p ∧ q ∨ ~ p"
+    },
+    {
+      "id": "blk-00139",
+      "tag": "div",
+      "en": "<div data-type=\"question-stem\">\n  <p>\n    <span class=\"os-math-in-para\"><math alttext=\"(p \\wedge q) \\vee (\\text{~}p \\wedge \\text{~}q)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></span>\n  </p></div>",
+      "zh": "<div data-type=\"question-stem\"><math alttext=\"(p \\wedge q) \\vee (\\text{~}p \\wedge \\text{~}q)\">\n  <mo stretchy=\"false\">(</mo>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>∨<!-- &#8744; --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mtext>~</mtext>\n  <mi>p</mi>\n  <mo>∧<!-- &#8743; --></mo>\n  <mtext>~</mtext>\n  <mi>q</mi>\n  <mo stretchy=\"false\">)</mo>\n</math></div>",
+      "text_en": "( p ∧ q ) ∨ ( ~ p ∧ ~ q )",
+      "text_zh": "( p ∧ q ) ∨ ( ~ p ∧ ~ q )"
+    }
+  ]
+}
