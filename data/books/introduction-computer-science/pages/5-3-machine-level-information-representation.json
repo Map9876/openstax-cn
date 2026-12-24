@@ -1,0 +1,407 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "5-3-machine-level-information-representation",
+  "title": {
+    "en": "5.3 Machine-Level Information Representation",
+    "zh": "5.3 机器级信息表示"
+  },
+  "chapter": "",
+  "chapter_title": "5 Hardware Realizations of Algorithms: Computer Systems Design",
+  "unit": "Realizations of Algorithms",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-5-3-machine-level-information-representation",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">5.3 Machine-Level Information Representation</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">5.3 机器级信息表示</span></h2>",
+      "text_en": " 5.3 Machine-Level Information Representation",
+      "text_zh": "5.3 机器级信息表示"
+    },
+    {
+      "id": "page_df1cad17-d002-42ec-ba61-0aecff8b776c_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_df1cad17-d002-42ec-ba61-0aecff8b776c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">5.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Machine-Level Information Representation</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_df1cad17-d002-42ec-ba61-0aecff8b776c_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">5.3</span><span class=\"os-divider\"> </span><span data-type=\"\" itemprop=\"\" class=\"os-text\">机器级信息表示</span></h2>",
+      "text_en": "5.3 Machine-Level Information Representation",
+      "text_zh": "5.3 机器级信息表示"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Interpret binary numbers</li>\n    <li>Explain the use of standard character codes to represent letters and symbols</li>\n    <li>Define fractional binary numbers and explain how they are used</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>解释二进制数</li><li>说明标准字符编码如何表示字母与符号</li><li>定义小数二进制数并解释其用法</li></ul>",
+      "text_en": "Interpret binary numbers Explain the use of standard character codes to represent letters and symbols Define fractional binary numbers and explain how they are used",
+      "text_zh": "解释二进制数 说明标准字符编码如何表示字母与符号 定义小数二进制数并解释其用法"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In this section we look at two very important and widely used types of information: numbers and text. The reason we concentrate on these two types is because they are standardized, and almost all computers store them in the same format, unlike other types of information that have many different formats, some of which are proprietary.</p>",
+      "zh": "<p id=\"para-00002\">本节考察两类非常重要且应用广泛的信息：数字与文本。我们聚焦这两类，是因为它们已标准化，几乎所有计算机都以相同格式存储它们；而其他类型信息往往有多种格式，其中一些还是专有的。</p>",
+      "text_en": "In this section we look at two very important and widely used types of information: numbers and text. The reason we concentrate on these two types is because they are standardized, and almost all computers store them in the same format, unlike other types of information that have many different formats, some of which are proprietary.",
+      "text_zh": "本节考察两类非常重要且应用广泛的信息：数字与文本。我们聚焦这两类，是因为它们已标准化，几乎所有计算机都以相同格式存储它们；而其他类型信息往往有多种格式，其中一些还是专有的。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">It is important to know that a series of bits does not have a meaning by itself. For example, in order to interpret or translate the binary number 0011 as a decimal number, you need to know whether it is an unsigned or a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"s\">signed integer</span>. Therefore, we need to understand how the different types of information are presented in binary.</p>",
+      "zh": "<p id=\"para-00003\">需要明白，一串比特本身并不带有含义。例如，要把二进制数 0011 解释为十进制数，必须知道它是无符号数还是<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"s\">有符号整数</span>。因此，我们需要理解不同类型的信息如何以二进制表示。</p>",
+      "text_en": "It is important to know that a series of bits does not have a meaning by itself. For example, in order to interpret or translate the binary number 0011 as a decimal number, you need to know whether it is an unsigned or a signed integer . Therefore, we need to understand how the different types of information are presented in binary.",
+      "text_zh": "需要明白，一串比特本身并不带有含义。例如，要把二进制数 0011 解释为十进制数，必须知道它是无符号数还是 有符号整数 。因此，我们需要理解不同类型的信息如何以二进制表示。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Integer Numbers Representation</h3>",
+      "zh": "<h3 data-type=\"title\">整数表示</h3>",
+      "text_en": "Integer Numbers Representation",
+      "text_zh": "整数表示"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">As human beings, we always think in numbers, specifically decimals. Whenever you mention a number, it is usually in decimal form; that is, base-10. But what does base-10 mean? It means the value of the number is calculated by scanning the number from right to left. And as you pass by a digit, multiply it by 10 to the power of the position of that digit. The number at the far right, called the least significant digit, has position 0. The one after is at position 1, and so on. <a href=\"5-3-machine-level-information-representation#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.11\">Figure 5.11</a>(a) shows this process.</p>",
+      "zh": "<p id=\"para-00004\">作为人类，我们总是用数字思考，尤其是十进制。提到一个数字时，通常是十进制形式，即以 10 为底。以 10 为底是什么意思？就是从右向左扫描该数，每经过一位数字，就把它乘以 10 的该位位置次幂。最右边称为最低有效位，位置为 0；下一位位置为 1，依此类推。<a href=\"5-3-machine-level-information-representation#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 5.11\">图 5.11</a>(a)展示了这一过程。</p>",
+      "text_en": "As human beings, we always think in numbers, specifically decimals. Whenever you mention a number, it is usually in decimal form; that is, base-10. But what does base-10 mean? It means the value of the number is calculated by scanning the number from right to left. And as you pass by a digit, multiply it by 10 to the power of the position of that digit. The number at the far right, called the least significant digit, has position 0. The one after is at position 1, and so on. Figure 5.11 (a) shows this process.",
+      "text_zh": "作为人类，我们总是用数字思考，尤其是十进制。提到一个数字时，通常是十进制形式，即以 10 为底。以 10 为底是什么意思？就是从右向左扫描该数，每经过一位数字，就把它乘以 10 的该位位置次幂。最右边称为最低有效位，位置为 0；下一位位置为 1，依此类推。 图 5.11 (a)展示了这一过程。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Diagram with (a) a decimal form number and (b) what changes for binary – the base – while showing the most and least significant numbers.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Diagram with (a) a decimal form number and (b) what changes for binary – the base – while showing the most and least significant numbers.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fb908ac0515c4c589f03f87c50089b545d9e933d\" data-media-type=\"image/jpeg\" alt=\"Diagram with (a) a decimal form number and (b) what changes for binary – the base – while showing the most and least significant numbers.\" width=\"840\" height=\"287\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fb908ac0515c4c589f03f87c50089b545d9e933d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The only difference between (a) decimal and (b) binary is the base. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"示意图：(a) 十进制数；(b) 二进制中变化的只有基数，图中同时标出最高有效位与最低有效位。\">\n    <button type=\"button\" aria-label=\"点击放大图片：示意图：(a) 十进制数；(b) 二进制中变化的只有基数，图中同时标出最高有效位与最低有效位。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fb908ac0515c4c589f03f87c50089b545d9e933d\" data-media-type=\"image/jpeg\" alt=\"示意图：(a) 十进制数；(b) 二进制中变化的只有基数，图中同时标出最高有效位与最低有效位。\" width=\"840\" height=\"287\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fb908ac0515c4c589f03f87c50089b545d9e933d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">5.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">(a) 十进制与 (b) 二进制的唯一区别在于基数。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 5.11 The only difference between (a) decimal and (b) binary is the base. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 5.11 (a) 十进制与 (b) 二进制的唯一区别在于基数。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">What about binary numbers? Binary numbers use base-2 and are presented as a series of 1s and 0s. In order to go from binary to the equivalent decimal, we need to differentiate between the ways unsigned integers and signed integers are represented in binary.</p>",
+      "zh": "<p id=\"para-00005\">那么二进制数呢？二进制数以 2 为底，表示为一串 1 和 0。要从二进制换算出等价的十进制，需要区分无符号整数与有符号整数在二进制中的表示方式。</p>",
+      "text_en": "What about binary numbers? Binary numbers use base-2 and are presented as a series of 1s and 0s. In order to go from binary to the equivalent decimal, we need to differentiate between the ways unsigned integers and signed integers are represented in binary.",
+      "text_zh": "那么二进制数呢？二进制数以 2 为底，表示为一串 1 和 0。要从二进制换算出等价的十进制，需要区分无符号整数与有符号整数在二进制中的表示方式。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Unsigned Integer Numbers Representation</h4>",
+      "zh": "<h4 data-type=\"title\">无符号整数表示</h4>",
+      "text_en": "Unsigned Integer Numbers Representation",
+      "text_zh": "无符号整数表示"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">An <span data-type=\"term\" id=\"term-00002\" group-by=\"u\">unsigned integer</span> is a non-negative integer that starts from 0. If you see a number in binary and you are told that this number represents an unsigned number, you can get its decimal equivalent in the same way as base-10 integers but using base-2 instead. <a href=\"5-3-machine-level-information-representation#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 5.11\">Figure 5.11</a>(b) shows the operation of getting the decimal equivalent of the binary number 101 by starting from the right and moving left. The least significant bit has a position 0, the next one has position 1, and so on. As you pass by each element, add <em data-effect=\"italics\">X</em> × 2<em data-effect=\"italics\"><sup>p</sup></em>, where <em data-effect=\"italics\">p</em> is the position of the digit and <em data-effect=\"italics\">X</em> is the digit itself (0 or 1), to the total sum.</p>",
+      "zh": "<p id=\"para-00007\"><span data-type=\"term\" id=\"term-00002\" group-by=\"u\">无符号整数</span>是从 0 开始的非负整数。如果看到一个二进制数，并被告知它表示无符号数，就可以用与十进制整数相同的方法求出等价十进制，只是基数改为 2。<a href=\"5-3-machine-level-information-representation#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 5.11\">图 5.11</a>(b)展示了从右向左求二进制数 101 的等价十进制的过程。最低有效位位置为 0，下一位为 1，依此类推。每经过一位，就把 <em data-effect=\"italics\">X</em> × 2<em data-effect=\"italics\"><sup>p</sup></em> 加到总和中，其中 <em data-effect=\"italics\">p</em> 是该位的位置，<em data-effect=\"italics\">X</em> 是该位数字本身（0 或 1）。</p>",
+      "text_en": "An unsigned integer is a non-negative integer that starts from 0. If you see a number in binary and you are told that this number represents an unsigned number, you can get its decimal equivalent in the same way as base-10 integers but using base-2 instead. Figure 5.11 (b) shows the operation of getting the decimal equivalent of the binary number 101 by starting from the right and moving left. The least significant bit has a position 0, the next one has position 1, and so on. As you pass by each element, add X × 2 p , where p is the position of the digit and X is the digit itself (0 or 1), to the total sum.",
+      "text_zh": "无符号整数 是从 0 开始的非负整数。如果看到一个二进制数，并被告知它表示无符号数，就可以用与十进制整数相同的方法求出等价十进制，只是基数改为 2。 图 5.11 (b)展示了从右向左求二进制数 101 的等价十进制的过程。最低有效位位置为 0，下一位为 1，依此类推。每经过一位，就把 X × 2 p 加到总和中，其中 p 是该位的位置， X 是该位数字本身（0 或 1）。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Signed Integer Numbers Representation</h4>",
+      "zh": "<h4 data-type=\"title\">有符号整数表示</h4>",
+      "text_en": "Signed Integer Numbers Representation",
+      "text_zh": "有符号整数表示"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">A <span data-type=\"term\" id=\"term-00003\" group-by=\"s\">signed integer</span> is an integer that can be negative or positive. The word <em data-effect=\"italics\">signed</em> means that they have a sign of + or –. To present negative numbers, designers experimented with several options before picking the de facto choice. The obvious option is to use the most significant bit (i.e., the leftmost bit) as a sign bit where 0 means positive and 1 means negative. The rest of the number is treated with a method called sign-magnitude. Is it a good option? Let us look at the first column of <a href=\"5-3-machine-level-information-representation#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Figure 5.12</a>. It represents the sign-magnitude for a 3-bit number. We see two things.</p>",
+      "zh": "<p id=\"para-00009\"><span data-type=\"term\" id=\"term-00003\" group-by=\"s\">有符号整数</span>是可以为负或为正的整数。“有符号”表示带有 + 或 − 号。为了表示负数，设计者试验过若干方案，最终选定了事实上的标准。最直观的方案是用最高有效位（即最左边的位）作为符号位，0 表示正、1 表示负，其余各位采用称为原码（符号-数值）的方法。这是个好方案吗？请看<a href=\"5-3-machine-level-information-representation#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 5.12\">图 5.12</a>的第一列，它表示一个 3 位数的原码。我们会看到两点问题。</p>",
+      "text_en": "A signed integer is an integer that can be negative or positive. The word signed means that they have a sign of + or –. To present negative numbers, designers experimented with several options before picking the de facto choice. The obvious option is to use the most significant bit (i.e., the leftmost bit) as a sign bit where 0 means positive and 1 means negative. The rest of the number is treated with a method called sign-magnitude. Is it a good option? Let us look at the first column of Figure 5.12 . It represents the sign-magnitude for a 3-bit number. We see two things.",
+      "text_zh": "有符号整数 是可以为负或为正的整数。“有符号”表示带有 + 或 − 号。为了表示负数，设计者试验过若干方案，最终选定了事实上的标准。最直观的方案是用最高有效位（即最左边的位）作为符号位，0 表示正、1 表示负，其余各位采用称为原码（符号-数值）的方法。这是个好方案吗？请看 图 5.12 的第一列，它表示一个 3 位数的原码。我们会看到两点问题。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A diagram showing signed integer numbers representation.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A diagram showing signed integer numbers representation.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f15af174fb7b10c7c66a09560e30dc900a00939c\" data-media-type=\"image/jpeg\" alt=\"A diagram showing signed integer numbers representation.\" width=\"760\" height=\"313\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f15af174fb7b10c7c66a09560e30dc900a00939c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Two’s complement is the representation of choice for signed numbers. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"展示有符号整数表示法的示意图。\">\n    <button type=\"button\" aria-label=\"点击放大图片：展示有符号整数表示法的示意图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f15af174fb7b10c7c66a09560e30dc900a00939c\" data-media-type=\"image/jpeg\" alt=\"展示有符号整数表示法的示意图。\" width=\"760\" height=\"313\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f15af174fb7b10c7c66a09560e30dc900a00939c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">5.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">补码是表示有符号数的首选方案。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 5.12 Two’s complement is the representation of choice for signed numbers. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 5.12 补码是表示有符号数的首选方案。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">First, there are two presentations of 0 (+0 and –0), which is a waste of data. Second, the numbers are not mirrored around 0. That is, usually, the number after 0 is +1 and the one before 0 is –1. This is not realized here. The importance of this mirror is to make the hardware a bit simpler.</p>",
+      "zh": "<p id=\"para-00010\">第一，0 有两种表示（+0 和 −0），浪费了数据编码。第二，数字没有围绕 0 对称分布。通常 0 后面是 +1，0 前面是 −1，而这里并未实现这种对称。这种对称的意义在于可以让硬件更简单一些。</p>",
+      "text_en": "First, there are two presentations of 0 (+0 and –0), which is a waste of data. Second, the numbers are not mirrored around 0. That is, usually, the number after 0 is +1 and the one before 0 is –1. This is not realized here. The importance of this mirror is to make the hardware a bit simpler.",
+      "text_zh": "第一，0 有两种表示（+0 和 −0），浪费了数据编码。第二，数字没有围绕 0 对称分布。通常 0 后面是 +1，0 前面是 −1，而这里并未实现这种对称。这种对称的意义在于可以让硬件更简单一些。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">The second method to try is a bit less intuitive. It is called the <span data-type=\"term\" id=\"term-00004\" group-by=\"o\">one’s complement</span> method of a binary number, which is obtained by flipping each 1 in the original number to 0 and each 0 to 1. For example, 101 has its one’s complement as 010. The one’s complement method is explained in more detail:</p>",
+      "zh": "<p id=\"para-00011\">第二种尝试的方法略微不那么直观，称为二进制数的<span data-type=\"term\" id=\"term-00004\" group-by=\"o\">反码</span>：把原数中每个 1 翻转为 0、每个 0 翻转为 1 即得。例如，101 的反码是 010。反码方法进一步说明如下：</p>",
+      "text_en": "The second method to try is a bit less intuitive. It is called the one’s complement method of a binary number, which is obtained by flipping each 1 in the original number to 0 and each 0 to 1. For example, 101 has its one’s complement as 010. The one’s complement method is explained in more detail:",
+      "text_zh": "第二种尝试的方法略微不那么直观，称为二进制数的 反码 ：把原数中每个 1 翻转为 0、每个 0 翻转为 1 即得。例如，101 的反码是 010。反码方法进一步说明如下："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li>Check the most significant bit and if it is 1, the number is negative and is represented in its one’s complement form. To get the original number, you need to get its one’s complement.</li>\n    <li>The one’s complement of the one’s complement is the original number. For example, the one’s complement of 101 is 010. The one’s complement of 010 is 101.</li>\n    <li>Looking at the second column of <a href=\"5-3-machine-level-information-representation#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Figure 5.12</a>, let us take a number such as 110. Its most significant bit is 1 so the number is negative and in its one’s complement form. To know its original value, we need to get its one’s complement again. The one’s complement of 110 is 001 which corresponds to decimal number 1, so the result is –1.</li>\n    <li>If the most significant bit is 0, then the number is positive, and to get its decimal equivalent, we treat it as if it is unsigned. With the number 010, the most significant bit is 0, so the number is positive and the decimal equivalent of 010 is 2. Therefore, the result is +2.</li></ul>",
+      "zh": "<ul id=\"list-00002\">\n    <li>检查最高有效位；若为 1，则该数为负数，且以反码形式表示。要得到原数，需要再求一次反码。</li>\n    <li>反码的反码就是原数。例如，101 的反码是 010，010 的反码是 101。</li>\n    <li>看<a href=\"5-3-machine-level-information-representation#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 5.12\">图 5.12</a>第二列，取 110 为例。其最高有效位为 1，所以该数为负且以反码形式存放。要求其原值，需再求一次反码：110 的反码是 001，对应十进制 1，因此结果是 −1。</li>\n    <li>若最高有效位为 0，则该数为正，求等价十进制时按无符号数处理。对 010，最高有效位为 0，所以它是正数，010 的等价十进制为 2，因此结果是 +2。</li></ul>",
+      "text_en": "Check the most significant bit and if it is 1, the number is negative and is represented in its one’s complement form. To get the original number, you need to get its one’s complement. The one’s complement of the one’s complement is the original number. For example, the one’s complement of 101 is 010. The one’s complement of 010 is 101. Looking at the second column of Figure 5.12 , let us take a number such as 110. Its most significant bit is 1 so the number is negative and in its one’s complement form. To know its original value, we need to get its one’s complement again. The one’s complement of 110 is 001 which corresponds to decimal number 1, so the result is –1. If the most significant bit is 0, then the number is positive, and to get its decimal equivalent, we treat it as if it is unsigned. With the number 010, the most significant bit is 0, so the number is positive and the decimal equivalent of 010 is 2. Therefore, the result is +2.",
+      "text_zh": "检查最高有效位；若为 1，则该数为负数，且以反码形式表示。要得到原数，需要再求一次反码。 反码的反码就是原数。例如，101 的反码是 010，010 的反码是 101。 看 图 5.12 第二列，取 110 为例。其最高有效位为 1，所以该数为负且以反码形式存放。要求其原值，需再求一次反码：110 的反码是 001，对应十进制 1，因此结果是 −1。 若最高有效位为 0，则该数为正，求等价十进制时按无符号数处理。对 010，最高有效位为 0，所以它是正数，010 的等价十进制为 2，因此结果是 +2。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">Is the one’s complement a good method? There is a mirroring effect around the +3/–3. But we still have the two presentations of 0. The third method is called the two’s complement, which is the least intuitive method. It is important to note that what is good for machines is not intuitive or easy for human beings!</p>",
+      "zh": "<p id=\"para-00012\">反码是个好方法吗？它在 +3/−3 附近确实有对称效果，但仍然存在 0 的两种表示。第三种方法称为补码，是最不直观的一种。需要牢记：对机器有利的方案，对人类未必直观或容易！</p>",
+      "text_en": "Is the one’s complement a good method? There is a mirroring effect around the +3/–3. But we still have the two presentations of 0. The third method is called the two’s complement, which is the least intuitive method. It is important to note that what is good for machines is not intuitive or easy for human beings!",
+      "text_zh": "反码是个好方法吗？它在 +3/−3 附近确实有对称效果，但仍然存在 0 的两种表示。第三种方法称为补码，是最不直观的一种。需要牢记：对机器有利的方案，对人类未必直观或容易！"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">The <span data-type=\"term\" id=\"term-00005\" group-by=\"t\">two’s complement</span> of a binary number is simply the one’s complement with 1 added to the result. For example, to get the one’s complement of 011, we do it in two steps. First, we get the one’s complement: 011 is 100. Second, we add 1 to the result: 100 + 1 = 101, and 101 is the two’s complement of 011. Now that we know the definition of two’s complement, let us see how we can get the decimal equivalent of a binary number. We perform a very similar technique as the one’s complement but use the two’s complement.</p>",
+      "zh": "<p id=\"para-00013\">一个二进制数的<span data-type=\"term\" id=\"term-00005\" group-by=\"t\">补码</span>就是它的反码再加 1。例如，求 011 的补码分两步：先求反码，011 的反码为 100；再把结果加 1：100 + 1 = 101，所以 101 是 011 的补码。知道补码的定义后，我们来看如何求一个二进制数的等价十进制。步骤与反码非常相似，只是改用补码。</p>",
+      "text_en": "The two’s complement of a binary number is simply the one’s complement with 1 added to the result. For example, to get the one’s complement of 011, we do it in two steps. First, we get the one’s complement: 011 is 100. Second, we add 1 to the result: 100 + 1 = 101, and 101 is the two’s complement of 011. Now that we know the definition of two’s complement, let us see how we can get the decimal equivalent of a binary number. We perform a very similar technique as the one’s complement but use the two’s complement.",
+      "text_zh": "一个二进制数的 补码 就是它的反码再加 1。例如，求 011 的补码分两步：先求反码，011 的反码为 100；再把结果加 1：100 + 1 = 101，所以 101 是 011 的补码。知道补码的定义后，我们来看如何求一个二进制数的等价十进制。步骤与反码非常相似，只是改用补码。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">Look at the most significant bit. If it is 0, the number is positive, and the decimal equivalent can be calculated as if the number is unsigned. For example, 011 is positive and the decimal equivalent is +3. If the most significant bit is 1, then the number is negative, and it is written in its two’s complement form. Also, the two’s complement of the two’s complement brings the original number so 101 has the most significant bit of 1. The number is negative and written in its two’s complement form.</p>",
+      "zh": "<p id=\"para-00014\">看最高有效位。若为 0，则该数为正，可按无符号数计算等价十进制。例如，011 为正，等价十进制为 +3。若最高有效位为 1，则该数为负，且以补码形式书写。同样，补码的补码能得到原数，因此 101 的最高有效位为 1，说明它是以补码形式表示的负数。</p>",
+      "text_en": "Look at the most significant bit. If it is 0, the number is positive, and the decimal equivalent can be calculated as if the number is unsigned. For example, 011 is positive and the decimal equivalent is +3. If the most significant bit is 1, then the number is negative, and it is written in its two’s complement form. Also, the two’s complement of the two’s complement brings the original number so 101 has the most significant bit of 1. The number is negative and written in its two’s complement form.",
+      "text_zh": "看最高有效位。若为 0，则该数为正，可按无符号数计算等价十进制。例如，011 为正，等价十进制为 +3。若最高有效位为 1，则该数为负，且以补码形式书写。同样，补码的补码能得到原数，因此 101 的最高有效位为 1，说明它是以补码形式表示的负数。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">The two’s complement of 101 is 011, which corresponds to 3. The number 101 represents –3, as you can see in the third column of <a href=\"5-3-machine-level-information-representation#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 5.12\">Figure 5.12</a>. A close look at the figure shows that even though the two’s complement is not the most intuitive method, it is the most efficient. Since we have only one presentation of 0, we can see from the figure that with three bits, the two’s complement method can present up to –4, which we did not find in the other two methods.</p>",
+      "zh": "<p id=\"para-00015\">101 的补码是 011，对应 3，因此 101 表示 −3，如<a href=\"5-3-machine-level-information-representation#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 5.12\">图 5.12</a>第三列所示。仔细看图可知，尽管补码不是最直观的方法，却是最高效的。由于 0 只有一种表示，从图中还能看到，3 位补码可以表示到 −4，而另外两种方法都无法做到。</p>",
+      "text_en": "The two’s complement of 101 is 011, which corresponds to 3. The number 101 represents –3, as you can see in the third column of Figure 5.12 . A close look at the figure shows that even though the two’s complement is not the most intuitive method, it is the most efficient. Since we have only one presentation of 0, we can see from the figure that with three bits, the two’s complement method can present up to –4, which we did not find in the other two methods.",
+      "text_zh": "101 的补码是 011，对应 3，因此 101 表示 −3，如 图 5.12 第三列所示。仔细看图可知，尽管补码不是最直观的方法，却是最高效的。由于 0 只有一种表示，从图中还能看到，3 位补码可以表示到 −4，而另外两种方法都无法做到。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Another important issue with the two’s complement is that the hardware implementation of it is very efficient because we can use the same piece of hardware for both addition and subtraction and for both signed and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"u\">unsigned integer</span>s. Therefore, a two’s complement presentation of a signed number is the standard presentation in all <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">computer system</span>s.</p>",
+      "zh": "<p id=\"para-00016\">补码的另一个重要优点是硬件实现非常高效：加法与减法、有符号数与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"u\">无符号整数</span>都可以使用同一块硬件。因此，有符号数的补码表示是所有<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"c\">计算机系统</span>中的标准表示。</p>",
+      "text_en": "Another important issue with the two’s complement is that the hardware implementation of it is very efficient because we can use the same piece of hardware for both addition and subtraction and for both signed and unsigned integer s. Therefore, a two’s complement presentation of a signed number is the standard presentation in all computer system s.",
+      "text_zh": "补码的另一个重要优点是硬件实现非常高效：加法与减法、有符号数与 无符号整数 都可以使用同一块硬件。因此，有符号数的补码表示是所有 计算机系统 中的标准表示。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">With <em data-effect=\"italics\">n</em> bits, the range of numbers that can be presented is [–2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup>, +2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup> – 1]. You can see that this range contains 2<em data-effect=\"italics\"><sup>n</sup></em> different numbers, exactly like <em data-effect=\"italics\">n</em>-bit unsigned integer numbers. The only difference is that in the signed range, half the range is negative, while in an unsigned integer, the whole range is positive.</p>",
+      "zh": "<p id=\"para-00017\">用 <em data-effect=\"italics\">n</em> 位可以表示的数值范围为 [–2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup>, +2<em data-effect=\"italics\"><sup>n</sup></em> <sup>– 1</sup> – 1]。可以看到，这个范围内共有 2<em data-effect=\"italics\"><sup>n</sup></em> 个不同的数，与 <em data-effect=\"italics\">n</em> 位无符号整数正好一样。唯一区别在于，有符号范围中有一半是负数，而无符号整数的整个范围都是非负的。</p>",
+      "text_en": "With n bits, the range of numbers that can be presented is [–2 n – 1 , +2 n – 1 – 1]. You can see that this range contains 2 n different numbers, exactly like n -bit unsigned integer numbers. The only difference is that in the signed range, half the range is negative, while in an unsigned integer, the whole range is positive.",
+      "text_zh": "用 n 位可以表示的数值范围为 [–2 n – 1 , +2 n – 1 – 1]。可以看到，这个范围内共有 2 n 个不同的数，与 n 位无符号整数正好一样。唯一区别在于，有符号范围中有一半是负数，而无符号整数的整个范围都是非负的。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">Lastly, let us look at how additions and subtractions are done. The process is similar to a decimal by starting from the right and a possible carry propagates to the left. Additionally, the subtraction is nothing but an addition; that is, A – B is the same as A + two’s complement of B. When we add two numbers in decimal, it is straightforward. With binary, it is also straightforward. Just remember the information in <a href=\"5-3-machine-level-information-representation#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 5.2\">Table 5.2</a>; op1 and op2 are the two inputs to the addition operation.</p>",
+      "zh": "<p id=\"para-00018\">最后来看加减法如何进行。过程与十进制类似，从右端开始，可能的进位向左传播。此外，减法不过是加法：A – B 等价于 A + B 的补码。十进制中两数相加很直接，二进制同样直接，只需记住<a href=\"5-3-machine-level-information-representation#table-00001\" class=\"autogenerated-content\" aria-label=\"查看表 5.2\">表 5.2</a>中的信息；op1 与 op2 是加法运算的两个输入。</p>",
+      "text_en": "Lastly, let us look at how additions and subtractions are done. The process is similar to a decimal by starting from the right and a possible carry propagates to the left. Additionally, the subtraction is nothing but an addition; that is, A – B is the same as A + two’s complement of B. When we add two numbers in decimal, it is straightforward. With binary, it is also straightforward. Just remember the information in Table 5.2 ; op1 and op2 are the two inputs to the addition operation.",
+      "text_zh": "最后来看加减法如何进行。过程与十进制类似，从右端开始，可能的进位向左传播。此外，减法不过是加法：A – B 等价于 A + B 的补码。十进制中两数相加很直接，二进制同样直接，只需记住 表 5.2 中的信息；op1 与 op2 是加法运算的两个输入。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "table",
+      "en": "<table data-id=\"table-00001\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Op1</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Op2</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Carry</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Sum</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>1</strong></td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>1</strong></td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>1</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>1</strong></td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00001\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">操作数1</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">操作数2</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">进位</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">和</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>1</strong></td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">0</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>1</strong></td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>1</strong></td>\n    <td data-valign=\"top\" data-align=\"left\"><strong>0</strong></td>\n    </tr>\n    </tbody>",
+      "text_en": "Op1 Op2 Carry Sum 0 0 0 0 0 1 0 1 1 0 0 1 1 1 1 1",
+      "text_zh": "操作数1 操作数2 进位 和 0 0 0 0 0 1 0 1 1 0 0 1 1 1 1 0"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Let us apply this to numbers longer than one bit. In <a href=\"5-3-machine-level-information-representation#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 5.13\">Figure 5.13</a>, the left side of the example is a traditional decimal addition as done on paper by hand. The right side of the example shows what computers do. Computers, as we already know by now, use only 1s and 0s. So, if they add 1 to 1, for example, the result is not 2 because computers do not know 2. The result of 1 + 1 is 10, which is the binary representation of 2. From this 10, the 0 is the result and 1 is used as carry.</p>",
+      "zh": "<p id=\"para-00019\">我们把这一规则用于多位数相加。<a href=\"5-3-machine-level-information-representation#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 5.13\">图 5.13</a>中，例子左侧是传统的纸笔十进制加法，右侧是计算机的做法。如前所述，计算机只使用 1 和 0。因此，例如 1 加 1 的结果不是 2，因为计算机不认识 2。1 + 1 的结果是 10，即 2 的二进制表示。在这个 10 中，0 是本位结果，1 用作进位。</p>",
+      "text_en": "Let us apply this to numbers longer than one bit. In Figure 5.13 , the left side of the example is a traditional decimal addition as done on paper by hand. The right side of the example shows what computers do. Computers, as we already know by now, use only 1s and 0s. So, if they add 1 to 1, for example, the result is not 2 because computers do not know 2. The result of 1 + 1 is 10, which is the binary representation of 2. From this 10, the 0 is the result and 1 is used as carry.",
+      "text_zh": "我们把这一规则用于多位数相加。 图 5.13 中，例子左侧是传统的纸笔十进制加法，右侧是计算机的做法。如前所述，计算机只使用 1 和 0。因此，例如 1 加 1 的结果不是 2，因为计算机不认识 2。1 + 1 的结果是 10，即 2 的二进制表示。在这个 10 中，0 是本位结果，1 用作进位。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"An illustration of traditional addition by hand versus computer computation.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An illustration of traditional addition by hand versus computer computation.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/001fd163300ec4f3fde1a8e89d7d0b1d8a640504\" data-media-type=\"image/jpeg\" alt=\"An illustration of traditional addition by hand versus computer computation.\" width=\"395\" height=\"204\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/001fd163300ec4f3fde1a8e89d7d0b1d8a640504\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5.13</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This illustrates the difference between traditional addition versus computer computation. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"传统手算加法与计算机计算的对照示意图。\">\n    <button type=\"button\" aria-label=\"点击放大图片：传统手算加法与计算机计算的对照示意图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/001fd163300ec4f3fde1a8e89d7d0b1d8a640504\" data-media-type=\"image/jpeg\" alt=\"传统手算加法与计算机计算的对照示意图。\" width=\"395\" height=\"204\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/001fd163300ec4f3fde1a8e89d7d0b1d8a640504\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">5.13</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">本图说明传统手算加法与计算机计算之间的区别。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 5.13 This illustrates the difference between traditional addition versus computer computation. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 5.13 本图说明传统手算加法与计算机计算之间的区别。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Why Integers?</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">为什么要用整数？</span></h4>",
+      "text_en": "Why Integers?",
+      "text_zh": "为什么要用整数？"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">A real number, represented on a computer as a single precision floating point, takes four bytes. An integer also takes four bytes. Yet, the range of numbers that a floating point can represent is much larger than the integer.</p>",
+      "zh": "<p id=\"para-00020\">在计算机中表示为单精度浮点数的一个实数占 4 个字节，一个整数也占 4 个字节。然而浮点数能表示的数值范围远大于整数。</p>",
+      "text_en": "A real number, represented on a computer as a single precision floating point, takes four bytes. An integer also takes four bytes. Yet, the range of numbers that a floating point can represent is much larger than the integer.",
+      "text_zh": "在计算机中表示为单精度浮点数的一个实数占 4 个字节，一个整数也占 4 个字节。然而浮点数能表示的数值范围远大于整数。"
+    },
+    {
+      "id": "list-00007",
+      "tag": "ul",
+      "en": "<ul id=\"list-00007\">\n    <li>Why do we use an integer in the first place?</li></ul>",
+      "zh": "<ul id=\"list-00007\">\n    <li>那么最初为什么还要使用整数呢？</li></ul>",
+      "text_en": "Why do we use an integer in the first place?",
+      "text_zh": "那么最初为什么还要使用整数呢？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Character Representation</h3>",
+      "zh": "<h3 data-type=\"title\">字符表示</h3>",
+      "text_en": "Character Representation",
+      "text_zh": "字符表示"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">Remember that what is stored inside the computer is not only integers. If you look at a keyboard you see a bunch of characters, digits, and symbols and when you press a key, that symbol appears on the screen. But how do computers recognize these characters and deal with them?</p>",
+      "zh": "<p id=\"para-00023\">请记住，计算机内部存储的不只是整数。看看键盘，上面有一堆字符、数字和符号；按下一个键，相应符号就出现在屏幕上。但计算机如何识别并处理这些字符呢？</p>",
+      "text_en": "Remember that what is stored inside the computer is not only integers. If you look at a keyboard you see a bunch of characters, digits, and symbols and when you press a key, that symbol appears on the screen. But how do computers recognize these characters and deal with them?",
+      "text_zh": "请记住，计算机内部存储的不只是整数。看看键盘，上面有一堆字符、数字和符号；按下一个键，相应符号就出现在屏幕上。但计算机如何识别并处理这些字符呢？"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Each printable and non-printable character on the keyboard has a unit code or unique binary number. These codes are known as <span data-type=\"term\" id=\"term-00008\" group-by=\"A\">American Standard Code for Information Interchange (ASCII)</span>. Capital letters have different codes from lowercase letters. For example, “A” has a different code than “a.” Decimal digits also have their own code. The code is 7-bit length, which covers 128 characters. This encoding has been extended to 8 bits to encompass non-printable characters as well (i.e., characters on the keyboard that cannot be printed on the screen: can you guess them?). The reason to have standardized codes across all machines is to allow computers of different brands, specifications, and sizes to work together. This code was approved in 1963, before personal computers existed, and then revised in 1965, 1967, 1968, 1977, and 1986. Now, all computers use this code to represent the characters.</p>",
+      "zh": "<p id=\"para-00024\">键盘上每个可打印与不可打印字符都有一个单元码，即唯一的二进制数。这些编码称为<span data-type=\"term\" id=\"term-00008\" group-by=\"A\">美国信息交换标准代码（ASCII）</span>。大写字母与小写字母编码不同，例如“A”与“a”的编码不同；十进制数字也有各自的编码。该码长为 7 位，覆盖 128 个字符。后来扩展为 8 位，以纳入不可打印字符（也就是键盘上无法打印到屏幕上的字符：你能猜出是哪些吗？）。在所有机器上使用标准化编码，是为了让不同品牌、规格与大小的计算机能够协同工作。该编码于 1963 年获批，早于个人计算机出现，随后在 1965、1967、1968、1977 和 1986 年经历修订。如今所有计算机都用这一编码表示字符。</p>",
+      "text_en": "Each printable and non-printable character on the keyboard has a unit code or unique binary number. These codes are known as American Standard Code for Information Interchange (ASCII) . Capital letters have different codes from lowercase letters. For example, “A” has a different code than “a.” Decimal digits also have their own code. The code is 7-bit length, which covers 128 characters. This encoding has been extended to 8 bits to encompass non-printable characters as well (i.e., characters on the keyboard that cannot be printed on the screen: can you guess them?). The reason to have standardized codes across all machines is to allow computers of different brands, specifications, and sizes to work together. This code was approved in 1963, before personal computers existed, and then revised in 1965, 1967, 1968, 1977, and 1986. Now, all computers use this code to represent the characters.",
+      "text_zh": "键盘上每个可打印与不可打印字符都有一个单元码，即唯一的二进制数。这些编码称为 美国信息交换标准代码（ASCII） 。大写字母与小写字母编码不同，例如“A”与“a”的编码不同；十进制数字也有各自的编码。该码长为 7 位，覆盖 128 个字符。后来扩展为 8 位，以纳入不可打印字符（也就是键盘上无法打印到屏幕上的字符：你能猜出是哪些吗？）。在所有机器上使用标准化编码，是为了让不同品牌、规格与大小的计算机能够协同工作。该编码于 1963 年获批，早于个人计算机出现，随后在 1965、1967、1968、1977 和 1986 年经历修订。如今所有计算机都用这一编码表示字符。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Real Numbers (Floating Points)</h3>",
+      "zh": "<h3 data-type=\"title\">实数（浮点数）</h3>",
+      "text_en": "Real Numbers (Floating Points)",
+      "text_zh": "实数（浮点数）"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">There is no computer worth its salt that cannot present and manipulate real numbers. A real number, such as 3.14, is also called a <span data-type=\"term\" id=\"term-00009\" group-by=\"f\">floating point number</span> because there is a decimal point somewhere in the middle. In most HLLs, a single precision floating point number requires four bytes of storage such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"i\">integers</span> (signed and unsigned).</p>",
+      "zh": "<p id=\"para-00026\">凡像样的计算机都能表示并运算实数。像 3.14 这样的实数也称为<span data-type=\"term\" id=\"term-00009\" group-by=\"f\">浮点数</span>，因为小数点位于中间的某个位置。在大多数高级语言中，单精度浮点数需要 4 个字节的存储，与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00010\" group-by=\"i\">整数</span>（有符号与无符号）相同。</p>",
+      "text_en": "There is no computer worth its salt that cannot present and manipulate real numbers. A real number, such as 3.14, is also called a floating point number because there is a decimal point somewhere in the middle. In most HLLs, a single precision floating point number requires four bytes of storage such as integers (signed and unsigned).",
+      "text_zh": "凡像样的计算机都能表示并运算实数。像 3.14 这样的实数也称为 浮点数 ，因为小数点位于中间的某个位置。在大多数高级语言中，单精度浮点数需要 4 个字节的存储，与 整数 （有符号与无符号）相同。"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Let us start with an easy question: if given a binary floating-point number, for example 1010.010101, how do we get the decimal equivalent? <a href=\"5-3-machine-level-information-representation#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 5.14\">Figure 5.14</a> illustrates how fractional binary numbers are represented. We use the same technique as getting the decimal equivalent of an unsigned integer. The only difference is that the digits at the right, after the floating point, have negative ranks starting from –1. If we have a number such as 11.111, the rank of the first digit after the floating point is –1, the following one is –2, and the leftmost one is –3. The digits at the left of the floating point have the usual rank that starts from 0. Therefore, the decimal equivalent of 11.111 = 2<sup>1</sup> + 2<sup>0</sup> + 2<sup>–1</sup> + 2<sup>–2</sup> + 2<sup>–3</sup> = 2 + 1 + 0.5 + 0.25 + 0.125 = 3.875.</p>",
+      "zh": "<p id=\"para-00027\">先从一个简单问题开始：给出一个二进制浮点数，例如 1010.010101，如何求其等价十进制？<a href=\"5-3-machine-level-information-representation#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 5.14\">图 5.14</a>说明了小数二进制数如何表示。我们使用与求无符号整数等价十进制相同的方法，唯一区别是小数点右侧各位的位次从 –1 开始为负。对于 11.111，小数点后第一位次为 –1，下一位为 –2，最右一位为 –3；小数点左侧各位按通常从 0 开始的位次。因此 11.111 的等价十进制为 2<sup>1</sup> + 2<sup>0</sup> + 2<sup>–1</sup> + 2<sup>–2</sup> + 2<sup>–3</sup> = 2 + 1 + 0.5 + 0.25 + 0.125 = 3.875。</p>",
+      "text_en": "Let us start with an easy question: if given a binary floating-point number, for example 1010.010101, how do we get the decimal equivalent? Figure 5.14 illustrates how fractional binary numbers are represented. We use the same technique as getting the decimal equivalent of an unsigned integer. The only difference is that the digits at the right, after the floating point, have negative ranks starting from –1. If we have a number such as 11.111, the rank of the first digit after the floating point is –1, the following one is –2, and the leftmost one is –3. The digits at the left of the floating point have the usual rank that starts from 0. Therefore, the decimal equivalent of 11.111 = 2 1 + 2 0 + 2 –1 + 2 –2 + 2 –3 = 2 + 1 + 0.5 + 0.25 + 0.125 = 3.875.",
+      "text_zh": "先从一个简单问题开始：给出一个二进制浮点数，例如 1010.010101，如何求其等价十进制？ 图 5.14 说明了小数二进制数如何表示。我们使用与求无符号整数等价十进制相同的方法，唯一区别是小数点右侧各位的位次从 –1 开始为负。对于 11.111，小数点后第一位次为 –1，下一位为 –2，最右一位为 –3；小数点左侧各位按通常从 0 开始的位次。因此 11.111 的等价十进制为 2 1 + 2 0 + 2 –1 + 2 –2 + 2 –3 = 2 + 1 + 0.5 + 0.25 + 0.125 = 3.875。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"A diagram showing how fractional binary numbers are represented.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A diagram showing how fractional binary numbers are represented.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c58c1671efa59734adcf3e470da874f4611948ac\" data-media-type=\"image/jpeg\" alt=\"A diagram showing how fractional binary numbers are represented.\" width=\"1103\" height=\"419\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c58c1671efa59734adcf3e470da874f4611948ac\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5.14</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Floating point uses the same base 2, but after the decimal point the exponent is negative. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"展示小数二进制数如何表示的示意图。\">\n    <button type=\"button\" aria-label=\"点击放大图片：展示小数二进制数如何表示的示意图。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c58c1671efa59734adcf3e470da874f4611948ac\" data-media-type=\"image/jpeg\" alt=\"展示小数二进制数如何表示的示意图。\" width=\"1103\" height=\"419\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c58c1671efa59734adcf3e470da874f4611948ac\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">5.14</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">浮点同样以 2 为底，但小数点之后的指数为负。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 5.14 Floating point uses the same base 2, but after the decimal point the exponent is negative. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 5.14 浮点同样以 2 为底，但小数点之后的指数为负。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">But how do we store numbers like 11.111 inside the computer memory or register? The hard part is the position of the floating point itself because it is not known beforehand and can change during computations, which makes it very hard to decide how many bits to reserve for the digits at the right of the floating point and the digits at the left of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"f\">floating point</span>s. If we try to make it a fixed number, say 16 bits and 16 bits, we do not get good precision. Going back to the mathematical representation of decimal floating point numbers, you may recall that we can move the floating point to the left or to the right and keep the final value unchanged by multiplying by 10 to some power. For example, 1.875 is the same as 18.75 × 10<sup>–1</sup>, <sup><!-- no-selfclose --></sup>which is the same as 1875 × 10<sup>–3</sup>, which is the same as 0.1875 × 10, and so on. In binary, we can do the same by multiplying by 2 to the power of something. The number 11.111 is the same as 111.11 × 2<sup>–1</sup> and so on. In fact, we can express any floating point binary number in the form 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>. Except for special cases, such as 0, expressing any binary number in this format requires storing three pieces of information:</p>",
+      "zh": "<p id=\"para-00029\">但像 11.111 这样的数如何存放在计算机内存或寄存器中？难点在于小数点本身的位置：它无法事先知道，且在计算过程中会变动，因此很难决定为小数点右侧与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"f\">浮点数</span>左侧的各位各预留多少比特。如果固定为各 16 位，精度就不理想。回顾十进制浮点数的数学表示，你也许记得可以左右移动小数点，并乘以 10 的某次幂来保持最终值不变。例如 1.875 等于 18.75 × 10<sup>–1</sup>，也等于 1875 × 10<sup>–3</sup>，也等于 0.1875 × 10，等等。在二进制中，我们可以乘以 2 的某次幂做同样的事：11.111 等于 111.11 × 2<sup>–1</sup>，等等。事实上，任何二进制浮点数都可写成 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em> 的形式。除 0 等特殊情形外，用这种格式表示任意二进制数都需要存储三项信息：</p>",
+      "text_en": "But how do we store numbers like 11.111 inside the computer memory or register? The hard part is the position of the floating point itself because it is not known beforehand and can change during computations, which makes it very hard to decide how many bits to reserve for the digits at the right of the floating point and the digits at the left of the floating point s. If we try to make it a fixed number, say 16 bits and 16 bits, we do not get good precision. Going back to the mathematical representation of decimal floating point numbers, you may recall that we can move the floating point to the left or to the right and keep the final value unchanged by multiplying by 10 to some power. For example, 1.875 is the same as 18.75 × 10 –1 , which is the same as 1875 × 10 –3 , which is the same as 0.1875 × 10, and so on. In binary, we can do the same by multiplying by 2 to the power of something. The number 11.111 is the same as 111.11 × 2 –1 and so on. In fact, we can express any floating point binary number in the form 1.xxxx × 2 y . Except for special cases, such as 0, expressing any binary number in this format requires storing three pieces of information:",
+      "text_zh": "但像 11.111 这样的数如何存放在计算机内存或寄存器中？难点在于小数点本身的位置：它无法事先知道，且在计算过程中会变动，因此很难决定为小数点右侧与 浮点数 左侧的各位各预留多少比特。如果固定为各 16 位，精度就不理想。回顾十进制浮点数的数学表示，你也许记得可以左右移动小数点，并乘以 10 的某次幂来保持最终值不变。例如 1.875 等于 18.75 × 10 –1 ，也等于 1875 × 10 –3 ，也等于 0.1875 × 10，等等。在二进制中，我们可以乘以 2 的某次幂做同样的事：11.111 等于 111.11 × 2 –1 ，等等。事实上，任何二进制浮点数都可写成 1.xxxx × 2 y 的形式。除 0 等特殊情形外，用这种格式表示任意二进制数都需要存储三项信息："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>The sign bit specifying if the whole number is positive (sign bit of 0) or negative (sign bit of 1)</li>\n    <li>The exponent (the <em data-effect=\"italics\">y</em> in 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li>\n    <li>The fraction (the xxxx in 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em>)</li></ul>",
+      "zh": "<ul id=\"list-00003\">\n    <li>符号位，指明整个数为正（符号位 0）还是为负（符号位 1）</li>\n    <li>阶码（即 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em> 中的 <em data-effect=\"italics\">y</em>）</li>\n    <li>尾数（即 1.xxxx × 2<em data-effect=\"italics\"><sup>y</sup></em> 中的 xxxx）</li></ul>",
+      "text_en": "The sign bit specifying if the whole number is positive (sign bit of 0) or negative (sign bit of 1) The exponent (the y in 1.xxxx × 2 y ) The fraction (the xxxx in 1.xxxx × 2 y )",
+      "text_zh": "符号位，指明整个数为正（符号位 0）还是为负（符号位 1） 阶码（即 1.xxxx × 2 y 中的 y ） 尾数（即 1.xxxx × 2 y 中的 xxxx）"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Note we don’t need to store the “1.” because we know that it exists except for some special cases. And this is why one of the names of the floating point format is “the hidden 1 technique.” If we are talking about single precision floating point, it takes 4 bytes (32 bits) and the format is shown in <a href=\"5-3-machine-level-information-representation#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.15\">Figure 5.15</a>. One bit is needed for the sign, 8 bits for the exponent, and the rest (32 bits) for the fraction. This format is called <span data-type=\"term\" id=\"term-00012\" group-by=\"I\">IEEE 754</span> format, developed by the Institute of Electrical and Electronics Engineers (IEEE). It is the standard format used by almost all computers that support floating points with very few exceptions.</p>",
+      "zh": "<p id=\"para-00030\">注意我们无需存储“1.”，因为除某些特殊情况外它必然存在。这正是浮点格式又被称为“隐藏 1 技术”的原因。若讨论单精度浮点，它占 4 字节（32 位），格式如<a href=\"5-3-machine-level-information-representation#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 5.15\">图 5.15</a>所示：符号占 1 位，阶码占 8 位，其余（23 位）为尾数。这一格式称为<span data-type=\"term\" id=\"term-00012\" group-by=\"I\">IEEE 754</span> 格式，由电气电子工程师学会（IEEE）制定。除极少数例外，它几乎是支持浮点运算的所有计算机采用的标准格式。</p>",
+      "text_en": "Note we don’t need to store the “1.” because we know that it exists except for some special cases. And this is why one of the names of the floating point format is “the hidden 1 technique.” If we are talking about single precision floating point, it takes 4 bytes (32 bits) and the format is shown in Figure 5.15 . One bit is needed for the sign, 8 bits for the exponent, and the rest (32 bits) for the fraction. This format is called IEEE 754 format, developed by the Institute of Electrical and Electronics Engineers (IEEE). It is the standard format used by almost all computers that support floating points with very few exceptions.",
+      "text_zh": "注意我们无需存储“1.”，因为除某些特殊情况外它必然存在。这正是浮点格式又被称为“隐藏 1 技术”的原因。若讨论单精度浮点，它占 4 字节（32 位），格式如 图 5.15 所示：符号占 1 位，阶码占 8 位，其余（23 位）为尾数。这一格式称为 IEEE 754 格式，由电气电子工程师学会（IEEE）制定。除极少数例外，它几乎是支持浮点运算的所有计算机采用的标准格式。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"An image displaying the structure of floating point numbers in single and double precision formats.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An image displaying the structure of floating point numbers in single and double precision formats.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0c22ac5ff95702084e71bf83c2abb511ab94537a\" data-media-type=\"image/jpeg\" alt=\"An image displaying the structure of floating point numbers in single and double precision formats.\" width=\"624\" height=\"361\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0c22ac5ff95702084e71bf83c2abb511ab94537a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5.15</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">IEEE 754 is the standard of choice in most machines to present floating points. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down-30 ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"展示单精度与双精度浮点数结构的图片。\">\n    <button type=\"button\" aria-label=\"点击放大图片：展示单精度与双精度浮点数结构的图片。\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0c22ac5ff95702084e71bf83c2abb511ab94537a\" data-media-type=\"image/jpeg\" alt=\"展示单精度与双精度浮点数结构的图片。\" width=\"624\" height=\"361\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0c22ac5ff95702084e71bf83c2abb511ab94537a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">5.15</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">IEEE 754 是多数机器表示浮点数的首选标准。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 5.15 IEEE 754 is the standard of choice in most machines to present floating points. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 5.15 IEEE 754 是多数机器表示浮点数的首选标准。（来源：Copyright Rice University, OpenStax，CC BY NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">There is one piece of complexity regarding the exponent—the sign bit is responsible for the sign of the whole number. But, what about the exponent? We need to be able to have positive and negative exponents. If we use the two’s complement format for the exponent, the whole floating point format is overly complicated. The hardware that deals with floating point operations is very complicated and much slower than the one dealing with integers, and we do not want to make it even more complicated. The solution is to shift the range of the numbers presented by the 8 bits of the exponent. What does that mean? With 8 bits, we can present numbers from 0 to 256. What if we subtract 127 from each number? That is, you read the 8 bits, get the decimal equivalent (same way as an <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"u\">unsigned integer</span>), then subtract 127. The result will be the range that can be presented is now from –127 to +128. You get the idea.</p>",
+      "zh": "<p id=\"para-00031\">关于阶码还有一处复杂之处——符号位只负责整个数的正负，那么阶码怎么办？我们需要能表示正阶与负阶。若对阶码也采用补码格式，整个浮点格式就会过于复杂。处理浮点运算的硬件本已十分复杂、且远比整数运算硬件慢，我们不想让它更复杂。解决办法是平移 8 位阶码所能表示的数值范围。这是什么意思？8 位可以表示 0 到 255；如果从每个数中减去 127 呢？也就是说，读出这 8 位，按<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"u\">无符号整数</span>同样的方式得到等价十进制，再减去 127。这样可表示的范围就变成 –127 到 +128。你明白这个思路了吧。</p>",
+      "text_en": "There is one piece of complexity regarding the exponent—the sign bit is responsible for the sign of the whole number. But, what about the exponent? We need to be able to have positive and negative exponents. If we use the two’s complement format for the exponent, the whole floating point format is overly complicated. The hardware that deals with floating point operations is very complicated and much slower than the one dealing with integers, and we do not want to make it even more complicated. The solution is to shift the range of the numbers presented by the 8 bits of the exponent. What does that mean? With 8 bits, we can present numbers from 0 to 256. What if we subtract 127 from each number? That is, you read the 8 bits, get the decimal equivalent (same way as an unsigned integer ), then subtract 127. The result will be the range that can be presented is now from –127 to +128. You get the idea.",
+      "text_zh": "关于阶码还有一处复杂之处——符号位只负责整个数的正负，那么阶码怎么办？我们需要能表示正阶与负阶。若对阶码也采用补码格式，整个浮点格式就会过于复杂。处理浮点运算的硬件本已十分复杂、且远比整数运算硬件慢，我们不想让它更复杂。解决办法是平移 8 位阶码所能表示的数值范围。这是什么意思？8 位可以表示 0 到 255；如果从每个数中减去 127 呢？也就是说，读出这 8 位，按 无符号整数 同样的方式得到等价十进制，再减去 127。这样可表示的范围就变成 –127 到 +128。你明白这个思路了吧。"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Another name for the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"I\">IEEE 754</span> format is “excess 127.” Note that 127 is for the single precision. For double precision that takes 64 bits, we subtract 1023, which is roughly half the range. The double precision is shown at the bottom of <a href=\"5-3-machine-level-information-representation#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 5.15\">Figure 5.15</a>. Let us see an example. What is the decimal equivalent of 10111011010110000…0?</p>",
+      "zh": "<p id=\"para-00032\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"I\">IEEE 754</span> 格式的另一个名称是“余 127 码（excess 127）”。注意 127 对应单精度；对于占 64 位的双精度，则减去 1023，大致是范围的一半。双精度如<a href=\"5-3-machine-level-information-representation#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 5.15\">图 5.15</a>底部所示。来看一个例子：10111011010110000…0 的等价十进制是多少？</p>",
+      "text_en": "Another name for the IEEE 754 format is “excess 127.” Note that 127 is for the single precision. For double precision that takes 64 bits, we subtract 1023, which is roughly half the range. The double precision is shown at the bottom of Figure 5.15 . Let us see an example. What is the decimal equivalent of 10111011010110000…0?",
+      "text_zh": "IEEE 754 格式的另一个名称是“余 127 码（excess 127）”。注意 127 对应单精度；对于占 64 位的双精度，则减去 1023，大致是范围的一半。双精度如 图 5.15 底部所示。来看一个例子：10111011010110000…0 的等价十进制是多少？"
+    },
+    {
+      "id": "list-00004",
+      "tag": "ul",
+      "en": "<ul id=\"list-00004\">\n    <li>First, let us divide it into its three main components: sign, exponent, and fraction. This makes it: <strong>1</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>01110110</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>10110000…0</strong>.</li>\n    <li>Sign bit is 1, so the whole number is negative.</li>\n    <li>Exponent = 01110110. Its decimal equivalent is 118. We subtract 127. This makes the exponent: 118 – 127 = –9.</li>\n    <li>The rest is the fraction, but we need to add the hidden one, so 1011000…0 becomes 1.1011, which has a decimal equivalent of 1 + 2<sup>–1</sup> + 2<sup>–3</sup> + 2<sup>–4</sup> = 1.6875.</li>\n    <li>This makes the whole number = –1.6875 × 2<sup>–9</sup>.</li></ul>",
+      "zh": "<ul id=\"list-00004\">\n    <li>首先把它分成三个主要部分：符号、阶码和尾数，即：<strong>1</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>01110110</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>10110000…0</strong>。</li>\n    <li>符号位为 1，所以整个数为负。</li>\n    <li>阶码 = 01110110，等价十进制为 118。减去 127，得到阶码：118 – 127 = –9。</li>\n    <li>其余为尾数，但要补上隐藏的 1，因此 1011000…0 变为 1.1011，其等价十进制为 1 + 2<sup>–1</sup> + 2<sup>–3</sup> + 2<sup>–4</sup> = 1.6875。</li>\n    <li>因此整个数为 –1.6875 × 2<sup>–9</sup>。</li></ul>",
+      "text_en": "First, let us divide it into its three main components: sign, exponent, and fraction. This makes it: 1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 01110110 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 10110000…0 . Sign bit is 1, so the whole number is negative. Exponent = 01110110. Its decimal equivalent is 118. We subtract 127. This makes the exponent: 118 – 127 = –9. The rest is the fraction, but we need to add the hidden one, so 1011000…0 becomes 1.1011, which has a decimal equivalent of 1 + 2 –1 + 2 –3 + 2 –4 = 1.6875. This makes the whole number = –1.6875 × 2 –9 .",
+      "text_zh": "首先把它分成三个主要部分：符号、阶码和尾数，即： 1 01110110 10110000…0 。 符号位为 1，所以整个数为负。 阶码 = 01110110，等价十进制为 118。减去 127，得到阶码：118 – 127 = –9。 其余为尾数，但要补上隐藏的 1，因此 1011000…0 变为 1.1011，其等价十进制为 1 + 2 –1 + 2 –3 + 2 –4 = 1.6875。 因此整个数为 –1.6875 × 2 –9 。"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Before we finish our discussion about floating points, there is the question of 0. How to present the 0? Even if we make all bits 0, the hidden 1 makes the final value a non-zero one. How can we deal with this problem? The representation approach that we have learned so far is called the normalized encoding of the IEEE 754 format. This is used if the exponent is non-zero and is not 11111111. If the exponent is 0 (i.e., 00000000) we are in denormalized encoding (also called subnormal). When we are in this special case, there are some differences in the translation to decimal:</p>",
+      "zh": "<p id=\"para-00033\">在结束浮点数讨论之前，还有一个关于 0 的问题：如何表示 0？即使把所有位都置 0，隐藏的 1 仍会使最终值非零。如何处理？我们目前学到的表示方式称为 IEEE 754 格式的规格化编码，适用于阶码非零且不为 11111111 的情况。若阶码为 0（即 00000000），则进入非规格化编码（也称次正规数）。在这一特殊情形下，转换为十进制时有一些差异：</p>",
+      "text_en": "Before we finish our discussion about floating points, there is the question of 0. How to present the 0? Even if we make all bits 0, the hidden 1 makes the final value a non-zero one. How can we deal with this problem? The representation approach that we have learned so far is called the normalized encoding of the IEEE 754 format. This is used if the exponent is non-zero and is not 11111111. If the exponent is 0 (i.e., 00000000) we are in denormalized encoding (also called subnormal). When we are in this special case, there are some differences in the translation to decimal:",
+      "text_zh": "在结束浮点数讨论之前，还有一个关于 0 的问题：如何表示 0？即使把所有位都置 0，隐藏的 1 仍会使最终值非零。如何处理？我们目前学到的表示方式称为 IEEE 754 格式的规格化编码，适用于阶码非零且不为 11111111 的情况。若阶码为 0（即 00000000），则进入非规格化编码（也称次正规数）。在这一特殊情形下，转换为十进制时有一些差异："
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li>The exponent is 1-bias instead of 0-bias. The bias is 127 in single precision and 1023 in double precision.</li>\n    <li>There is no hidden 1, so the fraction part is 0.xxxx (the 23 bits in the fraction in single precision) instead of 1.xxxx….</li></ul>",
+      "zh": "<ul id=\"list-00005\">\n    <li>阶码为 1 − 偏置值，而非 0 − 偏置值。单精度偏置值为 127，双精度为 1023。</li>\n    <li>没有隐藏的 1，因此尾数部分是 0.xxxx（单精度尾数的 23 位），而不是 1.xxxx…。</li></ul>",
+      "text_en": "The exponent is 1-bias instead of 0-bias. The bias is 127 in single precision and 1023 in double precision. There is no hidden 1, so the fraction part is 0.xxxx (the 23 bits in the fraction in single precision) instead of 1.xxxx….",
+      "text_zh": "阶码为 1 − 偏置值，而非 0 − 偏置值。单精度偏置值为 127，双精度为 1023。 没有隐藏的 1，因此尾数部分是 0.xxxx（单精度尾数的 23 位），而不是 1.xxxx…。"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">With these exceptions, we cannot present the 0 (but setting all 32 bits to 0) but can present very small numbers.</p>",
+      "zh": "<p id=\"para-00034\">有了这些例外，我们就能表示 0（只需将全部 32 位置 0），也能表示非常小的数。</p>",
+      "text_en": "With these exceptions, we cannot present the 0 (but setting all 32 bits to 0) but can present very small numbers.",
+      "text_zh": "有了这些例外，我们就能表示 0（只需将全部 32 位置 0），也能表示非常小的数。"
+    }
+  ]
+}
