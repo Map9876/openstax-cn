@@ -1,0 +1,1127 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "9-3-special-topics",
+  "title": {
+    "en": "9.3 Special Topics",
+    "zh": "9.3 专题"
+  },
+  "chapter": "",
+  "chapter_title": "9 Software Engineering",
+  "unit": "Designing and Developing Software Solutions",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/9-3-special-topics",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-9-3-special-topics",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">9.3 Special Topics</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">9.3 专题</span></h2>",
+      "text_en": " 9.3 Special Topics",
+      "text_zh": "9.3 专题"
+    },
+    {
+      "id": "page_569fb58b-c0ef-49c1-86da-ab005343de91_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_569fb58b-c0ef-49c1-86da-ab005343de91_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">9.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Special Topics</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_569fb58b-c0ef-49c1-86da-ab005343de91_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">9.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">专题</span></h2>",
+      "text_en": "9.3 Special Topics",
+      "text_zh": "9.3 专题"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p>学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Explain the importance of testing in software engineering</li>\n    <li>Describe the types of tools used by software engineers</li>\n    <li>Describe ways that software reuse is made possible</li>\n    <li>Explain the role of ethics in software engineering</li>\n    <li>Discuss the future of software engineering</li></ul>",
+      "zh": "<ul id=\"list-00001\">\n <li>解释测试在软件工程中的重要性</li>\n <li>描述软件工程师使用的各类工具</li>\n <li>描述实现软件复用的方式</li>\n <li>解释伦理在软件工程中的作用</li>\n <li>讨论软件工程的未来</li></ul>",
+      "text_en": "Explain the importance of testing in software engineering Describe the types of tools used by software engineers Describe ways that software reuse is made possible Explain the role of ethics in software engineering Discuss the future of software engineering",
+      "text_zh": "解释测试在软件工程中的重要性 描述软件工程师使用的各类工具 描述实现软件复用的方式 解释伦理在软件工程中的作用 讨论软件工程的未来"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">The role of a software engineer is wide-ranging, and the factors that impact software engineers are many. There are a few areas, however, that are worth delving into deeper. These areas include software testing, refactoring, design patterns, software tools used in software development, software reuse, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"f\">free and open-source software (FOSS)</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"s\">software engineering</span> ethics, and legal aspects.</p>",
+      "zh": "<p>软件工程师的角色涵盖范围广泛，影响软件工程师的因素也很多。不过有几个领域值得更深入地探讨，包括软件测试、重构、设计模式、软件开发中使用的软件工具、软件复用、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"f\">自由与开源软件（FOSS）</span>、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"s\">软件工程</span>伦理以及法律方面。</p>",
+      "text_en": "The role of a software engineer is wide-ranging, and the factors that impact software engineers are many. There are a few areas, however, that are worth delving into deeper. These areas include software testing, refactoring, design patterns, software tools used in software development, software reuse, free and open-source software (FOSS) , software engineering ethics, and legal aspects.",
+      "text_zh": "软件工程师的角色涵盖范围广泛，影响软件工程师的因素也很多。不过有几个领域值得更深入地探讨，包括软件测试、重构、设计模式、软件开发中使用的软件工具、软件复用、 自由与开源软件（FOSS） 、 软件工程 伦理以及法律方面。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Testing</h3>",
+      "zh": "<h3 data-type=\"title\">测试</h3>",
+      "text_en": "Testing",
+      "text_zh": "测试"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">The purpose of testing is to verify that the software being developed delivers on the requirements that were set for the project without any unintended errors or side effects. In simple terms, it is to make sure software does what it was expected to do. Through this process of confirming that the software meets expectations, any issues that are found can be resolved to ensure the integrity of the product</p>",
+      "zh": "<p>测试的目的是验证所开发的软件在不产生意外错误或副作用的前提下，实现了项目设定的需求。简单说，就是确保软件做了预期它该做的事。通过这一确认软件符合期望的过程，发现的任何问题都可得到解决，从而保障产品的完整性。</p>",
+      "text_en": "The purpose of testing is to verify that the software being developed delivers on the requirements that were set for the project without any unintended errors or side effects. In simple terms, it is to make sure software does what it was expected to do. Through this process of confirming that the software meets expectations, any issues that are found can be resolved to ensure the integrity of the product",
+      "text_zh": "测试的目的是验证所开发的软件在不产生意外错误或副作用的前提下，实现了项目设定的需求。简单说，就是确保软件做了预期它该做的事。通过这一确认软件符合期望的过程，发现的任何问题都可得到解决，从而保障产品的完整性。"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Testing should happen within nearly every phase of a project, with each phase having a specific testing focus. One axiom of testing is to test early and test often. As can be seen in <a href=\"9-3-special-topics#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 9.17\">Figure 9.17</a>, the earlier issues can be found when developing software, the less costly they are to fix or resolve. Issues are generally found as a result of testing.</p>",
+      "zh": "<p>测试应贯穿项目的几乎每个阶段，每个阶段有特定的测试重点。测试的一条公理是尽早测试、频繁测试。如<a href=\"9-3-special-topics#fig-00001\" class=\"autogenerated-content\" aria-label=\"查看图 9.17\">图 9.17</a>所示，开发软件时越早发现问题，修复或解决的成本越低。问题通常正是通过测试发现的。</p>",
+      "text_en": "Testing should happen within nearly every phase of a project, with each phase having a specific testing focus. One axiom of testing is to test early and test often. As can be seen in Figure 9.17 , the earlier issues can be found when developing software, the less costly they are to fix or resolve. Issues are generally found as a result of testing.",
+      "text_zh": "测试应贯穿项目的几乎每个阶段，每个阶段有特定的测试重点。测试的一条公理是尽早测试、频繁测试。如 图 9.17 所示，开发软件时越早发现问题，修复或解决的成本越低。问题通常正是通过测试发现的。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Relative cost to fix bugs, based on time of detection graph shows rising costs starting at 2x at Requirements/architecture, Coding, Integration/component testing, System/acceptance testing, rising to 30x at Production/post-release.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Relative cost to fix bugs, based on time of detection graph shows rising costs starting at 2x at Requirements/architecture, Coding, Integration/component testing, System/acceptance testing, rising to 30x at Production/post-release.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2d272990dc96e80825c96a3338bdc93372ac9df3\" data-media-type=\"image/jpeg\" alt=\"Relative cost to fix bugs, based on time of detection graph shows rising costs starting at 2x at Requirements/architecture, Coding, Integration/component testing, System/acceptance testing, rising to 30x at Production/post-release.\" width=\"1080\" height=\"639\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2d272990dc96e80825c96a3338bdc93372ac9df3\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.17</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The cost of finding issues rises through the life of a software development project; for example, the later a bug is found, the more it costs to fix. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"在软件开发项目的生命周期中，发现问题并修复的成本会不断上升；例如，缺陷发现得越晚，修复成本越高（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\">\n <button type=\"button\" aria-label=\"点击放大图片：在软件开发项目的生命周期中，发现问题并修复的成本会不断上升；例如，缺陷发现得越晚，修复成本越高（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/2d272990dc96e80825c96a3338bdc93372ac9df3\" data-media-type=\"image/jpeg\" alt=\"在软件开发项目的生命周期中，发现问题并修复的成本会不断上升；例如，缺陷发现得越晚，修复成本越高（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" width=\"1080\" height=\"639\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/2d272990dc96e80825c96a3338bdc93372ac9df3\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.17</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在软件开发项目的生命周期中，发现问题并修复的成本会不断上升；例如，缺陷发现得越晚，修复成本越高（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.17 The cost of finding issues rises through the life of a software development project; for example, the later a bug is found, the more it costs to fix. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 9.17 在软件开发项目的生命周期中，发现问题并修复的成本会不断上升；例如，缺陷发现得越晚，修复成本越高（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Levels of Testing</h4>",
+      "zh": "<h4 data-type=\"title\">测试层次</h4>",
+      "text_en": "Levels of Testing",
+      "text_zh": "测试层次"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">Software goes through various levels of testing to ensure quality:</p>",
+      "zh": "<p>软件要经过不同层次的测试以确保质量：</p>",
+      "text_en": "Software goes through various levels of testing to ensure quality:",
+      "text_zh": "软件要经过不同层次的测试以确保质量："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li>Unit testing: Individual software components (functions or methods) are tested in isolation to verify they work as intended.</li>\n    <li>Integration testing: Focuses on interfaces between components, ensuring they work together seamlessly.</li>\n    <li>System testing: Tests the entire software system as a whole, verifying it meets overall requirements.</li></ul>",
+      "zh": "<ul id=\"list-00002\">\n <li>单元测试：单独测试各个软件构件（函数或方法），验证其按预期工作。</li>\n <li>集成测试：聚焦构件之间的接口，确保它们无缝协同工作。</li>\n <li>系统测试：将整个软件系统作为整体进行测试，验证其满足总体需求。</li></ul>",
+      "text_en": "Unit testing: Individual software components (functions or methods) are tested in isolation to verify they work as intended. Integration testing: Focuses on interfaces between components, ensuring they work together seamlessly. System testing: Tests the entire software system as a whole, verifying it meets overall requirements.",
+      "text_zh": "单元测试：单独测试各个软件构件（函数或方法），验证其按预期工作。 集成测试：聚焦构件之间的接口，确保它们无缝协同工作。 系统测试：将整个软件系统作为整体进行测试，验证其满足总体需求。"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">In addition to the various levels of testing, there are other crucial testing approaches that are used to ensure that software delivers to expectations. These approaches include:</p>",
+      "zh": "<p>除各种测试层次外，还有其他关键测试方法用于确保软件达到预期，这些方法包括：</p>",
+      "text_en": "In addition to the various levels of testing, there are other crucial testing approaches that are used to ensure that software delivers to expectations. These approaches include:",
+      "text_zh": "除各种测试层次外，还有其他关键测试方法用于确保软件达到预期，这些方法包括："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>Acceptance testing: verifies that the software meets the expectations and requirements defined by the client or end users</li>\n    <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"U\">Usability</span> testing: evaluates how easy and intuitive the software is for users to interact with</li>\n    <li>Stress testing: assesses how the software performs under heavy loads or unfavorable conditions</li>\n    <li>Performance testing: evaluates the speed, responsiveness, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"s\">scalability</span> of the software under various conditions</li>\n    <li>Security testing: identifies and addresses <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\">security</span> vulnerabilities to protect against unauthorized access or data breaches</li></ul>",
+      "zh": "<ul id=\"list-00003\">\n <li>验收测试：验证软件满足客户或最终用户定义的期望与需求</li>\n <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"U\">易用性</span>测试：评估用户与软件交互的容易程度与直观程度</li>\n <li>压力测试：评估软件在重负载或不利条件下的表现</li>\n <li>性能测试：评估软件在不同条件下的速度、响应能力与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"s\">可伸缩性</span></li>\n <li>安全测试：识别并处理<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00005\" group-by=\"s\">安全</span>漏洞，以防未授权访问或数据泄露</li></ul>",
+      "text_en": "Acceptance testing: verifies that the software meets the expectations and requirements defined by the client or end users Usability testing: evaluates how easy and intuitive the software is for users to interact with Stress testing: assesses how the software performs under heavy loads or unfavorable conditions Performance testing: evaluates the speed, responsiveness, and scalability of the software under various conditions Security testing: identifies and addresses security vulnerabilities to protect against unauthorized access or data breaches",
+      "text_zh": "验收测试：验证软件满足客户或最终用户定义的期望与需求 易用性 测试：评估用户与软件交互的容易程度与直观程度 压力测试：评估软件在重负载或不利条件下的表现 性能测试：评估软件在不同条件下的速度、响应能力与 可伸缩性 安全测试：识别并处理 安全 漏洞，以防未授权访问或数据泄露"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">Some testing is done by software developers, including software engineers who write code, but a majority of testing is done by quality engineers whose primary focus is testing. End users can also participate in acceptance testing or user testing <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"s\">scenario</span>s.</p>",
+      "zh": "<p>部分测试由软件开发人员（包括编写代码的软件工程师）完成，但多数测试由以测试为主要职责的质量工程师完成。最终用户也可参与验收测试或用户测试<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"s\">场景</span>。</p>",
+      "text_en": "Some testing is done by software developers, including software engineers who write code, but a majority of testing is done by quality engineers whose primary focus is testing. End users can also participate in acceptance testing or user testing scenario s.",
+      "text_zh": "部分测试由软件开发人员（包括编写代码的软件工程师）完成，但多数测试由以测试为主要职责的质量工程师完成。最终用户也可参与验收测试或用户测试 场景 。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">How Does Microsoft Test Windows Before Release?</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">微软在发布前如何测试 Windows？</span></h4>",
+      "text_en": "How Does Microsoft Test Windows Before Release?",
+      "text_zh": "微软在发布前如何测试 Windows？"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Methodologies of Testing</h4>",
+      "zh": "<h4 data-type=\"title\">测试方法学</h4>",
+      "text_en": "Methodologies of Testing",
+      "text_zh": "测试方法学"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">There are three primary testing methodologies, and they are categorized by the knowledge the tester has (or needs to have) to conduct to the tests. The three methodologies are:</p>",
+      "zh": "<p>主要有三种测试方法学，按测试人员为开展测试所具备（或需要具备）的知识来划分。这三种方法是：</p>",
+      "text_en": "There are three primary testing methodologies, and they are categorized by the knowledge the tester has (or needs to have) to conduct to the tests. The three methodologies are:",
+      "text_zh": "主要有三种测试方法学，按测试人员为开展测试所具备（或需要具备）的知识来划分。这三种方法是："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ul",
+      "en": "<ul id=\"list-00004\">\n    <li>The manner of testing where the tester is aware of the code, so they can test that the internal structure of the item being tested works properly, is called <span data-type=\"term\" id=\"term-00007\" group-by=\"w\">white box testing</span>. Other names for white box testing include glass box, clear box, and structural testing.</li>\n    <li>Tests based on requirements and the functionality of what is being tested without the need to focus on the code itself is called <span data-type=\"term\" id=\"term-00008\" group-by=\"b\">black box testing</span>. The tester does not need to have any knowledge of the code. Other names for black box testing include input-output testing, specification-based testing, and behavioral testing.</li>\n    <li>The hybrid of both white box and black box testing is called <span data-type=\"term\" id=\"term-00009\" group-by=\"g\">gray box testing</span>. The person who designs the test has a partial knowledge of code structure and understands the intended design of the software.</li></ul>",
+      "zh": "<ul id=\"list-00004\">\n <li>测试人员知晓代码、因而可测试被测项内部结构是否正常工作的测试方式，称为<span data-type=\"term\" id=\"term-00007\" group-by=\"w\">白盒测试</span>。白盒测试也称玻璃盒测试、透明盒测试或结构测试。</li>\n <li>基于需求及被测对象功能、无需关注代码本身的测试称为<span data-type=\"term\" id=\"term-00008\" group-by=\"b\">黑盒测试</span>。测试人员无需了解任何代码知识。黑盒测试也称输入—输出测试、基于规格的测试或行为测试。</li>\n <li>白盒与黑盒测试的混合称为<span data-type=\"term\" id=\"term-00009\" group-by=\"g\">灰盒测试</span>。设计测试的人员对代码结构有部分了解，并理解软件的预期设计。</li></ul>",
+      "text_en": "The manner of testing where the tester is aware of the code, so they can test that the internal structure of the item being tested works properly, is called white box testing . Other names for white box testing include glass box, clear box, and structural testing. Tests based on requirements and the functionality of what is being tested without the need to focus on the code itself is called black box testing . The tester does not need to have any knowledge of the code. Other names for black box testing include input-output testing, specification-based testing, and behavioral testing. The hybrid of both white box and black box testing is called gray box testing . The person who designs the test has a partial knowledge of code structure and understands the intended design of the software.",
+      "text_zh": "测试人员知晓代码、因而可测试被测项内部结构是否正常工作的测试方式，称为 白盒测试 。白盒测试也称玻璃盒测试、透明盒测试或结构测试。 基于需求及被测对象功能、无需关注代码本身的测试称为 黑盒测试 。测试人员无需了解任何代码知识。黑盒测试也称输入—输出测试、基于规格的测试或行为测试。 白盒与黑盒测试的混合称为 灰盒测试 。设计测试的人员对代码结构有部分了解，并理解软件的预期设计。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">When testing at the testing system level, we distinguish between verification and validation. Testing that the software solution functions without errors is called <span data-type=\"term\" id=\"term-00010\" group-by=\"v\">verification</span>. In organizations that have large development teams, verification is often done by a Quality Assurance (QA) team. Testing that the software solution conforms to the requirements and does what the user wants it to do is called <span data-type=\"term\" id=\"term-00011\" group-by=\"v\">validation</span>. Both verification and validation require code execution and can happen in all levels of testing, with verification generally taking place before validation.</p>",
+      "zh": "<p>在系统级测试时，我们区分验证与确认。测试软件解决方案能否无错运行称为<span data-type=\"term\" id=\"term-00010\" group-by=\"v\">验证（verification）</span>。在拥有大型开发团队的组织中，验证通常由质量保证（QA）团队完成。测试软件解决方案是否符合需求、是否做到用户希望它做的事，称为<span data-type=\"term\" id=\"term-00011\" group-by=\"v\">确认（validation）</span>。验证与确认都需要执行代码，并可发生在所有测试层次中，通常验证先于确认。</p>",
+      "text_en": "When testing at the testing system level, we distinguish between verification and validation. Testing that the software solution functions without errors is called verification . In organizations that have large development teams, verification is often done by a Quality Assurance (QA) team. Testing that the software solution conforms to the requirements and does what the user wants it to do is called validation . Both verification and validation require code execution and can happen in all levels of testing, with verification generally taking place before validation.",
+      "text_zh": "在系统级测试时，我们区分验证与确认。测试软件解决方案能否无错运行称为 验证（verification） 。在拥有大型开发团队的组织中，验证通常由质量保证（QA）团队完成。测试软件解决方案是否符合需求、是否做到用户希望它做的事，称为 确认（validation） 。验证与确认都需要执行代码，并可发生在所有测试层次中，通常验证先于确认。"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">Testing is also distinguished by purpose into functional and nonfunctional testing. With functional testing, the functionality is tested. With nonfunctional testing, qualities such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"p\">performance</span>, scalability, and usability are tested.</p>",
+      "zh": "<p>测试也按目的区分为功能测试与非功能测试。功能测试检验功能本身；非功能测试检验<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"p\">性能</span>、可伸缩性与易用性等质量属性。</p>",
+      "text_en": "Testing is also distinguished by purpose into functional and nonfunctional testing. With functional testing, the functionality is tested. With nonfunctional testing, qualities such as performance , scalability, and usability are tested.",
+      "text_zh": "测试也按目的区分为功能测试与非功能测试。功能测试检验功能本身；非功能测试检验 性能 、可伸缩性与易用性等质量属性。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The attributes of a good test are as follows:</p>",
+      "zh": "<p>好的测试具有以下属性：</p>",
+      "text_en": "The attributes of a good test are as follows:",
+      "text_zh": "好的测试具有以下属性："
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n    <li>A good test has a high probability of finding an error or issue.</li>\n    <li>A good test is not redundant. (It does not test the same thing as another test.)</li>\n    <li>A good test should be neither too simple nor too complex.</li></ul>",
+      "zh": "<ul id=\"list-00005\">\n <li>好的测试有很高的概率发现错误或问题。</li>\n <li>好的测试不冗余。（不与其他测试重复测同一件事。）</li>\n <li>好的测试既不应过于简单，也不应过于复杂。</li></ul>",
+      "text_en": "A good test has a high probability of finding an error or issue. A good test is not redundant. (It does not test the same thing as another test.) A good test should be neither too simple nor too complex.",
+      "text_zh": "好的测试有很高的概率发现错误或问题。 好的测试不冗余。（不与其他测试重复测同一件事。） 好的测试既不应过于简单，也不应过于复杂。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Unit Testing</h4>",
+      "zh": "<h4 data-type=\"title\">单元测试</h4>",
+      "text_en": "Unit Testing",
+      "text_zh": "单元测试"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">A crucial role in software development, the process of <span data-type=\"term\" id=\"term-00013\" group-by=\"u\">unit testing</span> involves testing individual units of code, such as methods and functions, and it is usually done by developers during the development of the software or when updates are made. Software developers write scripts or code that test the functionality of a specific piece of code. Unit tests are typically added to a regression test suite, so they can be run again after each change to the source code to verify that the change did not break any existing functionality. Imagine a function that calculates the area of a rectangle. A unit test would verify that the function returns the correct area for different width and height values.</p>",
+      "zh": "<p><span data-type=\"term\" id=\"term-00013\" group-by=\"u\">单元测试</span>在软件开发中扮演关键角色，它涉及测试单个代码单元（如方法和函数），通常由开发人员在软件开发期间或进行更新时完成。软件开发人员编写脚本或代码来测试特定代码段的功能。单元测试通常加入回归测试套件，以便在每次修改源代码后重新运行，确认修改未破坏任何既有功能。设想一个计算矩形面积的函数：单元测试会验证该函数对不同的宽、高值都返回正确面积。</p>",
+      "text_en": "A crucial role in software development, the process of unit testing involves testing individual units of code, such as methods and functions, and it is usually done by developers during the development of the software or when updates are made. Software developers write scripts or code that test the functionality of a specific piece of code. Unit tests are typically added to a regression test suite, so they can be run again after each change to the source code to verify that the change did not break any existing functionality. Imagine a function that calculates the area of a rectangle. A unit test would verify that the function returns the correct area for different width and height values.",
+      "text_zh": "单元测试 在软件开发中扮演关键角色，它涉及测试单个代码单元（如方法和函数），通常由开发人员在软件开发期间或进行更新时完成。软件开发人员编写脚本或代码来测试特定代码段的功能。单元测试通常加入回归测试套件，以便在每次修改源代码后重新运行，确认修改未破坏任何既有功能。设想一个计算矩形面积的函数：单元测试会验证该函数对不同的宽、高值都返回正确面积。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">Unit testing offers several benefits:</p>",
+      "zh": "<p>单元测试带来若干好处：</p>",
+      "text_en": "Unit testing offers several benefits:",
+      "text_zh": "单元测试带来若干好处："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ul",
+      "en": "<ul id=\"list-00006\">\n    <li>Early bug detection: Unit tests help identify bugs early in the development process, when they are easier and less expensive to fix.</li>\n    <li>Improved code quality: The process of writing unit tests encourages developers to write clean, modular, and well-documented code.</li>\n    <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"M\">Maintainability</span>: Unit tests serve as living documentation, clarifying the intended behavior of code components and making future modifications easier.</li></ul>",
+      "zh": "<ul id=\"list-00006\">\n <li>及早发现缺陷：单元测试帮助在开发过程早期识别缺陷，此时修复更容易、成本更低。</li>\n <li>提升代码质量：编写单元测试的过程促使开发人员编写整洁、模块化且文档充分的代码。</li>\n <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"M\">可维护性</span>：单元测试充当活文档，阐明代码构件的预期行为，使日后修改更容易。</li></ul>",
+      "text_en": "Early bug detection: Unit tests help identify bugs early in the development process, when they are easier and less expensive to fix. Improved code quality: The process of writing unit tests encourages developers to write clean, modular, and well-documented code. Maintainability : Unit tests serve as living documentation, clarifying the intended behavior of code components and making future modifications easier.",
+      "text_zh": "及早发现缺陷：单元测试帮助在开发过程早期识别缺陷，此时修复更容易、成本更低。 提升代码质量：编写单元测试的过程促使开发人员编写整洁、模块化且文档充分的代码。 可维护性 ：单元测试充当活文档，阐明代码构件的预期行为，使日后修改更容易。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Staying in Their Lane</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">保持在车道内</span></h4>",
+      "text_en": "Staying in Their Lane",
+      "text_zh": "保持在车道内"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">In the automobile industry, most new cars now include a lane detection system (LDS). This system includes code that verifies video images that are received by the automobile. The software checks to see if the vehicle crosses one of the lines painted on the road. If so, it activates a warning system to let the driver know. Units test for such a system include the following:</p>",
+      "zh": "<p>在汽车工业中，如今大多数新车都配备车道检测系统（LDS）。该系统包含验证汽车所接收视频图像的代码，软件检查车辆是否越过路面标线，若是则激活警告系统提醒驾驶员。此类系统的单元测试包括以下内容：</p>",
+      "text_en": "In the automobile industry, most new cars now include a lane detection system (LDS). This system includes code that verifies video images that are received by the automobile. The software checks to see if the vehicle crosses one of the lines painted on the road. If so, it activates a warning system to let the driver know. Units test for such a system include the following:",
+      "text_zh": "在汽车工业中，如今大多数新车都配备车道检测系统（LDS）。该系统包含验证汽车所接收视频图像的代码，软件检查车辆是否越过路面标线，若是则激活警告系统提醒驾驶员。此类系统的单元测试包括以下内容："
+    },
+    {
+      "id": "list-00007",
+      "tag": "ul",
+      "en": "<ul id=\"list-00007\">\n    <li>An appropriate line is recognized.</li>\n    <li>A warning occurs if a line appears to be crossed.</li>\n    <li>The warning ends after the designated period of time.</li>\n    <li>When the LDS system is turned off, the warning is not triggered.</li></ul>",
+      "zh": "<ul id=\"list-00007\">\n <li>识别出合适的车道线。</li>\n <li>若似乎越过车道线，则发出警告。</li>\n <li>警告在指定时长后结束。</li>\n <li>LDS 系统关闭时不触发警告。</li></ul>",
+      "text_en": "An appropriate line is recognized. A warning occurs if a line appears to be crossed. The warning ends after the designated period of time. When the LDS system is turned off, the warning is not triggered.",
+      "text_zh": "识别出合适的车道线。 若似乎越过车道线，则发出警告。 警告在指定时长后结束。 LDS 系统关闭时不触发警告。"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">Proper unit testing improves the quality of a software system and helps discover bugs early. In simple terms, a software <span data-type=\"term\" id=\"term-00015\" group-by=\"b\">bug</span> is an issue or error with software programming. To find bugs, it is important to review and run the code.</p>",
+      "zh": "<p>恰当的单元测试可提升软件系统质量并帮助及早发现缺陷。简单地说，软件<span data-type=\"term\" id=\"term-00015\" group-by=\"b\">缺陷（bug）</span>是软件编程中的问题或错误。要发现缺陷，重要的是审查并运行代码。</p>",
+      "text_en": "Proper unit testing improves the quality of a software system and helps discover bugs early. In simple terms, a software bug is an issue or error with software programming. To find bugs, it is important to review and run the code.",
+      "text_zh": "恰当的单元测试可提升软件系统质量并帮助及早发现缺陷。简单地说，软件 缺陷（bug） 是软件编程中的问题或错误。要发现缺陷，重要的是审查并运行代码。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">The range of a unit test is typically measured in terms of <span data-type=\"term\" id=\"term-00016\" group-by=\"c\">code coverage</span>, which is the measurement of the percentage of code that is activated or reviewed by the test. Common types of code coverage are statement coverage, line coverage, and path coverage. Measurement of the percentage of statements that are activated at least once when you run all tests is <span data-type=\"term\" id=\"term-00017\" group-by=\"s\">statement coverage</span>. Measurement of the percentage of activated lines of source code that are tested is <span data-type=\"term\" id=\"term-00018\" group-by=\"l\">line coverage</span>. Measurement of the percentage of paths through source code that you go through is <span data-type=\"term\" id=\"term-00019\" group-by=\"p\">path coverage</span>. As shown in <a href=\"9-3-special-topics#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 9.18\">Figure 9.18</a>, with path coverage, if you have two conditional statements, one after the other, there are typically four paths through this code:</p>",
+      "zh": "<p>单元测试的范围通常以<span data-type=\"term\" id=\"term-00016\" group-by=\"c\">代码覆盖率</span>衡量，即测试所激活或检查的代码百分比。常见的代码覆盖率类型有语句覆盖、行覆盖和路径覆盖。运行全部测试时至少被激活一次的语句所占比例，称为<span data-type=\"term\" id=\"term-00017\" group-by=\"s\">语句覆盖率</span>；被测试覆盖的源代码已激活行数所占比例，称为<span data-type=\"term\" id=\"term-00018\" group-by=\"l\">行覆盖率</span>；所经过的源代码路径所占比例，称为<span data-type=\"term\" id=\"term-00019\" group-by=\"p\">路径覆盖率</span>。如<a href=\"9-3-special-topics#fig-00002\" class=\"autogenerated-content\" aria-label=\"查看图 9.18\">图 9.18</a>所示，在路径覆盖中，若有两个先后排列的条件语句，穿过这段代码通常有四条路径：</p>",
+      "text_en": "The range of a unit test is typically measured in terms of code coverage , which is the measurement of the percentage of code that is activated or reviewed by the test. Common types of code coverage are statement coverage, line coverage, and path coverage. Measurement of the percentage of statements that are activated at least once when you run all tests is statement coverage . Measurement of the percentage of activated lines of source code that are tested is line coverage . Measurement of the percentage of paths through source code that you go through is path coverage . As shown in Figure 9.18 , with path coverage, if you have two conditional statements, one after the other, there are typically four paths through this code:",
+      "text_zh": "单元测试的范围通常以 代码覆盖率 衡量，即测试所激活或检查的代码百分比。常见的代码覆盖率类型有语句覆盖、行覆盖和路径覆盖。运行全部测试时至少被激活一次的语句所占比例，称为 语句覆盖率 ；被测试覆盖的源代码已激活行数所占比例，称为 行覆盖率 ；所经过的源代码路径所占比例，称为 路径覆盖率 。如 图 9.18 所示，在路径覆盖中，若有两个先后排列的条件语句，穿过这段代码通常有四条路径："
+    },
+    {
+      "id": "list-00008",
+      "tag": "ol",
+      "en": "<ol id=\"list-00008\">\n    <li>Both conditions are true.</li>\n    <li>The first condition is true and the second is false.</li>\n    <li>The first condition is false and the second is true.</li>\n    <li>Both conditions are false.</li></ol>",
+      "zh": "<ol id=\"list-00008\">\n <li>两个条件均为真。</li>\n <li>第一个条件为真、第二个为假。</li>\n <li>第一个条件为假、第二个为真。</li>\n <li>两个条件均为假。</li></ol>",
+      "text_en": "Both conditions are true. The first condition is true and the second is false. The first condition is false and the second is true. Both conditions are false.",
+      "text_zh": "两个条件均为真。 第一个条件为真、第二个为假。 第一个条件为假、第二个为真。 两个条件均为假。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Code path illustration of four paths: (i) x and y positive; (ii) x positive, y negative or zero; (iii) x negative or zero, y positive; (iv) x and y negative or zero.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Code path illustration of four paths: (i) x and y positive; (ii) x positive, y negative or zero; (iii) x negative or zero, y positive; (iv) x and y negative or zero.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fe89ba3f2ba48cae45610e4dda9072f66af29ed1\" data-media-type=\"image/jpeg\" alt=\"Code path illustration of four paths: (i) x and y positive; (ii) x positive, y negative or zero; (iii) x negative or zero, y positive; (iv) x and y negative or zero.\" width=\"372\" height=\"689\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fe89ba3f2ba48cae45610e4dda9072f66af29ed1\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.18</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This activity diagram illustrates how path coverage works with four possible paths: (i) <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> positive, (ii) <em data-effect=\"italics\">x</em> positive, <em data-effect=\"italics\">y</em> negative or zero, (iii) <em data-effect=\"italics\">x</em> negative or zero, <em data-effect=\"italics\">y</em> positive, and (iv) <em data-effect=\"italics\">x</em> and <em data-effect=\"italics\">y</em> negative or zero. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"该活动图说明路径覆盖如何工作，共有四种可能路径：(i) x 与 y 均为正；(ii) x 为正、y 为负或零；(iii) x 为负或零、y 为正；(iv) x 与 y 均为负或零（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\">\n <button type=\"button\" aria-label=\"点击放大图片：该活动图说明路径覆盖如何工作，共有四种可能路径：(i) x 与 y 均为正；(ii) x 为正、y 为负或零；(iii) x 为负或零、y 为正；(iv) x 与 y 均为负或零（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fe89ba3f2ba48cae45610e4dda9072f66af29ed1\" data-media-type=\"image/jpeg\" alt=\"该活动图说明路径覆盖如何工作，共有四种可能路径：(i) x 与 y 均为正；(ii) x 为正、y 为负或零；(iii) x 为负或零、y 为正；(iv) x 与 y 均为负或零（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" width=\"372\" height=\"689\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fe89ba3f2ba48cae45610e4dda9072f66af29ed1\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.18</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">该活动图说明路径覆盖如何工作，共有四种可能路径：(i) <em data-effect=\"italics\">x</em> 与 <em data-effect=\"italics\">y</em> 均为正；(ii) <em data-effect=\"italics\">x</em> 为正、<em data-effect=\"italics\">y</em> 为负或零；(iii) <em data-effect=\"italics\">x</em> 为负或零、<em data-effect=\"italics\">y</em> 为正；(iv) <em data-effect=\"italics\">x</em> 与 <em data-effect=\"italics\">y</em> 均为负或零（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.18 This activity diagram illustrates how path coverage works with four possible paths: (i) x and y positive, (ii) x positive, y negative or zero, (iii) x negative or zero, y positive, and (iv) x and y negative or zero. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 9.18 该活动图说明路径覆盖如何工作，共有四种可能路径：(i) x 与 y 均为正；(ii) x 为正、 y 为负或零；(iii) x 为负或零、 y 为正；(iv) x 与 y 均为负或零（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Unit testing is so common that major programming languages provide some support for automated unit testing. An example is JUnit, a unit testing framework for the Java programming language, which is shown in <a href=\"9-3-special-topics#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 9.19\">Figure 9.19</a>. JUnit facilitates the writing and managing of tests, and it can be run in some development environments quickly, typically via a single click. Many of the other major programming languages have similar frameworks or tools. There are also third-party software products that can be used to help with unit testing.</p>",
+      "zh": "<p>单元测试非常普遍，主流编程语言都提供某种自动化单元测试支持。例如 JUnit 是 Java 语言的单元测试框架，如<a href=\"9-3-special-topics#fig-00003\" class=\"autogenerated-content\" aria-label=\"查看图 9.19\">图 9.19</a>所示。JUnit 便于编写和管理测试，可在某些开发环境中快速运行，通常只需单击一次。许多其他主流编程语言也有类似框架或工具，此外还有第三方软件产品可辅助单元测试。</p>",
+      "text_en": "Unit testing is so common that major programming languages provide some support for automated unit testing. An example is JUnit, a unit testing framework for the Java programming language, which is shown in Figure 9.19 . JUnit facilitates the writing and managing of tests, and it can be run in some development environments quickly, typically via a single click. Many of the other major programming languages have similar frameworks or tools. There are also third-party software products that can be used to help with unit testing.",
+      "text_zh": "单元测试非常普遍，主流编程语言都提供某种自动化单元测试支持。例如 JUnit 是 Java 语言的单元测试框架，如 图 9.19 所示。JUnit 便于编写和管理测试，可在某些开发环境中快速运行，通常只需单击一次。许多其他主流编程语言也有类似框架或工具，此外还有第三方软件产品可辅助单元测试。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of JUnit window with green arrows for tests run.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of JUnit window with green arrows for tests run.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d431e3b69a0d551b0d7e0fecb08e550ea8024839\" data-media-type=\"image/jpeg\" alt=\"Screenshot of JUnit window with green arrows for tests run.\" width=\"1138\" height=\"426\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d431e3b69a0d551b0d7e0fecb08e550ea8024839\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.19</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A sample JUnit test window in NetBeans integrated development environment (IDE) is shown. You can run all tests by clicking on the green arrows. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license; credit: NetBeans by Sun Microsystems)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"图中展示 NetBeans 集成开发环境（IDE）中的一个 JUnit 测试窗口，点击绿色箭头即可运行全部测试（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可；图片来源：Sun Microsystems 的 NetBeans）\">\n <button type=\"button\" aria-label=\"点击放大图片：图中展示 NetBeans 集成开发环境（IDE）中的一个 JUnit 测试窗口，点击绿色箭头即可运行全部测试（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可；图片来源：Sun Microsystems 的 NetBeans）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d431e3b69a0d551b0d7e0fecb08e550ea8024839\" data-media-type=\"image/jpeg\" alt=\"图中展示 NetBeans 集成开发环境（IDE）中的一个 JUnit 测试窗口，点击绿色箭头即可运行全部测试（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可；图片来源：Sun Microsystems 的 NetBeans）\" width=\"1138\" height=\"426\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d431e3b69a0d551b0d7e0fecb08e550ea8024839\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.19</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">图中展示 NetBeans 集成开发环境（IDE）中的一个 JUnit 测试窗口，点击绿色箭头即可运行全部测试（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可；图片来源：Sun Microsystems 的 NetBeans） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.19 A sample JUnit test window in NetBeans integrated development environment (IDE) is shown. You can run all tests by clicking on the green arrows. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license; credit: NetBeans by Sun Microsystems)",
+      "text_zh": "图 9.19 图中展示 NetBeans 集成开发环境（IDE）中的一个 JUnit 测试窗口，点击绿色箭头即可运行全部测试（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可；图片来源：Sun Microsystems 的 NetBeans） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Test-Driven Development</h4>",
+      "zh": "<h4 data-type=\"title\">测试驱动开发</h4>",
+      "text_en": "Test-Driven Development",
+      "text_zh": "测试驱动开发"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">Many organizations use <span data-type=\"term\" id=\"term-00020\" group-by=\"t\">test-driven development (TDD)</span>, which is a process where developers write tests before they write the code. This might seem counterintuitive, but it offers several benefits:</p>",
+      "zh": "<p>许多组织采用<span data-type=\"term\" id=\"term-00020\" group-by=\"t\">测试驱动开发（TDD）</span>，即开发人员在编写代码之前先编写测试。这看似有悖直觉，却带来若干好处：</p>",
+      "text_en": "Many organizations use test-driven development (TDD) , which is a process where developers write tests before they write the code. This might seem counterintuitive, but it offers several benefits:",
+      "text_zh": "许多组织采用 测试驱动开发（TDD） ，即开发人员在编写代码之前先编写测试。这看似有悖直觉，却带来若干好处："
+    },
+    {
+      "id": "list-00009",
+      "tag": "ul",
+      "en": "<ul id=\"list-00009\">\n    <li>Clarifies requirements: Writing tests first forces developers to think critically about the problem they are trying to solve and the expected behavior of the code. For example, if you are to write code that finds real roots of a quadratic equation and you start with unit tests, you will probably identify three cases that must be solved separately: the case when the equation has two roots, the case when the equation has a single root, and the case when the equation has no root.</li>\n    <li>Facilitates early bug detection: Writing tests first helps identify bugs early in the development process, when they are easier and less expensive to fix.</li>\n    <li>Results in improved design: The test-driven approach can help identify edge cases and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"s\">scenario</span>s that might be overlooked during traditional development, leading to a more robust design.</li>\n    <li>Results in improved code quality: The focus on writing clear, testable code leads to overall higher code quality.</li></ul>",
+      "zh": "<ul id=\"list-00009\">\n <li>澄清需求：先写测试迫使开发人员批判性地思考要解决的问题及代码的预期行为。例如，若要编写求一元二次方程实根的代码并从单元测试入手，很可能会识别出必须分别处理的三种情况：方程有两个根、只有一个根、没有根。</li>\n <li>有助于及早发现缺陷：先写测试有助于在开发过程早期识别缺陷，此时修复更容易、成本更低。</li>\n <li>改善设计：测试驱动方法有助于发现传统开发中可能忽略的边界情形与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"s\">场景</span>，从而产生更健壮的设计。</li>\n <li>提升代码质量：聚焦编写清晰、可测试的代码，使整体代码质量更高。</li></ul>",
+      "text_en": "Clarifies requirements: Writing tests first forces developers to think critically about the problem they are trying to solve and the expected behavior of the code. For example, if you are to write code that finds real roots of a quadratic equation and you start with unit tests, you will probably identify three cases that must be solved separately: the case when the equation has two roots, the case when the equation has a single root, and the case when the equation has no root. Facilitates early bug detection: Writing tests first helps identify bugs early in the development process, when they are easier and less expensive to fix. Results in improved design: The test-driven approach can help identify edge cases and scenario s that might be overlooked during traditional development, leading to a more robust design. Results in improved code quality: The focus on writing clear, testable code leads to overall higher code quality.",
+      "text_zh": "澄清需求：先写测试迫使开发人员批判性地思考要解决的问题及代码的预期行为。例如，若要编写求一元二次方程实根的代码并从单元测试入手，很可能会识别出必须分别处理的三种情况：方程有两个根、只有一个根、没有根。 有助于及早发现缺陷：先写测试有助于在开发过程早期识别缺陷，此时修复更容易、成本更低。 改善设计：测试驱动方法有助于发现传统开发中可能忽略的边界情形与 场景 ，从而产生更健壮的设计。 提升代码质量：聚焦编写清晰、可测试的代码，使整体代码质量更高。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">As illustrated in <a href=\"9-3-special-topics#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 9.20\">Figure 9.20</a>, in test-driven development, you write unit tests first. You then run the tests, which should fail because there is not a fully implemented function to test against. You will then run (and rerun) the tests as you develop the functions. Development continues until all of the unit tests pass.</p>",
+      "zh": "<p>如<a href=\"9-3-special-topics#fig-00004\" class=\"autogenerated-content\" aria-label=\"查看图 9.20\">图 9.20</a>所示，在测试驱动开发中，先编写单元测试，然后运行测试；由于尚无完整实现可供测试，测试应当失败。随后在开发函数时运行（并反复运行）测试，直到所有单元测试通过为止。</p>",
+      "text_en": "As illustrated in Figure 9.20 , in test-driven development, you write unit tests first. You then run the tests, which should fail because there is not a fully implemented function to test against. You will then run (and rerun) the tests as you develop the functions. Development continues until all of the unit tests pass.",
+      "text_zh": "如 图 9.20 所示，在测试驱动开发中，先编写单元测试，然后运行测试；由于尚无完整实现可供测试，测试应当失败。随后在开发函数时运行（并反复运行）测试，直到所有单元测试通过为止。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Circular graphic: Start: 1. Write test, 2. Test fails, 3. Write code, 4. Test passes, 5. Refactor, 6. Test passes, Code complete.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Circular graphic: Start: 1. Write test, 2. Test fails, 3. Write code, 4. Test passes, 5. Refactor, 6. Test passes, Code complete.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/af6d76e5a10921e76bf7eebdcecd9b8b4f96c1df\" data-media-type=\"image/jpeg\" alt=\"Circular graphic: Start: 1. Write test, 2. Test fails, 3. Write code, 4. Test passes, 5. Refactor, 6. Test passes, Code complete.\" width=\"692\" height=\"612\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/af6d76e5a10921e76bf7eebdcecd9b8b4f96c1df\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.20</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In test-driven development, the developer writes the test before writing the code. Thus, when the test is first run, it should fail. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"在测试驱动开发中，开发人员在编写代码之前先编写测试，因此首次运行测试时应当失败（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\">\n <button type=\"button\" aria-label=\"点击放大图片：在测试驱动开发中，开发人员在编写代码之前先编写测试，因此首次运行测试时应当失败（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/af6d76e5a10921e76bf7eebdcecd9b8b4f96c1df\" data-media-type=\"image/jpeg\" alt=\"在测试驱动开发中，开发人员在编写代码之前先编写测试，因此首次运行测试时应当失败（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" width=\"692\" height=\"612\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/af6d76e5a10921e76bf7eebdcecd9b8b4f96c1df\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.20</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在测试驱动开发中，开发人员在编写代码之前先编写测试，因此首次运行测试时应当失败（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.20 In test-driven development, the developer writes the test before writing the code. Thus, when the test is first run, it should fail. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 9.20 在测试驱动开发中，开发人员在编写代码之前先编写测试，因此首次运行测试时应当失败（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">Here’s a breakdown of the steps of the test-driven development process:</p>",
+      "zh": "<p>以下是测试驱动开发过程的步骤分解：</p>",
+      "text_en": "Here’s a breakdown of the steps of the test-driven development process:",
+      "text_zh": "以下是测试驱动开发过程的步骤分解："
+    },
+    {
+      "id": "list-00010",
+      "tag": "ol",
+      "en": "<ol id=\"list-00010\">\n    <li>Write a test: The process starts with the developer or development team writing a unit test that defines the expected behavior of a specific function or code unit.</li>\n    <li>Run the test (and see it fail): Run the test. Initially, the test will likely fail because the function it tests doesn’t exist yet or isn’t implemented completely.</li>\n    <li>Write just enough code to make the test pass: Focus on writing the minimum amount of code necessary to make it pass the test.</li>\n    <li>Run the test (and see it pass): When the code passes the test, this ensures it is fulfilling the intended functionality defined in the test.</li>\n    <li>Refactor (improve code structure): Once the test passes, take a step back and refactor the code to improve readability, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"m\">maintainability</span>, and overall code structure without changing functionality. The process of restructuring source code without changing its functionality is called <span data-type=\"term\" id=\"term-00023\" group-by=\"r\">refactoring</span>. We typically use refactoring to make code more readable. This can be as simple as renaming a variable or as complex as breaking the function up and splitting it across modules. Once the refactoring is complete, the unit tests should be executed again to make sure the code continues to pass.</li>\n    <li>Run tests again: After refactoring, run all tests again to verify the code continues to pass and ensure no unintended side effects were introduced during refactoring.</li></ol>",
+      "zh": "<ol id=\"list-00010\">\n <li>编写测试：过程始于开发人员或开发团队编写一个单元测试，定义某个特定函数或代码单元的预期行为。</li>\n <li>运行测试（并观察其失败）：运行测试；最初测试很可能失败，因为它所测试的函数尚不存在或尚未完整实现。</li>\n <li>只编写足以让测试通过的代码：专注于编写使测试通过所需的最少量代码。</li>\n <li>运行测试（并观察其通过）：代码通过测试时，确保其满足测试中定义的目标功能。</li>\n <li>重构（改进代码结构）：测试通过后，退一步重构代码，在不改变功能的前提下提高可读性、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"m\">可维护性</span>和整体代码结构。这种在不改变功能的情况下重组源代码的过程称为<span data-type=\"term\" id=\"term-00023\" group-by=\"r\">重构</span>。我们通常用重构使代码更易读，可以简单到重命名变量，也可以复杂到拆分函数并分布到多个模块。重构完成后，应再次执行单元测试，确保代码继续通过。</li>\n <li>再次运行测试：重构后重新运行全部测试，验证代码继续通过，并确保重构未引入意外副作用。</li></ol>",
+      "text_en": "Write a test: The process starts with the developer or development team writing a unit test that defines the expected behavior of a specific function or code unit. Run the test (and see it fail): Run the test. Initially, the test will likely fail because the function it tests doesn’t exist yet or isn’t implemented completely. Write just enough code to make the test pass: Focus on writing the minimum amount of code necessary to make it pass the test. Run the test (and see it pass): When the code passes the test, this ensures it is fulfilling the intended functionality defined in the test. Refactor (improve code structure): Once the test passes, take a step back and refactor the code to improve readability, maintainability , and overall code structure without changing functionality. The process of restructuring source code without changing its functionality is called refactoring . We typically use refactoring to make code more readable. This can be as simple as renaming a variable or as complex as breaking the function up and splitting it across modules. Once the refactoring is complete, the unit tests should be executed again to make sure the code continues to pass. Run tests again: After refactoring, run all tests again to verify the code continues to pass and ensure no unintended side effects were introduced during refactoring.",
+      "text_zh": "编写测试：过程始于开发人员或开发团队编写一个单元测试，定义某个特定函数或代码单元的预期行为。 运行测试（并观察其失败）：运行测试；最初测试很可能失败，因为它所测试的函数尚不存在或尚未完整实现。 只编写足以让测试通过的代码：专注于编写使测试通过所需的最少量代码。 运行测试（并观察其通过）：代码通过测试时，确保其满足测试中定义的目标功能。 重构（改进代码结构）：测试通过后，退一步重构代码，在不改变功能的前提下提高可读性、 可维护性 和整体代码结构。这种在不改变功能的情况下重组源代码的过程称为 重构 。我们通常用重构使代码更易读，可以简单到重命名变量，也可以复杂到拆分函数并分布到多个模块。重构完成后，应再次执行单元测试，确保代码继续通过。 再次运行测试：重构后重新运行全部测试，验证代码继续通过，并确保重构未引入意外副作用。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">System Testing</h4>",
+      "zh": "<h4 data-type=\"title\">系统测试</h4>",
+      "text_en": "System Testing",
+      "text_zh": "系统测试"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Whereas unit testing focuses on the various units or pieces within a software solution, <span data-type=\"term\" id=\"term-00024\" group-by=\"s\">system testing</span> focuses on the complete and fully integrated software product. The overall goal of system testing is to make sure the complete software solution works on the whole as expected. This is generally a black box style of testing that focuses on making sure the software meets all the requirements that were determined and checks that any possible scenarios that could be applied to the software function play out as expected. System testing is generally done by testers rather than the end users of software, and it involves reviewing both functional and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"n\">nonfunctional requirement</span>s.</p>",
+      "zh": "<p>单元测试聚焦于软件解决方案中的各个单元或片段，而<span data-type=\"term\" id=\"term-00024\" group-by=\"s\">系统测试</span>则聚焦于完整、完全集成的软件产品。系统测试的总体目标是确保整个软件解决方案从整体上按预期工作。这通常属于黑盒测试，重点确保软件满足所有既定需求，并检查软件可能面对的各种场景是否按预期运行。系统测试一般由测试人员而非最终用户完成，涉及功能需求与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00025\" group-by=\"n\">非功能需求</span>的审查。</p>",
+      "text_en": "Whereas unit testing focuses on the various units or pieces within a software solution, system testing focuses on the complete and fully integrated software product. The overall goal of system testing is to make sure the complete software solution works on the whole as expected. This is generally a black box style of testing that focuses on making sure the software meets all the requirements that were determined and checks that any possible scenarios that could be applied to the software function play out as expected. System testing is generally done by testers rather than the end users of software, and it involves reviewing both functional and nonfunctional requirement s.",
+      "text_zh": "单元测试聚焦于软件解决方案中的各个单元或片段，而 系统测试 则聚焦于完整、完全集成的软件产品。系统测试的总体目标是确保整个软件解决方案从整体上按预期工作。这通常属于黑盒测试，重点确保软件满足所有既定需求，并检查软件可能面对的各种场景是否按预期运行。系统测试一般由测试人员而非最终用户完成，涉及功能需求与 非功能需求 的审查。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Acceptance Testing</h4>",
+      "zh": "<h4 data-type=\"title\">验收测试</h4>",
+      "text_en": "Acceptance Testing",
+      "text_zh": "验收测试"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Also called user acceptance testing, <span data-type=\"term\" id=\"term-00028\" group-by=\"a\">acceptance testing</span> is the process used to determine whether the software solution fulfills the customer’s expectations. This level of testing generally occurs after system testing and is done by the customer, client, or other end user of the software.</p>",
+      "zh": "<p><span data-type=\"term\" id=\"term-00028\" group-by=\"a\">验收测试</span>也称用户验收测试，是用于判定软件解决方案是否满足客户期望的过程。该测试层次通常在系统测试之后进行，由客户、委托方或其他最终用户执行。</p>",
+      "text_en": "Also called user acceptance testing, acceptance testing is the process used to determine whether the software solution fulfills the customer’s expectations. This level of testing generally occurs after system testing and is done by the customer, client, or other end user of the software.",
+      "text_zh": "验收测试 也称用户验收测试，是用于判定软件解决方案是否满足客户期望的过程。该测试层次通常在系统测试之后进行，由客户、委托方或其他最终用户执行。"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Acceptance tests are formalized testing that can be specified by the customer, and it tests both functional and nonfunctional requirements. To test <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"f\">functional requirement</span>s, acceptance tests often follow scenarios created in requirements analysis. For example, in a library information system, we can use scenario “Add new book” to create an acceptance test. During the acceptance test, the tester will fill out an input form, submit it, and check that the system contains a new book.</p>",
+      "zh": "<p>验收测试是可由客户指定的正式测试，同时检验功能与非功能需求。为测试<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"f\">功能需求</span>，验收测试常遵循需求分析中创建的场景。例如，在图书馆信息系统中，可用“添加新书”场景创建一项验收测试：测试人员填写输入表单、提交，然后检查系统中是否出现了这本新书。</p>",
+      "text_en": "Acceptance tests are formalized testing that can be specified by the customer, and it tests both functional and nonfunctional requirements. To test functional requirement s, acceptance tests often follow scenarios created in requirements analysis. For example, in a library information system, we can use scenario “Add new book” to create an acceptance test. During the acceptance test, the tester will fill out an input form, submit it, and check that the system contains a new book.",
+      "text_zh": "验收测试是可由客户指定的正式测试，同时检验功能与非功能需求。为测试 功能需求 ，验收测试常遵循需求分析中创建的场景。例如，在图书馆信息系统中，可用“添加新书”场景创建一项验收测试：测试人员填写输入表单、提交，然后检查系统中是否出现了这本新书。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Usability Testing</h4>",
+      "zh": "<h4 data-type=\"title\">易用性测试</h4>",
+      "text_en": "Usability Testing",
+      "text_zh": "易用性测试"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">The user-centered testing method that evaluates how easy and intuitive a software system is to use is called <span data-type=\"term\" id=\"term-00030\" group-by=\"u\">usability testing</span>. It goes beyond just ensuring the software functions correctly and focuses on the <span data-type=\"term\" id=\"term-00031\" group-by=\"u\">user interface/user experience (UI/UX)</span> the part of computer programming that concerns how information is presented to the user and how the user can interact with a program. Usability testing is essential because software that is difficult to use can frustrate users and hinder adoption. By identifying usability issues early in the development process, developers can make improvements that lead to a more user-friendly and successful product. Usability testing typically involves recruiting a small group of users representative of the target audience. These users are asked to complete a series of tasks while a usability tester observes their actions and records their feedback. The tester pays close attention to areas such as:</p>",
+      "zh": "<p>评估软件系统使用起来有多容易、多直观的以用户为中心的测试方法，称为<span data-type=\"term\" id=\"term-00030\" group-by=\"u\">易用性测试</span>。它超越“软件功能是否正确”，聚焦于<span data-type=\"term\" id=\"term-00031\" group-by=\"u\">用户界面/用户体验（UI/UX）</span>，即计算机编程中关乎如何向用户呈现信息以及用户如何与程序交互的部分。易用性测试至关重要，因为难用的软件会令用户沮丧并阻碍采用。通过在开发过程早期识别易用性问题，开发人员可加以改进，打造更友好、更成功的产品。易用性测试通常招募一小群代表目标用户的参与者，请他们完成一系列任务，由易用性测试人员观察其操作并记录反馈。测试人员特别关注以下方面：</p>",
+      "text_en": "The user-centered testing method that evaluates how easy and intuitive a software system is to use is called usability testing . It goes beyond just ensuring the software functions correctly and focuses on the user interface/user experience (UI/UX) the part of computer programming that concerns how information is presented to the user and how the user can interact with a program. Usability testing is essential because software that is difficult to use can frustrate users and hinder adoption. By identifying usability issues early in the development process, developers can make improvements that lead to a more user-friendly and successful product. Usability testing typically involves recruiting a small group of users representative of the target audience. These users are asked to complete a series of tasks while a usability tester observes their actions and records their feedback. The tester pays close attention to areas such as:",
+      "text_zh": "评估软件系统使用起来有多容易、多直观的以用户为中心的测试方法，称为 易用性测试 。它超越“软件功能是否正确”，聚焦于 用户界面/用户体验（UI/UX） ，即计算机编程中关乎如何向用户呈现信息以及用户如何与程序交互的部分。易用性测试至关重要，因为难用的软件会令用户沮丧并阻碍采用。通过在开发过程早期识别易用性问题，开发人员可加以改进，打造更友好、更成功的产品。易用性测试通常招募一小群代表目标用户的参与者，请他们完成一系列任务，由易用性测试人员观察其操作并记录反馈。测试人员特别关注以下方面："
+    },
+    {
+      "id": "list-00011",
+      "tag": "ul",
+      "en": "<ul id=\"list-00011\">\n    <li>Task completion: Can users complete the intended tasks efficiently and without errors?</li>\n    <li>Ease of learning: How easy is it for users to learn how to use the software?</li>\n    <li>User satisfaction: Are users satisfied with the overall user experience?</li></ul>",
+      "zh": "<ul id=\"list-00011\">\n <li>任务完成：用户能否高效且无错地完成预期任务？</li>\n <li>易学性：用户学习使用软件的难易程度如何？</li>\n <li>用户满意度：用户对整体使用体验是否满意？</li></ul>",
+      "text_en": "Task completion: Can users complete the intended tasks efficiently and without errors? Ease of learning: How easy is it for users to learn how to use the software? User satisfaction: Are users satisfied with the overall user experience?",
+      "text_zh": "任务完成：用户能否高效且无错地完成预期任务？ 易学性：用户学习使用软件的难易程度如何？ 用户满意度：用户对整体使用体验是否满意？"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">While acceptance testing generally happens near the end of a project, usability testing can and should happen much earlier. The focus of usability testing is to enhance user experience, and it typically emphasizes the following areas:</p>",
+      "zh": "<p>验收测试一般在项目接近尾声时进行，而易用性测试可以且应当更早开展。易用性测试的重点是提升用户体验，通常强调以下方面：</p>",
+      "text_en": "While acceptance testing generally happens near the end of a project, usability testing can and should happen much earlier. The focus of usability testing is to enhance user experience, and it typically emphasizes the following areas:",
+      "text_zh": "验收测试一般在项目接近尾声时进行，而易用性测试可以且应当更早开展。易用性测试的重点是提升用户体验，通常强调以下方面："
+    },
+    {
+      "id": "list-00012",
+      "tag": "ul",
+      "en": "<ul id=\"list-00012\">\n    <li>Interactivity: Are interaction mechanisms (e.g., menus, buttons) clear and consistent? Do they provide appropriate feedback to user actions?</li>\n    <li>Layout: Is information organized in a logical and easy-to-find way? Can users navigate the system intuitively?</li>\n    <li>Readability: Is text easy to read and understand? Are error messages clear and actionable?</li>\n    <li>Aesthetics: Is the overall look and feel of the software pleasing and consistent? Do colors, fonts, and images contribute to <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00032\" group-by=\"u\">usability</span>?</li>\n    <li>Display usage: Does the software solution use the best possible screen size and display resolution?</li>\n    <li>Timing: Are important features and other pieces of functionality quickly accessible?</li>\n    <li>Feedback support: Is useful feedback provided to end users, and can they easily go back to their work once the feedback has been read?</li>\n    <li>Personalization: Is the application addressing various categories of users and does it support inclusion?</li>\n    <li>Help: Is it easy for users to access help and other support options?</li>\n    <li>Accessibility: Can the software be used by people with disabilities? This includes features such as screen readers and keyboard navigation. Note that <span data-type=\"term\" id=\"term-00033\" group-by=\"a\">accessibility testing</span> is a subset of usability testing that focuses specifically on the needs of users with disabilities. Here are some examples of accessibility considerations:\n    <ul id=\"list-00013\">\n    <li>Screen reader compatibility: Can screen readers interpret the content and functionality of the software accurately?</li>\n    <li>Color contrast: Does the software use sufficient color contrast to be usable by people with visual impairments?</li>\n    <li>Keyboard navigation: Can all features of the software be accessed using only the keyboard?</li>\n    <li>Content features: Is blinking, scrolling, or auto content updating avoided to accommodate users with reading difficulties?</li>\n    </ul></li></ul>",
+      "zh": "<ul id=\"list-00012\">\n <li>交互性：交互机制（如菜单、按钮）是否清晰一致？是否对用户操作提供恰当反馈？</li>\n <li>布局：信息是否以逻辑清晰、易于查找的方式组织？用户能否直观地在系统中导航？</li>\n <li>可读性：文本是否易于阅读和理解？错误消息是否清晰且可据以采取行动？</li>\n <li>美观性：软件的整体外观与感受是否令人愉悦且一致？颜色、字体和图像是否有助于<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00032\" group-by=\"u\">易用性</span>？</li>\n <li>显示使用：软件解决方案是否使用了最合适的屏幕尺寸与显示分辨率？</li>\n <li>时效性：重要功能与其他特性能否快速访问？</li>\n <li>反馈支持：是否向最终用户提供有用反馈，阅读反馈后能否轻松回到原工作？</li>\n <li>个性化：应用是否面向不同类别用户并支持包容性？</li>\n <li>帮助：用户是否容易获取帮助及其他支持选项？</li>\n <li>屏幕阅读器兼容性：屏幕阅读器能否准确解读软件的内容与功能？</li>\n <li>色彩对比度：软件是否使用足够色彩对比度，以便视障人士使用？</li>\n <li>键盘导航：是否仅用键盘即可访问软件的所有功能？</li>\n <li>内容特性：是否避免闪烁、滚动或自动更新内容，以照顾阅读困难用户？</li>\n </ul></li></ul>",
+      "text_en": "Interactivity: Are interaction mechanisms (e.g., menus, buttons) clear and consistent? Do they provide appropriate feedback to user actions? Layout: Is information organized in a logical and easy-to-find way? Can users navigate the system intuitively? Readability: Is text easy to read and understand? Are error messages clear and actionable? Aesthetics: Is the overall look and feel of the software pleasing and consistent? Do colors, fonts, and images contribute to usability ? Display usage: Does the software solution use the best possible screen size and display resolution? Timing: Are important features and other pieces of functionality quickly accessible? Feedback support: Is useful feedback provided to end users, and can they easily go back to their work once the feedback has been read? Personalization: Is the application addressing various categories of users and does it support inclusion? Help: Is it easy for users to access help and other support options? Accessibility: Can the software be used by people with disabilities? This includes features such as screen readers and keyboard navigation. Note that accessibility testing is a subset of usability testing that focuses specifically on the needs of users with disabilities. Here are some examples of accessibility considerations: Screen reader compatibility: Can screen readers interpret the content and functionality of the software accurately? Color contrast: Does the software use sufficient color contrast to be usable by people with visual impairments? Keyboard navigation: Can all features of the software be accessed using only the keyboard? Content features: Is blinking, scrolling, or auto content updating avoided to accommodate users with reading difficulties?",
+      "text_zh": "交互性：交互机制（如菜单、按钮）是否清晰一致？是否对用户操作提供恰当反馈？ 布局：信息是否以逻辑清晰、易于查找的方式组织？用户能否直观地在系统中导航？ 可读性：文本是否易于阅读和理解？错误消息是否清晰且可据以采取行动？ 美观性：软件的整体外观与感受是否令人愉悦且一致？颜色、字体和图像是否有助于 易用性 ？ 显示使用：软件解决方案是否使用了最合适的屏幕尺寸与显示分辨率？ 时效性：重要功能与其他特性能否快速访问？ 反馈支持：是否向最终用户提供有用反馈，阅读反馈后能否轻松回到原工作？ 个性化：应用是否面向不同类别用户并支持包容性？ 帮助：用户是否容易获取帮助及其他支持选项？ 屏幕阅读器兼容性：屏幕阅读器能否准确解读软件的内容与功能？ 色彩对比度：软件是否使用足够色彩对比度，以便视障人士使用？ 键盘导航：是否仅用键盘即可访问软件的所有功能？ 内容特性：是否避免闪烁、滚动或自动更新内容，以照顾阅读困难用户？"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Usability and Acceptance Testing by Car Manufacturers</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">汽车制造商的易用性测试与验收测试</span></h4>",
+      "text_en": "Usability and Acceptance Testing by Car Manufacturers",
+      "text_zh": "汽车制造商的易用性测试与验收测试"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Usability and acceptance testing are quite different. Let’s consider again the software for the lane departure systems (LDS) that are incorporated into automobiles these days. Acceptance testing would confirm that the lane departure system works as expected: Did the warning happen when a vehicle crossed a lane line? Did the software recognize when the vehicle departed the lane? Did the system warning start and end in an amount of time that was appropriate to the user? When the system is disabled, did the software ignore lane departures and not trigger the warnings?</p>",
+      "zh": "<p>易用性测试与验收测试差别很大。再看如今汽车中配备的车道偏离系统（LDS）软件：验收测试确认车道偏离系统按预期工作——车辆越过车道线时是否发出警告？软件是否识别出车辆偏离车道？系统警告的起止时长是否适合用户？系统关闭时，软件是否忽略车道偏离且不触发警告？</p>",
+      "text_en": "Usability and acceptance testing are quite different. Let’s consider again the software for the lane departure systems (LDS) that are incorporated into automobiles these days. Acceptance testing would confirm that the lane departure system works as expected: Did the warning happen when a vehicle crossed a lane line? Did the software recognize when the vehicle departed the lane? Did the system warning start and end in an amount of time that was appropriate to the user? When the system is disabled, did the software ignore lane departures and not trigger the warnings?",
+      "text_zh": "易用性测试与验收测试差别很大。再看如今汽车中配备的车道偏离系统（LDS）软件：验收测试确认车道偏离系统按预期工作——车辆越过车道线时是否发出警告？软件是否识别出车辆偏离车道？系统警告的起止时长是否适合用户？系统关闭时，软件是否忽略车道偏离且不触发警告？"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">With usability testing, the focus is more on whether the system met the expectations of the users interacting with it: Was the system usable? Did the user use the feature as intended? Did the user react appropriately to the warning signal? Was the signal so startling it caused the user to jerk and risk an accident? Did the user simply turn off the system because they found it annoying? The focus of usability testing is on how the solution is being used and whether it was created in the most intuitive manner</p>",
+      "zh": "<p>易用性测试则更关注系统是否满足与之交互用户的期望：系统是否好用？用户是否按预期使用了该功能？用户对警告信号是否作出恰当反应？信号是否过于惊吓，导致用户猛打方向而有事故风险？用户是否因为觉得烦而干脆关掉系统？易用性测试聚焦于解决方案如何被使用，以及是否以最直观的方式构建。</p>",
+      "text_en": "With usability testing, the focus is more on whether the system met the expectations of the users interacting with it: Was the system usable? Did the user use the feature as intended? Did the user react appropriately to the warning signal? Was the signal so startling it caused the user to jerk and risk an accident? Did the user simply turn off the system because they found it annoying? The focus of usability testing is on how the solution is being used and whether it was created in the most intuitive manner",
+      "text_zh": "易用性测试则更关注系统是否满足与之交互用户的期望：系统是否好用？用户是否按预期使用了该功能？用户对警告信号是否作出恰当反应？信号是否过于惊吓，导致用户猛打方向而有事故风险？用户是否因为觉得烦而干脆关掉系统？易用性测试聚焦于解决方案如何被使用，以及是否以最直观的方式构建。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Software Engineering Tools</h3>",
+      "zh": "<h3 data-type=\"title\">软件工程工具</h3>",
+      "text_en": "Software Engineering Tools",
+      "text_zh": "软件工程工具"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Software developers use many tools that facilitate development; some of them are used daily while others only occasionally, but they all play an important role in software engineering process.</p>",
+      "zh": "<p>软件开发人员使用许多工具辅助开发，有些每天使用，有些偶尔使用，但它们在软件工程过程中都扮演重要角色。</p>",
+      "text_en": "Software developers use many tools that facilitate development; some of them are used daily while others only occasionally, but they all play an important role in software engineering process.",
+      "text_zh": "软件开发人员使用许多工具辅助开发，有些每天使用，有些偶尔使用，但它们在软件工程过程中都扮演重要角色。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Compiler</h4>",
+      "zh": "<h4 data-type=\"title\">编译器</h4>",
+      "text_en": "Compiler",
+      "text_zh": "编译器"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Debugger</h4>",
+      "zh": "<h4 data-type=\"title\">调试器</h4>",
+      "text_en": "Debugger",
+      "text_zh": "调试器"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">A <span data-type=\"term\" id=\"term-00035\" group-by=\"d\">debugger</span> is a program that assists in detecting and correcting of bugs. It typically helps in finding issues in code by enabling features such as the ability to halt a program while it’s running so that variable values can be displayed and even changed. Debuggers can also run a program line by line to see what each line of code is doing. More advanced features involve halting a program on a specified condition and checking for deadlock and memory leaks. <a href=\"9-3-special-topics#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 9.21\">Figure 9.21</a> shows the NetBeans debugger stopped on line 6 of a program. In the lower part of the screen, the software developer can see the values of the variables currently used by the program.</p>",
+      "zh": "<p><span data-type=\"term\" id=\"term-00035\" group-by=\"d\">调试器</span>是辅助检测与纠正缺陷的程序。它通常通过提供诸如在程序运行时暂停以显示甚至修改变量值等功能，帮助定位代码中的问题。调试器还可逐行运行程序，观察每行代码在做什么。更高级的功能包括按指定条件暂停程序、检查死锁和内存泄漏。<a href=\"9-3-special-topics#fig-00005\" class=\"autogenerated-content\" aria-label=\"查看图 9.21\">图 9.21</a>显示 NetBeans 调试器停在第 6 行；屏幕下方窗口展示程序当前使用的变量值。</p>",
+      "text_en": "A debugger is a program that assists in detecting and correcting of bugs. It typically helps in finding issues in code by enabling features such as the ability to halt a program while it’s running so that variable values can be displayed and even changed. Debuggers can also run a program line by line to see what each line of code is doing. More advanced features involve halting a program on a specified condition and checking for deadlock and memory leaks. Figure 9.21 shows the NetBeans debugger stopped on line 6 of a program. In the lower part of the screen, the software developer can see the values of the variables currently used by the program.",
+      "text_zh": "调试器 是辅助检测与纠正缺陷的程序。它通常通过提供诸如在程序运行时暂停以显示甚至修改变量值等功能，帮助定位代码中的问题。调试器还可逐行运行程序，观察每行代码在做什么。更高级的功能包括按指定条件暂停程序、检查死锁和内存泄漏。 图 9.21 显示 NetBeans 调试器停在第 6 行；屏幕下方窗口展示程序当前使用的变量值。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of a debugger tool from NetBeans.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of a debugger tool from NetBeans.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f075a94afe061194e0b0e1e09ee4e758e5a2d00a\" data-media-type=\"image/jpeg\" alt=\"Screenshot of a debugger tool from NetBeans.\" width=\"1300\" height=\"938\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f075a94afe061194e0b0e1e09ee4e758e5a2d00a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.21</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In this debugger tool from NetBeans, the program stopped at line 6, creating an opportunity for the developer to choose what to do next. The lower window displays the values of variables currently used by the program. (rendered in NetBeans by Sun Microsystems; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"在这个 NetBeans 调试器工具中，程序停在第 6 行，使开发人员得以选择下一步操作；下方窗口显示程序当前使用的变量值（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\">\n <button type=\"button\" aria-label=\"点击放大图片：在这个 NetBeans 调试器工具中，程序停在第 6 行，使开发人员得以选择下一步操作；下方窗口显示程序当前使用的变量值（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f075a94afe061194e0b0e1e09ee4e758e5a2d00a\" data-media-type=\"image/jpeg\" alt=\"在这个 NetBeans 调试器工具中，程序停在第 6 行，使开发人员得以选择下一步操作；下方窗口显示程序当前使用的变量值（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" width=\"1300\" height=\"938\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f075a94afe061194e0b0e1e09ee4e758e5a2d00a\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.21</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在这个 NetBeans 调试器工具中，程序停在第 6 行，使开发人员得以选择下一步操作；下方窗口显示程序当前使用的变量值（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.21 In this debugger tool from NetBeans, the program stopped at line 6, creating an opportunity for the developer to choose what to do next. The lower window displays the values of variables currently used by the program. (rendered in NetBeans by Sun Microsystems; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 9.21 在这个 NetBeans 调试器工具中，程序停在第 6 行，使开发人员得以选择下一步操作；下方窗口显示程序当前使用的变量值（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Profiler</h4>",
+      "zh": "<h4 data-type=\"title\">性能分析器</h4>",
+      "text_en": "Profiler",
+      "text_zh": "性能分析器"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Integrated Development Environment (IDE)</h4>",
+      "zh": "<h4 data-type=\"title\">集成开发环境（IDE）</h4>",
+      "text_en": "Integrated Development Environment (IDE)",
+      "text_zh": "集成开发环境（IDE）"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">Software engineers typically write source code in an IDE such as IntelliJ, Microsoft Visual Studio, or VS Code. An IDE is a software application that facilitates software development by combining several tools that developers use such as an editor, compiler, debugger, and profiler. Some IDEs only support a specific programming language, such as IDLE for Python, and some support multiple programming languages, such as Microsoft Visual Studio, which supports C++, C#, Visual Basic, and J#.</p>",
+      "zh": "<p>软件工程师通常在 IDE 中编写源代码，如 IntelliJ、Microsoft Visual Studio 或 VS Code。IDE 是结合编辑器、编译器、调试器和性能分析器等多种工具的软件应用，从而便利软件开发。有些 IDE 只支持特定编程语言（如面向 Python 的 IDLE），有些支持多种语言（如 Microsoft Visual Studio 支持 C++、C#、Visual Basic 和 J#）。</p>",
+      "text_en": "Software engineers typically write source code in an IDE such as IntelliJ, Microsoft Visual Studio, or VS Code. An IDE is a software application that facilitates software development by combining several tools that developers use such as an editor, compiler, debugger, and profiler. Some IDEs only support a specific programming language, such as IDLE for Python, and some support multiple programming languages, such as Microsoft Visual Studio, which supports C++, C#, Visual Basic, and J#.",
+      "text_zh": "软件工程师通常在 IDE 中编写源代码，如 IntelliJ、Microsoft Visual Studio 或 VS Code。IDE 是结合编辑器、编译器、调试器和性能分析器等多种工具的软件应用，从而便利软件开发。有些 IDE 只支持特定编程语言（如面向 Python 的 IDLE），有些支持多种语言（如 Microsoft Visual Studio 支持 C++、C#、Visual Basic 和 J#）。"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\">The best IDEs provide features that facilitate writing and maintaining source code. These features can span from simple features such as syntax highlighting to sophisticated ones such as static analysis of source code. Syntax highlighting displays different parts of the source code in different colors, which facilitates reading. <a href=\"9-3-special-topics#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 9.22\">Figure 9.22</a> shows an IDE highlighting Java code.</p>",
+      "zh": "<p>优秀的 IDE 提供便于编写和维护源代码的功能，从语法高亮等简单特性到源代码静态分析等复杂特性不一而足。语法高亮以不同颜色显示源代码的不同部分，便于阅读。<a href=\"9-3-special-topics#fig-00006\" class=\"autogenerated-content\" aria-label=\"查看图 9.22\">图 9.22</a>展示 IDE 高亮 Java 代码。</p>",
+      "text_en": "The best IDEs provide features that facilitate writing and maintaining source code. These features can span from simple features such as syntax highlighting to sophisticated ones such as static analysis of source code. Syntax highlighting displays different parts of the source code in different colors, which facilitates reading. Figure 9.22 shows an IDE highlighting Java code.",
+      "text_zh": "优秀的 IDE 提供便于编写和维护源代码的功能，从语法高亮等简单特性到源代码静态分析等复杂特性不一而足。语法高亮以不同颜色显示源代码的不同部分，便于阅读。 图 9.22 展示 IDE 高亮 Java 代码。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of code highlighted in different colors in a window.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of code highlighted in different colors in a window.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d9fb98272ab81cf2ad2089868879b9ddd02c5200\" data-media-type=\"image/jpeg\" alt=\"Screenshot of code highlighted in different colors in a window.\" width=\"902\" height=\"350\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d9fb98272ab81cf2ad2089868879b9ddd02c5200\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.22</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Syntax highlighting is a feature of IDEs that helps developers read code. Here, Java source code is being highlighted by the NetBeans IDE. (rendered in NetBeans by Sun Microsystems; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"语法高亮是 IDE 帮助开发人员阅读代码的一项功能；此处 NetBeans IDE 正在高亮显示 Java 源代码（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\">\n <button type=\"button\" aria-label=\"点击放大图片：语法高亮是 IDE 帮助开发人员阅读代码的一项功能；此处 NetBeans IDE 正在高亮显示 Java 源代码（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/d9fb98272ab81cf2ad2089868879b9ddd02c5200\" data-media-type=\"image/jpeg\" alt=\"语法高亮是 IDE 帮助开发人员阅读代码的一项功能；此处 NetBeans IDE 正在高亮显示 Java 源代码（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" width=\"902\" height=\"350\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/d9fb98272ab81cf2ad2089868879b9ddd02c5200\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.22</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">语法高亮是 IDE 帮助开发人员阅读代码的一项功能；此处 NetBeans IDE 正在高亮显示 Java 源代码（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.22 Syntax highlighting is a feature of IDEs that helps developers read code. Here, Java source code is being highlighted by the NetBeans IDE. (rendered in NetBeans by Sun Microsystems; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 9.22 语法高亮是 IDE 帮助开发人员阅读代码的一项功能；此处 NetBeans IDE 正在高亮显示 Java 源代码（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Version Control System</h4>",
+      "zh": "<h4 data-type=\"title\">版本控制系统</h4>",
+      "text_en": "Version Control System",
+      "text_zh": "版本控制系统"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">A quite common tool used in software development is a <span data-type=\"term\" id=\"term-00039\" group-by=\"v\">version control system</span>, which stores the history of changes to source code and facilitates collaboration of multiple developers. The most popular version control system today is Git, which is often used with a common hub, such as GitHub or Bitbucket.</p>",
+      "zh": "<p>软件开发中十分常见的工具是<span data-type=\"term\" id=\"term-00039\" group-by=\"v\">版本控制系统</span>，它存储源代码变更历史并促进多名开发人员协作。当今最流行的版本控制系统是 Git，常与 GitHub 或 Bitbucket 等公共枢纽配合使用。</p>",
+      "text_en": "A quite common tool used in software development is a version control system , which stores the history of changes to source code and facilitates collaboration of multiple developers. The most popular version control system today is Git, which is often used with a common hub, such as GitHub or Bitbucket.",
+      "text_zh": "软件开发中十分常见的工具是 版本控制系统 ，它存储源代码变更历史并促进多名开发人员协作。当今最流行的版本控制系统是 Git，常与 GitHub 或 Bitbucket 等公共枢纽配合使用。"
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\">Git stores the project source code written by a developer in a repository that is typically on the developer’s machine. Developers can push their code to a project repository for integration purposes. The main features of Git are as follows:</p>",
+      "zh": "<p>Git 将开发人员编写的项目源代码存储在通常位于其本机上的仓库中。开发人员可将代码推送到项目仓库以便集成。Git 的主要特性如下：</p>",
+      "text_en": "Git stores the project source code written by a developer in a repository that is typically on the developer’s machine. Developers can push their code to a project repository for integration purposes. The main features of Git are as follows:",
+      "text_zh": "Git 将开发人员编写的项目源代码存储在通常位于其本机上的仓库中。开发人员可将代码推送到项目仓库以便集成。Git 的主要特性如下："
+    },
+    {
+      "id": "list-00014",
+      "tag": "ul",
+      "en": "<ul id=\"list-00014\">\n    <li>It tracks changes in your source code.</li>\n    <li>It enables reverting the changes.</li>\n    <li>It facilitates collaborative development.</li></ul>",
+      "zh": "<ul id=\"list-00014\">\n <li>跟踪源代码中的变更。</li>\n <li>支持撤销变更。</li>\n <li>促进协作开发。</li></ul>",
+      "text_en": "It tracks changes in your source code. It enables reverting the changes. It facilitates collaborative development.",
+      "text_zh": "跟踪源代码中的变更。 支持撤销变更。 促进协作开发。"
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">GitHub facilitates code sharing among developers by allowing developers to modify source code on their own machine, commit changes to a Git repository on their machine, and then push changes from their machine to GitHub so that other developers can access them.</p>",
+      "zh": "<p>GitHub 通过允许开发人员在本机修改源代码、提交变更到本机 Git 仓库，再从本机推送到 GitHub 供其他开发人员访问，从而促进开发者之间的代码共享。</p>",
+      "text_en": "GitHub facilitates code sharing among developers by allowing developers to modify source code on their own machine, commit changes to a Git repository on their machine, and then push changes from their machine to GitHub so that other developers can access them.",
+      "text_zh": "GitHub 通过允许开发人员在本机修改源代码、提交变更到本机 Git 仓库，再从本机推送到 GitHub 供其他开发人员访问，从而促进开发者之间的代码共享。"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\">Many open-source projects are hosted on GitHub that allow people to download their source code and contribute. <a href=\"9-3-special-topics#fig-00007\" class=\"autogenerated-content\" aria-label=\"View Figure 9.23\">Figure 9.23</a> shows a standard GitHub page, in this case from the JavaScript library called the jQuery project.</p>",
+      "zh": "<p>GitHub 托管着许多开源项目，人们可下载其源代码并参与贡献。<a href=\"9-3-special-topics#fig-00007\" class=\"autogenerated-content\" aria-label=\"查看图 9.23\">图 9.23</a>展示一个典型的 GitHub 页面，此处为名为 jQuery 的 JavaScript 库项目。</p>",
+      "text_en": "Many open-source projects are hosted on GitHub that allow people to download their source code and contribute. Figure 9.23 shows a standard GitHub page, in this case from the JavaScript library called the jQuery project.",
+      "text_zh": "GitHub 托管着许多开源项目，人们可下载其源代码并参与贡献。 图 9.23 展示一个典型的 GitHub 页面，此处为名为 jQuery 的 JavaScript 库项目。"
+    },
+    {
+      "id": "fig-00007",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of a GitHub window.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of a GitHub window.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a0329854df7a788b5512b243751a235d5d106625\" data-media-type=\"image/jpeg\" alt=\"Screenshot of a GitHub window.\" width=\"1300\" height=\"975\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a0329854df7a788b5512b243751a235d5d106625\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.23</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">GitHub is a version control system that facilitates code sharing among developers. (credit: GitHub, CC0 1.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00007\"><figure data-id=\"fig-00007\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"GitHub 是促进开发人员之间代码共享的版本控制系统（来源：GitHub，CC0 1.0）\">\n <button type=\"button\" aria-label=\"点击放大图片：GitHub 是促进开发人员之间代码共享的版本控制系统（来源：GitHub，CC0 1.0）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/a0329854df7a788b5512b243751a235d5d106625\" data-media-type=\"image/jpeg\" alt=\"GitHub 是促进开发人员之间代码共享的版本控制系统（来源：GitHub，CC0 1.0）\" width=\"1300\" height=\"975\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/a0329854df7a788b5512b243751a235d5d106625\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.23</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">GitHub 是促进开发人员之间代码共享的版本控制系统（来源：GitHub，CC0 1.0） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.23 GitHub is a version control system that facilitates code sharing among developers. (credit: GitHub, CC0 1.0)",
+      "text_zh": "图 9.23 GitHub 是促进开发人员之间代码共享的版本控制系统（来源：GitHub，CC0 1.0） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Bug Tracking System</h4>",
+      "zh": "<h4 data-type=\"title\">缺陷跟踪系统</h4>",
+      "text_en": "Bug Tracking System",
+      "text_zh": "缺陷跟踪系统"
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">Another common software development tool is a <span data-type=\"term\" id=\"term-00040\" group-by=\"b\">bug tracking system</span>, which aids in the tracking and resolution of fixing issues with software. Bug tracking software stores information about issues that have been reported and their resolution.</p>",
+      "zh": "<p>另一种常见软件开发工具是<span data-type=\"term\" id=\"term-00040\" group-by=\"b\">缺陷跟踪系统</span>，它辅助跟踪并解决软件问题。缺陷跟踪软件存储已报告问题及其解决情况的信息。</p>",
+      "text_en": "Another common software development tool is a bug tracking system , which aids in the tracking and resolution of fixing issues with software. Bug tracking software stores information about issues that have been reported and their resolution.",
+      "text_zh": "另一种常见软件开发工具是 缺陷跟踪系统 ，它辅助跟踪并解决软件问题。缺陷跟踪软件存储已报告问题及其解决情况的信息。"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\">A common workflow with the bug tracking system is as follows: when a customer or a tester reports a bug, a new record in the bug tracking system is created. Then, the project manager or any other team member assigns the bug to a developer. The bug report must provide instructions as to how the bug manifests and may be fixed so that the assigned developer can reproduce it and decide how to proceed. Here’s a general breakdown of how bug tracking works:</p>",
+      "zh": "<p>缺陷跟踪系统的常见工作流如下：当客户或测试人员报告缺陷时，在缺陷跟踪系统中创建一条新记录；随后项目经理或其他团队成员将该缺陷分配给某位开发人员。缺陷报告必须说明缺陷如何显现及可能如何修复，以便被指派的开发人员复现并决定如何处理。缺陷跟踪的一般流程如下：</p>",
+      "text_en": "A common workflow with the bug tracking system is as follows: when a customer or a tester reports a bug, a new record in the bug tracking system is created. Then, the project manager or any other team member assigns the bug to a developer. The bug report must provide instructions as to how the bug manifests and may be fixed so that the assigned developer can reproduce it and decide how to proceed. Here’s a general breakdown of how bug tracking works:",
+      "text_zh": "缺陷跟踪系统的常见工作流如下：当客户或测试人员报告缺陷时，在缺陷跟踪系统中创建一条新记录；随后项目经理或其他团队成员将该缺陷分配给某位开发人员。缺陷报告必须说明缺陷如何显现及可能如何修复，以便被指派的开发人员复现并决定如何处理。缺陷跟踪的一般流程如下："
+    },
+    {
+      "id": "list-00015",
+      "tag": "ul",
+      "en": "<ul id=\"list-00015\">\n    <li>If the bug cannot be reproduced or if it is not a bug but a request for a new feature, it will be rejected.</li>\n    <li>If the report describes a bug that was already reported, it will be marked as a duplicate.</li>\n    <li>If the fix is scheduled for a next release, it will be marked as deferred.</li></ul>",
+      "zh": "<ul id=\"list-00015\">\n <li>若缺陷无法复现，或它并非缺陷而是新功能请求，则予以拒绝。</li>\n <li>若报告描述的是已报告过的缺陷，则标记为重复。</li>\n <li>若修复计划安排在下一版本，则标记为延期。</li></ul>",
+      "text_en": "If the bug cannot be reproduced or if it is not a bug but a request for a new feature, it will be rejected. If the report describes a bug that was already reported, it will be marked as a duplicate. If the fix is scheduled for a next release, it will be marked as deferred.",
+      "text_zh": "若缺陷无法复现，或它并非缺陷而是新功能请求，则予以拒绝。 若报告描述的是已报告过的缺陷，则标记为重复。 若修复计划安排在下一版本，则标记为延期。"
+    },
+    {
+      "id": "para-00048",
+      "tag": "p",
+      "en": "<p id=\"para-00048\">When the developer fixes the bug, the code should be retested to confirm that the bug has truly been resolved. <a href=\"9-3-special-topics#fig-00008\" class=\"autogenerated-content\" aria-label=\"View Figure 9.24\">Figure 9.24</a> illustrates a common bug reporting and tracking flow.</p>",
+      "zh": "<p>开发人员修复缺陷后，应重新测试代码以确认缺陷确实已解决。<a href=\"9-3-special-topics#fig-00008\" class=\"autogenerated-content\" aria-label=\"查看图 9.24\">图 9.24</a>展示常见的缺陷报告与跟踪流程。</p>",
+      "text_en": "When the developer fixes the bug, the code should be retested to confirm that the bug has truly been resolved. Figure 9.24 illustrates a common bug reporting and tracking flow.",
+      "text_zh": "开发人员修复缺陷后，应重新测试代码以确认缺陷确实已解决。 图 9.24 展示常见的缺陷报告与跟踪流程。"
+    },
+    {
+      "id": "fig-00008",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Bug tracking chart: New, Assigned, Opened (Fixed, Duplicated, Rejected, Deferred), Retested, Verified, Closed. If reopened leads to Assigned.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Bug tracking chart: New, Assigned, Opened (Fixed, Duplicated, Rejected, Deferred), Retested, Verified, Closed. If reopened leads to Assigned.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/eb63415ff8bfa51fdb3a0172fd0c82b88b87fbe8\" data-media-type=\"image/jpeg\" alt=\"Bug tracking chart: New, Assigned, Opened (Fixed, Duplicated, Rejected, Deferred), Retested, Verified, Closed. If reopened leads to Assigned.\" width=\"1091\" height=\"923\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/eb63415ff8bfa51fdb3a0172fd0c82b88b87fbe8\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.24</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The Jira issue tracking system shows a common workflow of bug tracking systems. When a bug is detected, a new record is created. After the bug has gone through the process of being assigned and fixed, and the fix has been verified, the record closes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00008\"><figure data-id=\"fig-00008\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"Jira 问题跟踪系统展示了缺陷跟踪系统的常见工作流：检测到缺陷时创建新记录，经过分配与修复并验证修复后，记录关闭（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\">\n <button type=\"button\" aria-label=\"点击放大图片：Jira 问题跟踪系统展示了缺陷跟踪系统的常见工作流：检测到缺陷时创建新记录，经过分配与修复并验证修复后，记录关闭（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/eb63415ff8bfa51fdb3a0172fd0c82b88b87fbe8\" data-media-type=\"image/jpeg\" alt=\"Jira 问题跟踪系统展示了缺陷跟踪系统的常见工作流：检测到缺陷时创建新记录，经过分配与修复并验证修复后，记录关闭（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" width=\"1091\" height=\"923\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/eb63415ff8bfa51fdb3a0172fd0c82b88b87fbe8\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.24</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">Jira 问题跟踪系统展示了缺陷跟踪系统的常见工作流：检测到缺陷时创建新记录，经过分配与修复并验证修复后，记录关闭（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.24 The Jira issue tracking system shows a common workflow of bug tracking systems. When a bug is detected, a new record is created. After the bug has gone through the process of being assigned and fixed, and the fix has been verified, the record closes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 9.24 Jira 问题跟踪系统展示了缺陷跟踪系统的常见工作流：检测到缺陷时创建新记录，经过分配与修复并验证修复后，记录关闭（来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00049",
+      "tag": "p",
+      "en": "<p id=\"para-00049\"><a href=\"9-3-special-topics#fig-00009\" class=\"autogenerated-content\" aria-label=\"View Figure 9.25\">Figure 9.25</a> shows a bug tracking tool—the jQuery bug tracking tool—that is available on <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00041\" group-by=\"G\">GitHub</span>.</p>",
+      "zh": "<p><a href=\"9-3-special-topics#fig-00009\" class=\"autogenerated-content\" aria-label=\"查看图 9.25\">图 9.25</a>展示 <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00041\" group-by=\"G\">GitHub</span> 上提供的 jQuery 缺陷跟踪工具。</p>",
+      "text_en": "Figure 9.25 shows a bug tracking tool—the jQuery bug tracking tool—that is available on GitHub .",
+      "text_zh": "图 9.25 展示 GitHub 上提供的 jQuery 缺陷跟踪工具。"
+    },
+    {
+      "id": "fig-00009",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of jQuery bug tracker on GitHub.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of jQuery bug tracker on GitHub.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8ef6d660a757d1275490678e3980466dcde673a7\" data-media-type=\"image/jpeg\" alt=\"Screenshot of jQuery bug tracker on GitHub.\" width=\"1301\" height=\"1086\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8ef6d660a757d1275490678e3980466dcde673a7\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.25</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The jQuery bug tracker on GitHub keeps track of how many issues are pending (“86 Open”) and which have been resolved (“602 Closed”). (credit: GitHub, CC0 1.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00009\"><figure data-id=\"fig-00009\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"GitHub 上的 jQuery 缺陷跟踪器记录待处理问题数（“86 Open”）及已解决问题（“602 Closed”）（来源：GitHub，CC0 1.0）\">\n <button type=\"button\" aria-label=\"点击放大图片：GitHub 上的 jQuery 缺陷跟踪器记录待处理问题数（“86 Open”）及已解决问题（“602 Closed”）（来源：GitHub，CC0 1.0）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8ef6d660a757d1275490678e3980466dcde673a7\" data-media-type=\"image/jpeg\" alt=\"GitHub 上的 jQuery 缺陷跟踪器记录待处理问题数（“86 Open”）及已解决问题（“602 Closed”）（来源：GitHub，CC0 1.0）\" width=\"1301\" height=\"1086\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8ef6d660a757d1275490678e3980466dcde673a7\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.25</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">GitHub 上的 jQuery 缺陷跟踪器记录待处理问题数（“86 Open”）及已解决问题（“602 Closed”）（来源：GitHub，CC0 1.0） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.25 The jQuery bug tracker on GitHub keeps track of how many issues are pending (“86 Open”) and which have been resolved (“602 Closed”). (credit: GitHub, CC0 1.0)",
+      "text_zh": "图 9.25 GitHub 上的 jQuery 缺陷跟踪器记录待处理问题数（“86 Open”）及已解决问题（“602 Closed”）（来源：GitHub，CC0 1.0） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Bugs Not Caught</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">未捕获的缺陷</span></h4>",
+      "text_en": "Bugs Not Caught",
+      "text_zh": "未捕获的缺陷"
+    },
+    {
+      "id": "para-00050",
+      "tag": "p",
+      "en": "<p id=\"para-00050\">In January of 2022, the San Francisco Unified School District rolled out a new employee information system, which included the payroll for over 10,000 employees. Unfortunately, the development team did not do a thorough job of testing this system, and it contained a number of bugs when it was launched. As a result, hundreds of teachers and staff members did not, even after several months, receive paychecks from the system.</p>",
+      "zh": "<p>2022 年 1 月，旧金山联合学区上线了一套新雇员信息系统，涵盖一万多名员工的薪资。遗憾的是，开发团队未对该系统做充分测试，上线时包含许多缺陷。结果数百名教师和职员数月后仍未从该系统收到工资。</p>",
+      "text_en": "In January of 2022, the San Francisco Unified School District rolled out a new employee information system, which included the payroll for over 10,000 employees. Unfortunately, the development team did not do a thorough job of testing this system, and it contained a number of bugs when it was launched. As a result, hundreds of teachers and staff members did not, even after several months, receive paychecks from the system.",
+      "text_zh": "2022 年 1 月，旧金山联合学区上线了一套新雇员信息系统，涵盖一万多名员工的薪资。遗憾的是，开发团队未对该系统做充分测试，上线时包含许多缺陷。结果数百名教师和职员数月后仍未从该系统收到工资。"
+    },
+    {
+      "id": "para-00051",
+      "tag": "p",
+      "en": "<p id=\"para-00051\">Because the system was unable to process payroll, hundreds of employees were unable to pay their rent, medical bills, and other expenses. In this case, the delivery of a flawed system harmed people.</p>",
+      "zh": "<p>由于系统无法处理薪资，数百名员工无力支付房租、医疗账单及其他开支。在本例中，交付有缺陷的系统直接伤害了人们。</p>",
+      "text_en": "Because the system was unable to process payroll, hundreds of employees were unable to pay their rent, medical bills, and other expenses. In this case, the delivery of a flawed system harmed people.",
+      "text_zh": "由于系统无法处理薪资，数百名员工无力支付房租、医疗账单及其他开支。在本例中，交付有缺陷的系统直接伤害了人们。"
+    },
+    {
+      "id": "para-00052",
+      "tag": "p",
+      "en": "<p id=\"para-00052\">This is an example where a system’s product did not adhere to the highest standards and failed to be tested to a level that would avoid an issue that directly harmed many of the employees who relied on the system. While the Chief Technology Officer issued apologies and assigned 100% of the project staff to get the issues resolved, the reality is—and ethically speaking—more time should have been allotted to test the system prior to it replacing the old system.</p>",
+      "zh": "<p>这是一个系统产品未遵循最高标准、也未测试到足以避免直接损害依赖该系统的众多员工的程度的例子。尽管首席技术官作出道歉并调配 100% 项目人员解决问题，但从现实和伦理角度看，在替换旧系统之前本应留出更多时间测试新系统。</p>",
+      "text_en": "This is an example where a system’s product did not adhere to the highest standards and failed to be tested to a level that would avoid an issue that directly harmed many of the employees who relied on the system. While the Chief Technology Officer issued apologies and assigned 100% of the project staff to get the issues resolved, the reality is—and ethically speaking—more time should have been allotted to test the system prior to it replacing the old system.",
+      "text_zh": "这是一个系统产品未遵循最高标准、也未测试到足以避免直接损害依赖该系统的众多员工的程度的例子。尽管首席技术官作出道歉并调配 100% 项目人员解决问题，但从现实和伦理角度看，在替换旧系统之前本应留出更多时间测试新系统。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Software Reuse</h3>",
+      "zh": "<h3 data-type=\"title\">软件复用</h3>",
+      "text_en": "Software Reuse",
+      "text_zh": "软件复用"
+    },
+    {
+      "id": "para-00054",
+      "tag": "p",
+      "en": "<p id=\"para-00054\">When constructing <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00042\" group-by=\"s\">software</span>, developers commonly use libraries and frameworks, which consist of code that was written by other developers. Libraries typically provide some functions, which you can call in your code, and frameworks typically provide application skeletons, which can call your code. For example, you can have a library that provides encryption functionality and a framework that facilitates the development of web applications. Both libraries and frameworks are common in software development, and it is common to combine them. Libraries can be static, which are linked to your code at compile time, or dynamic, which are linked to your code when it executes. Because static libraries are linked at compile time, you must recompile the program when the library is modified. On the other hand, a dynamic library is in a separate file, and thus it can evolve independently of your code.</p>",
+      "zh": "<p>构建<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00042\" group-by=\"s\">软件</span>时，开发人员常用库与框架，它们由其他开发人员编写的代码组成。库通常提供若干函数供你在代码中调用，框架通常提供可调用你代码的应用骨架。例如，可使用提供加密功能的库，以及便利 Web 应用开发的框架。库与框架在软件开发中都很常见，且常组合使用。库可以是静态的（编译时链接到你的代码），也可以是动态的（程序执行时链接）。由于静态库在编译时链接，库一旦修改就必须重新编译程序；而动态库位于单独文件中，因而可独立于你的代码演进。</p>",
+      "text_en": "When constructing software , developers commonly use libraries and frameworks, which consist of code that was written by other developers. Libraries typically provide some functions, which you can call in your code, and frameworks typically provide application skeletons, which can call your code. For example, you can have a library that provides encryption functionality and a framework that facilitates the development of web applications. Both libraries and frameworks are common in software development, and it is common to combine them. Libraries can be static, which are linked to your code at compile time, or dynamic, which are linked to your code when it executes. Because static libraries are linked at compile time, you must recompile the program when the library is modified. On the other hand, a dynamic library is in a separate file, and thus it can evolve independently of your code.",
+      "text_zh": "构建 软件 时，开发人员常用库与框架，它们由其他开发人员编写的代码组成。库通常提供若干函数供你在代码中调用，框架通常提供可调用你代码的应用骨架。例如，可使用提供加密功能的库，以及便利 Web 应用开发的框架。库与框架在软件开发中都很常见，且常组合使用。库可以是静态的（编译时链接到你的代码），也可以是动态的（程序执行时链接）。由于静态库在编译时链接，库一旦修改就必须重新编译程序；而动态库位于单独文件中，因而可独立于你的代码演进。"
+    },
+    {
+      "id": "para-00055",
+      "tag": "p",
+      "en": "<p id=\"para-00055\">Some programming languages, such as Java, provide ready-to-use code as part of a language library. That code may be invoked via an application programming interface (API) and it involves implementation of common data structures and operations on them. Software applications may also leverage external APIs that allow developers to access functionality or data. For example, the United States Postal Service (USPS) provides an API that can be used to get shipping rates, track packages, schedule package pickups, and more. There is no need for a developer to write new code to do this, but rather they can tap into the USPS API instead.</p>",
+      "zh": "<p>某些编程语言（如 Java）将现成代码作为语言库的一部分提供，可通过应用程序编程接口（API）调用，其中包含常用数据结构及其操作的实现。软件应用也可利用外部 API 让开发人员访问功能或数据。例如，美国邮政服务（USPS）提供 API，可用于查询运费、追踪包裹、预约上门取件等。开发人员无需为此编写新代码，直接接入 USPS API 即可。</p>",
+      "text_en": "Some programming languages, such as Java, provide ready-to-use code as part of a language library. That code may be invoked via an application programming interface (API) and it involves implementation of common data structures and operations on them. Software applications may also leverage external APIs that allow developers to access functionality or data. For example, the United States Postal Service (USPS) provides an API that can be used to get shipping rates, track packages, schedule package pickups, and more. There is no need for a developer to write new code to do this, but rather they can tap into the USPS API instead.",
+      "text_zh": "某些编程语言（如 Java）将现成代码作为语言库的一部分提供，可通过应用程序编程接口（API）调用，其中包含常用数据结构及其操作的实现。软件应用也可利用外部 API 让开发人员访问功能或数据。例如，美国邮政服务（USPS）提供 API，可用于查询运费、追踪包裹、预约上门取件等。开发人员无需为此编写新代码，直接接入 USPS API 即可。"
+    },
+    {
+      "id": "para-00056",
+      "tag": "p",
+      "en": "<p id=\"para-00056\">It might seem that we do not need to write code anymore because we can assemble applications from existing components, but, unfortunately, it does not work this way. One of the reasons is that we usually want to customize functionality, and another reason is that even if an existing component is a good fit for a project, we are often not allowed to use it due to legal reasons. Each component is published under legal terms called licenses, and if we want to use it, we must follow these terms. For example, components published under the GNU General Public License require software that uses them to be published under the same license, which is usually not acceptable in commercial environments.</p>",
+      "zh": "<p>看起来似乎我们不再需要写代码，因为可以用现成构件组装应用；但遗憾的是并非如此。原因之一是我们通常希望定制功能，另一个原因是即使某个既有构件非常适合项目，也常因法律原因不被允许使用。每个构件都按称为许可的法律条款发布，若要使用就必须遵守这些条款。例如，按 GNU 通用公共许可证发布的构件要求使用它的软件也以同一许可发布，这在商业环境中通常不可接受。</p>",
+      "text_en": "It might seem that we do not need to write code anymore because we can assemble applications from existing components, but, unfortunately, it does not work this way. One of the reasons is that we usually want to customize functionality, and another reason is that even if an existing component is a good fit for a project, we are often not allowed to use it due to legal reasons. Each component is published under legal terms called licenses, and if we want to use it, we must follow these terms. For example, components published under the GNU General Public License require software that uses them to be published under the same license, which is usually not acceptable in commercial environments.",
+      "text_zh": "看起来似乎我们不再需要写代码，因为可以用现成构件组装应用；但遗憾的是并非如此。原因之一是我们通常希望定制功能，另一个原因是即使某个既有构件非常适合项目，也常因法律原因不被允许使用。每个构件都按称为许可的法律条款发布，若要使用就必须遵守这些条款。例如，按 GNU 通用公共许可证发布的构件要求使用它的软件也以同一许可发布，这在商业环境中通常不可接受。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Libraries on Your Computer</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">计算机上的库</span></h4>",
+      "text_en": "Libraries on Your Computer",
+      "text_zh": "计算机上的库"
+    },
+    {
+      "id": "para-00057",
+      "tag": "p",
+      "en": "<p id=\"para-00057\">Code reuse and the use of libraries is extremely common. In fact, if you look at the files on a Microsoft Windows computer, you will find that a plethora of libraries are used by the Windows <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"o\">operating system</span> itself. The files that have an extension of .DLL are library files where DLL stands for dynamic-link library.</p>",
+      "zh": "<p>代码复用与库的使用极为普遍。事实上，若查看 Microsoft Windows 计算机上的文件，会发现 Windows <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"o\">操作系统</span>本身就使用了大量库。扩展名为 .DLL 的文件就是库文件，DLL 代表动态链接库（dynamic-link library）。</p>",
+      "text_en": "Code reuse and the use of libraries is extremely common. In fact, if you look at the files on a Microsoft Windows computer, you will find that a plethora of libraries are used by the Windows operating system itself. The files that have an extension of .DLL are library files where DLL stands for dynamic-link library.",
+      "text_zh": "代码复用与库的使用极为普遍。事实上，若查看 Microsoft Windows 计算机上的文件，会发现 Windows 操作系统 本身就使用了大量库。扩展名为 .DLL 的文件就是库文件，DLL 代表动态链接库（dynamic-link library）。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Patterns</h4>",
+      "zh": "<h4 data-type=\"title\">模式</h4>",
+      "text_en": "Patterns",
+      "text_zh": "模式"
+    },
+    {
+      "id": "para-00059",
+      "tag": "p",
+      "en": "<p id=\"para-00059\">A <span data-type=\"term\" id=\"term-00044\" group-by=\"p\">pattern</span> is a high-level concept that supports the idea of reuse and provides reusable solutions to problems often encountered when building software. Patterns are not backed up by any theory; they relate to solutions that were observed in practice at various levels of abstraction and proved successful. In general, patterns are discussed in terms of their meaning, their intent, and the benefits of using them across many software engineering areas. Patterns are typically organized hierarchically in pattern catalogs using descriptive pattern templates. Pattern languages may be used to describe the compatibility between various patterns and help weave them together whenever applicable.</p>",
+      "zh": "<p><span data-type=\"term\" id=\"term-00044\" group-by=\"p\">模式</span>是支持复用理念的高层概念，为构建软件时经常遇到的问题提供可复用解决方案。模式并无理论支撑，而是关联于在不同抽象层次实践中观察并被证明成功的解决方案。一般而言，模式会从其含义、意图以及在众多软件工程领域中使用收益的角度来讨论。模式通常在模式编目中按描述性模式模板以层次方式组织；模式语言可用于描述不同模式之间的兼容性，并在适用时帮助将它们编织在一起。</p>",
+      "text_en": "A pattern is a high-level concept that supports the idea of reuse and provides reusable solutions to problems often encountered when building software. Patterns are not backed up by any theory; they relate to solutions that were observed in practice at various levels of abstraction and proved successful. In general, patterns are discussed in terms of their meaning, their intent, and the benefits of using them across many software engineering areas. Patterns are typically organized hierarchically in pattern catalogs using descriptive pattern templates. Pattern languages may be used to describe the compatibility between various patterns and help weave them together whenever applicable.",
+      "text_zh": "模式 是支持复用理念的高层概念，为构建软件时经常遇到的问题提供可复用解决方案。模式并无理论支撑，而是关联于在不同抽象层次实践中观察并被证明成功的解决方案。一般而言，模式会从其含义、意图以及在众多软件工程领域中使用收益的角度来讨论。模式通常在模式编目中按描述性模式模板以层次方式组织；模式语言可用于描述不同模式之间的兼容性，并在适用时帮助将它们编织在一起。"
+    },
+    {
+      "id": "para-00060",
+      "tag": "p",
+      "en": "<p id=\"para-00060\">Software engineers are likely to encounter two broad categories of patterns depending on whether they are designing a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00045\" group-by=\"s\">software architecture</span> model or mapping it to a corresponding implementation architecture tailored to the platform or environment the solution is meant to be deployed onto. Patterns used to model software architectures include architectural style, architectural patterns, and design patterns, an architectural model, or an implementation of such.</p>",
+      "zh": "<p>软件工程师可能遇到两大类模式，取决于他们是在设计<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00045\" group-by=\"s\">软件架构</span>模型，还是将其映射到面向解决方案拟部署平台或环境定制的相应实现架构。用于软件架构建模的模式包括架构风格、架构模式与设计模式、架构模型或其实现。</p>",
+      "text_en": "Software engineers are likely to encounter two broad categories of patterns depending on whether they are designing a software architecture model or mapping it to a corresponding implementation architecture tailored to the platform or environment the solution is meant to be deployed onto. Patterns used to model software architectures include architectural style, architectural patterns, and design patterns, an architectural model, or an implementation of such.",
+      "text_zh": "软件工程师可能遇到两大类模式，取决于他们是在设计 软件架构 模型，还是将其映射到面向解决方案拟部署平台或环境定制的相应实现架构。用于软件架构建模的模式包括架构风格、架构模式与设计模式、架构模型或其实现。"
+    },
+    {
+      "id": "para-00061",
+      "tag": "p",
+      "en": "<p id=\"para-00061\">As you learned earlier in the chapter, an architectural style is a transformation that is imposed on the design of an entire system. The intent is to establish a structure for all components of a system under development. Examples of architectural styles for distributed systems include the object management architecture (OMA), service-oriented architecture (SOA), multitier architecture, and peer-to-peer decentralized architecture. Note that multiple architectural styles may be combined to create a hybrid architecture style. An architectural pattern is part of a category of patterns that focus on the architecture of software. They tend to be more abstract and focused on improving issues such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00047\" group-by=\"d\">deployment</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00048\" group-by=\"a\">availability</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00049\" group-by=\"m\">maintainability</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00050\" group-by=\"p\">performance</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00051\" group-by=\"s\">scalability</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00052\" group-by=\"s\">security</span>, and testing. A <span data-type=\"term\" id=\"term-00053\" group-by=\"d\">design pattern</span> is a reusable solution to a design problem that software engineers repeatedly encounter while architecting and designing software systems. For example, the design pattern Singleton suggests how to restrict the number of class instances to one. This problem commonly occurs in software systems whenever a class represents a thing or concept that has a single instance. A more complex design pattern is Builder, which allows a software engineer to create an object in steps and is typically used when creation is a complex process.</p>",
+      "zh": "<p>如本章前文所述，架构风格是施加于整个系统设计的一种变换，目的是为正在开发系统的所有构件建立结构。分布式系统的架构风格示例包括对象管理架构（OMA）、面向服务架构（SOA）、多层架构以及对等去中心化架构。注意，多种架构风格可组合形成混合架构风格。架构模式属于聚焦软件架构的一类模式，往往更抽象，侧重改善<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00047\" group-by=\"d\">部署</span>、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00048\" group-by=\"a\">可用性</span>、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00049\" group-by=\"m\">可维护性</span>、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00050\" group-by=\"p\">性能</span>、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00051\" group-by=\"s\">可伸缩性</span>、<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00052\" group-by=\"s\">安全性</span>与测试等问题。<span data-type=\"term\" id=\"term-00053\" group-by=\"d\">设计模式</span>是软件工程师在架构与设计软件系统时反复遇到的设计问题的可复用解决方案。例如，单例模式（Singleton）建议如何将类的实例数限制为一个；当某个类代表只有一个实例的事物或概念时，软件系统中常出现此问题。更复杂的设计模式是建造者模式（Builder），它允许软件工程师分步骤创建对象，通常用于创建过程较复杂的情形。</p>",
+      "text_en": "As you learned earlier in the chapter, an architectural style is a transformation that is imposed on the design of an entire system. The intent is to establish a structure for all components of a system under development. Examples of architectural styles for distributed systems include the object management architecture (OMA), service-oriented architecture (SOA), multitier architecture, and peer-to-peer decentralized architecture. Note that multiple architectural styles may be combined to create a hybrid architecture style. An architectural pattern is part of a category of patterns that focus on the architecture of software. They tend to be more abstract and focused on improving issues such as deployment , availability , maintainability , performance , scalability , security , and testing. A design pattern is a reusable solution to a design problem that software engineers repeatedly encounter while architecting and designing software systems. For example, the design pattern Singleton suggests how to restrict the number of class instances to one. This problem commonly occurs in software systems whenever a class represents a thing or concept that has a single instance. A more complex design pattern is Builder, which allows a software engineer to create an object in steps and is typically used when creation is a complex process.",
+      "text_zh": "如本章前文所述，架构风格是施加于整个系统设计的一种变换，目的是为正在开发系统的所有构件建立结构。分布式系统的架构风格示例包括对象管理架构（OMA）、面向服务架构（SOA）、多层架构以及对等去中心化架构。注意，多种架构风格可组合形成混合架构风格。架构模式属于聚焦软件架构的一类模式，往往更抽象，侧重改善 部署 、 可用性 、 可维护性 、 性能 、 可伸缩性 、 安全性 与测试等问题。 设计模式 是软件工程师在架构与设计软件系统时反复遇到的设计问题的可复用解决方案。例如，单例模式（Singleton）建议如何将类的实例数限制为一个；当某个类代表只有一个实例的事物或概念时，软件系统中常出现此问题。更复杂的设计模式是建造者模式（Builder），它允许软件工程师分步骤创建对象，通常用于创建过程较复杂的情形。"
+    },
+    {
+      "id": "para-00062",
+      "tag": "p",
+      "en": "<p id=\"para-00062\">Furthermore, a design pattern imposes a transformation on the design of an architecture of a given architectural pattern. Therefore, architectural and design patterns may be used in conjunction with an architectural style to shape the overall structure of a system. For example, Model-View-Controller (MVC) is a typical architectural pattern that is used to design the software architecture of a multitier system. If the multitier system provides a scoreboard, that feature will leverage a Singleton design pattern to avoid confusion and ensure the existence of a single scoreboard.</p>",
+      "zh": "<p>此外，设计模式会对给定架构模式的架构设计施加变换。因此，架构模式与设计模式可与架构风格结合使用，共同塑造系统的整体结构。例如，模型—视图—控制器（MVC）是用于设计多层系统软件架构的典型架构模式。若该多层系统提供记分板，则该特性会利用单例设计模式避免混淆，并确保只存在一个记分板。</p>",
+      "text_en": "Furthermore, a design pattern imposes a transformation on the design of an architecture of a given architectural pattern. Therefore, architectural and design patterns may be used in conjunction with an architectural style to shape the overall structure of a system. For example, Model-View-Controller (MVC) is a typical architectural pattern that is used to design the software architecture of a multitier system. If the multitier system provides a scoreboard, that feature will leverage a Singleton design pattern to avoid confusion and ensure the existence of a single scoreboard.",
+      "text_zh": "此外，设计模式会对给定架构模式的架构设计施加变换。因此，架构模式与设计模式可与架构风格结合使用，共同塑造系统的整体结构。例如，模型—视图—控制器（MVC）是用于设计多层系统软件架构的典型架构模式。若该多层系统提供记分板，则该特性会利用单例设计模式避免混淆，并确保只存在一个记分板。"
+    },
+    {
+      "id": "para-00063",
+      "tag": "p",
+      "en": "<p id=\"para-00063\">There are many design patterns described in software development literature. The first book collecting design patterns, <em data-effect=\"italics\">Design Patterns</em> by Gamma, Helm, Johnson, and Vlissides, was written in 1995 and continues to be available today. More patterns have been identified and shared since that time. You can find many listings of commonly used design patterns online such as the one available on the <a href=\"https://openstax.org/r/76tutorialspt\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to tutorialspoint\">tutorialspoint</a> website.</p>",
+      "zh": "<p>软件开发文献中描述了众多设计模式。第一本汇集设计模式的著作是 Gamma、Helm、Johnson 与 Vlissides 于 1995 年撰写的<em data-effect=\"italics\">《设计模式》（Design Patterns）</em>，至今仍在流通。此后人们又识别并分享了更多模式。你可以在网上找到许多常用设计模式列表，例如 <a href=\"https://openstax.org/r/76tutorialspt\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"前往 tutorialspoint\">tutorialspoint</a> 网站上的列表。</p>",
+      "text_en": "There are many design patterns described in software development literature. The first book collecting design patterns, Design Patterns by Gamma, Helm, Johnson, and Vlissides, was written in 1995 and continues to be available today. More patterns have been identified and shared since that time. You can find many listings of commonly used design patterns online such as the one available on the tutorialspoint website.",
+      "text_zh": "软件开发文献中描述了众多设计模式。第一本汇集设计模式的著作是 Gamma、Helm、Johnson 与 Vlissides 于 1995 年撰写的 《设计模式》（Design Patterns） ，至今仍在流通。此后人们又识别并分享了更多模式。你可以在网上找到许多常用设计模式列表，例如 tutorialspoint 网站上的列表。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Refactoring</h4>",
+      "zh": "<h4 data-type=\"title\">重构</h4>",
+      "text_en": "Refactoring",
+      "text_zh": "重构"
+    },
+    {
+      "id": "para-00065",
+      "tag": "p",
+      "en": "<p id=\"para-00065\">As has been stated earlier, refactoring is the process of restructuring source code without changing its functionality. It is not specific to reuse, though refactoring can involve reuse. Typically, refactoring consists of making a series of elementary changes called micro-refactorings, such as:</p>",
+      "zh": "<p>如前所述，重构是在不改变功能的前提下重组源代码的过程。它并非专属于复用，尽管重构可涉及复用。通常，重构由一系列称为微重构的基础改动组成，例如：</p>",
+      "text_en": "As has been stated earlier, refactoring is the process of restructuring source code without changing its functionality. It is not specific to reuse, though refactoring can involve reuse. Typically, refactoring consists of making a series of elementary changes called micro-refactorings, such as:",
+      "text_zh": "如前所述，重构是在不改变功能的前提下重组源代码的过程。它并非专属于复用，尽管重构可涉及复用。通常，重构由一系列称为微重构的基础改动组成，例如："
+    },
+    {
+      "id": "list-00016",
+      "tag": "ul",
+      "en": "<ul id=\"list-00016\">\n    <li><em data-effect=\"italics\">Rename an attribute</em>, which changes the name of an attribute to a new one that better corresponds to its purpose.</li>\n    <li><em data-effect=\"italics\">Rename a method</em>, which changes the name of a method to a new one that better corresponds to its purpose.</li>\n    <li><em data-effect=\"italics\">Extract a class</em>, which moves a part of an existing class into a new class.</li>\n    <li><em data-effect=\"italics\">Extract a method</em>, which moves a fragment of code into a new method.</li>\n    <li><em data-effect=\"italics\">Inline a method</em>, which replaces a method call by its body. This is typically used only for very short methods.</li>\n    <li><em data-effect=\"italics\">Move a method</em>, which moves a method to a more appropriate class.</li>\n    <li><em data-effect=\"italics\">Move a field</em>, which moves a field to a more appropriate class.</li>\n    <li><em data-effect=\"italics\">Remove dead code,</em> which removes code that never executes.</li>\n    <li><em data-effect=\"italics\">Replace a literal with a symbolic constant,</em> which replaces a magic value with a named constant.</li>\n    <li><em data-effect=\"italics\">Change method parameters,</em> which adds or removes method parameters.</li>\n    <li><em data-effect=\"italics\">Substitute an algorithm,</em> which replaces one algorithm with another. This is typically done to improve performance of the software system.</li></ul>",
+      "zh": "<ul id=\"list-00016\">\n <li><em data-effect=\"italics\">重命名属性</em>，将属性名改为更贴合其用途的新名称。</li>\n <li><em data-effect=\"italics\">重命名方法</em>，将方法名改为更贴合其用途的新名称。</li>\n <li><em data-effect=\"italics\">提取类</em>，将现有类的一部分移入新类。</li>\n <li><em data-effect=\"italics\">提取方法</em>，将一段代码片段移入新方法。</li>\n <li><em data-effect=\"italics\">内联方法</em>，用方法体替换方法调用，通常仅用于极短的方法。</li>\n <li><em data-effect=\"italics\">移动方法</em>，将方法移到更合适的类中。</li>\n <li><em data-effect=\"italics\">移动字段</em>，将字段移到更合适的类中。</li>\n <li><em data-effect=\"italics\">删除死代码</em>，移除永不执行的代码。</li>\n <li><em data-effect=\"italics\">用符号常量替换字面量</em>，用命名常量替换魔法值。</li>\n <li><em data-effect=\"italics\">更改方法参数</em>，增加或移除方法参数。</li>\n <li><em data-effect=\"italics\">替换算法</em>，用另一种算法替换原算法，通常是为了提升软件系统性能。</li></ul>",
+      "text_en": "Rename an attribute , which changes the name of an attribute to a new one that better corresponds to its purpose. Rename a method , which changes the name of a method to a new one that better corresponds to its purpose. Extract a class , which moves a part of an existing class into a new class. Extract a method , which moves a fragment of code into a new method. Inline a method , which replaces a method call by its body. This is typically used only for very short methods. Move a method , which moves a method to a more appropriate class. Move a field , which moves a field to a more appropriate class. Remove dead code, which removes code that never executes. Replace a literal with a symbolic constant, which replaces a magic value with a named constant. Change method parameters, which adds or removes method parameters. Substitute an algorithm, which replaces one algorithm with another. This is typically done to improve performance of the software system.",
+      "text_zh": "重命名属性 ，将属性名改为更贴合其用途的新名称。 重命名方法 ，将方法名改为更贴合其用途的新名称。 提取类 ，将现有类的一部分移入新类。 提取方法 ，将一段代码片段移入新方法。 内联方法 ，用方法体替换方法调用，通常仅用于极短的方法。 移动方法 ，将方法移到更合适的类中。 移动字段 ，将字段移到更合适的类中。 删除死代码 ，移除永不执行的代码。 用符号常量替换字面量 ，用命名常量替换魔法值。 更改方法参数 ，增加或移除方法参数。 替换算法 ，用另一种算法替换原算法，通常是为了提升软件系统性能。"
+    },
+    {
+      "id": "para-00066",
+      "tag": "p",
+      "en": "<p id=\"para-00066\">You can apply these micro-refactorings manually, but it is more common to perform them in an IDE. Modern IDEs provide support for some refactoring, and you can often apply a selected refactoring by activating an appropriate menu item, as shown in <a href=\"9-3-special-topics#fig-00010\" class=\"autogenerated-content\" aria-label=\"View Figure 9.26\">Figure 9.26</a>.</p>",
+      "zh": "<p>你可以手动应用这些微重构，但更常见的是在 IDE 中执行。现代 IDE 提供对部分重构的支持，通常激活相应菜单项即可应用所选重构，如<a href=\"9-3-special-topics#fig-00010\" class=\"autogenerated-content\" aria-label=\"查看图 9.26\">图 9.26</a>所示。</p>",
+      "text_en": "You can apply these micro-refactorings manually, but it is more common to perform them in an IDE. Modern IDEs provide support for some refactoring, and you can often apply a selected refactoring by activating an appropriate menu item, as shown in Figure 9.26 .",
+      "text_zh": "你可以手动应用这些微重构，但更常见的是在 IDE 中执行。现代 IDE 提供对部分重构的支持，通常激活相应菜单项即可应用所选重构，如 图 9.26 所示。"
+    },
+    {
+      "id": "fig-00010",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Screenshot of NetBeans IDE. Open window is highlighting Refactor, which opens to window with Rename highlighted.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Screenshot of NetBeans IDE. Open window is highlighting Refactor, which opens to window with Rename highlighted.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7f972e4b9977956c842abcc258b02b7f167b9981\" data-media-type=\"image/jpeg\" alt=\"Screenshot of NetBeans IDE. Open window is highlighting Refactor, which opens to window with Rename highlighted.\" width=\"1300\" height=\"1178\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7f972e4b9977956c842abcc258b02b7f167b9981\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">9.26</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">In the NetBeans IDE, the action of renaming a method falls under the Refactor menu item. (rendered in NetBeans by Sun Microsystems; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00010\"><figure data-id=\"fig-00010\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"在 NetBeans IDE 中，重命名方法位于“重构（Refactor）”菜单项下（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\">\n <button type=\"button\" aria-label=\"点击放大图片：在 NetBeans IDE 中，重命名方法位于“重构（Refactor）”菜单项下（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/7f972e4b9977956c842abcc258b02b7f167b9981\" data-media-type=\"image/jpeg\" alt=\"在 NetBeans IDE 中，重命名方法位于“重构（Refactor）”菜单项下（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）\" width=\"1300\" height=\"1178\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/7f972e4b9977956c842abcc258b02b7f167b9981\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">9.26</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">在 NetBeans IDE 中，重命名方法位于“重构（Refactor）”菜单项下（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 9.26 In the NetBeans IDE, the action of renaming a method falls under the Refactor menu item. (rendered in NetBeans by Sun Microsystems; attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 9.26 在 NetBeans IDE 中，重命名方法位于“重构（Refactor）”菜单项下（由 Sun Microsystems 的 NetBeans 渲染；来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Software Licensing</h4>",
+      "zh": "<h4 data-type=\"title\">软件许可</h4>",
+      "text_en": "Software Licensing",
+      "text_zh": "软件许可"
+    },
+    {
+      "id": "para-00068",
+      "tag": "p",
+      "en": "<p id=\"para-00068\">When software engineers design and develop software for an organization, that software and all its code generally belong to the organization. This means the source code and functionality cannot be used by others without permission. This permission is typically controlled by a <span data-type=\"term\" id=\"term-00054\" group-by=\"s\">software license</span>. The type of license can be determined by those who created the software or commissioned its creation. Two of the most common categories for defining software reuse are closed source and open source. Proprietary, or <span data-type=\"term\" id=\"term-00055\" group-by=\"c\">closed-source</span> software, is a form of licensing that prohibits access to underlying source code. This type of software is typically developed for organizations or as software to be sold. It can be used to protect software that might contain proprietary information or intellectual property within the code. Free and open-source (FOSS), or <span data-type=\"term\" id=\"term-00056\" group-by=\"o\">open-source</span> software, is a form of software licensing that provides access to the underlying code and generally allows the code to be reused and modified</p>",
+      "zh": "<p>当软件工程师为某组织设计并开发软件时，该软件及其全部代码通常归该组织所有，这意味着未经许可他人不得使用其源代码与功能。这种许可通常由<span data-type=\"term\" id=\"term-00054\" group-by=\"s\">软件许可</span>控制，许可类型可由软件创建者或委托创建者决定。界定软件复用的两种最常见类别是闭源与开源。专有或<span data-type=\"term\" id=\"term-00055\" group-by=\"c\">闭源</span>软件是一种禁止访问底层源代码的许可形式，通常为组织开发或作为待售软件开发，可用于保护代码中可能包含的专有信息或知识产权。自由与开源（FOSS）或<span data-type=\"term\" id=\"term-00056\" group-by=\"o\">开源</span>软件则是一种提供底层代码访问权、通常允许复用和修改代码的软件许可形式。</p>",
+      "text_en": "When software engineers design and develop software for an organization, that software and all its code generally belong to the organization. This means the source code and functionality cannot be used by others without permission. This permission is typically controlled by a software license . The type of license can be determined by those who created the software or commissioned its creation. Two of the most common categories for defining software reuse are closed source and open source. Proprietary, or closed-source software, is a form of licensing that prohibits access to underlying source code. This type of software is typically developed for organizations or as software to be sold. It can be used to protect software that might contain proprietary information or intellectual property within the code. Free and open-source (FOSS), or open-source software, is a form of software licensing that provides access to the underlying code and generally allows the code to be reused and modified",
+      "text_zh": "当软件工程师为某组织设计并开发软件时，该软件及其全部代码通常归该组织所有，这意味着未经许可他人不得使用其源代码与功能。这种许可通常由 软件许可 控制，许可类型可由软件创建者或委托创建者决定。界定软件复用的两种最常见类别是闭源与开源。专有或 闭源 软件是一种禁止访问底层源代码的许可形式，通常为组织开发或作为待售软件开发，可用于保护代码中可能包含的专有信息或知识产权。自由与开源（FOSS）或 开源 软件则是一种提供底层代码访问权、通常允许复用和修改代码的软件许可形式。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Free and Open-Source Software (FOSS)</h4>",
+      "zh": "<h4 data-type=\"title\">自由与开源软件（FOSS）</h4>",
+      "text_en": "Free and Open-Source Software (FOSS)",
+      "text_zh": "自由与开源软件（FOSS）"
+    },
+    {
+      "id": "para-00070",
+      "tag": "p",
+      "en": "<p id=\"para-00070\">Free software (sometimes called libre software) is software distributed under the terms that provide users with the following four freedoms:</p>",
+      "zh": "<p>自由软件（有时称自由/libre 软件）按赋予用户以下四项自由的条款分发：</p>",
+      "text_en": "Free software (sometimes called libre software) is software distributed under the terms that provide users with the following four freedoms:",
+      "text_zh": "自由软件（有时称自由/libre 软件）按赋予用户以下四项自由的条款分发："
+    },
+    {
+      "id": "list-00017",
+      "tag": "ol",
+      "en": "<ol id=\"list-00017\">\n    <li>the freedom to run the software for any purpose</li>\n    <li>the freedom to study how the software works and modify it</li>\n    <li>the freedom to redistribute the software</li>\n    <li>the freedom to improve the software and release the improvements to the public</li></ol>",
+      "zh": "<ol id=\"list-00017\">\n <li>为任何目的运行该软件的自由</li>\n <li>研究软件工作原理并进行修改的自由</li>\n <li>再分发该软件的自由</li>\n <li>改进软件并向公众发布改进成果的自由</li></ol>",
+      "text_en": "the freedom to run the software for any purpose the freedom to study how the software works and modify it the freedom to redistribute the software the freedom to improve the software and release the improvements to the public",
+      "text_zh": "为任何目的运行该软件的自由 研究软件工作原理并进行修改的自由 再分发该软件的自由 改进软件并向公众发布改进成果的自由"
+    },
+    {
+      "id": "para-00071",
+      "tag": "p",
+      "en": "<p id=\"para-00071\">The freedom to study how the software works and modify it and the freedom to improve the software can hardly be fulfilled without source code, and so these freedoms more or less imply that source code of the software must be available.</p>",
+      "zh": "<p>研究软件工作原理并修改它的自由，以及改进软件的自由，若没有源代码几乎无法实现，因此这些自由多少意味着软件源代码必须可得。</p>",
+      "text_en": "The freedom to study how the software works and modify it and the freedom to improve the software can hardly be fulfilled without source code, and so these freedoms more or less imply that source code of the software must be available.",
+      "text_zh": "研究软件工作原理并修改它的自由，以及改进软件的自由，若没有源代码几乎无法实现，因此这些自由多少意味着软件源代码必须可得。"
+    },
+    {
+      "id": "para-00072",
+      "tag": "p",
+      "en": "<p id=\"para-00072\">Free here refers to liberty, not price (you may be required to pay for free software). Software that is distributed gratis is referred to as freeware, and it rarely comes with source code. Open-source software is software distributed under a license that grants users the right to use, study, modify, and distribute the software and its source code. It does not mean that software must be gratis, although in many cases it is the case. Today, it is common that open-source projects provide their source code via a public repository on the Internet that allows anybody to contribute.</p>",
+      "zh": "<p>这里的“自由（free）”指自由权而非价格（自由软件也可能收费）。免费分发的软件称为免费软件（freeware），很少附带源代码。开源软件是按许可分发、授予用户使用、研究、修改及分发软件及其源代码权利的软件；这并不意味着软件必须免费，尽管很多情况下确实如此。如今，开源项目常通过互联网上的公共仓库提供源代码，允许任何人参与贡献。</p>",
+      "text_en": "Free here refers to liberty, not price (you may be required to pay for free software). Software that is distributed gratis is referred to as freeware, and it rarely comes with source code. Open-source software is software distributed under a license that grants users the right to use, study, modify, and distribute the software and its source code. It does not mean that software must be gratis, although in many cases it is the case. Today, it is common that open-source projects provide their source code via a public repository on the Internet that allows anybody to contribute.",
+      "text_zh": "这里的“自由（free）”指自由权而非价格（自由软件也可能收费）。免费分发的软件称为免费软件（freeware），很少附带源代码。开源软件是按许可分发、授予用户使用、研究、修改及分发软件及其源代码权利的软件；这并不意味着软件必须免费，尽管很多情况下确实如此。如今，开源项目常通过互联网上的公共仓库提供源代码，允许任何人参与贡献。"
+    },
+    {
+      "id": "para-00073",
+      "tag": "p",
+      "en": "<p id=\"para-00073\">The benefits of FOSS are as follows:</p>",
+      "zh": "<p>FOSS 的好处如下：</p>",
+      "text_en": "The benefits of FOSS are as follows:",
+      "text_zh": "FOSS 的好处如下："
+    },
+    {
+      "id": "list-00018",
+      "tag": "ul",
+      "en": "<ul id=\"list-00018\">\n    <li>Improved quality and reliability: Community involvement in open-source projects can lead to better quality and more reliable software due to a wider range of users and developers identifying and fixing bugs.</li>\n    <li>Lower development costs: Open-source software can benefit from community contributions, reducing development costs for companies and organizations.</li>\n    <li>Innovation: Openness and collaboration can accelerate innovation as developers can build upon existing open-source code.</li></ul>",
+      "zh": "<ul id=\"list-00018\">\n <li>质量与可靠性提升：开源项目的社区参与可借助更多用户和开发者发现并修复缺陷，从而带来更高质量、更可靠的软件。</li>\n <li>开发成本降低：开源软件可受益于社区贡献，降低公司与组织的开发成本。</li>\n <li>促进创新：开放与协作可加速创新，因为开发人员可以在既有开源代码之上继续构建。</li></ul>",
+      "text_en": "Improved quality and reliability: Community involvement in open-source projects can lead to better quality and more reliable software due to a wider range of users and developers identifying and fixing bugs. Lower development costs: Open-source software can benefit from community contributions, reducing development costs for companies and organizations. Innovation: Openness and collaboration can accelerate innovation as developers can build upon existing open-source code.",
+      "text_zh": "质量与可靠性提升：开源项目的社区参与可借助更多用户和开发者发现并修复缺陷，从而带来更高质量、更可靠的软件。 开发成本降低：开源软件可受益于社区贡献，降低公司与组织的开发成本。 促进创新：开放与协作可加速创新，因为开发人员可以在既有开源代码之上继续构建。"
+    },
+    {
+      "id": "para-00074",
+      "tag": "p",
+      "en": "<p id=\"para-00074\">Some projects that were developed as free and/or open-source software can be categorized as follows:</p>",
+      "zh": "<p>一些以自由软件和/或开源软件方式开发的项目可归类如下：</p>",
+      "text_en": "Some projects that were developed as free and/or open-source software can be categorized as follows:",
+      "text_zh": "一些以自由软件和/或开源软件方式开发的项目可归类如下："
+    },
+    {
+      "id": "list-00019",
+      "tag": "ul",
+      "en": "<ul id=\"list-00019\">\n    <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00057\" group-by=\"O\">Operating system</span>s\n    <ul id=\"list-00020\">\n    <li>Linux: An open-source operating system, which is distributed in so-called distributions. The distributions are referred to by name such as Debian, Fedora, Ubuntu, RedHat, and SUSE, and they can be commercial (paid) or community-driven (gratis). The Linux kernel is licensed under GNU General Public License, version 2, which makes it a free and open-source software.</li>\n    <li>Android: A free and open-source operating system developed by a consortium sponsored by Google. It is based on the Linux kernel and other open-source software, and it aims primarily to touchscreen mobile devices, such as smartphones and tablets. Android is the most common operating system (not only on mobile phones).</li>\n    </ul></li>\n    <li>Development tools\n    <ul id=\"list-00021\">\n    <li>NetBeans IDE: An open-source IDE that started as a student project with the goal of creating an IDE for the Java programming language. Now it belongs to Apache Software Foundation and also supports other programming languages, such as PHP, C, C++, and JavaScript.</li>\n    <li>Eclipse IDE: An open-source integrated development environment that started at IBM and is now managed by the Eclipse Foundation.</li>\n    <li>GNU Compiler Collection (GCC): A free and open-source compiler (or more precisely a suite of compilers) that supports various programming languages, hardware platforms, and operating systems. It is the standard compiler included in many Linux distributions.</li>\n    </ul></li>\n    <li>Web browsers\n    <ul id=\"list-00022\">\n    <li>Google Chrome: A no-cost web browser developed by Google. Although most source code of Google Chrome comes from free and open-source software, it is licensed as proprietary freeware. It is available on Windows, Linux, Android, macOS, and iOS.</li>\n    <li>Mozilla Firefox: A free and open-source web browser developed by Mozilla Foundation. It is available on Windows, Linux, macOS, and Android.</li>\n    </ul></li>\n    <li>Programming languages\n    <ul id=\"list-00023\">\n    <li>OpenJDK: A free and open-source implementation of the Java Platform, Standard Edition. Many other distributions of the Java Platform, such as Amazon Corretto, are based on OpenJDK.</li>\n    <li>C#: A modern cross-platform programming language initially developed by Microsoft. Both the C# language and the current (as of 2014) Microsoft C# compiler are open source.</li>\n    <li>Python: A modern programming language is that is completely open source, freely usable and distributable, even for commercial use, making it extremely popular with businesses around the world.</li>\n    </ul></li>\n    <li>Application servers\n    <ul id=\"list-00024\">\n    <li>Payara Server: An open-source application server, with paid support options.</li>\n    </ul></li></ul>",
+      "zh": "<ul id=\"list-00019\"><li>操作系统\n <ul id=\"list-00020\">\n <li>Linux：以所谓“发行版”分发的开源操作系统。发行版名称包括 Debian、Fedora、Ubuntu、RedHat 和 SUSE 等，既有商业（付费）版，也有社区驱动（免费）版。Linux 内核按 GNU 通用公共许可证第 2 版授权，因此属于自由与开源软件。</li>\n <li>Android：由 Google 赞助的联盟开发的自由开源操作系统，基于 Linux 内核及其他开源软件，主要面向智能手机和平板等触摸屏移动设备。Android 是最常见的操作系统（不仅限于手机）。</li>\n </ul>\n <ul id=\"list-00020\">\n <li>Linux：以所谓“发行版”分发的开源操作系统。发行版名称包括 Debian、Fedora、Ubuntu、RedHat 和 SUSE 等，既有商业（付费）版，也有社区驱动（免费）版。Linux 内核按 GNU 通用公共许可证第 2 版授权，因此属于自由与开源软件。</li>\n <li>Android：由 Google 赞助的联盟开发的自由开源操作系统，基于 Linux 内核及其他开源软件，主要面向智能手机和平板等触摸屏移动设备。Android 是最常见的操作系统（不仅限于手机）。</li>\n </ul></li>\n<li>开发工具\n <ul id=\"list-00021\">\n <li>NetBeans IDE：最初作为学生项目起步、目标是创建面向 Java 的 IDE 的开源 IDE，现归属 Apache 软件基金会，并支持 PHP、C、C++ 和 JavaScript 等其他语言。</li>\n <li>Eclipse IDE：起源于 IBM、现由 Eclipse 基金会管理的开源集成开发环境。</li>\n <li>GNU 编译器套件（GCC）：自由开源的编译器（更准确地说是编译器套件），支持多种编程语言\n <ul id=\"list-00023\">\n <li>OpenJDK：Java 平台标准版的自由开源实现，许多其他 Java 平台发行版（如 Amazon Corretto）均基于 OpenJDK。</li>\n <li>C#：最初由 Microsoft 开发的现代跨平台编程语言。C# 语言本身及当前（截至 2014 年）Microsoft C# 编译器均为开源。</li>\n <li>Python：完全开源、可自由使用与分发的现代编程语言（甚至可用于商业用途），因此深受全球企业欢迎。</li>\n </ul>、硬件平台与操作系统，是许多 Linux 发行版自带的标准编译器。</li>\n </ul>\n <ul id=\"list-00021\">\n <li>NetBeans IDE：最初作为学生项目起步、目标是创建面向 Java 的 IDE 的开源 IDE，现归属 Apache 软件基金会，并支持 PHP、C、C++ 和 JavaScript 等其他语言。</li>\n <li>Eclipse IDE：起源于 IBM、现由 Eclipse 基金会管理的开源集成开发环境。</li>\n <li>GNU 编译器套件（GCC）：自由开源的编译器（更准确地说是编译器套件），支持多种编程语言、硬件平台与操作系统，是许多 Linux 发行版自带的标准编译器。</li>\n </ul></li>\n<li>Web 浏览器\n <ul id=\"list-00022\">\n <li>Google Chrome：Google 开发的免费 Web 浏览器。尽管其大部分源代码来自自由与开源软件，但许可方式为专有免费软件，可在 Windows、Linux、Android、macOS 和 iOS 上使用。</li>\n <li>Mozilla Firefox：Mozilla 基金会开发的自由开源 Web 浏览器，可在 Windows、Linux、macOS 和 Android 上使用。</li>\n </ul>\n <ul id=\"list-00022\">\n <li>Google Chrome：Google 开发的免费 Web 浏览器。尽管其大部分源代码来自自由与开源软件，但许可方式为专有免费软件，可在 Windows、Linux、Android、macOS 和 iOS 上使用。</li>\n <li>Mozilla Firefox：Mozilla 基金会开发的自由开源 Web 浏览器，可在 Windows、Linux、macOS 和 Android 上使用。</li>\n </ul></li>\n<li>编程语言\n <ul id=\"list-00023\">\n <li>OpenJDK：Java 平台标准版的自由开源实现，许多其他 Java 平台发行版（如 Amazon Corretto）均基于 OpenJDK。</li>\n <li>C#：最初由 Microsoft 开发的现代跨平台编程语言。C# 语言本身及当前（截至 2014 年）Microsoft C# 编译器均为开源。</li>\n <li>Python：完全开源、可自由使用与分发的现代编程语言（甚至可用于商业用途），因此深受全球企业欢迎。</li>\n </ul></li>\n<li>应用服务器\n <ul id=\"list-00024\">\n <li>Payara Server：提供付费支持选项的开源应用服务器。</li>\n </ul>\n <ul id=\"list-00024\">\n <li>Payara Server：提供付费支持选项的开源应用服务器。</li>\n </ul></li>\n</ul>",
+      "text_en": "Operating system s Linux: An open-source operating system, which is distributed in so-called distributions. The distributions are referred to by name such as Debian, Fedora, Ubuntu, RedHat, and SUSE, and they can be commercial (paid) or community-driven (gratis). The Linux kernel is licensed under GNU General Public License, version 2, which makes it a free and open-source software. Android: A free and open-source operating system developed by a consortium sponsored by Google. It is based on the Linux kernel and other open-source software, and it aims primarily to touchscreen mobile devices, such as smartphones and tablets. Android is the most common operating system (not only on mobile phones). Development tools NetBeans IDE: An open-source IDE that started as a student project with the goal of creating an IDE for the Java programming language. Now it belongs to Apache Software Foundation and also supports other programming languages, such as PHP, C, C++, and JavaScript. Eclipse IDE: An open-source integrated development environment that started at IBM and is now managed by the Eclipse Foundation. GNU Compiler Collection (GCC): A free and open-source compiler (or more precisely a suite of compilers) that supports various programming languages, hardware platforms, and operating systems. It is the standard compiler included in many Linux distributions. Web browsers Google Chrome: A no-cost web browser developed by Google. Although most source code of Google Chrome comes from free and open-source software, it is licensed as proprietary freeware. It is available on Windows, Linux, Android, macOS, and iOS. Mozilla Firefox: A free and open-source web browser developed by Mozilla Foundation. It is available on Windows, Linux, macOS, and Android. Programming languages OpenJDK: A free and open-source implementation of the Java Platform, Standard Edition. Many other distributions of the Java Platform, such as Amazon Corretto, are based on OpenJDK. C#: A modern cross-platform programming language initially developed by Microsoft. Both the C# language and the current (as of 2014) Microsoft C# compiler are open source. Python: A modern programming language is that is completely open source, freely usable and distributable, even for commercial use, making it extremely popular with businesses around the world. Application servers Payara Server: An open-source application server, with paid support options.",
+      "text_zh": "操作系统 Linux：以所谓“发行版”分发的开源操作系统。发行版名称包括 Debian、Fedora、Ubuntu、RedHat 和 SUSE 等，既有商业（付费）版，也有社区驱动（免费）版。Linux 内核按 GNU 通用公共许可证第 2 版授权，因此属于自由与开源软件。 Android：由 Google 赞助的联盟开发的自由开源操作系统，基于 Linux 内核及其他开源软件，主要面向智能手机和平板等触摸屏移动设备。Android 是最常见的操作系统（不仅限于手机）。 Linux：以所谓“发行版”分发的开源操作系统。发行版名称包括 Debian、Fedora、Ubuntu、RedHat 和 SUSE 等，既有商业（付费）版，也有社区驱动（免费）版。Linux 内核按 GNU 通用公共许可证第 2 版授权，因此属于自由与开源软件。 Android：由 Google 赞助的联盟开发的自由开源操作系统，基于 Linux 内核及其他开源软件，主要面向智能手机和平板等触摸屏移动设备。Android 是最常见的操作系统（不仅限于手机）。 开发工具 NetBeans IDE：最初作为学生项目起步、目标是创建面向 Java 的 IDE 的开源 IDE，现归属 Apache 软件基金会，并支持 PHP、C、C++ 和 JavaScript 等其他语言。 Eclipse IDE：起源于 IBM、现由 Eclipse 基金会管理的开源集成开发环境。 GNU 编译器套件（GCC）：自由开源的编译器（更准确地说是编译器套件），支持多种编程语言 OpenJDK：Java 平台标准版的自由开源实现，许多其他 Java 平台发行版（如 Amazon Corretto）均基于 OpenJDK。 C#：最初由 Microsoft 开发的现代跨平台编程语言。C# 语言本身及当前（截至 2014 年）Microsoft C# 编译器均为开源。 Python：完全开源、可自由使用与分发的现代编程语言（甚至可用于商业用途），因此深受全球企业欢迎。 、硬件平台与操作系统，是许多 Linux 发行版自带的标准编译器。 NetBeans IDE：最初作为学生项目起步、目标是创建面向 Java 的 IDE 的开源 IDE，现归属 Apache 软件基金会，并支持 PHP、C、C++ 和 JavaScript 等其他语言。 Eclipse IDE：起源于 IBM、现由 Eclipse 基金会管理的开源集成开发环境。 GNU 编译器套件（GCC）：自由开源的编译器（更准确地说是编译器套件），支持多种编程语言、硬件平台与操作系统，是许多 Linux 发行版自带的标准编译器。 Web 浏览器 Google Chrome：Google 开发的免费 Web 浏览器。尽管其大部分源代码来自自由与开源软件，但许可方式为专有免费软件，可在 Windows、Linux、Android、macOS 和 iOS 上使用。 Mozilla Firefox：Mozilla 基金会开发的自由开源 Web 浏览器，可在 Windows、Linux、macOS 和 Android 上使用。 Google Chrome：Google 开发的免费 Web 浏览器。尽管其大部分源代码来自自由与开源软件，但许可方式为专有免费软件，可在 Windows、Linux、Android、macOS 和 iOS 上使用。 Mozilla Firefox：Mozilla 基金会开发的自由开源 Web 浏览器，可在 Windows、Linux、macOS 和 Android 上使用。 编程语言 OpenJDK：Java 平台标准版的自由开源实现，许多其他 Java 平台发行版（如 Amazon Corretto）均基于 OpenJDK。 C#：最初由 Microsoft 开发的现代跨平台编程语言。C# 语言本身及当前（截至 2014 年）Microsoft C# 编译器均为开源。 Python：完全开源、可自由使用与分发的现代编程语言（甚至可用于商业用途），因此深受全球企业欢迎。 应用服务器 Payara Server：提供付费支持选项的开源应用服务器。 Payara Server：提供付费支持选项的开源应用服务器。"
+    },
+    {
+      "id": "para-00075",
+      "tag": "p",
+      "en": "<p id=\"para-00075\">While some open-source software is entirely free, FOSS projects can have successful business models. It may seem that open-source software development does not bring any benefits to software publishing companies, but community involvement leads to better quality and higher reliability of the software and lower cost of development. Many software companies that moved to open-source development adequately modified their business model and instead of selling software, they charge the customer for providing additional services. For example, Payara Server is an open-source application server for Jakarta Enterprise Edition applications. The server is gratis, but companies that use Payara Server for mission-critical applications can pay for support, which allows them to consult a team of software engineers at any time. In addition, they receive monthly releases with bug fixes and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00058\" group-by=\"s\">security</span> alerts. Many companies that embrace open-source development focus on providing value-added services, such as technical support, training, or custom development, around the core open-source product.</p>",
+      "zh": "<p>虽然某些开源软件完全免费，FOSS 项目也可以拥有成功的商业模式。看似开源软件开发不会给软件出版公司带来收益，但社区参与提升了软件质量与可靠性并降低开发成本。许多转向开源开发的软件公司充分调整了商业模式，不再销售软件，而是向客户收取额外服务费。例如，Payara Server 是面向 Jakarta Enterprise Edition 应用的开源应用服务器：服务器本身免费，但将其用于任务关键型应用的公司可付费获得支持，随时咨询软件工程师团队，此外还可获得每月发布的缺陷修复与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00058\" group-by=\"s\">安全</span>警报。许多拥抱开源开发的公司围绕核心开源产品提供技术支持、培训或定制开发等增值服务。</p>",
+      "text_en": "While some open-source software is entirely free, FOSS projects can have successful business models. It may seem that open-source software development does not bring any benefits to software publishing companies, but community involvement leads to better quality and higher reliability of the software and lower cost of development. Many software companies that moved to open-source development adequately modified their business model and instead of selling software, they charge the customer for providing additional services. For example, Payara Server is an open-source application server for Jakarta Enterprise Edition applications. The server is gratis, but companies that use Payara Server for mission-critical applications can pay for support, which allows them to consult a team of software engineers at any time. In addition, they receive monthly releases with bug fixes and security alerts. Many companies that embrace open-source development focus on providing value-added services, such as technical support, training, or custom development, around the core open-source product.",
+      "text_zh": "虽然某些开源软件完全免费，FOSS 项目也可以拥有成功的商业模式。看似开源软件开发不会给软件出版公司带来收益，但社区参与提升了软件质量与可靠性并降低开发成本。许多转向开源开发的软件公司充分调整了商业模式，不再销售软件，而是向客户收取额外服务费。例如，Payara Server 是面向 Jakarta Enterprise Edition 应用的开源应用服务器：服务器本身免费，但将其用于任务关键型应用的公司可付费获得支持，随时咨询软件工程师团队，此外还可获得每月发布的缺陷修复与 安全 警报。许多拥抱开源开发的公司围绕核心开源产品提供技术支持、培训或定制开发等增值服务。"
+    },
+    {
+      "id": "para-00076",
+      "tag": "p",
+      "en": "<p id=\"para-00076\">It is important for companies and developers to pay attention to the following:</p>",
+      "zh": "<p>公司与开发人员应注意以下事项：</p>",
+      "text_en": "It is important for companies and developers to pay attention to the following:",
+      "text_zh": "公司与开发人员应注意以下事项："
+    },
+    {
+      "id": "list-00025",
+      "tag": "ul",
+      "en": "<ul id=\"list-00025\">\n    <li>Software licensing considerations: Understanding software licenses is crucial for both software users and developers. While many people accept End User Licensing Agreements (EULAs) when installing software on their personal computers and devices, it is important that software engineers understand that these are legal agreements. As such, when using software to build solutions, it is important to understand what the licensing allows.</li>\n    <li>Using open-source software: Software developers should be aware of the license terms associated with any FOSS they use to ensure compliance.</li>\n    <li>Distributing software: Additionally, when distributing software, it is important to make sure that an included license defines how you or the organization that owns the software wants it used and protected. Choose a license that aligns with your project’s goals and how you want your software to be used and distributed.</li></ul>",
+      "zh": "<ul id=\"list-00025\">\n <li>软件许可考量：理解软件许可对软件用户与开发者都至关重要。虽然许多人在个人电脑和设备上安装软件时会接受最终用户许可协议（EULA），但软件工程师应明白这些是法律协议。因此，在使用软件构建解决方案时，理解许可允许的范围很重要。</li>\n <li>使用开源软件：软件开发人员应了解所用任何 FOSS 的许可条款，以确保合规。</li>\n <li>分发软件：此外，分发软件时，应确保随附许可明确界定您或软件所有者希望如何使用与保护该软件。选择符合项目目标以及期望的使用与分发方式的许可。</li></ul>",
+      "text_en": "Software licensing considerations: Understanding software licenses is crucial for both software users and developers. While many people accept End User Licensing Agreements (EULAs) when installing software on their personal computers and devices, it is important that software engineers understand that these are legal agreements. As such, when using software to build solutions, it is important to understand what the licensing allows. Using open-source software: Software developers should be aware of the license terms associated with any FOSS they use to ensure compliance. Distributing software: Additionally, when distributing software, it is important to make sure that an included license defines how you or the organization that owns the software wants it used and protected. Choose a license that aligns with your project’s goals and how you want your software to be used and distributed.",
+      "text_zh": "软件许可考量：理解软件许可对软件用户与开发者都至关重要。虽然许多人在个人电脑和设备上安装软件时会接受最终用户许可协议（EULA），但软件工程师应明白这些是法律协议。因此，在使用软件构建解决方案时，理解许可允许的范围很重要。 使用开源软件：软件开发人员应了解所用任何 FOSS 的许可条款，以确保合规。 分发软件：此外，分发软件时，应确保随附许可明确界定您或软件所有者希望如何使用与保护该软件。选择符合项目目标以及期望的使用与分发方式的许可。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Software Engineering Ethics and Legal Aspects</h3>",
+      "zh": "<h3 data-type=\"title\">软件工程伦理与法律方面</h3>",
+      "text_en": "Software Engineering Ethics and Legal Aspects",
+      "text_zh": "软件工程伦理与法律方面"
+    },
+    {
+      "id": "para-00078",
+      "tag": "p",
+      "en": "<p id=\"para-00078\">Software engineers often spend a lot of time creating code and solutions to solve problems. While they might be the ones writing the code, that does not mean the code or the knowledge that they gained while writing the code belongs to them.</p>",
+      "zh": "<p>软件工程师常花费大量时间编写代码与解决方案来解决问题。虽然代码由他们编写，但这并不意味着代码或编写过程中获得的知识归他们所有。</p>",
+      "text_en": "Software engineers often spend a lot of time creating code and solutions to solve problems. While they might be the ones writing the code, that does not mean the code or the knowledge that they gained while writing the code belongs to them.",
+      "text_zh": "软件工程师常花费大量时间编写代码与解决方案来解决问题。虽然代码由他们编写，但这并不意味着代码或编写过程中获得的知识归他们所有。"
+    },
+    {
+      "id": "para-00079",
+      "tag": "p",
+      "en": "<p id=\"para-00079\">For example, if a software engineer worked for an auto manufacturer, they might be tasked with designing and creating a futuristic product that detects the eye movement of a driver to verify they are looking forward while driving. The software might present an alert if the driver’s attention wanders from the road for longer than a given period. Generally, it would be considered unethical for this same developer to use what they learned while working for the auto company to develop their own software product that uses the same code to detect eye movement. While the software engineer might have written the code, they wrote it for the auto company, so it would be unethical to use the same code in an independent product without the auto manufacturer’s permission.</p>",
+      "zh": "<p>例如，若某软件工程师在汽车制造商工作，可能被要求设计并创造一款未来感产品，通过检测驾驶员眼球运动来确认其驾驶时目视前方；若驾驶员注意力偏离道路超过一定时间，软件可能发出警报。一般说来，同一位开发人员利用在汽车公司学到的知识、使用相同代码开发自己的眼球运动检测软件产品，会被视为不道德。尽管代码是这位软件工程师写的，但它是为汽车公司所写，因此未经汽车制造商许可就在独立产品中使用相同代码是不道德的。</p>",
+      "text_en": "For example, if a software engineer worked for an auto manufacturer, they might be tasked with designing and creating a futuristic product that detects the eye movement of a driver to verify they are looking forward while driving. The software might present an alert if the driver’s attention wanders from the road for longer than a given period. Generally, it would be considered unethical for this same developer to use what they learned while working for the auto company to develop their own software product that uses the same code to detect eye movement. While the software engineer might have written the code, they wrote it for the auto company, so it would be unethical to use the same code in an independent product without the auto manufacturer’s permission.",
+      "text_zh": "例如，若某软件工程师在汽车制造商工作，可能被要求设计并创造一款未来感产品，通过检测驾驶员眼球运动来确认其驾驶时目视前方；若驾驶员注意力偏离道路超过一定时间，软件可能发出警报。一般说来，同一位开发人员利用在汽车公司学到的知识、使用相同代码开发自己的眼球运动检测软件产品，会被视为不道德。尽管代码是这位软件工程师写的，但它是为汽车公司所写，因此未经汽车制造商许可就在独立产品中使用相同代码是不道德的。"
+    },
+    {
+      "id": "para-00080",
+      "tag": "p",
+      "en": "<p id=\"para-00080\">Software engineers should abide by a code of ethics that guides the work that they do and the products that they produce. At a personal level, ethics for software engineers involve the following guiding principles:</p>",
+      "zh": "<p>软件工程师应遵守伦理准则，以指导所从事的工作与所生产的产品。就个人层面而言，软件工程师的伦理包括以下指导原则：</p>",
+      "text_en": "Software engineers should abide by a code of ethics that guides the work that they do and the products that they produce. At a personal level, ethics for software engineers involve the following guiding principles:",
+      "text_zh": "软件工程师应遵守伦理准则，以指导所从事的工作与所生产的产品。就个人层面而言，软件工程师的伦理包括以下指导原则："
+    },
+    {
+      "id": "list-00026",
+      "tag": "ul",
+      "en": "<ul id=\"list-00026\">\n    <li>Do not use other people’s data or code for financial gain.</li>\n    <li>Do not leverage other people’s proprietary information as part of a commercial project.</li>\n    <li>Do not use or hide the use of other people’s data or programs as part of your own projects.</li>\n    <li>Do not violate the privacy of others.</li>\n    <li>Do not gain wrongful access to a system for financial gain.</li>\n    <li>Do not create or propagate computer viruses or worms.</li>\n    <li>Do not create or use programs that promote discrimination or harassment of any kind.</li></ul>",
+      "zh": "<ul id=\"list-00026\">\n <li>不得将他人的数据或代码用于牟利。</li>\n <li>不得在商业项目中使用他人的专有信息。</li>\n <li>不得在自己项目中使用或隐瞒使用他人的数据或程序。</li>\n <li>不得侵犯他人隐私。</li>\n <li>不得为牟利而非法访问系统。</li>\n <li>不得创建或传播计算机病毒或蠕虫。</li>\n <li>不得创建或使用宣扬任何形式歧视或骚扰的程序。</li></ul>",
+      "text_en": "Do not use other people’s data or code for financial gain. Do not leverage other people’s proprietary information as part of a commercial project. Do not use or hide the use of other people’s data or programs as part of your own projects. Do not violate the privacy of others. Do not gain wrongful access to a system for financial gain. Do not create or propagate computer viruses or worms. Do not create or use programs that promote discrimination or harassment of any kind.",
+      "text_zh": "不得将他人的数据或代码用于牟利。 不得在商业项目中使用他人的专有信息。 不得在自己项目中使用或隐瞒使用他人的数据或程序。 不得侵犯他人隐私。 不得为牟利而非法访问系统。 不得创建或传播计算机病毒或蠕虫。 不得创建或使用宣扬任何形式歧视或骚扰的程序。"
+    },
+    {
+      "id": "para-00081",
+      "tag": "p",
+      "en": "<p id=\"para-00081\">The <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00059\" group-by=\"A\">Association for Computing Machinery (ACM)</span> and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"I\">IEEE-CS established the Committee on Professional Ethics (COPE)</span>, which published a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"S\">Software Engineering Code of Ethics and Professional Practice</span>. This code of ethics states that software engineers shall commit themselves to making the analysis, specification, design, development, testing, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00062\" group-by=\"m\">maintenance</span> of software a beneficial and respected profession in accordance with their commitment to the health, safety, and welfare of the public. The Code goes on to define eight principles that all software engineers are required to follow to possibly avoid legal consequences:</p>",
+      "zh": "<p><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00059\" group-by=\"A\">美国计算机协会（ACM）</span>与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"I\">IEEE-CS 设立了职业伦理委员会（COPE）</span>，并发布了<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"S\">《软件工程伦理准则与职业规范》</span>。该准则声明，软件工程师应承诺依据对公众健康、安全与福祉的承诺，使软件的分析、规格说明、设计、开发、测试与<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00062\" group-by=\"m\">维护</span>成为一项有益且受尊重的职业。准则进一步定义了所有软件工程师须遵循的八项原则，以避免可能的法律后果：</p>",
+      "text_en": "The Association for Computing Machinery (ACM) and IEEE-CS established the Committee on Professional Ethics (COPE) , which published a Software Engineering Code of Ethics and Professional Practice . This code of ethics states that software engineers shall commit themselves to making the analysis, specification, design, development, testing, and maintenance of software a beneficial and respected profession in accordance with their commitment to the health, safety, and welfare of the public. The Code goes on to define eight principles that all software engineers are required to follow to possibly avoid legal consequences:",
+      "text_zh": "美国计算机协会（ACM） 与 IEEE-CS 设立了职业伦理委员会（COPE） ，并发布了 《软件工程伦理准则与职业规范》 。该准则声明，软件工程师应承诺依据对公众健康、安全与福祉的承诺，使软件的分析、规格说明、设计、开发、测试与 维护 成为一项有益且受尊重的职业。准则进一步定义了所有软件工程师须遵循的八项原则，以避免可能的法律后果："
+    },
+    {
+      "id": "list-00027",
+      "tag": "ol",
+      "en": "<ol id=\"list-00027\">\n    <li>Responsibility should be taken for the work done.</li>\n    <li>Actions should be in the best interest of a client or employer.</li>\n    <li>Products and updates should be created in a manner that adheres to the highest professional standards.</li>\n    <li>Integrity should be applied in actions taken.</li>\n    <li>An ethical approach to managing software development and updates should be maintained and promoted.</li>\n    <li>The integrity of what it means to be a software engineer should be maintained.</li>\n    <li>Software engineers should be supportive of peers and colleagues in a manner that is fair.</li>\n    <li>Learning should be a continual endeavor to the betterment of the software engineer’s own profession.</li></ol>",
+      "zh": "<ol id=\"list-00027\">\n <li>应对所做工作承担责任。</li>\n <li>行动应符合客户或雇主的最大利益。</li>\n <li>产品与更新应按最高专业标准创建。</li>\n <li>行动应秉持诚信。</li>\n <li>应维护并倡导以合乎伦理的方式管理软件开发与更新。</li>\n <li>应维护软件工程师职业的操守。</li>\n <li>应公平地支持同行与同事。</li>\n <li>应持续学习，以促进自身职业的进步。</li></ol>",
+      "text_en": "Responsibility should be taken for the work done. Actions should be in the best interest of a client or employer. Products and updates should be created in a manner that adheres to the highest professional standards. Integrity should be applied in actions taken. An ethical approach to managing software development and updates should be maintained and promoted. The integrity of what it means to be a software engineer should be maintained. Software engineers should be supportive of peers and colleagues in a manner that is fair. Learning should be a continual endeavor to the betterment of the software engineer’s own profession.",
+      "text_zh": "应对所做工作承担责任。 行动应符合客户或雇主的最大利益。 产品与更新应按最高专业标准创建。 行动应秉持诚信。 应维护并倡导以合乎伦理的方式管理软件开发与更新。 应维护软件工程师职业的操守。 应公平地支持同行与同事。 应持续学习，以促进自身职业的进步。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Applying the Concepts of Ethics</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">应用伦理概念</span></h4>",
+      "text_en": "Applying the Concepts of Ethics",
+      "text_zh": "应用伦理概念"
+    },
+    {
+      "id": "para-00083",
+      "tag": "p",
+      "en": "<p id=\"para-00083\">As a software engineer, you will deal with the constant change of technology and the constant need to understand a variety of business <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00063\" group-by=\"s\">scenario</span>s to build solutions. Clearly, you cannot be expected to know everything.</p>",
+      "zh": "<p>作为软件工程师，你将面对技术的不断变化，以及为构建解决方案而不断理解各种业务<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00063\" group-by=\"s\">场景</span>的需要。显然，不可能要求你无所不知。</p>",
+      "text_en": "As a software engineer, you will deal with the constant change of technology and the constant need to understand a variety of business scenario s to build solutions. Clearly, you cannot be expected to know everything.",
+      "text_zh": "作为软件工程师，你将面对技术的不断变化，以及为构建解决方案而不断理解各种业务 场景 的需要。显然，不可能要求你无所不知。"
+    },
+    {
+      "id": "para-00084",
+      "tag": "p",
+      "en": "<p id=\"para-00084\">Consider two hypothetical scenarios: In the first, suppose that a developer, when faced with a task they did not know how to do, spent days avoiding the rest of the team as they researched and read books to try to learn the new technology. They did not tell anyone they did not know the technology.</p>",
+      "zh": "<p>设想两个假设场景：第一种情形，某开发人员面对一项自己不知道如何完成的任务，花了数天回避团队其余成员，一边查资料、读书以学习新技术，却未告诉任何人自己不懂这项技术。</p>",
+      "text_en": "Consider two hypothetical scenarios: In the first, suppose that a developer, when faced with a task they did not know how to do, spent days avoiding the rest of the team as they researched and read books to try to learn the new technology. They did not tell anyone they did not know the technology.",
+      "text_zh": "设想两个假设场景：第一种情形，某开发人员面对一项自己不知道如何完成的任务，花了数天回避团队其余成员，一边查资料、读书以学习新技术，却未告诉任何人自己不懂这项技术。"
+    },
+    {
+      "id": "para-00085",
+      "tag": "p",
+      "en": "<p id=\"para-00085\">In the second, imagine a developer was faced with the issue of needing to code for a widget for the team to use. The issue was shared online in developer forums such as StackOverlow and CodeProject and the developer asked others to provide code to do what the widget was expected to do. While the developer did not understand what the code did, he copied what he was given and presented it to the team as his own without saying where it came from.</p>",
+      "zh": "<p>第二种情形，某开发人员需要为一个供团队使用的小部件编写代码，于是把问题发布到 StackOverflow、CodeProject 等在线开发者论坛，请别人提供实现该小部件预期功能的代码。该开发人员并不理解代码的原理，却照抄所得代码，未说明来源就当作自己的成果提交给团队。</p>",
+      "text_en": "In the second, imagine a developer was faced with the issue of needing to code for a widget for the team to use. The issue was shared online in developer forums such as StackOverlow and CodeProject and the developer asked others to provide code to do what the widget was expected to do. While the developer did not understand what the code did, he copied what he was given and presented it to the team as his own without saying where it came from.",
+      "text_zh": "第二种情形，某开发人员需要为一个供团队使用的小部件编写代码，于是把问题发布到 StackOverflow、CodeProject 等在线开发者论坛，请别人提供实现该小部件预期功能的代码。该开发人员并不理解代码的原理，却照抄所得代码，未说明来源就当作自己的成果提交给团队。"
+    },
+    {
+      "id": "para-00086",
+      "tag": "p",
+      "en": "<p id=\"para-00086\">In both situations, how did the concepts of ethics apply?</p>",
+      "zh": "<p>在这两种情境中，伦理概念如何适用？</p>",
+      "text_en": "In both situations, how did the concepts of ethics apply?",
+      "text_zh": "在这两种情境中，伦理概念如何适用？"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Road Ahead for Software Engineering</h3>",
+      "zh": "<h3 data-type=\"title\">软件工程的未来之路</h3>",
+      "text_en": "Road Ahead for Software Engineering",
+      "text_zh": "软件工程的未来之路"
+    },
+    {
+      "id": "para-00088",
+      "tag": "p",
+      "en": "<p id=\"para-00088\">People have vastly different opinions as to what software engineering will be like twenty or thirty years into the future. One day, revolutionary discovery or invention may change our society in a radical way—or not. Nobody can predict when or what specific scientific breakthroughs will happen, and discoveries can shape our future in ways that are hard to imagine today. Based on our experience of the past twenty or more years, however, we can make some predictions about where software engineering may be in 2040.</p>",
+      "zh": "<p>对于二三十年后软件工程会是什么样子，人们看法大相径庭。某一天，革命性的发现或发明可能彻底改变社会——也可能不会。没人能预测何时会发生何种具体科学突破，而发现可能以今天难以想象的方式塑造未来。不过，基于过去二十余年的经验，我们可以对 2040 年软件工程可能所处的状态作一些预测。</p>",
+      "text_en": "People have vastly different opinions as to what software engineering will be like twenty or thirty years into the future. One day, revolutionary discovery or invention may change our society in a radical way—or not. Nobody can predict when or what specific scientific breakthroughs will happen, and discoveries can shape our future in ways that are hard to imagine today. Based on our experience of the past twenty or more years, however, we can make some predictions about where software engineering may be in 2040.",
+      "text_zh": "对于二三十年后软件工程会是什么样子，人们看法大相径庭。某一天，革命性的发现或发明可能彻底改变社会——也可能不会。没人能预测何时会发生何种具体科学突破，而发现可能以今天难以想象的方式塑造未来。不过，基于过去二十余年的经验，我们可以对 2040 年软件工程可能所处的状态作一些预测。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Evolution of Programming</h4>",
+      "zh": "<h4 data-type=\"title\">编程的演进</h4>",
+      "text_en": "Evolution of Programming",
+      "text_zh": "编程的演进"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Future of Software Development</h4>",
+      "zh": "<h4 data-type=\"title\">软件开发的未来</h4>",
+      "text_en": "Future of Software Development",
+      "text_zh": "软件开发的未来"
+    },
+    {
+      "id": "para-00090",
+      "tag": "p",
+      "en": "<p id=\"para-00090\">Now let’s discuss three questions about the future of software development:</p>",
+      "zh": "<p>现在讨论关于软件开发未来的三个问题：</p>",
+      "text_en": "Now let’s discuss three questions about the future of software development:",
+      "text_zh": "现在讨论关于软件开发未来的三个问题："
+    },
+    {
+      "id": "list-00028",
+      "tag": "ol",
+      "en": "<ol id=\"list-00028\">\n    <li>What programming languages will we use? We can expect that current programming languages will evolve, perhaps even become obsolete, by 2040, but it is hard to imagine that languages like Java, Python, C, C#, and C++ will disappear entirely because there is so much code written in these programming languages.</li>\n    <li>Can we get to the point where all software is written, and we do not need any software development? Absolutely not in the near future. We are not at the end nor in the middle of a technology revolution—we are at the beginning. The importance of software in society will grow, and software systems will become more sophisticated. For example, with the Internet of Things (IoT), we will connect thousands and thousands of smart devices to the Internet, and they all will need software.</li>\n    <li>Does it make sense to learn programming today? Absolutely. With the increased use of smart, connected devices, the integration of technology is getting more rather than less prevalent in almost all facets of life, and technology continues to offer an advantage to businesses to operate quicker, better, and more effectively than the competition. Given this, software development will become more important.</li></ol>",
+      "zh": "<ol id=\"list-00028\">\n <li>我们将使用哪些编程语言？可以预期，到 2040 年现有编程语言会继续演进，甚至可能过时，但很难想象 Java、Python、C、C# 和 C++ 等语言会彻底消失，因为用这些语言编写的代码存量巨大。</li>\n <li>我们能否达到所有软件都已写完、不再需要软件开发的地步？在可预见的未来绝无可能。我们既未处于技术革命的终点，也不在中点——而是在起点。软件在社会中的重要性将持续增长，软件系统将变得更加精密。例如，随着物联网（IoT）发展，我们将把成千上万台智能设备接入互联网，它们都需要软件。</li>\n <li>今天学习编程是否有意义？当然有意义。随着智能联网设备的使用增加，技术融入几乎生活各个方面的程度只增不减，且技术持续为企业带来比竞争对手更快、更好、更高效的运营优势。有鉴于此，软件开发将变得更加重要。</li></ol>",
+      "text_en": "What programming languages will we use? We can expect that current programming languages will evolve, perhaps even become obsolete, by 2040, but it is hard to imagine that languages like Java, Python, C, C#, and C++ will disappear entirely because there is so much code written in these programming languages. Can we get to the point where all software is written, and we do not need any software development? Absolutely not in the near future. We are not at the end nor in the middle of a technology revolution—we are at the beginning. The importance of software in society will grow, and software systems will become more sophisticated. For example, with the Internet of Things (IoT), we will connect thousands and thousands of smart devices to the Internet, and they all will need software. Does it make sense to learn programming today? Absolutely. With the increased use of smart, connected devices, the integration of technology is getting more rather than less prevalent in almost all facets of life, and technology continues to offer an advantage to businesses to operate quicker, better, and more effectively than the competition. Given this, software development will become more important.",
+      "text_zh": "我们将使用哪些编程语言？可以预期，到 2040 年现有编程语言会继续演进，甚至可能过时，但很难想象 Java、Python、C、C# 和 C++ 等语言会彻底消失，因为用这些语言编写的代码存量巨大。 我们能否达到所有软件都已写完、不再需要软件开发的地步？在可预见的未来绝无可能。我们既未处于技术革命的终点，也不在中点——而是在起点。软件在社会中的重要性将持续增长，软件系统将变得更加精密。例如，随着物联网（IoT）发展，我们将把成千上万台智能设备接入互联网，它们都需要软件。 今天学习编程是否有意义？当然有意义。随着智能联网设备的使用增加，技术融入几乎生活各个方面的程度只增不减，且技术持续为企业带来比竞争对手更快、更好、更高效的运营优势。有鉴于此，软件开发将变得更加重要。"
+    },
+    {
+      "id": "para-00091",
+      "tag": "p",
+      "en": "<p id=\"para-00091\">Additionally, electronics (including computer hardware) and the way computer programming is applied continue to evolve. In the early 2000s, mobile computing and Wi-Fi connectivity changed the way computing happened. In the past decade, connectivity continued to evolve, and many new types of smart devices needed new code. Over the next few decades, changes in the core of computers, such as the creation of quantum coprocessors, have the potential to revolutionize software development yet again.</p>",
+      "zh": "<p>此外，电子产品（包括计算机硬件）以及计算机编程的应用方式也在持续演进。21 世纪初，移动计算与 Wi-Fi 连接改变了计算方式；过去十年，连接性继续发展，许多新型智能设备需要新代码。未来几十年，计算机核心的变化（如量子协处理器的出现）有可能再次革新软件开发。</p>",
+      "text_en": "Additionally, electronics (including computer hardware) and the way computer programming is applied continue to evolve. In the early 2000s, mobile computing and Wi-Fi connectivity changed the way computing happened. In the past decade, connectivity continued to evolve, and many new types of smart devices needed new code. Over the next few decades, changes in the core of computers, such as the creation of quantum coprocessors, have the potential to revolutionize software development yet again.",
+      "text_zh": "此外，电子产品（包括计算机硬件）以及计算机编程的应用方式也在持续演进。21 世纪初，移动计算与 Wi-Fi 连接改变了计算方式；过去十年，连接性继续发展，许多新型智能设备需要新代码。未来几十年，计算机核心的变化（如量子协处理器的出现）有可能再次革新软件开发。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "h3",
+      "en": "<h3 data-type=\"footnote-refs-title\">Footnotes</h3>",
+      "zh": "<h3 data-type=\"footnote-refs-title\">脚注</h3>",
+      "text_en": "Footnotes",
+      "text_zh": "脚注"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "ul",
+      "en": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">8</a><span data-type=\"footnote-ref-content\">Bureau of Labor Statistics, U.S. Department of Labor, <em data-effect=\"italics\">Occupational Outlook Handbook</em>, Software Developers, Quality Assurance Analysts, and Testers, at <a href=\"https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm\" aria-label=\"Go to https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm\" data-bare-link=\"true\">https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm</a> (visited <em data-effect=\"italics\">June 04, 2023</em>).</span></li></ul>",
+      "zh": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">8</a><span data-type=\"footnote-ref-content\">美国劳工部劳工统计局，<em data-effect=\"italics\">职业展望手册</em>，Software Developers, Quality Assurance Analysts, and Testers，见 <a href=\"https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm\" aria-label=\"前往 https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm\" data-bare-link=\"true\">https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm</a>（访问于 <em data-effect=\"italics\">2023 年 6 月 4 日</em>）。</span></li></ul>",
+      "text_en": "8 Bureau of Labor Statistics, U.S. Department of Labor, Occupational Outlook Handbook , Software Developers, Quality Assurance Analysts, and Testers, at https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm (visited June 04, 2023 ).",
+      "text_zh": "8 美国劳工部劳工统计局， 职业展望手册 ，Software Developers, Quality Assurance Analysts, and Testers，见 https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm （访问于 2023 年 6 月 4 日 ）。"
+    }
+  ]
+}
