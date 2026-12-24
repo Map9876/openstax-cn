@@ -1,0 +1,487 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "8-4-nonrelational-database-management-systems",
+  "title": {
+    "en": "8.4 Nonrelational Database Management Systems",
+    "zh": "8.4 非关系数据库管理系统"
+  },
+  "chapter": "",
+  "chapter_title": "8 Data Management",
+  "unit": "Designing and Developing Software Solutions",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/8-4-nonrelational-database-management-systems",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-8-4-nonrelational-database-management-systems",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.4 Nonrelational Database Management Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.4 非关系数据库管理系统</span></h2>",
+      "text_en": " 8.4 Nonrelational Database Management Systems",
+      "text_zh": "8.4 非关系数据库管理系统"
+    },
+    {
+      "id": "page_72cbc6b8-56a1-4a29-b540-f508c10c4dec_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_72cbc6b8-56a1-4a29-b540-f508c10c4dec_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Nonrelational Database Management Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_72cbc6b8-56a1-4a29-b540-f508c10c4dec_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">非关系数据库管理系统</span></h2>",
+      "text_en": "8.4 Nonrelational Database Management Systems",
+      "text_zh": "8.4 非关系数据库管理系统"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Discuss the various types of legacy database management systems</li>\n    <li>Explain the functionality of non-first normal form (NFNF) database management systems</li>\n    <li>Identify various characteristics of object databases and object persistence</li>\n    <li>Differentiate the various relational database management system extensions</li>\n    <li>Describe XML databases</li>\n    <li>Summarize unstructured data and the advent of not only SQL (NoSQL) databases</li>\n    <li>Differentiate cloud-related data management services and other types of databases</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>讨论各类遗留数据库管理系统</li><li>解释非第一范式（NFNF）数据库管理系统的功能</li><li>识别对象数据库与对象持久化的各种特征</li><li>区分各种关系数据库管理系统扩展</li><li>描述 XML 数据库</li><li>总结非结构化数据以及非仅限 SQL（NoSQL）数据库的兴起</li><li>区分与云相关的数据管理服务及其他类型的数据库</li></ul>",
+      "text_en": "Discuss the various types of legacy database management systems Explain the functionality of non-first normal form (NFNF) database management systems Identify various characteristics of object databases and object persistence Differentiate the various relational database management system extensions Describe XML databases Summarize unstructured data and the advent of not only SQL (NoSQL) databases Differentiate cloud-related data management services and other types of databases",
+      "text_zh": "讨论各类遗留数据库管理系统 解释非第一范式（NFNF）数据库管理系统的功能 识别对象数据库与对象持久化的各种特征 区分各种关系数据库管理系统扩展 描述 XML 数据库 总结非结构化数据以及非仅限 SQL（NoSQL）数据库的兴起 区分与云相关的数据管理服务及其他类型的数据库"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">A <span data-type=\"term\" id=\"term-00001\" group-by=\"n\">nonrelational database</span> is a database that does not use a traditional method for storing data such as rows and columns. Instead, nonrelational databases use a different storage model with specific requirements based on the type of data being stored. Relational databases typically store data in tables, with columns representing the attributes of the data and rows representing individual records. This structure is optimized for fast retrieval and manipulation of data using SQL queries. In contrast, nonrelational databases are optimized for storing and querying large amounts of data and are typically stored in a specialized format that allows for efficient indexing and querying. This format may include the use of columnar storage and compression techniques.</p>",
+      "zh": "<p id=\"para-00002\">非关系数据库是不采用行和列等传统方式存储数据的数据库。相反，非关系数据库根据所存数据的类型，采用不同的存储模型以满足特定需求。关系数据库通常将数据存储在表中，列表示数据的属性，行表示单条记录。这种结构经过优化，适合使用 SQL 查询快速检索和操作数据。相比之下，非关系数据库针对存储和查询大量数据进行了优化，通常采用专门格式以实现高效索引与查询。这种格式可能包括列式存储和压缩技术。</p>",
+      "text_en": "A nonrelational database is a database that does not use a traditional method for storing data such as rows and columns. Instead, nonrelational databases use a different storage model with specific requirements based on the type of data being stored. Relational databases typically store data in tables, with columns representing the attributes of the data and rows representing individual records. This structure is optimized for fast retrieval and manipulation of data using SQL queries. In contrast, nonrelational databases are optimized for storing and querying large amounts of data and are typically stored in a specialized format that allows for efficient indexing and querying. This format may include the use of columnar storage and compression techniques.",
+      "text_zh": "非关系数据库是不采用行和列等传统方式存储数据的数据库。相反，非关系数据库根据所存数据的类型，采用不同的存储模型以满足特定需求。关系数据库通常将数据存储在表中，列表示数据的属性，行表示单条记录。这种结构经过优化，适合使用 SQL 查询快速检索和操作数据。相比之下，非关系数据库针对存储和查询大量数据进行了优化，通常采用专门格式以实现高效索引与查询。这种格式可能包括列式存储和压缩技术。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Legacy Databases</h3>",
+      "zh": "<h3 data-type=\"title\">遗留数据库</h3>",
+      "text_en": "Legacy Databases",
+      "text_zh": "遗留数据库"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Flat file database and multifile relational database are the two main legacy DBMSs. A <span data-type=\"term\" id=\"term-00002\" group-by=\"f\">flat file database</span> uses a simple structure to store data in a text file. Each line in the file is holding one record. A <span data-type=\"term\" id=\"term-00003\" group-by=\"m\">multifile relational database</span> is more flexible than flat file structures as it provides more functionality for creating and updating data. It contains multiple tables of data with rows and columns that relate to each other.</p>",
+      "zh": "<p id=\"para-00003\">平面文件数据库和多文件关系数据库是两种主要的遗留 DBMS。平面文件数据库使用简单结构将数据存储在文本文件中，文件中每行保存一条记录。多文件关系数据库比平面文件结构更灵活，因为它为创建和更新数据提供了更多功能，包含多个相互关联、由行和列组成的数据表。</p>",
+      "text_en": "Flat file database and multifile relational database are the two main legacy DBMSs. A flat file database uses a simple structure to store data in a text file. Each line in the file is holding one record. A multifile relational database is more flexible than flat file structures as it provides more functionality for creating and updating data. It contains multiple tables of data with rows and columns that relate to each other.",
+      "text_zh": "平面文件数据库和多文件关系数据库是两种主要的遗留 DBMS。平面文件数据库使用简单结构将数据存储在文本文件中，文件中每行保存一条记录。多文件关系数据库比平面文件结构更灵活，因为它为创建和更新数据提供了更多功能，包含多个相互关联、由行和列组成的数据表。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hierarchical Model</h4>",
+      "zh": "<h4 data-type=\"title\">层次模型</h4>",
+      "text_en": "Hierarchical Model",
+      "text_zh": "层次模型"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">A <span data-type=\"term\" id=\"term-00004\" group-by=\"h\">hierarchical model</span> is a model in which data are stored in the form of records and organized into a tree structure. The structure is parent-child and each parent may connect to one or more child nodes as in <a href=\"8-4-nonrelational-database-management-systems#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 8.15\">Figure 8.15</a>. As an example, IBM IMS is a hierarchical database management software system for OLTP.</p>",
+      "zh": "<p id=\"para-00004\">层次模型是以记录形式存储数据并组织为树形结构的模型。其结构为父子关系，每个父节点可以连接一个或多个子节点，如图 8.15 所示。例如，IBM IMS 是用于联机事务处理（OLTP）的层次数据库管理系统软件。</p>",
+      "text_en": "A hierarchical model is a model in which data are stored in the form of records and organized into a tree structure. The structure is parent-child and each parent may connect to one or more child nodes as in Figure 8.15 . As an example, IBM IMS is a hierarchical database management software system for OLTP.",
+      "text_zh": "层次模型是以记录形式存储数据并组织为树形结构的模型。其结构为父子关系，每个父节点可以连接一个或多个子节点，如图 8.15 所示。例如，IBM IMS 是用于联机事务处理（OLTP）的层次数据库管理系统软件。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Root parent hierarchy chart with Child a (child a1, Child a2), Child b (Child b1), Child c (Child c1, Child c2, Child c3).\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Root parent hierarchy chart with Child a (child a1, Child a2), Child b (Child b1), Child c (Child c1, Child c2, Child c3).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/9f236657777c5b47eacd9d9ed5cbc966669e6acb\" data-media-type=\"image/jpeg\" alt=\"Root parent hierarchy chart with Child a (child a1, Child a2), Child b (Child b1), Child c (Child c1, Child c2, Child c3).\" width=\"1201\" height=\"384\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/9f236657777c5b47eacd9d9ed5cbc966669e6acb\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.15</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A hierarchical model shows a root parent connected to three child nodes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"层次模型展示了一个根父节点连接到三个子节点\">\n <button type=\"button\" aria-label=\"点击放大图片：层次模型展示了一个根父节点连接到三个子节点\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/9f236657777c5b47eacd9d9ed5cbc966669e6acb\" data-media-type=\"image/jpeg\" alt=\"层次模型展示了一个根父节点连接到三个子节点\" width=\"1201\" height=\"384\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/9f236657777c5b47eacd9d9ed5cbc966669e6acb\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.15</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">层次模型展示了一个根父节点连接到三个子节点 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.15 A hierarchical model shows a root parent connected to three child nodes. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.15 层次模型展示了一个根父节点连接到三个子节点 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Non-First Normal Form DBMSs</h3>",
+      "zh": "<h3 data-type=\"title\">非第一范式 DBMS</h3>",
+      "text_en": "Non-First Normal Form DBMSs",
+      "text_zh": "非第一范式 DBMS"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Object Databases and Object Persistence</h3>",
+      "zh": "<h3 data-type=\"title\">对象数据库与对象持久化</h3>",
+      "text_en": "Object Databases and Object Persistence",
+      "text_zh": "对象数据库与对象持久化"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">An object-oriented database management system (OODBMS) offers unique object identifiers to access each object. The persistence is established with time and space, and the object exists even after its parent object has been deleted, which means it is persistent with time. An example of an OODBMS is db4o, which is an open-source, embeddable object database for Java and .NET environments. It allows developers to store and retrieve objects directly rather than having to map objects to a relational database schema.</p>",
+      "zh": "<p id=\"para-00008\">面向对象数据库管理系统（OODBMS）提供唯一的对象标识符来访问每个对象。持久化在时间和空间上建立，即使父对象被删除，该对象仍然存在，这意味着它在时间上是持久的。OODBMS 的一个例子是 db4o，这是一个面向 Java 和 .NET 环境的开源可嵌入对象数据库。它使开发人员能够直接存储和检索对象，而无需将对象映射到关系数据库模式。</p>",
+      "text_en": "An object-oriented database management system (OODBMS) offers unique object identifiers to access each object. The persistence is established with time and space, and the object exists even after its parent object has been deleted, which means it is persistent with time. An example of an OODBMS is db4o, which is an open-source, embeddable object database for Java and .NET environments. It allows developers to store and retrieve objects directly rather than having to map objects to a relational database schema.",
+      "text_zh": "面向对象数据库管理系统（OODBMS）提供唯一的对象标识符来访问每个对象。持久化在时间和空间上建立，即使父对象被删除，该对象仍然存在，这意味着它在时间上是持久的。OODBMS 的一个例子是 db4o，这是一个面向 Java 和 .NET 环境的开源可嵌入对象数据库。它使开发人员能够直接存储和检索对象，而无需将对象映射到关系数据库模式。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Principles of Object Persistence</h4>",
+      "zh": "<h4 data-type=\"title\">对象持久化原则</h4>",
+      "text_en": "Principles of Object Persistence",
+      "text_zh": "对象持久化原则"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">When an object is not deleted until a need emerges to remove it from memory, <span data-type=\"term\" id=\"term-00010\" group-by=\"o\">object persistence</span> appears. In other words, the transient object is only needed during program execution and can be discarded when the program terminates. Persistence strategies include persistence by class, persistence by creation, persistence by marking, persistence by inheritance, and persistence by reachability.</p>",
+      "zh": "<p id=\"para-00009\">当某对象在被从内存中移除之前一直不被删除时，就出现了对象持久化。换句话说，瞬时对象只在程序运行期间需要，程序终止时即可丢弃。持久化策略包括按类持久化、按创建持久化、按标记持久化、按继承持久化和按可达性持久化。</p>",
+      "text_en": "When an object is not deleted until a need emerges to remove it from memory, object persistence appears. In other words, the transient object is only needed during program execution and can be discarded when the program terminates. Persistence strategies include persistence by class, persistence by creation, persistence by marking, persistence by inheritance, and persistence by reachability.",
+      "text_zh": "当某对象在被从内存中移除之前一直不被删除时，就出现了对象持久化。换句话说，瞬时对象只在程序运行期间需要，程序终止时即可丢弃。持久化策略包括按类持久化、按创建持久化、按标记持久化、按继承持久化和按可达性持久化。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">OODBMSs and ODBs</h4>",
+      "zh": "<h4 data-type=\"title\">OODBMS 与面向对象数据库</h4>",
+      "text_en": "OODBMSs and ODBs",
+      "text_zh": "OODBMS 与面向对象数据库"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">OODBMSs appeared around 1985 and originated as extensions of OO programming languages. Object-oriented programmers store the developed products as objects and modify existing objects to make new objects within the OODBMS. OODBMSs store persistent objects in a transparent way, support persistence orthogonality, and guarantee the ACID properties. OODBMS has many limitations such as lack of a universal data model, lack of experience compared to RDBMS, lack of support, and complexity. The object data management group (ODMG) was created in 1991 and is based on object management group (OMG) standard; its main idea is to create a set of specifications to develop applications for an object database. There have been five revisions of ODMG and the last version is ODMG 3.0. Most mainstream <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"d\">database application</span>s are built using an OO programming language in combination with an RDBMS rather than using an object-relational mapping (ORM).</p>",
+      "zh": "<p id=\"para-00011\">OODBMS 约于 1985 年出现，最初是面向对象编程语言的扩展。面向对象程序员将开发成果作为对象存储，并在 OODBMS 中修改已有对象以生成新对象。OODBMS 以透明方式存储持久对象，支持持久化正交性，并保证 ACID 性质。OODBMS 有许多局限，如缺乏通用数据模型、与 RDBMS 相比经验不足、支持不足以及复杂度高。对象数据管理组（ODMG）成立于 1991 年，基于对象管理组（OMG）标准，其主要思想是制定一组规范以开发对象数据库应用。ODMG 经历了五次修订，最后一版为 ODMG 3.0。大多数主流数据库应用是将面向对象编程语言与 RDBMS 结合使用，而非使用对象关系映射（ORM）。</p>",
+      "text_en": "OODBMSs appeared around 1985 and originated as extensions of OO programming languages. Object-oriented programmers store the developed products as objects and modify existing objects to make new objects within the OODBMS. OODBMSs store persistent objects in a transparent way, support persistence orthogonality, and guarantee the ACID properties. OODBMS has many limitations such as lack of a universal data model, lack of experience compared to RDBMS, lack of support, and complexity. The object data management group (ODMG) was created in 1991 and is based on object management group (OMG) standard; its main idea is to create a set of specifications to develop applications for an object database. There have been five revisions of ODMG and the last version is ODMG 3.0. Most mainstream database application s are built using an OO programming language in combination with an RDBMS rather than using an object-relational mapping (ORM).",
+      "text_zh": "OODBMS 约于 1985 年出现，最初是面向对象编程语言的扩展。面向对象程序员将开发成果作为对象存储，并在 OODBMS 中修改已有对象以生成新对象。OODBMS 以透明方式存储持久对象，支持持久化正交性，并保证 ACID 性质。OODBMS 有许多局限，如缺乏通用数据模型、与 RDBMS 相比经验不足、支持不足以及复杂度高。对象数据管理组（ODMG）成立于 1991 年，基于对象管理组（OMG）标准，其主要思想是制定一组规范以开发对象数据库应用。ODMG 经历了五次修订，最后一版为 ODMG 3.0。大多数主流数据库应用是将面向对象编程语言与 RDBMS 结合使用，而非使用对象关系映射（ORM）。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">MongoDB</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">MongoDB</span></h4>",
+      "text_en": "MongoDB",
+      "text_zh": "MongoDB"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Extended Relational Databases</h3>",
+      "zh": "<h3 data-type=\"title\">扩展关系数据库</h3>",
+      "text_en": "Extended Relational Databases",
+      "text_zh": "扩展关系数据库"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Extended relational databases (ERDBMSs) combine characteristics of RDBMS and OODBMS. The products of ERDBMSs provide a relational data model and query language that have been extended to include features of OODBMSs.</p>",
+      "zh": "<p id=\"para-00013\">扩展关系数据库（ERDBMS）结合了 RDBMS 与 OODBMS 的特征。ERDBMS 产品提供关系数据模型和查询语言，并扩展纳入 OODBMS 的特性。</p>",
+      "text_en": "Extended relational databases (ERDBMSs) combine characteristics of RDBMS and OODBMS. The products of ERDBMSs provide a relational data model and query language that have been extended to include features of OODBMSs.",
+      "text_zh": "扩展关系数据库（ERDBMS）结合了 RDBMS 与 OODBMS 的特征。ERDBMS 产品提供关系数据模型和查询语言，并扩展纳入 OODBMS 的特性。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Limitations of the Relational Model</h4>",
+      "zh": "<h4 data-type=\"title\">关系模型的局限</h4>",
+      "text_en": "Limitations of the Relational Model",
+      "text_zh": "关系模型的局限"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Active RDBMS Extensions</h4>",
+      "zh": "<h4 data-type=\"title\">主动 RDBMS 扩展</h4>",
+      "text_en": "Active RDBMS Extensions",
+      "text_zh": "主动 RDBMS 扩展"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Object-Relational RDBMS Extensions</h4>",
+      "zh": "<h4 data-type=\"title\">对象关系 RDBMS 扩展</h4>",
+      "text_en": "Object-Relational RDBMS Extensions",
+      "text_zh": "对象关系 RDBMS 扩展"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Object-relational DBMSs (ORDBMSs) keep the relation as the fundamental building block and SQL as the core DDL/DML, but they use the following OO extensions: user-defined types (UDTs), user-defined functions (UDFs), inheritance, behavior, polymorphism, collection types, large objects (LOBs), and recursive SQL queries.</p>",
+      "zh": "<p id=\"para-00016\">对象关系 DBMS（ORDBMS）保留关系作为基本构造块、SQL 作为核心 DDL/DML，但使用了以下 OO 扩展：用户定义类型（UDT）、用户定义函数（UDF）、继承、行为、多态、集合类型、大对象（LOB）以及递归 SQL 查询。</p>",
+      "text_en": "Object-relational DBMSs (ORDBMSs) keep the relation as the fundamental building block and SQL as the core DDL/DML, but they use the following OO extensions: user-defined types (UDTs), user-defined functions (UDFs), inheritance, behavior, polymorphism, collection types, large objects (LOBs), and recursive SQL queries.",
+      "text_zh": "对象关系 DBMS（ORDBMS）保留关系作为基本构造块、SQL 作为核心 DDL/DML，但使用了以下 OO 扩展：用户定义类型（UDT）、用户定义函数（UDF）、继承、行为、多态、集合类型、大对象（LOB）以及递归 SQL 查询。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Nonrelational Database Management System</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">Nonrelational Database Management System</span></h4>",
+      "text_en": "Nonrelational Database Management System",
+      "text_zh": "Nonrelational Database Management System"
+    },
+    {
+      "id": "para-00017",
+      "tag": "p",
+      "en": "<p id=\"para-00017\">You are told that a new type of data structure has been unveiled and that it characterizes new forms of data being collected from sensors located at the edge of the network.</p>",
+      "zh": "<p id=\"para-00017\">有人告诉你，一种新型数据结构已经发布，它刻画了从位于网络边缘的传感器采集的新数据形式。</p>",
+      "text_en": "You are told that a new type of data structure has been unveiled and that it characterizes new forms of data being collected from sensors located at the edge of the network.",
+      "text_zh": "有人告诉你，一种新型数据结构已经发布，它刻画了从位于网络边缘的传感器采集的新数据形式。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">XML Databases</h3>",
+      "zh": "<h3 data-type=\"title\">XML 数据库</h3>",
+      "text_en": "XML Databases",
+      "text_zh": "XML 数据库"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Extensible Markup Language (XML) is a markup language similar to HTML, but users define their tags; predefined tags such as HTML are not used. The oldest schema language for XML is the document type definition (DTD). An XML Schema is the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00017\" group-by=\"m\">metadata</span> that describes the structure of an XML document. Extensible Stylesheet Language (XSL) defines the features and syntax of XML and consists of a language for transforming XML documents (XSLT) and an XML vocabulary for specifying formatting (XSL-FO). An XML namespace is a collection of names that can be used as element names in an XML document. XML Path Language (XPath) uses path expressions to select nodes in an XML document. An XML database is a data persistence system whereby the data are specified and stored in XML format. It is easy to code but has no universally accepted rules for the XML database.</p>",
+      "zh": "<p id=\"para-00019\">可扩展标记语言（XML）是一种类似 HTML 的标记语言，但标签由用户自定义，不使用 HTML 那样的预定义标签。XML 最古老的模式语言是文档类型定义（DTD）。XML Schema 是描述 XML 文档结构的元数据。可扩展样式表语言（XSL）定义了 XML 的特性与语法，包含用于转换 XML 文档的语言（XSLT）和用于指定格式的 XML 词汇表（XSL-FO）。XML 命名空间是可用作 XML 文档中元素名称的一组名称。XML 路径语言（XPath）使用路径表达式选取 XML 文档中的节点。XML 数据库是一种数据持久化系统，其中数据以 XML 格式指定和存储。它易于编码，但 XML 数据库尚无普遍接受的规则。</p>",
+      "text_en": "Extensible Markup Language (XML) is a markup language similar to HTML, but users define their tags; predefined tags such as HTML are not used. The oldest schema language for XML is the document type definition (DTD). An XML Schema is the metadata that describes the structure of an XML document. Extensible Stylesheet Language (XSL) defines the features and syntax of XML and consists of a language for transforming XML documents (XSLT) and an XML vocabulary for specifying formatting (XSL-FO). An XML namespace is a collection of names that can be used as element names in an XML document. XML Path Language (XPath) uses path expressions to select nodes in an XML document. An XML database is a data persistence system whereby the data are specified and stored in XML format. It is easy to code but has no universally accepted rules for the XML database.",
+      "text_zh": "可扩展标记语言（XML）是一种类似 HTML 的标记语言，但标签由用户自定义，不使用 HTML 那样的预定义标签。XML 最古老的模式语言是文档类型定义（DTD）。XML Schema 是描述 XML 文档结构的元数据。可扩展样式表语言（XSL）定义了 XML 的特性与语法，包含用于转换 XML 文档的语言（XSLT）和用于指定格式的 XML 词汇表（XSL-FO）。XML 命名空间是可用作 XML 文档中元素名称的一组名称。XML 路径语言（XPath）使用路径表达式选取 XML 文档中的节点。XML 数据库是一种数据持久化系统，其中数据以 XML 格式指定和存储。它易于编码，但 XML 数据库尚无普遍接受的规则。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Differences between XML and Relational Data</h4>",
+      "zh": "<h4 data-type=\"title\">XML 与关系数据的差异</h4>",
+      "text_en": "Differences between XML and Relational Data",
+      "text_zh": "XML 与关系数据的差异"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Mappings between XML and Object-Relational Data</h4>",
+      "zh": "<h4 data-type=\"title\">XML 与对象关系数据之间的映射</h4>",
+      "text_en": "Mappings between XML and Object-Relational Data",
+      "text_zh": "XML 与对象关系数据之间的映射"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">An <span data-type=\"term\" id=\"term-00019\" group-by=\"o\">ontology</span> is semantic data used to describe entities of the real world and the relationship between the entities using the Web Ontology Language (OWL) (<a href=\"8-4-nonrelational-database-management-systems#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 8.16\">Figure 8.16</a>). To convert and map XML data into relational databases, we can use table-based mapping, which copies data from an external source such as XML into the selected table. A database schema is the structure of a database that defines how data are organized within a database. Schema-oblivious mapping stores both OWL class and instance data in a single table, which allows files to be easily parsed and loaded into the database. Schema-aware mapping maps the OWL schema into corresponding tables and then loads the instance data into the selected tables.</p>",
+      "zh": "<p id=\"para-00021\">本体是使用 Web 本体语言（OWL）描述现实世界实体及实体间关系的语义数据（图 8.16）。要将 XML 数据转换并映射到关系数据库，可使用基于表的映射，将数据从 XML 等外部源复制到选定的表中。数据库模式是定义数据库内数据如何组织的结构。模式无关映射将 OWL 类和实例数据都存放在单张表中，便于解析文件并装入数据库。模式感知映射则将 OWL 模式映射到相应的表，再将实例数据装入所选表。</p>",
+      "text_en": "An ontology is semantic data used to describe entities of the real world and the relationship between the entities using the Web Ontology Language (OWL) ( Figure 8.16 ). To convert and map XML data into relational databases, we can use table-based mapping, which copies data from an external source such as XML into the selected table. A database schema is the structure of a database that defines how data are organized within a database. Schema-oblivious mapping stores both OWL class and instance data in a single table, which allows files to be easily parsed and loaded into the database. Schema-aware mapping maps the OWL schema into corresponding tables and then loads the instance data into the selected tables.",
+      "text_zh": "本体是使用 Web 本体语言（OWL）描述现实世界实体及实体间关系的语义数据（图 8.16）。要将 XML 数据转换并映射到关系数据库，可使用基于表的映射，将数据从 XML 等外部源复制到选定的表中。数据库模式是定义数据库内数据如何组织的结构。模式无关映射将 OWL 类和实例数据都存放在单张表中，便于解析文件并装入数据库。模式感知映射则将 OWL 模式映射到相应的表，再将实例数据装入所选表。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Chart for Service, described by Service Model, Supporting Service grounding, and presenting Service profile.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Chart for Service, described by Service Model, Supporting Service grounding, and presenting Service profile.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/66e6915ab29dd2b6a1a7d56828e6f6296428b61e\" data-media-type=\"image/jpeg\" alt=\"Chart for Service, described by Service Model, Supporting Service grounding, and presenting Service profile.\" width=\"848\" height=\"286\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/66e6915ab29dd2b6a1a7d56828e6f6296428b61e\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.16</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The service profile tells what the service does, the service grounding tells how to access it, and the service model tells how it works. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"服务概要说明服务做什么，服务基础说明如何访问它，服务模型说明它如何工作\">\n <button type=\"button\" aria-label=\"点击放大图片：服务概要说明服务做什么，服务基础说明如何访问它，服务模型说明它如何工作\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/66e6915ab29dd2b6a1a7d56828e6f6296428b61e\" data-media-type=\"image/jpeg\" alt=\"服务概要说明服务做什么，服务基础说明如何访问它，服务模型说明它如何工作\" width=\"848\" height=\"286\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/66e6915ab29dd2b6a1a7d56828e6f6296428b61e\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.16</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">服务概要说明服务做什么，服务基础说明如何访问它，服务模型说明它如何工作 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.16 The service profile tells what the service does, the service grounding tells how to access it, and the service model tells how it works. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.16 服务概要说明服务做什么，服务基础说明如何访问它，服务模型说明它如何工作 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">IT Solutions and Security Issues</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">IT Solutions and Security Issues</span></h4>",
+      "text_en": "IT Solutions and Security Issues",
+      "text_zh": "IT Solutions and Security Issues"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">IT solutions can help to address a range of security issues that organizations may face. Some common IT solutions for security issues include encryption and antivirus software.</p>",
+      "zh": "<p id=\"para-00022\">IT 解决方案可帮助应对组织可能面临的一系列安全问题。常见的安全 IT 解决方案包括加密和防病毒软件。</p>",
+      "text_en": "IT solutions can help to address a range of security issues that organizations may face. Some common IT solutions for security issues include encryption and antivirus software.",
+      "text_zh": "IT 解决方案可帮助应对组织可能面临的一系列安全问题。常见的安全 IT 解决方案包括加密和防病毒软件。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Unstructured Data and NoSQL Databases</h3>",
+      "zh": "<h3 data-type=\"title\">非结构化数据与 NoSQL 数据库</h3>",
+      "text_en": "Unstructured Data and NoSQL Databases",
+      "text_zh": "非结构化数据与 NoSQL 数据库"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Unstructured data are data that are not arranged according to the data model and cannot be stored in a traditional relational database. NoSQL databases are schema-agnostic and provide the flexibility needed to store and manipulate large volumes of unstructured and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00020\" group-by=\"s\">semistructured data</span>. Users do not need to know what types of data are stored during setup, and the system can accommodate changes in data types and schema. Designed to distribute data across different nodes, NoSQL databases are generally more horizontally scalable and fault-tolerant. MongoDB Atlas is an example of a NoSQL database system that is fully managed and operates on the cloud.</p>",
+      "zh": "<p id=\"para-00024\">非结构化数据是不按数据模型组织、无法存储在传统关系数据库中的数据。NoSQL 数据库与模式无关，提供了存储和操作大量非结构化与半结构化数据所需的灵活性。用户在设置时无需知道将存储哪些类型的数据，系统可以适应数据类型和模式的变化。NoSQL 数据库设计为将数据分布在不同节点上，通常具有更强的水平可扩展性和容错性。MongoDB Atlas 是一个完全托管、在云端运行的 NoSQL 数据库系统示例。</p>",
+      "text_en": "Unstructured data are data that are not arranged according to the data model and cannot be stored in a traditional relational database. NoSQL databases are schema-agnostic and provide the flexibility needed to store and manipulate large volumes of unstructured and semistructured data . Users do not need to know what types of data are stored during setup, and the system can accommodate changes in data types and schema. Designed to distribute data across different nodes, NoSQL databases are generally more horizontally scalable and fault-tolerant. MongoDB Atlas is an example of a NoSQL database system that is fully managed and operates on the cloud.",
+      "text_zh": "非结构化数据是不按数据模型组织、无法存储在传统关系数据库中的数据。NoSQL 数据库与模式无关，提供了存储和操作大量非结构化与半结构化数据所需的灵活性。用户在设置时无需知道将存储哪些类型的数据，系统可以适应数据类型和模式的变化。NoSQL 数据库设计为将数据分布在不同节点上，通常具有更强的水平可扩展性和容错性。MongoDB Atlas 是一个完全托管、在云端运行的 NoSQL 数据库系统示例。"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\"><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"N\">NoSQL DBMS</span> is not ACID compliant and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00022\" group-by=\"d\">data consistency</span> is not guaranteed. NoSQL DBMSs provide eventual consistency instead: when old data are getting overwritten, results that are a little wrong are temporarily returned. For example, Google’s search engine <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00023\" group-by=\"i\">index</span> cannot overwrite its data while people are simultaneously searching a given term so it does not give the most up-to-date results during a search, but it gives the best answer it can. While this setup does not work in situations where data consistency is necessary, such as financial transactions, it is just fine for tasks that require speed rather than pinpoint accuracy.</p>",
+      "zh": "<p id=\"para-00025\">NoSQL DBMS 不遵循 ACID，且不保证数据一致性。NoSQL DBMS 提供的是最终一致性：当旧数据被覆盖时，可能暂时返回略有偏差的结果。例如，谷歌搜索引擎的索引不能在人们同时搜索某个词时覆盖其数据，因此搜索期间不会给出最新结果，但会给出它能提供的最佳答案。虽然这种机制不适用于必须保证数据一致性的场景（如金融交易），但对于要求速度而非绝对精确的任务完全够用。</p>",
+      "text_en": "NoSQL DBMS is not ACID compliant and data consistency is not guaranteed. NoSQL DBMSs provide eventual consistency instead: when old data are getting overwritten, results that are a little wrong are temporarily returned. For example, Google’s search engine index cannot overwrite its data while people are simultaneously searching a given term so it does not give the most up-to-date results during a search, but it gives the best answer it can. While this setup does not work in situations where data consistency is necessary, such as financial transactions, it is just fine for tasks that require speed rather than pinpoint accuracy.",
+      "text_zh": "NoSQL DBMS 不遵循 ACID，且不保证数据一致性。NoSQL DBMS 提供的是最终一致性：当旧数据被覆盖时，可能暂时返回略有偏差的结果。例如，谷歌搜索引擎的索引不能在人们同时搜索某个词时覆盖其数据，因此搜索期间不会给出最新结果，但会给出它能提供的最佳答案。虽然这种机制不适用于必须保证数据一致性的场景（如金融交易），但对于要求速度而非绝对精确的任务完全够用。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Key-Value Stores</h4>",
+      "zh": "<h4 data-type=\"title\">键值存储</h4>",
+      "text_en": "Key-Value Stores",
+      "text_zh": "键值存储"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Tuple and Document Stores</h4>",
+      "zh": "<h4 data-type=\"title\">元组与文档存储</h4>",
+      "text_en": "Tuple and Document Stores",
+      "text_zh": "元组与文档存储"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">A <span data-type=\"term\" id=\"term-00025\" group-by=\"t\">tuple and document store</span> database stores data in XML or JSON format with the document name as key and the contents of the document as value.</p>",
+      "zh": "<p id=\"para-00027\">元组与文档存储数据库以 XML 或 JSON 格式存储数据，以文档名称作为键，以文档内容作为值。</p>",
+      "text_en": "A tuple and document store database stores data in XML or JSON format with the document name as key and the contents of the document as value.",
+      "text_zh": "元组与文档存储数据库以 XML 或 JSON 格式存储数据，以文档名称作为键，以文档内容作为值。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Image of code written in (a) XML (using <, >, and /, and (b) JSON, using {, }, and “.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Image of code written in (a) XML (using <, >, and /, and (b) JSON, using {, }, and “.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fcaf0da8c56becd56509c30dbedddfa3ddf86b25\" data-media-type=\"image/jpeg\" alt=\"Image of code written in (a) XML (using <, >, and /, and (b) JSON, using {, }, and “.\" width=\"868\" height=\"376\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fcaf0da8c56becd56509c30dbedddfa3ddf86b25\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.17</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The same code written in (a) XML and (b) JSON shows the differences between the formats. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"同一段代码分别用 (a) XML 和 (b) JSON 编写，展示了两种格式的差异\">\n <button type=\"button\" aria-label=\"点击放大图片：同一段代码分别用 (a) XML 和 (b) JSON 编写，展示了两种格式的差异\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fcaf0da8c56becd56509c30dbedddfa3ddf86b25\" data-media-type=\"image/jpeg\" alt=\"同一段代码分别用 (a) XML 和 (b) JSON 编写，展示了两种格式的差异\" width=\"868\" height=\"376\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fcaf0da8c56becd56509c30dbedddfa3ddf86b25\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.17</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">同一段代码分别用 (a) XML 和 (b) JSON 编写，展示了两种格式的差异 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": ", and /, and (b) JSON, using {, }, and “.\"> , and /, and (b) JSON, using {, }, and “.\" class=\"image-button-wrapper\"> , and /, and (b) JSON, using {, }, and “.\" width=\"868\" height=\"376\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fcaf0da8c56becd56509c30dbedddfa3ddf86b25\"> Figure 8.17 The same code written in (a) XML and (b) JSON shows the differences between the formats. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.17 同一段代码分别用 (a) XML 和 (b) JSON 编写，展示了两种格式的差异 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Column-Oriented Databases</h4>",
+      "zh": "<h4 data-type=\"title\">面向列的数据库</h4>",
+      "text_en": "Column-Oriented Databases",
+      "text_zh": "面向列的数据库"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Graph-Based Databases</h4>",
+      "zh": "<h4 data-type=\"title\">基于图的数据库</h4>",
+      "text_en": "Graph-Based Databases",
+      "text_zh": "基于图的数据库"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Other NoSQL Databases</h4>",
+      "zh": "<h4 data-type=\"title\">其他 NoSQL 数据库</h4>",
+      "text_en": "Other NoSQL Databases",
+      "text_zh": "其他 NoSQL 数据库"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Transaction Management and Concurrency in NoSQL Databases</h4>",
+      "zh": "<h4 data-type=\"title\">NoSQL 数据库中的事务管理与并发</h4>",
+      "text_en": "Transaction Management and Concurrency in NoSQL Databases",
+      "text_zh": "NoSQL 数据库中的事务管理与并发"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">With the increasing amount of data, the number of parallel transactions has increased. In this case, the capacity can be increased by extending the system capabilities (vertical scaling) or arranging multiple servers in a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"c\">cluster</span> (horizontal scaling). NoSQL databases distribute data over a cluster of database nodes for the sake of performance and availability.</p>",
+      "zh": "<p id=\"para-00032\">随着数据量增长，并行事务数量也随之增加。此时可通过扩展系统能力（垂直扩展）或将多台服务器组成集群（水平扩展）来提升容量。NoSQL 数据库为了性能与可用性，将数据分布在数据库节点集群上。</p>",
+      "text_en": "With the increasing amount of data, the number of parallel transactions has increased. In this case, the capacity can be increased by extending the system capabilities (vertical scaling) or arranging multiple servers in a cluster (horizontal scaling). NoSQL databases distribute data over a cluster of database nodes for the sake of performance and availability.",
+      "text_zh": "随着数据量增长，并行事务数量也随之增加。此时可通过扩展系统能力（垂直扩展）或将多台服务器组成集群（水平扩展）来提升容量。NoSQL 数据库为了性能与可用性，将数据分布在数据库节点集群上。"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">In many NoSQL implementations (e.g., <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00029\" group-by=\"C\">Cassandra</span>, Google’s <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00030\" group-by=\"B\">BigTable</span>, Amazon’s <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00031\" group-by=\"D\">DynamoDB</span>). all nodes implement the same functionality and are able to perform the role of request coordinator using a membership protocol. The membership protocol checks the availability of each node, which makes it easier to apply index between them but does not guarantee that every node is aware of every other node at all times. Hashing is the process of transforming a key to another value to implement a hash table. Consistent hashing avoids mapping each key to a new node in case nodes are added or deleted. Consistent hashing uses a modulo operator (%) to distribute keys over servers. The syntax is (H(key) = key % N) where N is the number of servers. Eventual consistency means the data and their replicas become consistent at some point in time after each transaction. NoSQL databases are categorized as eventual consistency because it guarantees up-to-date information; therefore, many NoSQL databases guarantee so-called eventual consistency based on the CAP theorem. The <span data-type=\"term\" id=\"term-00032\" group-by=\"C\">CAP theorem</span> states that a distributed computer system cannot attain the following three properties concurrently: consistency (all nodes see the same data at the same time), availability (guarantees that every request receives a response, indicating a success or failure result), and partition tolerance (the system continues to work even if nodes go down or are added).</p>",
+      "zh": "<p id=\"para-00033\">在许多 NoSQL 实现中（如 Cassandra、谷歌的 BigTable、亚马逊的 DynamoDB），所有节点实现相同功能，并能通过成员协议充当请求协调者。成员协议检查每个节点的可用性，使节点之间更容易应用索引，但不保证每个节点在任何时刻都知晓其他所有节点。散列是将键转换为另一个值以实现哈希表的过程。一致性散列可避免在增删节点时将每个键重新映射到新节点。一致性散列使用取模运算符（%）在服务器间分布键，语法为 (H(key) = key % N)，其中 N 为服务器数量。最终一致性意味着数据及其副本在每次事务之后的某个时间点达到一致。NoSQL 数据库被归为最终一致性，因为它保证的是最新信息；因此，许多 NoSQL 数据库基于 CAP 定理提供所谓的最终一致性。CAP 定理指出，分布式计算机系统无法同时满足以下三个性质：一致性（所有节点在同一时刻看到相同数据）、可用性（保证每个请求都收到响应，表明成功或失败）以及分区容错性（即使节点宕机或新增节点，系统仍继续工作）。</p>",
+      "text_en": "In many NoSQL implementations (e.g., Cassandra , Google’s BigTable , Amazon’s DynamoDB ). all nodes implement the same functionality and are able to perform the role of request coordinator using a membership protocol. The membership protocol checks the availability of each node, which makes it easier to apply index between them but does not guarantee that every node is aware of every other node at all times. Hashing is the process of transforming a key to another value to implement a hash table. Consistent hashing avoids mapping each key to a new node in case nodes are added or deleted. Consistent hashing uses a modulo operator (%) to distribute keys over servers. The syntax is (H(key) = key % N) where N is the number of servers. Eventual consistency means the data and their replicas become consistent at some point in time after each transaction. NoSQL databases are categorized as eventual consistency because it guarantees up-to-date information; therefore, many NoSQL databases guarantee so-called eventual consistency based on the CAP theorem. The CAP theorem states that a distributed computer system cannot attain the following three properties concurrently: consistency (all nodes see the same data at the same time), availability (guarantees that every request receives a response, indicating a success or failure result), and partition tolerance (the system continues to work even if nodes go down or are added).",
+      "text_zh": "在许多 NoSQL 实现中（如 Cassandra、谷歌的 BigTable、亚马逊的 DynamoDB），所有节点实现相同功能，并能通过成员协议充当请求协调者。成员协议检查每个节点的可用性，使节点之间更容易应用索引，但不保证每个节点在任何时刻都知晓其他所有节点。散列是将键转换为另一个值以实现哈希表的过程。一致性散列可避免在增删节点时将每个键重新映射到新节点。一致性散列使用取模运算符（%）在服务器间分布键，语法为 (H(key) = key % N)，其中 N 为服务器数量。最终一致性意味着数据及其副本在每次事务之后的某个时间点达到一致。NoSQL 数据库被归为最终一致性，因为它保证的是最新信息；因此，许多 NoSQL 数据库基于 CAP 定理提供所谓的最终一致性。CAP 定理指出，分布式计算机系统无法同时满足以下三个性质：一致性（所有节点在同一时刻看到相同数据）、可用性（保证每个请求都收到响应，表明成功或失败）以及分区容错性（即使节点宕机或新增节点，系统仍继续工作）。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">C++ and Databases</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">C++ and Databases</span></h4>",
+      "text_en": "C++ and Databases",
+      "text_zh": "C++ and Databases"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">You are asked to develop a program in C++ that needs to store and retrieve data for later use.</p>",
+      "zh": "<p id=\"para-00034\">要求你用 C++ 开发一个程序，该程序需要存储并检索数据以供后续使用。</p>",
+      "text_en": "You are asked to develop a program in C++ that needs to store and retrieve data for later use.",
+      "text_zh": "要求你用 C++ 开发一个程序，该程序需要存储并检索数据以供后续使用。"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">Which type of nonrelational database management system would you recommend for this application?</p>",
+      "zh": "<p id=\"para-00036\">对于此应用，你会推荐哪种类型的非关系数据库管理系统？</p>",
+      "text_en": "Which type of nonrelational database management system would you recommend for this application?",
+      "text_zh": "对于此应用，你会推荐哪种类型的非关系数据库管理系统？"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Query Languages and APIs for NoSQL Databases</h4>",
+      "zh": "<h4 data-type=\"title\">NoSQL 数据库的查询语言与 API</h4>",
+      "text_en": "Query Languages and APIs for NoSQL Databases",
+      "text_zh": "NoSQL 数据库的查询语言与 API"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">Processing an XML within a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00033\" group-by=\"d\">database application</span> requires <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00034\" group-by=\"p\">parsing</span> the document and then processing the code using an API such as Document Object Model (DOM API). DOM API is a tree-based API (i.e., the memory representation is a tree). <a href=\"8-4-nonrelational-database-management-systems#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 8.18\">Figure 8.18</a> shows an example of XML code and the corresponding DOM tree.</p>",
+      "zh": "<p id=\"para-00038\">在数据库应用中处理 XML 需要先解析文档，再使用诸如文档对象模型（DOM API）之类的 API 处理代码。DOM API 是基于树的 API（即内存表示是一棵树）。图 8.18 展示了 XML 代码及其对应 DOM 树的示例。</p>",
+      "text_en": "Processing an XML within a database application requires parsing the document and then processing the code using an API such as Document Object Model (DOM API). DOM API is a tree-based API (i.e., the memory representation is a tree). Figure 8.18 shows an example of XML code and the corresponding DOM tree.",
+      "text_zh": "在数据库应用中处理 XML 需要先解析文档，再使用诸如文档对象模型（DOM API）之类的 API 处理代码。DOM API 是基于树的 API（即内存表示是一棵树）。图 8.18 展示了 XML 代码及其对应 DOM 树的示例。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Information for Adam Nguyen, hired in 2021, in (a) Input XML, (b) XML Tree, and (c) DOM tree.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Information for Adam Nguyen, hired in 2021, in (a) Input XML, (b) XML Tree, and (c) DOM tree.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ad041031700151028d4dd84ac947e2b3031de389\" data-media-type=\"image/jpeg\" alt=\"Information for Adam Nguyen, hired in 2021, in (a) Input XML, (b) XML Tree, and (c) DOM tree.\" width=\"1236\" height=\"757\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ad041031700151028d4dd84ac947e2b3031de389\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.18</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This figure visualizes the tree-based DOM API: (a) shows the Input XML code, (b) highlights in-memory tree representation, and (c) demonstrates the corresponding DOM tree. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"该图可视化了基于树的 DOM API：(a) 显示输入 XML 代码，(b) 突出显示内存中的树表示，(c) 展示对应的 DOM 树\">\n <button type=\"button\" aria-label=\"点击放大图片：该图可视化了基于树的 DOM API：(a) 显示输入 XML 代码，(b) 突出显示内存中的树表示，(c) 展示对应的 DOM 树\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ad041031700151028d4dd84ac947e2b3031de389\" data-media-type=\"image/jpeg\" alt=\"该图可视化了基于树的 DOM API：(a) 显示输入 XML 代码，(b) 突出显示内存中的树表示，(c) 展示对应的 DOM 树\" width=\"1236\" height=\"757\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ad041031700151028d4dd84ac947e2b3031de389\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.18</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">该图可视化了基于树的 DOM API：(a) 显示输入 XML 代码，(b) 突出显示内存中的树表示，(c) 展示对应的 DOM 树 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.18 This figure visualizes the tree-based DOM API: (a) shows the Input XML code, (b) highlights in-memory tree representation, and (c) demonstrates the corresponding DOM tree. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.18 该图可视化了基于树的 DOM API：(a) 显示输入 XML 代码，(b) 突出显示内存中的树表示，(c) 展示对应的 DOM 树 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Cloud and Other Data Management Services</h3>",
+      "zh": "<h3 data-type=\"title\">云及其他数据管理服务</h3>",
+      "text_en": "Cloud and Other Data Management Services",
+      "text_zh": "云及其他数据管理服务"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\"><span data-type=\"term\" id=\"term-00037\" group-by=\"D\">Data as a Service (DaaS)</span> is a data management technique that uses the cloud to store, process, and manage data. DaaS uses web services to handle data located on the Internet. Many vendors provide DaaS such as Azure, AWS, GCP, and IBM Cloud. Amazon Web Service (AWS) offers many solutions for DaaS, such as Aurora, RDS, and Redshift for relational database and DynamoDB for the key-value database.</p>",
+      "zh": "<p id=\"para-00040\">数据即服务（DaaS）是一种利用云来存储、处理和管理数据的技术。DaaS 使用 Web 服务处理位于互联网上的数据。许多厂商提供 DaaS，如 Azure、AWS、GCP 和 IBM Cloud。亚马逊云服务（AWS）为 DaaS 提供了多种方案，例如面向关系数据库的 Aurora、RDS 和 Redshift，以及面向键值数据库的 DynamoDB。</p>",
+      "text_en": "Data as a Service (DaaS) is a data management technique that uses the cloud to store, process, and manage data. DaaS uses web services to handle data located on the Internet. Many vendors provide DaaS such as Azure, AWS, GCP, and IBM Cloud. Amazon Web Service (AWS) offers many solutions for DaaS, such as Aurora, RDS, and Redshift for relational database and DynamoDB for the key-value database.",
+      "text_zh": "数据即服务（DaaS）是一种利用云来存储、处理和管理数据的技术。DaaS 使用 Web 服务处理位于互联网上的数据。许多厂商提供 DaaS，如 Azure、AWS、GCP 和 IBM Cloud。亚马逊云服务（AWS）为 DaaS 提供了多种方案，例如面向关系数据库的 Aurora、RDS 和 Redshift，以及面向键值数据库的 DynamoDB。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Cloud Data as a Service (DaaS)</h4>",
+      "zh": "<h4 data-type=\"title\">云数据即服务（DaaS）</h4>",
+      "text_en": "Cloud Data as a Service (DaaS)",
+      "text_zh": "云数据即服务（DaaS）"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Blockchain DBMSs</h4>",
+      "zh": "<h4 data-type=\"title\">区块链 DBMS</h4>",
+      "text_en": "Blockchain DBMSs",
+      "text_zh": "区块链 DBMS"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">The technology that records transitions securely is called blockchain. It has the world’s attention because of its use of cryptocurrencies such as Bitcoin. In health care, blockchain technology can be used to create a secure and transparent system for managing health-care data. This can help to improve patient privacy, reduce fraud, and improve the efficiency of health-care systems. A <span data-type=\"term\" id=\"term-00039\" group-by=\"b\">blockchain DBMS</span> is a database that stores data as a block data structure, and each block is connected to other blocks by providing cryptographic security and immutability.</p>",
+      "zh": "<p id=\"para-00042\">安全记录状态变迁的技术称为区块链。由于比特币等加密货币的应用，它引起了全世界的关注。在医疗保健领域，区块链技术可用于建立安全透明的系统来管理医疗数据，有助于改善患者隐私、减少欺诈并提升医疗系统效率。区块链 DBMS 是一种以块数据结构存储数据的数据库，每个块通过提供密码学安全性和不可变性与其他块相连。</p>",
+      "text_en": "The technology that records transitions securely is called blockchain. It has the world’s attention because of its use of cryptocurrencies such as Bitcoin. In health care, blockchain technology can be used to create a secure and transparent system for managing health-care data. This can help to improve patient privacy, reduce fraud, and improve the efficiency of health-care systems. A blockchain DBMS is a database that stores data as a block data structure, and each block is connected to other blocks by providing cryptographic security and immutability.",
+      "text_zh": "安全记录状态变迁的技术称为区块链。由于比特币等加密货币的应用，它引起了全世界的关注。在医疗保健领域，区块链技术可用于建立安全透明的系统来管理医疗数据，有助于改善患者隐私、减少欺诈并提升医疗系统效率。区块链 DBMS 是一种以块数据结构存储数据的数据库，每个块通过提供密码学安全性和不可变性与其他块相连。"
+    }
+  ]
+}

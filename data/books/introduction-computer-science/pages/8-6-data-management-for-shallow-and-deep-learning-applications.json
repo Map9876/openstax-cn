@@ -1,0 +1,615 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "8-6-data-management-for-shallow-and-deep-learning-applications",
+  "title": {
+    "en": "8.6 Data Management for Shallow and Deep Learning Applications",
+    "zh": "8.6 浅层与深度学习应用的数据管理"
+  },
+  "chapter": "",
+  "chapter_title": "8 Data Management",
+  "unit": "Designing and Developing Software Solutions",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/8-6-data-management-for-shallow-and-deep-learning-applications",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-8-6-data-management-for-shallow-and-deep-learning-applications",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.6 Data Management for Shallow and Deep Learning Applications</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.6 浅层与深度学习应用的数据管理</span></h2>",
+      "text_en": " 8.6 Data Management for Shallow and Deep Learning Applications",
+      "text_zh": "8.6 浅层与深度学习应用的数据管理"
+    },
+    {
+      "id": "page_3f1b759b-5dec-4721-9c75-37f3e2c58b24_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_3f1b759b-5dec-4721-9c75-37f3e2c58b24_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Data Management for Shallow and Deep Learning Applications</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_3f1b759b-5dec-4721-9c75-37f3e2c58b24_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.6</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">浅层与深度学习应用的数据管理</span></h2>",
+      "text_en": "8.6 Data Management for Shallow and Deep Learning Applications",
+      "text_zh": "8.6 浅层与深度学习应用的数据管理"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Define big data and explain its related functionality</li>\n    <li>Discuss big data analytics and its impact on computer systems</li>\n    <li>Identify and describe the tools that are used to perform shallow machine learning</li>\n    <li>Describe cognitive analytics and artificial intelligence</li>\n    <li>Identify the tools that are used to perform deep learning</li>\n    <li>Explain massively parallel processing (MPP) database management systems</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>定义大数据并解释其相关功能</li><li>讨论大数据分析及其对计算机系统的影响</li><li>识别并描述用于执行浅层机器学习的工具</li><li>描述认知分析与人工智能</li><li>识别用于执行深度学习的工具</li><li>解释大规模并行处理（MPP）数据库管理系统</li></ul>",
+      "text_en": "Define big data and explain its related functionality Discuss big data analytics and its impact on computer systems Identify and describe the tools that are used to perform shallow machine learning Describe cognitive analytics and artificial intelligence Identify the tools that are used to perform deep learning Explain massively parallel processing (MPP) database management systems",
+      "text_zh": "定义大数据并解释其相关功能 讨论大数据分析及其对计算机系统的影响 识别并描述用于执行浅层机器学习的工具 描述认知分析与人工智能 识别用于执行深度学习的工具 解释大规模并行处理（MPP）数据库管理系统"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">In the last few years, the amount of data has increased exponentially in many businesses to be big data. Storing, analyzing, and retrieving data has become complex and challenging. Traditional databases and storage cannot deal with big data, which creates new software and hardware business opportunities. Data integration aims to provide a unified view and/or unified access over heterogeneous, and possibly distributed, data sources. Process integration deals with the sequencing of tasks in a business process but also governs data flows in these processes. Both data and processes are considered in data integration. The emergence of BI and analytics <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00001\" group-by=\"t\">trigger</span>ed the need to consolidate data into a data warehouse.</p>",
+      "zh": "<p id=\"para-00002\">近几年，许多企业的数据量呈指数级增长，达到大数据规模。存储、分析和检索数据已变得复杂而富有挑战性。传统数据库与存储无法应对大数据，由此催生了新的软件与硬件商业机会。数据集成旨在对异构且可能分布的数据源提供统一视图和/或统一访问。流程集成处理业务流程中任务的先后顺序，同时也管控这些流程中的数据流。数据集成同时考虑数据与流程两方面。商业智能与分析的兴起，催生了将数据整合到数据仓库中的需求。</p>",
+      "text_en": "In the last few years, the amount of data has increased exponentially in many businesses to be big data. Storing, analyzing, and retrieving data has become complex and challenging. Traditional databases and storage cannot deal with big data, which creates new software and hardware business opportunities. Data integration aims to provide a unified view and/or unified access over heterogeneous, and possibly distributed, data sources. Process integration deals with the sequencing of tasks in a business process but also governs data flows in these processes. Both data and processes are considered in data integration. The emergence of BI and analytics trigger ed the need to consolidate data into a data warehouse.",
+      "text_zh": "近几年，许多企业的数据量呈指数级增长，达到大数据规模。存储、分析和检索数据已变得复杂而富有挑战性。传统数据库与存储无法应对大数据，由此催生了新的软件与硬件商业机会。数据集成旨在对异构且可能分布的数据源提供统一视图和/或统一访问。流程集成处理业务流程中任务的先后顺序，同时也管控这些流程中的数据流。数据集成同时考虑数据与流程两方面。商业智能与分析的兴起，催生了将数据整合到数据仓库中的需求。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Big Data</h3>",
+      "zh": "<h3 data-type=\"title\">大数据</h3>",
+      "text_en": "Big Data",
+      "text_zh": "大数据"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">The term <em data-effect=\"italics\">big data</em> has been in use since the early 1990s and the term was credited to <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00002\" group-by=\"c\">computer scientist</span> <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"J\">John R. Mashey</span> who is considered the father of big data. Big data is a high volume of data in the shape of structure, semistructured, or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"u\">unstructured data</span>. Every minute, more than 300,000 tweets are created, Netflix subscribers stream more than 70,000 hours of video at once, Apple users download 30,000 apps, and Instagram users like almost two million photos. In this section, we study the five Vs of big data, big data examples, new sources of data, data and process integration, data quality, and data governance, as well as the privacy, security, and ethical use of data.</p>",
+      "zh": "<p id=\"para-00003\">“大数据”一词自 20 世纪 90 年代初开始使用，通常归功于被誉为大数据之父的计算机科学家 John R. Mashey。大数据是结构化、半结构化或非结构化形式的高数据量数据。每分钟产生超过 30 万条推文，Netflix 订阅者同时流式播放超过 7 万小时视频，Apple 用户下载 3 万个应用，Instagram 用户点赞近 200 万张照片。本节研究大数据的 5V、大数据示例、新的数据来源、数据与流程集成、数据质量与数据治理，以及数据的隐私、安全与合乎伦理的使用。</p>",
+      "text_en": "The term big data has been in use since the early 1990s and the term was credited to computer scientist John R. Mashey who is considered the father of big data. Big data is a high volume of data in the shape of structure, semistructured, or unstructured data . Every minute, more than 300,000 tweets are created, Netflix subscribers stream more than 70,000 hours of video at once, Apple users download 30,000 apps, and Instagram users like almost two million photos. In this section, we study the five Vs of big data, big data examples, new sources of data, data and process integration, data quality, and data governance, as well as the privacy, security, and ethical use of data.",
+      "text_zh": "“大数据”一词自 20 世纪 90 年代初开始使用，通常归功于被誉为大数据之父的计算机科学家 John R. Mashey。大数据是结构化、半结构化或非结构化形式的高数据量数据。每分钟产生超过 30 万条推文，Netflix 订阅者同时流式播放超过 7 万小时视频，Apple 用户下载 3 万个应用，Instagram 用户点赞近 200 万张照片。本节研究大数据的 5V、大数据示例、新的数据来源、数据与流程集成、数据质量与数据治理，以及数据的隐私、安全与合乎伦理的使用。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">The Five Vs of Big Data</h4>",
+      "zh": "<h4 data-type=\"title\">大数据的 5V</h4>",
+      "text_en": "The Five Vs of Big Data",
+      "text_zh": "大数据的 5V"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">Big data helps the decision-makers to improve their decisions, which in turn improves the quality of their products and services. Big data has many characteristics. Researchers defined the scope of big data as five Vs (<a href=\"8-6-data-management-for-shallow-and-deep-learning-applications#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 8.24\">Figure 8.24</a>):</p>",
+      "zh": "<p id=\"para-00004\">大数据帮助决策者改进决策，进而提升其产品与服务质量。大数据有许多特征。研究者将大数据的范围定义为 5V（图 8.24）：</p>",
+      "text_en": "Big data helps the decision-makers to improve their decisions, which in turn improves the quality of their products and services. Big data has many characteristics. Researchers defined the scope of big data as five Vs ( Figure 8.24 ):",
+      "text_zh": "大数据帮助决策者改进决策，进而提升其产品与服务质量。大数据有许多特征。研究者将大数据的范围定义为 5V（图 8.24）："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li><span data-type=\"term\" id=\"term-00005\" group-by=\"v\">volume</span>: the amount of data; also referred to as data at rest</li>\n    <li><span data-type=\"term\" id=\"term-00006\" group-by=\"v\">velocity</span>: the speed at which data comes in and goes out; data in motion</li>\n    <li><span data-type=\"term\" id=\"term-00007\" group-by=\"v\">variety</span>: the range of data types and sources that are used; data in its many forms</li>\n    <li><span data-type=\"term\" id=\"term-00008\" group-by=\"v\">veracity</span>: the uncertainty of the data; data in doubt</li>\n    <li><span data-type=\"term\" id=\"term-00009\" group-by=\"v\">value</span>: the actual value derived using the total cost of ownership (TCO) and return on investment (ROI) of the data</li></ul>",
+      "zh": "<ul id=\"list-00002\"><li><span data-type=\"term\" id=\"term-00005\" group-by=\"v\">数据量（volume）</span>：数据的规模；也称静态数据</li><li><span data-type=\"term\" id=\"term-00006\" group-by=\"v\">速度（velocity）</span>：数据流入与流出的速率；也称动态数据</li><li><span data-type=\"term\" id=\"term-00007\" group-by=\"v\">多样性（variety）</span>：所使用的数据类型与来源范围；即数据的多种形态</li><li><span data-type=\"term\" id=\"term-00008\" group-by=\"v\">真实性（veracity）</span>：数据的不确定性；存疑的数据</li><li><span data-type=\"term\" id=\"term-00009\" group-by=\"v\">价值（value）</span>：通过总拥有成本（TCO）与投资回报率（ROI）得出的实际价值</li></ul>",
+      "text_en": "volume : the amount of data; also referred to as data at rest velocity : the speed at which data comes in and goes out; data in motion variety : the range of data types and sources that are used; data in its many forms veracity : the uncertainty of the data; data in doubt value : the actual value derived using the total cost of ownership (TCO) and return on investment (ROI) of the data",
+      "text_zh": "数据量（volume） ：数据的规模；也称静态数据 速度（velocity） ：数据流入与流出的速率；也称动态数据 多样性（variety） ：所使用的数据类型与来源范围；即数据的多种形态 真实性（veracity） ：数据的不确定性；存疑的数据 价值（value） ：通过总拥有成本（TCO）与投资回报率（ROI）得出的实际价值"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"5 Vs of Big Data: Volume (amount of data), Velocity (speed of processing data), Variety (types of data (structured, raw)), Veracity (authenticity of data), Value (impact of data on business).\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of 5 Vs of Big Data: Volume (amount of data), Velocity (speed of processing data), Variety (types of data (structured, raw)), Veracity (authenticity of data), Value (impact of data on business).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f448b7d3f89a86ca5a8b936f0b0ade1553b3ff5a\" data-media-type=\"image/jpeg\" alt=\"5 Vs of Big Data: Volume (amount of data), Velocity (speed of processing data), Variety (types of data (structured, raw)), Veracity (authenticity of data), Value (impact of data on business).\" width=\"1360\" height=\"326\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f448b7d3f89a86ca5a8b936f0b0ade1553b3ff5a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.24</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The five Vs of big data are volume, velocity, variety, veracity, and value. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"大数据的 5V 为数据量、速度、多样性、真实性和价值\">\n <button type=\"button\" aria-label=\"点击放大图片：大数据的 5V 为数据量、速度、多样性、真实性和价值\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f448b7d3f89a86ca5a8b936f0b0ade1553b3ff5a\" data-media-type=\"image/jpeg\" alt=\"大数据的 5V 为数据量、速度、多样性、真实性和价值\" width=\"1360\" height=\"326\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f448b7d3f89a86ca5a8b936f0b0ade1553b3ff5a\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.24</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">大数据的 5V 为数据量、速度、多样性、真实性和价值 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.24 The five Vs of big data are volume, velocity, variety, veracity, and value. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.24 大数据的 5V 为数据量、速度、多样性、真实性和价值 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">New Sources of Data</h4>",
+      "zh": "<h4 data-type=\"title\">新的数据来源</h4>",
+      "text_en": "New Sources of Data",
+      "text_zh": "新的数据来源"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Data and Process Integration</h4>",
+      "zh": "<h4 data-type=\"title\">数据与流程集成</h4>",
+      "text_en": "Data and Process Integration",
+      "text_zh": "数据与流程集成"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Traditionally, a business has various departments that have independent data and systems (i.e., silo) from each other. Departments such as human resources and accounting did not integrate and do not share available resources, which makes it hard to answer queries or check updates. To start the convergence of analytical and operational data requires <span data-type=\"term\" id=\"term-00011\" group-by=\"d\">data integration</span>, which provides a consistent view of all organization data. There are different data integration patterns such as data consolidation, data federation, and data propagation. The use of ETL to capture data from multiple sources and integrate it into a single store such as a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00012\" group-by=\"d\">data warehouse</span> is <span data-type=\"term\" id=\"term-00013\" group-by=\"d\">data consolidation</span>. The use of enterprise information integration (EII) to provide a unified view over data sources is <span data-type=\"term\" id=\"term-00014\" group-by=\"d\">data federation</span>. The use of enterprise application integration (EAI) corresponding to the synchronous or asynchronous propagation of updates in a source system to a target system is <span data-type=\"term\" id=\"term-00015\" group-by=\"d\">data propagation</span>.</p>",
+      "zh": "<p id=\"para-00006\">传统上，企业各部门拥有彼此独立的数据与系统（即信息孤岛）。人力资源与财务等部门并未集成，也不共享现有资源，使得回答查询或核查更新十分困难。要启动分析型数据与操作型数据的融合，需要数据集成，它提供组织全部数据的一致视图。数据集成模式有多种，如数据整合、数据联邦和数据传播。使用 ETL 从多个来源捕获数据并集成到单一存储（如数据仓库）中，称为数据整合。使用企业信息集成（EII）对数据源提供统一视图，称为数据联邦。使用企业应用集成（EAI）实现源系统向目标系统同步或异步传播更新，称为数据传播。</p>",
+      "text_en": "Traditionally, a business has various departments that have independent data and systems (i.e., silo) from each other. Departments such as human resources and accounting did not integrate and do not share available resources, which makes it hard to answer queries or check updates. To start the convergence of analytical and operational data requires data integration , which provides a consistent view of all organization data. There are different data integration patterns such as data consolidation, data federation, and data propagation. The use of ETL to capture data from multiple sources and integrate it into a single store such as a data warehouse is data consolidation . The use of enterprise information integration (EII) to provide a unified view over data sources is data federation . The use of enterprise application integration (EAI) corresponding to the synchronous or asynchronous propagation of updates in a source system to a target system is data propagation .",
+      "text_zh": "传统上，企业各部门拥有彼此独立的数据与系统（即信息孤岛）。人力资源与财务等部门并未集成，也不共享现有资源，使得回答查询或核查更新十分困难。要启动分析型数据与操作型数据的融合，需要数据集成，它提供组织全部数据的一致视图。数据集成模式有多种，如数据整合、数据联邦和数据传播。使用 ETL 从多个来源捕获数据并集成到单一存储（如数据仓库）中，称为数据整合。使用企业信息集成（EII）对数据源提供统一视图，称为数据联邦。使用企业应用集成（EAI）实现源系统向目标系统同步或异步传播更新，称为数据传播。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Data Quality and Master Data Management</h4>",
+      "zh": "<h4 data-type=\"title\">数据质量与主数据管理</h4>",
+      "text_en": "Data Quality and Master Data Management",
+      "text_zh": "数据质量与主数据管理"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Data Governance</h4>",
+      "zh": "<h4 data-type=\"title\">数据治理</h4>",
+      "text_en": "Data Governance",
+      "text_zh": "数据治理"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">Organizations are increasingly implementing company-wide data governance initiatives to govern and oversee data quality and data integration. In data governance, an organization aims to set up a company-wide controlled and supported approach toward data quality that is accompanied by data quality management processes (i.e., managing data as an asset rather than a liability). Different frameworks and standards have been introduced for data governance. A well-articulated data governance program is a good starting point. Approaches include centralized (i.e., central department of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00021\" group-by=\"d\">data scientist</span>s handling all analytics requests), decentralized (i.e., all data scientists are directly assigned to business units), and mixed (i.e., centrally coordinated center of analytical excellence with analytics organized at the business unit level). Businesses should aim for top-down, data-driven culture to catalyze trickledown effects. The board of directors and senior management should be actively involved in analytical model building, implementation, and monitoring processes.</p>",
+      "zh": "<p id=\"para-00009\">组织越来越广泛地实施全公司范围的数据治理计划，以规范并监督数据质量与数据集成。在数据治理中，组织旨在建立全公司范围受控且受支持的数据质量方法，并配套数据质量管理流程（即将数据作为资产而非负债来管理）。针对数据治理已提出不同框架与标准。表述清晰的数据治理计划是良好的起点。方式包括集中式（由数据科学家中心部门处理所有分析请求）、分散式（所有数据科学家直接派驻业务单元）以及混合式（集中协调的分析卓越中心，分析工作按业务单元组织）。企业应以自上而下、数据驱动的文化来催化层层传导的效应。董事会与高级管理层应积极参与分析模型的构建、实施与监控过程。</p>",
+      "text_en": "Organizations are increasingly implementing company-wide data governance initiatives to govern and oversee data quality and data integration. In data governance, an organization aims to set up a company-wide controlled and supported approach toward data quality that is accompanied by data quality management processes (i.e., managing data as an asset rather than a liability). Different frameworks and standards have been introduced for data governance. A well-articulated data governance program is a good starting point. Approaches include centralized (i.e., central department of data scientist s handling all analytics requests), decentralized (i.e., all data scientists are directly assigned to business units), and mixed (i.e., centrally coordinated center of analytical excellence with analytics organized at the business unit level). Businesses should aim for top-down, data-driven culture to catalyze trickledown effects. The board of directors and senior management should be actively involved in analytical model building, implementation, and monitoring processes.",
+      "text_zh": "组织越来越广泛地实施全公司范围的数据治理计划，以规范并监督数据质量与数据集成。在数据治理中，组织旨在建立全公司范围受控且受支持的数据质量方法，并配套数据质量管理流程（即将数据作为资产而非负债来管理）。针对数据治理已提出不同框架与标准。表述清晰的数据治理计划是良好的起点。方式包括集中式（由数据科学家中心部门处理所有分析请求）、分散式（所有数据科学家直接派驻业务单元）以及混合式（集中协调的分析卓越中心，分析工作按业务单元组织）。企业应以自上而下、数据驱动的文化来催化层层传导的效应。董事会与高级管理层应积极参与分析模型的构建、实施与监控过程。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Privacy and Security of Data</h4>",
+      "zh": "<h4 data-type=\"title\">数据隐私与安全</h4>",
+      "text_en": "Privacy and Security of Data",
+      "text_zh": "数据隐私与安全"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">The concept of <span data-type=\"term\" id=\"term-00024\" group-by=\"d\">data security</span> pertains to the following concerns: guaranteeing data integrity and data availability (i.e., ensuring that data are accurate and available when needed), authentication (i.e., verifying the identity of a user), access control (i.e., controlling who has access to data and what actions they can perform), guaranteeing confidentiality (i.e., ensuring that data are kept confidential and are not disclosed to unauthorized users), auditing (i.e., tracking all access and activity related to data), and vulnerabilities (i.e., identifying vulnerabilities in systems and data). To better understand privacy, we should start with the RACI (responsible, accountable, consulted, and informed). <em data-effect=\"italics\">Responsible</em> defines who is responsible for developing the data. <em data-effect=\"italics\">Accountable</em> defines the people who decide what should be done with the data. <em data-effect=\"italics\">Consulted</em> defines domain expertise to advise the data scientist. <em data-effect=\"italics\">Informed</em> defines a set of people who should be up-to-date on the working process.</p>",
+      "zh": "<p id=\"para-00011\">数据安全的概念涉及以下关注点：保证数据完整性与可用性（即确保数据准确且需要时可用）、身份验证（即核实用户身份）、访问控制（即控制谁可访问数据及其可执行的操作）、保证机密性（即确保数据保密、不向未授权用户泄露）、审计（即追踪与数据相关的所有访问和活动）以及漏洞管理（即识别系统与数据中的漏洞）。为更好理解隐私，应从 RACI（负责、问责、咨询、知会）入手。<em data-effect=\"italics\">负责（Responsible）</em>界定谁负责开发数据。<em data-effect=\"italics\">问责（Accountable）</em>界定决定应如何处理数据的人员。<em data-effect=\"italics\">咨询（Consulted）</em>界定为数据科学家提供建议的领域专家。<em data-effect=\"italics\">知会（Informed）</em>界定需要及时了解工作进展的人员集合。</p>",
+      "text_en": "The concept of data security pertains to the following concerns: guaranteeing data integrity and data availability (i.e., ensuring that data are accurate and available when needed), authentication (i.e., verifying the identity of a user), access control (i.e., controlling who has access to data and what actions they can perform), guaranteeing confidentiality (i.e., ensuring that data are kept confidential and are not disclosed to unauthorized users), auditing (i.e., tracking all access and activity related to data), and vulnerabilities (i.e., identifying vulnerabilities in systems and data). To better understand privacy, we should start with the RACI (responsible, accountable, consulted, and informed). Responsible defines who is responsible for developing the data. Accountable defines the people who decide what should be done with the data. Consulted defines domain expertise to advise the data scientist. Informed defines a set of people who should be up-to-date on the working process.",
+      "text_zh": "数据安全的概念涉及以下关注点：保证数据完整性与可用性（即确保数据准确且需要时可用）、身份验证（即核实用户身份）、访问控制（即控制谁可访问数据及其可执行的操作）、保证机密性（即确保数据保密、不向未授权用户泄露）、审计（即追踪与数据相关的所有访问和活动）以及漏洞管理（即识别系统与数据中的漏洞）。为更好理解隐私，应从 RACI（负责、问责、咨询、知会）入手。 负责（Responsible） 界定谁负责开发数据。 问责（Accountable） 界定决定应如何处理数据的人员。 咨询（Consulted） 界定为数据科学家提供建议的领域专家。 知会（Informed） 界定需要及时了解工作进展的人员集合。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Big Data Analytics</h3>",
+      "zh": "<h3 data-type=\"title\">大数据分析</h3>",
+      "text_en": "Big Data Analytics",
+      "text_zh": "大数据分析"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">While storage and computing needs have grown by leaps and bounds in the last several decades, traditional <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00028\" group-by=\"h\">hardware</span> has not advanced enough to keep up. Enterprise data no longer fits neatly into standard storage, and the computational power required to handle most big data analytics tasks may take weeks or months, or may be impossible to complete. To overcome this deficiency, many new technologies have evolved to include multiple computers working together, distributing the database to thousands of commodity servers. When a network of computers is connected and works together to accomplish the same task, the computers form a cluster. A <span data-type=\"term\" id=\"term-00029\" group-by=\"c\">cluster</span> can be thought of as a single computer but can dramatically improve the performance, availability, and scalability over a single, more powerful machine at a lower cost by using commodity hardware.</p>",
+      "zh": "<p id=\"para-00013\">尽管过去几十年存储与计算需求飞速增长，传统硬件的进步却不足以跟上。企业数据已无法妥帖容纳于标准存储中，处理大多数大数据分析任务所需的计算能力可能耗时数周或数月，甚至根本无法完成。为克服这一不足，许多新技术逐步发展起来，让多台计算机协同工作，将数据库分布到数千台商用服务器上。当计算机网络互连并协同完成同一任务时，这些计算机便构成集群。集群可视为一台计算机，但借助商用硬件，它能以更低成本大幅超越单台更强大机器的性能、可用性与可扩展性。</p>",
+      "text_en": "While storage and computing needs have grown by leaps and bounds in the last several decades, traditional hardware has not advanced enough to keep up. Enterprise data no longer fits neatly into standard storage, and the computational power required to handle most big data analytics tasks may take weeks or months, or may be impossible to complete. To overcome this deficiency, many new technologies have evolved to include multiple computers working together, distributing the database to thousands of commodity servers. When a network of computers is connected and works together to accomplish the same task, the computers form a cluster. A cluster can be thought of as a single computer but can dramatically improve the performance, availability, and scalability over a single, more powerful machine at a lower cost by using commodity hardware.",
+      "text_zh": "尽管过去几十年存储与计算需求飞速增长，传统硬件的进步却不足以跟上。企业数据已无法妥帖容纳于标准存储中，处理大多数大数据分析任务所需的计算能力可能耗时数周或数月，甚至根本无法完成。为克服这一不足，许多新技术逐步发展起来，让多台计算机协同工作，将数据库分布到数千台商用服务器上。当计算机网络互连并协同完成同一任务时，这些计算机便构成集群。集群可视为一台计算机，但借助商用硬件，它能以更低成本大幅超越单台更强大机器的性能、可用性与可扩展性。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Private Data and Analytics</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">Private Data and Analytics</span></h4>",
+      "text_en": "Private Data and Analytics",
+      "text_zh": "Private Data and Analytics"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Analytics Process Model</h4>",
+      "zh": "<h4 data-type=\"title\">分析过程模型</h4>",
+      "text_en": "Analytics Process Model",
+      "text_zh": "分析过程模型"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">An <span data-type=\"term\" id=\"term-00031\" group-by=\"a\">analytics process model</span> provides a statistical analysis using a set of processes to solve system problems and find a new market opportunity. There are many sample applications for analyzing data such as risk analytics (e.g., credit scoring, fraud detection), marketing analytics (i.e., using data to evaluate the success of marketing strategies), response modeling (i.e., statistical platform to model the relationship between the customers’ responses and the predicted values), customer segmentation (i.e., dividing the customers into groups with each group sharing the same characteristics to improve the marketing strategy), recommender systems (i.e., a filtering system that provides suggestions for products based on customer rating), and text analytics (i.e., identifying a pattern to understand the data).</p>",
+      "zh": "<p id=\"para-00015\">分析过程模型通过一组流程提供统计分析，以解决系统问题并发掘新的市场机会。数据分析的示例应用很多，如风险分析（信用评分、欺诈检测）、营销分析（利用数据评估营销策略成效）、响应建模（对客户响应与预测值之间关系建模的统计平台）、客户细分（将客户划分为具有共同特征的群体以改进营销策略）、推荐系统（基于客户评分为产品提供建议的过滤系统）以及文本分析（识别模式以理解数据）。</p>",
+      "text_en": "An analytics process model provides a statistical analysis using a set of processes to solve system problems and find a new market opportunity. There are many sample applications for analyzing data such as risk analytics (e.g., credit scoring, fraud detection), marketing analytics (i.e., using data to evaluate the success of marketing strategies), response modeling (i.e., statistical platform to model the relationship between the customers’ responses and the predicted values), customer segmentation (i.e., dividing the customers into groups with each group sharing the same characteristics to improve the marketing strategy), recommender systems (i.e., a filtering system that provides suggestions for products based on customer rating), and text analytics (i.e., identifying a pattern to understand the data).",
+      "text_zh": "分析过程模型通过一组流程提供统计分析，以解决系统问题并发掘新的市场机会。数据分析的示例应用很多，如风险分析（信用评分、欺诈检测）、营销分析（利用数据评估营销策略成效）、响应建模（对客户响应与预测值之间关系建模的统计平台）、客户细分（将客户划分为具有共同特征的群体以改进营销策略）、推荐系统（基于客户评分为产品提供建议的过滤系统）以及文本分析（识别模式以理解数据）。"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Creating a viable data management infrastructure for analytics applications involves much more than just building a simple machine learning model. It requires an understanding of how all the parts of the enterprise’s ecosystem work together—where/how the data flows into the data team, the environment where the data are processed/transformed, the enterprise’s conventions for visualizing/presenting data, and how the model output will be converted as input for some other enterprise applications. The main goal is to build a process that is easy to maintain and where models are iterated on, the performance is reproducible, and a model’s output can be easily understood and visualized for other stakeholders so that they may make informed business decisions. Achieving those goals requires selecting the right tools as well as an understanding of what others in the industry are doing along with best practices. <a href=\"8-6-data-management-for-shallow-and-deep-learning-applications#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 8.25\">Figure 8.25</a> shows the three-stage process of the analytics process model, which we discuss next.</p>",
+      "zh": "<p id=\"para-00016\">为分析应用构建可行的管理基础设施，远不只是建立一个简单的机器学习模型。它需要理解企业生态系统的所有部分如何协同工作——数据如何/从何处流入数据团队、数据处理/转换的环境、企业可视化/呈现数据的惯例，以及模型输出如何转换为其他企业应用的输入。主要目标是构建一个易于维护的流程，使模型能够迭代、性能可复现，且模型输出便于其他利益相关方理解与可视化，从而做出有依据的业务决策。实现这些目标需要选择合适的工具，并了解行业同行的做法与最佳实践。图 8.25 展示了分析过程模型的三个阶段，下文将逐一讨论。</p>",
+      "text_en": "Creating a viable data management infrastructure for analytics applications involves much more than just building a simple machine learning model. It requires an understanding of how all the parts of the enterprise’s ecosystem work together—where/how the data flows into the data team, the environment where the data are processed/transformed, the enterprise’s conventions for visualizing/presenting data, and how the model output will be converted as input for some other enterprise applications. The main goal is to build a process that is easy to maintain and where models are iterated on, the performance is reproducible, and a model’s output can be easily understood and visualized for other stakeholders so that they may make informed business decisions. Achieving those goals requires selecting the right tools as well as an understanding of what others in the industry are doing along with best practices. Figure 8.25 shows the three-stage process of the analytics process model, which we discuss next.",
+      "text_zh": "为分析应用构建可行的管理基础设施，远不只是建立一个简单的机器学习模型。它需要理解企业生态系统的所有部分如何协同工作——数据如何/从何处流入数据团队、数据处理/转换的环境、企业可视化/呈现数据的惯例，以及模型输出如何转换为其他企业应用的输入。主要目标是构建一个易于维护的流程，使模型能够迭代、性能可复现，且模型输出便于其他利益相关方理解与可视化，从而做出有依据的业务决策。实现这些目标需要选择合适的工具，并了解行业同行的做法与最佳实践。图 8.25 展示了分析过程模型的三个阶段，下文将逐一讨论。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of analytics process model. Preprocessing: Problem, Identify data sources, Select, Clean  and Transform data. Analytics (Analyze data). Post-processing (Test and deploy).\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of analytics process model. Preprocessing: Problem, Identify data sources, Select, Clean  and Transform data. Analytics (Analyze data). Post-processing (Test and deploy).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6c524bddeed8b8780c3411ea7845893b9e66d6b9\" data-media-type=\"image/jpeg\" alt=\"Illustration of analytics process model. Preprocessing: Problem, Identify data sources, Select, Clean  and Transform data. Analytics (Analyze data). Post-processing (Test and deploy).\" width=\"1200\" height=\"131\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6c524bddeed8b8780c3411ea7845893b9e66d6b9\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.25</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The three-stages of the analytics process model are shown. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"图中展示了分析过程模型的三个阶段\">\n <button type=\"button\" aria-label=\"点击放大图片：图中展示了分析过程模型的三个阶段\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6c524bddeed8b8780c3411ea7845893b9e66d6b9\" data-media-type=\"image/jpeg\" alt=\"图中展示了分析过程模型的三个阶段\" width=\"1200\" height=\"131\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6c524bddeed8b8780c3411ea7845893b9e66d6b9\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.25</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">图中展示了分析过程模型的三个阶段 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.25 The three-stages of the analytics process model are shown. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.25 图中展示了分析过程模型的三个阶段 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Data Preprocessing</h4>",
+      "zh": "<h4 data-type=\"title\">数据预处理</h4>",
+      "text_en": "Data Preprocessing",
+      "text_zh": "数据预处理"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Types of Analytics</h4>",
+      "zh": "<h4 data-type=\"title\">分析类型</h4>",
+      "text_en": "Types of Analytics",
+      "text_zh": "分析类型"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">After finishing the preprocessing, the analytic step will start (<a href=\"8-6-data-management-for-shallow-and-deep-learning-applications#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 8.26\">Figure 8.26</a>). This step aims to extract a decision model from the preprocessed data. To build such a model, there are many models, such as predictive analytics, evaluating predictive models, descriptive analytics, and social network analytics.</p>",
+      "zh": "<p id=\"para-00018\">完成预处理后，进入分析步骤（图 8.26）。该步骤旨在从预处理后的数据中提取决策模型。构建此类模型有多种方法，如预测分析、预测模型评估、描述性分析和社会网络分析。</p>",
+      "text_en": "After finishing the preprocessing, the analytic step will start ( Figure 8.26 ). This step aims to extract a decision model from the preprocessed data. To build such a model, there are many models, such as predictive analytics, evaluating predictive models, descriptive analytics, and social network analytics.",
+      "text_zh": "完成预处理后，进入分析步骤（图 8.26）。该步骤旨在从预处理后的数据中提取决策模型。构建此类模型有多种方法，如预测分析、预测模型评估、描述性分析和社会网络分析。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of Data mining (Association analysis, Apriori/FP-growth algorithm, Classification, Decision tree, Bayesian networks, Cluster analysis, K-means/hierarchical clustering) and Machine learning (Supervised/Unsupervised learning, Regression model decision trees, Clustering association, Other, Reinforce/Deep learning).\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of Data mining (Association analysis, Apriori/FP-growth algorithm, Classification, Decision tree, Bayesian networks, Cluster analysis, K-means/hierarchical clustering) and Machine learning (Supervised/Unsupervised learning, Regression model decision trees, Clustering association, Other, Reinforce/Deep learning).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ad55b9eced883d3df4b11c5462653ceea7c710ca\" data-media-type=\"image/jpeg\" alt=\"Illustration of Data mining (Association analysis, Apriori/FP-growth algorithm, Classification, Decision tree, Bayesian networks, Cluster analysis, K-means/hierarchical clustering) and Machine learning (Supervised/Unsupervised learning, Regression model decision trees, Clustering association, Other, Reinforce/Deep learning).\" width=\"971\" height=\"794\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ad55b9eced883d3df4b11c5462653ceea7c710ca\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.26</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Many techniques can be used to analyze data in order to make a business decision. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"可用于分析数据以做出业务决策的技术有很多种\">\n <button type=\"button\" aria-label=\"点击放大图片：可用于分析数据以做出业务决策的技术有很多种\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ad55b9eced883d3df4b11c5462653ceea7c710ca\" data-media-type=\"image/jpeg\" alt=\"可用于分析数据以做出业务决策的技术有很多种\" width=\"971\" height=\"794\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ad55b9eced883d3df4b11c5462653ceea7c710ca\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.26</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">可用于分析数据以做出业务决策的技术有很多种 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.26 Many techniques can be used to analyze data in order to make a business decision. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.26 可用于分析数据以做出业务决策的技术有很多种 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\">Predicting the target measure of interest using regression (e.g., linear regression, logistic regression) and classification (e.g., decision trees) is <span data-type=\"term\" id=\"term-00038\" group-by=\"p\">predictive analysis</span>. Evaluating predictive models splits up the dataset with specific performance measures. Patterns of customer behavior (e.g., association rules, sequence rules, and clustering) are considered <span data-type=\"term\" id=\"term-00039\" group-by=\"d\">descriptive analytics</span>.</p>",
+      "zh": "<p id=\"para-00019\">使用回归（如线性回归、逻辑回归）和分类（如决策树）预测目标度量称为预测分析。评估预测模型会使用特定性能度量划分数据集。客户行为模式（如关联规则、序列规则和聚类）则属于描述性分析。</p>",
+      "text_en": "Predicting the target measure of interest using regression (e.g., linear regression, logistic regression) and classification (e.g., decision trees) is predictive analysis . Evaluating predictive models splits up the dataset with specific performance measures. Patterns of customer behavior (e.g., association rules, sequence rules, and clustering) are considered descriptive analytics .",
+      "text_zh": "使用回归（如线性回归、逻辑回归）和分类（如决策树）预测目标度量称为预测分析。评估预测模型会使用特定性能度量划分数据集。客户行为模式（如关联规则、序列规则和聚类）则属于描述性分析。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Predictive Analytics</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">Predictive Analytics</span></h4>",
+      "text_en": "Predictive Analytics",
+      "text_zh": "Predictive Analytics"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Postprocessing of Analytical Models</h4>",
+      "zh": "<h4 data-type=\"title\">分析模型的后处理</h4>",
+      "text_en": "Postprocessing of Analytical Models",
+      "text_zh": "分析模型的后处理"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Evaluating Analytics</h4>",
+      "zh": "<h4 data-type=\"title\">分析评估</h4>",
+      "text_en": "Evaluating Analytics",
+      "text_zh": "分析评估"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">Analytics models should solve the business problem for which it was developed (business relevance) and should be acceptable statically (statistical performance and validity). The analytical model should be understandable to the decision-maker (interpretability) and operationally efficient. Measuring the model performance uses TCO and ROI. The <span data-type=\"term\" id=\"term-00041\" group-by=\"t\">total cost of ownership (TCO)</span> represents the cost of owning and operating the analytical model over time. The calculation of <span data-type=\"term\" id=\"term-00042\" group-by=\"r\">return on investment (ROI)</span> determines the ratio of net profits divided by the investment of resources.</p>",
+      "zh": "<p id=\"para-00022\">分析模型应能解决其开发所针对的业务问题（业务相关性），在统计上应可接受（统计性能与有效性）。分析模型应便于决策者理解（可解释性），且运行时高效。衡量模型性能使用 TCO 与 ROI。总拥有成本（TCO）表示随时间拥有和运营分析模型的成本。投资回报率（ROI）的计算确定净利润与资源投入之比。</p>",
+      "text_en": "Analytics models should solve the business problem for which it was developed (business relevance) and should be acceptable statically (statistical performance and validity). The analytical model should be understandable to the decision-maker (interpretability) and operationally efficient. Measuring the model performance uses TCO and ROI. The total cost of ownership (TCO) represents the cost of owning and operating the analytical model over time. The calculation of return on investment (ROI) determines the ratio of net profits divided by the investment of resources.",
+      "text_zh": "分析模型应能解决其开发所针对的业务问题（业务相关性），在统计上应可接受（统计性能与有效性）。分析模型应便于决策者理解（可解释性），且运行时高效。衡量模型性能使用 TCO 与 ROI。总拥有成本（TCO）表示随时间拥有和运营分析模型的成本。投资回报率（ROI）的计算确定净利润与资源投入之比。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">Machine Learning</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">Machine Learning</span></h4>",
+      "text_en": "Machine Learning",
+      "text_zh": "Machine Learning"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">You are given a dataset that pertains to hospital patients affected with a particular condition and you are asked to create a predictive model that could be used to assess testing new individuals for this condition.</p>",
+      "zh": "<p id=\"para-00023\">给你一个与患有某种特定疾病的医院患者相关的数据集，要求你创建一个预测模型，用于评估对新个体进行该疾病检测。</p>",
+      "text_en": "You are given a dataset that pertains to hospital patients affected with a particular condition and you are asked to create a predictive model that could be used to assess testing new individuals for this condition.",
+      "text_zh": "给你一个与患有某种特定疾病的医院患者相关的数据集，要求你创建一个预测模型，用于评估对新个体进行该疾病检测。"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">Would you use shallow or deep machine learning to solve this problem? Explain your dataset and logic for solving the health-care problem.</p>",
+      "zh": "<p id=\"para-00025\">你会使用浅层机器学习还是深度学习来解决这个问题？请说明你的数据集以及解决这一医疗问题的思路。</p>",
+      "text_en": "Would you use shallow or deep machine learning to solve this problem? Explain your dataset and logic for solving the health-care problem.",
+      "text_zh": "你会使用浅层机器学习还是深度学习来解决这个问题？请说明你的数据集以及解决这一医疗问题的思路。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Big Data Analytics Frameworks for Shallow Machine Learning</h3>",
+      "zh": "<h3 data-type=\"title\">面向浅层机器学习的大数据分析框架</h3>",
+      "text_en": "Big Data Analytics Frameworks for Shallow Machine Learning",
+      "text_zh": "面向浅层机器学习的大数据分析框架"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">Big data analytics creates a model from a set of data, and to learn from the data, we need machine learning (ML) algorithms. This section discusses <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00043\" group-by=\"M\">MapReduce</span>, Hadoop framework, SQL on Hadoop, Apache Spark framework, streaming big data analytics, on-premises versus cloud solutions, and searching unstructured data and enterprise search.</p>",
+      "zh": "<p id=\"para-00027\">大数据分析从一组数据中创建模型，而要从数据中学习，需要机器学习（ML）算法。本节讨论 MapReduce、Hadoop 框架、Hadoop 上的 SQL、Apache Spark 框架、流式大数据分析、本地部署与云端方案，以及非结构化数据检索和企业搜索。</p>",
+      "text_en": "Big data analytics creates a model from a set of data, and to learn from the data, we need machine learning (ML) algorithms. This section discusses MapReduce , Hadoop framework, SQL on Hadoop, Apache Spark framework, streaming big data analytics, on-premises versus cloud solutions, and searching unstructured data and enterprise search.",
+      "text_zh": "大数据分析从一组数据中创建模型，而要从数据中学习，需要机器学习（ML）算法。本节讨论 MapReduce、Hadoop 框架、Hadoop 上的 SQL、Apache Spark 框架、流式大数据分析、本地部署与云端方案，以及非结构化数据检索和企业搜索。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">MapReduce</h4>",
+      "zh": "<h4 data-type=\"title\">MapReduce</h4>",
+      "text_en": "MapReduce",
+      "text_zh": "MapReduce"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">MapReduce is a two-step computational approach for processing large (multiterabyte or greater) datasets distributed across large clusters of commodity hardware in a reliable, fault-tolerant way (<a href=\"8-6-data-management-for-shallow-and-deep-learning-applications#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 8.27\">Figure 8.27</a>). The first step is distributing data across multiple computers (Map) with each performing a computation on its slice of the data in parallel. The next step combines those results in a pair-wise manner (Reduce).</p>",
+      "zh": "<p id=\"para-00028\">MapReduce 是一种两步计算方法，用于以可靠、容错的方式处理分布在大型商用硬件集群上的大规模（数 TB 或更大）数据集（图 8.27）。第一步是将数据分布到多台计算机上（Map），每台计算机并行对其数据分片执行计算。下一步以成对方式合并这些结果（Reduce）。</p>",
+      "text_en": "MapReduce is a two-step computational approach for processing large (multiterabyte or greater) datasets distributed across large clusters of commodity hardware in a reliable, fault-tolerant way ( Figure 8.27 ). The first step is distributing data across multiple computers (Map) with each performing a computation on its slice of the data in parallel. The next step combines those results in a pair-wise manner (Reduce).",
+      "text_zh": "MapReduce 是一种两步计算方法，用于以可靠、容错的方式处理分布在大型商用硬件集群上的大规模（数 TB 或更大）数据集（图 8.27）。第一步是将数据分布到多台计算机上（Map），每台计算机并行对其数据分片执行计算。下一步以成对方式合并这些结果（Reduce）。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of Big Data input going through Map() then Reduce(), resulting in output.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of Big Data input going through Map() then Reduce(), resulting in output.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e3905c572448cbf29faa5c1aab5a599296e8a97c\" data-media-type=\"image/jpeg\" alt=\"Illustration of Big Data input going through Map() then Reduce(), resulting in output.\" width=\"563\" height=\"728\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e3905c572448cbf29faa5c1aab5a599296e8a97c\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.27</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">After the data input stage, Map will start then Reduce to produce the output. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"数据输入阶段之后，先执行 Map，再执行 Reduce 以产生输出\">\n <button type=\"button\" aria-label=\"点击放大图片：数据输入阶段之后，先执行 Map，再执行 Reduce 以产生输出\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/e3905c572448cbf29faa5c1aab5a599296e8a97c\" data-media-type=\"image/jpeg\" alt=\"数据输入阶段之后，先执行 Map，再执行 Reduce 以产生输出\" width=\"563\" height=\"728\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/e3905c572448cbf29faa5c1aab5a599296e8a97c\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.27</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">数据输入阶段之后，先执行 Map，再执行 Reduce 以产生输出 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.27 After the data input stage, Map will start then Reduce to produce the output. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.27 数据输入阶段之后，先执行 Map，再执行 Reduce 以产生输出 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Hadoop Framework</h4>",
+      "zh": "<h4 data-type=\"title\">Hadoop 框架</h4>",
+      "text_en": "Hadoop Framework",
+      "text_zh": "Hadoop 框架"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\"><span data-type=\"term\" id=\"term-00044\" group-by=\"H\">Hadoop</span> is distributed data infrastructures that leverage clusters to store and process massive amounts of data. An open-source software framework used for distributed storage and processing of big datasets can be set up over a cluster of computers built from normal, commodity <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00045\" group-by=\"h\">hardware</span>. Many vendors such as Amazon, Cloudera, Dell, Oracle, and Microsoft offer their implementation of a Hadoop stack.</p>",
+      "zh": "<p id=\"para-00029\">Hadoop 是利用集群存储和处置海量数据的分布式数据基础设施。这个用于分布式存储与处理大数据集的开源软件框架，可搭建在由普通商用硬件组成的计算机集群之上。亚马逊、Cloudera、戴尔、Oracle 和微软等许多厂商都提供了各自的 Hadoop 技术栈实现。</p>",
+      "text_en": "Hadoop is distributed data infrastructures that leverage clusters to store and process massive amounts of data. An open-source software framework used for distributed storage and processing of big datasets can be set up over a cluster of computers built from normal, commodity hardware . Many vendors such as Amazon, Cloudera, Dell, Oracle, and Microsoft offer their implementation of a Hadoop stack.",
+      "text_zh": "Hadoop 是利用集群存储和处置海量数据的分布式数据基础设施。这个用于分布式存储与处理大数据集的开源软件框架，可搭建在由普通商用硬件组成的计算机集群之上。亚马逊、Cloudera、戴尔、Oracle 和微软等许多厂商都提供了各自的 Hadoop 技术栈实现。"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">Hadoop leverages distribution and consists of three main components:</p>",
+      "zh": "<p id=\"para-00030\">Hadoop 利用分布式特性，由三个主要组件构成：</p>",
+      "text_en": "Hadoop leverages distribution and consists of three main components:",
+      "text_zh": "Hadoop 利用分布式特性，由三个主要组件构成："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>Hadoop Distributed File System (HDFS): A way to store and keep track of data across multiple (distributed) physical hard drives</li>\n    <li>MapReduce: A framework for processing data across distributed processors</li>\n    <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"Y\">Yet Another Resource Negotiator (YARN)</span>: A cluster management framework that orchestrates the distribution of CPU usage, memory, and network bandwidth allocation across distributed computers</li></ul>",
+      "zh": "<ul id=\"list-00003\"><li>Hadoop 分布式文件系统（HDFS）：在多个（分布式）物理硬盘上存储并跟踪数据的一种方式</li><li>MapReduce：跨分布式处理器处理数据的框架</li><li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00046\" group-by=\"Y\">Yet Another Resource Negotiator（YARN）</span>：一种集群管理框架，负责编排分布式计算机之间的 CPU 使用、内存和网络带宽分配</li></ul>",
+      "text_en": "Hadoop Distributed File System (HDFS): A way to store and keep track of data across multiple (distributed) physical hard drives MapReduce: A framework for processing data across distributed processors Yet Another Resource Negotiator (YARN) : A cluster management framework that orchestrates the distribution of CPU usage, memory, and network bandwidth allocation across distributed computers",
+      "text_zh": "Hadoop 分布式文件系统（HDFS）：在多个（分布式）物理硬盘上存储并跟踪数据的一种方式 MapReduce：跨分布式处理器处理数据的框架 Yet Another Resource Negotiator（YARN） ：一种集群管理框架，负责编排分布式计算机之间的 CPU 使用、内存和网络带宽分配"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">SQL on Hadoop</h4>",
+      "zh": "<h4 data-type=\"title\">Hadoop 上的 SQL</h4>",
+      "text_en": "SQL on Hadoop",
+      "text_zh": "Hadoop 上的 SQL"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Apache Spark Framework</h4>",
+      "zh": "<h4 data-type=\"title\">Apache Spark 框架</h4>",
+      "text_en": "Apache Spark Framework",
+      "text_zh": "Apache Spark 框架"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Streaming Big Data Analytics</h4>",
+      "zh": "<h4 data-type=\"title\">流式大数据分析</h4>",
+      "text_en": "Streaming Big Data Analytics",
+      "text_zh": "流式大数据分析"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">On-Premises vs. Cloud Solutions</h4>",
+      "zh": "<h4 data-type=\"title\">本地部署与云端方案</h4>",
+      "text_en": "On-Premises vs. Cloud Solutions",
+      "text_zh": "本地部署与云端方案"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">Another innovation that has completely transformed enterprise big data analytics capabilities is the rise of cloud services. Before cloud services were available, businesses had to buy on-premises data storage and analytics solutions from software and hardware vendors, pay up front for perpetual software license fees and annual hardware maintenance, pay service fees along with the costs of things such as power, cooling, security, disaster protection, and IT staff for building and maintaining the on-premises infrastructure. Even when it was technically possible to store and process big data, most businesses found it cost prohibitive to do so at scale. Scaling with on-premises infrastructure also requires an extensive design and procurement process, which takes a long time to implement and requires substantial up-front capital. Many potentially valuable data collection and analytics possibilities were ignored as a result. Some key benefits of cloud computing include scalability, flexibility, cost savings, reliability, and disaster recovery.</p>",
+      "zh": "<p id=\"para-00035\">另一项彻底改变企业大数据分析能力的创新是云服务的兴起。在云服务出现之前，企业不得不向软硬件厂商购买本地数据存储与分析方案，预付永久软件许可费和年度硬件维护费，还要支付服务费以及电力、制冷、安全、灾难防护和 IT 人员等建设与维护本地基础设施的成本。即使技术上能够存储和处理大数据，多数企业也发现规模化实施成本高得令人望而却步。基于本地基础设施进行扩展还需要漫长的设计与采购流程，实施周期长且需要大量前期资本。因此，许多本具价值的数据采集与分析机会被放弃。云计算的主要优势包括可扩展性、灵活性、成本节约、可靠性与灾难恢复。</p>",
+      "text_en": "Another innovation that has completely transformed enterprise big data analytics capabilities is the rise of cloud services. Before cloud services were available, businesses had to buy on-premises data storage and analytics solutions from software and hardware vendors, pay up front for perpetual software license fees and annual hardware maintenance, pay service fees along with the costs of things such as power, cooling, security, disaster protection, and IT staff for building and maintaining the on-premises infrastructure. Even when it was technically possible to store and process big data, most businesses found it cost prohibitive to do so at scale. Scaling with on-premises infrastructure also requires an extensive design and procurement process, which takes a long time to implement and requires substantial up-front capital. Many potentially valuable data collection and analytics possibilities were ignored as a result. Some key benefits of cloud computing include scalability, flexibility, cost savings, reliability, and disaster recovery.",
+      "text_zh": "另一项彻底改变企业大数据分析能力的创新是云服务的兴起。在云服务出现之前，企业不得不向软硬件厂商购买本地数据存储与分析方案，预付永久软件许可费和年度硬件维护费，还要支付服务费以及电力、制冷、安全、灾难防护和 IT 人员等建设与维护本地基础设施的成本。即使技术上能够存储和处理大数据，多数企业也发现规模化实施成本高得令人望而却步。基于本地基础设施进行扩展还需要漫长的设计与采购流程，实施周期长且需要大量前期资本。因此，许多本具价值的数据采集与分析机会被放弃。云计算的主要优势包括可扩展性、灵活性、成本节约、可靠性与灾难恢复。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Searching Unstructured Data and Enterprise Search</h4>",
+      "zh": "<h4 data-type=\"title\">非结构化数据检索与企业搜索</h4>",
+      "text_en": "Searching Unstructured Data and Enterprise Search",
+      "text_zh": "非结构化数据检索与企业搜索"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Cognitive Analytics and Artificial Intelligence</h3>",
+      "zh": "<h3 data-type=\"title\">认知分析与人工智能</h3>",
+      "text_en": "Cognitive Analytics and Artificial Intelligence",
+      "text_zh": "认知分析与人工智能"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">The technology that tries to simulate a human’s way of solving problems (e.g., Siri and Alexa) is called <span data-type=\"term\" id=\"term-00054\" group-by=\"c\">cognitive computing</span>. <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00055\" group-by=\"A\">Artificial intelligence (AI)</span> is a system that creates intelligent ways to solve problems that previously required human interaction.</p>",
+      "zh": "<p id=\"para-00038\">试图模拟人类解决问题方式的技术（如 Siri 和 Alexa）称为认知计算。人工智能（AI）是一种系统，它创造出智能方法来解决此前需要人工交互才能解决的问题。</p>",
+      "text_en": "The technology that tries to simulate a human’s way of solving problems (e.g., Siri and Alexa) is called cognitive computing . Artificial intelligence (AI) is a system that creates intelligent ways to solve problems that previously required human interaction.",
+      "text_zh": "试图模拟人类解决问题方式的技术（如 Siri 和 Alexa）称为认知计算。人工智能（AI）是一种系统，它创造出智能方法来解决此前需要人工交互才能解决的问题。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Cognitive Computing</h4>",
+      "zh": "<h4 data-type=\"title\">认知计算</h4>",
+      "text_en": "Cognitive Computing",
+      "text_zh": "认知计算"
+    },
+    {
+      "id": "para-00039",
+      "tag": "p",
+      "en": "<p id=\"para-00039\">Three components must interact to achieve AI (<a href=\"8-6-data-management-for-shallow-and-deep-learning-applications#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 8.28\">Figure 8.28</a>): syntax (structure), semantics (meaning), and inference (reasoning/planning). Human intelligence requires that these three components rely on some form of data management and relate to deep learning of other brain functions such as restricted Boltzmann machines, stacked autoencoder, and deep belief networks. Restricted Boltzmann machines are artificial networks that can learn a probability distribution using a set of input. Stacked autoencoder is an artificial network used to learn unlabeled data through efficient coding. Deep belief networks are intelligent networks used to invent a solution for a specific problem when the traditional intelligent network could not solve it.</p>",
+      "zh": "<p id=\"para-00039\">实现人工智能需要三个组成部分相互作用（图 8.28）：语法（结构）、语义（含义）和推理（推理/规划）。人类智能要求这三个组成部分依赖某种形式的数据管理，并关联到对其他大脑功能的深度学习，如受限玻尔兹曼机、堆叠自编码器和深度信念网络。受限玻尔兹曼机是能够利用一组输入学习概率分布的人工网络。堆叠自编码器是通过高效编码学习无标签数据的人工网络。深度信念网络是在传统智能网络无法解决某特定问题时，用于为该问题构思解决方案的智能网络。</p>",
+      "text_en": "Three components must interact to achieve AI ( Figure 8.28 ): syntax (structure), semantics (meaning), and inference (reasoning/planning). Human intelligence requires that these three components rely on some form of data management and relate to deep learning of other brain functions such as restricted Boltzmann machines, stacked autoencoder, and deep belief networks. Restricted Boltzmann machines are artificial networks that can learn a probability distribution using a set of input. Stacked autoencoder is an artificial network used to learn unlabeled data through efficient coding. Deep belief networks are intelligent networks used to invent a solution for a specific problem when the traditional intelligent network could not solve it.",
+      "text_zh": "实现人工智能需要三个组成部分相互作用（图 8.28）：语法（结构）、语义（含义）和推理（推理/规划）。人类智能要求这三个组成部分依赖某种形式的数据管理，并关联到对其他大脑功能的深度学习，如受限玻尔兹曼机、堆叠自编码器和深度信念网络。受限玻尔兹曼机是能够利用一组输入学习概率分布的人工网络。堆叠自编码器是通过高效编码学习无标签数据的人工网络。深度信念网络是在传统智能网络无法解决某特定问题时，用于为该问题构思解决方案的智能网络。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of head with Language and Vision inside, with Semantics, Inference, and Syntax circling around.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of head with Language and Vision inside, with Semantics, Inference, and Syntax circling around.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/48f89c348d02e85b4d6189987cfa11d3185ae741\" data-media-type=\"image/jpeg\" alt=\"Illustration of head with Language and Vision inside, with Semantics, Inference, and Syntax circling around.\" width=\"577\" height=\"491\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/48f89c348d02e85b4d6189987cfa11d3185ae741\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.28</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Components of artificial intelligence include syntax, semantics, and inference. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"人工智能的组成部分包括语法、语义和推理\">\n <button type=\"button\" aria-label=\"点击放大图片：人工智能的组成部分包括语法、语义和推理\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/48f89c348d02e85b4d6189987cfa11d3185ae741\" data-media-type=\"image/jpeg\" alt=\"人工智能的组成部分包括语法、语义和推理\" width=\"577\" height=\"491\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/48f89c348d02e85b4d6189987cfa11d3185ae741\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.28</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">人工智能的组成部分包括语法、语义和推理 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.28 Components of artificial intelligence include syntax, semantics, and inference. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.28 人工智能的组成部分包括语法、语义和推理 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Sample AI Applications</h4>",
+      "zh": "<h4 data-type=\"title\">人工智能应用示例</h4>",
+      "text_en": "Sample AI Applications",
+      "text_zh": "人工智能应用示例"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Reinforcement and Transfer Learning</h4>",
+      "zh": "<h4 data-type=\"title\">强化学习与迁移学习</h4>",
+      "text_en": "Reinforcement and Transfer Learning",
+      "text_zh": "强化学习与迁移学习"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">The machine learning method based on encouraging desired behaviors and removing undesired behaviors is called <span data-type=\"term\" id=\"term-00056\" group-by=\"r\">reinforcement</span>. The machine learning method based on reusing the result of a specific task to start a new task is called <span data-type=\"term\" id=\"term-00057\" group-by=\"t\">transfer learning</span>. A <span data-type=\"term\" id=\"term-00058\" group-by=\"d\">deep learning network</span> is a type of machine learning method based on artificial neural networks (<a href=\"8-6-data-management-for-shallow-and-deep-learning-applications#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 8.29\">Figure 8.29</a>). Artificial neural networks simulate the network of neurons to make a computer learn and make decisions like the human brain does (e.g., recurrent neural networks or RNNs, which are an artificial neural network, uses time series data). There are various classes of deep learning networks such as:</p>",
+      "zh": "<p id=\"para-00041\">基于鼓励期望行为、消除非期望行为的机器学习方法称为强化学习。基于复用特定任务结果以启动新任务的机器学习方法称为迁移学习。深度学习网络是基于人工神经网络的一类机器学习方法（图 8.29）。人工神经网络模拟神经元网络，使计算机像人脑一样学习和决策（例如循环神经网络 RNN 就是一种使用时间序列数据的人工神经网络）。深度学习网络有多种类别，例如：</p>",
+      "text_en": "The machine learning method based on encouraging desired behaviors and removing undesired behaviors is called reinforcement . The machine learning method based on reusing the result of a specific task to start a new task is called transfer learning . A deep learning network is a type of machine learning method based on artificial neural networks ( Figure 8.29 ). Artificial neural networks simulate the network of neurons to make a computer learn and make decisions like the human brain does (e.g., recurrent neural networks or RNNs, which are an artificial neural network, uses time series data). There are various classes of deep learning networks such as:",
+      "text_zh": "基于鼓励期望行为、消除非期望行为的机器学习方法称为强化学习。基于复用特定任务结果以启动新任务的机器学习方法称为迁移学习。深度学习网络是基于人工神经网络的一类机器学习方法（图 8.29）。人工神经网络模拟神经元网络，使计算机像人脑一样学习和决策（例如循环神经网络 RNN 就是一种使用时间序列数据的人工神经网络）。深度学习网络有多种类别，例如："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ul",
+      "en": "<ul id=\"list-00004\">\n    <li>Cloud-based deep learning frameworks such as Microsoft Cognitive Toolkit, which is an open-source toolkit for commercial-grade distributed deep learning</li>\n    <li>Google TensorFlow system applications for neural network computing and deep learning such as handwritten digit recognition and cognitive services</li>\n    <li>Predictive software libraries for cognitive applications such as Keras, which is an open-source software library that provides a Python interface for artificial neural networks</li></ul>",
+      "zh": "<ul id=\"list-00004\"><li>基于云的深度学习框架，如 Microsoft Cognitive Toolkit，这是一个用于商业级分布式深度学习的开源工具包</li><li>Google TensorFlow 系统应用，用于神经网络计算与深度学习，如手写数字识别和认知服务</li><li>面向认知应用的预测软件库，如 Keras，这是一个为人工神经网络提供 Python 接口的开源软件库</li></ul>",
+      "text_en": "Cloud-based deep learning frameworks such as Microsoft Cognitive Toolkit, which is an open-source toolkit for commercial-grade distributed deep learning Google TensorFlow system applications for neural network computing and deep learning such as handwritten digit recognition and cognitive services Predictive software libraries for cognitive applications such as Keras, which is an open-source software library that provides a Python interface for artificial neural networks",
+      "text_zh": "基于云的深度学习框架，如 Microsoft Cognitive Toolkit，这是一个用于商业级分布式深度学习的开源工具包 Google TensorFlow 系统应用，用于神经网络计算与深度学习，如手写数字识别和认知服务 面向认知应用的预测软件库，如 Keras，这是一个为人工神经网络提供 Python 接口的开源软件库"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of input as purple circle, next to column of green circle, connected by arrows to blue circles, connected to a peach circle labelled Output.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of input as purple circle, next to column of green circle, connected by arrows to blue circles, connected to a peach circle labelled Output.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/553754b27eff77bc7b10f6597bb796565a267184\" data-media-type=\"image/jpeg\" alt=\"Illustration of input as purple circle, next to column of green circle, connected by arrows to blue circles, connected to a peach circle labelled Output.\" width=\"1059\" height=\"593\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/553754b27eff77bc7b10f6597bb796565a267184\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.29</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The deep learning process uses artificial neural networks. (credit: modification of \"NeuralNetwork\" by Loxaxs/Wikimedia Commons, CC0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"深度学习过程使用人工神经网络（来源：Loxaxs/Wikimedia Commons 的“NeuralNetwork”，CC0，经修改）\">\n <button type=\"button\" aria-label=\"点击放大图片：深度学习过程使用人工神经网络（来源：Loxaxs/Wikimedia Commons 的“NeuralNetwork”，CC0，经修改）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/553754b27eff77bc7b10f6597bb796565a267184\" data-media-type=\"image/jpeg\" alt=\"深度学习过程使用人工神经网络（来源：Loxaxs/Wikimedia Commons 的“NeuralNetwork”，CC0，经修改）\" width=\"1059\" height=\"593\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/553754b27eff77bc7b10f6597bb796565a267184\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.29</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">深度学习过程使用人工神经网络（来源：Loxaxs/Wikimedia Commons 的“NeuralNetwork”，CC0，经修改） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.29 The deep learning process uses artificial neural networks. (credit: modification of \"NeuralNetwork\" by Loxaxs/Wikimedia Commons, CC0)",
+      "text_zh": "图 8.29 深度学习过程使用人工神经网络（来源：Loxaxs/Wikimedia Commons 的“NeuralNetwork”，CC0，经修改） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Cognitive Analytics Frameworks for Deep Machine Learning</h3>",
+      "zh": "<h3 data-type=\"title\">面向深度机器学习的认知分析框架</h3>",
+      "text_en": "Cognitive Analytics Frameworks for Deep Machine Learning",
+      "text_zh": "面向深度机器学习的认知分析框架"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">In this section, we introduce examples of Cognitive analytics frameworks for deep machine learning applications such as Spark MLlib, Amazon Machine Learning Platform and MXNet, Google TensorFlow, Azure Machine Learning Platform, and Microsoft Cognitive Toolkit.</p>",
+      "zh": "<p id=\"para-00042\">本节介绍面向深度机器学习应用的认知分析框架示例，如 Spark MLlib、Amazon Machine Learning Platform 与 MXNet、Google TensorFlow、Azure 机器学习平台以及 Microsoft Cognitive Toolkit。</p>",
+      "text_en": "In this section, we introduce examples of Cognitive analytics frameworks for deep machine learning applications such as Spark MLlib, Amazon Machine Learning Platform and MXNet, Google TensorFlow, Azure Machine Learning Platform, and Microsoft Cognitive Toolkit.",
+      "text_zh": "本节介绍面向深度机器学习应用的认知分析框架示例，如 Spark MLlib、Amazon Machine Learning Platform 与 MXNet、Google TensorFlow、Azure 机器学习平台以及 Microsoft Cognitive Toolkit。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Spark MLlib</h4>",
+      "zh": "<h4 data-type=\"title\">Spark MLlib</h4>",
+      "text_en": "Spark MLlib",
+      "text_zh": "Spark MLlib"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">MXNet</h4>",
+      "zh": "<h4 data-type=\"title\">MXNet</h4>",
+      "text_en": "MXNet",
+      "text_zh": "MXNet"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Google TensorFlow</h4>",
+      "zh": "<h4 data-type=\"title\">Google TensorFlow</h4>",
+      "text_en": "Google TensorFlow",
+      "text_zh": "Google TensorFlow"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Azure Machine Learning Platform and Microsoft Cognitive Toolkit</h4>",
+      "zh": "<h4 data-type=\"title\">Azure 机器学习平台与 Microsoft Cognitive Toolkit</h4>",
+      "text_en": "Azure Machine Learning Platform and Microsoft Cognitive Toolkit",
+      "text_zh": "Azure 机器学习平台与 Microsoft Cognitive Toolkit"
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">The Microsoft Cognitive Toolkit software is available for download in a variety of formats so that deep learning examples can be run on Azure as clusters of Docker containers (i.e., multiple nodes joined using a special configuration).</p>",
+      "zh": "<p id=\"para-00046\">Microsoft Cognitive Toolkit 软件提供多种格式供下载，使深度学习示例能够作为 Docker 容器集群（即通过特殊配置连接的多个节点）在 Azure 上运行。</p>",
+      "text_en": "The Microsoft Cognitive Toolkit software is available for download in a variety of formats so that deep learning examples can be run on Azure as clusters of Docker containers (i.e., multiple nodes joined using a special configuration).",
+      "text_zh": "Microsoft Cognitive Toolkit 软件提供多种格式供下载，使深度学习示例能够作为 Docker 容器集群（即通过特殊配置连接的多个节点）在 Azure 上运行。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">MPP Is NYSE VIP</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">MPP Is NYSE VIP</span></h4>",
+      "text_en": "MPP Is NYSE VIP",
+      "text_zh": "MPP Is NYSE VIP"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Massively Parallel Processing (MPP) Databases</h3>",
+      "zh": "<h3 data-type=\"title\">大规模并行处理（MPP）数据库</h3>",
+      "text_en": "Massively Parallel Processing (MPP) Databases",
+      "text_zh": "大规模并行处理（MPP）数据库"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "h3",
+      "en": "<h3 data-type=\"footnote-refs-title\">Footnotes</h3>",
+      "zh": "<h3 data-type=\"footnote-refs-title\">脚注</h3>",
+      "text_en": "Footnotes",
+      "text_zh": "脚注"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "ul",
+      "en": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">3</a><span data-type=\"footnote-ref-content\">IBM. Parallel processing technologies. Last updated March 21, 2023. Available at <a href=\"https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" aria-label=\"Go to https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" data-bare-link=\"true\">https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing</a>.</span></li></ul>",
+      "zh": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"foot-00001\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">3</a><span data-type=\"footnote-ref-content\">IBM. Parallel processing technologies. 最后更新于 2023 年 3 月 21 日。参见 <a href=\"https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" aria-label=\"前往 https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing\" data-bare-link=\"true\">https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing</a>。</span></li></ul>",
+      "text_en": "3 IBM. Parallel processing technologies. Last updated March 21, 2023. Available at https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing .",
+      "text_zh": "3 IBM. Parallel processing technologies. 最后更新于 2023 年 3 月 21 日。参见 https://www.ibm.com/docs/en/iis/11.5?topic=topologies-parallel-processing 。"
+    }
+  ]
+}

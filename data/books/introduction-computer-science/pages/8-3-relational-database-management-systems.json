@@ -1,0 +1,1071 @@
+{
+  "book": "introduction-computer-science",
+  "slug": "8-3-relational-database-management-systems",
+  "title": {
+    "en": "8.3 Relational Database Management Systems",
+    "zh": "8.3 关系数据库管理系统"
+  },
+  "chapter": "",
+  "chapter_title": "8 Data Management",
+  "unit": "Designing and Developing Software Solutions",
+  "source_url": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-8-3-relational-database-management-systems",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.3 Relational Database Management Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">8.3 关系数据库管理系统</span></h2>",
+      "text_en": " 8.3 Relational Database Management Systems",
+      "text_zh": "8.3 关系数据库管理系统"
+    },
+    {
+      "id": "page_daaac4dc-e30b-4bc8-b251-82e84d1c3084_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_daaac4dc-e30b-4bc8-b251-82e84d1c3084_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Relational Database Management Systems</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_daaac4dc-e30b-4bc8-b251-82e84d1c3084_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">8.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">关系数据库管理系统</span></h2>",
+      "text_en": "8.3 Relational Database Management Systems",
+      "text_zh": "8.3 关系数据库管理系统"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"para-00001\">学完本节后，你将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，你将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n    <li>Discuss the relational model</li>\n    <li>Describe the theoretical and practical aspects of the Structured Query Language (SQL)</li>\n    <li>Explain how to create a logical relational database design</li>\n    <li>Demonstrate how to create a physical relational database design</li>\n    <li>Discuss application programming interfaces and techniques used to program relational database applications</li>\n    <li>Identify the various components of a relational database management system</li></ul>",
+      "zh": "<ul id=\"list-00001\"><li>讨论关系模型</li><li>描述结构化查询语言（SQL）的理论与实践方面</li><li>解释如何创建逻辑关系数据库设计</li><li>演示如何创建物理关系数据库设计</li><li>讨论用于编写关系数据库应用的应用程序编程接口与技术</li><li>识别关系数据库管理系统的各个组件</li></ul>",
+      "text_en": "Discuss the relational model Describe the theoretical and practical aspects of the Structured Query Language (SQL) Explain how to create a logical relational database design Demonstrate how to create a physical relational database design Discuss application programming interfaces and techniques used to program relational database applications Identify the various components of a relational database management system",
+      "text_zh": "讨论关系模型 描述结构化查询语言（SQL）的理论与实践方面 解释如何创建逻辑关系数据库设计 演示如何创建物理关系数据库设计 讨论用于编写关系数据库应用的应用程序编程接口与技术 识别关系数据库管理系统的各个组件"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">A relational database management system (RDBMS) is one type of DBMS that stores related data elements in a row-based table structure. An RDBMS transaction is a single logical unit of work that accesses and possibly modifies the contents of a database using read-and-write operations. Multiple SQL commands may be performed as part of a single RDBMS transaction as a single logical unit of work. For example, a student may register for multiple courses using a university’s registration system. To maintain consistency in a RDBMS, transactions satisfy properties known as <span data-type=\"term\" id=\"term-00002\" group-by=\"a\">atomicity, consistency, isolation, and durability (ACID)</span>. These properties are necessary for maintaining <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00003\" group-by=\"d\">data consistency</span>, integrity, and reliability while performing transactions via a RDMBS. Atomicity ensures that multiple SQL commands that are part of the same transaction are executed atomically (i.e., as a unit). In the example mentioned earlier, once the registration transaction is complete, the student will be registered for all three courses. If that is not possible because one of the courses is full, the transaction will not complete successfully. Consistency ensures that only valid data are written in the database. In the student registration example, it simply means that the registration information stored in the database will be consistent with the registration transaction that was completed. Isolation guarantees that multiple users that access the RDBMS concurrently will not be affected by the transactions performed by others. In the course registration example, multiple students can register concurrently without any of them noticing any side effects that result from the RDBMS being accessed by multiple students concurrently. Finally, durability guarantees that once information has been stored in the database, it will be stay there permanently. In the course registration example, if one student registers successfully, the registration information will not change unless they decide to go back and perform another drop/add transaction. While ACID transaction properties ensure that stored data are reliable and accurate, they also come at a cost. For example, guaranteeing full isolation in a RDBMS requires significant additional processing time.</p>",
+      "zh": "<p id=\"para-00002\">关系数据库管理系统（RDBMS）是一种将相关数据元素存储在基于行的表结构中的 DBMS。RDBMS 事务是一个单一逻辑工作单元，通过读写操作访问并可能修改数据库内容。多条 SQL 命令可以作为单个 RDBMS 事务（即一个逻辑工作单元）的一部分执行。例如，学生可以通过大学选课系统注册多门课程。为在 RDBMS 中保持一致性，事务须满足称为原子性、一致性、隔离性和持久性（ACID）的性质。这些性质对于通过 RDBMS 执行事务时维护数据一致性、完整性和可靠性必不可少。原子性确保同一事务中的多条 SQL 命令以原子方式（即作为一个整体）执行。在上述示例中，一旦选课事务完成，该学生将成功注册全部三门课程；若因某门课程已满而无法完成，则整个事务不会成功完成。一致性确保只有有效数据被写入数据库。在学生选课示例中，这意味着数据库中存储的注册信息与已完成的注册事务保持一致。隔离性保证并发访问 RDBMS 的多个用户不会受到其他用户所执行事务的影响。在选课示例中，多名学生可以同时注册，且无人会察觉到并发访问带来的副作用。最后，持久性保证信息一旦存入数据库，就会永久保留。在选课示例中，如果一名学生注册成功，其注册信息不会改变，除非该生自行回退并执行退选/改选事务。尽管 ACID 事务性质确保所存数据可靠且准确，但它们也有代价。例如，在 RDBMS 中保证完全隔离需要显著的额外处理时间。</p>",
+      "text_en": "A relational database management system (RDBMS) is one type of DBMS that stores related data elements in a row-based table structure. An RDBMS transaction is a single logical unit of work that accesses and possibly modifies the contents of a database using read-and-write operations. Multiple SQL commands may be performed as part of a single RDBMS transaction as a single logical unit of work. For example, a student may register for multiple courses using a university’s registration system. To maintain consistency in a RDBMS, transactions satisfy properties known as atomicity, consistency, isolation, and durability (ACID) . These properties are necessary for maintaining data consistency , integrity, and reliability while performing transactions via a RDMBS. Atomicity ensures that multiple SQL commands that are part of the same transaction are executed atomically (i.e., as a unit). In the example mentioned earlier, once the registration transaction is complete, the student will be registered for all three courses. If that is not possible because one of the courses is full, the transaction will not complete successfully. Consistency ensures that only valid data are written in the database. In the student registration example, it simply means that the registration information stored in the database will be consistent with the registration transaction that was completed. Isolation guarantees that multiple users that access the RDBMS concurrently will not be affected by the transactions performed by others. In the course registration example, multiple students can register concurrently without any of them noticing any side effects that result from the RDBMS being accessed by multiple students concurrently. Finally, durability guarantees that once information has been stored in the database, it will be stay there permanently. In the course registration example, if one student registers successfully, the registration information will not change unless they decide to go back and perform another drop/add transaction. While ACID transaction properties ensure that stored data are reliable and accurate, they also come at a cost. For example, guaranteeing full isolation in a RDBMS requires significant additional processing time.",
+      "text_zh": "关系数据库管理系统（RDBMS）是一种将相关数据元素存储在基于行的表结构中的 DBMS。RDBMS 事务是一个单一逻辑工作单元，通过读写操作访问并可能修改数据库内容。多条 SQL 命令可以作为单个 RDBMS 事务（即一个逻辑工作单元）的一部分执行。例如，学生可以通过大学选课系统注册多门课程。为在 RDBMS 中保持一致性，事务须满足称为原子性、一致性、隔离性和持久性（ACID）的性质。这些性质对于通过 RDBMS 执行事务时维护数据一致性、完整性和可靠性必不可少。原子性确保同一事务中的多条 SQL 命令以原子方式（即作为一个整体）执行。在上述示例中，一旦选课事务完成，该学生将成功注册全部三门课程；若因某门课程已满而无法完成，则整个事务不会成功完成。一致性确保只有有效数据被写入数据库。在学生选课示例中，这意味着数据库中存储的注册信息与已完成的注册事务保持一致。隔离性保证并发访问 RDBMS 的多个用户不会受到其他用户所执行事务的影响。在选课示例中，多名学生可以同时注册，且无人会察觉到并发访问带来的副作用。最后，持久性保证信息一旦存入数据库，就会永久保留。在选课示例中，如果一名学生注册成功，其注册信息不会改变，除非该生自行回退并执行退选/改选事务。尽管 ACID 事务性质确保所存数据可靠且准确，但它们也有代价。例如，在 RDBMS 中保证完全隔离需要显著的额外处理时间。"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Due to the use of database logical schemas that constrain the row-based table structure and require each field to abide to specific type constraints, RDBMS are not good at storing unstructured or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00004\" group-by=\"s\">semistructured data</span>. The rigid schema also makes RDBMS more expensive to set up, maintain, and grow. RDBMS requires users to have specific use cases in advance, and any changes to the schema are usually difficult and time-consuming. In addition, traditional RDBMS were designed to run on a single computer node, which means their speed is significantly slower when processing large volumes of data. Sharding RDBMS is a partitioning method that splits the database into smaller components, which makes the management process faster, but using it while maintaining ACID compliance is challenging.</p>",
+      "zh": "<p id=\"para-00003\">由于使用数据库逻辑模式约束基于行的表结构，并要求每个字段遵守特定类型约束，RDBMS 不擅长存储非结构化或半结构化数据。严格的模式也使 RDBMS 的建立、维护和扩展成本更高。RDBMS 要求用户预先明确具体使用场景，对模式的任何更改通常既困难又耗时。此外，传统 RDBMS 设计用于运行在单个计算机节点上，这意味着处理大量数据时速度明显较慢。对 RDBMS 进行分片是一种将数据库拆分为更小组件的分区方法，可加快管理过程，但在使用分片的同时保持 ACID 合规性颇具挑战。</p>",
+      "text_en": "Due to the use of database logical schemas that constrain the row-based table structure and require each field to abide to specific type constraints, RDBMS are not good at storing unstructured or semistructured data . The rigid schema also makes RDBMS more expensive to set up, maintain, and grow. RDBMS requires users to have specific use cases in advance, and any changes to the schema are usually difficult and time-consuming. In addition, traditional RDBMS were designed to run on a single computer node, which means their speed is significantly slower when processing large volumes of data. Sharding RDBMS is a partitioning method that splits the database into smaller components, which makes the management process faster, but using it while maintaining ACID compliance is challenging.",
+      "text_zh": "由于使用数据库逻辑模式约束基于行的表结构，并要求每个字段遵守特定类型约束，RDBMS 不擅长存储非结构化或半结构化数据。严格的模式也使 RDBMS 的建立、维护和扩展成本更高。RDBMS 要求用户预先明确具体使用场景，对模式的任何更改通常既困难又耗时。此外，传统 RDBMS 设计用于运行在单个计算机节点上，这意味着处理大量数据时速度明显较慢。对 RDBMS 进行分片是一种将数据库拆分为更小组件的分区方法，可加快管理过程，但在使用分片的同时保持 ACID 合规性颇具挑战。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Relational Model</h3>",
+      "zh": "<h3 data-type=\"title\">关系模型</h3>",
+      "text_en": "Relational Model",
+      "text_zh": "关系模型"
+    },
+    {
+      "id": "para-00004",
+      "tag": "p",
+      "en": "<p id=\"para-00004\">The relational model of data is based on the concept of a relation. A <span data-type=\"term\" id=\"term-00005\" group-by=\"r\">relation</span> is a mathematical concept based on the ideas of sets. The model was first proposed by <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00006\" group-by=\"D\">Dr. Edgar F. Codd</span> of <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00007\" group-by=\"I\">IBM Research</span> in 1970. A relation typically contains a set of rows. The data elements in each row represent certain facts that correspond to a real-world entity or relationship. In the formal model, rows are called tuples, each column has a column header that indicates the meaning of the data items in that column, and the column header is referred to as an attribute name or just as an <span data-type=\"term\" id=\"term-00008\" group-by=\"a\">attribute</span>. Multiple attributes may be selected to form superkeys that uniquely identify individual tuples. Minimal superkeys are referred to as candidate keys. Candidate keys are considered minimal because they should only include a minimum number of attributes to uniquely identify individual tuples. For example, a car database may use the vehicle identification number (VIN) and the make of the vehicle attributes as a candidate key. Another possible candidate key could be obtained by using the license plate and state of the vehicle. Either one of the candidate keys can be selected as a <span data-type=\"term\" id=\"term-00009\" group-by=\"p\">primary key</span>, which then provides a unique identifier for each table record (<a href=\"8-3-relational-database-management-systems#table-00001\" class=\"autogenerated-content\" aria-label=\"View Table 8.2\">Table 8.2</a>). A constraint on the primary key is called a <span data-type=\"term\" id=\"term-00010\" group-by=\"k\">key constraint</span> and provides a unique value, assigns a default value to a column if none is specified, and checks for predefined conditions before inserting the data.</p>",
+      "zh": "<p id=\"para-00004\">数据的关系模型建立在关系概念之上。关系是基于集合思想的一个数学概念。该模型最早由 IBM 研究中心的埃德加·F·科德博士（Dr. Edgar F. Codd）于 1970 年提出。关系通常包含一组行。每行中的数据元素表示与现实世界实体或关系相对应的某些事实。在形式化模型中，行称为元组，每列都有一个列标题，用于指明该列中数据项的含义，列标题称为属性名或简称属性。可以选择多个属性构成超键，以唯一标识各个元组。最小超键称为候选键。候选键之所以被视为最小，是因为它们只包含唯一标识元组所需的最少属性。例如，汽车数据库可以使用车辆识别码（VIN）和汽车品牌属性作为候选键；另一个可能的候选键可由车牌号和车辆注册州组成。任选其中一个候选键作为主键，即可为表中每条记录提供唯一标识（表 8.2）。对主键的约束称为键约束，它提供唯一值，若未指定则为列赋予默认值，并在插入数据前检查预定义条件。</p>",
+      "text_en": "The relational model of data is based on the concept of a relation. A relation is a mathematical concept based on the ideas of sets. The model was first proposed by Dr. Edgar F. Codd of IBM Research in 1970. A relation typically contains a set of rows. The data elements in each row represent certain facts that correspond to a real-world entity or relationship. In the formal model, rows are called tuples, each column has a column header that indicates the meaning of the data items in that column, and the column header is referred to as an attribute name or just as an attribute . Multiple attributes may be selected to form superkeys that uniquely identify individual tuples. Minimal superkeys are referred to as candidate keys. Candidate keys are considered minimal because they should only include a minimum number of attributes to uniquely identify individual tuples. For example, a car database may use the vehicle identification number (VIN) and the make of the vehicle attributes as a candidate key. Another possible candidate key could be obtained by using the license plate and state of the vehicle. Either one of the candidate keys can be selected as a primary key , which then provides a unique identifier for each table record ( Table 8.2 ). A constraint on the primary key is called a key constraint and provides a unique value, assigns a default value to a column if none is specified, and checks for predefined conditions before inserting the data.",
+      "text_zh": "数据的关系模型建立在关系概念之上。关系是基于集合思想的一个数学概念。该模型最早由 IBM 研究中心的埃德加·F·科德博士（Dr. Edgar F. Codd）于 1970 年提出。关系通常包含一组行。每行中的数据元素表示与现实世界实体或关系相对应的某些事实。在形式化模型中，行称为元组，每列都有一个列标题，用于指明该列中数据项的含义，列标题称为属性名或简称属性。可以选择多个属性构成超键，以唯一标识各个元组。最小超键称为候选键。候选键之所以被视为最小，是因为它们只包含唯一标识元组所需的最少属性。例如，汽车数据库可以使用车辆识别码（VIN）和汽车品牌属性作为候选键；另一个可能的候选键可由车牌号和车辆注册州组成。任选其中一个候选键作为主键，即可为表中每条记录提供唯一标识（表 8.2）。对主键的约束称为键约束，它提供唯一值，若未指定则为列赋予默认值，并在插入数据前检查预定义条件。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "table",
+      "en": "<table data-id=\"table-00001\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\"><u data-effect=\"underline\">License_number</u></th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Engine_serial_number</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Make</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Model</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Year</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Texas ABC-739</td>\n    <td data-valign=\"top\" data-align=\"left\">A69352</td>\n    <td data-valign=\"top\" data-align=\"left\">Ford</td>\n    <td data-valign=\"top\" data-align=\"left\">Mustang</td>\n    <td data-valign=\"top\" data-align=\"left\">02</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Florida TVP-347</td>\n    <td data-valign=\"top\" data-align=\"left\">B43696</td>\n    <td data-valign=\"top\" data-align=\"left\">Oldsmobile</td>\n    <td data-valign=\"top\" data-align=\"left\">Cutlass</td>\n    <td data-valign=\"top\" data-align=\"left\">05</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">New York MPO-22</td>\n    <td data-valign=\"top\" data-align=\"left\">X83554</td>\n    <td data-valign=\"top\" data-align=\"left\">Oldsmobile</td>\n    <td data-valign=\"top\" data-align=\"left\">Delta</td>\n    <td data-valign=\"top\" data-align=\"left\">01</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">California 432-TFY</td>\n    <td data-valign=\"top\" data-align=\"left\">C43742</td>\n    <td data-valign=\"top\" data-align=\"left\">Mercedes</td>\n    <td data-valign=\"top\" data-align=\"left\">190-D</td>\n    <td data-valign=\"top\" data-align=\"left\">99</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">California RSK-629</td>\n    <td data-valign=\"top\" data-align=\"left\">Y82935</td>\n    <td data-valign=\"top\" data-align=\"left\">Toyota</td>\n    <td data-valign=\"top\" data-align=\"left\">Camry</td>\n    <td data-valign=\"top\" data-align=\"left\">04</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Texas RPN-624</td>\n    <td data-valign=\"top\" data-align=\"left\">U028365</td>\n    <td data-valign=\"top\" data-align=\"left\">Jaguar</td>\n    <td data-valign=\"top\" data-align=\"left\">XJS</td>\n    <td data-valign=\"top\" data-align=\"left\">04</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00001\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\"><u data-effect=\"underline\">车牌号</u></th>\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\">发动机序列号</th>\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\">品牌</th>\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\">型号</th>\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\">年份</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">得克萨斯 ABC-739</td>\n <td data-valign=\"top\" data-align=\"left\">A69352</td>\n <td data-valign=\"top\" data-align=\"left\">福特</td>\n <td data-valign=\"top\" data-align=\"left\">野马</td>\n <td data-valign=\"top\" data-align=\"left\">02</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">佛罗里达 TVP-347</td>\n <td data-valign=\"top\" data-align=\"left\">B43696</td>\n <td data-valign=\"top\" data-align=\"left\">奥兹莫比尔</td>\n <td data-valign=\"top\" data-align=\"left\">Cutlass</td>\n <td data-valign=\"top\" data-align=\"left\">05</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">纽约 MPO-22</td>\n <td data-valign=\"top\" data-align=\"left\">X83554</td>\n <td data-valign=\"top\" data-align=\"left\">奥兹莫比尔</td>\n <td data-valign=\"top\" data-align=\"left\">Delta</td>\n <td data-valign=\"top\" data-align=\"left\">01</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">加利福尼亚 432-TFY</td>\n <td data-valign=\"top\" data-align=\"left\">C43742</td>\n <td data-valign=\"top\" data-align=\"left\">梅赛德斯</td>\n <td data-valign=\"top\" data-align=\"left\">190-D</td>\n <td data-valign=\"top\" data-align=\"left\">99</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">加利福尼亚 RSK-629</td>\n <td data-valign=\"top\" data-align=\"left\">Y82935</td>\n <td data-valign=\"top\" data-align=\"left\">丰田</td>\n <td data-valign=\"top\" data-align=\"left\">凯美瑞</td>\n <td data-valign=\"top\" data-align=\"left\">04</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">得克萨斯 RPN-624</td>\n <td data-valign=\"top\" data-align=\"left\">U028365</td>\n <td data-valign=\"top\" data-align=\"left\">捷豹</td>\n <td data-valign=\"top\" data-align=\"left\">XJS</td>\n <td data-valign=\"top\" data-align=\"left\">04</td>\n </tr>\n </tbody>",
+      "text_en": "License_number Engine_serial_number Make Model Year Texas ABC-739 A69352 Ford Mustang 02 Florida TVP-347 B43696 Oldsmobile Cutlass 05 New York MPO-22 X83554 Oldsmobile Delta 01 California 432-TFY C43742 Mercedes 190-D 99 California RSK-629 Y82935 Toyota Camry 04 Texas RPN-624 U028365 Jaguar XJS 04",
+      "text_zh": "车牌号 发动机序列号 品牌 型号 年份 得克萨斯 ABC-739 A69352 福特 野马 02 佛罗里达 TVP-347 B43696 奥兹莫比尔 Cutlass 05 纽约 MPO-22 X83554 奥兹莫比尔 Delta 01 加利福尼亚 432-TFY C43742 梅赛德斯 190-D 99 加利福尼亚 RSK-629 Y82935 丰田 凯美瑞 04 得克萨斯 RPN-624 U028365 捷豹 XJS 04"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Structured Query Language</h3>",
+      "zh": "<h3 data-type=\"title\">结构化查询语言</h3>",
+      "text_en": "Structured Query Language",
+      "text_zh": "结构化查询语言"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">The declarative language used in managing and querying <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00011\" group-by=\"s\">structured data</span> in a RDBMS is called <span data-type=\"term\" id=\"term-00012\" group-by=\"S\">Structured Query Language (SQL)</span>. SQL implements the four sublanguages mentioned earlier: DDL, DML, DQL, and DCL. SQL is based on relational algebra with many extensions. SQL supports primary keys, foreign keys, inserting data, deleting data, updating data, indexing, recovery, concurrency, and security. SQL focuses on efficiency in addition to specifying the data needed. The main commands in SQL are <code data-type=\"code\" class=\"sql inline-code\" data-lang=\"sql\"><span class=\"hljs-keyword\">CREATE</span> <span class=\"hljs-keyword\">TABLE</span></code>, which is used to create a new table in a database such as:</p>",
+      "zh": "<p id=\"para-00005\">在 RDBMS 中用于管理和查询结构化数据的声明式语言称为结构化查询语言（SQL）。SQL 实现了前面提到的四种子语言：DDL、DML、DQL 和 DCL。SQL 基于关系代数并做了许多扩展。SQL 支持主键、外键、插入数据、删除数据、更新数据、索引、恢复、并发与安全。SQL 除了指定所需数据外，还注重效率。SQL 的主要命令是 <code data-type=\"code\" class=\"sql inline-code\" data-lang=\"sql\"><span class=\"hljs-keyword\">CREATE</span> <span class=\"hljs-keyword\">TABLE</span></code>，用于在数据库中创建新表，例如：</p>",
+      "text_en": "The declarative language used in managing and querying structured data in a RDBMS is called Structured Query Language (SQL) . SQL implements the four sublanguages mentioned earlier: DDL, DML, DQL, and DCL. SQL is based on relational algebra with many extensions. SQL supports primary keys, foreign keys, inserting data, deleting data, updating data, indexing, recovery, concurrency, and security. SQL focuses on efficiency in addition to specifying the data needed. The main commands in SQL are CREATE TABLE , which is used to create a new table in a database such as:",
+      "text_zh": "在 RDBMS 中用于管理和查询结构化数据的声明式语言称为结构化查询语言（SQL）。SQL 实现了前面提到的四种子语言：DDL、DML、DQL 和 DCL。SQL 基于关系代数并做了许多扩展。SQL 支持主键、外键、插入数据、删除数据、更新数据、索引、恢复、并发与安全。SQL 除了指定所需数据外，还注重效率。SQL 的主要命令是 CREATE TABLE ，用于在数据库中创建新表，例如："
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">which will create a table name Student with three columns: ID, LastName, and ZipCode. <code data-type=\"code\" class=\"sql inline-code\" data-lang=\"sql\"><span class=\"hljs-keyword\">DROP</span> <span class=\"hljs-keyword\">TABLE</span></code> is used to drop an existing table in a database, and <code data-type=\"code\" class=\"sql inline-code\" data-lang=\"sql\"><span class=\"hljs-keyword\">ALTER</span> <span class=\"hljs-keyword\">TABLE</span></code>, which is used to add, delete, or modify columns in an existing table. SQL schemas contain tables (i.e., relations), and the RDBMS catalog stores these schemas. SQL constraints are used to specify rules for the data in a table to ensure the accuracy and reliability of that data. There are additional features of SQL such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00013\" group-by=\"t\">trigger</span>s, views, nested/recursive queries, privileges, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00014\" group-by=\"m\">metadata</span>.</p>",
+      "zh": "<p id=\"para-00006\">这将创建一个名为 Student 的表，包含三列：ID、LastName 和 ZipCode。<code data-type=\"code\" class=\"sql inline-code\" data-lang=\"sql\"><span class=\"hljs-keyword\">DROP</span> <span class=\"hljs-keyword\">TABLE</span></code> 用于删除数据库中已有的表，<code data-type=\"code\" class=\"sql inline-code\" data-lang=\"sql\"><span class=\"hljs-keyword\">ALTER</span> <span class=\"hljs-keyword\">TABLE</span></code> 用于在已有表中添加、删除或修改列。SQL 模式包含表（即关系），RDBMS 目录存储这些模式。SQL 约束用于为表中数据指定规则，以确保数据的准确性和可靠性。SQL 还有其他特性，如触发器、视图、嵌套/递归查询、权限和元数据。</p>",
+      "text_en": "which will create a table name Student with three columns: ID, LastName, and ZipCode. DROP TABLE is used to drop an existing table in a database, and ALTER TABLE , which is used to add, delete, or modify columns in an existing table. SQL schemas contain tables (i.e., relations), and the RDBMS catalog stores these schemas. SQL constraints are used to specify rules for the data in a table to ensure the accuracy and reliability of that data. There are additional features of SQL such as trigger s, views, nested/recursive queries, privileges, and metadata .",
+      "text_zh": "这将创建一个名为 Student 的表，包含三列：ID、LastName 和 ZipCode。 DROP TABLE 用于删除数据库中已有的表， ALTER TABLE 用于在已有表中添加、删除或修改列。SQL 模式包含表（即关系），RDBMS 目录存储这些模式。SQL 约束用于为表中数据指定规则，以确保数据的准确性和可靠性。SQL 还有其他特性，如触发器、视图、嵌套/递归查询、权限和元数据。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Relational Algebra</h4>",
+      "zh": "<h4 data-type=\"title\">关系代数</h4>",
+      "text_en": "Relational Algebra",
+      "text_zh": "关系代数"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">The theoretical framework for querying relational databases that uses unary and binary operators on relations to manipulate and retrieve tuples is called <span data-type=\"term\" id=\"term-00015\" group-by=\"r\">relational algebra</span>. The following set of relational algebra operations is a complete set: Select, Project, Union, Rename, Difference, and Cartesian product. It is a complete set because any relational algebra operation can be expressed as a sequence of operations from this set.</p>",
+      "zh": "<p id=\"para-00007\">使用一元和二元运算符对关系进行操作以检索元组的关系数据库查询理论框架，称为关系代数。以下关系代数运算集合是完备集：选择、投影、并、重命名、差和笛卡尔积。之所以完备，是因为任何关系代数运算都可以表示为该集合中运算的序列。</p>",
+      "text_en": "The theoretical framework for querying relational databases that uses unary and binary operators on relations to manipulate and retrieve tuples is called relational algebra . The following set of relational algebra operations is a complete set: Select, Project, Union, Rename, Difference, and Cartesian product. It is a complete set because any relational algebra operation can be expressed as a sequence of operations from this set.",
+      "text_zh": "使用一元和二元运算符对关系进行操作以检索元组的关系数据库查询理论框架，称为关系代数。以下关系代数运算集合是完备集：选择、投影、并、重命名、差和笛卡尔积。之所以完备，是因为任何关系代数运算都可以表示为该集合中运算的序列。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\">Relational algebra operators include set operators and relational operators. The set operators include Union, Intersection, Difference, and Product, which are all binary operators because they use two relations as operands and produce a new relation as a result. In some cases, the operand relations need to be union compatible, which implies that they have the same number of attribute types defined on the same domains. In what follows, we represent a relation as R and its cardinality or number of tuples as |R|.</p>",
+      "zh": "<p id=\"para-00008\">关系代数运算符包括集合运算符和关系运算符。集合运算符包括并、交、差和积，它们都是二元运算符，因为都以两个关系作为操作数并产生一个新关系作为结果。某些情况下，操作数关系需要并兼容，即它们具有相同数量的属性类型且定义在相同域上。下文将关系记为 R，其基数或元组数记为 |R|。</p>",
+      "text_en": "Relational algebra operators include set operators and relational operators. The set operators include Union, Intersection, Difference, and Product, which are all binary operators because they use two relations as operands and produce a new relation as a result. In some cases, the operand relations need to be union compatible, which implies that they have the same number of attribute types defined on the same domains. In what follows, we represent a relation as R and its cardinality or number of tuples as |R|.",
+      "text_zh": "关系代数运算符包括集合运算符和关系运算符。集合运算符包括并、交、差和积，它们都是二元运算符，因为都以两个关系作为操作数并产生一个新关系作为结果。某些情况下，操作数关系需要并兼容，即它们具有相同数量的属性类型且定义在相同域上。下文将关系记为 R，其基数或元组数记为 |R|。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">The Union operator applied to two union-compatible relations P and Q results into a new relation <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mi>P</mi><mo>∩</mo><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mi>P</mi><mo>∩</mo><mi>Q</mi></mrow></annotation-xml></semantics></math> so:</p>",
+      "zh": "<p id=\"para-00009\">并运算符作用于两个并兼容关系 P 和 Q，得到新关系 <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mi>P</mi><mo>∪</mo><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mi>P</mi><mo>∪</mo><mi>Q</mi></mrow></annotation-xml></semantics></math>，即：</p>",
+      "text_en": "The Union operator applied to two union-compatible relations P and Q results into a new relation R = P ∩ Q R = P ∩ Q so:",
+      "text_zh": "并运算符作用于两个并兼容关系 P 和 Q，得到新关系 R = P ∪ Q R = P ∪ Q ，即："
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\"><math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>O</mi><mi>R</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>O</mi><mi>R</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math> with <math display=\"inline\"><semantics><mrow><mrow><mi>max</mi><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mo>&nbsp;</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>+</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>max</mi><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mo>&nbsp;</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>+</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></annotation-xml></semantics></math></p>",
+      "zh": "<p id=\"para-00010\">其中 <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>O</mi><mi>R</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>O</mi><mi>R</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math>，满足 <math display=\"inline\"><semantics><mrow><mrow><mi>max</mi><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mo>&nbsp;</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>+</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>max</mi><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mo>&nbsp;</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>+</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "R = { t | t ∈ P &nbsp; O R &nbsp; t ∈ Q } R = { t | t ∈ P &nbsp; O R &nbsp; t ∈ Q } with max P , &nbsp; Q ≤ R ≤ P + Q max P , &nbsp; Q ≤ R ≤ P + Q",
+      "text_zh": "其中 R = { t | t ∈ P &nbsp; O R &nbsp; t ∈ Q } R = { t | t ∈ P &nbsp; O R &nbsp; t ∈ Q } ，满足 max P , &nbsp; Q ≤ R ≤ P + Q max P , &nbsp; Q ≤ R ≤ P + Q 。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The Intersection operator applied to two union-compatible relations P and Q results in a new relation <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><mi>∩</mi><mo>&nbsp;</mo><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><mi>∩</mi><mo>&nbsp;</mo><mi>Q</mi></mrow></annotation-xml></semantics></math> such that:</p>",
+      "zh": "<p id=\"para-00012\">交运算符作用于两个并兼容关系 P 和 Q，得到新关系 <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><mi>∩</mi><mo>&nbsp;</mo><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><mi>∩</mi><mo>&nbsp;</mo><mi>Q</mi></mrow></annotation-xml></semantics></math>，使得：</p>",
+      "text_en": "The Intersection operator applied to two union-compatible relations P and Q results in a new relation R &nbsp; = &nbsp; P &nbsp; ∩ &nbsp; Q R &nbsp; = &nbsp; P &nbsp; ∩ &nbsp; Q such that:",
+      "text_zh": "交运算符作用于两个并兼容关系 P 和 Q，得到新关系 R &nbsp; = &nbsp; P &nbsp; ∩ &nbsp; Q R &nbsp; = &nbsp; P &nbsp; ∩ &nbsp; Q ，使得："
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\"><math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math> with <math display=\"inline\"><semantics><mrow><mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mtext>min</mtext><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mtext>min</mtext><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced></mrow></annotation-xml></semantics></math></p>",
+      "zh": "<p id=\"para-00013\">其中 <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mi><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mi><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math>，满足 <math display=\"inline\"><semantics><mrow><mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mtext>min</mtext><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mo>&nbsp;</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mtext>min</mtext><mfenced><mrow><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>,</mo><mo>&nbsp;</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mfenced></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "R = { t | t ∈ P &nbsp; A N D &nbsp; t ∈ Q } R = { t | t ∈ P &nbsp; A N D &nbsp; t ∈ Q } with 0 ≤ R ≤ min P , Q 0 ≤ R ≤ min P , Q",
+      "text_zh": "其中 R = { t | t ∈ P &nbsp; A N D &nbsp; t ∈ Q } R = { t | t ∈ P &nbsp; A N D &nbsp; t ∈ Q } ，满足 0 ≤ R ≤ min P , &nbsp; Q 0 ≤ R ≤ min P , &nbsp; Q 。"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\">The Difference operator applied to two union-compatible relations P and Q results in a new relation <math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>–</mo><mtext>Q</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>–</mo><mtext>Q</mtext></mrow></annotation-xml></semantics></math> such that:</p>",
+      "zh": "<p id=\"para-00015\">差运算符作用于两个并兼容关系 P 和 Q，得到新关系 <math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>–</mo><mtext>Q</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>–</mo><mtext>Q</mtext></mrow></annotation-xml></semantics></math>，使得：</p>",
+      "text_en": "The Difference operator applied to two union-compatible relations P and Q results in a new relation R = P – Q R = P – Q such that:",
+      "text_zh": "差运算符作用于两个并兼容关系 P 和 Q，得到新关系 R = P – Q R = P – Q ，使得："
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\"><math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∉</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mo><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∉</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math> with <math display=\"inline\"><semantics><mrow> <mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced></mrow></annotation-xml></semantics></math></p>",
+      "zh": "<p id=\"para-00016\">其中 <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mi><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∉</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>t</mi><mo>|</mi><mi>t</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>t</mi><mo>∉</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math>，满足 <math display=\"inline\"><semantics><mrow> <mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>0</mn><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>≤</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "R = { t | t ∈ P &nbsp; A N D &nbsp; t ∉ Q } R = { t | t ∈ P &nbsp; A N D &nbsp; t ∉ Q } with 0 ≤ R ≤ P 0 ≤ R ≤ P",
+      "text_zh": "其中 R = { t | t ∈ P &nbsp; A N D &nbsp; t ∉ Q } R = { t | t ∈ P &nbsp; A N D &nbsp; t ∉ Q } ，满足 0 ≤ R ≤ P 0 ≤ R ≤ P 。"
+    },
+    {
+      "id": "para-00018",
+      "tag": "p",
+      "en": "<p id=\"para-00018\">The Product operator (also known as the Cartesian product, Cross Product, or Cross Join operator) returns the Cartesian Product of two relations. Consider the following two relations: a supplier relation P and a product relation Q. The Cartesian Product of both relations consists of all possible combinations of tuples from P and Q. The resulting relation <math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>×</mo><mtext>Q</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>×</mo><mtext>Q</mtext></mrow></annotation-xml></semantics></math> consists of a set of tuples <math display=\"inline\"><semantics><mrow><mrow><mtext>r</mtext><mo>=</mo><mtext>pq</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>r</mtext><mo>=</mo><mtext>pq</mtext></mrow></annotation-xml></semantics></math> such that:</p>",
+      "zh": "<p id=\"para-00018\">积运算符（也称笛卡尔积、叉积或交叉连接运算符）返回两个关系的笛卡尔积。考虑以下两个关系：供应商关系 P 和产品关系 Q。二者的笛卡尔积由来自 P 和 Q 的元组的所有可能组合构成。结果关系 <math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>×</mo><mtext>Q</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>×</mo><mtext>Q</mtext></mrow></annotation-xml></semantics></math> 由一组元组 <math display=\"inline\"><semantics><mrow><mrow><mtext>r</mtext><mo>=</mo><mtext>pq</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>r</mtext><mo>=</mo><mtext>pq</mtext></mrow></annotation-xml></semantics></math> 组成，满足：</p>",
+      "text_en": "The Product operator (also known as the Cartesian product, Cross Product, or Cross Join operator) returns the Cartesian Product of two relations. Consider the following two relations: a supplier relation P and a product relation Q. The Cartesian Product of both relations consists of all possible combinations of tuples from P and Q. The resulting relation R = P × Q R = P × Q consists of a set of tuples r = pq r = pq such that:",
+      "text_zh": "积运算符（也称笛卡尔积、叉积或交叉连接运算符）返回两个关系的笛卡尔积。考虑以下两个关系：供应商关系 P 和产品关系 Q。二者的笛卡尔积由来自 P 和 Q 的元组的所有可能组合构成。结果关系 R = P × Q R = P × Q 由一组元组 r = pq r = pq 组成，满足："
+    },
+    {
+      "id": "para-00019",
+      "tag": "p",
+      "en": "<p id=\"para-00019\"><math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>r</mi><mo>=</mo><mi>p</mi><mi>q</mi><mo>|</mo><mi>p</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>q</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>r</mi><mo>=</mo><mi>p</mi><mi>q</mi><mo>|</mo><mi>p</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>q</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math> with <math display=\"inline\"><semantics><mrow><mrow><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>=</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>×</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>=</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>×</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></annotation-xml></semantics></math></p>",
+      "zh": "<p id=\"para-00019\">其中 <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>r</mi><mo>=</mo><mi>p</mi><mi>q</mi><mo>|</mo><mi>p</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>q</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>{</mo><mi>r</mi><mo>=</mo><mi>p</mi><mi>q</mi><mo>|</mo><mi>p</mi><mo>∈</mo><mi>P</mi><mo>&nbsp;</mo><mi>A</mi><mi>N</mi><mi>D</mi><mo>&nbsp;</mo><mi>q</mi><mo>∈</mo><mi>Q</mi><mo>}</mo></mrow></annotation-xml></semantics></math>，满足 <math display=\"inline\"><semantics><mrow><mrow><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>=</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>×</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfenced close=\"|\" open=\"|\"><mi>R</mi></mfenced><mo>=</mo><mfenced close=\"|\" open=\"|\"><mi>P</mi></mfenced><mo>×</mo><mfenced close=\"|\" open=\"|\"><mi>Q</mi></mfenced></mrow></annotation-xml></semantics></math>。</p>",
+      "text_en": "R = { r = p q | p ∈ P &nbsp; A N D &nbsp; q ∈ Q } R = { r = p q | p ∈ P &nbsp; A N D &nbsp; q ∈ Q } with R = P × Q R = P × Q",
+      "text_zh": "其中 R = { r = p q | p ∈ P &nbsp; A N D &nbsp; q ∈ Q } R = { r = p q | p ∈ P &nbsp; A N D &nbsp; q ∈ Q } ，满足 R = P × Q R = P × Q 。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">The Select operator is used to return a subset of tuples of a relation based on a selection condition. The latter can consist of predicates combined using Boolean operators (and, or, not). Every predicate consists of a comparison between the values of two domain-compatible attribute types, or between an attribute type and a constant value from the domain of the attribute type.</p>",
+      "zh": "<p id=\"para-00021\">选择运算符用于根据选择条件返回关系中元组的一个子集。选择条件可由使用布尔运算符（and、or、not）组合的谓词构成。每个谓词由两个域兼容属性类型的值之间的比较，或某属性类型与该属性类型域中常量值之间的比较组成。</p>",
+      "text_en": "The Select operator is used to return a subset of tuples of a relation based on a selection condition. The latter can consist of predicates combined using Boolean operators (and, or, not). Every predicate consists of a comparison between the values of two domain-compatible attribute types, or between an attribute type and a constant value from the domain of the attribute type.",
+      "text_zh": "选择运算符用于根据选择条件返回关系中元组的一个子集。选择条件可由使用布尔运算符（and、or、not）组合的谓词构成。每个谓词由两个域兼容属性类型的值之间的比较，或某属性类型与该属性类型域中常量值之间的比较组成。"
+    },
+    {
+      "id": "para-00022",
+      "tag": "p",
+      "en": "<p id=\"para-00022\">The result of applying a Select operator with a selection condition S on a relation P can be represented as:</p>",
+      "zh": "<p id=\"para-00022\">对关系 P 施加选择条件 S 的选择运算符，其结果可表示为：</p>",
+      "text_en": "The result of applying a Select operator with a selection condition S on a relation P can be represented as:",
+      "text_zh": "对关系 P 施加选择条件 S 的选择运算符，其结果可表示为："
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">The Project operator is used to project a relation on a list of attribute types. The result of applying a Project operator with a list L on a relation P can be represented as:</p>",
+      "zh": "<p id=\"para-00024\">投影运算符用于在属性类型列表上投影关系。对关系 P 施加属性列表 L 的投影运算符，其结果可表示为：</p>",
+      "text_en": "The Project operator is used to project a relation on a list of attribute types. The result of applying a Project operator with a list L on a relation P can be represented as:",
+      "text_zh": "投影运算符用于在属性类型列表上投影关系。对关系 P 施加属性列表 L 的投影运算符，其结果可表示为："
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\"><math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><msub><mi>π</mi><mi>L</mi></msub><mfenced><mtext>P</mtext></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><msub><mi>π</mi><mi>L</mi></msub><mfenced><mtext>P</mtext></mfenced></mrow></annotation-xml></semantics></math> with Project operator <math display=\"inline\"><semantics><mrow><mi>π</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>π</mi></annotation-xml></semantics></math></p>",
+      "zh": "<p id=\"para-00025\">其中 <math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><msub><mi>π</mi><mi>L</mi></msub><mfenced><mtext>P</mtext></mfenced></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><msub><mi>π</mi><mi>L</mi></msub><mfenced><mtext>P</mtext></mfenced></mrow></annotation-xml></semantics></math>，其中投影运算符为 <math display=\"inline\"><semantics><mrow><mi>π</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>π</mi></annotation-xml></semantics></math>。</p>",
+      "text_en": "R = π L P R = π L P with Project operator π π",
+      "text_zh": "其中 R = π L P R = π L P ，其中投影运算符为 π π 。"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">The Rename operator is used to rename an attribute type of a relation (in case, for example, naming conflicts can occur). The result of applying a Rename operator on a relation P to rename attribute type B to A can be represented as:</p>",
+      "zh": "<p id=\"para-00027\">重命名运算符用于重命名关系的某个属性类型（例如可能发生命名冲突时）。对关系 P 施加重命名运算符将属性类型 B 改名为 A，其结果可表示为：</p>",
+      "text_en": "The Rename operator is used to rename an attribute type of a relation (in case, for example, naming conflicts can occur). The result of applying a Rename operator on a relation P to rename attribute type B to A can be represented as:",
+      "text_zh": "重命名运算符用于重命名关系的某个属性类型（例如可能发生命名冲突时）。对关系 P 施加重命名运算符将属性类型 B 改名为 A，其结果可表示为："
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">The Join operator allows combining tuples of two relations based on specific conditions, also called join conditions. The result of a join is the combined effect of a Cartesian product (×) and selection. The result of applying a Join operator to two relations P and Q with join condition j can be represented as follows:</p>",
+      "zh": "<p id=\"para-00029\">连接运算符允许根据特定条件（也称连接条件）组合两个关系的元组。连接结果是笛卡尔积（×）与选择的综合效果。对关系 P 和 Q 施加连接条件 j 的连接运算符，其结果可表示如下：</p>",
+      "text_en": "The Join operator allows combining tuples of two relations based on specific conditions, also called join conditions. The result of a join is the combined effect of a Cartesian product (×) and selection. The result of applying a Join operator to two relations P and Q with join condition j can be represented as follows:",
+      "text_zh": "连接运算符允许根据特定条件（也称连接条件）组合两个关系的元组。连接结果是笛卡尔积（×）与选择的综合效果。对关系 P 和 Q 施加连接条件 j 的连接运算符，其结果可表示如下："
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\"><math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></annotation-xml></semantics></math> with Join operator ⋈ and join condition <em data-effect=\"italics\">j</em>.</p>",
+      "zh": "<p id=\"para-00030\">其中 <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></annotation-xml></semantics></math>，连接运算符为 ⋈，连接条件为 <em data-effect=\"italics\">j</em>。</p>",
+      "text_en": "R = &nbsp; P &nbsp; ⋈&nbsp; j Q R = &nbsp; P &nbsp; ⋈&nbsp; j Q with Join operator ⋈ and join condition j .",
+      "text_zh": "其中 R = &nbsp; P &nbsp; ⋈&nbsp; j Q R = &nbsp; P &nbsp; ⋈&nbsp; j Q ，连接运算符为 ⋈，连接条件为 j 。"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">The resulting relation R consists of a set of combinations of pq tuples such that a combined tuple r ∈ R is characterized by:</p>",
+      "zh": "<p id=\"para-00031\">结果关系 R 由一组 pq 元组组合构成，使得组合元组 r ∈ R 的特征为：</p>",
+      "text_en": "The resulting relation R consists of a set of combinations of pq tuples such that a combined tuple r ∈ R is characterized by:",
+      "text_zh": "结果关系 R 由一组 pq 元组组合构成，使得组合元组 r ∈ R 的特征为："
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">The Division operator is a binary operator that divides a relation P by a relation Q with <math display=\"inline\"><semantics><mrow><mrow><mtext>Q</mtext><mo>⊆</mo><mtext>P</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Q</mtext><mo>⊆</mo><mtext>P</mtext></mrow></annotation-xml></semantics></math>. The result of a Division operator can be represented as:</p>",
+      "zh": "<p id=\"para-00033\">除运算符是二元运算符，用关系 Q 除关系 P，其中 <math display=\"inline\"><semantics><mrow><mrow><mtext>Q</mtext><mo>⊆</mo><mtext>P</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>Q</mtext><mo>⊆</mo><mtext>P</mtext></mrow></annotation-xml></semantics></math>。除运算符的结果可表示为：</p>",
+      "text_en": "The Division operator is a binary operator that divides a relation P by a relation Q with Q ⊆ P Q ⊆ P . The result of a Division operator can be represented as:",
+      "text_zh": "除运算符是二元运算符，用关系 Q 除关系 P，其中 Q ⊆ P Q ⊆ P 。除运算符的结果可表示为："
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\"><math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>÷</mo><mtext>&nbsp;Q</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>÷</mo><mtext>&nbsp;Q</mtext></mrow></annotation-xml></semantics></math> with Division operator ÷</p>",
+      "zh": "<p id=\"para-00034\">其中 <math display=\"inline\"><semantics><mrow><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>÷</mo><mtext>&nbsp;Q</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext>R</mtext><mo>=</mo><mtext>P</mtext><mo>÷</mo><mtext>&nbsp;Q</mtext></mrow></annotation-xml></semantics></math>，除运算符为 ÷。</p>",
+      "text_en": "R = P ÷ &nbsp;Q R = P ÷ &nbsp;Q with Division operator ÷",
+      "text_zh": "其中 R = P ÷ &nbsp;Q R = P ÷ &nbsp;Q ，除运算符为 ÷。"
+    },
+    {
+      "id": "para-00035",
+      "tag": "p",
+      "en": "<p id=\"para-00035\">The resulting relation R includes all tuples that belong to P combined with every tuple in Q. Note that the Division operator is not directly implemented in SQL.</p>",
+      "zh": "<p id=\"para-00035\">结果关系 R 包含所有属于 P 的元组，并与 Q 中的每个元组组合。注意，除运算符未直接在 SQL 中实现。</p>",
+      "text_en": "The resulting relation R includes all tuples that belong to P combined with every tuple in Q. Note that the Division operator is not directly implemented in SQL.",
+      "text_zh": "结果关系 R 包含所有属于 P 的元组，并与 Q 中的每个元组组合。注意，除运算符未直接在 SQL 中实现。"
+    },
+    {
+      "id": "para-00036",
+      "tag": "p",
+      "en": "<p id=\"para-00036\">The Select (σ), Project (π), Difference (–), Product (×), and Union (∪) operators are often referred to as the five primitive operators because all other relational algebra operators can be derived from them (derived operators).</p>",
+      "zh": "<p id=\"para-00036\">选择（σ）、投影（π）、差（–）、积（×）和并（∪）运算符通常称为五个基本运算符，因为所有其他关系代数运算符都可由它们推导得到（导出运算符）。</p>",
+      "text_en": "The Select (σ), Project (π), Difference (–), Product (×), and Union (∪) operators are often referred to as the five primitive operators because all other relational algebra operators can be derived from them (derived operators).",
+      "text_zh": "选择（σ）、投影（π）、差（–）、积（×）和并（∪）运算符通常称为五个基本运算符，因为所有其他关系代数运算符都可由它们推导得到（导出运算符）。"
+    },
+    {
+      "id": "para-00037",
+      "tag": "p",
+      "en": "<p id=\"para-00037\">SQL also allows aggregate functions and grouping operations. For join operations, there are many options, such as the following:</p>",
+      "zh": "<p id=\"para-00037\">SQL 还允许聚合函数和分组操作。对于连接操作，有多种选项，如下所示：</p>",
+      "text_en": "SQL also allows aggregate functions and grouping operations. For join operations, there are many options, such as the following:",
+      "text_zh": "SQL 还允许聚合函数和分组操作。对于连接操作，有多种选项，如下所示："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n    <li>A <span data-type=\"term\" id=\"term-00016\" group-by=\"t\">theta join</span> allows merging two tables based on a theta condition; theta (θ) refers to the comparison operator in the join condition. Depending upon theta, these joins can be distinguished: greater-than-join, less-than-join, greater-than-or-equal-join, less-than-or-equal-join, and an equi-join (if an equals occurs). An <span data-type=\"term\" id=\"term-00017\" group-by=\"e\">equi-join </span>combines tables based on matching values in specified columns; it is equivalent to a theta join, with theta being the equal comparison operator in the join condition.</li>\n    <li>A <span data-type=\"term\" id=\"term-00018\" group-by=\"n\">natural join</span> creates an implicit join based on the common columns in two tables; it is a variant of the equi-join in which one of the shared join-attribute types is removed from the result.</li>\n    <li>An <span data-type=\"term\" id=\"term-00019\" group-by=\"i\">inner join</span> represents the intersection of two tables; all joins discussed thus far are inner joins because they do not include tuples lacking corresponding join values in the result.</li>\n    <li>An <span data-type=\"term\" id=\"term-00020\" group-by=\"o\">outer join</span> represents the union of two tables; the outer join operator will also include tuples lacking corresponding join values in the result.</li></ul>",
+      "zh": "<ul id=\"list-00002\"><li><span data-type=\"term\" id=\"term-00016\" group-by=\"t\">θ 连接</span>允许基于 θ 条件合并两个表；theta（θ）指连接条件中的比较运算符。根据 θ 的不同，可分为大于连接、小于连接、大于等于连接、小于等于连接以及等值连接（当使用等号时）。<span data-type=\"term\" id=\"term-00017\" group-by=\"e\">等值连接</span>根据指定列中的匹配值合并表；它等价于 θ 连接，其中 θ 为连接条件中的相等比较运算符。</li><li><span data-type=\"term\" id=\"term-00018\" group-by=\"n\">自然连接</span>基于两个表中的公共列创建隐式连接；它是等值连接的一种变体，会从结果中去除其中一个共享的连接属性类型。</li><li><span data-type=\"term\" id=\"term-00019\" group-by=\"i\">内连接</span>表示两个表的交集；迄今讨论的所有连接都是内连接，因为结果中不包含在对方缺少对应连接值的元组。</li><li><span data-type=\"term\" id=\"term-00020\" group-by=\"o\">外连接</span>表示两个表的并集；外连接运算符也会在结果中包含缺少对应连接值的元组。</li></ul>",
+      "text_en": "A theta join allows merging two tables based on a theta condition; theta (θ) refers to the comparison operator in the join condition. Depending upon theta, these joins can be distinguished: greater-than-join, less-than-join, greater-than-or-equal-join, less-than-or-equal-join, and an equi-join (if an equals occurs). An equi-join combines tables based on matching values in specified columns; it is equivalent to a theta join, with theta being the equal comparison operator in the join condition. A natural join creates an implicit join based on the common columns in two tables; it is a variant of the equi-join in which one of the shared join-attribute types is removed from the result. An inner join represents the intersection of two tables; all joins discussed thus far are inner joins because they do not include tuples lacking corresponding join values in the result. An outer join represents the union of two tables; the outer join operator will also include tuples lacking corresponding join values in the result.",
+      "text_zh": "θ 连接 允许基于 θ 条件合并两个表；theta（θ）指连接条件中的比较运算符。根据 θ 的不同，可分为大于连接、小于连接、大于等于连接、小于等于连接以及等值连接（当使用等号时）。 等值连接 根据指定列中的匹配值合并表；它等价于 θ 连接，其中 θ 为连接条件中的相等比较运算符。 自然连接 基于两个表中的公共列创建隐式连接；它是等值连接的一种变体，会从结果中去除其中一个共享的连接属性类型。 内连接 表示两个表的交集；迄今讨论的所有连接都是内连接，因为结果中不包含在对方缺少对应连接值的元组。 外连接 表示两个表的并集；外连接运算符也会在结果中包含缺少对应连接值的元组。"
+    },
+    {
+      "id": "para-00038",
+      "tag": "p",
+      "en": "<p id=\"para-00038\">A distinction can be made between a left outer join, right outer join, and full outer join. A left outer join includes all tuples from the left relation (P) in the result, either matched with a corresponding tuple from the right relation (Q) based on the join condition or augmented with null values in case no match with a tuple from Q can be made. A left outer join can be represented as <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></annotation-xml></semantics></math>. A right outer join includes all tuples from the right relation (Q) in the result, either matched with a corresponding tuple from the left relation (P) based on the join condition or augmented with null values in case no match with a tuple from P can be made. A right outer join can be represented as <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></annotation-xml></semantics></math>. A full outer join includes all tuples from P and Q in the result either matched with the counterparts according to the join condition or augmented with null values in case no match can be found. A full outer join can be represented as <math display=\"inline\"><semantics><mrow><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>R</mi><mo>=</mo><mo>&nbsp;</mo><mi>P</mi><mo>&nbsp;</mo><msub><mi>⋈&nbsp;</mi><mi>j</mi></msub><mi>Q</mi></mrow></annotation-xml></semantics></math>.</p>",
+      "zh": "<p id=\"para-00038\">外连接可分为左外连接、右外连接和全外连接。左外连接将左关系（P）的所有元组包含在结果中，要么根据连接条件与右关系（Q）中的对应元组匹配，要么在无法与 Q 中元组匹配时以空值补足。右外连接将右关系（Q）的所有元组包含在结果中，要么根据连接条件与左关系（P）中的对应元组匹配，要么在无法与 P 中元组匹配时以空值补足。全外连接将 P 和 Q 的所有元组包含在结果中，按连接条件匹配对应元组，或在找不到匹配时以空值补足。</p>",
+      "text_en": "A distinction can be made between a left outer join, right outer join, and full outer join. A left outer join includes all tuples from the left relation (P) in the result, either matched with a corresponding tuple from the right relation (Q) based on the join condition or augmented with null values in case no match with a tuple from Q can be made. A left outer join can be represented as R = &nbsp; P &nbsp; ⋈&nbsp; j Q R = &nbsp; P &nbsp; ⋈&nbsp; j Q . A right outer join includes all tuples from the right relation (Q) in the result, either matched with a corresponding tuple from the left relation (P) based on the join condition or augmented with null values in case no match with a tuple from P can be made. A right outer join can be represented as R = &nbsp; P &nbsp; ⋈&nbsp; j Q R = &nbsp; P &nbsp; ⋈&nbsp; j Q . A full outer join includes all tuples from P and Q in the result either matched with the counterparts according to the join condition or augmented with null values in case no match can be found. A full outer join can be represented as R = &nbsp; P &nbsp; ⋈&nbsp; j Q R = &nbsp; P &nbsp; ⋈&nbsp; j Q .",
+      "text_zh": "外连接可分为左外连接、右外连接和全外连接。左外连接将左关系（P）的所有元组包含在结果中，要么根据连接条件与右关系（Q）中的对应元组匹配，要么在无法与 Q 中元组匹配时以空值补足。右外连接将右关系（Q）的所有元组包含在结果中，要么根据连接条件与左关系（P）中的对应元组匹配，要么在无法与 P 中元组匹配时以空值补足。全外连接将 P 和 Q 的所有元组包含在结果中，按连接条件匹配对应元组，或在找不到匹配时以空值补足。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Tuple Relational Calculus and Domain Relational Calculus</h4>",
+      "zh": "<h4 data-type=\"title\">元组关系演算与域关系演算</h4>",
+      "text_en": "Tuple Relational Calculus and Domain Relational Calculus",
+      "text_zh": "元组关系演算与域关系演算"
+    },
+    {
+      "id": "para-00040",
+      "tag": "p",
+      "en": "<p id=\"para-00040\">In a relational database, a <span data-type=\"term\" id=\"term-00022\" group-by=\"t\">tuple</span> is one row with a collection of values separated by a comma and enclosed in parenthesis. An example of a tuple in Python represents the employee Smith, his phone number, age, and zip code.</p>",
+      "zh": "<p id=\"para-00040\">在关系数据库中，元组是一行，包含以逗号分隔并用括号括起来的一组值。Python 中元组的一个示例表示员工 Smith、他的电话号码、年龄和邮政编码。</p>",
+      "text_en": "In a relational database, a tuple is one row with a collection of values separated by a comma and enclosed in parenthesis. An example of a tuple in Python represents the employee Smith, his phone number, age, and zip code.",
+      "text_zh": "在关系数据库中，元组是一行，包含以逗号分隔并用括号括起来的一组值。Python 中元组的一个示例表示员工 Smith、他的电话号码、年龄和邮政编码。"
+    },
+    {
+      "id": "para-00041",
+      "tag": "p",
+      "en": "<p id=\"para-00041\">Data inside a tuple can be of any type such as integer, string, float value, or a tuple type.</p>",
+      "zh": "<p id=\"para-00041\">元组中的数据可以是任意类型，例如整数、字符串、浮点数或元组类型。</p>",
+      "text_en": "Data inside a tuple can be of any type such as integer, string, float value, or a tuple type.",
+      "text_zh": "元组中的数据可以是任意类型，例如整数、字符串、浮点数或元组类型。"
+    },
+    {
+      "id": "para-00042",
+      "tag": "p",
+      "en": "<p id=\"para-00042\">Tuple relational calculus uses tuple variables as key building blocks. A tuple variable refers to a tuple of a corresponding relation (also called range relation). A tuple relational calculus expression specifies a range relation for each tuple variable, a condition to select (combinations of) tuples, and a list of attribute types from which the values should be retrieved. As a result, a tuple relational calculus expression looks as follows:</p>",
+      "zh": "<p id=\"para-00042\">元组关系演算以元组变量作为关键构件。元组变量指向对应关系（也称范围关系）中的一个元组。元组关系演算表达式为每个元组变量指定一个范围关系、用于选择（元组组合）的条件，以及要从中检索值的属性类型列表。因此，元组关系演算表达式如下所示：</p>",
+      "text_en": "Tuple relational calculus uses tuple variables as key building blocks. A tuple variable refers to a tuple of a corresponding relation (also called range relation). A tuple relational calculus expression specifies a range relation for each tuple variable, a condition to select (combinations of) tuples, and a list of attribute types from which the values should be retrieved. As a result, a tuple relational calculus expression looks as follows:",
+      "text_zh": "元组关系演算以元组变量作为关键构件。元组变量指向对应关系（也称范围关系）中的一个元组。元组关系演算表达式为每个元组变量指定一个范围关系、用于选择（元组组合）的条件，以及要从中检索值的属性类型列表。因此，元组关系演算表达式如下所示："
+    },
+    {
+      "id": "para-00043",
+      "tag": "p",
+      "en": "<p id=\"para-00043\">whereby t represents the tuple variable, A<sub>i</sub> the attribute type of which the value needs to be retrieved, and Cond(t) the range relation and extra conditions to select relevant tuples. Consider the following example:</p>",
+      "zh": "<p id=\"para-00043\">其中 t 表示元组变量，A<sub>i</sub> 表示需要检索其值的属性类型，Cond(t) 表示范围关系及用于选择相关元组的额外条件。考虑以下示例：</p>",
+      "text_en": "whereby t represents the tuple variable, A i the attribute type of which the value needs to be retrieved, and Cond(t) the range relation and extra conditions to select relevant tuples. Consider the following example:",
+      "text_zh": "其中 t 表示元组变量，A i 表示需要检索其值的属性类型，Cond(t) 表示范围关系及用于选择相关元组的额外条件。考虑以下示例："
+    },
+    {
+      "id": "para-00044",
+      "tag": "p",
+      "en": "<p id=\"para-00044\">A condition is specified using a well-formed (calculus) formula (wff), which can consist of various predicate calculus atoms combined using Boolean operators (and, or, not). The result of applying a formula to a tuple of a range relation can either be true, false, or unknown. If the result is true, the tuple will be selected in the result. Relational calculus also includes quantifiers such as the existential quantifier (<em data-effect=\"italics\">∃</em> or EXISTS) and universal quantifier (<em data-effect=\"italics\">∀</em> or FOR ALL). A formula with an existential quantifier (<em data-effect=\"italics\">∃)</em> evaluates to true if at least one tuple satisfies it. A formula with a universal quantifier (<em data-effect=\"italics\">∀</em>) evaluates to true if every tuple from the range relation satisfies the conditions stated.</p>",
+      "zh": "<p id=\"para-00044\">条件使用合式公式（wff）指定，该公式可由各种谓词演算原子通过布尔运算符（and、or、not）组合而成。将公式作用于范围关系中的某个元组，结果可为真、假或未知。若结果为真，则该元组被选入结果。关系演算还包括量词，如存在量词（<em data-effect=\"italics\">∃</em> 或 EXISTS）和全称量词（<em data-effect=\"italics\">∀</em> 或 FOR ALL）。含存在量词（<em data-effect=\"italics\">∃</em>）的公式只要至少一个元组满足即求值为真。含全称量词（<em data-effect=\"italics\">∀</em>）的公式则要求范围关系中的每个元组都满足所述条件才求值为真。</p>",
+      "text_en": "A condition is specified using a well-formed (calculus) formula (wff), which can consist of various predicate calculus atoms combined using Boolean operators (and, or, not). The result of applying a formula to a tuple of a range relation can either be true, false, or unknown. If the result is true, the tuple will be selected in the result. Relational calculus also includes quantifiers such as the existential quantifier ( ∃ or EXISTS) and universal quantifier ( ∀ or FOR ALL). A formula with an existential quantifier ( ∃) evaluates to true if at least one tuple satisfies it. A formula with a universal quantifier ( ∀ ) evaluates to true if every tuple from the range relation satisfies the conditions stated.",
+      "text_zh": "条件使用合式公式（wff）指定，该公式可由各种谓词演算原子通过布尔运算符（and、or、not）组合而成。将公式作用于范围关系中的某个元组，结果可为真、假或未知。若结果为真，则该元组被选入结果。关系演算还包括量词，如存在量词（ ∃ 或 EXISTS）和全称量词（ ∀ 或 FOR ALL）。含存在量词（ ∃ ）的公式只要至少一个元组满足即求值为真。含全称量词（ ∀ ）的公式则要求范围关系中的每个元组都满足所述条件才求值为真。"
+    },
+    {
+      "id": "para-00045",
+      "tag": "p",
+      "en": "<p id=\"para-00045\">Instead of tuple variables, domain relational calculus defines domain variables that range over single values of domains of attribute types. A domain calculus expression for a relation of degree n looks as follows:</p>",
+      "zh": "<p id=\"para-00045\">域关系演算不使用元组变量，而是定义域变量，其取值范围是属性类型域中的单个值。对于 n 度关系，域演算表达式如下所示：</p>",
+      "text_en": "Instead of tuple variables, domain relational calculus defines domain variables that range over single values of domains of attribute types. A domain calculus expression for a relation of degree n looks as follows:",
+      "text_zh": "域关系演算不使用元组变量，而是定义域变量，其取值范围是属性类型域中的单个值。对于 n 度关系，域演算表达式如下所示："
+    },
+    {
+      "id": "para-00046",
+      "tag": "p",
+      "en": "<p id=\"para-00046\">where v<sub>1</sub>, v<sub>2</sub>, …v<em data-effect=\"italics\"><sub>n</sub></em> represent the domain variables that range over domains of attribute types, and COND represents the extra conditions.</p>",
+      "zh": "<p id=\"para-00046\">其中 v<sub>1</sub>、v<sub>2</sub>、…v<em data-effect=\"italics\"><sub>n</sub></em> 表示取值范围为各属性类型域的域变量，COND 表示额外条件。</p>",
+      "text_en": "where v 1 , v 2 , …v n represent the domain variables that range over domains of attribute types, and COND represents the extra conditions.",
+      "text_zh": "其中 v 1 、v 2 、…v n 表示取值范围为各属性类型域的域变量，COND 表示额外条件。"
+    },
+    {
+      "id": "para-00047",
+      "tag": "p",
+      "en": "<p id=\"para-00047\">The earlier tuple relational calculus query selecting the student ID and student name of all students who study in program number 3 would now look as follows:</p>",
+      "zh": "<p id=\"para-00047\">前面选择专业编号为 3 的所有学生的学号和姓名的元组关系演算查询，现在可写为：</p>",
+      "text_en": "The earlier tuple relational calculus query selecting the student ID and student name of all students who study in program number 3 would now look as follows:",
+      "text_zh": "前面选择专业编号为 3 的所有学生的学号和姓名的元组关系演算查询，现在可写为："
+    },
+    {
+      "id": "para-00048",
+      "tag": "p",
+      "en": "<p id=\"para-00048\">In this case, we defined five domain variables as <em data-effect=\"italics\">a</em> for the domain of StudentID, <em data-effect=\"italics\">b</em> for the domain of StudentName, <em data-effect=\"italics\">c</em> for the domain of StudentAddress, <em data-effect=\"italics\">d</em> for the domain of StudentCity, and <em data-effect=\"italics\">e</em> for the domain of StudentProgram. The condition <em data-effect=\"italics\">e</em> = 3 is a selection condition.</p>",
+      "zh": "<p id=\"para-00048\">在此我们定义了五个域变量：<em data-effect=\"italics\">a</em> 对应 StudentID 的域，<em data-effect=\"italics\">b</em> 对应 StudentName 的域，<em data-effect=\"italics\">c</em> 对应 StudentAddress 的域，<em data-effect=\"italics\">d</em> 对应 StudentCity 的域，<em data-effect=\"italics\">e</em> 对应 StudentProgram 的域。条件 <em data-effect=\"italics\">e</em> = 3 是一个选择条件。</p>",
+      "text_en": "In this case, we defined five domain variables as a for the domain of StudentID, b for the domain of StudentName, c for the domain of StudentAddress, d for the domain of StudentCity, and e for the domain of StudentProgram. The condition e = 3 is a selection condition.",
+      "text_zh": "在此我们定义了五个域变量： a 对应 StudentID 的域， b 对应 StudentName 的域， c 对应 StudentAddress 的域， d 对应 StudentCity 的域， e 对应 StudentProgram 的域。条件 e = 3 是一个选择条件。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Query-by-Example (QBE) Language</h4>",
+      "zh": "<h4 data-type=\"title\">示例查询（QBE）语言</h4>",
+      "text_en": "Query-by-Example (QBE) Language",
+      "text_zh": "示例查询（QBE）语言"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Logical Design</h3>",
+      "zh": "<h3 data-type=\"title\">逻辑设计</h3>",
+      "text_en": "Logical Design",
+      "text_zh": "逻辑设计"
+    },
+    {
+      "id": "para-00051",
+      "tag": "p",
+      "en": "<p id=\"para-00051\">The process of <span data-type=\"term\" id=\"term-00025\" group-by=\"l\">logical design</span> involves designing a database based on a specific <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00026\" group-by=\"d\">data model</span> but independent of physical details. The logical design for a relational DBMS includes specifications for tables, relationships, and constraints. The logical design is performed in four steps: map conceptual model to logical model components, validate the logical model using normalization, validate logical model constraints, and validate the logical model against user requirements.</p>",
+      "zh": "<p id=\"para-00051\">逻辑设计过程是指基于特定数据模型但与物理细节无关地设计数据库。关系 DBMS 的逻辑设计包括对表、关系和约束的规格说明。逻辑设计分四步进行：将概念模型映射为逻辑模型组件、用规范化验证逻辑模型、验证逻辑模型约束、对照用户需求验证逻辑模型。</p>",
+      "text_en": "The process of logical design involves designing a database based on a specific data model but independent of physical details. The logical design for a relational DBMS includes specifications for tables, relationships, and constraints. The logical design is performed in four steps: map conceptual model to logical model components, validate the logical model using normalization, validate logical model constraints, and validate the logical model against user requirements.",
+      "text_zh": "逻辑设计过程是指基于特定数据模型但与物理细节无关地设计数据库。关系 DBMS 的逻辑设计包括对表、关系和约束的规格说明。逻辑设计分四步进行：将概念模型映射为逻辑模型组件、用规范化验证逻辑模型、验证逻辑模型约束、对照用户需求验证逻辑模型。"
+    },
+    {
+      "id": "para-00052",
+      "tag": "p",
+      "en": "<p id=\"para-00052\">To determine the quality of relation schema design, we follow the informal design guidelines for relational schemas and use simple measures of quality such as making sure attribute semantics are clear, reducing redundant information, and reducing null values. Null values cause redundant work, which wastes storage space and increases the difficulty of performing operations.</p>",
+      "zh": "<p id=\"para-00052\">为判定关系模式设计的质量，我们遵循关系模式的非正式设计准则，并采用简单的质量度量，例如确保属性语义清晰、减少冗余信息以及减少空值。空值会造成重复工作，浪费存储空间并增加操作难度。</p>",
+      "text_en": "To determine the quality of relation schema design, we follow the informal design guidelines for relational schemas and use simple measures of quality such as making sure attribute semantics are clear, reducing redundant information, and reducing null values. Null values cause redundant work, which wastes storage space and increases the difficulty of performing operations.",
+      "text_zh": "为判定关系模式设计的质量，我们遵循关系模式的非正式设计准则，并采用简单的质量度量，例如确保属性语义清晰、减少冗余信息以及减少空值。空值会造成重复工作，浪费存储空间并增加操作难度。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">RDBMS</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">关系数据库管理系统</span></h4>",
+      "text_en": "RDBMS",
+      "text_zh": "关系数据库管理系统"
+    },
+    {
+      "id": "para-00053",
+      "tag": "p",
+      "en": "<p id=\"para-00053\">Airplanes have to be designed and tested for safety. Airplane wings are complex items that include a large number of parts, come in various shapes and forms (e.g., rectangular wings for small airplane, elliptical wings, tapered wings and trapezoidal wings), and require multiple designers to collaborate on their design. Airplane wings are typically designed using computer-aided design (CAD) software systems that use <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00027\" group-by=\"d\">data management</span> systems to store and retrieve data.</p>",
+      "zh": "<p id=\"para-00053\">飞机必须经过设计和安全测试。机翼是复杂部件，包含大量零件，形状各异（例如小型飞机的矩形机翼、椭圆形机翼、后掠机翼和梯形机翼），且需要多名设计人员协作完成。机翼通常使用计算机辅助设计（CAD）软件系统设计，这些系统借助数据管理系统来存储和检索数据。</p>",
+      "text_en": "Airplanes have to be designed and tested for safety. Airplane wings are complex items that include a large number of parts, come in various shapes and forms (e.g., rectangular wings for small airplane, elliptical wings, tapered wings and trapezoidal wings), and require multiple designers to collaborate on their design. Airplane wings are typically designed using computer-aided design (CAD) software systems that use data management systems to store and retrieve data.",
+      "text_zh": "飞机必须经过设计和安全测试。机翼是复杂部件，包含大量零件，形状各异（例如小型飞机的矩形机翼、椭圆形机翼、后掠机翼和梯形机翼），且需要多名设计人员协作完成。机翼通常使用计算机辅助设计（CAD）软件系统设计，这些系统借助数据管理系统来存储和检索数据。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Relational Model Constraints</h4>",
+      "zh": "<h4 data-type=\"title\">关系模型约束</h4>",
+      "text_en": "Relational Model Constraints",
+      "text_zh": "关系模型约束"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Normalization</h4>",
+      "zh": "<h4 data-type=\"title\">规范化</h4>",
+      "text_en": "Normalization",
+      "text_zh": "规范化"
+    },
+    {
+      "id": "para-00056",
+      "tag": "p",
+      "en": "<p id=\"para-00056\">The process of structuring a relational database to reduce <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00035\" group-by=\"d\">data redundancy</span> and improve data integrity is called <span data-type=\"term\" id=\"term-00036\" group-by=\"d\">database normalization</span>. A normal form applies to a table/relation, not to the database. The main types of normalization are</p>",
+      "zh": "<p id=\"para-00056\">为减少数据冗余、提高数据完整性而构造关系数据库的过程称为数据库规范化。范式适用于表/关系，而不适用于整个数据库。规范化的主要类型有：</p>",
+      "text_en": "The process of structuring a relational database to reduce data redundancy and improve data integrity is called database normalization . A normal form applies to a table/relation, not to the database. The main types of normalization are",
+      "text_zh": "为减少数据冗余、提高数据完整性而构造关系数据库的过程称为数据库规范化。范式适用于表/关系，而不适用于整个数据库。规范化的主要类型有："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n    <li>first normal form (1NF),</li>\n    <li>second normal form (2NF),</li>\n    <li>third normal form (3NF),</li>\n    <li>Boyce-Codd normal form (BCNF), and</li>\n    <li>fourth normal form (4NF).</li></ul>",
+      "zh": "<ul id=\"list-00003\"><li>第一范式（1NF），</li><li>第二范式（2NF），</li><li>第三范式（3NF），</li><li>Boyce-Codd 范式（BCNF），以及</li><li>第四范式（4NF）。</li></ul>",
+      "text_en": "first normal form (1NF), second normal form (2NF), third normal form (3NF), Boyce-Codd normal form (BCNF), and fourth normal form (4NF).",
+      "text_zh": "第一范式（1NF）， 第二范式（2NF）， 第三范式（3NF）， Boyce-Codd 范式（BCNF），以及 第四范式（4NF）。"
+    },
+    {
+      "id": "para-00057",
+      "tag": "p",
+      "en": "<p id=\"para-00057\">There are additional normal forms, which are more complex. Each cell in 1NF must contain only a single (atomic) value and every column must be uniquely named. The relational model requires tables to be in 1NF form; tables in 2NF must be in 1NF and not have any partial dependency. Tables in 3NF must be in 2NF and have no transitive functional dependencies. BCNF is a higher version of the 3NF and is used to address the anomalies. Tables in 4NF must be in BCNF/3NF and not have MVDs. The following example converts a table to 1NF, 2NF, and then 3NF. <a href=\"8-3-relational-database-management-systems#table-00002\" class=\"autogenerated-content\" aria-label=\"View Table 8.3\">Table 8.3</a> contains the original data, that is then converted to 1NF (<a href=\"8-3-relational-database-management-systems#table-00003\" class=\"autogenerated-content\" aria-label=\"View Table 8.4\">Table 8.4</a>), 2NF (<a href=\"8-3-relational-database-management-systems#table-00004\" class=\"autogenerated-content\" aria-label=\"View Table 8.5\">Table 8.5</a>), and 3NF (<a href=\"8-3-relational-database-management-systems#table-00005\" class=\"autogenerated-content\" aria-label=\"View Table 8.6\">Table 8.6</a>, <a href=\"8-3-relational-database-management-systems#table-00006\" class=\"autogenerated-content\" aria-label=\"View Table 8.7\">Table 8.7</a>, and <a href=\"8-3-relational-database-management-systems#table-00007\" class=\"autogenerated-content\" aria-label=\"View Table 8.8\">Table 8.8</a>). It is assumed here that the Customer Name is a composite attribute that contains First Name and Last Name and therefore must be broken down into its component attributes to be stored in a relational table that satisfies 1NF.</p>",
+      "zh": "<p id=\"para-00057\">还有更复杂的其他范式。1NF 中每个单元格只能包含一个（原子）值，且每列必须唯一命名。关系模型要求表满足 1NF；2NF 的表必须满足 1NF 且不存在部分依赖。3NF 的表必须满足 2NF 且不存在传递函数依赖。BCNF 是 3NF 的更强版本，用于解决异常问题。4NF 的表必须满足 BCNF/3NF 且不存在多值依赖。以下示例将一张表依次转换为 1NF、2NF 和 3NF。表 8.3 包含原始数据，随后转换为 1NF（表 8.4）、2NF（表 8.5）和 3NF（表 8.6、表 8.7 和表 8.8）。此处假设 Customer Name 是包含 First Name 和 Last Name 的复合属性，因此必须拆解为其组成属性，才能存入满足 1NF 的关系表。</p>",
+      "text_en": "There are additional normal forms, which are more complex. Each cell in 1NF must contain only a single (atomic) value and every column must be uniquely named. The relational model requires tables to be in 1NF form; tables in 2NF must be in 1NF and not have any partial dependency. Tables in 3NF must be in 2NF and have no transitive functional dependencies. BCNF is a higher version of the 3NF and is used to address the anomalies. Tables in 4NF must be in BCNF/3NF and not have MVDs. The following example converts a table to 1NF, 2NF, and then 3NF. Table 8.3 contains the original data, that is then converted to 1NF ( Table 8.4 ), 2NF ( Table 8.5 ), and 3NF ( Table 8.6 , Table 8.7 , and Table 8.8 ). It is assumed here that the Customer Name is a composite attribute that contains First Name and Last Name and therefore must be broken down into its component attributes to be stored in a relational table that satisfies 1NF.",
+      "text_zh": "还有更复杂的其他范式。1NF 中每个单元格只能包含一个（原子）值，且每列必须唯一命名。关系模型要求表满足 1NF；2NF 的表必须满足 1NF 且不存在部分依赖。3NF 的表必须满足 2NF 且不存在传递函数依赖。BCNF 是 3NF 的更强版本，用于解决异常问题。4NF 的表必须满足 BCNF/3NF 且不存在多值依赖。以下示例将一张表依次转换为 1NF、2NF 和 3NF。表 8.3 包含原始数据，随后转换为 1NF（表 8.4）、2NF（表 8.5）和 3NF（表 8.6、表 8.7 和表 8.8）。此处假设 Customer Name 是包含 First Name 和 Last Name 的复合属性，因此必须拆解为其组成属性，才能存入满足 1NF 的关系表。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "table",
+      "en": "<table data-id=\"table-00002\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Customer Name</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Item 1</th>\n    <th data-valign=\"top\" data-align=\"left\" scope=\"col\">Item 2</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Shirl Adam</td>\n    <td data-valign=\"top\" data-align=\"left\">Milk</td>\n    <td data-valign=\"top\" data-align=\"left\">Bread</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Jeff Mark</td>\n    <td data-valign=\"top\" data-align=\"left\">Juice</td>\n    <td data-valign=\"top\" data-align=\"left\">Water</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Rana Park</td>\n    <td data-valign=\"top\" data-align=\"left\">Bread</td>\n    <td data-valign=\"top\" data-align=\"left\">Milk</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00002\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\">客户姓名</th>\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\">商品 1</th>\n <th data-valign=\"top\" data-align=\"left\" scope=\"col\">商品 2</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Shirl Adam</td>\n <td data-valign=\"top\" data-align=\"left\">牛奶</td>\n <td data-valign=\"top\" data-align=\"left\">面包</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Jeff Mark</td>\n <td data-valign=\"top\" data-align=\"left\">果汁</td>\n <td data-valign=\"top\" data-align=\"left\">水</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Rana Park</td>\n <td data-valign=\"top\" data-align=\"left\">面包</td>\n <td data-valign=\"top\" data-align=\"left\">牛奶</td>\n </tr>\n </tbody>",
+      "text_en": "Customer Name Item 1 Item 2 Shirl Adam Milk Bread Jeff Mark Juice Water Rana Park Bread Milk",
+      "text_zh": "客户姓名 商品 1 商品 2 Shirl Adam 牛奶 面包 Jeff Mark 果汁 水 Rana Park 面包 牛奶"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "table",
+      "en": "<table data-id=\"table-00003\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">First Name</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Last Name</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Item 1</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Item 2</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n    <td data-valign=\"top\" data-align=\"left\">Adam</td>\n    <td data-valign=\"top\" data-align=\"left\">Milk</td>\n    <td data-valign=\"top\" data-align=\"left\">Bread</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n    <td data-valign=\"top\" data-align=\"left\">Mark</td>\n    <td data-valign=\"top\" data-align=\"left\">Juice</td>\n    <td data-valign=\"top\" data-align=\"left\">Water</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Rana</td>\n    <td data-valign=\"top\" data-align=\"left\">Park</td>\n    <td data-valign=\"top\" data-align=\"left\">Bread</td>\n    <td data-valign=\"top\" data-align=\"left\">Milk</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00003\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">名</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">姓</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">商品 1</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">商品 2</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n <td data-valign=\"top\" data-align=\"left\">Adam</td>\n <td data-valign=\"top\" data-align=\"left\">牛奶</td>\n <td data-valign=\"top\" data-align=\"left\">面包</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n <td data-valign=\"top\" data-align=\"left\">Mark</td>\n <td data-valign=\"top\" data-align=\"left\">果汁</td>\n <td data-valign=\"top\" data-align=\"left\">水</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Rana</td>\n <td data-valign=\"top\" data-align=\"left\">Park</td>\n <td data-valign=\"top\" data-align=\"left\">面包</td>\n <td data-valign=\"top\" data-align=\"left\">牛奶</td>\n </tr>\n </tbody>",
+      "text_en": "First Name Last Name Item 1 Item 2 Shirl Adam Milk Bread Jeff Mark Juice Water Rana Park Bread Milk",
+      "text_zh": "名 姓 商品 1 商品 2 Shirl Adam 牛奶 面包 Jeff Mark 果汁 水 Rana Park 面包 牛奶"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "table",
+      "en": "<table data-id=\"table-00004\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">First Name</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Last Name</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Item</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n    <td data-valign=\"top\" data-align=\"left\">Adam</td>\n    <td data-valign=\"top\" data-align=\"left\">Milk</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n    <td data-valign=\"top\" data-align=\"left\">Adam</td>\n    <td data-valign=\"top\" data-align=\"left\">Bread</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n    <td data-valign=\"top\" data-align=\"left\">Mark</td>\n    <td data-valign=\"top\" data-align=\"left\">Juice</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n    <td data-valign=\"top\" data-align=\"left\">Mark</td>\n    <td data-valign=\"top\" data-align=\"left\">Water</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Rana</td>\n    <td data-valign=\"top\" data-align=\"left\">Park</td>\n    <td data-valign=\"top\" data-align=\"left\">Bread</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Rana</td>\n    <td data-valign=\"top\" data-align=\"left\">Park</td>\n    <td data-valign=\"top\" data-align=\"left\">Milk</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00004\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">名</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">姓</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">商品</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n <td data-valign=\"top\" data-align=\"left\">Adam</td>\n <td data-valign=\"top\" data-align=\"left\">牛奶</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n <td data-valign=\"top\" data-align=\"left\">Adam</td>\n <td data-valign=\"top\" data-align=\"left\">面包</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n <td data-valign=\"top\" data-align=\"left\">Mark</td>\n <td data-valign=\"top\" data-align=\"left\">果汁</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n <td data-valign=\"top\" data-align=\"left\">Mark</td>\n <td data-valign=\"top\" data-align=\"left\">水</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Rana</td>\n <td data-valign=\"top\" data-align=\"left\">Park</td>\n <td data-valign=\"top\" data-align=\"left\">面包</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Rana</td>\n <td data-valign=\"top\" data-align=\"left\">Park</td>\n <td data-valign=\"top\" data-align=\"left\">牛奶</td>\n </tr>\n </tbody>",
+      "text_en": "First Name Last Name Item Shirl Adam Milk Shirl Adam Bread Jeff Mark Juice Jeff Mark Water Rana Park Bread Rana Park Milk",
+      "text_zh": "名 姓 商品 Shirl Adam 牛奶 Shirl Adam 面包 Jeff Mark 果汁 Jeff Mark 水 Rana Park 面包 Rana Park 牛奶"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "table",
+      "en": "<table data-id=\"table-00005\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Customer ID</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">First Name</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Last Name</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n    <td data-valign=\"top\" data-align=\"left\">Adam</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">2</td>\n    <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n    <td data-valign=\"top\" data-align=\"left\">Mark</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">3</td>\n    <td data-valign=\"top\" data-align=\"left\">Rana</td>\n    <td data-valign=\"top\" data-align=\"left\">Park</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00005\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">客户编号</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">名</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">姓</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">1</td>\n <td data-valign=\"top\" data-align=\"left\">Shirl</td>\n <td data-valign=\"top\" data-align=\"left\">Adam</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">2</td>\n <td data-valign=\"top\" data-align=\"left\">Jeff</td>\n <td data-valign=\"top\" data-align=\"left\">Mark</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">3</td>\n <td data-valign=\"top\" data-align=\"left\">Rana</td>\n <td data-valign=\"top\" data-align=\"left\">Park</td>\n </tr>\n </tbody>",
+      "text_en": "Customer ID First Name Last Name 1 Shirl Adam 2 Jeff Mark 3 Rana Park",
+      "text_zh": "客户编号 名 姓 1 Shirl Adam 2 Jeff Mark 3 Rana Park"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "table",
+      "en": "<table data-id=\"table-00006\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Item ID</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Item</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">Milk</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">2</td>\n    <td data-valign=\"top\" data-align=\"left\">Bread</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">3</td>\n    <td data-valign=\"top\" data-align=\"left\">Juice</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">4</td>\n    <td data-valign=\"top\" data-align=\"left\">Water</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00006\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">商品编号</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">商品</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">1</td>\n <td data-valign=\"top\" data-align=\"left\">牛奶</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">2</td>\n <td data-valign=\"top\" data-align=\"left\">面包</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">3</td>\n <td data-valign=\"top\" data-align=\"left\">果汁</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">4</td>\n <td data-valign=\"top\" data-align=\"left\">水</td>\n </tr>\n </tbody>",
+      "text_en": "Item ID Item 1 Milk 2 Bread 3 Juice 4 Water",
+      "text_zh": "商品编号 商品 1 牛奶 2 面包 3 果汁 4 水"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "table",
+      "en": "<table data-id=\"table-00007\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Customer ID</th>\n    <th data-valign=\"top\" data-align=\"center\" scope=\"col\">Item ID</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">2</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">2</td>\n    <td data-valign=\"top\" data-align=\"left\">3</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">2</td>\n    <td data-valign=\"top\" data-align=\"left\">4</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00007\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">客户编号</th>\n <th data-valign=\"top\" data-align=\"center\" scope=\"col\">商品编号</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">1</td>\n <td data-valign=\"top\" data-align=\"left\">1</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">1</td>\n <td data-valign=\"top\" data-align=\"left\">2</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">2</td>\n <td data-valign=\"top\" data-align=\"left\">3</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">2</td>\n <td data-valign=\"top\" data-align=\"left\">4</td>\n </tr>\n </tbody>",
+      "text_en": "Customer ID Item ID 1 1 1 2 2 3 2 4",
+      "text_zh": "客户编号 商品编号 1 1 1 2 2 3 2 4"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Relational Database Design</h4>",
+      "zh": "<h4 data-type=\"title\">关系数据库设计</h4>",
+      "text_en": "Relational Database Design",
+      "text_zh": "关系数据库设计"
+    },
+    {
+      "id": "para-00058",
+      "tag": "p",
+      "en": "<p id=\"para-00058\">Modeling data into a set of tables with rows and columns is called <span data-type=\"term\" id=\"term-00037\" group-by=\"r\">relational database design (RDD)</span>. Each row represents a record, and each column represents an attribute. RDD includes five phases:</p>",
+      "zh": "<p id=\"para-00058\">将数据建模为带有行和列的一组表，称为关系数据库设计（RDD）。每行代表一条记录，每列代表一个属性。RDD 包含五个阶段：</p>",
+      "text_en": "Modeling data into a set of tables with rows and columns is called relational database design (RDD) . Each row represents a record, and each column represents an attribute. RDD includes five phases:",
+      "text_zh": "将数据建模为带有行和列的一组表，称为关系数据库设计（RDD）。每行代表一条记录，每列代表一个属性。RDD 包含五个阶段："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ol",
+      "en": "<ol id=\"list-00004\">\n    <li>Requirements analysis phase to assess the informational needs of an organization.</li>\n    <li>Logical design phase to create a conceptual model (entity-relationship [ER]) based on phase 1. ER describes interrelated attributes in a specific domain of knowledge.</li>\n    <li>Physical design phase to maximize database efficiency (Unified Modeling Language [UML]). UML helps developers visualize the relationships between the different pieces.</li>\n    <li>Implementation phase to convert the tables developed in the ER diagram into SQL.</li>\n    <li>Monitoring and maintenance phase to ensure that RDBMS is functioning properly.</li></ol>",
+      "zh": "<ol id=\"list-00004\"><li>需求分析阶段，评估组织的信息需求。</li><li>逻辑设计阶段，基于阶段 1 创建概念模型（实体—关系 [ER] 模型）。ER 描述特定知识领域中相互关联的属性。</li><li>物理设计阶段，最大化数据库效率（统一建模语言 [UML]）。UML 帮助开发人员可视化不同部件之间的关系。</li><li>实现阶段，将 ER 图中开发的表转换为 SQL。</li><li>监控与维护阶段，确保 RDBMS 正常运行。</li></ol>",
+      "text_en": "Requirements analysis phase to assess the informational needs of an organization. Logical design phase to create a conceptual model (entity-relationship [ER]) based on phase 1. ER describes interrelated attributes in a specific domain of knowledge. Physical design phase to maximize database efficiency (Unified Modeling Language [UML]). UML helps developers visualize the relationships between the different pieces. Implementation phase to convert the tables developed in the ER diagram into SQL. Monitoring and maintenance phase to ensure that RDBMS is functioning properly.",
+      "text_zh": "需求分析阶段，评估组织的信息需求。 逻辑设计阶段，基于阶段 1 创建概念模型（实体—关系 [ER] 模型）。ER 描述特定知识领域中相互关联的属性。 物理设计阶段，最大化数据库效率（统一建模语言 [UML]）。UML 帮助开发人员可视化不同部件之间的关系。 实现阶段，将 ER 图中开发的表转换为 SQL。 监控与维护阶段，确保 RDBMS 正常运行。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">RDBMS and Banking</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">RDBMS and Banking</span></h4>",
+      "text_en": "RDBMS and Banking",
+      "text_zh": "RDBMS and Banking"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Mapping a Conceptual EER Model to a Relational Model</h4>",
+      "zh": "<h4 data-type=\"title\">将概念 EER 模型映射为关系模型</h4>",
+      "text_en": "Mapping a Conceptual EER Model to a Relational Model",
+      "text_zh": "将概念 EER 模型映射为关系模型"
+    },
+    {
+      "id": "para-00060",
+      "tag": "p",
+      "en": "<p id=\"para-00060\">After designing the ER diagram, we need to convert it to relational models that can be directly implemented by any RDBMS. ER modeling helps create a conceptual model that relies on entities and their interrelationships. The degree of a relationship establishes how many entities it interrelates. Therefore, relationships can be unary, binary, ternary, and more generally <em data-effect=\"italics\">n</em>-ary.</p>",
+      "zh": "<p id=\"para-00060\">设计好 ER 图后，需要将其转换为可由任何 RDBMS 直接实现的关系模型。ER 建模有助于创建依赖实体及其相互关系的概念模型。关系的度表示它关联了多少个实体。因此，关系可以是一元、二元、三元，更一般地说是 n 元。</p>",
+      "text_en": "After designing the ER diagram, we need to convert it to relational models that can be directly implemented by any RDBMS. ER modeling helps create a conceptual model that relies on entities and their interrelationships. The degree of a relationship establishes how many entities it interrelates. Therefore, relationships can be unary, binary, ternary, and more generally n -ary.",
+      "text_zh": "设计好 ER 图后，需要将其转换为可由任何 RDBMS 直接实现的关系模型。ER 建模有助于创建依赖实体及其相互关系的概念模型。关系的度表示它关联了多少个实体。因此，关系可以是一元、二元、三元，更一般地说是 n 元。"
+    },
+    {
+      "id": "para-00061",
+      "tag": "p",
+      "en": "<p id=\"para-00061\">Cardinality ratios are used to specify how many tuples are interrelated as part of a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00038\" group-by=\"b\">binary</span> relationship (i.e., 1-1, 1-N, N-1, M-N).</p>",
+      "zh": "<p id=\"para-00061\">基数比用于指定在二元关系中相互关联的元组数量（即 1-1、1-N、N-1、M-N）。</p>",
+      "text_en": "Cardinality ratios are used to specify how many tuples are interrelated as part of a binary relationship (i.e., 1-1, 1-N, N-1, M-N).",
+      "text_zh": "基数比用于指定在二元关系中相互关联的元组数量（即 1-1、1-N、N-1、M-N）。"
+    },
+    {
+      "id": "para-00062",
+      "tag": "p",
+      "en": "<p id=\"para-00062\">Multivalued attributes are allowed in ER models. They are used to represent an attribute that contains a list of values. For example, a car entity may have a color attribute that is multivalued and include a list of all the car colors.</p>",
+      "zh": "<p id=\"para-00062\">ER 模型允许多值属性，用于表示包含值列表的属性。例如，一辆汽车实体可能有一个多值颜色属性，包含该车所有可用颜色的列表。</p>",
+      "text_en": "Multivalued attributes are allowed in ER models. They are used to represent an attribute that contains a list of values. For example, a car entity may have a color attribute that is multivalued and include a list of all the car colors.",
+      "text_zh": "ER 模型允许多值属性，用于表示包含值列表的属性。例如，一辆汽车实体可能有一个多值颜色属性，包含该车所有可用颜色的列表。"
+    },
+    {
+      "id": "para-00063",
+      "tag": "p",
+      "en": "<p id=\"para-00063\">In ER modeling, a <span data-type=\"term\" id=\"term-00039\" group-by=\"w\">weak entity</span> is a type of entity that cannot be uniquely identified based on its attributes alone and must rely on a strong entity to provide the context necessary for identification. For example, an employee in a company may have dependents for health insurance purposes. In this case, a dependent entity is a weak entity and the ID of the employee, who is the strong entity, needs to be used to fully identify a dependent.</p>",
+      "zh": "<p id=\"para-00063\">在 ER 建模中，弱实体是指无法仅凭自身属性唯一标识、必须依赖强实体提供标识所需上下文的实体类型。例如，公司员工可能因健康保险而登记家属。此时家属实体是弱实体，需要使用作为强实体的员工 ID 才能完整标识该家属。</p>",
+      "text_en": "In ER modeling, a weak entity is a type of entity that cannot be uniquely identified based on its attributes alone and must rely on a strong entity to provide the context necessary for identification. For example, an employee in a company may have dependents for health insurance purposes. In this case, a dependent entity is a weak entity and the ID of the employee, who is the strong entity, needs to be used to fully identify a dependent.",
+      "text_zh": "在 ER 建模中，弱实体是指无法仅凭自身属性唯一标识、必须依赖强实体提供标识所需上下文的实体类型。例如，公司员工可能因健康保险而登记家属。此时家属实体是弱实体，需要使用作为强实体的员工 ID 才能完整标识该家属。"
+    },
+    {
+      "id": "para-00064",
+      "tag": "p",
+      "en": "<p id=\"para-00064\">The following steps must be followed to map an EER model to a relational model:</p>",
+      "zh": "<p id=\"para-00064\">将 EER 模型映射为关系模型须遵循以下步骤：</p>",
+      "text_en": "The following steps must be followed to map an EER model to a relational model:",
+      "text_zh": "将 EER 模型映射为关系模型须遵循以下步骤："
+    },
+    {
+      "id": "list-00005",
+      "tag": "ol",
+      "en": "<ol id=\"list-00005\">\n    <li>Mapping of Regular Entity Types. Create a table that includes all of its simple attributes and select one of the key attributes as the primary key. If the key chosen is from a composite attribute in the EER model, the corresponding set of simple attributes will together form the primary key.</li>\n    <li>Mapping of Weak Entity Types. For each weak entity, create a table that includes all of its simple attributes, and include the attributes that make up the key of the associated strong entity. The primary key in this case is the combination of the primary key of the associated strong entity and the partial key of the weak entity if any.</li>\n    <li>Mapping of Binary 1:1 Relation Types. One solution is to create a relation for each participating entity, choose a primary key in one of the two relations, and make a foreign key referencing the primary key in the second relation. In some cases, it is more appropriate to merge both relations (from the participating entities) into one, or create a cross-reference (i.e., relationship relation) between the two relations.</li>\n    <li>Mapping of Binary 1:N Relationship Types. Create a relation for each participating entity. The primary key from the “one” side of the relationship is added to the “many” side as a foreign key. An alternative approach is to use a relationship relation, but it is rarely done.</li>\n    <li>Mapping of Binary M:N Relationship Types. Create a relation for each participating entity. Also create a relationship relation and include as foreign keys attributes the primary keys of the relations that represent the participating entity types. Their combination will form the primary key of the relationship relation.</li>\n    <li>Mapping of Multivalued Attributes. For each multivalued attribute, create a new relation that includes an attribute corresponding to the multivalued attribute (in the original entity type) and include as a foreign key the primary key of the relation that represents the entity that includes the multivalued attribute. The primary key in the new relation created is the combination of the attribute that corresponds to the multivalued attribute (in the original entity type) and the foreign key.</li>\n    <li>Mapping of <em data-effect=\"italics\">n</em>-ary Relationship Types. Create relationship relations for each <em data-effect=\"italics\">n</em>-ary relationship and include as foreign keys attributes the primary keys of the relations that represent the participating entity types.</li>\n    <li>Mapping Specialization or Generalization. Convert each specialization with m subclasses {S<sub>1</sub>, S<sub>2</sub>, . . . , S<em data-effect=\"italics\"><sub>m</sub></em>} and generalized superclass C, where the attributes of C are {k, a<sub>1</sub>, . . . a<em data-effect=\"italics\"><sub>n</sub></em>} and k is the (primary) key, into relational schemas using one of the four following options: Option 8A: Multiple relations-Superclass and subclasses; Option 8B: Multiple relations-Subclass relations only; Option 8C: Single relation with one type attribute; Option 8D: Single relation with multiple type attributes.</li>\n    <li>Mapping of Union Types. For mapping a category whose defining superclass has different keys, it is customary to specify a new key attribute, called a surrogate key, when creating a relation to correspond to the category.</li></ol>",
+      "zh": "<ol id=\"list-00005\"><li>常规实体类型的映射。创建一张表，包含该实体的所有简单属性，并选取其中一个码属性作为主键。若所选码来自 EER 模型中的复合属性，则对应的简单属性集合共同构成主键。</li><li>弱实体类型的映射。为每个弱实体创建一张表，包含其所有简单属性，并包含构成所关联强实体码的属性。此时主键是所关联强实体的主键与弱实体的部分码（若有）的组合。</li><li>二元 1:1 联系类型的映射。一种方案是为每个参与实体创建一个关系，在其中一个关系中选定主键，并在第二个关系中设置引用该主键的外键。某些情况下，将两个参与实体的关系合并为一个，或在两个关系之间创建交叉引用（即联系关系）更为合适。</li><li>二元 1:N 联系类型的映射。为每个参与实体创建一个关系。将联系“一”端的主键作为外键添加到“多”端。也可采用联系关系，但很少这样做。</li><li>二元 M:N 联系类型的映射。为每个参与实体创建一个关系，同时再创建一个联系关系，并将表示参与实体类型的各关系的主键作为外键纳入其中；这些外键的组合构成该联系关系的主键。</li><li>多值属性的映射。为每个多值属性创建一个新关系，其中包含与原实体类型中多值属性对应的属性，并将包含该多值属性的实体所对应关系的主键作为外键纳入。新关系的主键由该多值属性对应属性与外键组合而成。</li><li><em data-effect=\"italics\">n</em> 元联系类型的映射。为每个 <em data-effect=\"italics\">n</em> 元联系创建联系关系，并将表示参与实体类型的各关系的主键作为外键纳入。</li><li>特化或泛化的映射。将每个含 m 个子类 {S<sub>1</sub>, S<sub>2</sub>, . . . , S<em data-effect=\"italics\"><sub>m</sub></em>} 和泛化超类 C 的特化（其中 C 的属性为 {k, a<sub>1</sub>, . . . a<em data-effect=\"italics\"><sub>n</sub></em>}，k 为主码）转换为关系模式，可采用以下四种方案之一：方案 8A：超类与子类各建多个关系；方案 8B：仅建子类多个关系；方案 8C：单个关系加一个类型属性；方案 8D：单个关系加多个类型属性。</li><li>联合类型的映射。当映射一个其定义超类具有不同码的范畴时，通常在创建与该范畴对应的关系时指定一个新的码属性，称为代理键。</li></ol>",
+      "text_en": "Mapping of Regular Entity Types. Create a table that includes all of its simple attributes and select one of the key attributes as the primary key. If the key chosen is from a composite attribute in the EER model, the corresponding set of simple attributes will together form the primary key. Mapping of Weak Entity Types. For each weak entity, create a table that includes all of its simple attributes, and include the attributes that make up the key of the associated strong entity. The primary key in this case is the combination of the primary key of the associated strong entity and the partial key of the weak entity if any. Mapping of Binary 1:1 Relation Types. One solution is to create a relation for each participating entity, choose a primary key in one of the two relations, and make a foreign key referencing the primary key in the second relation. In some cases, it is more appropriate to merge both relations (from the participating entities) into one, or create a cross-reference (i.e., relationship relation) between the two relations. Mapping of Binary 1:N Relationship Types. Create a relation for each participating entity. The primary key from the “one” side of the relationship is added to the “many” side as a foreign key. An alternative approach is to use a relationship relation, but it is rarely done. Mapping of Binary M:N Relationship Types. Create a relation for each participating entity. Also create a relationship relation and include as foreign keys attributes the primary keys of the relations that represent the participating entity types. Their combination will form the primary key of the relationship relation. Mapping of Multivalued Attributes. For each multivalued attribute, create a new relation that includes an attribute corresponding to the multivalued attribute (in the original entity type) and include as a foreign key the primary key of the relation that represents the entity that includes the multivalued attribute. The primary key in the new relation created is the combination of the attribute that corresponds to the multivalued attribute (in the original entity type) and the foreign key. Mapping of n -ary Relationship Types. Create relationship relations for each n -ary relationship and include as foreign keys attributes the primary keys of the relations that represent the participating entity types. Mapping Specialization or Generalization. Convert each specialization with m subclasses {S 1 , S 2 , . . . , S m } and generalized superclass C, where the attributes of C are {k, a 1 , . . . a n } and k is the (primary) key, into relational schemas using one of the four following options: Option 8A: Multiple relations-Superclass and subclasses; Option 8B: Multiple relations-Subclass relations only; Option 8C: Single relation with one type attribute; Option 8D: Single relation with multiple type attributes. Mapping of Union Types. For mapping a category whose defining superclass has different keys, it is customary to specify a new key attribute, called a surrogate key, when creating a relation to correspond to the category.",
+      "text_zh": "常规实体类型的映射。创建一张表，包含该实体的所有简单属性，并选取其中一个码属性作为主键。若所选码来自 EER 模型中的复合属性，则对应的简单属性集合共同构成主键。 弱实体类型的映射。为每个弱实体创建一张表，包含其所有简单属性，并包含构成所关联强实体码的属性。此时主键是所关联强实体的主键与弱实体的部分码（若有）的组合。 二元 1:1 联系类型的映射。一种方案是为每个参与实体创建一个关系，在其中一个关系中选定主键，并在第二个关系中设置引用该主键的外键。某些情况下，将两个参与实体的关系合并为一个，或在两个关系之间创建交叉引用（即联系关系）更为合适。 二元 1:N 联系类型的映射。为每个参与实体创建一个关系。将联系“一”端的主键作为外键添加到“多”端。也可采用联系关系，但很少这样做。 二元 M:N 联系类型的映射。为每个参与实体创建一个关系，同时再创建一个联系关系，并将表示参与实体类型的各关系的主键作为外键纳入其中；这些外键的组合构成该联系关系的主键。 多值属性的映射。为每个多值属性创建一个新关系，其中包含与原实体类型中多值属性对应的属性，并将包含该多值属性的实体所对应关系的主键作为外键纳入。新关系的主键由该多值属性对应属性与外键组合而成。 n 元联系类型的映射。为每个 n 元联系创建联系关系，并将表示参与实体类型的各关系的主键作为外键纳入。 特化或泛化的映射。将每个含 m 个子类 {S 1 , S 2 , . . . , S m } 和泛化超类 C 的特化（其中 C 的属性为 {k, a 1 , . . . a n }，k 为主码）转换为关系模式，可采用以下四种方案之一：方案 8A：超类与子类各建多个关系；方案 8B：仅建子类多个关系；方案 8C：单个关系加一个类型属性；方案 8D：单个关系加多个类型属性。 联合类型的映射。当映射一个其定义超类具有不同码的范畴时，通常在创建与该范畴对应的关系时指定一个新的码属性，称为代理键。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Physical Design</h3>",
+      "zh": "<h3 data-type=\"title\">物理设计</h3>",
+      "text_en": "Physical Design",
+      "text_zh": "物理设计"
+    },
+    {
+      "id": "para-00065",
+      "tag": "p",
+      "en": "<p id=\"para-00065\">Attributing logical concepts to physical constructs is called <span data-type=\"term\" id=\"term-00040\" group-by=\"p\">physical database design</span>. The input to the physical design step is a logical representation of the system. It is a joint responsibility of the <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00041\" group-by=\"d\">database designer</span> and DBA. The main responsibility of the physical design is optimizing performance while ensuring data integrity. The main issues addressed in physical design are storage media, file structures, and indexes. The database is stored on a disk using a “standard” file system, not one “tailored” to the database. The database runs on an unmodified general-purpose operating system.</p>",
+      "zh": "<p id=\"para-00065\">将逻辑概念赋予物理构造称为物理数据库设计。物理设计步骤的输入是系统的逻辑表示。这是数据库设计人员与 DBA 的共同职责。物理设计的主要责任是在确保数据完整性的同时优化性能。物理设计关注的主要问题有存储介质、文件结构和索引。数据库使用“标准”文件系统存储在磁盘上，而非为数据库“定制”的文件系统。数据库运行在未经修改的通用操作系统上。</p>",
+      "text_en": "Attributing logical concepts to physical constructs is called physical database design . The input to the physical design step is a logical representation of the system. It is a joint responsibility of the database designer and DBA. The main responsibility of the physical design is optimizing performance while ensuring data integrity. The main issues addressed in physical design are storage media, file structures, and indexes. The database is stored on a disk using a “standard” file system, not one “tailored” to the database. The database runs on an unmodified general-purpose operating system.",
+      "text_zh": "将逻辑概念赋予物理构造称为物理数据库设计。物理设计步骤的输入是系统的逻辑表示。这是数据库设计人员与 DBA 的共同职责。物理设计的主要责任是在确保数据完整性的同时优化性能。物理设计关注的主要问题有存储介质、文件结构和索引。数据库使用“标准”文件系统存储在磁盘上，而非为数据库“定制”的文件系统。数据库运行在未经修改的通用操作系统上。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Disk Storage and Basic File Structures</h4>",
+      "zh": "<h4 data-type=\"title\">磁盘存储与基本文件结构</h4>",
+      "text_en": "Disk Storage and Basic File Structures",
+      "text_zh": "磁盘存储与基本文件结构"
+    },
+    {
+      "id": "para-00066",
+      "tag": "p",
+      "en": "<p id=\"para-00066\">Database tables are stored in <span data-type=\"term\" id=\"term-00042\" group-by=\"d\">disk storage</span>—which is the memory device that stores the data—such as hard disks, flash memory, magnetic disks, optical disks, and tapes as shown in <a href=\"8-3-relational-database-management-systems#fig-00001\" class=\"autogenerated-content\" aria-label=\"View Figure 8.9\">Figure 8.9</a>. The records in the tables could be of fixed length, which means the records are exactly the same length, or variable length, which means the records differ in their length. All records are classified into blocks, and the length of the record can exceed the size of a block, which is called a <span data-type=\"term\" id=\"term-00043\" group-by=\"s\">spanned record</span>. Assume that each relation is stored as a file and each tuple is a record in the file. The files could be ordered (i.e., the records are sequenced on some field) or unordered (i.e., the records are not in any order). The average record access time is the average time taken for a system to access the record. A <span data-type=\"term\" id=\"term-00044\" group-by=\"r\">redundant array of inexpensive disks (RAID)</span> stores information across an array of low-cost hard disks.</p>",
+      "zh": "<p id=\"para-00066\">数据库表存储在磁盘存储设备中——即存储数据的存储器件——如硬盘、闪存、磁盘、光盘和磁带，如图 8.9 所示。表中的记录可以是定长的（即记录长度完全相同），也可以是变长的（即记录长度不同）。所有记录被划分到块中，记录长度可以超过块大小，这称为跨块记录。假设每个关系存储为一个文件，每个元组是文件中的一个记录。文件可以是有序的（即记录按某字段排序），也可以是无序的（即记录没有任何顺序）。平均记录访问时间是系统访问一条记录所需的平均时间。廉价磁盘冗余阵列（RAID）将信息分布在低成本硬盘阵列上。</p>",
+      "text_en": "Database tables are stored in disk storage —which is the memory device that stores the data—such as hard disks, flash memory, magnetic disks, optical disks, and tapes as shown in Figure 8.9 . The records in the tables could be of fixed length, which means the records are exactly the same length, or variable length, which means the records differ in their length. All records are classified into blocks, and the length of the record can exceed the size of a block, which is called a spanned record . Assume that each relation is stored as a file and each tuple is a record in the file. The files could be ordered (i.e., the records are sequenced on some field) or unordered (i.e., the records are not in any order). The average record access time is the average time taken for a system to access the record. A redundant array of inexpensive disks (RAID) stores information across an array of low-cost hard disks.",
+      "text_zh": "数据库表存储在磁盘存储设备中——即存储数据的存储器件——如硬盘、闪存、磁盘、光盘和磁带，如图 8.9 所示。表中的记录可以是定长的（即记录长度完全相同），也可以是变长的（即记录长度不同）。所有记录被划分到块中，记录长度可以超过块大小，这称为跨块记录。假设每个关系存储为一个文件，每个元组是文件中的一个记录。文件可以是有序的（即记录按某字段排序），也可以是无序的（即记录没有任何顺序）。平均记录访问时间是系统访问一条记录所需的平均时间。廉价磁盘冗余阵列（RAID）将信息分布在低成本硬盘阵列上。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Triangle diagram. Primary storage from top down: CPU registers, Caches, Central storage. i/o boundary separates middle. Secondary storage in lower half: HDD, SSD and Tape, optical media.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Triangle diagram. Primary storage from top down: CPU registers, Caches, Central storage. i/o boundary separates middle. Secondary storage in lower half: HDD, SSD and Tape, optical media.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6a7dc01760a7e15c08f23b4a0e39e78c74a70e83\" data-media-type=\"image/jpeg\" alt=\"Triangle diagram. Primary storage from top down: CPU registers, Caches, Central storage. i/o boundary separates middle. Secondary storage in lower half: HDD, SSD and Tape, optical media.\" width=\"900\" height=\"510\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6a7dc01760a7e15c08f23b4a0e39e78c74a70e83\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.9</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This storage hierarchy includes primary and secondary storage. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"该存储层次结构包括主存储器和辅助存储器\">\n <button type=\"button\" aria-label=\"点击放大图片：该存储层次结构包括主存储器和辅助存储器\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/6a7dc01760a7e15c08f23b4a0e39e78c74a70e83\" data-media-type=\"image/jpeg\" alt=\"该存储层次结构包括主存储器和辅助存储器\" width=\"900\" height=\"510\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/6a7dc01760a7e15c08f23b4a0e39e78c74a70e83\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.9</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">该存储层次结构包括主存储器和辅助存储器 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.9 This storage hierarchy includes primary and secondary storage. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.9 该存储层次结构包括主存储器和辅助存储器 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Physical File Organization and Indexing</h4>",
+      "zh": "<h4 data-type=\"title\">物理文件组织与索引</h4>",
+      "text_en": "Physical File Organization and Indexing",
+      "text_zh": "物理文件组织与索引"
+    },
+    {
+      "id": "para-00067",
+      "tag": "p",
+      "en": "<p id=\"para-00067\">File organization and indexing are used to minimize the number of block accesses for frequent queries. There are many types of file organization, with the most popular being sequential, relative, and indexed organization. In a <span data-type=\"term\" id=\"term-00045\" group-by=\"s\">sequential file organization</span>, records are organized in the order they are stored and any new record is added at the end. In a <span data-type=\"term\" id=\"term-00046\" group-by=\"r\">relative organization</span>, each record is assigned a numeric key to rearrange the order of the records at any time. Similar to the relative organization, <span data-type=\"term\" id=\"term-00047\" group-by=\"i\">indexed organization</span> uses a key, but the key is unique and fixed. In addition, there are many other file organization types such as heap, hash, B+, and <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00048\" group-by=\"c\">cluster</span> file organization. A heap in file organization refers to an unordered collection of records where new records are placed wherever there is free space, and no particular ordering is enforced. <a href=\"8-3-relational-database-management-systems#fig-00002\" class=\"autogenerated-content\" aria-label=\"View Figure 8.10\">Figure 8.10</a> shows an example of a heap file organization.</p>",
+      "zh": "<p id=\"para-00067\">文件组织与索引用于尽量减少频繁查询所需的块访问次数。文件组织类型很多，最常用的是顺序组织、相对组织和索引组织。在顺序文件组织中，记录按存储顺序排列，新记录追加在末尾。在相对组织中，为每条记录分配一个数字键，以便随时重新排列记录顺序。与相对组织类似，索引组织也使用键，但键是唯一且固定的。此外还有许多其他文件组织类型，如堆、散列、B+ 和聚簇文件组织。文件组织中的堆指无序的记录集合，新记录被放在任何有空闲空间的位置，不强制特定顺序。图 8.10 给出了堆文件组织的示例。</p>",
+      "text_en": "File organization and indexing are used to minimize the number of block accesses for frequent queries. There are many types of file organization, with the most popular being sequential, relative, and indexed organization. In a sequential file organization , records are organized in the order they are stored and any new record is added at the end. In a relative organization , each record is assigned a numeric key to rearrange the order of the records at any time. Similar to the relative organization, indexed organization uses a key, but the key is unique and fixed. In addition, there are many other file organization types such as heap, hash, B+, and cluster file organization. A heap in file organization refers to an unordered collection of records where new records are placed wherever there is free space, and no particular ordering is enforced. Figure 8.10 shows an example of a heap file organization.",
+      "text_zh": "文件组织与索引用于尽量减少频繁查询所需的块访问次数。文件组织类型很多，最常用的是顺序组织、相对组织和索引组织。在顺序文件组织中，记录按存储顺序排列，新记录追加在末尾。在相对组织中，为每条记录分配一个数字键，以便随时重新排列记录顺序。与相对组织类似，索引组织也使用键，但键是唯一且固定的。此外还有许多其他文件组织类型，如堆、散列、B+ 和聚簇文件组织。文件组织中的堆指无序的记录集合，新记录被放在任何有空闲空间的位置，不强制特定顺序。图 8.10 给出了堆文件组织的示例。"
+    },
+    {
+      "id": "fig-00002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration depicting Records at left and Data blocks in memory at right (Blocks 1-4). New record is shown being inserted into a data block in memory.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration depicting Records at left and Data blocks in memory at right (Blocks 1-4). New record is shown being inserted into a data block in memory.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b33bac362e713576ec0bdccc5c244336264f399a\" data-media-type=\"image/jpeg\" alt=\"Illustration depicting Records at left and Data blocks in memory at right (Blocks 1-4). New record is shown being inserted into a data block in memory.\" width=\"1010\" height=\"685\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b33bac362e713576ec0bdccc5c244336264f399a\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This heap file organization example shows how to insert a new record (record 4) into the data blocks in the memory. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00002\"><figure data-id=\"fig-00002\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"这个堆文件组织示例展示了如何向内存中的数据块插入一条新记录（记录 4）\">\n <button type=\"button\" aria-label=\"点击放大图片：这个堆文件组织示例展示了如何向内存中的数据块插入一条新记录（记录 4）\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b33bac362e713576ec0bdccc5c244336264f399a\" data-media-type=\"image/jpeg\" alt=\"这个堆文件组织示例展示了如何向内存中的数据块插入一条新记录（记录 4）\" width=\"1010\" height=\"685\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b33bac362e713576ec0bdccc5c244336264f399a\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.10</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">这个堆文件组织示例展示了如何向内存中的数据块插入一条新记录（记录 4） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.10 This heap file organization example shows how to insert a new record (record 4) into the data blocks in the memory. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.10 这个堆文件组织示例展示了如何向内存中的数据块插入一条新记录（记录 4） （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Physical Database Organization</h4>",
+      "zh": "<h4 data-type=\"title\">物理数据库组织</h4>",
+      "text_en": "Physical Database Organization",
+      "text_zh": "物理数据库组织"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Query Execution Concepts</h4>",
+      "zh": "<h4 data-type=\"title\">查询执行概念</h4>",
+      "text_en": "Query Execution Concepts",
+      "text_zh": "查询执行概念"
+    },
+    {
+      "id": "para-00069",
+      "tag": "p",
+      "en": "<p id=\"para-00069\">Processing the query includes five steps:</p>",
+      "zh": "<p id=\"para-00069\">处理查询包括五个步骤：</p>",
+      "text_en": "Processing the query includes five steps:",
+      "text_zh": "处理查询包括五个步骤："
+    },
+    {
+      "id": "list-00006",
+      "tag": "ol",
+      "en": "<ol id=\"list-00006\">\n    <li>parsing: checking the syntax of the query, user’s privileges, table, and attribute names</li>\n    <li><span data-type=\"term\" id=\"term-00051\" group-by=\"t\">translation</span>: translating from high-level language to machine language</li>\n    <li><span data-type=\"term\" id=\"term-00052\" group-by=\"o\">optimizer</span>: selecting the best plan to execute</li>\n    <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00053\" group-by=\"e\">execution</span>: running the selected plan</li>\n    <li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00054\" group-by=\"e\">evaluation</span>: returning the query result</li></ol>",
+      "zh": "<ol id=\"list-00006\"><li>解析：检查查询语法、用户权限、表名和属性名</li><li><span data-type=\"term\" id=\"term-00051\" group-by=\"t\">翻译</span>：从高级语言翻译为机器语言</li><li><span data-type=\"term\" id=\"term-00052\" group-by=\"o\">优化器</span>：选择最佳执行计划</li><li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00053\" group-by=\"e\">执行</span>：运行所选计划</li><li><span data-type=\"term\" class=\"no-emphasis\" id=\"term-00054\" group-by=\"e\">求值</span>：返回查询结果</li></ol>",
+      "text_en": "parsing: checking the syntax of the query, user’s privileges, table, and attribute names translation : translating from high-level language to machine language optimizer : selecting the best plan to execute execution : running the selected plan evaluation : returning the query result",
+      "text_zh": "解析：检查查询语法、用户权限、表名和属性名 翻译 ：从高级语言翻译为机器语言 优化器 ：选择最佳执行计划 执行 ：运行所选计划 求值 ：返回查询结果"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Physical Database Design and Tuning</h4>",
+      "zh": "<h4 data-type=\"title\">物理数据库设计与调优</h4>",
+      "text_en": "Physical Database Design and Tuning",
+      "text_zh": "物理数据库设计与调优"
+    },
+    {
+      "id": "para-00071",
+      "tag": "p",
+      "en": "<p id=\"para-00071\">Assume you are looking for a specific record in a huge database and that the record you are looking for is at the end. To retrieve that record, the system moves sequentially record by record and takes a long time to process. Let us follow this SQL exercise using <a href=\"8-3-relational-database-management-systems#table-00008\" class=\"autogenerated-content\" aria-label=\"View Table 8.9\">Table 8.9</a>.</p>",
+      "zh": "<p id=\"para-00071\">假设你要在一个巨大的数据库中查找某条特定记录，而该记录位于末尾。为检索该记录，系统逐条顺序移动记录，处理耗时很长。让我们借助表 8.9 来完成这个 SQL 练习。</p>",
+      "text_en": "Assume you are looking for a specific record in a huge database and that the record you are looking for is at the end. To retrieve that record, the system moves sequentially record by record and takes a long time to process. Let us follow this SQL exercise using Table 8.9 .",
+      "text_zh": "假设你要在一个巨大的数据库中查找某条特定记录，而该记录位于末尾。为检索该记录，系统逐条顺序移动记录，处理耗时很长。让我们借助表 8.9 来完成这个 SQL 练习。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "table",
+      "en": "<table data-id=\"table-00008\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th colspan=\"4\" data-valign=\"top\" data-align=\"center\" scope=\"colgroup\">Employee</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Number</td>\n    <td data-valign=\"top\" data-align=\"left\">FName</td>\n    <td data-valign=\"top\" data-align=\"left\">LName</td>\n    <td data-valign=\"top\" data-align=\"left\">Country</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    <td data-valign=\"top\" data-align=\"left\">Sam</td>\n    <td data-valign=\"top\" data-align=\"left\">Smith</td>\n    <td data-valign=\"top\" data-align=\"left\">USA</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">2</td>\n    <td data-valign=\"top\" data-align=\"left\">Adam</td>\n    <td data-valign=\"top\" data-align=\"left\">Bell</td>\n    <td data-valign=\"top\" data-align=\"left\">UK</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">3</td>\n    <td data-valign=\"top\" data-align=\"left\">Matt</td>\n    <td data-valign=\"top\" data-align=\"left\">John</td>\n    <td data-valign=\"top\" data-align=\"left\">USA</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">4</td>\n    <td data-valign=\"top\" data-align=\"left\">John</td>\n    <td data-valign=\"top\" data-align=\"left\">Zack</td>\n    <td data-valign=\"top\" data-align=\"left\">USA</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">5</td>\n    <td data-valign=\"top\" data-align=\"left\">Andy</td>\n    <td data-valign=\"top\" data-align=\"left\">Dave</td>\n    <td data-valign=\"top\" data-align=\"left\">UK</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00008\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th colspan=\"4\" data-valign=\"top\" data-align=\"center\" scope=\"colgroup\">员工</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">编号</td>\n <td data-valign=\"top\" data-align=\"left\">名</td>\n <td data-valign=\"top\" data-align=\"left\">姓</td>\n <td data-valign=\"top\" data-align=\"left\">国家</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">1</td>\n <td data-valign=\"top\" data-align=\"left\">Sam</td>\n <td data-valign=\"top\" data-align=\"left\">Smith</td>\n <td data-valign=\"top\" data-align=\"left\">美国</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">2</td>\n <td data-valign=\"top\" data-align=\"left\">Adam</td>\n <td data-valign=\"top\" data-align=\"left\">Bell</td>\n <td data-valign=\"top\" data-align=\"left\">英国</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">3</td>\n <td data-valign=\"top\" data-align=\"left\">Matt</td>\n <td data-valign=\"top\" data-align=\"left\">John</td>\n <td data-valign=\"top\" data-align=\"left\">美国</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">4</td>\n <td data-valign=\"top\" data-align=\"left\">John</td>\n <td data-valign=\"top\" data-align=\"left\">Zack</td>\n <td data-valign=\"top\" data-align=\"left\">美国</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">5</td>\n <td data-valign=\"top\" data-align=\"left\">Andy</td>\n <td data-valign=\"top\" data-align=\"left\">Dave</td>\n <td data-valign=\"top\" data-align=\"left\">英国</td>\n </tr>\n </tbody>",
+      "text_en": "Employee Number FName LName Country 1 Sam Smith USA 2 Adam Bell UK 3 Matt John USA 4 John Zack USA 5 Andy Dave UK",
+      "text_zh": "员工 编号 名 姓 国家 1 Sam Smith 美国 2 Adam Bell 英国 3 Matt John 美国 4 John Zack 美国 5 Andy Dave 英国"
+    },
+    {
+      "id": "para-00072",
+      "tag": "p",
+      "en": "<p id=\"para-00072\">We are looking for “Andy” using the following SQL statement:</p>",
+      "zh": "<p id=\"para-00072\">我们使用以下 SQL 语句查找“Andy”：</p>",
+      "text_en": "We are looking for “Andy” using the following SQL statement:",
+      "text_zh": "我们使用以下 SQL 语句查找“Andy”："
+    },
+    {
+      "id": "para-00073",
+      "tag": "p",
+      "en": "<p id=\"para-00073\">Looking for Andy takes five comparisons because Andy is at the end of the table. However, if we sort the data alphabetically (<a href=\"8-3-relational-database-management-systems#table-00009\" class=\"autogenerated-content\" aria-label=\"View Table 8.10\">Table 8.10</a>), searching for a name happens faster (two comparisons).</p>",
+      "zh": "<p id=\"para-00073\">查找 Andy 需要五次比较，因为 Andy 位于表的末尾。然而，如果按字母顺序对数据进行排序（表 8.10），查找姓名会更快（只需两次比较）。</p>",
+      "text_en": "Looking for Andy takes five comparisons because Andy is at the end of the table. However, if we sort the data alphabetically ( Table 8.10 ), searching for a name happens faster (two comparisons).",
+      "text_zh": "查找 Andy 需要五次比较，因为 Andy 位于表的末尾。然而，如果按字母顺序对数据进行排序（表 8.10），查找姓名会更快（只需两次比较）。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "table",
+      "en": "<table data-id=\"table-00009\" data-summary=\" \"><thead>\n    <tr valign=\"top\" class=\"header-row\">\n    <th colspan=\"3\" data-valign=\"top\" data-align=\"center\" scope=\"colgroup\">Employee_sort</th>\n    </tr>\n    </thead><tbody>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">FName</td>\n    <td data-valign=\"top\" data-align=\"left\">LName</td>\n    <td data-valign=\"top\" data-align=\"left\">Index</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Adam</td>\n    <td data-valign=\"top\" data-align=\"left\">Bell</td>\n    <td data-valign=\"top\" data-align=\"left\">2</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Andy</td>\n    <td data-valign=\"top\" data-align=\"left\">Dave</td>\n    <td data-valign=\"top\" data-align=\"left\">5</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">John</td>\n    <td data-valign=\"top\" data-align=\"left\">Zack</td>\n    <td data-valign=\"top\" data-align=\"left\">4</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Matt</td>\n    <td data-valign=\"top\" data-align=\"left\">John</td>\n    <td data-valign=\"top\" data-align=\"left\">3</td>\n    </tr>\n    <tr valign=\"top\">\n    <td data-valign=\"top\" data-align=\"left\">Sam</td>\n    <td data-valign=\"top\" data-align=\"left\">Smith</td>\n    <td data-valign=\"top\" data-align=\"left\">1</td>\n    </tr>\n    </tbody>",
+      "zh": "<table data-id=\"table-00009\" data-summary=\" \"><thead>\n <tr valign=\"top\" class=\"header-row\">\n <th colspan=\"3\" data-valign=\"top\" data-align=\"center\" scope=\"colgroup\">员工排序</th>\n </tr>\n </thead><tbody>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">名</td>\n <td data-valign=\"top\" data-align=\"left\">姓</td>\n <td data-valign=\"top\" data-align=\"left\">索引</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Adam</td>\n <td data-valign=\"top\" data-align=\"left\">Bell</td>\n <td data-valign=\"top\" data-align=\"left\">2</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Andy</td>\n <td data-valign=\"top\" data-align=\"left\">Dave</td>\n <td data-valign=\"top\" data-align=\"left\">5</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">John</td>\n <td data-valign=\"top\" data-align=\"left\">Zack</td>\n <td data-valign=\"top\" data-align=\"left\">4</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Matt</td>\n <td data-valign=\"top\" data-align=\"left\">John</td>\n <td data-valign=\"top\" data-align=\"left\">3</td>\n </tr>\n <tr valign=\"top\">\n <td data-valign=\"top\" data-align=\"left\">Sam</td>\n <td data-valign=\"top\" data-align=\"left\">Smith</td>\n <td data-valign=\"top\" data-align=\"left\">1</td>\n </tr>\n </tbody>",
+      "text_en": "Employee_sort FName LName Index Adam Bell 2 Andy Dave 5 John Zack 4 Matt John 3 Sam Smith 1",
+      "text_zh": "员工排序 名 姓 索引 Adam Bell 2 Andy Dave 5 John Zack 4 Matt John 3 Sam Smith 1"
+    },
+    {
+      "id": "para-00074",
+      "tag": "p",
+      "en": "<p id=\"para-00074\">An index holds the field being sorted and points from each record to the corresponding record where the data are stored (<a href=\"8-3-relational-database-management-systems#fig-00003\" class=\"autogenerated-content\" aria-label=\"View Figure 8.11\">Figure 8.11</a>).</p>",
+      "zh": "<p id=\"para-00074\">索引保存已排序的字段，并从每条记录指向数据存储所在的对应记录（图 8.11）。</p>",
+      "text_en": "An index holds the field being sorted and points from each record to the corresponding record where the data are stored ( Figure 8.11 ).",
+      "text_zh": "索引保存已排序的字段，并从每条记录指向数据存储所在的对应记录（图 8.11）。"
+    },
+    {
+      "id": "fig-00003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Tables for Employee_sort and Employee are visible with arrows connecting Index column from Employee_sort table to number in Employee table.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Tables for Employee_sort and Employee are visible with arrows connecting Index column from Employee_sort table to number in Employee table.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0afd9d8c7c1e8ff9a2024ad563337ce2c3ae687d\" data-media-type=\"image/jpeg\" alt=\"Tables for Employee_sort and Employee are visible with arrows connecting Index column from Employee_sort table to number in Employee table.\" width=\"927\" height=\"404\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0afd9d8c7c1e8ff9a2024ad563337ce2c3ae687d\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Using indexing can improve the query performance. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00003\"><figure data-id=\"fig-00003\" class=\"scaled-down ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"使用索引可以提升查询性能\">\n <button type=\"button\" aria-label=\"点击放大图片：使用索引可以提升查询性能\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/0afd9d8c7c1e8ff9a2024ad563337ce2c3ae687d\" data-media-type=\"image/jpeg\" alt=\"使用索引可以提升查询性能\" width=\"927\" height=\"404\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/0afd9d8c7c1e8ff9a2024ad563337ce2c3ae687d\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.11</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">使用索引可以提升查询性能 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.11 Using indexing can improve the query performance. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.11 使用索引可以提升查询性能 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00075",
+      "tag": "p",
+      "en": "<p id=\"para-00075\">Indexing helps improve the performance of the query process. Creating an index in SQL retrieves data from the database more quickly. The following are SQL syntaxes for creating an index and creating a unique index. Note that a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00057\" group-by=\"U\">UNIQUE</span> refers to an index where all rows of the index must be unique. That is, a row may not have identical non-null values for all columns in this index as another row.</p>",
+      "zh": "<p id=\"para-00075\">索引有助于提升查询过程的性能。在 SQL 中创建索引可更快地从数据库检索数据。以下是创建索引和创建唯一索引的 SQL 语法。注意，<span data-type=\"term\" class=\"no-emphasis\" id=\"term-00057\" group-by=\"U\">UNIQUE</span> 指索引中所有行都必须唯一，即在该索引的所有列上，任一行都不能与另一行具有相同的非空值。</p>",
+      "text_en": "Indexing helps improve the performance of the query process. Creating an index in SQL retrieves data from the database more quickly. The following are SQL syntaxes for creating an index and creating a unique index. Note that a UNIQUE refers to an index where all rows of the index must be unique. That is, a row may not have identical non-null values for all columns in this index as another row.",
+      "text_zh": "索引有助于提升查询过程的性能。在 SQL 中创建索引可更快地从数据库检索数据。以下是创建索引和创建唯一索引的 SQL 语法。注意， UNIQUE 指索引中所有行都必须唯一，即在该索引的所有列上，任一行都不能与另一行具有相同的非空值。"
+    },
+    {
+      "id": "para-00076",
+      "tag": "p",
+      "en": "<p id=\"para-00076\">In addition, you can delete the index anytime using the drop statement:</p>",
+      "zh": "<p id=\"para-00076\">此外，你可以随时使用 drop 语句删除索引：</p>",
+      "text_en": "In addition, you can delete the index anytime using the drop statement:",
+      "text_zh": "此外，你可以随时使用 drop 语句删除索引："
+    },
+    {
+      "id": "para-00077",
+      "tag": "p",
+      "en": "<p id=\"para-00077\">A key is needed to index an attribute; however, an index can be constructed with one or multiple attributes. If a table requires more than one index, we need to decide which attribute we cluster. In general cases, the indexing is implemented using <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00058\" group-by=\"b\">binary tree</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00059\" group-by=\"B\">B-tree</span>, or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00060\" group-by=\"B\">B+ tree</span>. In practice, B+ trees are more commonly used in database systems. Binary tree is a tree in which every node has up to two children. B-tree generalizes the binary tree with more than two children and may have one child. B+ tree is a tree with a large number of children per node but in some cases it is more efficient to use hash indexing (e.g., equality conditions). The normalized database is the database with eliminating <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00061\" group-by=\"d\">data redundancy</span> to enhance the data integrity in the table. Denormalization is a strategy to increase the performance of a normalized database. It adds redundant data such as extra attributes, adds new tables, or creates instances. The main goal is to decrease the running time of queries by making data more accessible.</p>",
+      "zh": "<p id=\"para-00077\">为属性建立索引需要一个键；不过，索引可以由一个或多个属性构成。如果一张表需要多个索引，我们需要决定对哪个属性进行聚簇。通常情况下，索引使用二叉树、B 树或 B+ 树实现。实践中，B+ 树在数据库系统中更为常用。二叉树是每个节点最多有两个子节点的树；B 树将二叉树推广为可有多个子节点，也可能只有一个子节点；B+ 树则是每个节点有大量子节点的树，但在某些情况下（如等值条件）使用散列索引更高效。规范化数据库是通过消除数据冗余来增强表中数据完整性的数据库。反规范化是一种提高规范化数据库性能的策略，它添加冗余数据（如额外属性）、新增表或创建实例，主要目标是通过让数据更易于访问来缩短查询运行时间。</p>",
+      "text_en": "A key is needed to index an attribute; however, an index can be constructed with one or multiple attributes. If a table requires more than one index, we need to decide which attribute we cluster. In general cases, the indexing is implemented using binary tree , B-tree , or B+ tree . In practice, B+ trees are more commonly used in database systems. Binary tree is a tree in which every node has up to two children. B-tree generalizes the binary tree with more than two children and may have one child. B+ tree is a tree with a large number of children per node but in some cases it is more efficient to use hash indexing (e.g., equality conditions). The normalized database is the database with eliminating data redundancy to enhance the data integrity in the table. Denormalization is a strategy to increase the performance of a normalized database. It adds redundant data such as extra attributes, adds new tables, or creates instances. The main goal is to decrease the running time of queries by making data more accessible.",
+      "text_zh": "为属性建立索引需要一个键；不过，索引可以由一个或多个属性构成。如果一张表需要多个索引，我们需要决定对哪个属性进行聚簇。通常情况下，索引使用二叉树、B 树或 B+ 树实现。实践中，B+ 树在数据库系统中更为常用。二叉树是每个节点最多有两个子节点的树；B 树将二叉树推广为可有多个子节点，也可能只有一个子节点；B+ 树则是每个节点有大量子节点的树，但在某些情况下（如等值条件）使用散列索引更高效。规范化数据库是通过消除数据冗余来增强表中数据完整性的数据库。反规范化是一种提高规范化数据库性能的策略，它添加冗余数据（如额外属性）、新增表或创建实例，主要目标是通过让数据更易于访问来缩短查询运行时间。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\" class=\"os-subtitle\">\n  <span class=\"os-subtitle-label\">The Relational Model and Constructors</span></h4>",
+      "zh": "<h4 data-type=\"title\" class=\"os-subtitle\">\n <span class=\"os-subtitle-label\">The Relational Model and Constructors</span></h4>",
+      "text_en": "The Relational Model and Constructors",
+      "text_zh": "The Relational Model and Constructors"
+    },
+    {
+      "id": "para-00078",
+      "tag": "p",
+      "en": "<p id=\"para-00078\">The relational model uses two types of constructors. One is “aggregate of,” which enables the creation of tables by aggregating various columns that contain data of different types. The other is “set of,” which enables the gathering of multiple records within a table.</p>",
+      "zh": "<p id=\"para-00078\">关系模型使用两类构造子。一种是“聚合”，通过聚合包含不同类型数据的各列来创建表；另一种是“集合”，使表中能够汇集多条记录。</p>",
+      "text_en": "The relational model uses two types of constructors. One is “aggregate of,” which enables the creation of tables by aggregating various columns that contain data of different types. The other is “set of,” which enables the gathering of multiple records within a table.",
+      "text_zh": "关系模型使用两类构造子。一种是“聚合”，通过聚合包含不同类型数据的各列来创建表；另一种是“集合”，使表中能够汇集多条记录。"
+    },
+    {
+      "id": "para-00080",
+      "tag": "p",
+      "en": "<p id=\"para-00080\">Is there a limitation with this approach?</p>",
+      "zh": "<p id=\"para-00080\">这种方法是否存在局限？</p>",
+      "text_en": "Is there a limitation with this approach?",
+      "text_zh": "这种方法是否存在局限？"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">RDBMS APIs and Programming Techniques</h3>",
+      "zh": "<h3 data-type=\"title\">RDBMS API 与编程技术</h3>",
+      "text_en": "RDBMS APIs and Programming Techniques",
+      "text_zh": "RDBMS API 与编程技术"
+    },
+    {
+      "id": "para-00082",
+      "tag": "p",
+      "en": "<p id=\"para-00082\">A <span data-type=\"term\" id=\"term-00062\" group-by=\"d\">database architecture</span> is a representation of the design that helps design, develop, implement, and maintain the DBMS. This section covers RDBMS architectures, database APIs, <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00063\" group-by=\"o\">object persistence</span> and object-relational mappings (ORMs), and sample RDBMS applications.</p>",
+      "zh": "<p id=\"para-00082\">数据库架构是对设计的表示，帮助设计、开发、实现和维护 DBMS。本节介绍 RDBMS 体系结构、数据库 API、对象持久化与对象关系映射（ORM）以及 RDBMS 应用示例。</p>",
+      "text_en": "A database architecture is a representation of the design that helps design, develop, implement, and maintain the DBMS. This section covers RDBMS architectures, database APIs, object persistence and object-relational mappings (ORMs), and sample RDBMS applications.",
+      "text_zh": "数据库架构是对设计的表示，帮助设计、开发、实现和维护 DBMS。本节介绍 RDBMS 体系结构、数据库 API、对象持久化与对象关系映射（ORM）以及 RDBMS 应用示例。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">RDBMS Architectures</h4>",
+      "zh": "<h4 data-type=\"title\">RDBMS 体系结构</h4>",
+      "text_en": "RDBMS Architectures",
+      "text_zh": "RDBMS 体系结构"
+    },
+    {
+      "id": "para-00083",
+      "tag": "p",
+      "en": "<p id=\"para-00083\">A relational database management system (RDBMS) architecture is categorized as a centralized system architecture and a tiered system architecture. In centralized system architecture, the DBMS’s responsibilities are handled by one centralized entity—the mainframe database, which has become rare, expensive, and difficult to maintain. The tiered system architectures aim to decouple the centralized setup by combining the computing capabilities of powerful central computers with the flexibility of personal computers (PCs).</p>",
+      "zh": "<p id=\"para-00083\">关系数据库管理系统（RDBMS）体系结构可分为集中式系统体系结构和分层系统体系结构。在集中式体系结构中，DBMS 的职责由单一集中实体——大型机数据库——承担，如今这种方案已很少见，成本高且难以维护。分层体系结构旨在通过将强大中心计算机的计算能力与个人计算机（PC）的灵活性相结合，解耦集中式配置。</p>",
+      "text_en": "A relational database management system (RDBMS) architecture is categorized as a centralized system architecture and a tiered system architecture. In centralized system architecture, the DBMS’s responsibilities are handled by one centralized entity—the mainframe database, which has become rare, expensive, and difficult to maintain. The tiered system architectures aim to decouple the centralized setup by combining the computing capabilities of powerful central computers with the flexibility of personal computers (PCs).",
+      "text_zh": "关系数据库管理系统（RDBMS）体系结构可分为集中式系统体系结构和分层系统体系结构。在集中式体系结构中，DBMS 的职责由单一集中实体——大型机数据库——承担，如今这种方案已很少见，成本高且难以维护。分层体系结构旨在通过将强大中心计算机的计算能力与个人计算机（PC）的灵活性相结合，解耦集中式配置。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Database APIs</h4>",
+      "zh": "<h4 data-type=\"title\">数据库 API</h4>",
+      "text_en": "Database APIs",
+      "text_zh": "数据库 API"
+    },
+    {
+      "id": "para-00085",
+      "tag": "p",
+      "en": "<p id=\"para-00085\">In a tiered DBMS system architecture, client applications can query database servers and receive results. It is possible to use in-process DBMSs (e.g., SQLite) or access stand-alone DBMS servers (e.g., Postgres). Client applications that wish to utilize the services provided by a DBMS use a specific API provided by the DBMS. This database API exposes an interface through which client applications can access and query a DBMS. The database server receives calls made by clients and executes the relevant operations before returning the results. In many cases, the client and server interfaces are implemented to work over a computer network using network sockets. The main goal of a database API is to expose an interface through which other parties can utilize the services provided by the DBMS. Most DBMS vendors provide a proprietary, DBMS-specific API (the disadvantage is that client applications must be aware of the DBMS that will be utilized on the server side). Alternatively, generic, vendor-agnostic universal APIs have been proposed, and they allow to easily port applications to multiple DBMSs.</p>",
+      "zh": "<p id=\"para-00085\">在分层 DBMS 系统体系结构中，客户端应用可以查询数据库服务器并接收结果。既可以使用进程内 DBMS（如 SQLite），也可以访问独立 DBMS 服务器（如 Postgres）。希望利用 DBMS 所提供服务的客户端应用，需使用由 DBMS 提供的特定 API。该数据库 API 暴露一个接口，客户端应用可通过它访问和查询 DBMS。数据库服务器接收客户端发出的调用，执行相关操作后返回结果。很多情况下，客户端与服务器接口通过网络套接字实现，在计算机网络上协同工作。数据库 API 的主要目标是暴露一个接口，使其他方能够利用 DBMS 提供的服务。大多数 DBMS 厂商提供专有的、特定于 DBMS 的 API（缺点是客户端应用必须知晓服务器端将使用哪种 DBMS）。此外，也提出了通用、与厂商无关的 API，它们便于将应用移植到多种 DBMS 上。</p>",
+      "text_en": "In a tiered DBMS system architecture, client applications can query database servers and receive results. It is possible to use in-process DBMSs (e.g., SQLite) or access stand-alone DBMS servers (e.g., Postgres). Client applications that wish to utilize the services provided by a DBMS use a specific API provided by the DBMS. This database API exposes an interface through which client applications can access and query a DBMS. The database server receives calls made by clients and executes the relevant operations before returning the results. In many cases, the client and server interfaces are implemented to work over a computer network using network sockets. The main goal of a database API is to expose an interface through which other parties can utilize the services provided by the DBMS. Most DBMS vendors provide a proprietary, DBMS-specific API (the disadvantage is that client applications must be aware of the DBMS that will be utilized on the server side). Alternatively, generic, vendor-agnostic universal APIs have been proposed, and they allow to easily port applications to multiple DBMSs.",
+      "text_zh": "在分层 DBMS 系统体系结构中，客户端应用可以查询数据库服务器并接收结果。既可以使用进程内 DBMS（如 SQLite），也可以访问独立 DBMS 服务器（如 Postgres）。希望利用 DBMS 所提供服务的客户端应用，需使用由 DBMS 提供的特定 API。该数据库 API 暴露一个接口，客户端应用可通过它访问和查询 DBMS。数据库服务器接收客户端发出的调用，执行相关操作后返回结果。很多情况下，客户端与服务器接口通过网络套接字实现，在计算机网络上协同工作。数据库 API 的主要目标是暴露一个接口，使其他方能够利用 DBMS 提供的服务。大多数 DBMS 厂商提供专有的、特定于 DBMS 的 API（缺点是客户端应用必须知晓服务器端将使用哪种 DBMS）。此外，也提出了通用、与厂商无关的 API，它们便于将应用移植到多种 DBMS 上。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Object Persistence and Object-Relational Mappings (ORMs)</h4>",
+      "zh": "<h4 data-type=\"title\">对象持久化与对象关系映射（ORM）</h4>",
+      "text_en": "Object Persistence and Object-Relational Mappings (ORMs)",
+      "text_zh": "对象持久化与对象关系映射（ORM）"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Sample RDBMS Applications</h4>",
+      "zh": "<h4 data-type=\"title\">RDBMS 应用示例</h4>",
+      "text_en": "Sample RDBMS Applications",
+      "text_zh": "RDBMS 应用示例"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">RDBMS Features</h3>",
+      "zh": "<h3 data-type=\"title\">RDBMS 特性</h3>",
+      "text_en": "RDBMS Features",
+      "text_zh": "RDBMS 特性"
+    },
+    {
+      "id": "para-00089",
+      "tag": "p",
+      "en": "<p id=\"para-00089\">RDBMS includes multiple features such as transaction management, concurrency control, data distribution, distributed transaction management, distributed and parallel processing, recovery, and security.</p>",
+      "zh": "<p id=\"para-00089\">RDBMS 包含多项特性，如事务管理、并发控制、数据分布、分布式事务管理、分布式与并行处理、恢复以及安全。</p>",
+      "text_en": "RDBMS includes multiple features such as transaction management, concurrency control, data distribution, distributed transaction management, distributed and parallel processing, recovery, and security.",
+      "text_zh": "RDBMS 包含多项特性，如事务管理、并发控制、数据分布、分布式事务管理、分布式与并行处理、恢复以及安全。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Transaction Management</h4>",
+      "zh": "<h4 data-type=\"title\">事务管理</h4>",
+      "text_en": "Transaction Management",
+      "text_zh": "事务管理"
+    },
+    {
+      "id": "para-00090",
+      "tag": "p",
+      "en": "<p id=\"para-00090\">Most database systems are multiuser. While transaction management allows concurrent access to the same data by multiple users, it may induce different types of anomalies. As a result, errors may occur in the DBMS or its environment. RDBMS must ensure that transactions support ACID (atomicity, consistency, isolation, durability) properties as explained in the following paragraphs.</p>",
+      "zh": "<p id=\"para-00090\">大多数数据库系统是多用户的。虽然事务管理允许多个用户并发访问同一数据，但可能引发不同类型的异常，从而导致 DBMS 或其环境出错。RDBMS 必须确保事务支持下文所述的 ACID（原子性、一致性、隔离性、持久性）性质。</p>",
+      "text_en": "Most database systems are multiuser. While transaction management allows concurrent access to the same data by multiple users, it may induce different types of anomalies. As a result, errors may occur in the DBMS or its environment. RDBMS must ensure that transactions support ACID (atomicity, consistency, isolation, durability) properties as explained in the following paragraphs.",
+      "text_zh": "大多数数据库系统是多用户的。虽然事务管理允许多个用户并发访问同一数据，但可能引发不同类型的异常，从而导致 DBMS 或其环境出错。RDBMS 必须确保事务支持下文所述的 ACID（原子性、一致性、隔离性、持久性）性质。"
+    },
+    {
+      "id": "para-00091",
+      "tag": "p",
+      "en": "<p id=\"para-00091\">A <span data-type=\"term\" id=\"term-00069\" group-by=\"t\">transaction</span> is a set of database operations induced by a single user or application that should be considered as one undividable unit of work (e.g., transfer between two bank accounts of the same customer). A transaction either succeeds or fails in its entirety.</p>",
+      "zh": "<p id=\"para-00091\">事务是由单个用户或应用引发的一组数据库操作，应视为一个不可分割的工作单元（例如同一客户两个银行账户之间的转账）。事务要么完全成功，要么完全失败。</p>",
+      "text_en": "A transaction is a set of database operations induced by a single user or application that should be considered as one undividable unit of work (e.g., transfer between two bank accounts of the same customer). A transaction either succeeds or fails in its entirety.",
+      "text_zh": "事务是由单个用户或应用引发的一组数据库操作，应视为一个不可分割的工作单元（例如同一客户两个银行账户之间的转账）。事务要么完全成功，要么完全失败。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Concurrency Control</h4>",
+      "zh": "<h4 data-type=\"title\">并发控制</h4>",
+      "text_en": "Concurrency Control",
+      "text_zh": "并发控制"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Data Distribution</h4>",
+      "zh": "<h4 data-type=\"title\">数据分布</h4>",
+      "text_en": "Data Distribution",
+      "text_zh": "数据分布"
+    },
+    {
+      "id": "para-00094",
+      "tag": "p",
+      "en": "<p id=\"para-00094\">The process of storing data in more than one site to improve the data availability and retrieval performance is called <span data-type=\"term\" id=\"term-00073\" group-by=\"d\">data replication</span>. Multiple databases located at different sites may need to be synchronized in real time to ensure consistency and optimal performance (e.g., fragmentation). There are different types of fragmentation:</p>",
+      "zh": "<p id=\"para-00094\">将数据存储在多个位置以提高数据可用性和检索性能的过程称为数据复制。位于不同站点的多个数据库可能需要实时同步，以确保一致性和最佳性能（例如分片）。分片有以下几种类型：</p>",
+      "text_en": "The process of storing data in more than one site to improve the data availability and retrieval performance is called data replication . Multiple databases located at different sites may need to be synchronized in real time to ensure consistency and optimal performance (e.g., fragmentation). There are different types of fragmentation:",
+      "text_zh": "将数据存储在多个位置以提高数据可用性和检索性能的过程称为数据复制。位于不同站点的多个数据库可能需要实时同步，以确保一致性和最佳性能（例如分片）。分片有以下几种类型："
+    },
+    {
+      "id": "list-00007",
+      "tag": "ul",
+      "en": "<ul id=\"list-00007\">\n    <li><span data-type=\"term\" id=\"term-00075\" group-by=\"v\">vertical fragmentation</span>: consists of a subset of columns of data; global view can be retrieved with JOIN query; useful if only some of a tuple’s attributes are relevant to a node</li>\n    <li><span data-type=\"term\" id=\"term-00076\" group-by=\"h\">horizontal fragmentation (sharding)</span>: the fragment consists of rows that satisfy a query predicate; global view can be retrieved with UNION query; common in NoSQL databases</li>\n    <li><span data-type=\"term\" id=\"term-00077\" group-by=\"m\">mixed fragmentation</span>: combines horizontal and vertical fragmentation; global view can be retrieved with JOIN + UNION query</li></ul>",
+      "zh": "<ul id=\"list-00007\"><li><span data-type=\"term\" id=\"term-00075\" group-by=\"v\">垂直分片</span>：由数据列的一个子集组成；可通过 JOIN 查询获得全局视图；当某节点只关心元组的部分属性时很有用</li><li><span data-type=\"term\" id=\"term-00076\" group-by=\"h\">水平分片（分库分表）</span>：分片由满足查询谓词的行组成；可通过 UNION 查询获得全局视图；在 NoSQL 数据库中很常见</li><li><span data-type=\"term\" id=\"term-00077\" group-by=\"m\">混合分片</span>：结合水平分片与垂直分片；可通过 JOIN + UNION 查询获得全局视图</li></ul>",
+      "text_en": "vertical fragmentation : consists of a subset of columns of data; global view can be retrieved with JOIN query; useful if only some of a tuple’s attributes are relevant to a node horizontal fragmentation (sharding) : the fragment consists of rows that satisfy a query predicate; global view can be retrieved with UNION query; common in NoSQL databases mixed fragmentation : combines horizontal and vertical fragmentation; global view can be retrieved with JOIN + UNION query",
+      "text_zh": "垂直分片 ：由数据列的一个子集组成；可通过 JOIN 查询获得全局视图；当某节点只关心元组的部分属性时很有用 水平分片（分库分表） ：分片由满足查询谓词的行组成；可通过 UNION 查询获得全局视图；在 NoSQL 数据库中很常见 混合分片 ：结合水平分片与垂直分片；可通过 JOIN + UNION 查询获得全局视图"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Distributed Transaction Management</h4>",
+      "zh": "<h4 data-type=\"title\">分布式事务管理</h4>",
+      "text_en": "Distributed Transaction Management",
+      "text_zh": "分布式事务管理"
+    },
+    {
+      "id": "para-00095",
+      "tag": "p",
+      "en": "<p id=\"para-00095\">A <span data-type=\"term\" id=\"term-00078\" group-by=\"d\">distributed transaction</span> is a set of operations that are performed across multiple database systems. Distributed transaction management coordinates the resources between multiple databases. The transaction manager decides whether to commit or rollback a transaction using a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00079\" group-by=\"t\">two-phase commit (2PC)</span>. The steps of 2PC are described in <a href=\"8-3-relational-database-management-systems#fig-00004\" class=\"autogenerated-content\" aria-label=\"View Figure 8.12\">Figure 8.12</a>.</p>",
+      "zh": "<p id=\"para-00095\">分布式事务是跨多个数据库系统执行的一组操作。分布式事务管理协调多个数据库之间的资源。事务管理器使用两阶段提交（2PC）决定提交还是回滚事务。2PC 的步骤如图 8.12 所示。</p>",
+      "text_en": "A distributed transaction is a set of operations that are performed across multiple database systems. Distributed transaction management coordinates the resources between multiple databases. The transaction manager decides whether to commit or rollback a transaction using a two-phase commit (2PC) . The steps of 2PC are described in Figure 8.12 .",
+      "text_zh": "分布式事务是跨多个数据库系统执行的一组操作。分布式事务管理协调多个数据库之间的资源。事务管理器使用两阶段提交（2PC）决定提交还是回滚事务。2PC 的步骤如图 8.12 所示。"
+    },
+    {
+      "id": "fig-00004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"System: 1. Distributed transaction request. Database A, 2. Prepare to commit request, Database B, 3. Prepare to commit response, Database A, 4. Commit request. Database B, 5. Commit response, Database A, 6. Distributed transaction response, System.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of System: 1. Distributed transaction request. Database A, 2. Prepare to commit request, Database B, 3. Prepare to commit response, Database A, 4. Commit request. Database B, 5. Commit response, Database A, 6. Distributed transaction response, System.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/788eb18ec1f9fba76ad798f0b4d84f12d00fe2b6\" data-media-type=\"image/jpeg\" alt=\"System: 1. Distributed transaction request. Database A, 2. Prepare to commit request, Database B, 3. Prepare to commit response, Database A, 4. Commit request. Database B, 5. Commit response, Database A, 6. Distributed transaction response, System.\" width=\"1300\" height=\"238\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/788eb18ec1f9fba76ad798f0b4d84f12d00fe2b6\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.12</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Two-phase commit protocol illustrates the six steps needed for a distributed transaction. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00004\"><figure data-id=\"fig-00004\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"两阶段提交协议展示了分布式事务所需的六个步骤\">\n <button type=\"button\" aria-label=\"点击放大图片：两阶段提交协议展示了分布式事务所需的六个步骤\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/788eb18ec1f9fba76ad798f0b4d84f12d00fe2b6\" data-media-type=\"image/jpeg\" alt=\"两阶段提交协议展示了分布式事务所需的六个步骤\" width=\"1300\" height=\"238\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/788eb18ec1f9fba76ad798f0b4d84f12d00fe2b6\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.12</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">两阶段提交协议展示了分布式事务所需的六个步骤 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.12 Two-phase commit protocol illustrates the six steps needed for a distributed transaction. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.12 两阶段提交协议展示了分布式事务所需的六个步骤 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Parallel and Distributed Processing</h4>",
+      "zh": "<h4 data-type=\"title\">并行与分布式处理</h4>",
+      "text_en": "Parallel and Distributed Processing",
+      "text_zh": "并行与分布式处理"
+    },
+    {
+      "id": "para-00097",
+      "tag": "p",
+      "en": "<p id=\"para-00097\">Many databases including NoSQL use <span data-type=\"term\" id=\"term-00080\" group-by=\"p\">parallel processing</span>, a technique in which multiple processors work simultaneously on different tasks or different parts of a task to enable concurrent processing of large amounts of data. Distributed database systems distribute data and data retrieval functionality over multiple data sources or locations. <a href=\"8-3-relational-database-management-systems#fig-00005\" class=\"autogenerated-content\" aria-label=\"View Figure 8.13\">Figure 8.13</a> shows different architectures of distributed databases. In shared-memory architecture, multiple interconnected processors that run the DBMS software share the same central storage and secondary storage. With shared-disk architecture, each processor has its central storage but shares secondary storage with other processors using a <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00081\" group-by=\"N\">Network Attached Storage (NAS)</span> or <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00082\" group-by=\"S\">Storage Area Network (SAN)</span>. In shared-nothing architecture, each processor has its central storage and hard disk units, and data sharing occurs through the processors communicating with one another over the network.</p>",
+      "zh": "<p id=\"para-00097\">许多数据库（包括 NoSQL）使用并行处理，即多个处理器同时处理不同任务或同一任务的不同部分，从而能够并发处理大量数据。分布式数据库系统将数据及数据检索功能分布到多个数据源或位置。图 8.13 展示了分布式数据库的不同体系结构。在共享内存体系结构中，运行 DBMS 软件的多个互连处理器共享相同的中央存储器和辅助存储器。在共享磁盘体系结构中，每个处理器有自己的中央存储器，但通过网络附加存储（NAS）或存储区域网络（SAN）与其他处理器共享辅助存储器。在无共享体系结构中，每个处理器拥有自己的中央存储器和硬盘单元，数据共享通过处理器之间网络通信实现。</p>",
+      "text_en": "Many databases including NoSQL use parallel processing , a technique in which multiple processors work simultaneously on different tasks or different parts of a task to enable concurrent processing of large amounts of data. Distributed database systems distribute data and data retrieval functionality over multiple data sources or locations. Figure 8.13 shows different architectures of distributed databases. In shared-memory architecture, multiple interconnected processors that run the DBMS software share the same central storage and secondary storage. With shared-disk architecture, each processor has its central storage but shares secondary storage with other processors using a Network Attached Storage (NAS) or Storage Area Network (SAN) . In shared-nothing architecture, each processor has its central storage and hard disk units, and data sharing occurs through the processors communicating with one another over the network.",
+      "text_zh": "许多数据库（包括 NoSQL）使用并行处理，即多个处理器同时处理不同任务或同一任务的不同部分，从而能够并发处理大量数据。分布式数据库系统将数据及数据检索功能分布到多个数据源或位置。图 8.13 展示了分布式数据库的不同体系结构。在共享内存体系结构中，运行 DBMS 软件的多个互连处理器共享相同的中央存储器和辅助存储器。在共享磁盘体系结构中，每个处理器有自己的中央存储器，但通过网络附加存储（NAS）或存储区域网络（SAN）与其他处理器共享辅助存储器。在无共享体系结构中，每个处理器拥有自己的中央存储器和硬盘单元，数据共享通过处理器之间网络通信实现。"
+    },
+    {
+      "id": "fig-00005",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration of parallel processing of tasks of different architectures of distributed data – Shared-memory architecture, Shared-disk architecture, and Shared-nothing architecture.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration of parallel processing of tasks of different architectures of distributed data – Shared-memory architecture, Shared-disk architecture, and Shared-nothing architecture.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/37d18ec2fd2b5150638f682cd194c27675ae5e28\" data-media-type=\"image/jpeg\" alt=\"Illustration of parallel processing of tasks of different architectures of distributed data – Shared-memory architecture, Shared-disk architecture, and Shared-nothing architecture.\" width=\"1200\" height=\"460\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/37d18ec2fd2b5150638f682cd194c27675ae5e28\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.13</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The different distributed architectures are shared-memory architecture, shared-disk architecture, and shared-nothing architecture. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00005\"><figure data-id=\"fig-00005\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"不同的分布式体系结构包括共享内存、共享磁盘和无共享体系结构\">\n <button type=\"button\" aria-label=\"点击放大图片：不同的分布式体系结构包括共享内存、共享磁盘和无共享体系结构\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/37d18ec2fd2b5150638f682cd194c27675ae5e28\" data-media-type=\"image/jpeg\" alt=\"不同的分布式体系结构包括共享内存、共享磁盘和无共享体系结构\" width=\"1200\" height=\"460\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/37d18ec2fd2b5150638f682cd194c27675ae5e28\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.13</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">不同的分布式体系结构包括共享内存、共享磁盘和无共享体系结构 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.13 The different distributed architectures are shared-memory architecture, shared-disk architecture, and shared-nothing architecture. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.13 不同的分布式体系结构包括共享内存、共享磁盘和无共享体系结构 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00098",
+      "tag": "p",
+      "en": "<p id=\"para-00098\">Scalability is the measure of a system’s ability to scale (increase or decrease) the performance and/or cost in response to any system change. Scalability can be achieved through vertical scalability, where the capacity of each node can be increased, and horizontal scalability in which more nodes can be added. Parallel databases focus on data distribution for performance and intraquery versus interquery parallelism. Federated databases use nodes in a shared-nothing architecture, each running an independent DBMS instance with horizontal data fragmentation.</p>",
+      "zh": "<p id=\"para-00098\">可扩展性是衡量系统为响应任何系统变化而扩展（提高或降低）性能和/或成本的能力。可扩展性可通过垂直扩展（提高每个节点的容量）和水平扩展（增加更多节点）实现。并行数据库侧重于为提升性能而进行数据分布，以及查询内并行与查询间并行。联邦数据库采用无共享体系结构中的节点，每个节点运行独立的 DBMS 实例并采用水平数据分片。</p>",
+      "text_en": "Scalability is the measure of a system’s ability to scale (increase or decrease) the performance and/or cost in response to any system change. Scalability can be achieved through vertical scalability, where the capacity of each node can be increased, and horizontal scalability in which more nodes can be added. Parallel databases focus on data distribution for performance and intraquery versus interquery parallelism. Federated databases use nodes in a shared-nothing architecture, each running an independent DBMS instance with horizontal data fragmentation.",
+      "text_zh": "可扩展性是衡量系统为响应任何系统变化而扩展（提高或降低）性能和/或成本的能力。可扩展性可通过垂直扩展（提高每个节点的容量）和水平扩展（增加更多节点）实现。并行数据库侧重于为提升性能而进行数据分布，以及查询内并行与查询间并行。联邦数据库采用无共享体系结构中的节点，每个节点运行独立的 DBMS 实例并采用水平数据分片。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Recovery</h4>",
+      "zh": "<h4 data-type=\"title\">恢复</h4>",
+      "text_en": "Recovery",
+      "text_zh": "恢复"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Security</h4>",
+      "zh": "<h4 data-type=\"title\">安全</h4>",
+      "text_en": "Security",
+      "text_zh": "安全"
+    },
+    {
+      "id": "para-00101",
+      "tag": "p",
+      "en": "<p id=\"para-00101\">Using a set of controls to secure data, guaranteeing a high level of confidentiality, is considered <span data-type=\"term\" id=\"term-00087\" group-by=\"d\">database security</span>. Security issues facing a database include human errors such as password sharing and weak passwords; SQL injection, which involves the use of SQL attack strings in database queries; overflow attacks, which writes a large amount of data to a fixed-length block of the memory, causing overflow; <span data-type=\"term\" class=\"no-emphasis\" id=\"term-00088\" group-by=\"D\">Denial of Service Attacks (DoS)</span> that use a large amount of requests to crash the server; and internal and external attacks (<a href=\"8-3-relational-database-management-systems#fig-00006\" class=\"autogenerated-content\" aria-label=\"View Figure 8.14\">Figure 8.14</a>).</p>",
+      "zh": "<p id=\"para-00101\">使用一组控制措施保护数据安全、保证高度机密性，称为数据库安全。数据库面临的安全问题包括人为错误（如共享密码和弱密码）、SQL 注入（在数据库查询中使用 SQL 攻击字符串）、溢出攻击（向固定长度内存块写入大量数据导致溢出）、拒绝服务攻击（DoS，使用大量请求使服务器崩溃）以及内部和外部攻击（图 8.14）。</p>",
+      "text_en": "Using a set of controls to secure data, guaranteeing a high level of confidentiality, is considered database security . Security issues facing a database include human errors such as password sharing and weak passwords; SQL injection, which involves the use of SQL attack strings in database queries; overflow attacks, which writes a large amount of data to a fixed-length block of the memory, causing overflow; Denial of Service Attacks (DoS) that use a large amount of requests to crash the server; and internal and external attacks ( Figure 8.14 ).",
+      "text_zh": "使用一组控制措施保护数据安全、保证高度机密性，称为数据库安全。数据库面临的安全问题包括人为错误（如共享密码和弱密码）、SQL 注入（在数据库查询中使用 SQL 攻击字符串）、溢出攻击（向固定长度内存块写入大量数据导致溢出）、拒绝服务攻击（DoS，使用大量请求使服务器崩溃）以及内部和外部攻击（图 8.14）。"
+    },
+    {
+      "id": "fig-00006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n    <span data-type=\"media\" data-alt=\"Illustration: Attacker connects to website (through Web API server) with malicious SQL query. Data is returned through Web API server to attacker along with data of all teachers.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of Illustration: Attacker connects to website (through Web API server) with malicious SQL query. Data is returned through Web API server to attacker along with data of all teachers.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1071f45db937de5d0ed590addf173b753718c694\" data-media-type=\"image/jpeg\" alt=\"Illustration: Attacker connects to website (through Web API server) with malicious SQL query. Data is returned through Web API server to attacker along with data of all teachers.\" width=\"1087\" height=\"272\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1071f45db937de5d0ed590addf173b753718c694\"></button>\n    </span>\n    \n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">8.14</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">SQL injection gives attackers access to confidential client data such as teacher data. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00006\"><figure data-id=\"fig-00006\" class=\"ui-has-child-figcaption\">\n <span data-type=\"media\" data-alt=\"SQL 注入使攻击者能够访问机密客户数据，例如教师数据\">\n <button type=\"button\" aria-label=\"点击放大图片：SQL 注入使攻击者能够访问机密客户数据，例如教师数据\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1071f45db937de5d0ed590addf173b753718c694\" data-media-type=\"image/jpeg\" alt=\"SQL 注入使攻击者能够访问机密客户数据，例如教师数据\" width=\"1087\" height=\"272\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1071f45db937de5d0ed590addf173b753718c694\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">8.14</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">SQL 注入使攻击者能够访问机密客户数据，例如教师数据 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 8.14 SQL injection gives attackers access to confidential client data such as teacher data. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)",
+      "text_zh": "图 8.14 SQL 注入使攻击者能够访问机密客户数据，例如教师数据 （来源：Copyright Rice University, OpenStax，CC BY-NC-SA 4.0 许可）"
+    },
+    {
+      "id": "para-00102",
+      "tag": "p",
+      "en": "<p id=\"para-00102\">To secure the database, there are many methods such as discretionary access control, which may grant or reject object access using a set of policies; mandatory access control, which restricts the ability to grant or reject access to resource objects; statistical database security, which focuses on the protection of statistical values stored in the database; encryption, which converts the data into secret code to hide the true meaning; and public key infrastructure, which is a set of roles and policies needed to manage the database.</p>",
+      "zh": "<p id=\"para-00102\">保护数据库的方法有很多，例如自主访问控制（可使用一组策略授予或拒绝对象访问）、强制访问控制（限制授予或拒绝对资源对象访问的能力）、统计数据库安全（侧重保护数据库中存储的统计值）、加密（将数据转换为秘密代码以隐藏真实含义）以及公钥基础设施（管理数据库所需的一组角色和策略）。</p>",
+      "text_en": "To secure the database, there are many methods such as discretionary access control, which may grant or reject object access using a set of policies; mandatory access control, which restricts the ability to grant or reject access to resource objects; statistical database security, which focuses on the protection of statistical values stored in the database; encryption, which converts the data into secret code to hide the true meaning; and public key infrastructure, which is a set of roles and policies needed to manage the database.",
+      "text_zh": "保护数据库的方法有很多，例如自主访问控制（可使用一组策略授予或拒绝对象访问）、强制访问控制（限制授予或拒绝对资源对象访问的能力）、统计数据库安全（侧重保护数据库中存储的统计值）、加密（将数据转换为秘密代码以隐藏真实含义）以及公钥基础设施（管理数据库所需的一组角色和策略）。"
+    }
+  ]
+}
