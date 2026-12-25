@@ -11,7 +11,8 @@ const i18n = read('src/js/i18n.js');
 const css = read('src/css/app.css');
 const reg = JSON.parse(read('data/registry/books.json'));
 
-ok('右上角固定语言切换', /\.cn-lang-toggle\s*\{[^}]*position:\s*fixed[^}]*right:/.test(css));
+ok('顶栏内嵌语言切换', /cn-header-actions/.test(html) && /<div class="cn-lang-toggle"/.test(html) && /\.cn-lang-toggle\s*\{[^}]*position:\s*static/.test(css));
+ok('顶栏无固定右内边距且不溢出', /\.cn-header\s*\{[^}]*padding:\s*0 1\.6rem/.test(css) && /max-width:\s*100vw/.test(css));
 ok('抽屉宽度 ≤80vw', /--cn-drawer-w:\s*min\(80vw/.test(css));
 ok('按段落锚定', /data-block-id/.test(i18n) && /data-block-id/.test(render));
 ok('切换捕获与还原', /captureAnchor/.test(i18n) && /restoreAnchor/.test(i18n));
@@ -52,9 +53,10 @@ ok('搜索按钮使用手写 SVG 且界面无 emoji', /iconSearch/.test(read('sr
 ok('学科搜索入口 + 多页高亮 + 块跳转', /data-search-book/.test(catalogJs)
   && /<mark class="cn-hit">/.test(searchJs) && /data-block-id|block=/.test(searchJs)
   && /cn-search-form/.test(html));
-ok('悬浮中央搜索框且不占顶栏', /cn-search-overlay/.test(html) && /cn-search-float/.test(html)
-  && /cn-search-scope/.test(html) && /position:\s*fixed/.test(css) && /justify-content:\s*center/.test(css)
+ok('悬浮中央搜索框仅输入关键词且不占顶栏', /cn-search-overlay/.test(html) && /cn-search-float/.test(html)
+  && !/cn-search-scope/.test(html) && /position:\s*fixed/.test(css) && /justify-content:\s*center/.test(css)
   && !/\.cn-header \.cn-search-form/.test(css));
+ok('搜索结果浅灰细线分隔', /\.cn-search-result\s*\{[^}]*border-bottom:\s*1px solid #e0e0e0/.test(css));
 ok('倒排索引与单请求检索', /data\/search\//.test(searchJs) && /parsePostings/.test(searchJs)
   && !/for \(const p of toc\.pages/.test(searchJs)
   && fs.existsSync('scripts/build-search-index.mjs')

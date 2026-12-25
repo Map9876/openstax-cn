@@ -16,12 +16,10 @@ const searchInput = $('#cn-search-input');
 const overlay = $('#cn-search-overlay');
 const hint = $('#cn-search-hint');
 const searchForm = $('#cn-search-form');
-const scopeSelect = $('#cn-search-scope');
+let scopeBook = '';
 
 $('#cn-search-icon').innerHTML = iconSearch('搜索');
-$('#cn-search-open').innerHTML = `${iconSearch('搜索')}<span>搜索</span>`;
-searchForm.querySelector('.cn-search-float-submit').textContent = '搜索';
-searchForm.querySelector('.cn-search-float-close').textContent = '关闭';
+$('#cn-search-open').innerHTML = iconSearch('搜索');
 
 const i18n = createI18n({
   getBlocks: () => [...document.querySelectorAll('.cn-block')],
@@ -40,17 +38,15 @@ function defaultScope() {
     || books.find((x) => x.translated_pages)?.slug || '';
 }
 
-function fillScopeOptions(lang) {
-  const books = (state.registry?.books || []).filter((x) => x.translated_pages);
-  const current = scopeSelect.value || state.book || defaultScope();
-  scopeSelect.innerHTML = books.map((x) => `<option value="${x.slug}">${bookTitle(x, lang) || x.slug}</option>`).join('');
-  if (books.some((x) => x.slug === current)) scopeSelect.value = current;
+function currentScope() {
+  const books = state.registry?.books || [];
+  const target = scopeBook || state.book || defaultScope();
+  return books.find((x) => x.slug === target)?.slug || defaultScope();
 }
 
 function updateSearchText(lang) {
   const zh = lang === 'zh';
-  fillScopeOptions(lang);
-  const scope = scopeSelect.value || defaultScope();
+  const scope = currentScope();
   searchInput.placeholder = zh ? '在此科目搜索关键词' : 'Search in this book';
   searchForm.querySelector('.cn-search-float-submit').textContent = zh ? '搜索' : 'Search';
   searchForm.querySelector('.cn-search-float-close').textContent = zh ? '关闭' : 'Close';
@@ -58,10 +54,8 @@ function updateSearchText(lang) {
 }
 
 function openSearchOverlay(book = '', query = '') {
+  scopeBook = book || state.book || defaultScope();
   updateSearchText(i18n.getLang());
-  if (book) scopeSelect.value = book;
-  else if (state.book) scopeSelect.value = state.book;
-  else if (!scopeSelect.value) scopeSelect.value = defaultScope();
   searchInput.value = query || '';
   overlay.classList.add('open');
   overlay.setAttribute('aria-hidden', 'false');
@@ -180,7 +174,7 @@ async function renderSearchView() {
 }
 
 function openSearch(book, query) {
-  const scope = book || scopeSelect.value || defaultScope();
+  const scope = book || currentScope();
   sessionStorage.setItem('cn-search-scope', scope);
   const q = String(query || '').trim();
   if (!q) {
@@ -188,7 +182,7 @@ function openSearch(book, query) {
     searchInput.focus();
     return;
   }
-  scopeSelect.value = scope;
+  scopeBook = scope;
   closeSearchOverlay();
   searchInput.value = q;
   location.hash = `#${scope}?q=${encodeURIComponent(q)}`;
@@ -203,7 +197,7 @@ bindUi({
 $('#cn-search-open').addEventListener('click', () => openSearchOverlay(state.book || ''));
 searchForm.addEventListener('submit', (e) => {
   e.preventDefault();
-  openSearch(scopeSelect.value, searchInput.value);
+  openSearch(currentScope(), searchInput.value);
 });
 searchForm.querySelector('.cn-search-float-close').addEventListener('click', closeSearchOverlay);
 overlay.addEventListener('click', (e) => { if (e.target === overlay) closeSearchOverlay(); });
@@ -212,7 +206,7 @@ document.addEventListener('click', (e) => {
   const btn = e.target.closest('[data-search-book]');
   if (btn) {
     const scope = btn.dataset.searchBook;
-    const q = state.book === scope ? searchInput.value : '';
+    const q = currentScope() === scope ? searchInput.value : '';
     if (q) openSearch(scope, q);
     else {
       drawer.classList.remove('open');

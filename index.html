@@ -13,21 +13,21 @@
     <a class="cn-brand" href="#"><span class="cn-brand-mark">OS</span>OpenStax-cn</a>
     <span id="cn-book-title" class="cn-book-title"></span>
     <span class="cn-spacer"></span>
-    <button id="cn-search-open" class="cn-icon-btn" aria-label="搜索">搜索</button>
-    <button id="cn-books-btn" class="cn-icon-btn" aria-label="教材列表">▤</button>
+    <div class="cn-header-actions">
+      <button id="cn-search-open" class="cn-icon-btn" aria-label="搜索"></button>
+      <button id="cn-books-btn" class="cn-icon-btn" aria-label="教材列表">▤</button>
+      <div class="cn-lang-toggle" role="group" aria-label="语言切换">
+        <button type="button" data-lang="zh" class="active">中</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </div>
   </header>
 
-  <div class="cn-lang-toggle" role="group" aria-label="语言切换">
-    <button type="button" data-lang="zh" class="active">中</button>
-    <button type="button" data-lang="en">EN</button>
-  </div>
-
-  <!-- 屏幕中央悬浮搜索框：宽矩形、左右留边、不占顶栏 -->
+  <!-- 屏幕中央悬浮搜索框：仅输入关键词，科目由当前页/搜索范围决定 -->
   <div id="cn-search-overlay" class="cn-search-overlay" aria-hidden="true">
     <form id="cn-search-form" class="cn-search-float" role="search">
       <span class="cn-search-float-icon" id="cn-search-icon"></span>
-      <select id="cn-search-scope" class="cn-search-float-scope" aria-label="选择科目"></select>
-      <input id="cn-search-input" class="cn-search-float-input" type="search" placeholder="搜索关键词" aria-label="搜索关键词" autocomplete="off">
+      <input id="cn-search-input" class="cn-search-float-input" type="search" placeholder="在此科目搜索关键词" aria-label="在此科目搜索关键词" autocomplete="off">
       <button type="submit" class="cn-search-float-submit" aria-label="搜索">搜索</button>
       <button type="button" class="cn-search-float-close" aria-label="关闭搜索">关闭</button>
     </form>
