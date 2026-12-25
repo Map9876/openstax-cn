@@ -30,5 +30,26 @@ ok('翻译导航高密度布局', /\.cn-nav-wrap/.test(css) && /\.cn-nav-chapter
 ok('导航首页已翻译优先且分勾选态', /P0_ORDER/.test(read('src/modules/catalog.js'))
   && /is-done/.test(read('src/modules/catalog.js')) && /☐/.test(read('src/modules/catalog.js'))
   && /✓/.test(read('src/modules/catalog.js')));
-ok('导航首页读取 site-catalog 以展开章节', /renderHome\(state\.registry, state\.ui, i18n\.getLang\(\), state\.catalog\)/.test(app)
+ok('导航首页读取 site-catalog 以展开章节', /renderHome\(state\.registry, state\.ui, i18n\.getLang\(\), state\.catalog, state\.nav\)/.test(app)
   && catalog.includes('"physics"'));
+
+// 目录/上下页中文化、搜索、中英高亮、图片 CDN 兜底
+const catalogJs = read('src/modules/catalog.js');
+const readerJs = read('src/modules/reader.js');
+const searchJs = read('src/modules/search.js');
+const dataJs = read('src/modules/data.js');
+const renderJs = read('src/js/render.js');
+const nav = JSON.parse(read('data/i18n/nav.zh.json'));
+ok('目录与上下页译文索引覆盖物化生四本', ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology']
+  .every((b) => nav.books[b] && Object.keys(nav.books[b].pages).length > 200
+    && Object.keys(nav.books[b].chapters).length >= 20));
+ok('面包屑可折叠跳转 + 上下页使用中文导航', /cn-breadcrumb-fold/.test(readerJs)
+  && /pageTitle\(/.test(readerJs) && /chapterTitle\(/.test(readerJs) && /data-search-book/.test(readerJs));
+ok('抽屉目录与首页章节使用中文导航', /navZh\(nav, book/.test(catalogJs) && /chapterChips/.test(catalogJs));
+ok('学科搜索入口 + 多页高亮 + 块跳转', /data-search-book/.test(catalogJs)
+  && /<mark class="cn-hit">/.test(searchJs) && /data-block-id|block=/.test(searchJs)
+  && /cn-search-form/.test(html));
+ok('中英切换段落蓝色高亮', /cn-lang-flash/.test(i18n) && /@keyframes cn-lang-flash-key/.test(css));
+ok('OpenStax 图片 CDN 兜底', /https:\/\/openstax\.org/.test(renderJs)
+  && /image-cdn\/v1\/f=webp/.test(renderJs));
+ok('导航译文生成脚本可复现', fs.existsSync('scripts/build-nav-i18n.mjs') && /CHAPTER_ZH/.test(read('scripts/build-nav-i18n.mjs')));

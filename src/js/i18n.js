@@ -1,6 +1,6 @@
 // 中英切换与「按段落锚定」核心逻辑
-// 记录切换前视口中心所在段落 id，语言切换后滚动到同一段落的同一相对位置，
-// 避免一侧语言更长时把正在阅读的段落顶出屏幕。
+// 记录切换前视口中心所在段落 id，语言切换后滚动到同一段落并做短暂蓝色高亮，
+// 让用户明确知道切的是哪一段，且不会被另一侧更长文本顶出屏幕。
 export function createI18n({ getBlocks, onLangChange }) {
   let lang = localStorage.getItem('openstax-cn-lang') || 'zh';
   let anchor = null;
@@ -17,7 +17,20 @@ export function createI18n({ getBlocks, onLangChange }) {
     }
     if (!best) return null;
     const rect = best.getBoundingClientRect();
-    return { id: best.dataset.blockId, ratio: Math.min(1, Math.max(0, (mid - (rect.top + window.scrollY)) / Math.max(1, rect.height))) };
+    return {
+      id: best.dataset.blockId,
+      ratio: Math.min(1, Math.max(0, (mid - (rect.top + window.scrollY)) / Math.max(1, rect.height)))
+    };
+  };
+
+  const flashAnchor = (id) => {
+    if (!id) return;
+    const el = document.querySelector(`[data-block-id="${CSS.escape(id)}"]`);
+    if (!el) return;
+    el.classList.remove('cn-lang-flash');
+    void el.offsetWidth;
+    el.classList.add('cn-lang-flash');
+    setTimeout(() => el.classList.remove('cn-lang-flash'), 1600);
   };
 
   const restoreAnchor = (saved) => {
@@ -27,6 +40,7 @@ export function createI18n({ getBlocks, onLangChange }) {
     const top = el.getBoundingClientRect().top + window.scrollY;
     const target = top + saved.ratio * el.getBoundingClientRect().height - window.innerHeight * 0.35;
     window.scrollTo({ top: Math.max(0, target), behavior: 'instant' });
+    flashAnchor(saved.id);
   };
 
   const setLang = (next, { anchorLock = true } = {}) => {
@@ -35,8 +49,8 @@ export function createI18n({ getBlocks, onLangChange }) {
     lang = next;
     localStorage.setItem('openstax-cn-lang', lang);
     onLangChange(lang);
-    if (saved) requestAnimationFrame(() => restoreAnchor(saved));
+    requestAnimationFrame(() => { if (saved) restoreAnchor(saved); else flashAnchor(anchor?.id); });
   };
 
-  return { getLang: () => lang, setLang, captureAnchor, restoreAnchor };
+  return { getLang: () => lang, setLang, captureAnchor, restoreAnchor, flashAnchor };
 }

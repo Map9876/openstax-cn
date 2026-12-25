@@ -17,8 +17,16 @@ export async function loadJson(url) {
 }
 
 export function parseRoute(hash = location.hash) {
-  const parts = hash.replace(/^#/, '').split('/').filter(Boolean);
-  return { book: parts[0] || null, slug: parts[1] || null };
+  const raw = hash.replace(/^#/, '');
+  const [path, query = ''] = raw.split('?');
+  const parts = path.split('/').filter(Boolean);
+  const params = new URLSearchParams(query);
+  return {
+    book: parts[0] || null,
+    slug: parts[1] || null,
+    query: params.get('q') || '',
+    block: params.get('block') || ''
+  };
 }
 
 export function bookTitle(book, lang = 'zh') {
@@ -39,6 +47,40 @@ export function pagePath(layers, book, slug) {
 
 export function translationPath(layers, book, slug) {
   return `${layers.translations}/${book}/${slug}.json`;
+}
+
+// 导航译文：从译文层/上下文生成的 nav.zh.json 读取章节、页面、单元中文名
+export function navZh(nav, book, kind, key) {
+  return nav?.books?.[book]?.[kind]?.[key] || '';
+}
+
+export function pageTitle(page, lang = 'zh', nav, book, slug) {
+  if (lang === 'zh') {
+    const fromNav = navZh(nav, book, 'pages', slug);
+    if (fromNav) return fromNav;
+    return page?.title?.zh || cleanText(page?.title?.en) || slug;
+  }
+  return page?.title?.en || slug;
+}
+
+export function tocItemTitle(item, lang = 'zh', nav, book) {
+  const key = item?.slug || item?.title || '';
+  if (lang === 'zh') {
+    const fromNav = navZh(nav, book, 'pages', key) || navZh(nav, book, 'chapters', item?.number);
+    if (fromNav) return fromNav;
+    return cleanText(item?.title?.zh || item?.title || item?.title_zh || key);
+  }
+  return cleanText(item?.title?.en || item?.title || key);
+}
+
+export function chapterTitle(chapter, lang = 'zh', nav, book) {
+  if (lang === 'zh') return navZh(nav, book, 'chapters', chapter?.number) || cleanText(chapter?.title);
+  return cleanText(chapter?.title);
+}
+
+export function unitTitle(unit, lang = 'zh', nav, book) {
+  if (lang === 'zh') return navZh(nav, book, 'units', unit) || unit;
+  return unit;
 }
 
 // 合并 books 与 translations 两层：以 block id 为键，译文层补齐/校准页面 zh 字段
@@ -62,6 +104,6 @@ export function mergePageTranslations(page, translation) {
   return page;
 }
 
-function cleanText(html) {
-  return String(html).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+export function cleanText(html) {
+  return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 }
