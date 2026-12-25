@@ -8,15 +8,20 @@ if (!token) {
   console.log('github-sync: GH_TOKEN missing, skip');
   process.exit(0);
 }
-const run = (args, env = {}) => execFileSync('git', args, {
-  encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, ...env }
+const run = (args) => execFileSync('git', args, {
+  encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], env: process.env
 });
+const tryRun = (args) => {
+  try { return run(args); } catch (e) {
+    const msg = String(e.stderr || e.message).replace(/https:\/\/x-access-token:[^@]*@/g, 'https://***@');
+    throw new Error(`git ${args.join(' ')}: ${msg}`);
+  }
+};
 const url = target.replace(/^https:\/\//, `https://x-access-token:${token}@`);
-const redact = (s) => String(s).replace(new RegExp(token.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g'), '***');
 const sha = run(['rev-parse', 'HEAD']).trim();
 
-run(['remote', 'set-url', 'github-sync', url]);
-run(['fetch', 'github-sync', '+refs/heads/gh-pages:refs/remotes/github-sync/gh-pages']);
-run(['push', '--force-with-lease', 'github-sync', `HEAD:refs/heads/main`]);
-run(['push', '--force', 'github-sync', `HEAD:refs/heads/gh-pages`]);
+tryRun(['remote', 'set-url', 'github-sync', url]);
+tryRun(['fetch', 'github-sync', '+refs/heads/gh-pages:refs/remotes/github-sync/gh-pages']);
+tryRun(['push', '--force-with-lease', 'github-sync', 'HEAD:refs/heads/main']);
+tryRun(['push', '--force', 'github-sync', 'HEAD:refs/heads/gh-pages']);
 console.log(`github-sync: pushed ${sha} to main and gh-pages`);
