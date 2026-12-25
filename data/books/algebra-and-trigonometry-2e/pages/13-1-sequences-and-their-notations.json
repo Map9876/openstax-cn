@@ -1,0 +1,999 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "13-1-sequences-and-their-notations",
+  "title": {
+    "en": "13.1 Sequences and Their Notations",
+    "zh": "13.1 数列及其记法"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-1-sequences-and-their-notations",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-1-sequences-and-their-notations",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.1 Sequences and Their Notations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.1 数列及其记法</span></h2>",
+      "text_en": " 13.1 Sequences and Their Notations",
+      "text_zh": "13.1 数列及其记法"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">13.1</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Sequences and Their Notations</span></h2>",
+      "zh": "<h2><span class=\"os-number\">13.1</span> <span class=\"os-text\">数列及其记法</span></h2>",
+      "text_en": "13.1 Sequences and Their Notations",
+      "text_zh": "13.1 数列及其记法"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00061",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Write the terms of a sequence defined by an explicit formula.</li>\n<li>Write the terms of a sequence defined by a recursive formula.</li>\n<li>Use factorial notation.</li></ul>",
+      "zh": "<ul><li>写出由通项公式定义的数列的各项。</li><li>写出由递推公式定义的数列的各项。</li><li>用阶乘记号写出数列的各项。</li></ul>",
+      "text_en": "Write the terms of a sequence defined by an explicit formula. Write the terms of a sequence defined by a recursive formula. Use factorial notation.",
+      "text_zh": "写出由通项公式定义的数列的各项。 写出由递推公式定义的数列的各项。 用阶乘记号写出数列的各项。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"                  \">A video game company launches an exciting new advertising campaign. They predict the number of online visits to their website, or hits, will double each day. The model they are using shows 2 hits the first day, 4 hits the second day, 8 hits the third day, and so on. See <a href=\"                                                 \" class=\"                     \" aria-label=\"            \">Table 1</a>.</p>",
+      "zh": "<p>一家电子游戏公司推出一项新的广告活动，预测网站点击量每天翻一番，第一天为 2 次，第二天 4 次，第三天 8 次，依此类推。</p>",
+      "text_en": "A video game company launches an exciting new advertising campaign. They predict the number of online visits to their website, or hits, will double each day. The model they are using shows 2 hits the first day, 4 hits the second day, 8 hits the third day, and so on. See Table 1 .",
+      "text_zh": "一家电子游戏公司推出一项新的广告活动，预测网站点击量每天翻一番，第一天为 2 次，第二天 4 次，第三天 8 次，依此类推。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "table",
+      "en": "<table data-id=\"              \" data-summary=\"\" role=\"            \"><colgroup><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"></colgroup><tbody>\n<tr>\n <td data-align=\"      \"><strong>Day</strong></td>\n<td data-align=\"      \">1</td>\n<td data-align=\"      \">2</td>\n<td data-align=\"      \">3</td>\n<td data-align=\"      \">4</td>\n<td data-align=\"      \">5</td>\n<td data-align=\"      \">…</td>\n</tr>\n<tr>\n <td data-align=\"      \"><strong>Hits</strong></td>\n<td data-align=\"      \">2</td>\n<td data-align=\"      \">4</td>\n<td data-align=\"      \">8</td>\n<td data-align=\"      \">16</td>\n<td data-align=\"      \">32</td>\n<td data-align=\"      \">…</td>\n</tr>\n</tbody>",
+      "zh": "<table><thead><tr><th>天数</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>…</th></tr></thead><tbody>\n<tr><td>点击量</td><td>2</td><td>4</td><td>8</td><td>16</td><td>32</td><td>…</td></tr></tbody></table>",
+      "text_en": "Day 1 2 3 4 5 … Hits 2 4 8 16 32 …",
+      "text_zh": "天数 1 2 3 4 5 … 点击量 2 4 8 16 32 …"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "p",
+      "en": "<p id=\"                  \">If their model continues, how many hits will there be at the end of the month? To answer this question, we’ll first need to know how to determine a list of numbers written in a specific order. In this section, we will explore these kinds of ordered lists.</p>",
+      "zh": "<p>若这一模型持续下去，到月底会有多少次点击？为回答此问题，我们需要研究<span data-type=\"term\">数列</span>，即按特定顺序排列的一列数。</p>",
+      "text_en": "If their model continues, how many hits will there be at the end of the month? To answer this question, we’ll first need to know how to determine a list of numbers written in a specific order. In this section, we will explore these kinds of ordered lists.",
+      "text_zh": "若这一模型持续下去，到月底会有多少次点击？为回答此问题，我们需要研究 数列 ，即按特定顺序排列的一列数。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Writing the Terms of a Sequence Defined by an Explicit Formula</h3>",
+      "zh": "<h3>写出由通项公式定义的数列的各项</h3>",
+      "text_en": "Writing the Terms of a Sequence Defined by an Explicit Formula",
+      "text_zh": "写出由通项公式定义的数列的各项"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"                  \">One way to describe an ordered list of numbers is as a <span data-type=\"    \" id=\"          \" group-by=\" \">sequence</span>. A sequence is a function whose domain is a subset of the counting numbers. The sequence established by the number of hits on the website is</p>",
+      "zh": "<p>描述一列有序数的一种方法是把它看作<span data-type=\"term\">数列</span>。数列是定义域为正整数子集的函数，其函数值按自变量顺序排列。</p>",
+      "text_en": "One way to describe an ordered list of numbers is as a sequence . A sequence is a function whose domain is a subset of the counting numbers. The sequence established by the number of hits on the website is",
+      "text_zh": "描述一列有序数的一种方法是把它看作 数列 。数列是定义域为正整数子集的函数，其函数值按自变量顺序排列。"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">ellipsis</span> (…) indicates that the sequence continues indefinitely. Each number in the sequence is called a <span data-type=\"    \" id=\"          \" group-by=\" \">term</span>. The first five terms of this sequence are 2, 4, 8, 16, and 32.</p>",
+      "zh": "<p>省略号（…）表示数列无限延续。数列中的每个数称为一个<span data-type=\"term\">项</span>。例如，<math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math> 为首项，<math display=\"inline\"><msub><mi>a</mi><mn>2</mn></msub></math> 为第二项，依此类推；<math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub></math> 为第 <math display=\"inline\"><mi>n</mi></math> 项。</p>",
+      "text_en": "The ellipsis (…) indicates that the sequence continues indefinitely. Each number in the sequence is called a term . The first five terms of this sequence are 2, 4, 8, 16, and 32.",
+      "text_zh": "省略号（…）表示数列无限延续。数列中的每个数称为一个 项 。例如， a 1 为首项， a 2 为第二项，依此类推； a n 为第 n 项。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "p",
+      "en": "<p id=\"                  \">Listing all of the terms for a sequence can be cumbersome. For example, finding the number of hits on the website at the end of the month would require listing out as many as 31 terms. A more efficient way to determine a specific term is by writing a formula to define the sequence.</p>",
+      "zh": "<p>把数列的每一项逐一列出可能很繁琐。例如，要计算网站第 31 天的点击量，若逐项列出 31 个数会很麻烦；更好的方法是找出通项公式。</p>",
+      "text_en": "Listing all of the terms for a sequence can be cumbersome. For example, finding the number of hits on the website at the end of the month would require listing out as many as 31 terms. A more efficient way to determine a specific term is by writing a formula to define the sequence.",
+      "text_zh": "把数列的每一项逐一列出可能很繁琐。例如，要计算网站第 31 天的点击量，若逐项列出 31 个数会很麻烦；更好的方法是找出通项公式。"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "p",
+      "en": "<p id=\"                  \">One type of formula is an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">explicit formula</span>, which defines the terms of a sequence using their position in the sequence. Explicit formulas are helpful if we want to find a specific term of a sequence without finding all of the previous terms. We can use the formula to find the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">nth term of the sequence</span>, where <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> is any positive number. In our example, each number in the sequence is double the previous number, so we can use powers of 2 to write a formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term.</p>",
+      "zh": "<p>一种公式称为<span data-type=\"term\">通项公式</span>，它用项在数列中的位置 <math display=\"inline\"><mi>n</mi></math> 定义每一项。对于上述点击量，第 <math display=\"inline\"><mi>n</mi></math> 天为 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup></math>。</p>",
+      "text_en": "One type of formula is an explicit formula , which defines the terms of a sequence using their position in the sequence. Explicit formulas are helpful if we want to find a specific term of a sequence without finding all of the previous terms. We can use the formula to find the nth term of the sequence , where n n is any positive number. In our example, each number in the sequence is double the previous number, so we can use powers of 2 to write a formula for the n th n th term.",
+      "text_zh": "一种公式称为 通项公式 ，它用项在数列中的位置 n 定义每一项。对于上述点击量，第 n 天为 a n = 2 n 。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"                  \">The first term of the sequence is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <msup>\n   <mn>2</mn>\n   <mn>1</mn>\n  </msup>\n  <mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msup>\n   <mn>2</mn>\n   <mn>1</mn>\n  </msup>\n  <mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> the second term is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <msup>\n   <mn>2</mn>\n   <mn>2</mn>\n  </msup>\n  <mo>=</mo><mn>4</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msup>\n   <mn>2</mn>\n   <mn>2</mn>\n  </msup>\n  <mo>=</mo><mn>4</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> the third term is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <msup>\n   <mn>2</mn>\n   <mn>3</mn>\n  </msup>\n  <mo>=</mo><mn>8</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msup>\n   <mn>2</mn>\n   <mn>3</mn>\n  </msup>\n  <mo>=</mo><mn>8</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> and so on. The <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the sequence can be found by raising 2 to the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> power. An explicit formula for a sequence is named by a lower case letter <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mn>...</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mn>...</mn>\n </mrow></annotation-xml></semantics></math></span> with the subscript <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> The explicit formula for this sequence is</p>",
+      "zh": "<p>首项为 <math display=\"inline\"><msup><mn>2</mn><mn>1</mn></msup><mo>=</mo><mn>2</mn></math>，第二项为 <math display=\"inline\"><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></math>，第三项为 <math display=\"inline\"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math>，等等。于是可写成 <math display=\"inline\"><mo>{</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>32</mn><mo>,</mo><mo>…</mo><mo>,</mo><msup><mn>2</mn><mi>n</mi></msup><mo>,</mo><mo>…</mo><mo>}</mo></math>。</p>",
+      "text_en": "The first term of the sequence is 2 1 = 2 , 2 1 = 2 , the second term is 2 2 = 4 , 2 2 = 4 , the third term is 2 3 = 8 , 2 3 = 8 , and so on. The n th n th term of the sequence can be found by raising 2 to the n th n th power. An explicit formula for a sequence is named by a lower case letter a , b , c ... a , b , c ... with the subscript n . n . The explicit formula for this sequence is",
+      "text_zh": "首项为 2 1 = 2 ，第二项为 2 2 = 4 ，第三项为 2 3 = 8 ，等等。于是可写成 { 2 , 4 , 8 , 16 , 32 , … , 2 n , … } 。"
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"                  \">Now that we have a formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the sequence, we can answer the question posed at the beginning of this section. We were asked to find the number of hits at the end of the month, which we will take to be 31 days. To find the number of hits on the last day of the month, we need to find the 31<sup>st</sup> term of the sequence. We will substitute 31 for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> in the formula.</p>",
+      "zh": "<p>有了数列第 <math display=\"inline\"><mi>n</mi></math> 项的公式，就可以回答本节开头的问题：计算第 31 天（一个月按 31 天计）的点击量，只需令 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>31</mn></math>。</p>",
+      "text_en": "Now that we have a formula for the n th n th term of the sequence, we can answer the question posed at the beginning of this section. We were asked to find the number of hits at the end of the month, which we will take to be 31 days. To find the number of hits on the last day of the month, we need to find the 31 st term of the sequence. We will substitute 31 for n n in the formula.",
+      "text_zh": "有了数列第 n 项的公式，就可以回答本节开头的问题：计算第 31 天（一个月按 31 天计）的点击量，只需令 n = 31 。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "p",
+      "en": "<p id=\"                  \">If the doubling trend continues, the company will get <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>2,147,483,648</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>2,147,483,648</mtext>\n </mrow></annotation-xml></semantics></math></span> hits on the last day of the month. That is over 2.1 billion hits! The huge number is probably a little unrealistic because it does not take consumer interest and competition into account. It does, however, give the company a starting point from which to consider business decisions.</p>",
+      "zh": "<p>若翻倍趋势持续，公司在第 31 天将获得 <math display=\"inline\"><mn>2</mn><mo>,</mo><mn>147</mn><mo>,</mo><mn>483</mn><mo>,</mo><mn>648</mn></math> 次点击；整个月的总点击量还要把各天相加，这将在《级数》一节中学习。</p>",
+      "text_en": "If the doubling trend continues, the company will get 2,147,483,648 2,147,483,648 hits on the last day of the month. That is over 2.1 billion hits! The huge number is probably a little unrealistic because it does not take consumer interest and competition into account. It does, however, give the company a starting point from which to consider business decisions.",
+      "text_zh": "若翻倍趋势持续，公司在第 31 天将获得 2 , 147 , 483 , 648 次点击；整个月的总点击量还要把各天相加，这将在《级数》一节中学习。"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"                  \">Another way to represent the sequence is by using a table. The first five terms of the sequence and the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the sequence are shown in <a href=\"                                                 \" class=\"                     \" aria-label=\"            \">Table 2</a>.</p>",
+      "zh": "<p>表示数列的另一种方法是列表，下面给出前五项与第 <math display=\"inline\"><mi>n</mi></math> 项。</p>",
+      "text_en": "Another way to represent the sequence is by using a table. The first five terms of the sequence and the n th n th term of the sequence are shown in Table 2 .",
+      "text_zh": "表示数列的另一种方法是列表，下面给出前五项与第 n 项。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "table",
+      "en": "<table data-id=\"              \" data-summary=\"\" role=\"            \"><colgroup><col><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"></colgroup><tbody>\n<tr>\n<td data-align=\"      \"><strong> <math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> </strong></td>\n<td data-align=\"      \">1</td>\n<td data-align=\"      \">2</td>\n<td data-align=\"      \">3</td>\n<td data-align=\"      \">4</td>\n<td data-align=\"      \">5</td>\n<td data-align=\"      \"> <math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> </td>\n</tr>\n<tr>\n<td data-align=\"      \"><strong> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math> term of the sequence, <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> </strong></td>\n<td data-align=\"      \">2</td>\n<td data-align=\"      \">4</td>\n<td data-align=\"      \">8</td>\n<td data-align=\"      \">16</td>\n<td data-align=\"      \">32</td>\n<td data-align=\"      \"> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mn>2</mn>\n   <mi>n</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mn>2</mn>\n   <mi>n</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math> </td>\n</tr>\n</tbody>",
+      "zh": "<table><thead><tr><th><math display=\"inline\"><mi>n</mi></math></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th><math display=\"inline\"><mi>n</mi></math></th></tr></thead><tbody>\n<tr><td>数列第 <math display=\"inline\"><mi>n</mi></math> 项 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub></math></td><td>2</td><td>4</td><td>8</td><td>16</td><td>32</td><td><math display=\"inline\"><msup><mn>2</mn><mi>n</mi></msup></math></td></tr></tbody></table>",
+      "text_en": "n n 1 2 3 4 5 n n n th n th term of the sequence, a n a n 2 4 8 16 32 2 n 2 n",
+      "text_zh": "n 1 2 3 4 5 n 数列第 n 项 a n 2 4 8 16 32 2 n"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"                  \">Graphing provides a visual representation of the sequence as a set of distinct points. We can see from the graph in <a href=\"                                                                   \" class=\"                     \" aria-label=\"             \">Figure 1</a> that the number of hits is rising at an exponential rate. This particular sequence forms an exponential function.</p>",
+      "zh": "<p>作图可把数列直观地表示为一组离散的点。由图可见，点击量随天数增长得非常快。</p>",
+      "text_en": "Graphing provides a visual representation of the sequence as a set of distinct points. We can see from the graph in Figure 1 that the number of hits is rising at an exponential rate. This particular sequence forms an exponential function.",
+      "text_zh": "作图可把数列直观地表示为一组离散的点。由图可见，点击量随天数增长得非常快。"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"                  \">Lastly, we can write this particular sequence as</p>",
+      "zh": "<p>最后，还可把这个数列写成 <math display=\"inline\"><mo>{</mo><msup><mn>2</mn><mi>n</mi></msup><mo>}</mo></math>。</p>",
+      "text_en": "Lastly, we can write this particular sequence as",
+      "text_zh": "最后，还可把这个数列写成 { 2 n } 。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \">A sequence that continues indefinitely is called an <strong>infinite sequence</strong>. The domain of an infinite sequence is the set of counting numbers. If we consider only the first 10 terms of the sequence, we could write</p>",
+      "zh": "<p>无限延续的数列称为<span data-type=\"term\">无限数列</span>，其定义域为正整数集 <math display=\"inline\"><mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mo>…</mo><mo>}</mo></math>。</p>",
+      "text_en": "A sequence that continues indefinitely is called an infinite sequence . The domain of an infinite sequence is the set of counting numbers. If we consider only the first 10 terms of the sequence, we could write",
+      "text_zh": "无限延续的数列称为 无限数列 ，其定义域为正整数集 { 1 , 2 , 3 , … } 。"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "p",
+      "en": "<p id=\"                  \">This sequence is called a <strong>finite sequence</strong> because it does not continue indefinitely.</p>",
+      "zh": "<p>若只列出一个月的 31 天，则该数列不无限延续，称为<span data-type=\"term\">有限数列</span>。</p>",
+      "text_en": "This sequence is called a finite sequence because it does not continue indefinitely.",
+      "text_zh": "若只列出一个月的 31 天，则该数列不无限延续，称为 有限数列 。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"                  \">A <span data-type=\"    \" id=\"          \" group-by=\" \">sequence</span> is a function whose domain is the set of positive integers. A <span data-type=\"    \" id=\"          \" group-by=\" \">finite sequence</span> is a sequence whose domain consists of only the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> positive integers. The numbers in a sequence are called <strong>terms</strong>. The variable <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>a</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>a</mi></annotation-xml></semantics></math></span> with a number subscript is used to represent the terms in a sequence and to indicate the position of the term in the sequence.</p>",
+      "zh": "<p>数列是定义域为正整数集（或其有限子集）的函数。有限数列的定义域是有限正整数集；无限数列的定义域是所有正整数。</p>",
+      "text_en": "A sequence is a function whose domain is the set of positive integers. A finite sequence is a sequence whose domain consists of only the first n n positive integers. The numbers in a sequence are called terms . The variable a a with a number subscript is used to represent the terms in a sequence and to indicate the position of the term in the sequence.",
+      "text_zh": "数列是定义域为正整数集（或其有限子集）的函数。有限数列的定义域是有限正整数集；无限数列的定义域是所有正整数。"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Does a sequence always have to begin with</strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>?</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>?</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>数列一定要从 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math> 开始吗？</p>",
+      "text_en": "Does a sequence always have to begin with a 1 ? a 1 ?",
+      "text_zh": "数列一定要从 a 1 开始吗？"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given an explicit formula, write the first</strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> <strong>terms of a sequence.</strong></p>",
+      "zh": "<p>已知通项公式，写出数列的前 <math display=\"inline\"><mi>n</mi></math> 项。</p>",
+      "text_en": "Given an explicit formula, write the first n n terms of a sequence.",
+      "text_zh": "已知通项公式，写出数列的前 n 项。"
+    },
+    {
+      "id": "blk-00078",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n<li>Substitute each value of <math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> into the formula. Begin with <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> to find the first term, <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>To find the second term, <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> use <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>2.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>2.</mn>\n </mrow></annotation-xml></semantics></math> </li>\n<li>Continue in the same manner until you have identified all <math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> terms.</li></ol>",
+      "zh": "<ol><li>将 <math display=\"inline\"><mi>n</mi></math> 的每个取值代入公式。从 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>1</mn></math> 开始求首项 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>，再取 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>2</mn></math> 求第二项，依此类推。</li>\n<li>继续直到求出所需项数。</li></ol>",
+      "text_en": "Substitute each value of n n into the formula. Begin with n = 1 n = 1 to find the first term, a 1 . a 1 . To find the second term, a 2 , a 2 , use n = 2. n = 2. Continue in the same manner until you have identified all n n terms.",
+      "text_zh": "将 n 的每个取值代入公式。从 n = 1 开始求首项 a 1 ，再取 n = 2 求第二项，依此类推。 继续直到求出所需项数。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the Terms of a Sequence Defined by an Explicit Formula</h4>",
+      "zh": "<h4>写出由通项公式定义的数列的各项</h4>",
+      "text_en": "Writing the Terms of a Sequence Defined by an Explicit Formula",
+      "text_zh": "写出由通项公式定义的数列的各项"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "p",
+      "en": "<p id=\"                  \">Substitute <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> into the formula. Repeat with values 2 through 5 for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>将 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>1</mn></math> 代入公式，再依次取 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>2</mn></math> 至 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>5</mn></math>。</p>",
+      "text_en": "Substitute n = 1 n = 1 into the formula. Repeat with values 2 through 5 for n . n .",
+      "text_zh": "将 n = 1 代入公式，再依次取 n = 2 至 n = 5 。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00080",
+      "tag": "p",
+      "en": "<p id=\"                  \">The sequence values can be listed in a table. A table, such as <a href=\"                                                 \" class=\"                     \" aria-label=\"            \">Table 3</a>, is a convenient way to input the function into a graphing utility.</p>",
+      "zh": "<p>数列各项可列成表格。像表 3 这样的表格便于把函数输入图形计算器。</p>",
+      "text_en": "The sequence values can be listed in a table. A table, such as Table 3 , is a convenient way to input the function into a graphing utility.",
+      "text_zh": "数列各项可列成表格。像表 3 这样的表格便于把函数输入图形计算器。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "table",
+      "en": "<table data-id=\"              \" data-summary=\"\" role=\"            \"><colgroup><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"><col data-width=\"  \"></colgroup><tbody>\n<tr>\n<td data-align=\"      \"><strong> <math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> </strong></td>\n<td data-align=\"      \">1</td>\n<td data-align=\"      \">2</td>\n<td data-align=\"      \">3</td>\n<td data-align=\"      \">4</td>\n<td data-align=\"      \">5</td>\n</tr>\n<tr>\n<td data-align=\"      \"><strong> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> </strong></td>\n<td data-align=\"      \">5</td>\n<td data-align=\"      \">2</td>\n<td data-align=\"      \">–1</td>\n<td data-align=\"      \">–4</td>\n<td data-align=\"      \">–7</td>\n</tr>\n</tbody>",
+      "zh": "<table><thead><tr><th><math display=\"inline\"><mi>n</mi></math></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody>\n<tr><td><math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub></math></td><td>5</td><td>2</td><td>–1</td><td>–4</td><td>–7</td></tr></tbody></table>",
+      "text_en": "n n 1 2 3 4 5 a n a n 5 2 –1 –4 –7",
+      "text_zh": "n 1 2 3 4 5 a n 5 2 –1 –4 –7"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"                  \">A graph can be made from this table of values. From the graph in <a href=\"                                                                   \" class=\"                     \" aria-label=\"             \">Figure 2</a>, we can see that this sequence represents a linear function, but notice the graph is not continuous because the domain is over the positive integers only.</p>",
+      "zh": "<p>由这张数值表可作出图形。从图 2 可见，该数列表示斜率为负的离散点，即各项逐次递减。</p>",
+      "text_en": "A graph can be made from this table of values. From the graph in Figure 2 , we can see that this sequence represents a linear function, but notice the graph is not continuous because the domain is over the positive integers only.",
+      "text_zh": "由这张数值表可作出图形。从图 2 可见，该数列表示斜率为负的离散点，即各项逐次递减。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Investigating Alternating Sequences</h4>",
+      "zh": "<h4>研究交错数列</h4>",
+      "text_en": "Investigating Alternating Sequences",
+      "text_zh": "研究交错数列"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "p",
+      "en": "<p id=\"                  \">Sometimes sequences have terms that are alternate. In fact, the terms may actually alternate in sign. The steps to finding terms of the sequence are the same as if the signs did not alternate. However, the resulting terms will not show increase or decrease as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> increases. Let’s take a look at the following sequence.</p>",
+      "zh": "<p>有时数列的各项上下交替，事实上符号也可能正负交替。实现符号交替的一种常见方法是把 <math display=\"inline\"><mo>(</mo><mo>−</mo><mn>1</mn><msup><mo>)</mo><mi>n</mi></msup></math> 或 <math display=\"inline\"><mo>(</mo><mo>−</mo><mn>1</mn><msup><mo>)</mo><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msup></math> 作为因子。</p>",
+      "text_en": "Sometimes sequences have terms that are alternate. In fact, the terms may actually alternate in sign. The steps to finding terms of the sequence are the same as if the signs did not alternate. However, the resulting terms will not show increase or decrease as n n increases. Let’s take a look at the following sequence.",
+      "text_zh": "有时数列的各项上下交替，事实上符号也可能正负交替。实现符号交替的一种常见方法是把 ( − 1 ) n 或 ( − 1 ) n + 1 作为因子。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "p",
+      "en": "<p id=\"                  \">Notice the first term is greater than the second term, the second term is less than the third term, and the third term is greater than the fourth term. This trend continues forever. Do not rearrange the terms in numerical order to interpret the sequence.</p>",
+      "zh": "<p>注意首项大于第二项，第二项小于第三项，第三项又大于第四项，如此交替。</p>",
+      "text_en": "Notice the first term is greater than the second term, the second term is less than the third term, and the third term is greater than the fourth term. This trend continues forever. Do not rearrange the terms in numerical order to interpret the sequence.",
+      "text_zh": "注意首项大于第二项，第二项小于第三项，第三项又大于第四项，如此交替。"
+    },
+    {
+      "id": "blk-00084",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given an explicit formula with alternating terms, write the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a sequence.</strong></p>",
+      "zh": "<p>已知含交错项的通项公式，写出数列的前 <math display=\"inline\"><mi>n</mi></math> 项。</p>",
+      "text_en": "Given an explicit formula with alternating terms, write the first n n terms of a sequence.",
+      "text_zh": "已知含交错项的通项公式，写出数列的前 n 项。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Substitute each value of <math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> into the formula. Begin with <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> to find the first term, <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> The sign of the term is given by the <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mrow><mo>(</mo>\n     <mrow>\n      <mo>−</mo><mn>1</mn>\n     </mrow>\n    <mo>)</mo></mrow>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mrow><mo>(</mo>\n     <mrow>\n      <mo>−</mo><mn>1</mn>\n     </mrow>\n    <mo>)</mo></mrow>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math> in the explicit formula.</li>\n<li>To find the second term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> use <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>2.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>=</mo><mn>2.</mn>\n </mrow></annotation-xml></semantics></math> </li>\n<li>Continue in the same manner until you have identified all <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math> terms.</li></ol>",
+      "zh": "<ol><li>将 <math display=\"inline\"><mi>n</mi></math> 的每个取值代入公式，从 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>1</mn></math> 开始求 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>。</li>\n<li>注意因子 <math display=\"inline\"><mo>(</mo><mo>−</mo><mn>1</mn><msup><mo>)</mo><mi>n</mi></msup></math> 在相邻项间变号，从而得到正负交替的项。</li></ol>",
+      "text_en": "Substitute each value of n n into the formula. Begin with n = 1 n = 1 to find the first term, a 1 . a 1 . The sign of the term is given by the ( − 1 ) n ( − 1 ) n in the explicit formula. To find the second term, a 2 , a 2 , use n = 2. n = 2. Continue in the same manner until you have identified all n n terms.",
+      "text_zh": "将 n 的每个取值代入公式，从 n = 1 开始求 a 1 。 注意因子 ( − 1 ) n 在相邻项间变号，从而得到正负交替的项。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the Terms of an Alternating Sequence Defined by an Explicit Formula</h4>",
+      "zh": "<h4>写出由通项公式定义的交错数列的各项</h4>",
+      "text_en": "Writing the Terms of an Alternating Sequence Defined by an Explicit Formula",
+      "text_zh": "写出由通项公式定义的交错数列的各项"
+    },
+    {
+      "id": "blk-00086",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first five terms of the sequence.</p>",
+      "zh": "<p>写出该数列的前五项。</p>",
+      "text_en": "Write the first five terms of the sequence.",
+      "text_zh": "写出该数列的前五项。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "p",
+      "en": "<p id=\"                  \">Substitute <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> and so on in the formula.</p>",
+      "zh": "<p>将 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>1</mn></math>、<math display=\"inline\"><mi>n</mi><mo>=</mo><mn>2</mn></math> 等依次代入公式。</p>",
+      "text_en": "Substitute n = 1 , n = 1 , n = 2 , n = 2 , and so on in the formula.",
+      "text_zh": "将 n = 1 、 n = 2 等依次代入公式。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00088",
+      "tag": "p",
+      "en": "<p id=\"                  \">The graph of this function, shown in <a href=\"                                                                   \" class=\"                     \" aria-label=\"             \">Figure 3</a>, looks different from the ones we have seen previously in this section because the terms of the sequence alternate between positive and negative values.</p>",
+      "zh": "<p>图 3 所示的函数图像与本节前面所见不同：点列在上下两侧交替摆动，而不是单调排列。</p>",
+      "text_en": "The graph of this function, shown in Figure 3 , looks different from the ones we have seen previously in this section because the terms of the sequence alternate between positive and negative values.",
+      "text_zh": "图 3 所示的函数图像与本节前面所见不同：点列在上下两侧交替摆动，而不是单调排列。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>In <a href=\"                                                   \" class=\"                     \" aria-label=\"               \">Example 2</a>, does the (–1) to the power of</strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> <strong>account for the oscillations of signs?</strong></p>",
+      "zh": "<p>在例 2 中，<math display=\"inline\"><mi>n</mi></math> 次幂的 (–1) 是否造成了符号的振荡？</p>",
+      "text_en": "In Example 2 , does the (–1) to the power of n n account for the oscillations of signs?",
+      "text_zh": "在例 2 中， n 次幂的 (–1) 是否造成了符号的振荡？"
+    },
+    {
+      "id": "blk-00090",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first five terms of the sequence.</p>",
+      "zh": "<p>写出该数列的前五项。</p>",
+      "text_en": "Write the first five terms of the sequence.",
+      "text_zh": "写出该数列的前五项。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Investigating Piecewise Explicit Formulas</h4>",
+      "zh": "<h4>研究分段通项公式</h4>",
+      "text_en": "Investigating Piecewise Explicit Formulas",
+      "text_zh": "研究分段通项公式"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "p",
+      "en": "<p id=\"                  \">We’ve learned that sequences are functions whose domain is over the positive integers. This is true for other types of functions, including some <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">piecewise functions</span>. Recall that a piecewise function is a function defined by multiple subsections. A different formula might represent each individual subsection.</p>",
+      "zh": "<p>我们已学过数列是定义域为正整数的函数。其他函数可以有分段公式，数列同样可以由分段公式定义，即对不同指标 <math display=\"inline\"><mi>n</mi></math> 使用不同的表达式。</p>",
+      "text_en": "We’ve learned that sequences are functions whose domain is over the positive integers. This is true for other types of functions, including some piecewise functions . Recall that a piecewise function is a function defined by multiple subsections. A different formula might represent each individual subsection.",
+      "text_zh": "我们已学过数列是定义域为正整数的函数。其他函数可以有分段公式，数列同样可以由分段公式定义，即对不同指标 n 使用不同的表达式。"
+    },
+    {
+      "id": "blk-00092",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given an explicit formula for a piecewise function, write the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of a sequence</strong></p>",
+      "zh": "<p>已知分段函数的通项公式，写出数列的前 <math display=\"inline\"><mi>n</mi></math> 项</p>",
+      "text_en": "Given an explicit formula for a piecewise function, write the first n n terms of a sequence",
+      "text_zh": "已知分段函数的通项公式，写出数列的前 n 项"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n<li>Identify the formula to which <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> applies. </li>\n<li>To find the first term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> use <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> in the appropriate formula.</li>\n<li>Identify the formula to which <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>=</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math> applies.</li>\n<li>To find the second term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> use <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>=</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math> in the appropriate formula.</li>\n<li>Continue in the same manner until you have identified all <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> terms.</li></ol>",
+      "zh": "<ol><li>确定 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>1</mn></math> 适用哪一个公式，求出首项 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>。</li>\n<li>对每个后续指标，先判断适用哪一段公式，再代入计算。</li></ol>",
+      "text_en": "Identify the formula to which n = 1 n = 1 applies. To find the first term, a 1 , a 1 , use n = 1 n = 1 in the appropriate formula. Identify the formula to which n = 2 n = 2 applies. To find the second term, a 2 , a 2 , use n = 2 n = 2 in the appropriate formula. Continue in the same manner until you have identified all n n terms.",
+      "text_zh": "确定 n = 1 适用哪一个公式，求出首项 a 1 。 对每个后续指标，先判断适用哪一段公式，再代入计算。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the Terms of a Sequence Defined by a Piecewise Explicit Formula</h4>",
+      "zh": "<h4>写出由分段通项公式定义的数列的各项</h4>",
+      "text_en": "Writing the Terms of a Sequence Defined by a Piecewise Explicit Formula",
+      "text_zh": "写出由分段通项公式定义的数列的各项"
+    },
+    {
+      "id": "blk-00094",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first six terms of the sequence.</p>",
+      "zh": "<p>写出该数列的前六项。</p>",
+      "text_en": "Write the first six terms of the sequence.",
+      "text_zh": "写出该数列的前六项。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "p",
+      "en": "<p id=\"                  \">Substitute <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> and so on in the appropriate formula. Use <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>n</mi>\n   <mn>2</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>n</mi>\n   <mn>2</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math></span> when <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> is not a multiple of 3. Use <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mi>n</mi>\n   <mn>3</mn>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mfrac>\n   <mi>n</mi>\n   <mn>3</mn>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math></span> when <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> is a multiple of 3.</p>",
+      "zh": "<p>将 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>1</mn></math>、<math display=\"inline\"><mi>n</mi><mo>=</mo><mn>2</mn></math> 等代入适当的公式；当 <math display=\"inline\"><mi>n</mi></math> 不是 3 的倍数时用第一个公式，否则用相应分支。</p>",
+      "text_en": "Substitute n = 1 , n = 2 , n = 1 , n = 2 , and so on in the appropriate formula. Use n 2 n 2 when n n is not a multiple of 3. Use n 3 n 3 when n n is a multiple of 3.",
+      "text_zh": "将 n = 1 、 n = 2 等代入适当的公式；当 n 不是 3 的倍数时用第一个公式，否则用相应分支。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00096",
+      "tag": "p",
+      "en": "<p id=\"                  \">Every third point on the graph shown in <a href=\"                                                                   \" class=\"                     \" aria-label=\"             \">Figure 4</a> stands out from the two nearby points. This occurs because the sequence was defined by a piecewise function.</p>",
+      "zh": "<p>图 4 中每隔三个点就与相邻两点明显不同，这是因为分段公式对 3 的倍数给出了不同的表达式。</p>",
+      "text_en": "Every third point on the graph shown in Figure 4 stands out from the two nearby points. This occurs because the sequence was defined by a piecewise function.",
+      "text_zh": "图 4 中每隔三个点就与相邻两点明显不同，这是因为分段公式对 3 的倍数给出了不同的表达式。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first six terms of the sequence.</p>",
+      "zh": "<p>写出该数列的前六项。</p>",
+      "text_en": "Write the first six terms of the sequence.",
+      "text_zh": "写出该数列的前六项。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding an Explicit Formula</h4>",
+      "zh": "<h4>求通项公式</h4>",
+      "text_en": "Finding an Explicit Formula",
+      "text_zh": "求通项公式"
+    },
+    {
+      "id": "blk-00098",
+      "tag": "p",
+      "en": "<p id=\"                  \">Thus far, we have been given the explicit formula and asked to find a number of terms of the sequence. Sometimes, the explicit formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of a sequence is not given. Instead, we are given several terms from the sequence. When this happens, we can work in reverse to find an explicit formula from the first few terms of a sequence. The key to finding an explicit formula is to look for a pattern in the terms. Keep in mind that the pattern may involve alternating terms, formulas for numerators, formulas for denominators, exponents, or bases.</p>",
+      "zh": "<p>到目前为止，我们都是已知通项公式求数列的若干项。有时反过来，给出数列的前几项，需要找出通项公式。</p>",
+      "text_en": "Thus far, we have been given the explicit formula and asked to find a number of terms of the sequence. Sometimes, the explicit formula for the n th n th term of a sequence is not given. Instead, we are given several terms from the sequence. When this happens, we can work in reverse to find an explicit formula from the first few terms of a sequence. The key to finding an explicit formula is to look for a pattern in the terms. Keep in mind that the pattern may involve alternating terms, formulas for numerators, formulas for denominators, exponents, or bases.",
+      "text_zh": "到目前为止，我们都是已知通项公式求数列的若干项。有时反过来，给出数列的前几项，需要找出通项公式。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given the first few terms of a sequence, find an explicit formula for the sequence.</strong></p>",
+      "zh": "<p>已知数列的前几项，求其通项公式。</p>",
+      "text_en": "Given the first few terms of a sequence, find an explicit formula for the sequence.",
+      "text_zh": "已知数列的前几项，求其通项公式。"
+    },
+    {
+      "id": "blk-00100",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Look for a pattern among the terms.</li>\n<li>If the terms are fractions, look for a separate pattern among the numerators and denominators.</li>\n<li>Look for a pattern among the signs of the terms.</li>\n<li>Write a formula for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> in terms of <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> Test your formula for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math>\nand\n <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>3.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>3.</mn>\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>观察各项之间的规律；若各项为分数，可分别观察分子与分母的规律，并留意符号是否交替。</li>\n<li>把规律用关于 <math display=\"inline\"><mi>n</mi></math> 的表达式写出，并用已知项检验。</li></ol>",
+      "text_en": "Look for a pattern among the terms. If the terms are fractions, look for a separate pattern among the numerators and denominators. Look for a pattern among the signs of the terms. Write a formula for a n a n in terms of n . n . Test your formula for n = 1 , n = 2 , n = 1 , n = 2 , and n = 3. n = 3.",
+      "text_zh": "观察各项之间的规律；若各项为分数，可分别观察分子与分母的规律，并留意符号是否交替。 把规律用关于 n 的表达式写出，并用已知项检验。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing an Explicit Formula for the <em data-effect=\"       \">n</em>th Term of a Sequence</h4>",
+      "zh": "<h4>写出数列第 n 项的通项公式</h4>",
+      "text_en": "Writing an Explicit Formula for the n th Term of a Sequence",
+      "text_zh": "写出数列第 n 项的通项公式"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write an explicit formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of each sequence.</p>",
+      "zh": "<p>写出下列每个数列第 <math display=\"inline\"><mi>n</mi></math> 项的通项公式。</p>",
+      "text_en": "Write an explicit formula for the n th n th term of each sequence.",
+      "text_zh": "写出下列每个数列第 n 项的通项公式。"
+    },
+    {
+      "id": "blk-00102",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>{</mo> <mrow>\n   <mo>−</mo><mfrac>\n    <mn>2</mn>\n    <mrow>\n     <mn>11</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mfrac>\n    <mn>3</mn>\n    <mrow>\n     <mn>13</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mo>−</mo><mfrac>\n    <mn>4</mn>\n    <mrow>\n     <mn>15</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mfrac>\n    <mn>5</mn>\n    <mrow>\n     <mn>17</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mo>−</mo><mfrac>\n    <mn>6</mn>\n    <mrow>\n     <mn>19</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mo>…</mo>\n  </mrow> <mo>}</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>{</mo> <mrow>\n   <mo>−</mo><mfrac>\n    <mn>2</mn>\n    <mrow>\n     <mn>11</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mfrac>\n    <mn>3</mn>\n    <mrow>\n     <mn>13</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mo>−</mo><mfrac>\n    <mn>4</mn>\n    <mrow>\n     <mn>15</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mfrac>\n    <mn>5</mn>\n    <mrow>\n     <mn>17</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mo>−</mo><mfrac>\n    <mn>6</mn>\n    <mrow>\n     <mn>19</mn>\n    </mrow>\n   </mfrac>\n   <mo>,</mo><mo>…</mo>\n  </mrow> <mo>}</mo></mrow>\n </mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>{</mo><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>25</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>125</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>625</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>3</mn><mtext>,</mtext><mn>125</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>15</mn><mtext>,</mtext><mn>625</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>…</mo><mo>}</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>{</mo><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>25</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>125</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>625</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>3</mn><mtext>,</mtext><mn>125</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>−</mo><mfrac>\n   <mn>2</mn>\n   <mrow>\n    <mn>15</mn><mtext>,</mtext><mn>625</mn>\n   </mrow>\n  </mfrac>\n  <mtext>,</mtext><mo>…</mo><mo>}</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓒ</span>\n <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>{</mo><msup>\n   <mi>e</mi>\n   <mn>4</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>5</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>6</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>7</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>8</mn>\n  </msup>\n  <mtext>,</mtext><mo>…</mo><mo>}</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>{</mo><msup>\n   <mi>e</mi>\n   <mn>4</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>5</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>6</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>7</mn>\n  </msup>\n  <mtext>,</mtext><msup>\n   <mi>e</mi>\n   <mn>8</mn>\n  </msup>\n  <mtext>,</mtext><mo>…</mo><mo>}</mo>\n </mrow></annotation-xml></semantics></math>\n</li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mo>{</mo><mo>−</mo><mfrac><mn>2</mn><mn>11</mn></mfrac><mo>,</mo><mfrac><mn>3</mn><mn>13</mn></mfrac><mo>,</mo><mo>−</mo><mfrac><mn>4</mn><mn>15</mn></mfrac><mo>,</mo><mfrac><mn>5</mn><mn>17</mn></mfrac><mo>,</mo><mo>−</mo><mfrac><mn>6</mn><mn>19</mn></mfrac><mo>,</mo><mo>…</mo><mo>}</mo></math>　ⓑ <math display=\"inline\"><mo>{</mo><mo>−</mo><mfrac><mn>2</mn><mn>25</mn></mfrac><mo>,</mo><mfrac><mn>5</mn><mn>8</mn></mfrac><mo>,</mo><mo>−</mo><mfrac><mn>8</mn><mn>13</mn></mfrac><mo>,</mo><mfrac><mn>11</mn><mn>18</mn></mfrac><mo>,</mo><mo>…</mo><mo>}</mo></math></li></ol>",
+      "text_en": "ⓐ { − 2 11 , 3 13 , − 4 15 , 5 17 , − 6 19 , … } { − 2 11 , 3 13 , − 4 15 , 5 17 , − 6 19 , … } ⓑ { − 2 25 , − 2 125 , − 2 625 , − 2 3 , 125 , − 2 15 , 625 , … } { − 2 25 , − 2 125 , − 2 625 , − 2 3 , 125 , − 2 15 , 625 , … } ⓒ { e 4 , e 5 , e 6 , e 7 , e 8 , … } { e 4 , e 5 , e 6 , e 7 , e 8 , … }",
+      "text_zh": "ⓐ { − 2 11 , 3 13 , − 4 15 , 5 17 , − 6 19 , … } ⓑ { − 2 25 , 5 8 , − 8 13 , 11 18 , … }"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write an explicit formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the sequence.</p>",
+      "zh": "<p>写出该数列第 <math display=\"inline\"><mi>n</mi></math> 项的通项公式。</p>",
+      "text_en": "Write an explicit formula for the n th n th term of the sequence.",
+      "text_zh": "写出该数列第 n 项的通项公式。"
+    },
+    {
+      "id": "dup-004",
+      "tag": "p",
+      "en": "<p id=\"             \">Write an explicit formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the sequence.</p>",
+      "zh": "<p>写出该数列第 <math display=\"inline\"><mi>n</mi></math> 项的通项公式。</p>",
+      "text_en": "Write an explicit formula for the n th n th term of the sequence.",
+      "text_zh": "写出该数列第 n 项的通项公式。"
+    },
+    {
+      "id": "blk-00104",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write an explicit formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the sequence.</p>",
+      "zh": "<p>写出该数列第 <math display=\"inline\"><mi>n</mi></math> 项的通项公式。</p>",
+      "text_en": "Write an explicit formula for the n th n th term of the sequence.",
+      "text_zh": "写出该数列第 n 项的通项公式。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Writing the Terms of a Sequence Defined by a Recursive Formula</h3>",
+      "zh": "<h3>写出由递推公式定义的数列的各项</h3>",
+      "text_en": "Writing the Terms of a Sequence Defined by a Recursive Formula",
+      "text_zh": "写出由递推公式定义的数列的各项"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "p",
+      "en": "<p id=\"                  \">Sequences occur naturally in the growth patterns of nautilus shells, pinecones, tree branches, and many other natural structures. We may see the sequence in the leaf or branch arrangement, the number of petals of a flower, or the pattern of the chambers in a nautilus shell. Their growth follows the Fibonacci sequence, a famous sequence in which each term can be found by adding the preceding two terms. The numbers in the sequence are 1, 1, 2, 3, 5, 8, 13, 21, 34,…. Other examples from the natural world that exhibit the Fibonacci sequence are the Calla Lily, which has just one petal, the Black-Eyed Susan with 13 petals, and different varieties of daisies that may have 21 or 34 petals.</p>",
+      "zh": "<p>数列自然出现在鹦鹉螺壳、松果、树枝以及许多其他生长模式中，其中每一项都由前一项（或前几项）决定。</p>",
+      "text_en": "Sequences occur naturally in the growth patterns of nautilus shells, pinecones, tree branches, and many other natural structures. We may see the sequence in the leaf or branch arrangement, the number of petals of a flower, or the pattern of the chambers in a nautilus shell. Their growth follows the Fibonacci sequence, a famous sequence in which each term can be found by adding the preceding two terms. The numbers in the sequence are 1, 1, 2, 3, 5, 8, 13, 21, 34,…. Other examples from the natural world that exhibit the Fibonacci sequence are the Calla Lily, which has just one petal, the Black-Eyed Susan with 13 petals, and different varieties of daisies that may have 21 or 34 petals.",
+      "text_zh": "数列自然出现在鹦鹉螺壳、松果、树枝以及许多其他生长模式中，其中每一项都由前一项（或前几项）决定。"
+    },
+    {
+      "id": "blk-00106",
+      "tag": "p",
+      "en": "<p id=\"                  \">Each term of the Fibonacci sequence depends on the terms that come before it. The Fibonacci sequence cannot easily be written using an explicit formula. Instead, we describe the sequence using a <strong>recursive formula</strong>, a formula that defines the terms of a sequence using previous terms.</p>",
+      "zh": "<p>斐波那契数列的每一项依赖于它前面的项，不易用简单的 <math display=\"inline\"><mi>n</mi></math> 的显式公式表示，更适合用<span data-type=\"term\">递推公式</span>定义。</p>",
+      "text_en": "Each term of the Fibonacci sequence depends on the terms that come before it. The Fibonacci sequence cannot easily be written using an explicit formula. Instead, we describe the sequence using a recursive formula , a formula that defines the terms of a sequence using previous terms.",
+      "text_zh": "斐波那契数列的每一项依赖于它前面的项，不易用简单的 n 的显式公式表示，更适合用 递推公式 定义。"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "p",
+      "en": "<p id=\"                  \">A recursive formula always has two parts: the value of an initial term (or terms), and an equation defining <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span> in terms of preceding terms. For example, suppose we know the following:</p>",
+      "zh": "<p>递推公式总包含两部分：首项（或前几项）的值，以及用前面的项定义后续项的方程。</p>",
+      "text_en": "A recursive formula always has two parts: the value of an initial term (or terms), and an equation defining a n a n in terms of preceding terms. For example, suppose we know the following:",
+      "text_zh": "递推公式总包含两部分：首项（或前几项）的值，以及用前面的项定义后续项的方程。"
+    },
+    {
+      "id": "blk-00108",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can find the subsequent terms of the sequence using the first term.</p>",
+      "zh": "<p>利用首项即可依次求出后续各项。</p>",
+      "text_en": "We can find the subsequent terms of the sequence using the first term.",
+      "text_zh": "利用首项即可依次求出后续各项。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "p",
+      "en": "<p id=\"                  \">So the first four terms of the sequence are <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>{</mo> <mrow>\n   <mn>3</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mn>5</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mn>9</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mn>17</mn>\n  </mrow> <mo>}</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>{</mo> <mrow>\n   <mn>3</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mn>5</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mn>9</mn><mo>,</mo><mspace width=\"     \"></mspace><mtext></mtext><mn>17</mn>\n  </mrow> <mo>}</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> .</p>",
+      "zh": "<p>因此该数列的前四项为 <math display=\"inline\"><mo>{</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>17</mn><mo>}</mo></math>。</p>",
+      "text_en": "So the first four terms of the sequence are { 3 , 5 , 9 , 17 } { 3 , 5 , 9 , 17 } .",
+      "text_zh": "因此该数列的前四项为 { 3 , 5 , 9 , 17 } 。"
+    },
+    {
+      "id": "blk-00110",
+      "tag": "p",
+      "en": "<p id=\"                  \">The recursive formula for the Fibonacci sequence states the first two terms and defines each successive term as the sum of the preceding two terms.</p>",
+      "zh": "<p>斐波那契数列的递推公式给出前两项，并把其后每一项定义为前两项之和。</p>",
+      "text_en": "The recursive formula for the Fibonacci sequence states the first two terms and defines each successive term as the sum of the preceding two terms.",
+      "text_zh": "斐波那契数列的递推公式给出前两项，并把其后每一项定义为前两项之和。"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "p",
+      "en": "<p id=\"                  \">To find the tenth term of the sequence, for example, we would need to add the eighth and ninth terms. We were told previously that the eighth and ninth terms are 21 and 34, so</p>",
+      "zh": "<p>例如，要求第 10 项，需先求第 8 项与第 9 项并相加。逐项递推是求指定项最直接的方法。</p>",
+      "text_en": "To find the tenth term of the sequence, for example, we would need to add the eighth and ninth terms. We were told previously that the eighth and ninth terms are 21 and 34, so",
+      "text_zh": "例如，要求第 10 项，需先求第 8 项与第 9 项并相加。逐项递推是求指定项最直接的方法。"
+    },
+    {
+      "id": "blk-00112",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Must the first two terms always be given in a recursive formula?</strong></p>",
+      "zh": "<p>递推公式中是否总必须给出前两项？</p>",
+      "text_en": "Must the first two terms always be given in a recursive formula?",
+      "text_zh": "递推公式中是否总必须给出前两项？"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given a recursive formula with only the first term provided, write the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a sequence.</strong></p>",
+      "zh": "<p>已知只给出首项的递推公式，写出数列的前 <math display=\"inline\"><mi>n</mi></math> 项。</p>",
+      "text_en": "Given a recursive formula with only the first term provided, write the first n n terms of a sequence.",
+      "text_zh": "已知只给出首项的递推公式，写出数列的前 n 项。"
+    },
+    {
+      "id": "blk-00114",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Identify the initial term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> which is given as part of the formula. This is the first term.</li>\n<li>To find the second term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> substitute the initial term into the formula for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mn>1</mn>\n   </mrow>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mn>1</mn>\n   </mrow>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> Solve.</li>\n<li>To find the third term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> substitute the second term into the formula. Solve.</li>\n<li>Repeat until you have solved for the <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math> term.</li></ol>",
+      "zh": "<ol><li>确定公式中给出的首项 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>。</li>\n<li>把 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>2</mn></math> 代入递推关系求 <math display=\"inline\"><msub><mi>a</mi><mn>2</mn></msub></math>，再依次求后续各项。</li></ol>",
+      "text_en": "Identify the initial term, a 1 , a 1 , which is given as part of the formula. This is the first term. To find the second term, a 2 , a 2 , substitute the initial term into the formula for a n − 1 . a n − 1 . Solve. To find the third term, a 3 , a 3 , substitute the second term into the formula. Solve. Repeat until you have solved for the n th n th term.",
+      "text_zh": "确定公式中给出的首项 a 1 。 把 n = 2 代入递推关系求 a 2 ，再依次求后续各项。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the Terms of a Sequence Defined by a Recursive Formula</h4>",
+      "zh": "<h4>写出由递推公式定义的数列的各项</h4>",
+      "text_en": "Writing the Terms of a Sequence Defined by a Recursive Formula",
+      "text_zh": "写出由递推公式定义的数列的各项"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first five terms of the sequence defined by the recursive formula.</p>",
+      "zh": "<p>写出由该递推公式定义的数列的前五项。</p>",
+      "text_en": "Write the first five terms of the sequence defined by the recursive formula.",
+      "text_zh": "写出由该递推公式定义的数列的前五项。"
+    },
+    {
+      "id": "blk-00116",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first five terms of the sequence defined by the recursive formula.</p>",
+      "zh": "<p>写出由该递推公式定义的数列的前五项。</p>",
+      "text_en": "Write the first five terms of the sequence defined by the recursive formula.",
+      "text_zh": "写出由该递推公式定义的数列的前五项。"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given a recursive formula with two initial terms, write the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a sequence.</strong></p>",
+      "zh": "<p>已知给出两个首项的递推公式，写出数列的前 <math display=\"inline\"><mi>n</mi></math> 项。</p>",
+      "text_en": "Given a recursive formula with two initial terms, write the first n n terms of a sequence.",
+      "text_zh": "已知给出两个首项的递推公式，写出数列的前 n 项。"
+    },
+    {
+      "id": "blk-00118",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n<li>Identify the initial term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> which is given as part of the formula.</li>\n<li>Identify the second term, <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> which is given as part of the formula.</li>\n<li>To find the third term, substitute the initial term and the second term into the formula. Evaluate.</li>\n<li>Repeat until you have evaluated the <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math> term.</li></ol>",
+      "zh": "<ol><li>确定公式给出的首项 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math> 与第二项 <math display=\"inline\"><msub><mi>a</mi><mn>2</mn></msub></math>。</li>\n<li>利用递推关系依次计算后续各项。</li></ol>",
+      "text_en": "Identify the initial term, a 1 , a 1 , which is given as part of the formula. Identify the second term, a 2 , a 2 , which is given as part of the formula. To find the third term, substitute the initial term and the second term into the formula. Evaluate. Repeat until you have evaluated the n th n th term.",
+      "text_zh": "确定公式给出的首项 a 1 与第二项 a 2 。 利用递推关系依次计算后续各项。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the Terms of a Sequence Defined by a Recursive Formula</h4>",
+      "zh": "<h4>写出由递推公式定义的数列的各项</h4>",
+      "text_en": "Writing the Terms of a Sequence Defined by a Recursive Formula",
+      "text_zh": "写出由递推公式定义的数列的各项"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first six terms of the sequence defined by the recursive formula.</p>",
+      "zh": "<p>写出由该递推公式定义的数列的前六项。</p>",
+      "text_en": "Write the first six terms of the sequence defined by the recursive formula.",
+      "text_zh": "写出由该递推公式定义的数列的前六项。"
+    },
+    {
+      "id": "blk-00120",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the first 8 terms of the sequence defined by the recursive formula.</p>",
+      "zh": "<p>写出由该递推公式定义的数列的前 8 项。</p>",
+      "text_en": "Write the first 8 terms of the sequence defined by the recursive formula.",
+      "text_zh": "写出由该递推公式定义的数列的前 8 项。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using Factorial Notation</h3>",
+      "zh": "<h3>使用阶乘记号</h3>",
+      "text_en": "Using Factorial Notation",
+      "text_zh": "使用阶乘记号"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "p",
+      "en": "<p id=\"                  \">The formulas for some sequences include products of consecutive positive integers. <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> factorial</strong>, written as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> is the product of the positive integers from 1 to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> For example,</p>",
+      "zh": "<p>某些数列的公式包含连续正整数的乘积。<math display=\"inline\"><mi>n</mi></math> 的<span data-type=\"term\">阶乘</span>记作 <math display=\"inline\"><mi>n</mi><mo>!</mo></math>，是从 1 到 <math display=\"inline\"><mi>n</mi></math> 所有正整数的乘积；并约定 <math display=\"inline\"><mn>0</mn><mo>!</mo><mo>=</mo><mn>1</mn></math>。</p>",
+      "text_en": "The formulas for some sequences include products of consecutive positive integers. n n factorial , written as n ! , n ! , is the product of the positive integers from 1 to n . n . For example,",
+      "text_zh": "某些数列的公式包含连续正整数的乘积。 n 的 阶乘 记作 n ! ，是从 1 到 n 所有正整数的乘积；并约定 0 ! = 1 。"
+    },
+    {
+      "id": "blk-00122",
+      "tag": "p",
+      "en": "<p id=\"                  \">An example of formula containing a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">factorial</span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mo stretchy=\"     \">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>!</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mo stretchy=\"     \">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>!</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> The sixth term of the sequence can be found by substituting 6 for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>含阶乘的公式示例为 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>!</mo></math>。该数列第六项为 <math display=\"inline\"><msub><mi>a</mi><mn>6</mn></msub><mo>=</mo><mo>(</mo><mn>6</mn><mo>+</mo><mn>1</mn><mo>)</mo><mo>!</mo><mo>=</mo><mn>7</mn><mo>!</mo><mo>=</mo><mn>5040</mn></math>。</p>",
+      "text_en": "An example of formula containing a factorial is a n = ( n + 1 ) ! . a n = ( n + 1 ) ! . The sixth term of the sequence can be found by substituting 6 for n . n .",
+      "text_zh": "含阶乘的公式示例为 a n = ( n + 1 ) ! 。该数列第六项为 a 6 = ( 6 + 1 ) ! = 7 ! = 5040 。"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "p",
+      "en": "<p id=\"                  \">The factorial of any whole number <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span> We can therefore also think of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>5</mn><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>5</mn><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span> as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mn>5</mn><mo>⋅</mo><mn>4</mn><mo>!</mo><mtext>.</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mn>5</mn><mo>⋅</mo><mn>4</mn><mo>!</mo><mtext>.</mtext>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>任意整数 <math display=\"inline\"><mi>n</mi></math> 的阶乘满足 <math display=\"inline\"><mi>n</mi><mo>!</mo><mo>=</mo><mi>n</mi><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo><mo>!</mo></math>。因此也可把 <math display=\"inline\"><mn>5</mn><mo>!</mo></math> 看作 <math display=\"inline\"><mn>5</mn><mo>·</mo><mn>4</mn><mo>!</mo></math>，依此类推。</p>",
+      "text_en": "The factorial of any whole number n n is n ( n − 1 ) ! n ( n − 1 ) ! We can therefore also think of 5 ! 5 ! as 5 ⋅ 4 ! . 5 ⋅ 4 ! .",
+      "text_zh": "任意整数 n 的阶乘满足 n ! = n ( n − 1 ) ! 。因此也可把 5 ! 看作 5 · 4 ! ，依此类推。"
+    },
+    {
+      "id": "blk-00124",
+      "tag": "p",
+      "en": "<p id=\"                  \"><span data-type=\"    \" id=\"          \" group-by=\" \"><em data-effect=\"       \">n</em> factorial</span> is a mathematical operation that can be defined using a recursive formula. The factorial of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> denoted <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> is defined for a positive integer <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> as:</p>",
+      "zh": "<p><math display=\"inline\"><mi>n</mi></math> 的阶乘是可用递推公式定义的数学运算：<math display=\"inline\"><mn>0</mn><mo>!</mo><mo>=</mo><mn>1</mn></math>，且对 <math display=\"inline\"><mi>n</mi><mo>≥</mo><mn>1</mn></math> 有 <math display=\"inline\"><mi>n</mi><mo>!</mo><mo>=</mo><mi>n</mi><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo><mo>!</mo></math>。</p>",
+      "text_en": "n factorial is a mathematical operation that can be defined using a recursive formula. The factorial of n , n , denoted n ! , n ! , is defined for a positive integer n n as:",
+      "text_zh": "n 的阶乘是可用递推公式定义的数学运算： 0 ! = 1 ，且对 n ≥ 1 有 n ! = n ( n − 1 ) ! 。"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Can factorials always be found using a calculator?</strong></p>",
+      "zh": "<p>是否总能用计算器求阶乘？</p>",
+      "text_en": "Can factorials always be found using a calculator?",
+      "text_zh": "是否总能用计算器求阶乘？"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the Terms of a Sequence Using Factorials</h4>",
+      "zh": "<h4>用阶乘写出数列的各项</h4>",
+      "text_en": "Writing the Terms of a Sequence Using Factorials",
+      "text_zh": "用阶乘写出数列的各项"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00126",
+      "tag": "p",
+      "en": "<p id=\"                  \">Substitute <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> and so on in the formula.</p>",
+      "zh": "<p>将 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>1</mn></math>、<math display=\"inline\"><mi>n</mi><mo>=</mo><mn>2</mn></math> 等依次代入公式。</p>",
+      "text_en": "Substitute n = 1 , n = 2 , n = 1 , n = 2 , and so on in the formula.",
+      "text_zh": "将 n = 1 、 n = 2 等依次代入公式。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "p",
+      "en": "<p id=\"                  \"><a href=\"                                                                   \" class=\"                     \" aria-label=\"             \">Figure 7</a> shows the graph of the sequence. Notice that, since factorials grow very quickly, the presence of the factorial term in the denominator results in the denominator becoming much larger than the numerator as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> increases. This means the quotient gets smaller and, as the plot of the terms shows, the terms are decreasing and nearing zero.</p>",
+      "zh": "<p>图 7 给出了该数列的图像。注意阶乘增长极快，因此含阶乘的数列项会迅速变大。</p>",
+      "text_en": "Figure 7 shows the graph of the sequence. Notice that, since factorials grow very quickly, the presence of the factorial term in the denominator results in the denominator becoming much larger than the numerator as n n increases. This means the quotient gets smaller and, as the plot of the terms shows, the terms are decreasing and nearing zero.",
+      "text_zh": "图 7 给出了该数列的图像。注意阶乘增长极快，因此含阶乘的数列项会迅速变大。"
+    },
+    {
+      "id": "blk-00128",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access this online resource for additional instruction and practice with sequences.</p>",
+      "zh": "<p>访问以下在线资源，获得关于数列的更多讲解与练习。</p>",
+      "text_en": "Access this online resource for additional instruction and practice with sequences.",
+      "text_zh": "访问以下在线资源，获得关于数列的更多讲解与练习。"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "ul",
+      "en": "<ul id=\"                  \">\n<li><a href=\"                                   \" target=\"      \" rel=\"                 \" aria-label=\"                                 \">Finding Terms in a Sequence</a></li></ul>",
+      "zh": "<ul><li>求数列的项</li></ul>",
+      "text_en": "Finding Terms in a Sequence",
+      "text_zh": "求数列的项"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">13.1 Section Exercises</span></h3>",
+      "zh": "<h3>13.1 节习题</h3>",
+      "text_en": "13.1 Section Exercises",
+      "text_zh": "13.1 节习题"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4>代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00130",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the first four terms of the sequence.</p>",
+      "zh": "<p>对于以下习题，写出该数列的前四项。</p>",
+      "text_en": "For the following exercises, write the first four terms of the sequence.",
+      "text_zh": "对于以下习题，写出该数列的前四项。"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the first eight terms of the piecewise sequence.</p>",
+      "zh": "<p>对于以下习题，写出该分段数列的前八项。</p>",
+      "text_en": "For the following exercises, write the first eight terms of the piecewise sequence.",
+      "text_zh": "对于以下习题，写出该分段数列的前八项。"
+    },
+    {
+      "id": "blk-00132",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write an explicit formula for each sequence.</p>",
+      "zh": "<p>对于以下习题，写出每个数列的通项公式。</p>",
+      "text_en": "For the following exercises, write an explicit formula for each sequence.",
+      "text_zh": "对于以下习题，写出每个数列的通项公式。"
+    },
+    {
+      "id": "blk-00133",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the first five terms of the sequence.</p>",
+      "zh": "<p>对于以下习题，写出该数列的前五项。</p>",
+      "text_en": "For the following exercises, write the first five terms of the sequence.",
+      "text_zh": "对于以下习题，写出该数列的前五项。"
+    },
+    {
+      "id": "blk-00134",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the first eight terms of the sequence.</p>",
+      "zh": "<p>对于以下习题，写出该数列的前八项。</p>",
+      "text_en": "For the following exercises, write the first eight terms of the sequence.",
+      "text_zh": "对于以下习题，写出该数列的前八项。"
+    },
+    {
+      "id": "blk-00135",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write a recursive formula for each sequence.</p>",
+      "zh": "<p>对于以下习题，写出每个数列的递推公式。</p>",
+      "text_en": "For the following exercises, write a recursive formula for each sequence.",
+      "text_zh": "对于以下习题，写出每个数列的递推公式。"
+    },
+    {
+      "id": "blk-00136",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, evaluate the factorial.</p>",
+      "zh": "<p>对于以下习题，计算阶乘。</p>",
+      "text_en": "For the following exercises, evaluate the factorial.",
+      "text_zh": "对于以下习题，计算阶乘。"
+    },
+    {
+      "id": "blk-00137",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the first four terms of the sequence.</p>",
+      "zh": "<p>对于以下习题，写出该数列的前四项。</p>",
+      "text_en": "For the following exercises, write the first four terms of the sequence.",
+      "text_zh": "对于以下习题，写出该数列的前四项。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Graphical</h4>",
+      "zh": "<h4>图形题</h4>",
+      "text_en": "Graphical",
+      "text_zh": "图形题"
+    },
+    {
+      "id": "blk-00138",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, graph the first five terms of the indicated sequence</p>",
+      "zh": "<p>对于以下习题，画出所指数列的前五项。</p>",
+      "text_en": "For the following exercises, graph the first five terms of the indicated sequence",
+      "text_zh": "对于以下习题，画出所指数列的前五项。"
+    },
+    {
+      "id": "blk-00139",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write an explicit formula for the sequence using the first five points shown on the graph.</p>",
+      "zh": "<p>对于以下习题，根据图上所示的前五个点写出数列的通项公式。</p>",
+      "text_en": "For the following exercises, write an explicit formula for the sequence using the first five points shown on the graph.",
+      "text_zh": "对于以下习题，根据图上所示的前五个点写出数列的通项公式。"
+    },
+    {
+      "id": "blk-00140",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write a recursive formula for the sequence using the first five points shown on the graph.</p>",
+      "zh": "<p>对于以下习题，根据图上所示的前五个点写出数列的递推公式。</p>",
+      "text_en": "For the following exercises, write a recursive formula for the sequence using the first five points shown on the graph.",
+      "text_zh": "对于以下习题，根据图上所示的前五个点写出数列的递推公式。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Technology</h4>",
+      "zh": "<h4>技术题</h4>",
+      "text_en": "Technology",
+      "text_zh": "技术题"
+    },
+    {
+      "id": "blk-00141",
+      "tag": "p",
+      "en": "<p id=\"                  \">Follow these steps to evaluate a sequence defined recursively using a graphing calculator:</p>",
+      "zh": "<p>按下列步骤用图形计算器求递推定义的数列的各项：</p>",
+      "text_en": "Follow these steps to evaluate a sequence defined recursively using a graphing calculator:",
+      "text_zh": "按下列步骤用图形计算器求递推定义的数列的各项："
+    },
+    {
+      "id": "blk-00142",
+      "tag": "ul",
+      "en": "<ul id=\"                  \"><li>On the home screen, key in the value for the initial term <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> and press <strong>[ENTER]</strong>.</li>\n<li>Enter the recursive formula by keying in all numerical values given in the formula, along with the key strokes <strong>[2ND] ANS</strong> for the previous term <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mn>1</mn>\n   </mrow>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mn>1</mn>\n   </mrow>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> Press <strong>[ENTER]</strong>.</li>\n<li>Continue pressing <strong>[ENTER]</strong> to calculate the values for each successive term.</li></ul>",
+      "zh": "<ul id=\"                  \"><li>On the home screen, key in the value for the initial term <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> and press <strong>[ENTER]</strong>.</li>\n<li>Enter the recursive formula by keying in all numerical values given in the formula, along with the key strokes <strong>[2ND] ANS</strong> for the previous term <math display=\"      \"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>a</mi>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mn>1</mn>\n   </mrow>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <msub>\n   <mi>a</mi>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mn>1</mn>\n   </mrow>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> Press <strong>[ENTER]</strong>.</li>\n<li>Continue pressing <strong>[ENTER]</strong> to calculate the values for each successive term.</li></ul>",
+      "text_en": "On the home screen, key in the value for the initial term a 1 a 1 and press [ENTER] . Enter the recursive formula by keying in all numerical values given in the formula, along with the key strokes [2ND] ANS for the previous term a n − 1 . a n − 1 . Press [ENTER] . Continue pressing [ENTER] to calculate the values for each successive term.",
+      "text_zh": "On the home screen, key in the value for the initial term a 1 a 1 and press [ENTER] . Enter the recursive formula by keying in all numerical values given in the formula, along with the key strokes [2ND] ANS for the previous term a n − 1 . a n − 1 . Press [ENTER] . Continue pressing [ENTER] to calculate the values for each successive term."
+    },
+    {
+      "id": "blk-00143",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the steps above to find the indicated term or terms for the sequence.</p>",
+      "zh": "<p>对于以下习题，按上述步骤求数列的指定项。</p>",
+      "text_en": "For the following exercises, use the steps above to find the indicated term or terms for the sequence.",
+      "text_zh": "对于以下习题，按上述步骤求数列的指定项。"
+    },
+    {
+      "id": "blk-00144",
+      "tag": "p",
+      "en": "<p id=\"                  \">Follow these steps to evaluate a finite sequence defined by an explicit formula. Using a TI-84, do the following.</p>",
+      "zh": "<p>按下列步骤求由通项公式定义的有限数列的各项。使用 TI-84 时，操作如下：</p>",
+      "text_en": "Follow these steps to evaluate a finite sequence defined by an explicit formula. Using a TI-84, do the following.",
+      "text_zh": "按下列步骤求由通项公式定义的有限数列的各项。使用 TI-84 时，操作如下："
+    },
+    {
+      "id": "blk-00145",
+      "tag": "ul",
+      "en": "<ul id=\"                  \"><li>In the home screen, press <strong>[2ND] LIST</strong>.</li>\n<li>Scroll over to <strong>OPS</strong> and choose <strong>“seq(”</strong> from the dropdown list. Press <strong>[ENTER]</strong>.</li>\n<li>In the line headed <strong>“Expr:”</strong> type in the explicit formula, using the <math display=\"      \"><semantics><mrow>\n <mrow>\n <mo stretchy=\"     \">[</mo><mtext>X,T</mtext><mo>,</mo><mi>θ</mi><mo>,</mo><mi>n</mi><mo stretchy=\"     \">]</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mo stretchy=\"     \">[</mo><mtext>X,T</mtext><mo>,</mo><mi>θ</mi><mo>,</mo><mi>n</mi><mo stretchy=\"     \">]</mo>\n </mrow></annotation-xml></semantics></math> button for <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> </li>\n<li>In the line headed <strong>“Variable:”</strong> type in the variable used on the previous step.</li>\n<li>In the line headed <strong>“start:”</strong> key in the value of <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> that begins the sequence.</li>\n<li>In the line headed <strong>“end:”</strong> key in the value of <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> that ends the sequence.</li>\n<li>Press <strong>[ENTER]</strong> 3 times to return to the home screen. You will see the sequence syntax on the screen. Press <strong>[ENTER]</strong> to see the list of terms for the finite sequence defined. Use the right arrow key to scroll through the list of terms.</li></ul>",
+      "zh": "<ul id=\"                  \"><li>In the home screen, press <strong>[2ND] LIST</strong>.</li>\n<li>Scroll over to <strong>OPS</strong> and choose <strong>“seq(”</strong> from the dropdown list. Press <strong>[ENTER]</strong>.</li>\n<li>In the line headed <strong>“Expr:”</strong> type in the explicit formula, using the <math display=\"      \"><semantics><mrow>\n <mrow>\n <mo stretchy=\"     \">[</mo><mtext>X,T</mtext><mo>,</mo><mi>θ</mi><mo>,</mo><mi>n</mi><mo stretchy=\"     \">]</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mo stretchy=\"     \">[</mo><mtext>X,T</mtext><mo>,</mo><mi>θ</mi><mo>,</mo><mi>n</mi><mo stretchy=\"     \">]</mo>\n </mrow></annotation-xml></semantics></math> button for <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> </li>\n<li>In the line headed <strong>“Variable:”</strong> type in the variable used on the previous step.</li>\n<li>In the line headed <strong>“start:”</strong> key in the value of <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> that begins the sequence.</li>\n<li>In the line headed <strong>“end:”</strong> key in the value of <math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> that ends the sequence.</li>\n<li>Press <strong>[ENTER]</strong> 3 times to return to the home screen. You will see the sequence syntax on the screen. Press <strong>[ENTER]</strong> to see the list of terms for the finite sequence defined. Use the right arrow key to scroll through the list of terms.</li></ul>",
+      "text_en": "In the home screen, press [2ND] LIST . Scroll over to OPS and choose “seq(” from the dropdown list. Press [ENTER] . In the line headed “Expr:” type in the explicit formula, using the [ X,T , θ , n ] [ X,T , θ , n ] button for n n In the line headed “Variable:” type in the variable used on the previous step. In the line headed “start:” key in the value of n n that begins the sequence. In the line headed “end:” key in the value of n n that ends the sequence. Press [ENTER] 3 times to return to the home screen. You will see the sequence syntax on the screen. Press [ENTER] to see the list of terms for the finite sequence defined. Use the right arrow key to scroll through the list of terms.",
+      "text_zh": "In the home screen, press [2ND] LIST . Scroll over to OPS and choose “seq(” from the dropdown list. Press [ENTER] . In the line headed “Expr:” type in the explicit formula, using the [ X,T , θ , n ] [ X,T , θ , n ] button for n n In the line headed “Variable:” type in the variable used on the previous step. In the line headed “start:” key in the value of n n that begins the sequence. In the line headed “end:” key in the value of n n that ends the sequence. Press [ENTER] 3 times to return to the home screen. You will see the sequence syntax on the screen. Press [ENTER] to see the list of terms for the finite sequence defined. Use the right arrow key to scroll through the list of terms."
+    },
+    {
+      "id": "blk-00146",
+      "tag": "p",
+      "en": "<p id=\"                  \">Using a TI-83, do the following.</p>",
+      "zh": "<p>使用 TI-83 时，操作如下。</p>",
+      "text_en": "Using a TI-83, do the following.",
+      "text_zh": "使用 TI-83 时，操作如下。"
+    },
+    {
+      "id": "blk-00147",
+      "tag": "ul",
+      "en": "<ul id=\"                  \"><li>In the home screen, press <strong>[2ND] LIST</strong>.</li>\n<li>Scroll over to <strong>OPS</strong> and choose <strong>“seq(”</strong> from the dropdown list. Press <strong>[ENTER]</strong>.</li>\n<li>Enter the items in the order <strong>“Expr”</strong>, <strong>“Variable”</strong>, <strong>“start”</strong>, <strong>“end”</strong> separated by commas. See the instructions above for the description of each item.</li>\n<li>Press <strong>[ENTER]</strong> to see the list of terms for the finite sequence defined. Use the right arrow key to scroll through the list of terms.</li></ul>",
+      "zh": "<p>在主屏幕按 [2ND] LIST，滚动到 OPS，从下拉列表选择“seq(”，按 [ENTER] 查看有限数列各项列表，用右箭头键滚动浏览。</p>",
+      "text_en": "In the home screen, press [2ND] LIST . Scroll over to OPS and choose “seq(” from the dropdown list. Press [ENTER] . Enter the items in the order “Expr” , “Variable” , “start” , “end” separated by commas. See the instructions above for the description of each item. Press [ENTER] to see the list of terms for the finite sequence defined. Use the right arrow key to scroll through the list of terms.",
+      "text_zh": "在主屏幕按 [2ND] LIST，滚动到 OPS，从下拉列表选择“seq(”，按 [ENTER] 查看有限数列各项列表，用右箭头键滚动浏览。"
+    },
+    {
+      "id": "blk-00148",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the steps above to find the indicated terms for the sequence. Round to the nearest thousandth when necessary.</p>",
+      "zh": "<p>对于以下习题，按上述步骤求数列的指定项，并四舍五入到最近的整数。</p>",
+      "text_en": "For the following exercises, use the steps above to find the indicated terms for the sequence. Round to the nearest thousandth when necessary.",
+      "text_zh": "对于以下习题，按上述步骤求数列的指定项，并四舍五入到最近的整数。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4>拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    }
+  ]
+}

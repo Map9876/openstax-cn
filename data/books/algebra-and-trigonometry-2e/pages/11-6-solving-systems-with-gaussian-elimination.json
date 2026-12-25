@@ -1,0 +1,591 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "11-6-solving-systems-with-gaussian-elimination",
+  "title": {
+    "en": "11.6 Solving Systems with Gaussian Elimination",
+    "zh": "11.6 用高斯消元法解方程组"
+  },
+  "chapter": "",
+  "chapter_title": "11 Systems of Equations and Inequalities",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-6-solving-systems-with-gaussian-elimination",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-6-solving-systems-with-gaussian-elimination",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.6 Solving Systems with Gaussian Elimination</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.6 用高斯消元法解方程组</span></h2>",
+      "text_en": " 11.6 Solving Systems with Gaussian Elimination",
+      "text_zh": "11.6 用高斯消元法解方程组"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">11.6</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Solving Systems with Gaussian Elimination</span></h2>",
+      "zh": "<h2><span class=\"os-number\">11.6</span> <span class=\"os-text\">用高斯消元法解方程组</span></h2>",
+      "text_en": "11.6 Solving Systems with Gaussian Elimination",
+      "text_zh": "11.6 用高斯消元法解方程组"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p id=\"          \">在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00041",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Write the augmented matrix of a system of equations.</li>\n<li>Write the system of equations from an augmented matrix.</li>\n<li>Perform row operations on a matrix.</li>\n<li>Solve a system of linear equations using matrices.</li></ul>",
+      "zh": "<ul><li>写出方程组的增广矩阵。</li><li>由增广矩阵写出方程组。</li><li>对矩阵进行行变换。</li><li>用高斯消元法解方程组。</li></ul>",
+      "text_en": "Write the augmented matrix of a system of equations. Write the system of equations from an augmented matrix. Perform row operations on a matrix. Solve a system of linear equations using matrices.",
+      "text_zh": "写出方程组的增广矩阵。 由增广矩阵写出方程组。 对矩阵进行行变换。 用高斯消元法解方程组。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"                  \">Carl Friedrich <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Gauss</span> lived during the late 18th century and early 19th century, but he is still considered one of the most prolific mathematicians in history. His contributions to the science of mathematics and physics span fields such as algebra, number theory, analysis, differential geometry, astronomy, and optics, among others. His discoveries regarding matrix theory changed the way mathematicians have worked for the last two centuries.</p>",
+      "zh": "<p>卡尔·弗里德里希·高斯（Carl Friedrich Gauss）生活在 18 世纪末至 19 世纪初，但至今仍被公认为有史以来最伟大的数学家之一。他因《算术研究》（Disquisitiones Arithmeticae）和众多贡献而闻名，其中包括一种解线性方程组的方法，现称为高斯消元法。</p>",
+      "text_en": "Carl Friedrich Gauss lived during the late 18th century and early 19th century, but he is still considered one of the most prolific mathematicians in history. His contributions to the science of mathematics and physics span fields such as algebra, number theory, analysis, differential geometry, astronomy, and optics, among others. His discoveries regarding matrix theory changed the way mathematicians have worked for the last two centuries.",
+      "text_zh": "卡尔·弗里德里希·高斯（Carl Friedrich Gauss）生活在 18 世纪末至 19 世纪初，但至今仍被公认为有史以来最伟大的数学家之一。他因《算术研究》（Disquisitiones Arithmeticae）和众多贡献而闻名，其中包括一种解线性方程组的方法，现称为高斯消元法。"
+    },
+    {
+      "id": "blk-00042",
+      "tag": "p",
+      "en": "<p id=\"                  \">We first encountered Gaussian elimination in <a href=\"                                                \" aria-label=\"                                                \" data-page-slug=\"                                                \" data-page-uuid=\"                                    \" data-page-fragment=\"\">Systems of Linear Equations: Two Variables</a>. In this section, we will revisit this technique for solving systems, this time using matrices.</p>",
+      "zh": "<p>我们在《二元一次方程组》一节中首次遇到过高斯消元法。本节将用矩阵重新研究这一方法，并推广到更多变量与方程的情形。矩阵为处理方程组提供了紧凑而系统的表示方式。</p>",
+      "text_en": "We first encountered Gaussian elimination in Systems of Linear Equations: Two Variables . In this section, we will revisit this technique for solving systems, this time using matrices.",
+      "text_zh": "我们在《二元一次方程组》一节中首次遇到过高斯消元法。本节将用矩阵重新研究这一方法，并推广到更多变量与方程的情形。矩阵为处理方程组提供了紧凑而系统的表示方式。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Writing the Augmented Matrix of a System of Equations</h3>",
+      "zh": "<h3>写出方程组的增广矩阵</h3>",
+      "text_en": "Writing the Augmented Matrix of a System of Equations",
+      "text_zh": "写出方程组的增广矩阵"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "p",
+      "en": "<p id=\"                  \">A <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">matrix</span> can serve as a device for representing and solving a system of equations. To express a system in matrix form, we extract the coefficients of the variables and the constants, and these become the entries of the matrix. We use a vertical line to separate the coefficient entries from the constants, essentially replacing the equal signs. When a system is written in this form, we call it an <span data-type=\"    \" id=\"          \" group-by=\" \">augmented matrix</span>.</p>",
+      "zh": "<p>矩阵可以用来表示并求解方程组。要把方程组写成矩阵形式，需提取各变量的系数和常数项，并按原来的顺序排成列。增广矩阵由系数矩阵右侧添上常数列构成，中间用一条竖线隔开。</p>",
+      "text_en": "A matrix can serve as a device for representing and solving a system of equations. To express a system in matrix form, we extract the coefficients of the variables and the constants, and these become the entries of the matrix. We use a vertical line to separate the coefficient entries from the constants, essentially replacing the equal signs. When a system is written in this form, we call it an augmented matrix .",
+      "text_zh": "矩阵可以用来表示并求解方程组。要把方程组写成矩阵形式，需提取各变量的系数和常数项，并按原来的顺序排成列。增广矩阵由系数矩阵右侧添上常数列构成，中间用一条竖线隔开。"
+    },
+    {
+      "id": "blk-00044",
+      "tag": "p",
+      "en": "<p id=\"                  \">For example, consider the following <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span> system of equations.</p>",
+      "zh": "<p>例如，考虑下面的二元方程组：</p>",
+      "text_en": "For example, consider the following 2 × 2 2 × 2 system of equations.",
+      "text_zh": "例如，考虑下面的二元方程组："
+    },
+    {
+      "id": "blk-00045",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can write this system as an augmented matrix:</p>",
+      "zh": "<p>可将该方程组写成增广矩阵：</p>",
+      "text_en": "We can write this system as an augmented matrix:",
+      "text_zh": "可将该方程组写成增广矩阵："
+    },
+    {
+      "id": "blk-00046",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can also write a matrix containing just the coefficients. This is called the <span data-type=\"    \" id=\"          \" group-by=\" \">coefficient matrix</span>.</p>",
+      "zh": "<p>也可以只写出系数构成的矩阵，称为<span data-type=\"term\">系数矩阵</span>。</p>",
+      "text_en": "We can also write a matrix containing just the coefficients. This is called the coefficient matrix .",
+      "text_zh": "也可以只写出系数构成的矩阵，称为 系数矩阵 。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "p",
+      "en": "<p id=\"                  \">A three-by-three <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">system of equations</span> such as</p>",
+      "zh": "<p>如下的三元方程组</p>",
+      "text_en": "A three-by-three system of equations such as",
+      "text_zh": "如下的三元方程组"
+    },
+    {
+      "id": "blk-00048",
+      "tag": "p",
+      "en": "<p id=\"                  \">has a coefficient matrix</p>",
+      "zh": "<p>其系数矩阵为</p>",
+      "text_en": "has a coefficient matrix",
+      "text_zh": "其系数矩阵为"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "p",
+      "en": "<p id=\"                  \">and is represented by the augmented matrix</p>",
+      "zh": "<p>用增广矩阵表示为</p>",
+      "text_en": "and is represented by the augmented matrix",
+      "text_zh": "用增广矩阵表示为"
+    },
+    {
+      "id": "blk-00050",
+      "tag": "p",
+      "en": "<p id=\"                  \">Notice that the matrix is written so that the variables line up in their own columns: <em data-effect=\"       \">x</em>-terms go in the first column, <em data-effect=\"       \">y</em>-terms in the second column, and <em data-effect=\"       \">z</em>-terms in the third column. It is very important that each equation is written in standard form <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mi>z</mi><mo>=</mo><mi>d</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>+</mo><mi>c</mi><mi>z</mi><mo>=</mo><mi>d</mi>\n </mrow></annotation-xml></semantics></math></span> so that the variables line up. When there is a missing variable term in an equation, the coefficient is 0.</p>",
+      "zh": "<p>注意矩阵的写法使各变量在各自的列中对齐：含 <math display=\"inline\"><mi>x</mi></math> 的项在第一列，含 <math display=\"inline\"><mi>y</mi></math> 的项在第二列，含 <math display=\"inline\"><mi>z</mi></math> 的项在第三列，常数列在最右侧。竖线用来分隔系数与常数，与方程组中的等号作用类似。若某方程缺少某个变量，就在相应位置填 0。</p>",
+      "text_en": "Notice that the matrix is written so that the variables line up in their own columns: x -terms go in the first column, y -terms in the second column, and z -terms in the third column. It is very important that each equation is written in standard form a x + b y + c z = d a x + b y + c z = d so that the variables line up. When there is a missing variable term in an equation, the coefficient is 0.",
+      "text_zh": "注意矩阵的写法使各变量在各自的列中对齐：含 x 的项在第一列，含 y 的项在第二列，含 z 的项在第三列，常数列在最右侧。竖线用来分隔系数与常数，与方程组中的等号作用类似。若某方程缺少某个变量，就在相应位置填 0。"
+    },
+    {
+      "id": "dup-004",
+      "tag": "p",
+      "en": "<p id=\"             \"><strong>Given a system of equations, write an augmented matrix.</strong></p>",
+      "zh": "<p>给定方程组，写出其增广矩阵。</p>",
+      "text_en": "Given a system of equations, write an augmented matrix.",
+      "text_zh": "给定方程组，写出其增广矩阵。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Write the coefficients of the <em data-effect=\"       \">x</em>-terms as the numbers down the first column.</li>\n<li>Write the coefficients of the <em data-effect=\"       \">y</em>-terms as the numbers down the second column.</li>\n<li>If there are <em data-effect=\"       \">z</em>-terms, write the coefficients as the numbers down the third column.</li>\n<li>Draw a vertical line and write the constants to the right of the line.</li></ol>",
+      "zh": "<ol><li>将含 <math display=\"inline\"><mi>x</mi></math> 项的系数依次写为第一列。</li><li>将含 <math display=\"inline\"><mi>y</mi></math> 项的系数依次写为第二列。</li><li>将含 <math display=\"inline\"><mi>z</mi></math> 项的系数依次写为第三列。</li><li>用竖线分隔，在右侧写入常数列；若某位置缺少某项，则用 0 代替。</li></ol>",
+      "text_en": "Write the coefficients of the x -terms as the numbers down the first column. Write the coefficients of the y -terms as the numbers down the second column. If there are z -terms, write the coefficients as the numbers down the third column. Draw a vertical line and write the constants to the right of the line.",
+      "text_zh": "将含 x 项的系数依次写为第一列。 将含 y 项的系数依次写为第二列。 将含 z 项的系数依次写为第三列。 用竖线分隔，在右侧写入常数列；若某位置缺少某项，则用 0 代替。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the Augmented Matrix for a System of Equations</h4>",
+      "zh": "<h4>写出方程组的增广矩阵</h4>",
+      "text_en": "Writing the Augmented Matrix for a System of Equations",
+      "text_zh": "写出方程组的增广矩阵"
+    },
+    {
+      "id": "blk-00052",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the augmented matrix for the given system of equations.</p>",
+      "zh": "<p>写出给定方程组的增广矩阵。</p>",
+      "text_en": "Write the augmented matrix for the given system of equations.",
+      "text_zh": "写出给定方程组的增广矩阵。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the augmented matrix of the given system of equations.</p>",
+      "zh": "<p>写出给定方程组的增广矩阵。</p>",
+      "text_en": "Write the augmented matrix of the given system of equations.",
+      "text_zh": "写出给定方程组的增广矩阵。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Writing a System of Equations from an Augmented Matrix</h3>",
+      "zh": "<h3>由增广矩阵写出方程组</h3>",
+      "text_en": "Writing a System of Equations from an Augmented Matrix",
+      "text_zh": "由增广矩阵写出方程组"
+    },
+    {
+      "id": "blk-00054",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can use augmented matrices to help us solve systems of equations because they simplify operations when the systems are not encumbered by the variables. However, it is important to understand how to move back and forth between formats in order to make finding solutions smoother and more intuitive. Here, we will use the information in an augmented matrix to write the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">system of equations</span> in standard form.</p>",
+      "zh": "<p>可以用增广矩阵帮助求解方程组，因为当方程组规模较大时，矩阵能简化运算。增广矩阵的每一行对应一个方程，各列依次对应各变量系数与常数。竖线左侧是系数，右侧是常数，据此即可还原方程组。</p>",
+      "text_en": "We can use augmented matrices to help us solve systems of equations because they simplify operations when the systems are not encumbered by the variables. However, it is important to understand how to move back and forth between formats in order to make finding solutions smoother and more intuitive. Here, we will use the information in an augmented matrix to write the system of equations in standard form.",
+      "text_zh": "可以用增广矩阵帮助求解方程组，因为当方程组规模较大时，矩阵能简化运算。增广矩阵的每一行对应一个方程，各列依次对应各变量系数与常数。竖线左侧是系数，右侧是常数，据此即可还原方程组。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing a System of Equations from an Augmented Matrix Form</h4>",
+      "zh": "<h4>由增广矩阵形式写出方程组</h4>",
+      "text_en": "Writing a System of Equations from an Augmented Matrix Form",
+      "text_zh": "由增广矩阵形式写出方程组"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the system of equations from the augmented matrix.</p>",
+      "zh": "<p>由增广矩阵求出对应的方程组。</p>",
+      "text_en": "Find the system of equations from the augmented matrix.",
+      "text_zh": "由增广矩阵求出对应的方程组。"
+    },
+    {
+      "id": "blk-00056",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the system of equations from the augmented matrix.</p>",
+      "zh": "<p>由增广矩阵写出方程组。</p>",
+      "text_en": "Write the system of equations from the augmented matrix.",
+      "text_zh": "由增广矩阵写出方程组。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Performing Row Operations on a Matrix</h3>",
+      "zh": "<h3>对矩阵进行行变换</h3>",
+      "text_en": "Performing Row Operations on a Matrix",
+      "text_zh": "对矩阵进行行变换"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "p",
+      "en": "<p id=\"                  \">Now that we can write systems of equations in augmented matrix form, we will examine the various <span data-type=\"    \" id=\"          \" group-by=\" \">row operations</span> that can be performed on a matrix, such as addition, multiplication by a constant, and interchanging rows.</p>",
+      "zh": "<p>既然已经能把方程组写成增广矩阵形式，接下来考察求解时可用的各种行变换。行变换只改变矩阵的形式，不改变它所表示方程组的解。</p>",
+      "text_en": "Now that we can write systems of equations in augmented matrix form, we will examine the various row operations that can be performed on a matrix, such as addition, multiplication by a constant, and interchanging rows.",
+      "text_zh": "既然已经能把方程组写成增广矩阵形式，接下来考察求解时可用的各种行变换。行变换只改变矩阵的形式，不改变它所表示方程组的解。"
+    },
+    {
+      "id": "blk-00058",
+      "tag": "p",
+      "en": "<p id=\"                  \">Performing row operations on a matrix is the method we use for solving a system of equations. In order to solve the system of equations, we want to convert the matrix to <span data-type=\"    \" id=\"          \" group-by=\" \">row-echelon form</span>, in which there are ones down the <span data-type=\"    \" id=\"          \" group-by=\" \">main diagonal</span> from the upper left corner to the lower right corner, and zeros in every position below the main diagonal as shown.</p>",
+      "zh": "<p>对矩阵进行行变换是求解方程组的方法。为得到行阶梯形，可对增广矩阵施加行变换，直到主对角线上为 1、其下方为 0，然后回代求出各变量的值。</p>",
+      "text_en": "Performing row operations on a matrix is the method we use for solving a system of equations. In order to solve the system of equations, we want to convert the matrix to row-echelon form , in which there are ones down the main diagonal from the upper left corner to the lower right corner, and zeros in every position below the main diagonal as shown.",
+      "text_zh": "对矩阵进行行变换是求解方程组的方法。为得到行阶梯形，可对增广矩阵施加行变换，直到主对角线上为 1、其下方为 0，然后回代求出各变量的值。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "p",
+      "en": "<p id=\"                  \">We use row operations corresponding to equation operations to obtain a new matrix that is <span data-type=\"    \" id=\"          \" group-by=\" \">row-equivalent</span> in a simpler form. Here are the guidelines to obtaining row-echelon form.</p>",
+      "zh": "<p>我们使用与方程变换相对应的行变换，得到一个与原矩阵<span data-type=\"term\">行等价</span>的新矩阵，即两个方程组有相同的解集。行等价矩阵表示同一个方程组的不同写法。</p>",
+      "text_en": "We use row operations corresponding to equation operations to obtain a new matrix that is row-equivalent in a simpler form. Here are the guidelines to obtaining row-echelon form.",
+      "text_zh": "我们使用与方程变换相对应的行变换，得到一个与原矩阵 行等价 的新矩阵，即两个方程组有相同的解集。行等价矩阵表示同一个方程组的不同写法。"
+    },
+    {
+      "id": "blk-00060",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n<li>In any nonzero row, the first nonzero number is a 1. It is called a <em data-effect=\"       \">leading</em> 1.</li>\n<li>Any all-zero rows are placed at the bottom on the matrix.</li>\n<li>Any leading 1 is below and to the right of a previous leading 1.</li>\n<li>Any column containing a leading 1 has zeros in all other positions in the column.</li></ol>",
+      "zh": "<ol><li>任一非零行的第一个非零数是 1，称为<span data-type=\"term\">首 1</span>。</li><li>全零行都放在矩阵底部。</li><li>每一行的首 1 位于其上一行首 1 的右侧。</li><li>满足以上条件的矩阵称为处于<span data-type=\"term\">行阶梯形</span>。</li></ol>",
+      "text_en": "In any nonzero row, the first nonzero number is a 1. It is called a leading 1. Any all-zero rows are placed at the bottom on the matrix. Any leading 1 is below and to the right of a previous leading 1. Any column containing a leading 1 has zeros in all other positions in the column.",
+      "text_zh": "任一非零行的第一个非零数是 1，称为 首 1 。 全零行都放在矩阵底部。 每一行的首 1 位于其上一行首 1 的右侧。 满足以上条件的矩阵称为处于 行阶梯形 。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "p",
+      "en": "<p id=\"                  \">To solve a system of equations we can perform the following row operations to convert the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">coefficient matrix</span> to row-echelon form and do back-substitution to find the solution.</p>",
+      "zh": "<p>解方程组时，可进行下列行变换，将系数矩阵化为行阶梯形：</p>",
+      "text_en": "To solve a system of equations we can perform the following row operations to convert the coefficient matrix to row-echelon form and do back-substitution to find the solution.",
+      "text_zh": "解方程组时，可进行下列行变换，将系数矩阵化为行阶梯形："
+    },
+    {
+      "id": "blk-00062",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Interchange rows. (Notation: <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>R</mi>\n   <mi>i</mi>\n  </msub>\n  <mspace width=\"     \"></mspace><mo stretchy=\"     \">↔</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msub>\n   <mi>R</mi>\n   <mi>j</mi>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>R</mi>\n   <mi>i</mi>\n  </msub>\n  <mspace width=\"     \"></mspace><mo stretchy=\"     \">↔</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msub>\n   <mi>R</mi>\n   <mi>j</mi>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> )</li>\n<li>Multiply a row by a constant. (Notation: <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>c</mi><msub>\n   <mi>R</mi>\n   <mi>i</mi>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>c</mi><msub>\n   <mi>R</mi>\n   <mi>i</mi>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> )</li>\n<li>Add the product of a row multiplied by a constant to another row. (Notation: <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>R</mi>\n   <mi>i</mi>\n  </msub>\n  <mo>+</mo><mi>c</mi><msub>\n   <mi>R</mi>\n   <mi>j</mi>\n  </msub>\n  <mo stretchy=\"     \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>R</mi>\n   <mi>i</mi>\n  </msub>\n  <mo>+</mo><mi>c</mi><msub>\n   <mi>R</mi>\n   <mi>j</mi>\n  </msub>\n  <mo stretchy=\"     \">)</mo>\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>交换两行。（记号：<math display=\"inline\"><msub><mi>R</mi><mi>i</mi></msub><mo>↔</mo><msub><mi>R</mi><mi>j</mi></msub></math>）</li><li>用非零常数乘某一行。（记号：<math display=\"inline\"><mi>c</mi><msub><mi>R</mi><mi>i</mi></msub></math>）</li><li>把某一行的倍数加到另一行。（记号：<math display=\"inline\"><mi>c</mi><msub><mi>R</mi><mi>i</mi></msub><mo>+</mo><msub><mi>R</mi><mi>j</mi></msub></math>）</li></ol>",
+      "text_en": "Interchange rows. (Notation: R i ↔ R j R i ↔ R j ) Multiply a row by a constant. (Notation: c R i c R i ) Add the product of a row multiplied by a constant to another row. (Notation: R i + c R j ) R i + c R j )",
+      "text_zh": "交换两行。（记号： R i ↔ R j ） 用非零常数乘某一行。（记号： c R i ） 把某一行的倍数加到另一行。（记号： c R i + R j ）"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"                  \">Each of the row operations corresponds to the operations we have already learned to solve systems of equations in three variables. With these operations, there are some key moves that will quickly achieve the goal of writing a matrix in row-echelon form. To obtain a matrix in row-echelon form for finding solutions, we use Gaussian elimination, a method that uses row operations to obtain a 1 as the first entry so that row 1 can be used to convert the remaining rows.</p>",
+      "zh": "<p>每一种行变换都对应我们已学过的方程变换：交换两个方程、用非零数乘一个方程、把一个方程的倍数加到另一个方程上。这些操作都不会改变方程组的解。</p>",
+      "text_en": "Each of the row operations corresponds to the operations we have already learned to solve systems of equations in three variables. With these operations, there are some key moves that will quickly achieve the goal of writing a matrix in row-echelon form. To obtain a matrix in row-echelon form for finding solutions, we use Gaussian elimination, a method that uses row operations to obtain a 1 as the first entry so that row 1 can be used to convert the remaining rows.",
+      "text_zh": "每一种行变换都对应我们已学过的方程变换：交换两个方程、用非零数乘一个方程、把一个方程的倍数加到另一个方程上。这些操作都不会改变方程组的解。"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \">Gaussian elimination</span> method refers to a strategy used to obtain the row-echelon form of a matrix. The goal is to write matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>A</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>A</mi>\n </mrow></annotation-xml></semantics></math></span> with the number 1 as the entry down the main diagonal and have all zeros below.</p>",
+      "zh": "<p>高斯消元法指获得矩阵行阶梯形的策略。目标是用行变换在主对角线上产生 1，并把其下方元素化为 0。化为行阶梯形后，再从最下面的方程开始回代，依次求出各变量。</p>",
+      "text_en": "The Gaussian elimination method refers to a strategy used to obtain the row-echelon form of a matrix. The goal is to write matrix A A with the number 1 as the entry down the main diagonal and have all zeros below.",
+      "text_zh": "高斯消元法指获得矩阵行阶梯形的策略。目标是用行变换在主对角线上产生 1，并把其下方元素化为 0。化为行阶梯形后，再从最下面的方程开始回代，依次求出各变量。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given an augmented matrix, perform row operations to achieve row-echelon form.</strong></p>",
+      "zh": "<p>给定增广矩阵，进行行变换使其达到行阶梯形。</p>",
+      "text_en": "Given an augmented matrix, perform row operations to achieve row-echelon form.",
+      "text_zh": "给定增广矩阵，进行行变换使其达到行阶梯形。"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n<li>The first equation should have a leading coefficient of 1. Interchange rows or multiply by a constant, if necessary.</li>\n<li>Use row operations to obtain zeros down the first column below the first entry of 1.</li>\n<li>Use row operations to obtain a 1 in row 2, column 2.</li>\n<li>Use row operations to obtain zeros down column 2, below the entry of 1.</li>\n<li>Use row operations to obtain a 1 in row 3, column 3.</li>\n<li>Continue this process for all rows until there is a 1 in every entry down the main diagonal and there are only zeros below.</li>\n<li>If any rows contain all zeros, place them at the bottom.</li></ol>",
+      "zh": "<ol><li>第一个方程的首项系数应为 1；必要时交换两行或乘以常数。</li><li>用行变换把第一列中首 1 下方的元素都化为 0。</li><li>对第二个方程重复上述过程，使其首项系数为 1，并消去其下方元素。</li><li>继续该过程，直到矩阵呈行阶梯形。</li></ol>",
+      "text_en": "The first equation should have a leading coefficient of 1. Interchange rows or multiply by a constant, if necessary. Use row operations to obtain zeros down the first column below the first entry of 1. Use row operations to obtain a 1 in row 2, column 2. Use row operations to obtain zeros down column 2, below the entry of 1. Use row operations to obtain a 1 in row 3, column 3. Continue this process for all rows until there is a 1 in every entry down the main diagonal and there are only zeros below. If any rows contain all zeros, place them at the bottom.",
+      "text_zh": "第一个方程的首项系数应为 1；必要时交换两行或乘以常数。 用行变换把第一列中首 1 下方的元素都化为 0。 对第二个方程重复上述过程，使其首项系数为 1，并消去其下方元素。 继续该过程，直到矩阵呈行阶梯形。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving a <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math> System by Gaussian Elimination</h4>",
+      "zh": "<h4>用高斯消元法解 2 × 2 方程组</h4>",
+      "text_en": "Solving a 2 × 2 2 × 2 System by Gaussian Elimination",
+      "text_zh": "用高斯消元法解 2 × 2 方程组"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the given system by Gaussian elimination.</p>",
+      "zh": "<p>用高斯消元法解给定方程组。</p>",
+      "text_en": "Solve the given system by Gaussian elimination.",
+      "text_zh": "用高斯消元法解给定方程组。"
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the given system by Gaussian elimination.</p>",
+      "zh": "<p>用高斯消元法解给定方程组。</p>",
+      "text_en": "Solve the given system by Gaussian elimination.",
+      "text_zh": "用高斯消元法解给定方程组。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using Gaussian Elimination to Solve a System of Equations</h4>",
+      "zh": "<h4>用高斯消元法解方程组</h4>",
+      "text_en": "Using Gaussian Elimination to Solve a System of Equations",
+      "text_zh": "用高斯消元法解方程组"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "p",
+      "en": "<p id=\"                  \">Use <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Gaussian elimination</span> to solve the given <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span>\n<span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">system of equations</span>.</p>",
+      "zh": "<p>用高斯消元法解给定的 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 方程组。</p>",
+      "text_en": "Use Gaussian elimination to solve the given 2 × 2 2 × 2 system of equations .",
+      "text_zh": "用高斯消元法解给定的 2 × 2 方程组。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving a Dependent System</h4>",
+      "zh": "<h4>解依赖方程组</h4>",
+      "text_en": "Solving a Dependent System",
+      "text_zh": "解依赖方程组"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the system of equations.</p>",
+      "zh": "<p>解方程组。</p>",
+      "text_en": "Solve the system of equations.",
+      "text_zh": "解方程组。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Performing Row Operations on a 3×3 Augmented Matrix to Obtain Row-Echelon Form</h4>",
+      "zh": "<h4>对 3×3 增广矩阵进行行变换以得到行阶梯形</h4>",
+      "text_en": "Performing Row Operations on a 3×3 Augmented Matrix to Obtain Row-Echelon Form",
+      "text_zh": "对 3×3 增广矩阵进行行变换以得到行阶梯形"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"                  \">Perform row operations on the given matrix to obtain row-echelon form.</p>",
+      "zh": "<p>对给定矩阵进行行变换，得到行阶梯形。</p>",
+      "text_en": "Perform row operations on the given matrix to obtain row-echelon form.",
+      "text_zh": "对给定矩阵进行行变换，得到行阶梯形。"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write the system of equations in row-echelon form.</p>",
+      "zh": "<p>将方程组写成行阶梯形。</p>",
+      "text_en": "Write the system of equations in row-echelon form.",
+      "text_zh": "将方程组写成行阶梯形。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Solving a System of Linear Equations Using Matrices</h3>",
+      "zh": "<h3>用矩阵解线性方程组</h3>",
+      "text_en": "Solving a System of Linear Equations Using Matrices",
+      "text_zh": "用矩阵解线性方程组"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \">We have seen how to write a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">system of equations</span> with an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">augmented matrix</span>, and then how to use row operations and back-substitution to obtain <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">row-echelon form</span>. Now, we will take row-echelon form a step farther to solve a 3 by 3 system of linear equations. The general idea is to eliminate all but one variable using row operations and then back-substitute to solve for the other variables.</p>",
+      "zh": "<p>我们已经看到如何把方程组写成增广矩阵，以及如何用行变换把它化为行阶梯形并回代求解。下面把同样的步骤应用于三元及更多元的方程组，并讨论解的种类：唯一解、无解或无穷多解。</p>",
+      "text_en": "We have seen how to write a system of equations with an augmented matrix , and then how to use row operations and back-substitution to obtain row-echelon form . Now, we will take row-echelon form a step farther to solve a 3 by 3 system of linear equations. The general idea is to eliminate all but one variable using row operations and then back-substitute to solve for the other variables.",
+      "text_zh": "我们已经看到如何把方程组写成增广矩阵，以及如何用行变换把它化为行阶梯形并回代求解。下面把同样的步骤应用于三元及更多元的方程组，并讨论解的种类：唯一解、无解或无穷多解。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving a System of Linear Equations Using Matrices</h4>",
+      "zh": "<h4>用矩阵解线性方程组</h4>",
+      "text_en": "Solving a System of Linear Equations Using Matrices",
+      "text_zh": "用矩阵解线性方程组"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the system of linear equations using matrices.</p>",
+      "zh": "<p>用矩阵解线性方程组。</p>",
+      "text_en": "Solve the system of linear equations using matrices.",
+      "text_zh": "用矩阵解线性方程组。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving a Dependent System of Linear Equations Using Matrices</h4>",
+      "zh": "<h4>用矩阵解依赖线性方程组</h4>",
+      "text_en": "Solving a Dependent System of Linear Equations Using Matrices",
+      "text_zh": "用矩阵解依赖线性方程组"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the following system of linear equations using matrices.</p>",
+      "zh": "<p>用矩阵解下列线性方程组。</p>",
+      "text_en": "Solve the following system of linear equations using matrices.",
+      "text_zh": "用矩阵解下列线性方程组。"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the system using matrices.</p>",
+      "zh": "<p>用矩阵解方程组。</p>",
+      "text_en": "Solve the system using matrices.",
+      "text_zh": "用矩阵解方程组。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p id=\"             \"><strong>Can any system of linear equations be solved by Gaussian elimination?</strong></p>",
+      "zh": "<p>是否任何线性方程组都能用高斯消元法求解？</p>",
+      "text_en": "Can any system of linear equations be solved by Gaussian elimination?",
+      "text_zh": "是否任何线性方程组都能用高斯消元法求解？"
+    },
+    {
+      "id": "blk-00078",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given a system of equations, solve with matrices using a calculator.</strong></p>",
+      "zh": "<p>给定方程组，用计算器借助矩阵求解。</p>",
+      "text_en": "Given a system of equations, solve with matrices using a calculator.",
+      "text_zh": "给定方程组，用计算器借助矩阵求解。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Save the augmented matrix as a matrix variable <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">[</mo><mi>A</mi><mo stretchy=\"     \">]</mo><mo>,</mo><mspace width=\"     \"></mspace><mo stretchy=\"     \">[</mo><mi>B</mi><mo stretchy=\"     \">]</mo><mo>,</mo><mspace width=\"     \"></mspace><mo stretchy=\"     \">[</mo><mi>C</mi><mo stretchy=\"     \">]</mo><mtext>,</mtext><mo>&nbsp;</mo><mo>…</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">[</mo><mi>A</mi><mo stretchy=\"     \">]</mo><mo>,</mo><mspace width=\"     \"></mspace><mo stretchy=\"     \">[</mo><mi>B</mi><mo stretchy=\"     \">]</mo><mo>,</mo><mspace width=\"     \"></mspace><mo stretchy=\"     \">[</mo><mi>C</mi><mo stretchy=\"     \">]</mo><mtext>,</mtext><mo>&nbsp;</mo><mo>…</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li>Use the <strong>ref(</strong> function in the calculator, calling up each matrix variable as needed.</li></ol>",
+      "zh": "<ol><li>将增广矩阵保存为矩阵变量 <math display=\"inline\"><mo>[</mo><mi>A</mi><mo>]</mo><mo>,</mo><mo>[</mo><mi>B</mi><mo>]</mo><mo>,</mo><mo>[</mo><mi>C</mi><mo>]</mo><mo>,</mo><mo>…</mo></math>。</li><li>在计算器菜单中选择行阶梯形（ref）或简化行阶梯形（rref）命令，对增广矩阵运算，得到解。</li></ol>",
+      "text_en": "Save the augmented matrix as a matrix variable [ A ] , [ B ] , [ C ] , &nbsp; … . [ A ] , [ B ] , [ C ] , &nbsp; … . Use the ref( function in the calculator, calling up each matrix variable as needed.",
+      "text_zh": "将增广矩阵保存为矩阵变量 [ A ] , [ B ] , [ C ] , … 。 在计算器菜单中选择行阶梯形（ref）或简化行阶梯形（rref）命令，对增广矩阵运算，得到解。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving Systems of Equations with Matrices Using a Calculator</h4>",
+      "zh": "<h4>用计算器借助矩阵解方程组</h4>",
+      "text_en": "Solving Systems of Equations with Matrices Using a Calculator",
+      "text_zh": "用计算器借助矩阵解方程组"
+    },
+    {
+      "id": "blk-00080",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the system of equations.</p>",
+      "zh": "<p>解方程组。</p>",
+      "text_en": "Solve the system of equations.",
+      "text_zh": "解方程组。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Applying 2 × 2 Matrices to Finance</h4>",
+      "zh": "<h4>2 × 2 矩阵在金融中的应用</h4>",
+      "text_en": "Applying 2 × 2 Matrices to Finance",
+      "text_zh": "2 × 2 矩阵在金融中的应用"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Applying 3 × 3 Matrices to Finance</h4>",
+      "zh": "<h4>3 × 3 矩阵在金融中的应用</h4>",
+      "text_en": "Applying 3 × 3 Matrices to Finance",
+      "text_zh": "3 × 3 矩阵在金融中的应用"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access these online resources for additional instruction and practice with solving systems of linear equations using Gaussian elimination.</p>",
+      "zh": "<p>访问以下在线资源，获得关于用矩阵解线性方程组的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with solving systems of linear equations using Gaussian elimination.",
+      "text_zh": "访问以下在线资源，获得关于用矩阵解线性方程组的更多讲解与练习。"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "ul",
+      "en": "<ul id=\"                  \">\n<li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                                                               \">Solve a System of Two Equations Using an Augmented Matrix</a></li>\n<li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                                                                 \">Solve a System of Three Equations Using an Augmented Matrix</a></li>\n<li><a href=\"                                 \" target=\"      \" rel=\"                 \" aria-label=\"                                          \">Augmented Matrices on the Calculator</a></li></ul>",
+      "zh": "<ul><li>用增广矩阵解二元方程组</li><li>用增广矩阵解三元方程组</li><li>用高斯消元法解方程组</li><li>矩阵与行变换</li></ul>",
+      "text_en": "Solve a System of Two Equations Using an Augmented Matrix Solve a System of Three Equations Using an Augmented Matrix Augmented Matrices on the Calculator",
+      "text_zh": "用增广矩阵解二元方程组 用增广矩阵解三元方程组 用高斯消元法解方程组 矩阵与行变换"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">11.6 Section Exercises</span></h3>",
+      "zh": "<h3>11.6 节习题</h3>",
+      "text_en": "11.6 Section Exercises",
+      "text_zh": "11.6 节习题"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4>代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the augmented matrix for the linear system.</p>",
+      "zh": "<p>对于以下习题，写出该线性方程组的增广矩阵。</p>",
+      "text_en": "For the following exercises, write the augmented matrix for the linear system.",
+      "text_zh": "对于以下习题，写出该线性方程组的增广矩阵。"
+    },
+    {
+      "id": "blk-00084",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the linear system from the augmented matrix.</p>",
+      "zh": "<p>对于以下习题，由增广矩阵写出对应的线性方程组。</p>",
+      "text_en": "For the following exercises, write the linear system from the augmented matrix.",
+      "text_zh": "对于以下习题，由增广矩阵写出对应的线性方程组。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, solve the system by Gaussian elimination.</p>",
+      "zh": "<p>对于以下习题，用高斯消元法解方程组。</p>",
+      "text_en": "For the following exercises, solve the system by Gaussian elimination.",
+      "text_zh": "对于以下习题，用高斯消元法解方程组。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4>拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00086",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use Gaussian elimination to solve the system.</p>",
+      "zh": "<p>对于以下习题，用高斯消元法解方程组。</p>",
+      "text_en": "For the following exercises, use Gaussian elimination to solve the system.",
+      "text_zh": "对于以下习题，用高斯消元法解方程组。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Real-World Applications</h4>",
+      "zh": "<h4>实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, set up the augmented matrix that describes the situation, and solve for the desired solution.</p>",
+      "zh": "<p>对于以下习题，建立描述该情境的增广矩阵，并求出所需数量。</p>",
+      "text_en": "For the following exercises, set up the augmented matrix that describes the situation, and solve for the desired solution.",
+      "text_zh": "对于以下习题，建立描述该情境的增广矩阵，并求出所需数量。"
+    }
+  ]
+}

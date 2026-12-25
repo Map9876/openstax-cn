@@ -1,0 +1,567 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "13-6-binomial-theorem",
+  "title": {
+    "en": "13.6 Binomial Theorem",
+    "zh": "13.6 二项式定理"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-6-binomial-theorem",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-6-binomial-theorem",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.6 Binomial Theorem</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.6 二项式定理</span></h2>",
+      "text_en": " 13.6 Binomial Theorem",
+      "text_zh": "13.6 二项式定理"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">13.6</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Binomial Theorem</span></h2>",
+      "zh": "<h2><span class=\"os-number\">13.6</span> <span class=\"os-text\">二项式定理</span></h2>",
+      "text_en": "13.6 Binomial Theorem",
+      "text_zh": "13.6 二项式定理"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00031",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Apply the Binomial Theorem.</li></ul>",
+      "zh": "<ul><li>应用二项式定理。</li></ul>",
+      "text_en": "Apply the Binomial Theorem.",
+      "text_zh": "应用二项式定理。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"                  \">A polynomial with two terms is called a binomial. We have already learned to multiply binomials and to raise binomials to powers, but raising a binomial to a high power can be tedious and time-consuming. In this section, we will discuss a shortcut that will allow us to find <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math></span> without multiplying the binomial by itself <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> times.</p>",
+      "zh": "<p>含两项的多项式称为<span data-type=\"term\">二项式</span>。我们已经学过二项式相乘与二项式的较小正整数次幂。本节学习如何高效地展开任意正整数次幂 <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mi>n</mi></msup></math>，无需逐次相乘。</p>",
+      "text_en": "A polynomial with two terms is called a binomial. We have already learned to multiply binomials and to raise binomials to powers, but raising a binomial to a high power can be tedious and time-consuming. In this section, we will discuss a shortcut that will allow us to find ( x + y ) n ( x + y ) n without multiplying the binomial by itself n n times.",
+      "text_zh": "含两项的多项式称为 二项式 。我们已经学过二项式相乘与二项式的较小正整数次幂。本节学习如何高效地展开任意正整数次幂 ( x + y ) n ，无需逐次相乘。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Identifying Binomial Coefficients</h3>",
+      "zh": "<h3>识别二项式系数</h3>",
+      "text_en": "Identifying Binomial Coefficients",
+      "text_zh": "识别二项式系数"
+    },
+    {
+      "id": "blk-00032",
+      "tag": "p",
+      "en": "<p id=\"                  \">In <a href=\"                        \" aria-label=\"                         \" data-page-slug=\"                        \" data-page-uuid=\"                                    \" data-page-fragment=\"\">Counting Principles</a>, we studied <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">combinations</span>. In the shortcut to finding <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"    \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"    \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"    \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"    \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we will need to use combinations to find the coefficients that will appear in the expansion of the binomial. In this case, we use the notation <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow></annotation-xml></semantics></math></span> instead of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"     \">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>C</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"     \">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> but it can be calculated in the same way. So</p>",
+      "zh": "<p id=\"                  \">In <a href=\"                        \" aria-label=\"                         \" data-page-slug=\"                        \" data-page-uuid=\"                                    \" data-page-fragment=\"\">Counting Principles</a>, we studied <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">combinations</span>. In the shortcut to finding <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"    \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"    \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"    \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"    \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we will need to use combinations to find the coefficients that will appear in the expansion of the binomial. In this case, we use the notation <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow></annotation-xml></semantics></math></span> instead of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"     \">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>C</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"     \">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> but it can be calculated in the same way. So</p>",
+      "text_en": "In Counting Principles , we studied combinations . In the shortcut to finding ( x + y ) n , ( x + y ) n , we will need to use combinations to find the coefficients that will appear in the expansion of the binomial. In this case, we use the notation ( n r ) ( n r ) instead of C ( n , r ) , C ( n , r ) , but it can be calculated in the same way. So",
+      "text_zh": "In Counting Principles , we studied combinations . In the shortcut to finding ( x + y ) n , ( x + y ) n , we will need to use combinations to find the coefficients that will appear in the expansion of the binomial. In this case, we use the notation ( n r ) ( n r ) instead of C ( n , r ) , C ( n , r ) , but it can be calculated in the same way. So"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "p",
+      "en": "<p id=\"                  \">The combination <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow></annotation-xml></semantics></math></span> is called a <strong>binomial coefficient</strong>. An example of a binomial coefficient is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mn>5</mn>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mn>2</mn>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo><mo>=</mo><mi>C</mi><mo stretchy=\"     \">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo><mo>=</mo><mn>10.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mn>5</mn>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mn>2</mn>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo><mo>=</mo><mi>C</mi><mo stretchy=\"     \">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo><mo>=</mo><mn>10.</mn>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">The combination <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mi>n</mi>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mi>r</mi>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo>\n </mrow></annotation-xml></semantics></math></span> is called a <strong>binomial coefficient</strong>. An example of a binomial coefficient is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mn>5</mn>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mn>2</mn>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo><mo>=</mo><mi>C</mi><mo stretchy=\"     \">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo><mo>=</mo><mn>10.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"    \">(</mo><mtable>\n   <mtr>\n    <mtd>\n     <mn>5</mn>\n    </mtd>\n   </mtr>\n   <mtr>\n    <mtd>\n     <mn>2</mn>\n    </mtd>\n   </mtr>\n\n  </mtable><mo stretchy=\"    \">)</mo><mo>=</mo><mi>C</mi><mo stretchy=\"     \">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo><mo>=</mo><mn>10.</mn>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "The combination ( n r ) ( n r ) is called a binomial coefficient . An example of a binomial coefficient is ( 5 2 ) = C ( 5 , 2 ) = 10. ( 5 2 ) = C ( 5 , 2 ) = 10.",
+      "text_zh": "The combination ( n r ) ( n r ) is called a binomial coefficient . An example of a binomial coefficient is ( 5 2 ) = C ( 5 , 2 ) = 10. ( 5 2 ) = C ( 5 , 2 ) = 10."
+    },
+    {
+      "id": "blk-00034",
+      "tag": "p",
+      "en": "<p id=\"                  \">If <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span> are integers greater than or equal to 0 with <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>≥</mo><mi>r</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>≥</mo><mi>r</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> then the <span data-type=\"    \" id=\"          \" group-by=\" \">binomial coefficient </span> is</p>",
+      "zh": "<p>若 <math display=\"inline\"><mi>n</mi></math> 与 <math display=\"inline\"><mi>r</mi></math> 为满足 <math display=\"inline\"><mi>n</mi><mo>≥</mo><mi>r</mi><mo>≥</mo><mn>0</mn></math> 的整数，则二项式系数定义为</p>",
+      "text_en": "If n n and r r are integers greater than or equal to 0 with n ≥ r , n ≥ r , then the binomial coefficient is",
+      "text_zh": "若 n 与 r 为满足 n ≥ r ≥ 0 的整数，则二项式系数定义为"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Is a binomial coefficient always a whole number?</strong></p>",
+      "zh": "<p>二项式系数总是整数吗？</p>",
+      "text_en": "Is a binomial coefficient always a whole number?",
+      "text_zh": "二项式系数总是整数吗？"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding Binomial Coefficients</h4>",
+      "zh": "<h4>求二项式系数</h4>",
+      "text_en": "Finding Binomial Coefficients",
+      "text_zh": "求二项式系数"
+    },
+    {
+      "id": "blk-00036",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find each binomial coefficient.</p>",
+      "zh": "<p>求下列各二项式系数。</p>",
+      "text_en": "Find each binomial coefficient.",
+      "text_zh": "求下列各二项式系数。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>2</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>2</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓒ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>7</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>7</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mo>(</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>)</mo></math>　ⓑ <math display=\"inline\"><mo>(</mo><mfrac><mn>9</mn><mn>2</mn></mfrac><mo>)</mo></math>　ⓒ <math display=\"inline\"><mo>(</mo><mfrac><mn>9</mn><mn>7</mn></mfrac><mo>)</mo></math></li></ol>",
+      "text_en": "ⓐ ( 5 3 ) ( 5 3 ) ⓑ ( 9 2 ) ( 9 2 ) ⓒ ( 9 7 ) ( 9 7 )",
+      "text_zh": "ⓐ ( 5 3 ) ⓑ ( 9 2 ) ⓒ ( 9 7 )"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00038",
+      "tag": "p",
+      "en": "<p id=\"                  \">Use the formula to calculate each binomial coefficient. You can also use the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n   <mi>n</mi>\n  <msub>\n   <mi>C</mi>\n   <mi>r</mi>\n  </msub>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n   <mi>n</mi>\n  <msub>\n   <mi>C</mi>\n   <mi>r</mi>\n  </msub>\n </mrow></annotation-xml></semantics></math></span> function on your calculator.</p>",
+      "zh": "<p>用公式计算各二项式系数，也可使用计算器上的 <math display=\"inline\"><mi>n</mi><msub><mi>C</mi><mi>r</mi></msub></math> 功能。</p>",
+      "text_en": "Use the formula to calculate each binomial coefficient. You can also use the n C r n C r function on your calculator.",
+      "text_zh": "用公式计算各二项式系数，也可使用计算器上的 n C r 功能。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mo stretchy=\"     \">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mn>2</mn><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mo stretchy=\"     \">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mn>2</mn><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>2</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mo stretchy=\"     \">(</mo><mn>9</mn><mo>−</mo><mn>2</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mn>7</mn><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>36</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>2</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mo stretchy=\"     \">(</mo><mn>9</mn><mo>−</mo><mn>2</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mn>7</mn><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>36</mn>\n </mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓒ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>7</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>7</mn><mo>!</mo><mo stretchy=\"     \">(</mo><mn>9</mn><mo>−</mo><mn>7</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>7</mn><mo>!</mo><mn>2</mn><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>36</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>9</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>7</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>7</mn><mo>!</mo><mo stretchy=\"     \">(</mo><mn>9</mn><mo>−</mo><mn>7</mn><mo stretchy=\"     \">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mrow>\n    <mn>9</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>7</mn><mo>!</mo><mn>2</mn><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>36</mn>\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mo>(</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mrow><mn>5</mn><mo>!</mo></mrow><mrow><mn>3</mn><mo>!</mo><mo>(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mn>10</mn></math>　ⓑ <math display=\"inline\"><mo>(</mo><mfrac><mn>9</mn><mn>2</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mrow><mn>9</mn><mo>!</mo></mrow><mrow><mn>2</mn><mo>!</mo><mo>(</mo><mn>9</mn><mo>−</mo><mn>2</mn><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mn>36</mn></math>　ⓒ <math display=\"inline\"><mo>(</mo><mfrac><mn>9</mn><mn>7</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mrow><mn>9</mn><mo>!</mo></mrow><mrow><mn>7</mn><mo>!</mo><mo>(</mo><mn>9</mn><mo>−</mo><mn>7</mn><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mn>36</mn></math></li></ol>",
+      "text_en": "ⓐ ( 5 3 ) = 5 ! 3 ! ( 5 − 3 ) ! = 5 ⋅ 4 ⋅ 3 ! 3 ! 2 ! = 10 ( 5 3 ) = 5 ! 3 ! ( 5 − 3 ) ! = 5 ⋅ 4 ⋅ 3 ! 3 ! 2 ! = 10 ⓑ ( 9 2 ) = 9 ! 2 ! ( 9 − 2 ) ! = 9 ⋅ 8 ⋅ 7 ! 2 ! 7 ! = 36 ( 9 2 ) = 9 ! 2 ! ( 9 − 2 ) ! = 9 ⋅ 8 ⋅ 7 ! 2 ! 7 ! = 36 ⓒ ( 9 7 ) = 9 ! 7 ! ( 9 − 7 ) ! = 9 ⋅ 8 ⋅ 7 ! 7 ! 2 ! = 36 ( 9 7 ) = 9 ! 7 ! ( 9 − 7 ) ! = 9 ⋅ 8 ⋅ 7 ! 7 ! 2 ! = 36",
+      "text_zh": "ⓐ ( 5 3 ) = 5 ! 3 ! ( 5 − 3 ) ! = 10 ⓑ ( 9 2 ) = 9 ! 2 ! ( 9 − 2 ) ! = 36 ⓒ ( 9 7 ) = 9 ! 7 ! ( 9 − 7 ) ! = 36"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis </span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00040",
+      "tag": "p",
+      "en": "<p id=\"                  \">Notice that we obtained the same result for parts (b) and (c). If you look closely at the solution for these two parts, you will see that you end up with the same two factorials in the denominator, but the order is reversed, just as with combinations.</p>",
+      "zh": "<p>注意 (b) 与 (c) 得到相同结果。这是因为 <math display=\"inline\"><mo>(</mo><mfrac><mi>n</mi><mi>r</mi></mfrac><mo>)</mo><mo>=</mo><mo>(</mo><mfrac><mi>n</mi><mrow><mi>n</mi><mo>−</mo><mi>r</mi></mrow></mfrac><mo>)</mo></math>（二项式系数的对称性）。</p>",
+      "text_en": "Notice that we obtained the same result for parts (b) and (c). If you look closely at the solution for these two parts, you will see that you end up with the same two factorials in the denominator, but the order is reversed, just as with combinations.",
+      "text_zh": "注意 (b) 与 (c) 得到相同结果。这是因为 ( n r ) = ( n n − r ) （二项式系数的对称性）。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find each binomial coefficient.</p>",
+      "zh": "<p>求下列各二项式系数。</p>",
+      "text_en": "Find each binomial coefficient.",
+      "text_zh": "求下列各二项式系数。"
+    },
+    {
+      "id": "dup-004",
+      "tag": "ol",
+      "en": "<ol id=\"                   \" type=\" \" class=\"                                 \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>7</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>7</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mrow>\n        <mn>11</mn>\n       </mrow>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>4</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mrow>\n        <mn>11</mn>\n       </mrow>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>4</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mo>(</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo>)</mo></math>　ⓑ <math display=\"inline\"><mo>(</mo><mfrac><mn>11</mn><mn>4</mn></mfrac><mo>)</mo></math></li></ol>",
+      "text_en": "ⓐ ( 7 3 ) ( 7 3 ) ⓑ ( 11 4 ) ( 11 4 )",
+      "text_zh": "ⓐ ( 7 3 ) ⓑ ( 11 4 )"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using the Binomial Theorem</h3>",
+      "zh": "<h3>使用二项式定理</h3>",
+      "text_en": "Using the Binomial Theorem",
+      "text_zh": "使用二项式定理"
+    },
+    {
+      "id": "blk-00042",
+      "tag": "p",
+      "en": "<p id=\"                  \">When we expand <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n<msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n </mrow></annotation-xml></semantics></math></span> by multiplying, the result is called a <span data-type=\"    \" id=\"          \" group-by=\" \">binomial expansion</span>, and it includes binomial coefficients. If we wanted to expand <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>52</mn>\n   </mrow>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>52</mn>\n   </mrow>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we might multiply <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n </mrow></annotation-xml></semantics></math></span> by itself fifty-two times. This could take hours! If we examine some simple binomial expansions, we can find patterns that will lead us to a shortcut for finding more complicated binomial expansions.</p>",
+      "zh": "<p id=\"                  \">When we expand <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n<msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n </mrow></annotation-xml></semantics></math></span> by multiplying, the result is called a <span data-type=\"    \" id=\"          \" group-by=\" \">binomial expansion</span>, and it includes binomial coefficients. If we wanted to expand <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>52</mn>\n   </mrow>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>52</mn>\n   </mrow>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we might multiply <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n </mrow></annotation-xml></semantics></math></span> by itself fifty-two times. This could take hours! If we examine some simple binomial expansions, we can find patterns that will lead us to a shortcut for finding more complicated binomial expansions.</p>",
+      "text_en": "When we expand ( x + y ) n ( x + y ) n by multiplying, the result is called a binomial expansion , and it includes binomial coefficients. If we wanted to expand ( x + y ) 52 , ( x + y ) 52 , we might multiply ( x + y ) ( x + y ) by itself fifty-two times. This could take hours! If we examine some simple binomial expansions, we can find patterns that will lead us to a shortcut for finding more complicated binomial expansions.",
+      "text_zh": "When we expand ( x + y ) n ( x + y ) n by multiplying, the result is called a binomial expansion , and it includes binomial coefficients. If we wanted to expand ( x + y ) 52 , ( x + y ) 52 , we might multiply ( x + y ) ( x + y ) by itself fifty-two times. This could take hours! If we examine some simple binomial expansions, we can find patterns that will lead us to a shortcut for finding more complicated binomial expansions."
+    },
+    {
+      "id": "blk-00043",
+      "tag": "p",
+      "en": "<p id=\"                  \">First, let’s examine the exponents. With each successive term, the exponent for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi>\n </mrow></annotation-xml></semantics></math></span> decreases and the exponent for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi>\n </mrow></annotation-xml></semantics></math></span> increases. The sum of the two exponents is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> for each term.</p>",
+      "zh": "<p id=\"                  \">First, let’s examine the exponents. With each successive term, the exponent for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi>\n </mrow></annotation-xml></semantics></math></span> decreases and the exponent for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi>\n </mrow></annotation-xml></semantics></math></span> increases. The sum of the two exponents is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> for each term.</p>",
+      "text_en": "First, let’s examine the exponents. With each successive term, the exponent for x x decreases and the exponent for y y increases. The sum of the two exponents is n n for each term.",
+      "text_zh": "First, let’s examine the exponents. With each successive term, the exponent for x x decreases and the exponent for y y increases. The sum of the two exponents is n n for each term."
+    },
+    {
+      "id": "blk-00044",
+      "tag": "p",
+      "en": "<p id=\"                  \">Next, let’s examine the coefficients. Notice that the coefficients increase and then decrease in a symmetrical pattern. The coefficients follow a pattern:</p>",
+      "zh": "<p>再看系数。系数先增后减，呈对称分布。</p>",
+      "text_en": "Next, let’s examine the coefficients. Notice that the coefficients increase and then decrease in a symmetrical pattern. The coefficients follow a pattern:",
+      "text_zh": "再看系数。系数先增后减，呈对称分布。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "p",
+      "en": "<p id=\"                  \">These patterns lead us to the <strong>Binomial Theorem</strong>, which can be used to expand any binomial.</p>",
+      "zh": "<p>这些规律引出了<span data-type=\"term\">二项式定理</span>，可用来展开任意二项式。</p>",
+      "text_en": "These patterns lead us to the Binomial Theorem , which can be used to expand any binomial.",
+      "text_zh": "这些规律引出了 二项式定理 ，可用来展开任意二项式。"
+    },
+    {
+      "id": "blk-00046",
+      "tag": "p",
+      "en": "<p id=\"                  \">Another way to see the coefficients is to examine the expansion of a binomial in general form, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>+</mo><mi>y</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>+</mo><mi>y</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> to successive powers 1, 2, 3, and 4.</p>",
+      "zh": "<p>另一种观察系数的方法是展开一般二项式 <math display=\"inline\"><mi>x</mi><mo>+</mo><mi>y</mi></math> 的各次幂，列出系数三角形。</p>",
+      "text_en": "Another way to see the coefficients is to examine the expansion of a binomial in general form, x + y , x + y , to successive powers 1, 2, 3, and 4.",
+      "text_zh": "另一种观察系数的方法是展开一般二项式 x + y 的各次幂，列出系数三角形。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "p",
+      "en": "<p id=\"                  \">Can you guess the next expansion for the binomial <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n  <mo>?</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n  <mo>?</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>你能猜出 <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mn>5</mn></msup></math> 的下一行展开吗？</p>",
+      "text_en": "Can you guess the next expansion for the binomial ( x + y ) 5 ? ( x + y ) 5 ?",
+      "text_zh": "你能猜出 ( x + y ) 5 的下一行展开吗？"
+    },
+    {
+      "id": "blk-00048",
+      "tag": "p",
+      "en": "<p id=\"                  \">See <a href=\"                                                  \" class=\"                     \" aria-label=\"             \">Figure 1</a>, which illustrates the following:</p>",
+      "zh": "<p>参见图 1，它说明了以下规律：</p>",
+      "text_en": "See Figure 1 , which illustrates the following:",
+      "text_zh": "参见图 1，它说明了以下规律："
+    },
+    {
+      "id": "blk-00049",
+      "tag": "ul",
+      "en": "<ul id=\"                  \"><li>There are <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>+</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>+</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> terms in the expansion of <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>The degree (or sum of the exponents) for each term is <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>The powers on <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi>\n </mrow></annotation-xml></semantics></math> begin with <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math> and decrease to 0.</li>\n<li>The powers on <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi>\n </mrow></annotation-xml></semantics></math> begin with 0 and increase to <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>The coefficients are symmetric.</li></ul>",
+      "zh": "<ul><li><math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mi>n</mi></msup></math> 的展开式共有 <math display=\"inline\"><mi>n</mi><mo>+</mo><mn>1</mn></math> 项。</li>\n<li>每一项中 <math display=\"inline\"><mi>x</mi></math> 与 <math display=\"inline\"><mi>y</mi></math> 的指数之和（即次数）均为 <math display=\"inline\"><mi>n</mi></math>。</li>\n<li>系数依次为 <math display=\"inline\"><mo>(</mo><mfrac><mi>n</mi><mn>0</mn></mfrac><mo>)</mo><mo>,</mo><mo>(</mo><mfrac><mi>n</mi><mn>1</mn></mfrac><mo>)</mo><mo>,</mo><mo>…</mo><mo>,</mo><mo>(</mo><mfrac><mi>n</mi><mi>n</mi></mfrac><mo>)</mo></math>，呈对称分布。</li></ul>",
+      "text_en": "There are n + 1 n + 1 terms in the expansion of ( x + y ) n . ( x + y ) n . The degree (or sum of the exponents) for each term is n . n . The powers on x x begin with n n and decrease to 0. The powers on y y begin with 0 and increase to n . n . The coefficients are symmetric.",
+      "text_zh": "( x + y ) n 的展开式共有 n + 1 项。 每一项中 x 与 y 的指数之和（即次数）均为 n 。 系数依次为 ( n 0 ) , ( n 1 ) , … , ( n n ) ，呈对称分布。"
+    },
+    {
+      "id": "blk-00050",
+      "tag": "p",
+      "en": "<p id=\"                  \">To determine the expansion on <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we see <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>5</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>5</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> thus, there will be 5+1 = 6 terms. Each term has a combined degree of 5. In descending order for powers of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> the pattern is as follows:</p>",
+      "zh": "<p>为写出 <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mn>5</mn></msup></math> 的展开式，取 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>5</mn></math>，故共有 <math display=\"inline\"><mn>5</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>6</mn></math> 项。</p>",
+      "text_en": "To determine the expansion on ( x + y ) 5 , ( x + y ) 5 , we see n = 5 , n = 5 , thus, there will be 5+1 = 6 terms. Each term has a combined degree of 5. In descending order for powers of x , x , the pattern is as follows:",
+      "text_zh": "为写出 ( x + y ) 5 的展开式，取 n = 5 ，故共有 5 + 1 = 6 项。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "ul",
+      "en": "<ul id=\"                  \"><li>Introduce <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>x</mi>\n   <mn>5</mn>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>x</mi>\n   <mn>5</mn>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> and then for each successive term reduce the exponent on <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi>\n </mrow></annotation-xml></semantics></math> by 1 until <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>x</mi>\n   <mn>0</mn>\n  </msup>\n  <mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>x</mi>\n   <mn>0</mn>\n  </msup>\n  <mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> is reached.</li>\n<li>Introduce <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>y</mi>\n   <mn>0</mn>\n  </msup>\n  <mo>=</mo><mn>1</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>y</mi>\n   <mn>0</mn>\n  </msup>\n  <mo>=</mo><mn>1</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math> and then increase the exponent on <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi>\n </mrow></annotation-xml></semantics></math> by 1 until <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>y</mi>\n   <mn>5</mn>\n  </msup>\n   </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>y</mi>\n   <mn>5</mn>\n  </msup>\n   </mrow></annotation-xml></semantics></math> is reached.\n<div data-type=\"        \" id=\"                   \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>x</mi>\n   <mn>5</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>x</mi>\n   <mn>4</mn>\n  </msup>\n  <mi>y</mi><mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>x</mi>\n   <mn>3</mn>\n  </msup>\n  <msup>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msup>\n  <msup>\n   <mi>y</mi>\n   <mn>3</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><mi>x</mi><msup>\n   <mi>y</mi>\n   <mn>4</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>y</mi>\n   <mn>5</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>x</mi>\n   <mn>5</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>x</mi>\n   <mn>4</mn>\n  </msup>\n  <mi>y</mi><mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>x</mi>\n   <mn>3</mn>\n  </msup>\n  <msup>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msup>\n  <msup>\n   <mi>y</mi>\n   <mn>3</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><mi>x</mi><msup>\n   <mi>y</mi>\n   <mn>4</mn>\n  </msup>\n  <mo>,</mo><mspace width=\"     \"></mspace><mspace width=\"     \"></mspace><msup>\n   <mi>y</mi>\n   <mn>5</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math> </div>\n</li></ul>",
+      "zh": "<ul><li>先引入 <math display=\"inline\"><msup><mi>x</mi><mn>5</mn></msup></math>，随后每一项把 <math display=\"inline\"><mi>x</mi></math> 的指数减 1，直到 <math display=\"inline\"><msup><mi>x</mi><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>。</li>\n<li>同时 <math display=\"inline\"><mi>y</mi></math> 的指数从 <math display=\"inline\"><msup><mi>y</mi><mn>0</mn></msup></math> 起逐项加 1，直到 <math display=\"inline\"><msup><mi>y</mi><mn>5</mn></msup></math>。</li>\n<li>系数取 <math display=\"inline\"><mo>(</mo><mfrac><mn>5</mn><mn>0</mn></mfrac><mo>)</mo><mo>,</mo><mo>(</mo><mfrac><mn>5</mn><mn>1</mn></mfrac><mo>)</mo><mo>,</mo><mo>…</mo><mo>,</mo><mo>(</mo><mfrac><mn>5</mn><mn>5</mn></mfrac><mo>)</mo></math>，即 1, 5, 10, 10, 5, 1。</li></ul>",
+      "text_en": "Introduce x 5 , x 5 , and then for each successive term reduce the exponent on x x by 1 until x 0 = 1 x 0 = 1 is reached. Introduce y 0 = 1 , y 0 = 1 , and then increase the exponent on y y by 1 until y 5 y 5 is reached. x 5 , x 4 y , x 3 y 2 , x 2 y 3 , x y 4 , y 5 x 5 , x 4 y , x 3 y 2 , x 2 y 3 , x y 4 , y 5",
+      "text_zh": "先引入 x 5 ，随后每一项把 x 的指数减 1，直到 x 0 = 1 。 同时 y 的指数从 y 0 起逐项加 1，直到 y 5 。 系数取 ( 5 0 ) , ( 5 1 ) , … , ( 5 5 ) ，即 1, 5, 10, 10, 5, 1。"
+    },
+    {
+      "id": "blk-00052",
+      "tag": "p",
+      "en": "<p id=\"                  \">The next expansion would be</p>",
+      "zh": "<p>下一行展开就是 <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mn>6</mn></msup></math> 的展开式。</p>",
+      "text_en": "The next expansion would be",
+      "text_zh": "下一行展开就是 ( x + y ) 6 的展开式。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p id=\"                  \">But where do those coefficients come from? The binomial coefficients are symmetric. We can see these coefficients in an array known as <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Pascal's Triangle</span>, shown in <a href=\"                                                  \" class=\"                     \" aria-label=\"             \">Figure 2</a>. Pascal didn't invent the triangle. The underlying principles had been developed and written about for over 1500 years, first by the Indian mathematician (and poet) Pingala in the second century BCE. Others throughout Asia and Europe worked with the concepts throughout, and the triangle was first published in its graphical form by Omar Khayyam, an Iranian mathematician and astronomer, for whom the triangle is named in Iran. French mathematician Blaise Pascal repopularized it when he republished it and used it to solve a number of probability problems.</p>",
+      "zh": "<p>那么这些系数来自何处？二项式系数是对称的，可从<span data-type=\"term\">帕斯卡三角</span>中读出。</p>",
+      "text_en": "But where do those coefficients come from? The binomial coefficients are symmetric. We can see these coefficients in an array known as Pascal's Triangle , shown in Figure 2 . Pascal didn't invent the triangle. The underlying principles had been developed and written about for over 1500 years, first by the Indian mathematician (and poet) Pingala in the second century BCE. Others throughout Asia and Europe worked with the concepts throughout, and the triangle was first published in its graphical form by Omar Khayyam, an Iranian mathematician and astronomer, for whom the triangle is named in Iran. French mathematician Blaise Pascal repopularized it when he republished it and used it to solve a number of probability problems.",
+      "text_zh": "那么这些系数来自何处？二项式系数是对称的，可从 帕斯卡三角 中读出。"
+    },
+    {
+      "id": "blk-00054",
+      "tag": "p",
+      "en": "<p id=\"                  \">To generate Pascal’s Triangle, we start by writing a 1. In the row below, row 2, we write two 1’s. In the 3<sup>rd</sup> row, flank the ends of the rows with 1’s, and add <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>1</mn><mo>+</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>1</mn><mo>+</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> to find the middle number, 2. In the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> row, flank the ends of the row with 1’s. Each element in the triangle is the sum of the two elements immediately above it.</p>",
+      "zh": "<p>构造帕斯卡三角：先写 1；下一行写两个 1；第 3 行两端为 1，中间为上一行相邻两数之和 2；依此类推，每个内数等于上一行相邻两数之和。</p>",
+      "text_en": "To generate Pascal’s Triangle, we start by writing a 1. In the row below, row 2, we write two 1’s. In the 3 rd row, flank the ends of the rows with 1’s, and add 1 + 1 1 + 1 to find the middle number, 2. In the n th n th row, flank the ends of the row with 1’s. Each element in the triangle is the sum of the two elements immediately above it.",
+      "text_zh": "构造帕斯卡三角：先写 1；下一行写两个 1；第 3 行两端为 1，中间为上一行相邻两数之和 2；依此类推，每个内数等于上一行相邻两数之和。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "p",
+      "en": "<p id=\"                  \">To see the connection between Pascal’s Triangle and binomial coefficients, let us revisit the expansion of the binomials in general form.</p>",
+      "zh": "<p>要看清帕斯卡三角与二项式系数的联系，回顾 <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mi>n</mi></msup></math> 的展开式即可。</p>",
+      "text_en": "To see the connection between Pascal’s Triangle and binomial coefficients, let us revisit the expansion of the binomials in general form.",
+      "text_zh": "要看清帕斯卡三角与二项式系数的联系，回顾 ( x + y ) n 的展开式即可。"
+    },
+    {
+      "id": "blk-00056",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \">Binomial Theorem</span> is a formula that can be used to expand any binomial.</p>",
+      "zh": "<p>二项式定理是可用于展开任意二项式的公式。</p>",
+      "text_en": "The Binomial Theorem is a formula that can be used to expand any binomial.",
+      "text_zh": "二项式定理是可用于展开任意二项式的公式。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given a binomial, write it in expanded form.</strong></p>",
+      "zh": "<p>给定二项式，将其展开。</p>",
+      "text_en": "Given a binomial, write it in expanded form.",
+      "text_zh": "给定二项式，将其展开。"
+    },
+    {
+      "id": "blk-00058",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Determine the value of <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math> according to the exponent.</li>\n<li>Evaluate the <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>k</mi><mo>=</mo><mn>0</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>k</mi><mo>=</mo><mn>0</mn>\n </mrow></annotation-xml></semantics></math> through <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>k</mi><mo>=</mo><mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>k</mi><mo>=</mo><mi>n</mi>\n </mrow></annotation-xml></semantics></math> using the Binomial Theorem formula.</li>\n<li>Simplify.</li></ol>",
+      "zh": "<ol><li>由指数确定 <math display=\"inline\"><mi>n</mi></math>。</li>\n<li>用二项式定理计算 <math display=\"inline\"><mi>k</mi><mo>=</mo><mn>0</mn></math> 到 <math display=\"inline\"><mi>k</mi><mo>=</mo><mi>n</mi></math> 的各项。</li>\n<li>化简。</li></ol>",
+      "text_en": "Determine the value of n n according to the exponent. Evaluate the k = 0 k = 0 through k = n k = n using the Binomial Theorem formula. Simplify.",
+      "text_zh": "由指数确定 n 。 用二项式定理计算 k = 0 到 k = n 的各项。 化简。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Expanding a Binomial</h4>",
+      "zh": "<h4>展开二项式</h4>",
+      "text_en": "Expanding a Binomial",
+      "text_zh": "展开二项式"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write in expanded form.</p>",
+      "zh": "<p>展开写出。</p>",
+      "text_en": "Write in expanded form.",
+      "text_zh": "展开写出。"
+    },
+    {
+      "id": "blk-00060",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mrow><mo>(</mo>\n     <mrow>\n      <mn>3</mn><mi>x</mi><mo>−</mo><mi>y</mi>\n     </mrow>\n    <mo>)</mo></mrow>\n   </mrow>\n   <mn>4</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mrow><mo>(</mo>\n     <mrow>\n      <mn>3</mn><mi>x</mi><mo>−</mo><mi>y</mi>\n     </mrow>\n    <mo>)</mo></mrow>\n   </mrow>\n   <mn>4</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mn>5</mn></msup></math>　ⓑ <math display=\"inline\"><mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mi>y</mi><msup><mo>)</mo><mn>4</mn></msup></math></li></ol>",
+      "text_en": "ⓐ ( x + y ) 5 ( x + y ) 5 ⓑ ( 3 x − y ) 4 ( 3 x − y ) 4",
+      "text_zh": "ⓐ ( x + y ) 5 ⓑ ( 3 x − y ) 4"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span>Substitute <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>5</mn>\n </mrow></annotation-xml></semantics></math> into the formula. Evaluate the <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>k</mi><mo>=</mo><mn>0</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>k</mi><mo>=</mo><mn>0</mn>\n </mrow></annotation-xml></semantics></math> through <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>k</mi><mo>=</mo><mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>k</mi><mo>=</mo><mn>5</mn>\n </mrow></annotation-xml></semantics></math> terms. Simplify.\n<div data-type=\"        \" id=\"                   \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mtable columnalign=\"    \">\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>0</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>5</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>0</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>1</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>4</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>1</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>2</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>3</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>2</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>3</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>1</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>4</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>0</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><msup>\n       <mi>x</mi>\n       <mn>5</mn>\n      </msup>\n      <mo>+</mo><mn>5</mn><msup>\n       <mi>x</mi>\n       <mn>4</mn>\n      </msup>\n      <mi>y</mi><mo>+</mo><mn>10</mn><msup>\n       <mi>x</mi>\n       <mn>3</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>2</mn>\n      </msup>\n      <mo>+</mo><mn>10</mn><msup>\n       <mi>x</mi>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><mn>5</mn><mi>x</mi><msup>\n       <mi>y</mi>\n       <mn>4</mn>\n      </msup>\n      <mo>+</mo><msup>\n       <mi>y</mi>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtable columnalign=\"    \">\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>0</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>5</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>0</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>1</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>4</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>1</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>2</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>3</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>2</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>3</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>1</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>4</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>5</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mi>x</mi>\n       <mn>0</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><msup>\n       <mi>x</mi>\n       <mn>5</mn>\n      </msup>\n      <mo>+</mo><mn>5</mn><msup>\n       <mi>x</mi>\n       <mn>4</mn>\n      </msup>\n      <mi>y</mi><mo>+</mo><mn>10</mn><msup>\n       <mi>x</mi>\n       <mn>3</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>2</mn>\n      </msup>\n      <mo>+</mo><mn>10</mn><msup>\n       <mi>x</mi>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><mn>5</mn><mi>x</mi><msup>\n       <mi>y</mi>\n       <mn>4</mn>\n      </msup>\n      <mo>+</mo><msup>\n       <mi>y</mi>\n       <mn>5</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow></annotation-xml></semantics></math> </div>\n</li>\n\n<li><span class=\"     \">ⓑ</span>Substitute <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>=</mo><mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>=</mo><mn>4</mn>\n </mrow></annotation-xml></semantics></math> into the formula. Evaluate the <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>k</mi><mo>=</mo><mn>0</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>k</mi><mo>=</mo><mn>0</mn>\n </mrow></annotation-xml></semantics></math> through <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>k</mi><mo>=</mo><mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>k</mi><mo>=</mo><mn>4</mn>\n </mrow></annotation-xml></semantics></math> terms. Notice that <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mi>x</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>3</mn><mi>x</mi>\n </mrow></annotation-xml></semantics></math> is in the place that was occupied by <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi>\n </mrow></annotation-xml></semantics></math> and that <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>–</mo><mi>y</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>–</mo><mi>y</mi>\n </mrow></annotation-xml></semantics></math> is in the place that was occupied by <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> So we substitute them. Simplify.\n<div data-type=\"        \" id=\"                   \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mtable columnalign=\"    \">\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>0</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>0</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>1</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>3</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>1</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>2</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>2</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>3</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>1</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>0</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><mn>81</mn><msup>\n       <mi>x</mi>\n       <mn>4</mn>\n      </msup>\n      <mo>−</mo><mn>108</mn><msup>\n       <mi>x</mi>\n       <mn>3</mn>\n      </msup>\n      <mi>y</mi><mo>+</mo><mn>54</mn><msup>\n       <mi>x</mi>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>2</mn>\n      </msup>\n      <mo>−</mo><mn>12</mn><mi>x</mi><msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><msup>\n       <mi>y</mi>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtable columnalign=\"    \">\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>0</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>0</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>1</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>3</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>1</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>2</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>2</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>3</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>1</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><mrow><mo>(</mo>\n       <mrow>\n        <mtable>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n         <mtr>\n          <mtd>\n           <mn>4</mn>\n          </mtd>\n         </mtr>\n\n        </mtable>\n       </mrow>\n      <mo>)</mo></mrow><msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>0</mn>\n      </msup>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n   <mtr columnalign=\"    \">\n    <mtd columnalign=\"    \">\n     <mrow>\n      <msup>\n       <mrow>\n        <mo stretchy=\"     \">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n       </mrow>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"    \">\n     <mrow>\n      <mo>=</mo><mn>81</mn><msup>\n       <mi>x</mi>\n       <mn>4</mn>\n      </msup>\n      <mo>−</mo><mn>108</mn><msup>\n       <mi>x</mi>\n       <mn>3</mn>\n      </msup>\n      <mi>y</mi><mo>+</mo><mn>54</mn><msup>\n       <mi>x</mi>\n       <mn>2</mn>\n      </msup>\n      <msup>\n       <mi>y</mi>\n       <mn>2</mn>\n      </msup>\n      <mo>−</mo><mn>12</mn><mi>x</mi><msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n      <mo>+</mo><msup>\n       <mi>y</mi>\n       <mn>4</mn>\n      </msup>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow></annotation-xml></semantics></math>\n</div></li></ol>",
+      "zh": "<ol><li>ⓐ 将 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>5</mn></math> 代入公式，计算 <math display=\"inline\"><mi>k</mi><mo>=</mo><mn>0</mn></math> 至 <math display=\"inline\"><mi>k</mi><mo>=</mo><mn>5</mn></math> 并化简：<math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mn>5</mn></msup><mo>=</mo><msup><mi>x</mi><mn>5</mn></msup><mo>+</mo><mn>5</mn><msup><mi>x</mi><mn>4</mn></msup><mi>y</mi><mo>+</mo><mn>10</mn><msup><mi>x</mi><mn>3</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><msup><mi>y</mi><mn>4</mn></msup><mo>+</mo><msup><mi>y</mi><mn>5</mn></msup></math>。ⓑ 将 <math display=\"inline\"><mi>n</mi><mo>=</mo><mn>4</mn></math> 代入公式，注意 <math display=\"inline\"><mo>−</mo><mi>y</mi></math> 的符号交替，化简即可。</li></ol>",
+      "text_en": "ⓐ Substitute n = 5 n = 5 into the formula. Evaluate the k = 0 k = 0 through k = 5 k = 5 terms. Simplify. ( x + y ) 5 = ( 5 0 ) x 5 y 0 + ( 5 1 ) x 4 y 1 + ( 5 2 ) x 3 y 2 + ( 5 3 ) x 2 y 3 + ( 5 4 ) x 1 y 4 + ( 5 5 ) x 0 y 5 ( x + y ) 5 = x 5 + 5 x 4 y + 10 x 3 y 2 + 10 x 2 y 3 + 5 x y 4 + y 5 ( x + y ) 5 = ( 5 0 ) x 5 y 0 + ( 5 1 ) x 4 y 1 + ( 5 2 ) x 3 y 2 + ( 5 3 ) x 2 y 3 + ( 5 4 ) x 1 y 4 + ( 5 5 ) x 0 y 5 ( x + y ) 5 = x 5 + 5 x 4 y + 10 x 3 y 2 + 10 x 2 y 3 + 5 x y 4 + y 5 ⓑ Substitute n = 4 n = 4 into the formula. Evaluate the k = 0 k = 0 through k = 4 k = 4 terms. Notice that 3 x 3 x is in the place that was occupied by x x and that – y – y is in the place that was occupied by y . y . So we substitute them. Simplify. ( 3 x − y ) 4 = ( 4 0 ) ( 3 x ) 4 ( − y ) 0 + ( 4 1 ) ( 3 x ) 3 ( − y ) 1 + ( 4 2 ) ( 3 x ) 2 ( − y ) 2 + ( 4 3 ) ( 3 x ) 1 ( − y ) 3 + ( 4 4 ) ( 3 x ) 0 ( − y ) 4 ( 3 x − y ) 4 = 81 x 4 − 108 x 3 y + 54 x 2 y 2 − 12 x y 3 + y 4 ( 3 x − y ) 4 = ( 4 0 ) ( 3 x ) 4 ( − y ) 0 + ( 4 1 ) ( 3 x ) 3 ( − y ) 1 + ( 4 2 ) ( 3 x ) 2 ( − y ) 2 + ( 4 3 ) ( 3 x ) 1 ( − y ) 3 + ( 4 4 ) ( 3 x ) 0 ( − y ) 4 ( 3 x − y ) 4 = 81 x 4 − 108 x 3 y + 54 x 2 y 2 − 12 x y 3 + y 4",
+      "text_zh": "ⓐ 将 n = 5 代入公式，计算 k = 0 至 k = 5 并化简： ( x + y ) 5 = x 5 + 5 x 4 y + 10 x 3 y 2 + 10 x 2 y 3 + 5 x y 4 + y 5 。ⓑ 将 n = 4 代入公式，注意 − y 的符号交替，化简即可。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis </span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write in expanded form.</p>",
+      "zh": "<p>展开写出。</p>",
+      "text_en": "Write in expanded form.",
+      "text_zh": "展开写出。"
+    },
+    {
+      "id": "dup-005",
+      "tag": "ol",
+      "en": "<ol id=\"             \" type=\" \" class=\"       \"><li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>3</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>3</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>−</mo><mi>y</mi><msup><mo>)</mo><mn>5</mn></msup></math>　ⓑ <math display=\"inline\"><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>y</mi><msup><mo>)</mo><mn>3</mn></msup></math></li></ol>",
+      "text_en": "ⓐ ( x − y ) 5 ( x − y ) 5 ⓑ ( 2 x + 5 y ) 3 ( 2 x + 5 y ) 3",
+      "text_zh": "ⓐ ( x − y ) 5 ⓑ ( 2 x + 5 y ) 3"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using the Binomial Theorem to Find a Single Term</h3>",
+      "zh": "<h3>用二项式定理求指定项</h3>",
+      "text_en": "Using the Binomial Theorem to Find a Single Term",
+      "text_zh": "用二项式定理求指定项"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"                  \">Expanding a binomial with a high exponent such as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>16</mn>\n   </mrow>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>16</mn>\n   </mrow>\n  </msup>\n\n </mrow></annotation-xml></semantics></math></span> can be a lengthy process.</p>",
+      "zh": "<p>展开高次二项式如 <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><msup><mo>)</mo><mn>16</mn></msup></math> 过程很长。</p>",
+      "text_en": "Expanding a binomial with a high exponent such as ( x + 2 y ) 16 ( x + 2 y ) 16 can be a lengthy process.",
+      "text_zh": "展开高次二项式如 ( x + 2 y ) 16 过程很长。"
+    },
+    {
+      "id": "dup-006",
+      "tag": "p",
+      "en": "<p id=\"       \">Sometimes we are interested only in a certain term of a binomial expansion. We do not need to fully expand a binomial to find a single specific term.</p>",
+      "zh": "<p>有时我们只关心展开式中的某一项，无需完全展开二项式。利用通项公式可直接求出该项。</p>",
+      "text_en": "Sometimes we are interested only in a certain term of a binomial expansion. We do not need to fully expand a binomial to find a single specific term.",
+      "text_zh": "有时我们只关心展开式中的某一项，无需完全展开二项式。利用通项公式可直接求出该项。"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"                  \">Note the pattern of coefficients in the expansion of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>注意 <math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mn>5</mn></msup></math> 展开式中系数的规律。</p>",
+      "text_en": "Note the pattern of coefficients in the expansion of ( x + y ) 5 . ( x + y ) 5 .",
+      "text_zh": "注意 ( x + y ) 5 展开式中系数的规律。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "p",
+      "en": "<p id=\"                  \">The second term is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><msup>\n   <mi>x</mi>\n   <mn>4</mn>\n  </msup>\n  <mi>y</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><msup>\n   <mi>x</mi>\n   <mn>4</mn>\n  </msup>\n  <mi>y</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> The third term is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>2</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><msup>\n   <mi>x</mi>\n   <mn>3</mn>\n  </msup>\n  <msup>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mn>5</mn>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mn>2</mn>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow>\n  <mo>)</mo></mrow><msup>\n   <mi>x</mi>\n   <mn>3</mn>\n  </msup>\n  <msup>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> We can generalize this result.</p>",
+      "zh": "<p>第二项为 <math display=\"inline\"><mo>(</mo><mfrac><mn>5</mn><mn>1</mn></mfrac><mo>)</mo><msup><mi>x</mi><mn>4</mn></msup><mi>y</mi></math>，第三项为 <math display=\"inline\"><mo>(</mo><mfrac><mn>5</mn><mn>2</mn></mfrac><mo>)</mo><msup><mi>x</mi><mn>3</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>。由此可归纳出第 <math display=\"inline\"><mo>(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo>)</mo></math> 项的一般形式。</p>",
+      "text_en": "The second term is ( 5 1 ) x 4 y . ( 5 1 ) x 4 y . The third term is ( 5 2 ) x 3 y 2 . ( 5 2 ) x 3 y 2 . We can generalize this result.",
+      "text_zh": "第二项为 ( 5 1 ) x 4 y ，第三项为 ( 5 2 ) x 3 y 2 。由此可归纳出第 ( r + 1 ) 项的一般形式。"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">binomial expansion</span> of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>n</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math></span> is:</p>",
+      "zh": "<p><math display=\"inline\"><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mo>)</mo><mi>n</mi></msup></math> 的二项展开式中第 <math display=\"inline\"><mo>(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo>)</mo></math> 项为</p>",
+      "text_en": "The ( r + 1 ) th ( r + 1 ) th term of the binomial expansion of ( x + y ) n ( x + y ) n is:",
+      "text_zh": "( x + y ) n 的二项展开式中第 ( r + 1 ) 项为"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given a binomial, write a specific term without fully expanding.</strong></p>",
+      "zh": "<p>给定二项式，不求完全展开而写出指定项。</p>",
+      "text_en": "Given a binomial, write a specific term without fully expanding.",
+      "text_zh": "给定二项式，不求完全展开而写出指定项。"
+    },
+    {
+      "id": "blk-00068",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Determine the value of <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math> according to the exponent.</li>\n<li>Determine <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>Determine <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>Replace <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi>\n </mrow></annotation-xml></semantics></math> in the formula for the <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><mi>r</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math> term of the binomial expansion.</li></ol>",
+      "zh": "<ol><li>由指数确定 <math display=\"inline\"><mi>n</mi></math>。</li>\n<li>确定 <math display=\"inline\"><mi>r</mi><mo>+</mo><mn>1</mn></math>（目标项的序号），进而确定 <math display=\"inline\"><mi>r</mi></math>。</li>\n<li>把 <math display=\"inline\"><mi>n</mi></math>、<math display=\"inline\"><mi>r</mi></math> 以及两项代入通项公式并化简。</li></ol>",
+      "text_en": "Determine the value of n n according to the exponent. Determine ( r + 1 ) . ( r + 1 ) . Determine r . r . Replace r r in the formula for the ( r + 1 ) th ( r + 1 ) th term of the binomial expansion.",
+      "text_zh": "由指数确定 n 。 确定 r + 1 （目标项的序号），进而确定 r 。 把 n 、 r 以及两项代入通项公式并化简。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing a Given Term of a Binomial Expansion</h4>",
+      "zh": "<h4>写出二项展开式中的指定项</h4>",
+      "text_en": "Writing a Given Term of a Binomial Expansion",
+      "text_zh": "写出二项展开式中的指定项"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access these online resources for additional instruction and practice with binomial expansion.</p>",
+      "zh": "<p>访问以下在线资源，获得关于二项展开的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with binomial expansion.",
+      "text_zh": "访问以下在线资源，获得关于二项展开的更多讲解与练习。"
+    },
+    {
+      "id": "dup-007",
+      "tag": "ul",
+      "en": "<ul id=\"        \" data-display=\"     \"><li><a href=\"                                      \" target=\"      \" rel=\"                 \" aria-label=\"                          \">The Binomial Theorem</a></li>\n<li><a href=\"                                \" target=\"      \" rel=\"                 \" aria-label=\"                              \">Binomial Theorem Example</a></li></ul>",
+      "zh": "<ul><li>二项式定理</li><li>二项式定理示例</li></ul>",
+      "text_en": "The Binomial Theorem Binomial Theorem Example",
+      "text_zh": "二项式定理 二项式定理示例"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">13.6 Section Exercises</span></h3>",
+      "zh": "<h3>13.6 节习题</h3>",
+      "text_en": "13.6 Section Exercises",
+      "text_zh": "13.6 节习题"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4>代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, evaluate the binomial coefficient.</p>",
+      "zh": "<p>对于以下习题，计算二项式系数。</p>",
+      "text_en": "For the following exercises, evaluate the binomial coefficient.",
+      "text_zh": "对于以下习题，计算二项式系数。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the Binomial Theorem to expand each binomial.</p>",
+      "zh": "<p>对于以下习题，用二项式定理展开各二项式。</p>",
+      "text_en": "For the following exercises, use the Binomial Theorem to expand each binomial.",
+      "text_zh": "对于以下习题，用二项式定理展开各二项式。"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the Binomial Theorem to write the first three terms of each binomial.</p>",
+      "zh": "<p>对于以下习题，用二项式定理写出各二项式的前三项。</p>",
+      "text_en": "For the following exercises, use the Binomial Theorem to write the first three terms of each binomial.",
+      "text_zh": "对于以下习题，用二项式定理写出各二项式的前三项。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the indicated term of each binomial without fully expanding the binomial.</p>",
+      "zh": "<p>对于以下习题，不完全展开二项式，求指定的项。</p>",
+      "text_en": "For the following exercises, find the indicated term of each binomial without fully expanding the binomial.",
+      "text_zh": "对于以下习题，不完全展开二项式，求指定的项。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Graphical</h4>",
+      "zh": "<h4>图形题</h4>",
+      "text_en": "Graphical",
+      "text_zh": "图形题"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the Binomial Theorem to expand the binomial <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>f</mi><mo stretchy=\"     \">(</mo><mi>x</mi><mo stretchy=\"     \">)</mo><mo>=</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>4</mn>\n  </msup>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>f</mi><mo stretchy=\"     \">(</mo><mi>x</mi><mo stretchy=\"     \">)</mo><mo>=</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>4</mn>\n  </msup>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> Then find and graph each indicated sum on one set of axes.</p>",
+      "zh": "<p>对于以下习题，用二项式定理展开 <math display=\"inline\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><msup><mo>)</mo><mn>4</mn></msup></math>，并画出函数图形。</p>",
+      "text_en": "For the following exercises, use the Binomial Theorem to expand the binomial f ( x ) = ( x + 3 ) 4 . f ( x ) = ( x + 3 ) 4 . Then find and graph each indicated sum on one set of axes.",
+      "text_zh": "对于以下习题，用二项式定理展开 f ( x ) = ( x + 3 ) 4 ，并画出函数图形。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4>拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"                  \">Which expression cannot be expanded using the Binomial Theorem? Explain.</p>",
+      "zh": "<p>下列哪个表达式不能用二项式定理展开？请说明。</p>",
+      "text_en": "Which expression cannot be expanded using the Binomial Theorem? Explain.",
+      "text_zh": "下列哪个表达式不能用二项式定理展开？请说明。"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "ul",
+      "en": "<ul id=\"                   \" data-bullet-style=\"    \"><li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><msup>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><msup>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msup>\n  <mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy=\"     \">)</mo>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><msqrt>\n     <mi>a</mi>\n    </msqrt>\n    <mo>+</mo><mn>4</mn><msqrt>\n     <mi>a</mi>\n    </msqrt>\n    <mo>−</mo><mn>5</mn><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>8</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><msqrt>\n     <mi>a</mi>\n    </msqrt>\n    <mo>+</mo><mn>4</mn><msqrt>\n     <mi>a</mi>\n    </msqrt>\n    <mo>−</mo><mn>5</mn><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>8</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li>\n<li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><msup>\n     <mi>x</mi>\n     <mn>3</mn>\n    </msup>\n    <mo>+</mo><mn>2</mn><msup>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>−</mo><mi>z</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><msup>\n     <mi>x</mi>\n     <mn>3</mn>\n    </msup>\n    <mo>+</mo><mn>2</mn><msup>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>−</mo><mi>z</mi><mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mn>5</mn>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li>\n<li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mn>3</mn><msup>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>−</mo><msqrt>\n     <mrow>\n      <mn>2</mn><msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n\n     </mrow>\n    </msqrt>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>12</mn>\n   </mrow>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mn>3</mn><msup>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>−</mo><msqrt>\n     <mrow>\n      <mn>2</mn><msup>\n       <mi>y</mi>\n       <mn>3</mn>\n      </msup>\n\n     </mrow>\n    </msqrt>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mn>12</mn>\n   </mrow>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li></ul>",
+      "zh": "<ul><li><math display=\"inline\"><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></math></li><li><math display=\"inline\"><mo>(</mo><mi>a</mi><mo>+</mo><mn>4</mn><mi>a</mi><mo>−</mo><mn>5</mn><msup><mo>)</mo><mn>8</mn></msup></math></li><li><math display=\"inline\"><mo>(</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mi>z</mi><msup><mo>)</mo><mn>5</mn></msup></math></li><li><math display=\"inline\"><mo>(</mo><mn>3</mn><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><msup><mo>)</mo><mn>7</mn></msup></math></li></ul>",
+      "text_en": "( x 2 − 2 x + 1 ) ( x 2 − 2 x + 1 ) ( a + 4 a − 5 ) 8 ( a + 4 a − 5 ) 8 ( x 3 + 2 y 2 − z ) 5 ( x 3 + 2 y 2 − z ) 5 ( 3 x 2 − 2 y 3 ) 12 ( 3 x 2 − 2 y 3 ) 12",
+      "text_zh": "( x 2 − 2 x + 1 ) ( a + 4 a − 5 ) 8 ( x 3 + 2 y 2 − z ) 5 ( 3 a + 2 b ) 7"
+    }
+  ]
+}

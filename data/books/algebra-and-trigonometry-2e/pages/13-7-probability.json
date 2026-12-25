@@ -1,0 +1,551 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "13-7-probability",
+  "title": {
+    "en": "13.7 Probability",
+    "zh": "13.7 概率"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-7-probability",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-7-probability",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.7 Probability</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.7 概率</span></h2>",
+      "text_en": " 13.7 Probability",
+      "text_zh": "13.7 概率"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">13.7</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Probability</span></h2>",
+      "zh": "<h2><span class=\"os-number\">13.7</span> <span class=\"os-text\">概率</span></h2>",
+      "text_en": "13.7 Probability",
+      "text_zh": "13.7 概率"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00041",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Construct probability models.</li>\n<li>Compute probabilities of equally likely outcomes.</li>\n<li>Compute probabilities of the union of two events.</li>\n<li>Use the complement rule to find probabilities.</li>\n<li>Compute probability using counting theory.</li></ul>",
+      "zh": "<ul><li>建立概率模型。</li><li>计算等可能结果的概率。</li><li>计算两个事件并的概率。</li><li>计算互斥事件的概率。</li><li>用补事件规则计算概率。</li><li>用计数理论计算概率。</li></ul>",
+      "text_en": "Construct probability models. Compute probabilities of equally likely outcomes. Compute probabilities of the union of two events. Use the complement rule to find probabilities. Compute probability using counting theory.",
+      "text_zh": "建立概率模型。 计算等可能结果的概率。 计算两个事件并的概率。 计算互斥事件的概率。 用补事件规则计算概率。 用计数理论计算概率。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"            \">Residents of the Southeastern United States are all too familiar with charts, known as spaghetti models, such as the one in <a href=\"                                             \" class=\"                     \" aria-label=\"             \">Figure 1</a>. They combine a collection of weather data to predict the most likely path of a hurricane. Each colored line represents one possible path. The group of squiggly lines can begin to resemble strands of spaghetti, hence the name. In this section, we will investigate methods for making these types of predictions.</p>",
+      "zh": "<p>美国东南部的居民对被称为“意大利面图”（spaghetti models）的飓风路径预测图再熟悉不过，图中多条曲线表示风暴路径的可能走向，直观展示了概率预报。</p>",
+      "text_en": "Residents of the Southeastern United States are all too familiar with charts, known as spaghetti models, such as the one in Figure 1 . They combine a collection of weather data to predict the most likely path of a hurricane. Each colored line represents one possible path. The group of squiggly lines can begin to resemble strands of spaghetti, hence the name. In this section, we will investigate methods for making these types of predictions.",
+      "text_zh": "美国东南部的居民对被称为“意大利面图”（spaghetti models）的飓风路径预测图再熟悉不过，图中多条曲线表示风暴路径的可能走向，直观展示了概率预报。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Constructing Probability Models</h3>",
+      "zh": "<h3>建立概率模型</h3>",
+      "text_en": "Constructing Probability Models",
+      "text_zh": "建立概率模型"
+    },
+    {
+      "id": "blk-00042",
+      "tag": "p",
+      "en": "<p id=\"            \">Suppose we roll a six-sided number cube. Rolling a number cube is an example of an <span data-type=\"    \" id=\"          \" group-by=\" \">experiment</span>, or an activity with an observable result. The numbers on the cube are possible results, or <span data-type=\"    \" id=\"          \" group-by=\" \">outcomes</span>, of this experiment. The set of all possible outcomes of an experiment is called the <span data-type=\"    \" id=\"          \" group-by=\" \">sample space</span> of the experiment. The sample space for this experiment is <span class=\"               \"><math display=\"      \"><semantics><mrow><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> An <span data-type=\"    \" id=\"          \" group-by=\" \">event</span> is any subset of a sample space.</p>",
+      "zh": "<p id=\"            \">Suppose we roll a six-sided number cube. Rolling a number cube is an example of an <span data-type=\"    \" id=\"          \" group-by=\" \">experiment</span>, or an activity with an observable result. The numbers on the cube are possible results, or <span data-type=\"    \" id=\"          \" group-by=\" \">outcomes</span>, of this experiment. The set of all possible outcomes of an experiment is called the <span data-type=\"    \" id=\"          \" group-by=\" \">sample space</span> of the experiment. The sample space for this experiment is <span class=\"               \"><math display=\"      \"><semantics><mrow><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> An <span data-type=\"    \" id=\"          \" group-by=\" \">event</span> is any subset of a sample space.</p>",
+      "text_en": "Suppose we roll a six-sided number cube. Rolling a number cube is an example of an experiment , or an activity with an observable result. The numbers on the cube are possible results, or outcomes , of this experiment. The set of all possible outcomes of an experiment is called the sample space of the experiment. The sample space for this experiment is { 1 , 2 , 3 , 4 , 5 , 6 } . { 1 , 2 , 3 , 4 , 5 , 6 } . An event is any subset of a sample space.",
+      "text_zh": "Suppose we roll a six-sided number cube. Rolling a number cube is an example of an experiment , or an activity with an observable result. The numbers on the cube are possible results, or outcomes , of this experiment. The set of all possible outcomes of an experiment is called the sample space of the experiment. The sample space for this experiment is { 1 , 2 , 3 , 4 , 5 , 6 } . { 1 , 2 , 3 , 4 , 5 , 6 } . An event is any subset of a sample space."
+    },
+    {
+      "id": "blk-00043",
+      "tag": "p",
+      "en": "<p id=\"            \">The likelihood of an event is known as <span data-type=\"    \" id=\"          \" group-by=\" \">probability</span>. The probability of an event <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>p</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>p</mi>\n</mrow></annotation-xml></semantics></math></span> is a number that always satisfies <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> where 0 indicates an impossible event and 1 indicates a certain event. A <span data-type=\"    \" id=\"          \" group-by=\" \">probability model</span> is a mathematical description of an experiment listing all possible outcomes and their associated probabilities. For instance, if there is a 1% chance of winning a raffle and a 99% chance of losing the raffle, a probability model would look much like <a href=\"                               \" class=\"                     \" aria-label=\"            \">Table 1</a>.</p>",
+      "zh": "<p id=\"            \">The likelihood of an event is known as <span data-type=\"    \" id=\"          \" group-by=\" \">probability</span>. The probability of an event <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>p</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>p</mi>\n</mrow></annotation-xml></semantics></math></span> is a number that always satisfies <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> where 0 indicates an impossible event and 1 indicates a certain event. A <span data-type=\"    \" id=\"          \" group-by=\" \">probability model</span> is a mathematical description of an experiment listing all possible outcomes and their associated probabilities. For instance, if there is a 1% chance of winning a raffle and a 99% chance of losing the raffle, a probability model would look much like <a href=\"                               \" class=\"                     \" aria-label=\"            \">Table 1</a>.</p>",
+      "text_en": "The likelihood of an event is known as probability . The probability of an event p p is a number that always satisfies 0 ≤ p ≤ 1 , 0 ≤ p ≤ 1 , where 0 indicates an impossible event and 1 indicates a certain event. A probability model is a mathematical description of an experiment listing all possible outcomes and their associated probabilities. For instance, if there is a 1% chance of winning a raffle and a 99% chance of losing the raffle, a probability model would look much like Table 1 .",
+      "text_zh": "The likelihood of an event is known as probability . The probability of an event p p is a number that always satisfies 0 ≤ p ≤ 1 , 0 ≤ p ≤ 1 , where 0 indicates an impossible event and 1 indicates a certain event. A probability model is a mathematical description of an experiment listing all possible outcomes and their associated probabilities. For instance, if there is a 1% chance of winning a raffle and a 99% chance of losing the raffle, a probability model would look much like Table 1 ."
+    },
+    {
+      "id": "blk-00003",
+      "tag": "table",
+      "en": "<table data-id=\"              \" data-summary=\"  \"><thead>\n\n<tr>\n<th data-align=\"      \" scope=\"   \">Outcome</th>\n<th data-align=\"      \" scope=\"   \">Probability</th>\n</tr>\n</thead><tbody>\n<tr>\n<td data-align=\"      \">Winning the raffle</td>\n<td data-align=\"      \">1%</td>\n</tr>\n<tr>\n<td data-align=\"      \">Losing the raffle</td>\n<td data-align=\"      \">99%</td>\n</tr>\n</tbody>",
+      "zh": "<table><thead><tr><th>结果</th><th>概率</th></tr></thead><tbody>\n<tr><td>中奖</td><td>1%</td></tr><tr><td>未中奖</td><td>99%</td></tr></tbody></table>",
+      "text_en": "Outcome Probability Winning the raffle 1% Losing the raffle 99%",
+      "text_zh": "结果 概率 中奖 1% 未中奖 99%"
+    },
+    {
+      "id": "blk-00044",
+      "tag": "p",
+      "en": "<p id=\"            \">The sum of the probabilities listed in a probability model must equal 1, or 100%.</p>",
+      "zh": "<p>概率模型中所有结果对应的概率之和必须等于 1（即 100%）。</p>",
+      "text_en": "The sum of the probabilities listed in a probability model must equal 1, or 100%.",
+      "text_zh": "概率模型中所有结果对应的概率之和必须等于 1（即 100%）。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "p",
+      "en": "<p id=\"            \"><strong>Given a probability event where each event is equally likely, construct a probability model.</strong></p>",
+      "zh": "<p>已知某概率事件中每个结果等可能，建立概率模型。</p>",
+      "text_en": "Given a probability event where each event is equally likely, construct a probability model.",
+      "text_zh": "已知某概率事件中每个结果等可能，建立概率模型。"
+    },
+    {
+      "id": "dup-004",
+      "tag": "ol",
+      "en": "<ol id=\"           \" type=\" \">\n<li>Identify every outcome.</li>\n<li>Determine the total number of possible outcomes.</li>\n<li>Compare each outcome to the total number of possible outcomes.</li></ol>",
+      "zh": "<ol><li>列出每一个结果。</li><li>确定所有可能结果的总数。</li><li>把每个结果数与总结果数比较，得出该结果的概率。</li></ol>",
+      "text_en": "Identify every outcome. Determine the total number of possible outcomes. Compare each outcome to the total number of possible outcomes.",
+      "text_zh": "列出每一个结果。 确定所有可能结果的总数。 把每个结果数与总结果数比较，得出该结果的概率。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Constructing a Probability Model</h4>",
+      "zh": "<h4>建立概率模型</h4>",
+      "text_en": "Constructing a Probability Model",
+      "text_zh": "建立概率模型"
+    },
+    {
+      "id": "blk-00046",
+      "tag": "p",
+      "en": "<p id=\"            \"><strong>Do probabilities always have to be expressed as fractions?</strong></p>",
+      "zh": "<p>概率总必须用分数表示吗？</p>",
+      "text_en": "Do probabilities always have to be expressed as fractions?",
+      "text_zh": "概率总必须用分数表示吗？"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Computing Probabilities of Equally Likely Outcomes</h3>",
+      "zh": "<h3>计算等可能结果的概率</h3>",
+      "text_en": "Computing Probabilities of Equally Likely Outcomes",
+      "text_zh": "计算等可能结果的概率"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "p",
+      "en": "<p id=\"            \">Let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi>\n</mrow></annotation-xml></semantics></math></span> be a sample space for an experiment. When investigating probability, an event is any subset of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> When the outcomes of an experiment are all equally likely, we can find the probability of an event by dividing the number of outcomes in the event by the total number of outcomes in <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> Suppose a number cube is rolled, and we are interested in finding the probability of the event “rolling a number less than or equal to 4.” There are 4 possible outcomes in the event and 6 possible outcomes in <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> so the probability of the event is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"            \">Let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi>\n</mrow></annotation-xml></semantics></math></span> be a sample space for an experiment. When investigating probability, an event is any subset of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> When the outcomes of an experiment are all equally likely, we can find the probability of an event by dividing the number of outcomes in the event by the total number of outcomes in <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> Suppose a number cube is rolled, and we are interested in finding the probability of the event “rolling a number less than or equal to 4.” There are 4 possible outcomes in the event and 6 possible outcomes in <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> so the probability of the event is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Let S S be a sample space for an experiment. When investigating probability, an event is any subset of S . S . When the outcomes of an experiment are all equally likely, we can find the probability of an event by dividing the number of outcomes in the event by the total number of outcomes in S . S . Suppose a number cube is rolled, and we are interested in finding the probability of the event “rolling a number less than or equal to 4.” There are 4 possible outcomes in the event and 6 possible outcomes in S , S , so the probability of the event is 4 6 = 2 3 . 4 6 = 2 3 .",
+      "text_zh": "Let S S be a sample space for an experiment. When investigating probability, an event is any subset of S . S . When the outcomes of an experiment are all equally likely, we can find the probability of an event by dividing the number of outcomes in the event by the total number of outcomes in S . S . Suppose a number cube is rolled, and we are interested in finding the probability of the event “rolling a number less than or equal to 4.” There are 4 possible outcomes in the event and 6 possible outcomes in S , S , so the probability of the event is 4 6 = 2 3 . 4 6 = 2 3 ."
+    },
+    {
+      "id": "blk-00048",
+      "tag": "p",
+      "en": "<p id=\"            \">The probability of an event <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>E</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>E</mi>\n </mrow></annotation-xml></semantics></math></span> in an experiment with sample space <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>S</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>S</mi>\n </mrow></annotation-xml></semantics></math></span> with equally likely outcomes is given by</p>",
+      "zh": "<p>在样本空间 <math display=\"inline\"><mi>S</mi></math> 各结果等可能的试验中，事件 <math display=\"inline\"><mi>E</mi></math> 的概率为</p>",
+      "text_en": "The probability of an event E E in an experiment with sample space S S with equally likely outcomes is given by",
+      "text_zh": "在样本空间 S 各结果等可能的试验中，事件 E 的概率为"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Computing the Probability of an Event with Equally Likely Outcomes</h4>",
+      "zh": "<h4>计算等可能事件的概率</h4>",
+      "text_en": "Computing the Probability of an Event with Equally Likely Outcomes",
+      "text_zh": "计算等可能事件的概率"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Computing the Probability of the Union of Two Events</h3>",
+      "zh": "<h3>计算两个事件并的概率</h3>",
+      "text_en": "Computing the Probability of the Union of Two Events",
+      "text_zh": "计算两个事件并的概率"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "p",
+      "en": "<p id=\"            \">We are often interested in finding the probability that one of multiple events occurs. Suppose we are playing a card game, and we will win if the next card drawn is either a heart or a king. We would be interested in finding the probability of the next card being a heart or a king. The <span data-type=\"    \" id=\"          \" group-by=\" \">union of two events</span> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mspace width=\"     \"></mspace><mtext>and&nbsp;</mtext><mi>F</mi><mo>,</mo><mtext>written&nbsp;</mtext><mi>E</mi><mo>∪</mo><mi>F</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>E</mi><mspace width=\"     \"></mspace><mtext>and&nbsp;</mtext><mi>F</mi><mo>,</mo><mtext>written&nbsp;</mtext><mi>E</mi><mo>∪</mo><mi>F</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> is the event that occurs if either or both events occur.</p>",
+      "zh": "<p>我们常需要求多个事件中至少一个发生的概率。例如打牌时，希望抽到红牌或 A；此时涉及的正是两个事件的并。</p>",
+      "text_en": "We are often interested in finding the probability that one of multiple events occurs. Suppose we are playing a card game, and we will win if the next card drawn is either a heart or a king. We would be interested in finding the probability of the next card being a heart or a king. The union of two events E and&nbsp; F , written&nbsp; E ∪ F , E and&nbsp; F , written&nbsp; E ∪ F , is the event that occurs if either or both events occur.",
+      "text_zh": "我们常需要求多个事件中至少一个发生的概率。例如打牌时，希望抽到红牌或 A；此时涉及的正是两个事件的并。"
+    },
+    {
+      "id": "blk-00050",
+      "tag": "p",
+      "en": "<p id=\"            \">Suppose the spinner in <a href=\"                                 \" class=\"                     \" aria-label=\"             \">Figure 2</a> is spun. We want to find the probability of spinning orange or spinning a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>b</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>b</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>转动图 2 中的转盘，求转出橙色或转出字母 <math display=\"inline\"><mi>b</mi></math> 的概率。</p>",
+      "text_en": "Suppose the spinner in Figure 2 is spun. We want to find the probability of spinning orange or spinning a b . b .",
+      "text_zh": "转动图 2 中的转盘，求转出橙色或转出字母 b 的概率。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "p",
+      "en": "<p id=\"            \">There are a total of 6 sections, and 3 of them are orange. So the probability of spinning orange is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>3</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mfrac>\n   <mn>3</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> There are a total of 6 sections, and 2 of them have a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>b</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> So the probability of spinning a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>2</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>3</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mfrac>\n   <mn>2</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>3</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> If we added these two probabilities, we would be counting the sector that is both orange and a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> twice. To find the probability of spinning an orange or a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>b</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> we need to subtract the probability that the sector is both orange and has a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>b</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>转盘共分 6 个区域，其中 3 个为橙色，故转出橙色的概率为 <math display=\"inline\"><mfrac><mn>3</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math>；含字母 <math display=\"inline\"><mi>b</mi></math> 的区域有 2 个，故概率为 <math display=\"inline\"><mfrac><mn>2</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math>。但其中有一个区域既是橙色又含字母 <math display=\"inline\"><mi>b</mi></math>，若直接相加会重复计算，需减去交集概率 <math display=\"inline\"><mfrac><mn>1</mn><mn>6</mn></mfrac></math>。</p>",
+      "text_en": "There are a total of 6 sections, and 3 of them are orange. So the probability of spinning orange is 3 6 = 1 2 . 3 6 = 1 2 . There are a total of 6 sections, and 2 of them have a b . b . So the probability of spinning a b b is 2 6 = 1 3 . 2 6 = 1 3 . If we added these two probabilities, we would be counting the sector that is both orange and a b b twice. To find the probability of spinning an orange or a b , b , we need to subtract the probability that the sector is both orange and has a b . b .",
+      "text_zh": "转盘共分 6 个区域，其中 3 个为橙色，故转出橙色的概率为 3 6 = 1 2 ；含字母 b 的区域有 2 个，故概率为 2 6 = 1 3 。但其中有一个区域既是橙色又含字母 b ，若直接相加会重复计算，需减去交集概率 1 6 。"
+    },
+    {
+      "id": "blk-00052",
+      "tag": "p",
+      "en": "<p id=\"            \">The probability of spinning orange or a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>因此转出橙色或字母 <math display=\"inline\"><mi>b</mi></math> 的概率为 <math display=\"inline\"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>。</p>",
+      "text_en": "The probability of spinning orange or a b b is 2 3 . 2 3 .",
+      "text_zh": "因此转出橙色或字母 b 的概率为 2 3 。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p id=\"            \">The probability of the union of two events <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>F</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>F</mi></annotation-xml></semantics></math></span> (written <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>∪</mo><mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi><mo>∪</mo><mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> ) equals the sum of the probability of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and the probability of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> minus the probability of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> occurring together <span class=\"               \"><math display=\"      \"><semantics><mrow><mtext>(</mtext></mrow><annotation-xml encoding=\"              \"><mtext>(</mtext></annotation-xml></semantics></math></span> which is called the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">intersection</span> of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> and is written as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mo>∩</mo><mi>F</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>E</mi><mo>∩</mo><mi>F</mi>\n </mrow></annotation-xml></semantics></math></span> ).</p>",
+      "zh": "<p>两个事件 <math display=\"inline\"><mi>E</mi></math> 与 <math display=\"inline\"><mi>F</mi></math> 的并（记作 <math display=\"inline\"><mi>E</mi><mo>∪</mo><mi>F</mi></math>）的概率等于两事件概率之和减去它们交的概率：</p>",
+      "text_en": "The probability of the union of two events E E and F F (written E ∪ F E ∪ F ) equals the sum of the probability of E E and the probability of F F minus the probability of E E and F F occurring together ( ( which is called the intersection of E E and F F and is written as E ∩ F E ∩ F ).",
+      "text_zh": "两个事件 E 与 F 的并（记作 E ∪ F ）的概率等于两事件概率之和减去它们交的概率："
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Computing the Probability of the Union of Two Events</h4>",
+      "zh": "<h4>计算两个事件并的概率</h4>",
+      "text_en": "Computing the Probability of the Union of Two Events",
+      "text_zh": "计算两个事件并的概率"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Computing the Probability of Mutually Exclusive Events</h3>",
+      "zh": "<h3>计算互斥事件的概率</h3>",
+      "text_en": "Computing the Probability of Mutually Exclusive Events",
+      "text_zh": "计算互斥事件的概率"
+    },
+    {
+      "id": "blk-00054",
+      "tag": "p",
+      "en": "<p id=\"            \">Suppose the spinner in <a href=\"                                 \" class=\"                     \" aria-label=\"             \">Figure 2</a> is spun again, but this time we are interested in the probability of spinning an orange or a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> There are no sectors that are both orange and contain a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> so these two events have no outcomes in common. Events are said to be <span data-type=\"    \" id=\"          \" group-by=\" \">mutually exclusive events</span> when they have no outcomes in common. Because there is no overlap, there is nothing to subtract, so the general formula is</p>",
+      "zh": "<p>再次转动图 2 中的转盘，这次求转出橙色或转出字母 <math display=\"inline\"><mi>d</mi></math> 的概率。这两个事件没有共同结果，称为<span data-type=\"term\">互斥事件</span>。</p>",
+      "text_en": "Suppose the spinner in Figure 2 is spun again, but this time we are interested in the probability of spinning an orange or a d . d . There are no sectors that are both orange and contain a d , d , so these two events have no outcomes in common. Events are said to be mutually exclusive events when they have no outcomes in common. Because there is no overlap, there is nothing to subtract, so the general formula is",
+      "text_zh": "再次转动图 2 中的转盘，这次求转出橙色或转出字母 d 的概率。这两个事件没有共同结果，称为 互斥事件 。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "p",
+      "en": "<p id=\"            \">Notice that with mutually exclusive events, the intersection of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> is the empty set. The probability of spinning an orange is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math></span> and the probability of spinning a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> We can find the probability of spinning an orange or a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> simply by adding the two probabilities.</p>",
+      "zh": "<p id=\"            \">Notice that with mutually exclusive events, the intersection of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> is the empty set. The probability of spinning an orange is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math></span> and the probability of spinning a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> We can find the probability of spinning an orange or a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> simply by adding the two probabilities.</p>",
+      "text_en": "Notice that with mutually exclusive events, the intersection of E E and F F is the empty set. The probability of spinning an orange is 3 6 = 1 2 3 6 = 1 2 and the probability of spinning a d d is 1 6 . 1 6 . We can find the probability of spinning an orange or a d d simply by adding the two probabilities.",
+      "text_zh": "Notice that with mutually exclusive events, the intersection of E E and F F is the empty set. The probability of spinning an orange is 3 6 = 1 2 3 6 = 1 2 and the probability of spinning a d d is 1 6 . 1 6 . We can find the probability of spinning an orange or a d d simply by adding the two probabilities."
+    },
+    {
+      "id": "blk-00056",
+      "tag": "p",
+      "en": "<p id=\"            \">The probability of spinning an orange or a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>因此转出橙色或字母 <math display=\"inline\"><mi>d</mi></math> 的概率为 <math display=\"inline\"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>。</p>",
+      "text_en": "The probability of spinning an orange or a d d is 2 3 . 2 3 .",
+      "text_zh": "因此转出橙色或字母 d 的概率为 2 3 。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "p",
+      "en": "<p id=\"            \">The probability of the union of two <em data-effect=\"       \">mutually exclusive</em> events <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mi>F</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>E</mi><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mi>F</mi>\n </mrow></annotation-xml></semantics></math></span> is given by</p>",
+      "zh": "<p>两个互斥事件 <math display=\"inline\"><mi>E</mi></math> 与 <math display=\"inline\"><mi>F</mi></math> 的并的概率为</p>",
+      "text_en": "The probability of the union of two mutually exclusive events E and F E and F is given by",
+      "text_zh": "两个互斥事件 E 与 F 的并的概率为"
+    },
+    {
+      "id": "blk-00058",
+      "tag": "p",
+      "en": "<p id=\"            \"><strong>Given a set of events, compute the probability of the union of mutually exclusive events.</strong></p>",
+      "zh": "<p>给定一组事件，计算互斥事件并的概率。</p>",
+      "text_en": "Given a set of events, compute the probability of the union of mutually exclusive events.",
+      "text_zh": "给定一组事件，计算互斥事件并的概率。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "ol",
+      "en": "<ol id=\"            \" type=\" \">\n<li>Determine the total number of outcomes for the first event.</li>\n<li>Find the probability of the first event.</li>\n<li>Determine the total number of outcomes for the second event.</li>\n<li>Find the probability of the second event.</li>\n<li>Add the probabilities.</li></ol>",
+      "zh": "<ol><li>确定第一个事件的结果总数。</li><li>求第一个事件的概率。</li><li>确定第二个事件的结果总数并求其概率。</li><li>将两概率相加。</li></ol>",
+      "text_en": "Determine the total number of outcomes for the first event. Find the probability of the first event. Determine the total number of outcomes for the second event. Find the probability of the second event. Add the probabilities.",
+      "text_zh": "确定第一个事件的结果总数。 求第一个事件的概率。 确定第二个事件的结果总数并求其概率。 将两概率相加。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Computing the Probability of the Union of Mutually Exclusive Events</h4>",
+      "zh": "<h4>计算互斥事件并的概率</h4>",
+      "text_en": "Computing the Probability of the Union of Mutually Exclusive Events",
+      "text_zh": "计算互斥事件并的概率"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using the Complement Rule to Compute Probabilities</h3>",
+      "zh": "<h3>用补事件规则计算概率</h3>",
+      "text_en": "Using the Complement Rule to Compute Probabilities",
+      "text_zh": "用补事件规则计算概率"
+    },
+    {
+      "id": "blk-00060",
+      "tag": "p",
+      "en": "<p id=\"            \">We have discussed how to calculate the probability that an event will happen. Sometimes, we are interested in finding the probability that an event will <em data-effect=\"       \">not</em> happen. The <strong>complement of an event</strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> denoted <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>E</mi>\n   <mo>′</mo>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>E</mi>\n   <mo>′</mo>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> is the set of outcomes in the sample space that are not in <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>E</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> For example, suppose we are interested in the probability that a horse will lose a race. If event <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>W</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>W</mi>\n</mrow></annotation-xml></semantics></math></span> is the horse winning the race, then the complement of event <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>W</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>W</mi>\n</mrow></annotation-xml></semantics></math></span> is the horse losing the race.</p>",
+      "zh": "<p>我们讨论了如何计算事件发生概率。有时更关心事件<span>不</span>发生的概率。例如，某匹马获胜概率为 <math display=\"inline\"><mfrac><mn>1</mn><mn>5</mn></mfrac></math>，求它落败的概率。所有结果的概率之和为 1，事件“落败”正是“获胜”的补事件。</p>",
+      "text_en": "We have discussed how to calculate the probability that an event will happen. Sometimes, we are interested in finding the probability that an event will not happen. The complement of an event E , E , denoted E ′ , E ′ , is the set of outcomes in the sample space that are not in E . E . For example, suppose we are interested in the probability that a horse will lose a race. If event W W is the horse winning the race, then the complement of event W W is the horse losing the race.",
+      "text_zh": "我们讨论了如何计算事件发生概率。有时更关心事件 不 发生的概率。例如，某匹马获胜概率为 1 5 ，求它落败的概率。所有结果的概率之和为 1，事件“落败”正是“获胜”的补事件。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "p",
+      "en": "<p id=\"            \">To find the probability that the horse loses the race, we need to use the fact that the sum of all probabilities in a probability model must be 1.</p>",
+      "zh": "<p>求该马落败的概率，需利用所有概率之和为 1 这一事实。</p>",
+      "text_en": "To find the probability that the horse loses the race, we need to use the fact that the sum of all probabilities in a probability model must be 1.",
+      "text_zh": "求该马落败的概率，需利用所有概率之和为 1 这一事实。"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "p",
+      "en": "<p id=\"            \">The probability of the horse winning added to the probability of the horse losing must be equal to 1. Therefore, if the probability of the horse winning the race is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>1</mn>\n<mn>9</mn>\n</mfrac>\n<mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>1</mn>\n<mn>9</mn>\n</mfrac>\n<mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> the probability of the horse losing the race is simply</p>",
+      "zh": "<p>获胜概率与落败概率之和必为 1，因此落败概率为 <math display=\"inline\"><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>5</mn></mfrac></math>。</p>",
+      "text_en": "The probability of the horse winning added to the probability of the horse losing must be equal to 1. Therefore, if the probability of the horse winning the race is 1 9 , 1 9 , the probability of the horse losing the race is simply",
+      "text_zh": "获胜概率与落败概率之和必为 1，因此落败概率为 1 − 1 5 = 4 5 。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"            \">The probability that the <span data-type=\"    \" id=\"          \" group-by=\" \">complement of an event </span> will occur is given by</p>",
+      "zh": "<p>事件补集发生的概率为</p>",
+      "text_en": "The probability that the complement of an event will occur is given by",
+      "text_zh": "事件补集发生的概率为"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using the Complement Rule to Calculate Probabilities</h4>",
+      "zh": "<h4>用补事件规则计算概率</h4>",
+      "text_en": "Using the Complement Rule to Calculate Probabilities",
+      "text_zh": "用补事件规则计算概率"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"            \">Two six-sided number cubes are rolled.</p>",
+      "zh": "<p>掷两枚六面骰子。</p>",
+      "text_en": "Two six-sided number cubes are rolled.",
+      "text_zh": "掷两枚六面骰子。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "ol",
+      "en": "<ol id=\"            \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span>Find the probability that the sum of the numbers rolled is less than or equal to 3.</li>\n<li><span class=\"     \">ⓑ</span>Find the probability that the sum of the numbers rolled is greater than 3.</li></ol>",
+      "zh": "<ol><li>ⓐ 求点数之和小于或等于 3 的概率。ⓑ 求点数之和大于 3 的概率。</li></ol>",
+      "text_en": "ⓐ Find the probability that the sum of the numbers rolled is less than or equal to 3. ⓑ Find the probability that the sum of the numbers rolled is greater than 3.",
+      "text_zh": "ⓐ 求点数之和小于或等于 3 的概率。ⓑ 求点数之和大于 3 的概率。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Computing Probability Using Counting Theory</h3>",
+      "zh": "<h3>用计数理论计算概率</h3>",
+      "text_en": "Computing Probability Using Counting Theory",
+      "text_zh": "用计数理论计算概率"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "p",
+      "en": "<p id=\"            \">Many interesting probability problems involve counting principles, permutations, and combinations. In these problems, we will use permutations and combinations to find the number of elements in events and sample spaces. These problems can be complicated, but they can be made easier by breaking them down into smaller counting problems.</p>",
+      "zh": "<p>许多有趣的概率问题涉及计数原理、排列与组合。此时先用计数方法求出事件与样本空间所含结果数，再相除得概率。</p>",
+      "text_en": "Many interesting probability problems involve counting principles, permutations, and combinations. In these problems, we will use permutations and combinations to find the number of elements in events and sample spaces. These problems can be complicated, but they can be made easier by breaking them down into smaller counting problems.",
+      "text_zh": "许多有趣的概率问题涉及计数原理、排列与组合。此时先用计数方法求出事件与样本空间所含结果数，再相除得概率。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"            \">Assume, for example, that a store has 8 cellular phones and that 3 of those are defective. We might want to find the probability that a couple purchasing 2 phones receives 2 phones that are not defective. To solve this problem, we need to calculate all of the ways to select 2 phones that are not defective as well as all of the ways to select 2 phones. There are 5 phones that are not defective, so there are <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>C</mi><mo stretchy=\"     \">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>C</mi><mo stretchy=\"     \">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo>\n</mrow></annotation-xml></semantics></math></span> ways to select 2 phones that are not defective. There are 8 phones, so there are <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>C</mi><mo stretchy=\"     \">(</mo><mn>8</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>C</mi><mo stretchy=\"     \">(</mo><mn>8</mn><mo>,</mo><mn>2</mn><mo stretchy=\"     \">)</mo>\n</mrow></annotation-xml></semantics></math></span> ways to select 2 phones. The probability of selecting 2 phones that are not defective is:</p>",
+      "zh": "<p>例如，某商店有 8 部手机，其中 3 部有缺陷。若随机抽取 4 部，求恰有 2 部有缺陷的概率，可用组合数求出有利抽取数与总抽取数。</p>",
+      "text_en": "Assume, for example, that a store has 8 cellular phones and that 3 of those are defective. We might want to find the probability that a couple purchasing 2 phones receives 2 phones that are not defective. To solve this problem, we need to calculate all of the ways to select 2 phones that are not defective as well as all of the ways to select 2 phones. There are 5 phones that are not defective, so there are C ( 5 , 2 ) C ( 5 , 2 ) ways to select 2 phones that are not defective. There are 8 phones, so there are C ( 8 , 2 ) C ( 8 , 2 ) ways to select 2 phones. The probability of selecting 2 phones that are not defective is:",
+      "text_zh": "例如，某商店有 8 部手机，其中 3 部有缺陷。若随机抽取 4 部，求恰有 2 部有缺陷的概率，可用组合数求出有利抽取数与总抽取数。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Computing Probability Using Counting Theory</h4>",
+      "zh": "<h4>用计数理论计算概率</h4>",
+      "text_en": "Computing Probability Using Counting Theory",
+      "text_zh": "用计数理论计算概率"
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"            \">A child randomly selects 5 toys from a bin containing 3 bunnies, 5 dogs, and 6 bears.</p>",
+      "zh": "<p>一个孩子从装有 3 只兔子、5 只狗和 6 只熊的箱子中随机选出 5 个玩具。</p>",
+      "text_en": "A child randomly selects 5 toys from a bin containing 3 bunnies, 5 dogs, and 6 bears.",
+      "text_zh": "一个孩子从装有 3 只兔子、5 只狗和 6 只熊的箱子中随机选出 5 个玩具。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "ol",
+      "en": "<ol id=\"            \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span>Find the probability that only bears are chosen.</li>\n<li><span class=\"     \">ⓑ</span>Find the probability that 2 bears and 3 dogs are chosen.</li>\n<li><span class=\"     \">ⓒ</span>Find the probability that at least 2 dogs are chosen.</li></ol>",
+      "zh": "<ol><li>ⓐ 求选出的全是熊的概率。ⓑ 求选出 2 只熊和 3 只狗的概率。ⓒ 求至少选出 1 只兔子的概率。</li></ol>",
+      "text_en": "ⓐ Find the probability that only bears are chosen. ⓑ Find the probability that 2 bears and 3 dogs are chosen. ⓒ Find the probability that at least 2 dogs are chosen.",
+      "text_zh": "ⓐ 求选出的全是熊的概率。ⓑ 求选出 2 只熊和 3 只狗的概率。ⓒ 求至少选出 1 只兔子的概率。"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"            \">A child randomly selects 3 gumballs from a container holding 4 purple gumballs, 8 yellow gumballs, and 2 green gumballs.</p>",
+      "zh": "<p>一个孩子从装有 4 颗紫色、8 颗黄色和 2 颗绿色口香糖的容器中随机选出 3 颗。</p>",
+      "text_en": "A child randomly selects 3 gumballs from a container holding 4 purple gumballs, 8 yellow gumballs, and 2 green gumballs.",
+      "text_zh": "一个孩子从装有 4 颗紫色、8 颗黄色和 2 颗绿色口香糖的容器中随机选出 3 颗。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "ol",
+      "en": "<ol id=\"            \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span>Find the probability that all 3 gumballs selected are purple.</li>\n<li><span class=\"     \">ⓑ</span>Find the probability that no yellow gumballs are selected.</li>\n<li><span class=\"     \">ⓒ</span>Find the probability that at least 1 yellow gumball is selected.</li></ol>",
+      "zh": "<ol><li>ⓐ 求选出的 3 颗全是紫色的概率。ⓑ 求没有选出黄色口香糖的概率。</li></ol>",
+      "text_en": "ⓐ Find the probability that all 3 gumballs selected are purple. ⓑ Find the probability that no yellow gumballs are selected. ⓒ Find the probability that at least 1 yellow gumball is selected.",
+      "text_zh": "ⓐ 求选出的 3 颗全是紫色的概率。ⓑ 求没有选出黄色口香糖的概率。"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"            \">Access these online resources for additional instruction and practice with probability.</p>",
+      "zh": "<p>访问以下在线资源，获得关于概率的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with probability.",
+      "text_zh": "访问以下在线资源，获得关于概率的更多讲解与练习。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "ul",
+      "en": "<ul id=\"            \">\n<li><a href=\"                                \" target=\"      \" rel=\"                 \" aria-label=\"                                 \">Introduction to Probability</a></li>\n<li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                             \">Determining Probability</a></li></ul>",
+      "zh": "<ul><li>概率导论</li><li>求概率</li></ul>",
+      "text_en": "Introduction to Probability Determining Probability",
+      "text_zh": "概率导论 求概率"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">13.7 Section Exercises</span></h3>",
+      "zh": "<h3>13.7 节习题</h3>",
+      "text_en": "13.7 Section Exercises",
+      "text_zh": "13.7 节习题"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Numeric</h4>",
+      "zh": "<h4>数值题</h4>",
+      "text_en": "Numeric",
+      "text_zh": "数值题"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, use the spinner shown in <a href=\"                                             \" class=\"                     \" aria-label=\"             \">Figure 3</a> to find the probabilities indicated.</p>",
+      "zh": "<p>对于以下习题，用图 3 所示转盘求指定概率。</p>",
+      "text_en": "For the following exercises, use the spinner shown in Figure 3 to find the probabilities indicated.",
+      "text_zh": "对于以下习题，用图 3 所示转盘求指定概率。"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, two coins are tossed.</p>",
+      "zh": "<p>对于以下习题，抛掷两枚硬币。</p>",
+      "text_en": "For the following exercises, two coins are tossed.",
+      "text_zh": "对于以下习题，抛掷两枚硬币。"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, four coins are tossed.</p>",
+      "zh": "<p>对于以下习题，抛掷四枚硬币。</p>",
+      "text_en": "For the following exercises, four coins are tossed.",
+      "text_zh": "对于以下习题，抛掷四枚硬币。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, one card is drawn from a standard deck of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>52</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>52</mn>\n </mrow></annotation-xml></semantics></math></span> cards. Find the probability of drawing the following:</p>",
+      "zh": "<p>对于以下习题，从一副标准 52 张牌中抽一张，求抽到指定牌型的概率。</p>",
+      "text_en": "For the following exercises, one card is drawn from a standard deck of 52 52 cards. Find the probability of drawing the following:",
+      "text_zh": "对于以下习题，从一副标准 52 张牌中抽一张，求抽到指定牌型的概率。"
+    },
+    {
+      "id": "blk-00078",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, two dice are rolled, and the results are summed.</p>",
+      "zh": "<p>对于以下习题，掷两枚骰子并将点数相加。</p>",
+      "text_en": "For the following exercises, two dice are rolled, and the results are summed.",
+      "text_zh": "对于以下习题，掷两枚骰子并将点数相加。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, a coin is tossed, and a card is pulled from a standard deck. Find the probability of the following:</p>",
+      "zh": "<p>对于以下习题，抛一枚硬币并从一副标准牌中抽一张，求指定概率。</p>",
+      "text_en": "For the following exercises, a coin is tossed, and a card is pulled from a standard deck. Find the probability of the following:",
+      "text_zh": "对于以下习题，抛一枚硬币并从一副标准牌中抽一张，求指定概率。"
+    },
+    {
+      "id": "blk-00080",
+      "tag": "p",
+      "en": "<p id=\"           \">For the following exercises, use this scenario: a bag of M&amp;Ms contains <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>12</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>12</mn>\n </mrow></annotation-xml></semantics></math></span> blue, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>6</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>6</mn>\n </mrow></annotation-xml></semantics></math></span> brown, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>10</mn>\n </mrow></annotation-xml></semantics></math></span> orange, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>8</mn>\n </mrow></annotation-xml></semantics></math></span> yellow, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>8</mn>\n </mrow></annotation-xml></semantics></math></span> red, and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>4</mn>\n </mrow></annotation-xml></semantics></math></span> green M&amp;Ms. Reaching into the bag, a person grabs 5 M&amp;Ms.</p>",
+      "zh": "<p>对于以下习题，使用如下情境：一袋 M&amp;M 巧克力含 12 颗蓝色、6 颗棕色、10 颗橙色、8 颗绿色、9 颗红色和 5 颗黄色。</p>",
+      "text_en": "For the following exercises, use this scenario: a bag of M&amp;Ms contains 12 12 blue, 6 6 brown, 10 10 orange, 8 8 yellow, 8 8 red, and 4 4 green M&amp;Ms. Reaching into the bag, a person grabs 5 M&amp;Ms.",
+      "text_zh": "对于以下习题，使用如下情境：一袋 M&amp;M 巧克力含 12 颗蓝色、6 颗棕色、10 颗橙色、8 颗绿色、9 颗红色和 5 颗黄色。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4>拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"            \">Use the following scenario for the exercises that follow: In the game of Keno, a player starts by selecting <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span> numbers from the numbers <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>80.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>80.</mn>\n </mrow></annotation-xml></semantics></math></span> After the player makes his selections, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span> winning numbers are randomly selected from numbers <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>80.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>80.</mn>\n </mrow></annotation-xml></semantics></math></span> A win occurs if the player has correctly selected <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> or <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>5</mn>\n </mrow></annotation-xml></semantics></math></span> of the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span> winning numbers. (Round all answers to the nearest hundredth of a percent.)</p>",
+      "zh": "<p>以下习题使用如下情境：在基诺（Keno）游戏中，玩家先从 1 至 80 中选出 20 个数字，随后开奖随机抽出 20 个数字；命中数决定奖金。</p>",
+      "text_en": "Use the following scenario for the exercises that follow: In the game of Keno, a player starts by selecting 20 20 numbers from the numbers 1 1 to 80. 80. After the player makes his selections, 20 20 winning numbers are randomly selected from numbers 1 1 to 80. 80. A win occurs if the player has correctly selected 3 , 4 , 3 , 4 , or 5 5 of the 20 20 winning numbers. (Round all answers to the nearest hundredth of a percent.)",
+      "text_zh": "以下习题使用如下情境：在基诺（Keno）游戏中，玩家先从 1 至 80 中选出 20 个数字，随后开奖随机抽出 20 个数字；命中数决定奖金。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Real-World Applications</h4>",
+      "zh": "<h4>实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "p",
+      "en": "<p id=\"            \" class=\"           \">Use this data for the exercises that follow: In 2013, there were roughly 317 million citizens in the United States, and about 40 million were elderly (aged 65 and over).<sup id=\"             \" data-type=\"               \"><a href=\"                             \" role=\"           \" epub:type=\"       \" aria-label=\"       \" data-type=\"             \">2</a></sup></p>",
+      "zh": "<p>以下习题使用如下数据：2013 年美国约有 3.17 亿公民，其中约 3,150 万 living 在加利福尼亚州。随机抽取一位美国公民，其来自加利福尼亚州的概率是多少？</p>",
+      "text_en": "Use this data for the exercises that follow: In 2013, there were roughly 317 million citizens in the United States, and about 40 million were elderly (aged 65 and over). 2",
+      "text_zh": "以下习题使用如下数据：2013 年美国约有 3.17 亿公民，其中约 3,150 万 living 在加利福尼亚州。随机抽取一位美国公民，其来自加利福尼亚州的概率是多少？"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h3",
+      "en": "<h3 data-type=\"                   \">Footnotes</h3>",
+      "zh": "<h3>脚注</h3>",
+      "text_en": "Footnotes",
+      "text_zh": "脚注"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "ul",
+      "en": "<ul data-list-type=\"        \" data-bullet-style=\"    \"><li id=\"                   \" data-type=\"            \"><a role=\"            \" href=\"              \">1</a><span data-type=\"                    \">The figure is for illustrative purposes only and does not model any particular storm.</span></li><li id=\"            \" data-type=\"            \"><a role=\"            \" href=\"              \">2</a><span data-type=\"                    \">United States Census Bureau. <a href=\"                     \" aria-label=\"                           \" data-bare-link=\"    \">http://www.census.gov</a></span></li></ul>",
+      "zh": "<ul><li>1 该图仅作示意，不代表任何特定风暴。2 美国人口普查局，2013 年人口估计。</li></ul>",
+      "text_en": "1 The figure is for illustrative purposes only and does not model any particular storm. 2 United States Census Bureau. http://www.census.gov",
+      "text_zh": "1 该图仅作示意，不代表任何特定风暴。2 美国人口普查局，2013 年人口估计。"
+    }
+  ]
+}

@@ -1,0 +1,823 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "11-7-solving-systems-with-inverses",
+  "title": {
+    "en": "11.7 Solving Systems with Inverses",
+    "zh": "11.7 用逆矩阵解方程组"
+  },
+  "chapter": "",
+  "chapter_title": "11 Systems of Equations and Inequalities",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-7-solving-systems-with-inverses",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-7-solving-systems-with-inverses",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.7 Solving Systems with Inverses</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.7 用逆矩阵解方程组</span></h2>",
+      "text_en": " 11.7 Solving Systems with Inverses",
+      "text_zh": "11.7 用逆矩阵解方程组"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">11.7</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Solving Systems with Inverses</span></h2>",
+      "zh": "<h2><span class=\"os-number\">11.7</span> <span class=\"os-text\">用逆矩阵解方程组</span></h2>",
+      "text_en": "11.7 Solving Systems with Inverses",
+      "text_zh": "11.7 用逆矩阵解方程组"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p id=\"          \">在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00051",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Find the inverse of a matrix.</li>\n<li>Solve a system of linear equations using an inverse matrix.</li></ul>",
+      "zh": "<ul><li>求矩阵的逆。</li><li>用逆矩阵解线性方程组。</li></ul>",
+      "text_en": "Find the inverse of a matrix. Solve a system of linear equations using an inverse matrix.",
+      "text_zh": "求矩阵的逆。 用逆矩阵解线性方程组。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"                  \">Soriya plans to invest $10,500 into two different bonds to spread out her risk. The first bond has an annual return of 10%, and the second bond has an annual return of 6%. In order to receive an 8.5% return from the two bonds, how much should Soriya invest in each bond? What is the best method to solve this problem?</p>",
+      "zh": "<p>索里亚（Soriya）计划将 10,500 美元投资于两种不同的债券以分散风险。第一种债券年利率 8%，第二种年利率 12%。她希望每年获得 1,000 美元的利息，那么每种债券应各投资多少？</p>",
+      "text_en": "Soriya plans to invest $10,500 into two different bonds to spread out her risk. The first bond has an annual return of 10%, and the second bond has an annual return of 6%. In order to receive an 8.5% return from the two bonds, how much should Soriya invest in each bond? What is the best method to solve this problem?",
+      "text_zh": "索里亚（Soriya）计划将 10,500 美元投资于两种不同的债券以分散风险。第一种债券年利率 8%，第二种年利率 12%。她希望每年获得 1,000 美元的利息，那么每种债券应各投资多少？"
+    },
+    {
+      "id": "blk-00052",
+      "tag": "p",
+      "en": "<p id=\"                  \">There are several ways we can solve this problem. As we have seen in previous sections, systems of equations and matrices are useful in solving real-world problems involving finance. After studying this section, we will have the tools to solve the bond problem using the inverse of a matrix.</p>",
+      "zh": "<p>求解这个问题有多种方法。如前几节所见，方程组可用消元法或代入法求解。本节将介绍第三种方法：用矩阵的逆求解，并说明它与解一元一次方程中乘以倒数的做法完全类似。</p>",
+      "text_en": "There are several ways we can solve this problem. As we have seen in previous sections, systems of equations and matrices are useful in solving real-world problems involving finance. After studying this section, we will have the tools to solve the bond problem using the inverse of a matrix.",
+      "text_zh": "求解这个问题有多种方法。如前几节所见，方程组可用消元法或代入法求解。本节将介绍第三种方法：用矩阵的逆求解，并说明它与解一元一次方程中乘以倒数的做法完全类似。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Finding the Inverse of a Matrix</h3>",
+      "zh": "<h3>求矩阵的逆</h3>",
+      "text_en": "Finding the Inverse of a Matrix",
+      "text_zh": "求矩阵的逆"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p id=\"                  \">We know that the multiplicative inverse of a real number <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi>\n      </mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>a</mi><mo>=</mo><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mi>a</mi>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mi>a</mi><mo>=</mo><mn>1.</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>a</mi><mo>=</mo><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mi>a</mi>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mi>a</mi><mo>=</mo><mn>1.</mn>\n      </mrow></annotation-xml></semantics></math></span> For example, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mn>2</mn>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><mfrac>\n          <mn>1</mn>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mn>2</mn>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><mfrac>\n          <mn>1</mn>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mn>2</mn><mo>=</mo><mn>1.</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mn>2</mn><mo>=</mo><mn>1.</mn>\n      </mrow></annotation-xml></semantics></math></span> The <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">multiplicative inverse of a matrix</span> is similar in concept, except that the product of matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n<mi>A</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>A</mi>\n      </mrow></annotation-xml></semantics></math></span> and its inverse <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow></annotation-xml></semantics></math></span> equals the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">identity matrix</span>. The identity matrix is a square matrix containing ones down the main diagonal and zeros everywhere else. We identify identity matrices by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msub>\n          <mi>I</mi>\n          <mi>n</mi>\n        </msub>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msub>\n          <mi>I</mi>\n          <mi>n</mi>\n        </msub>\n\n      </mrow></annotation-xml></semantics></math></span> where <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>n</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>n</mi>\n      </mrow></annotation-xml></semantics></math></span> represents the dimension of the matrix. Observe the following equations.</p>",
+      "zh": "<p id=\"                  \">We know that the multiplicative inverse of a real number <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi>\n      </mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>a</mi><mo>=</mo><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mi>a</mi>\n            </mfrac>\n\n          </mrow>\n          <mo>）</mo></mrow><mi>a</mi><mo>=</mo><mn>1.</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>a</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>a</mi><mo>=</mo><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mi>a</mi>\n            </mfrac>\n\n          </mrow>\n          <mo>）</mo></mrow><mi>a</mi><mo>=</mo><mn>1.</mn>\n      </mrow></annotation-xml></semantics></math></span> For example, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mn>2</mn>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><mfrac>\n          <mn>1</mn>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mn>2</mn>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><mfrac>\n          <mn>1</mn>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>）</mo></mrow><mn>2</mn><mo>=</mo><mn>1.</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mn>1</mn>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>）</mo></mrow><mn>2</mn><mo>=</mo><mn>1.</mn>\n      </mrow></annotation-xml></semantics></math></span> The <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">multiplicative inverse of a matrix</span> is similar in concept, except that the product of matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n<mi>A</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>A</mi>\n      </mrow></annotation-xml></semantics></math></span> and its inverse <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow></annotation-xml></semantics></math></span> equals the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">identity matrix</span>. The identity matrix is a square matrix containing ones down the main diagonal and zeros everywhere else. We identify identity matrices by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msub>\n          <mi>I</mi>\n          <mi>n</mi>\n        </msub>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msub>\n          <mi>I</mi>\n          <mi>n</mi>\n        </msub>\n\n      </mrow></annotation-xml></semantics></math></span> where <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>n</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>n</mi>\n      </mrow></annotation-xml></semantics></math></span> represents the dimension of the matrix. Observe the following equations.</p>",
+      "text_en": "We know that the multiplicative inverse of a real number a a is a −1 , a −1 , and a a −1 = a −1 a = ( 1 a ) a = 1. a a −1 = a −1 a = ( 1 a ) a = 1. For example, 2 −1 = 1 2 2 −1 = 1 2 and ( 1 2 ) 2 = 1. ( 1 2 ) 2 = 1. The multiplicative inverse of a matrix is similar in concept, except that the product of matrix A A and its inverse A −1 A −1 equals the identity matrix . The identity matrix is a square matrix containing ones down the main diagonal and zeros everywhere else. We identify identity matrices by I n I n where n n represents the dimension of the matrix. Observe the following equations.",
+      "text_zh": "We know that the multiplicative inverse of a real number a a is a −1 , a −1 , and a a −1 = a −1 a = ( 1 a ） a = 1. a a −1 = a −1 a = ( 1 a ） a = 1. For example, 2 −1 = 1 2 2 −1 = 1 2 and ( 1 2 ） 2 = 1. ( 1 2 ） 2 = 1. The multiplicative inverse of a matrix is similar in concept, except that the product of matrix A A and its inverse A −1 A −1 equals the identity matrix . The identity matrix is a square matrix containing ones down the main diagonal and zeros everywhere else. We identify identity matrices by I n I n where n n represents the dimension of the matrix. Observe the following equations."
+    },
+    {
+      "id": "blk-00054",
+      "tag": "p",
+      "en": "<p id=\"                  \">The identity matrix acts as a 1 in matrix algebra. For example, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi><mi>I</mi><mo>=</mo><mi>I</mi><mi>A</mi><mo>=</mo><mi>A</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi><mi>I</mi><mo>=</mo><mi>I</mi><mi>A</mi><mo>=</mo><mi>A</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>单位矩阵在矩阵代数中起 1 的作用。例如，<math display=\"inline\"><mi>A</mi><mi>I</mi><mo>=</mo><mi>I</mi><mi>A</mi><mo>=</mo><mi>A</mi></math>。</p>",
+      "text_en": "The identity matrix acts as a 1 in matrix algebra. For example, A I = I A = A . A I = I A = A .",
+      "text_zh": "单位矩阵在矩阵代数中起 1 的作用。例如， A I = I A = A 。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "p",
+      "en": "<p id=\"                  \">A matrix that has a multiplicative inverse has the properties</p>",
+      "zh": "<p>具有乘法逆元的矩阵满足以下性质</p>",
+      "text_en": "A matrix that has a multiplicative inverse has the properties",
+      "text_zh": "具有乘法逆元的矩阵满足以下性质"
+    },
+    {
+      "id": "blk-00056",
+      "tag": "p",
+      "en": "<p id=\"                  \">A matrix that has a multiplicative inverse is called an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">invertible matrix</span>. Only a square matrix may have a multiplicative inverse, as the reversibility, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>A</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>A</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> is a requirement. Not all square matrices have an inverse, but if <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi>\n      </mrow></annotation-xml></semantics></math></span> is invertible, then <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow></annotation-xml></semantics></math></span> is unique. We will look at two methods for finding the inverse of a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow></annotation-xml></semantics></math></span> matrix and a third method that can be used on both <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>×</mo><mn>3</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>3</mn><mo>×</mo><mn>3</mn>\n </mrow></annotation-xml></semantics></math></span> matrices.</p>",
+      "zh": "<p id=\"                  \">A matrix that has a multiplicative inverse is called an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">可逆矩阵</span>. Only a square matrix may have a multiplicative inverse, as the reversibility, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>A</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mo>=</mo><msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n        <mi>A</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> is a requirement. Not all square matrices have an inverse, but if <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi>\n      </mrow></annotation-xml></semantics></math></span> is invertible, then <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <msup>\n          <mi>A</mi>\n          <mrow>\n            <mn>−1</mn>\n          </mrow>\n        </msup>\n\n      </mrow></annotation-xml></semantics></math></span> is unique. We will look at two methods for finding the inverse of a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow></annotation-xml></semantics></math></span> matrix and a third method that can be used on both <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mn>2</mn><mo>×</mo><mn>2</mn>\n      </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>×</mo><mn>3</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>3</mn><mo>×</mo><mn>3</mn>\n </mrow></annotation-xml></semantics></math></span> matrices.</p>",
+      "text_en": "A matrix that has a multiplicative inverse is called an invertible matrix . Only a square matrix may have a multiplicative inverse, as the reversibility, A A −1 = A −1 A = I , A A −1 = A −1 A = I , is a requirement. Not all square matrices have an inverse, but if A A is invertible, then A −1 A −1 is unique. We will look at two methods for finding the inverse of a 2 × 2 2 × 2 matrix and a third method that can be used on both 2 × 2 2 × 2 and 3 × 3 3 × 3 matrices.",
+      "text_zh": "A matrix that has a multiplicative inverse is called an 可逆矩阵 . Only a square matrix may have a multiplicative inverse, as the reversibility, A A −1 = A −1 A = I , A A −1 = A −1 A = I , is a requirement. Not all square matrices have an inverse, but if A A is invertible, then A −1 A −1 is unique. We will look at two methods for finding the inverse of a 2 × 2 2 × 2 matrix and a third method that can be used on both 2 × 2 2 × 2 and 3 × 3 3 × 3 matrices."
+    },
+    {
+      "id": "blk-00057",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \">identity matrix</span>, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <msub>\n            <mi>I</mi>\n            <mi>n</mi>\n          </msub>\n          <mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <msub>\n            <mi>I</mi>\n            <mi>n</mi>\n          </msub>\n          <mo>,</mo>        </mrow></annotation-xml></semantics></math></span> is a square matrix containing ones down the main diagonal and zeros everywhere else.</p>",
+      "zh": "<p><span data-type=\"term\">单位矩阵</span> <math display=\"inline\"><msub><mi>I</mi><mi>n</mi></msub></math> 是主对角线上全为 1、其余元素全为 0 的 <math display=\"inline\"><mi>n</mi><mo>×</mo><mi>n</mi></math> 方阵。</p>",
+      "text_en": "The identity matrix , I n , I n , is a square matrix containing ones down the main diagonal and zeros everywhere else.",
+      "text_zh": "单位矩阵 I n 是主对角线上全为 1、其余元素全为 0 的 n × n 方阵。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Showing That the Identity Matrix Acts as a 1</h4>",
+      "zh": "<h4>证明单位矩阵起 1 的作用</h4>",
+      "text_en": "Showing That the Identity Matrix Acts as a 1",
+      "text_zh": "证明单位矩阵起 1 的作用"
+    },
+    {
+      "id": "blk-00058",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given matrix <em data-effect=\"       \">A</em>, show that <span class=\"               \"><math display=\"      \"><semantics><mrow>\n            <mrow>\n              <mi>A</mi><mi>I</mi><mo>=</mo><mi>I</mi><mi>A</mi><mo>=</mo><mi>A</mi><mo>.</mo>\n            </mrow>\n          </mrow><annotation-xml encoding=\"              \"><mrow>\n              <mi>A</mi><mi>I</mi><mo>=</mo><mi>I</mi><mi>A</mi><mo>=</mo><mi>A</mi><mo>.</mo>\n            </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>已知矩阵 <math display=\"inline\"><mi>A</mi></math>，证明 <math display=\"inline\"><mi>A</mi><mi>I</mi><mo>=</mo><mi>I</mi><mi>A</mi><mo>=</mo><mi>A</mi></math>。</p>",
+      "text_en": "Given matrix A , show that A I = I A = A . A I = I A = A .",
+      "text_zh": "已知矩阵 A ，证明 A I = I A = A 。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given two matrices, show that one is the multiplicative inverse of the other.\n      </strong></p>",
+      "zh": "<p>给定两个矩阵，证明其中一个为另一个的乘法逆元。</p>",
+      "text_en": "Given two matrices, show that one is the multiplicative inverse of the other.",
+      "text_zh": "给定两个矩阵，证明其中一个为另一个的乘法逆元。"
+    },
+    {
+      "id": "blk-00060",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Given matrix <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>A</mi>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>A</mi>\n          </mrow></annotation-xml></semantics></math> of order <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>×</mo><mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>×</mo><mi>n</mi>\n </mrow></annotation-xml></semantics></math> and matrix <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>B</mi>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>B</mi>\n          </mrow></annotation-xml></semantics></math> of order <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>×</mo><mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mo>×</mo><mi>n</mi>\n </mrow></annotation-xml></semantics></math> multiply <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>A</mi><mi>B</mi><mo>.</mo>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>A</mi><mi>B</mi><mo>.</mo>\n          </mrow></annotation-xml></semantics></math>\n        </li>\n        <li>If <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>A</mi><mi>B</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>A</mi><mi>B</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n          </mrow></annotation-xml></semantics></math> then find the product <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>B</mi><mi>A</mi><mo>.</mo>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>B</mi><mi>A</mi><mo>.</mo>\n          </mrow></annotation-xml></semantics></math> If <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>B</mi><mi>A</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>B</mi><mi>A</mi><mo>=</mo><mi>I</mi><mo>,</mo>\n          </mrow></annotation-xml></semantics></math> then <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>B</mi><mo>=</mo><msup>\n              <mi>A</mi>\n              <mrow>\n                <mn>−1</mn>\n              </mrow>\n            </msup>\n\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>B</mi><mo>=</mo><msup>\n              <mi>A</mi>\n              <mrow>\n                <mn>−1</mn>\n              </mrow>\n            </msup>\n\n          </mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mi>A</mi><mo>=</mo><msup>\n              <mi>B</mi>\n              <mrow>\n                <mn>−1</mn>\n              </mrow>\n            </msup>\n            <mo>.</mo>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mi>A</mi><mo>=</mo><msup>\n              <mi>B</mi>\n              <mrow>\n                <mn>−1</mn>\n              </mrow>\n            </msup>\n            <mo>.</mo>\n          </mrow></annotation-xml></semantics></math>\n        </li></ol>",
+      "zh": "<ol><li>已知 <math display=\"inline\"><mi>n</mi><mo>×</mo><mi>n</mi></math> 阶矩阵 <math display=\"inline\"><mi>A</mi></math> 与 <math display=\"inline\"><mi>n</mi><mo>×</mo><mi>n</mi></math> 阶矩阵 <math display=\"inline\"><mi>B</mi></math>，计算 <math display=\"inline\"><mi>A</mi><mi>B</mi></math>。</li>\n<li>若 <math display=\"inline\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>I</mi></math>，再求 <math display=\"inline\"><mi>B</mi><mi>A</mi></math>；若 <math display=\"inline\"><mi>B</mi><mi>A</mi><mo>=</mo><mi>I</mi></math> 也成立，则 <math display=\"inline\"><mi>B</mi><mo>=</mo><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math> 且 <math display=\"inline\"><mi>A</mi><mo>=</mo><msup><mi>B</mi><mo>−</mo><mn>1</mn></msup></math>。</li></ol>",
+      "text_en": "Given matrix A A of order n × n n × n and matrix B B of order n × n n × n multiply A B . A B . If A B = I , A B = I , then find the product B A . B A . If B A = I , B A = I , then B = A −1 B = A −1 and A = B −1 . A = B −1 .",
+      "text_zh": "已知 n × n 阶矩阵 A 与 n × n 阶矩阵 B ，计算 A B 。 若 A B = I ，再求 B A ；若 B A = I 也成立，则 B = A − 1 且 A = B − 1 。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Showing That Matrix <em data-effect=\"       \">A</em> Is the Multiplicative Inverse of Matrix <em data-effect=\"       \">B</em></h4>",
+      "zh": "<h4>证明矩阵 A 是矩阵 B 的乘法逆元</h4>",
+      "text_en": "Showing That Matrix A Is the Multiplicative Inverse of Matrix B",
+      "text_zh": "证明矩阵 A 是矩阵 B 的乘法逆元"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "p",
+      "en": "<p id=\"                  \">Show that the given matrices are multiplicative inverses of each other.</p>",
+      "zh": "<p>证明给定矩阵互为乘法逆元。</p>",
+      "text_en": "Show that the given matrices are multiplicative inverses of each other.",
+      "text_zh": "证明给定矩阵互为乘法逆元。"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "p",
+      "en": "<p id=\"                  \">Show that the following two matrices are inverses of each other.</p>",
+      "zh": "<p>证明下列两个矩阵互为逆矩阵。</p>",
+      "text_en": "Show that the following two matrices are inverses of each other.",
+      "text_zh": "证明下列两个矩阵互为逆矩阵。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Multiplicative Inverse Using Matrix Multiplication</h4>",
+      "zh": "<h4>用矩阵乘法求乘法逆元</h4>",
+      "text_en": "Finding the Multiplicative Inverse Using Matrix Multiplication",
+      "text_zh": "用矩阵乘法求乘法逆元"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can now determine whether two matrices are inverses, but how would we find the inverse of a given matrix? Since we know that the product of a matrix and its inverse is the identity matrix, we can find the inverse of a matrix by setting up an equation using <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">matrix multiplication</span>.</p>",
+      "zh": "<p>现在可以判断两个矩阵是否互为逆矩阵，但如何求给定矩阵的逆呢？设 <math display=\"inline\"><mi>A</mi></math> 为 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 矩阵，若存在矩阵 <math display=\"inline\"><mi>B</mi></math> 使 <math display=\"inline\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>I</mi></math>，可通过设未知元素并解方程组求出 <math display=\"inline\"><mi>B</mi></math>。</p>",
+      "text_en": "We can now determine whether two matrices are inverses, but how would we find the inverse of a given matrix? Since we know that the product of a matrix and its inverse is the identity matrix, we can find the inverse of a matrix by setting up an equation using matrix multiplication .",
+      "text_zh": "现在可以判断两个矩阵是否互为逆矩阵，但如何求给定矩阵的逆呢？设 A 为 2 × 2 矩阵，若存在矩阵 B 使 A B = I ，可通过设未知元素并解方程组求出 B 。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Multiplicative Inverse Using Matrix Multiplication</h4>",
+      "zh": "<h4>用矩阵乘法求乘法逆元</h4>",
+      "text_en": "Finding the Multiplicative Inverse Using Matrix Multiplication",
+      "text_zh": "用矩阵乘法求乘法逆元"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"                  \">Use matrix multiplication to find the inverse of the given matrix.</p>",
+      "zh": "<p>用矩阵乘法求给定矩阵的逆。</p>",
+      "text_en": "Use matrix multiplication to find the inverse of the given matrix.",
+      "text_zh": "用矩阵乘法求给定矩阵的逆。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Multiplicative Inverse by Augmenting with the Identity</h4>",
+      "zh": "<h4>用增广单位矩阵求乘法逆元</h4>",
+      "text_en": "Finding the Multiplicative Inverse by Augmenting with the Identity",
+      "text_zh": "用增广单位矩阵求乘法逆元"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "p",
+      "en": "<p id=\"                  \">Another way to find the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">multiplicative inverse</span> is by augmenting with the identity. When matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> is transformed into <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>I</mi><mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>I</mi><mo>,</mo>        </mrow></annotation-xml></semantics></math></span> the augmented matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>I</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>I</mi>        </mrow></annotation-xml></semantics></math></span> transforms into <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>.</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>.</mo>\n        </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">Another way to find the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">乘法逆元</span> is by augmenting with the identity. When matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> is transformed into <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>I</mi><mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>I</mi><mo>,</mo>        </mrow></annotation-xml></semantics></math></span> the augmented matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>I</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>I</mi>        </mrow></annotation-xml></semantics></math></span> transforms into <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>.</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>.</mo>\n        </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Another way to find the multiplicative inverse is by augmenting with the identity. When matrix A A is transformed into I , I , the augmented matrix I I transforms into A −1 . A −1 .",
+      "text_zh": "Another way to find the 乘法逆元 is by augmenting with the identity. When matrix A A is transformed into I , I , the augmented matrix I I transforms into A −1 . A −1 ."
+    },
+    {
+      "id": "blk-00066",
+      "tag": "p",
+      "en": "<p id=\"                  \">For example, given</p>",
+      "zh": "<p>例如，已知</p>",
+      "text_en": "For example, given",
+      "text_zh": "例如，已知"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"                  \">augment <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> with the identity</p>",
+      "zh": "<p>用单位矩阵增广 <math display=\"inline\"><mi>A</mi></math>：</p>",
+      "text_en": "augment A A with the identity",
+      "text_zh": "用单位矩阵增广 A ："
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"                  \">Perform <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">row operations</span> with the goal of turning <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> into the identity.</p>",
+      "zh": "<p>进行行变换，目标是使 <math display=\"inline\"><mi>A</mi></math> 变为单位矩阵。</p>",
+      "text_en": "Perform row operations with the goal of turning A A into the identity.",
+      "text_zh": "进行行变换，目标是使 A 变为单位矩阵。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Switch row 1 and row 2.\n         <div data-type=\"        \" id=\"                  \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>5</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>2</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>0</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>0</mn>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>5</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>3</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>2</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>0</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>0</mn>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow></annotation-xml></semantics></math>\n</div></li>\n      <li>Multiply row 2 by <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>−2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>−2</mn>\n </mrow></annotation-xml></semantics></math> and add to row 1.\n        <div data-type=\"        \" id=\"                  \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>2</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>0</mn>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>2</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>0</mn>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow></annotation-xml></semantics></math>\n</div></li>\n      <li>Multiply row 1 by <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>−2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>−2</mn>\n </mrow></annotation-xml></semantics></math> and add to row 2.\n        <div data-type=\"        \" id=\"                  \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mrow>\n        <mn>−1</mn>\n       </mrow>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>5</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mrow>\n        <mn>−1</mn>\n       </mrow>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>1</mn>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>5</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow></annotation-xml></semantics></math>\n</div></li>\n      <li>Add row 2 to row 1.\n        <div data-type=\"        \" id=\"                  \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mrow>\n        <mn>−1</mn>\n       </mrow>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>3</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−1</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>5</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mrow>\n        <mn>−1</mn>\n       </mrow>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>3</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−1</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>5</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−2</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow></annotation-xml></semantics></math>\n</div></li>\n       <li>Multiply row 2 by <math display=\"      \"><semantics><mrow>\n         <mrow>\n           <mspace width=\"     \"></mspace><mn>−1.</mn>\n         </mrow>\n       </mrow><annotation-xml encoding=\"              \"><mrow>\n           <mspace width=\"     \"></mspace><mn>−1.</mn>\n         </mrow></annotation-xml></semantics></math>\n\n         <div data-type=\"        \" id=\"                  \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>3</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−1</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−5</mn>\n      </mrow>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>2</mn>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>[</mo> <mrow>\n   <mrow><mrow>\n    <mtable columnalign=\"     \">\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n     </mtr>\n     <mtr columnalign=\"     \">\n      <mtd columnalign=\"     \">\n       <mn>0</mn>\n      </mtd>\n      <mtd columnalign=\"     \">\n       <mn>1</mn>\n      </mtd>\n     </mtr>\n\n    </mtable><mspace width=\"     \"></mspace><mtext></mtext>\n   </mrow><mo>|</mo></mrow><mspace width=\"     \"></mspace><mtext></mtext><mtable columnalign=\"     \">\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mn>3</mn>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−1</mn>\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr columnalign=\"     \">\n     <mtd columnalign=\"     \">\n      <mrow>\n       <mn>−5</mn>\n      </mrow>\n     </mtd>\n     <mtd columnalign=\"     \">\n      <mn>2</mn>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>]</mo></mrow>\n </mrow></annotation-xml></semantics></math>\n</div></li></ol>",
+      "zh": "<ol><li>交换第 1 行与第 2 行。</li>\n<li>将第 2 行乘以 <math display=\"inline\"><mo>−</mo><mn>2</mn></math> 加到第 1 行。</li>\n<li>将第 1 行乘以适当常数加到第 2 行，使左侧化为单位矩阵。</li>\n<li>此时增广矩阵右侧即为 <math display=\"inline\"><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math>。</li></ol>",
+      "text_en": "Switch row 1 and row 2. [ 5 3 2 1 | 0 1 1 0 ] [ 5 3 2 1 | 0 1 1 0 ] Multiply row 2 by −2 −2 and add to row 1. [ 1 1 2 1 | −2 1 1 0 ] [ 1 1 2 1 | −2 1 1 0 ] Multiply row 1 by −2 −2 and add to row 2. [ 1 1 0 −1 | −2 1 5 −2 ] [ 1 1 0 −1 | −2 1 5 −2 ] Add row 2 to row 1. [ 1 0 0 −1 | 3 −1 5 −2 ] [ 1 0 0 −1 | 3 −1 5 −2 ] Multiply row 2 by −1. −1. [ 1 0 0 1 | 3 −1 −5 2 ] [ 1 0 0 1 | 3 −1 −5 2 ]",
+      "text_zh": "交换第 1 行与第 2 行。 将第 2 行乘以 − 2 加到第 1 行。 将第 1 行乘以适当常数加到第 2 行，使左侧化为单位矩阵。 此时增广矩阵右侧即为 A − 1 。"
+    },
+    {
+      "id": "dup-004",
+      "tag": "p",
+      "en": "<p id=\"       \">The matrix we have found is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n           <mrow><msup>\n               <mi>A</mi>\n               <mrow>\n                 <mn>−1</mn>\n               </mrow>\n             </msup>\n             <mo>.</mo>\n           </mrow>\n         </mrow><annotation-xml encoding=\"              \"><mrow><msup>\n               <mi>A</mi>\n               <mrow>\n                 <mn>−1</mn>\n               </mrow>\n             </msup>\n             <mo>.</mo>\n           </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>求得的矩阵就是 <math display=\"inline\"><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math>。</p>",
+      "text_en": "The matrix we have found is A −1 . A −1 .",
+      "text_zh": "求得的矩阵就是 A − 1 。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Multiplicative Inverse of 2×2 Matrices Using a Formula</h4>",
+      "zh": "<h4>用公式求 2×2 矩阵的乘法逆元</h4>",
+      "text_en": "Finding the Multiplicative Inverse of 2×2 Matrices Using a Formula",
+      "text_zh": "用公式求 2×2 矩阵的乘法逆元"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"                  \">When we need to find the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">multiplicative inverse</span> of a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mn>2</mn><mo>×</mo><mn>2</mn>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mn>2</mn><mo>×</mo><mn>2</mn>        </mrow></annotation-xml></semantics></math></span> matrix, we can use a special formula instead of using matrix multiplication or augmenting with the identity.</p>",
+      "zh": "<p>当求 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 矩阵的乘法逆元时，不必用矩阵乘法或增广单位矩阵，可以使用一个专门的公式。</p>",
+      "text_en": "When we need to find the multiplicative inverse of a 2 × 2 2 × 2 matrix, we can use a special formula instead of using matrix multiplication or augmenting with the identity.",
+      "text_zh": "当求 2 × 2 矩阵的乘法逆元时，不必用矩阵乘法或增广单位矩阵，可以使用一个专门的公式。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"                  \">If <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> is a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mn>2</mn><mo>×</mo><mn>2</mn>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mn>2</mn><mo>×</mo><mn>2</mn>        </mrow></annotation-xml></semantics></math></span> matrix, such as</p>",
+      "zh": "<p>若 <math display=\"inline\"><mi>A</mi></math> 是如下的 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 矩阵：</p>",
+      "text_en": "If A A is a 2 × 2 2 × 2 matrix, such as",
+      "text_zh": "若 A 是如下的 2 × 2 矩阵："
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"                  \">the multiplicative inverse of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> is given by the formula</p>",
+      "zh": "<p>则 <math display=\"inline\"><mi>A</mi></math> 的乘法逆元由下式给出：</p>",
+      "text_en": "the multiplicative inverse of A A is given by the formula",
+      "text_zh": "则 A 的乘法逆元由下式给出："
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \">where <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo>≠</mo><mn>0.</mn>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo>≠</mo><mn>0.</mn>        </mrow></annotation-xml></semantics></math></span> If <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo>=</mo><mn>0</mn><mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo>=</mo><mn>0</mn><mo>,</mo>        </mrow></annotation-xml></semantics></math></span> then <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> has no inverse.</p>",
+      "zh": "<p>其中 <math display=\"inline\"><mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo>≠</mo><mn>0</mn></math>。若 <math display=\"inline\"><mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo>=</mo><mn>0</mn></math>，则 <math display=\"inline\"><mi>A</mi></math> 没有逆。</p>",
+      "text_en": "where a d − b c ≠ 0. a d − b c ≠ 0. If a d − b c = 0 , a d − b c = 0 , then A A has no inverse.",
+      "text_zh": "其中 a d − b c ≠ 0 。若 a d − b c = 0 ，则 A 没有逆。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using the Formula to Find the Multiplicative Inverse of Matrix <em data-effect=\"       \">A</em></h4>",
+      "zh": "<h4>用公式求矩阵 A 的乘法逆元</h4>",
+      "text_en": "Using the Formula to Find the Multiplicative Inverse of Matrix A",
+      "text_zh": "用公式求矩阵 A 的乘法逆元"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "p",
+      "en": "<p id=\"                  \">Use the formula to find the multiplicative inverse of</p>",
+      "zh": "<p>用公式求下列矩阵的乘法逆元</p>",
+      "text_en": "Use the formula to find the multiplicative inverse of",
+      "text_zh": "用公式求下列矩阵的乘法逆元"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"                  \">Using the formula, we have</p>",
+      "zh": "<p>套用公式，得到</p>",
+      "text_en": "Using the formula, we have",
+      "text_zh": "套用公式，得到"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis </span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can check that our formula works by using one of the other methods to calculate the inverse. Let’s augment <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>A</mi>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>A</mi>\n              </mrow></annotation-xml></semantics></math></span> with the identity.</p>",
+      "zh": "<p>可用另一种求逆方法检验公式是否正确。下面用单位矩阵增广来求逆。</p>",
+      "text_en": "We can check that our formula works by using one of the other methods to calculate the inverse. Let’s augment A A with the identity.",
+      "text_zh": "可用另一种求逆方法检验公式是否正确。下面用单位矩阵增广来求逆。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p id=\"                  \">Perform <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">row operations</span> with the goal of turning <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>A</mi>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>A</mi>\n              </mrow></annotation-xml></semantics></math></span> into the identity.</p>",
+      "zh": "<p>进行行变换，目标是使 <math display=\"inline\"><mi>A</mi></math> 变为单位矩阵。</p>",
+      "text_en": "Perform row operations with the goal of turning A A into the identity.",
+      "text_zh": "进行行变换，目标是使 A 变为单位矩阵。"
+    },
+    {
+      "id": "blk-00078",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Multiply row 1 by <math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mn>−2</mn>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mn>−2</mn>\n              </mrow></annotation-xml></semantics></math> and add to row 2.\n              <div data-type=\"        \" id=\"                  \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n                <mrow>\n                  <mrow><mo>[</mo> <mrow>\n                    <mtable>\n                      <mtr>\n                        <mtd>\n                          <mn>1</mn>\n                        </mtd>\n                        <mtd>\n                          <mrow>\n                            <mn>−2</mn>\n                          </mrow>\n                        </mtd>\n                      </mtr>\n                      <mtr>\n                        <mtd>\n                          <mn>0</mn>\n                        </mtd>\n                        <mtd>\n                          <mn>1</mn>\n                        </mtd>\n                      </mtr>\n\n                    </mtable><mspace width=\"     \"></mspace><mrow><mo>|</mo><mrow>\n                      <mspace width=\"     \"></mspace><mtable>\n                        <mtr>\n                          <mtd>\n                            <mn>1</mn>\n                          </mtd>\n                          <mtd>\n                            <mn>0</mn>\n                          </mtd>\n                        </mtr>\n                        <mtr>\n                          <mtd>\n                            <mrow>\n                              <mn>−2</mn>\n                            </mrow>\n                          </mtd>\n                          <mtd>\n                            <mn>1</mn>\n                          </mtd>\n                        </mtr>\n\n                      </mtable>\n                    </mrow></mrow>\n                  </mrow> <mo>]</mo></mrow>\n                </mrow>\n              </mrow><annotation-xml encoding=\"              \"><mrow>\n                  <mrow><mo>[</mo> <mrow>\n                    <mtable>\n                      <mtr>\n                        <mtd>\n                          <mn>1</mn>\n                        </mtd>\n                        <mtd>\n                          <mrow>\n                            <mn>−2</mn>\n                          </mrow>\n                        </mtd>\n                      </mtr>\n                      <mtr>\n                        <mtd>\n                          <mn>0</mn>\n                        </mtd>\n                        <mtd>\n                          <mn>1</mn>\n                        </mtd>\n                      </mtr>\n\n                    </mtable><mspace width=\"     \"></mspace><mrow><mo>|</mo><mrow>\n                      <mspace width=\"     \"></mspace><mtable>\n                        <mtr>\n                          <mtd>\n                            <mn>1</mn>\n                          </mtd>\n                          <mtd>\n                            <mn>0</mn>\n                          </mtd>\n                        </mtr>\n                        <mtr>\n                          <mtd>\n                            <mrow>\n                              <mn>−2</mn>\n                            </mrow>\n                          </mtd>\n                          <mtd>\n                            <mn>1</mn>\n                          </mtd>\n                        </mtr>\n\n                      </mtable>\n                    </mrow></mrow>\n                  </mrow> <mo>]</mo></mrow>\n                </mrow></annotation-xml></semantics></math>\n              </div></li>\n          <li>Multiply row 2 by 2 and add to row 1.\n            <div data-type=\"        \" id=\"                  \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n              <mrow>\n                <mrow><mo>[</mo> <mrow>\n                  <mtable>\n                    <mtr>\n                      <mtd>\n                        <mn>1</mn>\n                      </mtd>\n                      <mtd>\n                        <mn>0</mn>\n                      </mtd>\n                    </mtr>\n                    <mtr>\n                      <mtd>\n                        <mn>0</mn>\n                      </mtd>\n                      <mtd>\n                        <mn>1</mn>\n                      </mtd>\n                    </mtr>\n\n                  </mtable><mspace width=\"     \"></mspace><mrow><mo>|</mo><mrow>\n                    <mspace width=\"     \"></mspace><mtable>\n                      <mtr>\n                        <mtd>\n                          <mrow>\n                            <mn>−3</mn>\n                          </mrow>\n                        </mtd>\n                        <mtd>\n                          <mn>2</mn>\n                        </mtd>\n                      </mtr>\n                      <mtr>\n                        <mtd>\n                          <mrow>\n                            <mn>−2</mn>\n                          </mrow>\n                        </mtd>\n                        <mtd>\n                          <mn>1</mn>\n                        </mtd>\n                      </mtr>\n\n                    </mtable>\n                  </mrow></mrow>\n                </mrow> <mo>]</mo></mrow>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mrow><mo>[</mo> <mrow>\n                  <mtable>\n                    <mtr>\n                      <mtd>\n                        <mn>1</mn>\n                      </mtd>\n                      <mtd>\n                        <mn>0</mn>\n                      </mtd>\n                    </mtr>\n                    <mtr>\n                      <mtd>\n                        <mn>0</mn>\n                      </mtd>\n                      <mtd>\n                        <mn>1</mn>\n                      </mtd>\n                    </mtr>\n\n                  </mtable><mspace width=\"     \"></mspace><mrow><mo>|</mo><mrow>\n                    <mspace width=\"     \"></mspace><mtable>\n                      <mtr>\n                        <mtd>\n                          <mrow>\n                            <mn>−3</mn>\n                          </mrow>\n                        </mtd>\n                        <mtd>\n                          <mn>2</mn>\n                        </mtd>\n                      </mtr>\n                      <mtr>\n                        <mtd>\n                          <mrow>\n                            <mn>−2</mn>\n                          </mrow>\n                        </mtd>\n                        <mtd>\n                          <mn>1</mn>\n                        </mtd>\n                      </mtr>\n\n                    </mtable>\n                  </mrow></mrow>\n                </mrow> <mo>]</mo></mrow>\n              </mrow></annotation-xml></semantics></math>\n            </div></li></ol>",
+      "zh": "<ol><li>将第 1 行乘以 <math display=\"inline\"><mo>−</mo><mn>2</mn></math> 加到第 2 行。</li>\n<li>将第 2 行乘以 2 加到第 1 行，使左侧化为单位矩阵。</li></ol>",
+      "text_en": "Multiply row 1 by −2 −2 and add to row 2. [ 1 −2 0 1 | 1 0 −2 1 ] [ 1 −2 0 1 | 1 0 −2 1 ] Multiply row 2 by 2 and add to row 1. [ 1 0 0 1 | −3 2 −2 1 ] [ 1 0 0 1 | −3 2 −2 1 ]",
+      "text_zh": "将第 1 行乘以 − 2 加到第 2 行。 将第 2 行乘以 2 加到第 1 行，使左侧化为单位矩阵。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "p",
+      "en": "<p id=\"                  \">So, we have verified our original solution.</p>",
+      "zh": "<p>于是，我们验证了原来的解。</p>",
+      "text_en": "So, we have verified our original solution.",
+      "text_zh": "于是，我们验证了原来的解。"
+    },
+    {
+      "id": "blk-00080",
+      "tag": "p",
+      "en": "<p id=\"                  \">Use the formula to find the inverse of matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n            <mrow>\n              <mi>A</mi><mo>.</mo>\n            </mrow>\n          </mrow><annotation-xml encoding=\"              \"><mrow>\n              <mi>A</mi><mo>.</mo>\n            </mrow></annotation-xml></semantics></math></span> Verify your answer by augmenting with the identity matrix.</p>",
+      "zh": "<p>用公式求矩阵 <math display=\"inline\"><mi>A</mi></math> 的逆，并用单位矩阵增广法验证答案。</p>",
+      "text_en": "Use the formula to find the inverse of matrix A . A . Verify your answer by augmenting with the identity matrix.",
+      "text_zh": "用公式求矩阵 A 的逆，并用单位矩阵增广法验证答案。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Inverse of the Matrix, If It Exists</h4>",
+      "zh": "<h4>求矩阵的逆（若存在）</h4>",
+      "text_en": "Finding the Inverse of the Matrix, If It Exists",
+      "text_zh": "求矩阵的逆（若存在）"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the inverse, if it exists, of the given matrix.</p>",
+      "zh": "<p>求给定矩阵的逆（若存在）。</p>",
+      "text_en": "Find the inverse, if it exists, of the given matrix.",
+      "text_zh": "求给定矩阵的逆（若存在）。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Multiplicative Inverse of 3×3 Matrices</h4>",
+      "zh": "<h4>求 3×3 矩阵的乘法逆元</h4>",
+      "text_en": "Finding the Multiplicative Inverse of 3×3 Matrices",
+      "text_zh": "求 3×3 矩阵的乘法逆元"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "p",
+      "en": "<p id=\"                  \">Unfortunately, we do not have a formula similar to the one for a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mn>2</mn><mtext></mtext><mo>×</mo><mtext></mtext><mn>2</mn>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mn>2</mn><mtext></mtext><mo>×</mo><mtext></mtext><mn>2</mn>        </mrow></annotation-xml></semantics></math></span> matrix to find the inverse of a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mn>3</mn><mtext></mtext><mo>×</mo><mtext></mtext><mn>3</mn>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mn>3</mn><mtext></mtext><mo>×</mo><mtext></mtext><mn>3</mn>        </mrow></annotation-xml></semantics></math></span> matrix. Instead, we will augment the original matrix with the identity matrix and use <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">row operations</span> to obtain the inverse.</p>",
+      "zh": "<p>遗憾的是，没有类似 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 矩阵那样简单的公式可用来求 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的逆。因此，我们用单位矩阵增广原矩阵，再通过<span data-type=\"term\">行变换</span>求逆。</p>",
+      "text_en": "Unfortunately, we do not have a formula similar to the one for a 2 × 2 2 × 2 matrix to find the inverse of a 3 × 3 3 × 3 matrix. Instead, we will augment the original matrix with the identity matrix and use row operations to obtain the inverse.",
+      "text_zh": "遗憾的是，没有类似 2 × 2 矩阵那样简单的公式可用来求 3 × 3 矩阵的逆。因此，我们用单位矩阵增广原矩阵，再通过 行变换 求逆。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mn>3</mn><mo>×</mo><mn>3</mn>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mn>3</mn><mo>×</mo><mn>3</mn>        </mrow></annotation-xml></semantics></math></span>\n        matrix</p>",
+      "zh": "<p>已知 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵</p>",
+      "text_en": "Given a 3 × 3 3 × 3 matrix",
+      "text_zh": "已知 3 × 3 矩阵"
+    },
+    {
+      "id": "blk-00084",
+      "tag": "p",
+      "en": "<p id=\"                  \">augment <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> with the identity matrix</p>",
+      "zh": "<p>用单位矩阵增广 <math display=\"inline\"><mi>A</mi></math>：</p>",
+      "text_en": "augment A A with the identity matrix",
+      "text_zh": "用单位矩阵增广 A ："
+    },
+    {
+      "id": "blk-00085",
+      "tag": "p",
+      "en": "<p id=\"                  \">To begin, we write the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">augmented matrix</span> with the identity on the right and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> on the left. Performing elementary <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">row operations</span> so that the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">identity matrix</span> appears on the left, we will obtain the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">inverse matrix</span> on the right. We will find the inverse of this matrix in the next example.</p>",
+      "zh": "<p id=\"                  \">To begin, we write the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">增广矩阵</span> with the identity on the right and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> on the left. Performing elementary <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">行变换</span> so that the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">identity matrix</span> appears on the left, we will obtain the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">inverse matrix</span> on the right. We will find the inverse of this matrix in the next example.</p>",
+      "text_en": "To begin, we write the augmented matrix with the identity on the right and A A on the left. Performing elementary row operations so that the identity matrix appears on the left, we will obtain the inverse matrix on the right. We will find the inverse of this matrix in the next example.",
+      "text_zh": "To begin, we write the 增广矩阵 with the identity on the right and A A on the left. Performing elementary 行变换 so that the identity matrix appears on the left, we will obtain the inverse matrix on the right. We will find the inverse of this matrix in the next example."
+    },
+    {
+      "id": "blk-00086",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mn>3</mn><mo>×</mo><mn>3</mn>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mn>3</mn><mo>×</mo><mn>3</mn>\n          </mrow></annotation-xml></semantics></math></span> matrix, find the inverse</strong></p>",
+      "zh": "<p>已知 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵，求其逆</p>",
+      "text_en": "Given a 3 × 3 3 × 3 matrix, find the inverse",
+      "text_zh": "已知 3 × 3 矩阵，求其逆"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Write the original matrix augmented with the identity matrix on the right.</li>\n        <li>Use elementary row operations so that the identity appears on the left.</li>\n        <li>What is obtained on the right is the inverse of the original matrix.</li>\n          <li>Use matrix multiplication to show that <math display=\"      \"><semantics><mrow>\n            <mrow>\n              <mi>A</mi><msup>\n                <mi>A</mi>\n                <mrow>\n                  <mn>−1</mn>\n                </mrow>\n              </msup>\n              <mo>=</mo><mi>I</mi>\n            </mrow>\n          </mrow><annotation-xml encoding=\"              \"><mrow>\n              <mi>A</mi><msup>\n                <mi>A</mi>\n                <mrow>\n                  <mn>−1</mn>\n                </mrow>\n              </msup>\n              <mo>=</mo><mi>I</mi>\n            </mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n            <mrow>\n              <msup>\n                <mi>A</mi>\n                <mrow>\n                  <mn>−1</mn>\n                </mrow>\n              </msup>\n              <mi>A</mi><mo>=</mo><mi>I</mi><mo>.</mo>\n            </mrow>\n          </mrow><annotation-xml encoding=\"              \"><mrow>\n              <msup>\n                <mi>A</mi>\n                <mrow>\n                  <mn>−1</mn>\n                </mrow>\n              </msup>\n              <mi>A</mi><mo>=</mo><mi>I</mi><mo>.</mo>\n            </mrow></annotation-xml></semantics></math>\n          </li></ol>",
+      "zh": "<ol><li>写出在右侧增广了单位矩阵的原矩阵。</li><li>用初等行变换使左侧变为单位矩阵。</li><li>右侧所得即原矩阵的逆。</li><li>用矩阵乘法验证 <math display=\"inline\"><mi>A</mi><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup><mo>=</mo><mi>I</mi></math> 与 <math display=\"inline\"><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup><mi>A</mi><mo>=</mo><mi>I</mi></math>。</li></ol>",
+      "text_en": "Write the original matrix augmented with the identity matrix on the right. Use elementary row operations so that the identity appears on the left. What is obtained on the right is the inverse of the original matrix. Use matrix multiplication to show that A A −1 = I A A −1 = I and A −1 A = I . A −1 A = I .",
+      "text_zh": "写出在右侧增广了单位矩阵的原矩阵。 用初等行变换使左侧变为单位矩阵。 右侧所得即原矩阵的逆。 用矩阵乘法验证 A A − 1 = I 与 A − 1 A = I 。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Inverse of a 3 × 3 Matrix</h4>",
+      "zh": "<h4>求 3 × 3 矩阵的逆</h4>",
+      "text_en": "Finding the Inverse of a 3 × 3 Matrix",
+      "text_zh": "求 3 × 3 矩阵的逆"
+    },
+    {
+      "id": "blk-00088",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mn>3</mn><mo>×</mo><mn>3</mn>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mn>3</mn><mo>×</mo><mn>3</mn>\n              </mrow></annotation-xml></semantics></math></span> matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>A</mi><mo>,</mo>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>A</mi><mo>,</mo>\n              </mrow></annotation-xml></semantics></math></span> find the inverse.</p>",
+      "zh": "<p>已知 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵 <math display=\"inline\"><mi>A</mi></math>，求其逆。</p>",
+      "text_en": "Given the 3 × 3 3 × 3 matrix A , A , find the inverse.",
+      "text_zh": "已知 3 × 3 矩阵 A ，求其逆。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "p",
+      "en": "<p id=\"                  \">Augment <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>A</mi>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>A</mi>\n              </mrow></annotation-xml></semantics></math></span> with the identity matrix, and then begin row operations until the identity matrix replaces <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>A</mi><mo>.</mo>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>A</mi><mo>.</mo>\n              </mrow></annotation-xml></semantics></math></span> The matrix on the right will be the inverse of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>A</mi><mo>.</mo>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>A</mi><mo>.</mo>\n              </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>用单位矩阵增广 <math display=\"inline\"><mi>A</mi></math>，然后进行行变换，直到单位矩阵取代左侧的 <math display=\"inline\"><mi>A</mi></math>；右侧的矩阵就是 <math display=\"inline\"><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math>。</p>",
+      "text_en": "Augment A A with the identity matrix, and then begin row operations until the identity matrix replaces A . A . The matrix on the right will be the inverse of A . A .",
+      "text_zh": "用单位矩阵增广 A ，然后进行行变换，直到单位矩阵取代左侧的 A ；右侧的矩阵就是 A − 1 。"
+    },
+    {
+      "id": "blk-00090",
+      "tag": "p",
+      "en": "<p id=\"                  \">Thus,</p>",
+      "zh": "<p>因此，</p>",
+      "text_en": "Thus,",
+      "text_zh": "因此，"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis </span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "p",
+      "en": "<p id=\"                  \">To prove that <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>B</mi><mo>=</mo><msup>\n                  <mi>A</mi>\n                  <mrow>\n                    <mn>−1</mn>\n                  </mrow>\n                </msup>\n                <mo>,</mo>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>B</mi><mo>=</mo><msup>\n                  <mi>A</mi>\n                  <mrow>\n                    <mn>−1</mn>\n                  </mrow>\n                </msup>\n                <mo>,</mo>\n              </mrow></annotation-xml></semantics></math></span> let’s multiply the two matrices together to see if the product equals the identity, if <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <mi>A</mi><msup>\n                  <mi>A</mi>\n                  <mrow>\n                    <mn>−1</mn>\n                  </mrow>\n                </msup>\n                <mo>=</mo><mi>I</mi>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <mi>A</mi><msup>\n                  <mi>A</mi>\n                  <mrow>\n                    <mn>−1</mn>\n                  </mrow>\n                </msup>\n                <mo>=</mo><mi>I</mi>\n              </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n              <mrow>\n                <msup>\n                  <mi>A</mi>\n                  <mrow>\n                    <mn>−1</mn>\n                  </mrow>\n                </msup>\n                <mi>A</mi><mo>=</mo><mi>I</mi><mo>.</mo>\n              </mrow>\n            </mrow><annotation-xml encoding=\"              \"><mrow>\n                <msup>\n                  <mi>A</mi>\n                  <mrow>\n                    <mn>−1</mn>\n                  </mrow>\n                </msup>\n                <mi>A</mi><mo>=</mo><mi>I</mi><mo>.</mo>\n              </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>为证明 <math display=\"inline\"><mi>B</mi><mo>=</mo><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math>，将两矩阵相乘，检验乘积是否等于单位矩阵，即检验 <math display=\"inline\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>I</mi></math> 与 <math display=\"inline\"><mi>B</mi><mi>A</mi><mo>=</mo><mi>I</mi></math> 是否同时成立。</p>",
+      "text_en": "To prove that B = A −1 , B = A −1 , let’s multiply the two matrices together to see if the product equals the identity, if A A −1 = I A A −1 = I and A −1 A = I . A −1 A = I .",
+      "text_zh": "为证明 B = A − 1 ，将两矩阵相乘，检验乘积是否等于单位矩阵，即检验 A B = I 与 B A = I 是否同时成立。"
+    },
+    {
+      "id": "blk-00092",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the inverse of the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n            <mrow>\n              <mn>3</mn><mo>×</mo><mn>3</mn>\n            </mrow>\n          </mrow><annotation-xml encoding=\"              \"><mrow>\n              <mn>3</mn><mo>×</mo><mn>3</mn>\n            </mrow></annotation-xml></semantics></math></span> matrix.</p>",
+      "zh": "<p>求该 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的逆。</p>",
+      "text_en": "Find the inverse of the 3 × 3 3 × 3 matrix.",
+      "text_zh": "求该 3 × 3 矩阵的逆。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Solving a System of Linear Equations Using the Inverse of a Matrix</h3>",
+      "zh": "<h3>用矩阵的逆解线性方程组</h3>",
+      "text_en": "Solving a System of Linear Equations Using the Inverse of a Matrix",
+      "text_zh": "用矩阵的逆解线性方程组"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solving a system of linear equations using the inverse of a matrix requires the definition of two new matrices: <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>X</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>X</mi>\n      </mrow></annotation-xml></semantics></math></span> is the matrix representing the variables of the system, and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>B</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>B</mi>\n      </mrow></annotation-xml></semantics></math></span> is the matrix representing the constants. Using <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">matrix multiplication</span>, we may define a system of equations with the same number of equations as variables as</p>",
+      "zh": "<p id=\"                  \">Solving a system of linear equations using the inverse of a matrix requires the definition of two new matrices: <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>X</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>X</mi>\n      </mrow></annotation-xml></semantics></math></span> is the matrix representing the variables of the system, and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>B</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>B</mi>\n      </mrow></annotation-xml></semantics></math></span> is the matrix representing the constants. Using <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">矩阵乘法</span>, we may define a system of equations with the same number of equations as variables as</p>",
+      "text_en": "Solving a system of linear equations using the inverse of a matrix requires the definition of two new matrices: X X is the matrix representing the variables of the system, and B B is the matrix representing the constants. Using matrix multiplication , we may define a system of equations with the same number of equations as variables as",
+      "text_zh": "Solving a system of linear equations using the inverse of a matrix requires the definition of two new matrices: X X is the matrix representing the variables of the system, and B B is the matrix representing the constants. Using 矩阵乘法 , we may define a system of equations with the same number of equations as variables as"
+    },
+    {
+      "id": "blk-00094",
+      "tag": "p",
+      "en": "<p id=\"                  \">To solve a system of linear equations using an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">inverse matrix</span>, let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi>\n      </mrow></annotation-xml></semantics></math></span> be the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">coefficient matrix</span>, let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>X</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>X</mi>\n      </mrow></annotation-xml></semantics></math></span> be the variable matrix, and let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>B</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>B</mi>\n      </mrow></annotation-xml></semantics></math></span> be the constant matrix. Thus, we want to solve a system <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span> For example, look at the following system of equations.</p>",
+      "zh": "<p id=\"                  \">To solve a system of linear equations using an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">逆矩阵</span>, let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi>\n      </mrow></annotation-xml></semantics></math></span> be the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">系数矩阵</span>, let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>X</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>X</mi>\n      </mrow></annotation-xml></semantics></math></span> be the variable matrix, and let <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>B</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>B</mi>\n      </mrow></annotation-xml></semantics></math></span> be the constant matrix. Thus, we want to solve a system <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span> For example, look at the following system of equations.</p>",
+      "text_en": "To solve a system of linear equations using an inverse matrix , let A A be the coefficient matrix , let X X be the variable matrix, and let B B be the constant matrix. Thus, we want to solve a system A X = B . A X = B . For example, look at the following system of equations.",
+      "text_zh": "To solve a system of linear equations using an 逆矩阵 , let A A be the 系数矩阵 , let X X be the variable matrix, and let B B be the constant matrix. Thus, we want to solve a system A X = B . A X = B . For example, look at the following system of equations."
+    },
+    {
+      "id": "blk-00095",
+      "tag": "p",
+      "en": "<p id=\"                  \">From this system, the coefficient matrix is</p>",
+      "zh": "<p>由此方程组，系数矩阵为</p>",
+      "text_en": "From this system, the coefficient matrix is",
+      "text_zh": "由此方程组，系数矩阵为"
+    },
+    {
+      "id": "blk-00096",
+      "tag": "p",
+      "en": "<p id=\"                  \">The variable matrix is</p>",
+      "zh": "<p>变量矩阵为</p>",
+      "text_en": "The variable matrix is",
+      "text_zh": "变量矩阵为"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "p",
+      "en": "<p id=\"                  \">And the constant matrix is</p>",
+      "zh": "<p>常数矩阵为</p>",
+      "text_en": "And the constant matrix is",
+      "text_zh": "常数矩阵为"
+    },
+    {
+      "id": "blk-00098",
+      "tag": "p",
+      "en": "<p id=\"                  \">\n    Then <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi>\n      </mrow></annotation-xml></semantics></math></span> looks like</p>",
+      "zh": "<p>于是 <math display=\"inline\"><mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi></math> 写成</p>",
+      "text_en": "Then A X = B A X = B looks like",
+      "text_zh": "于是 A X = B 写成"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "p",
+      "en": "<p id=\"                  \">Recall the discussion earlier in this section regarding multiplying a real number by its inverse, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><msup>\n   <mn>2</mn>\n   <mrow>\n    <mn>−1</mn>\n   </mrow>\n  </msup>\n  <mo stretchy=\"     \">)</mo><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mn>1</mn>\n     <mn>2</mn>\n    </mfrac>\n\n   </mrow>\n  <mo>)</mo></mrow><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mn>1.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><msup>\n   <mn>2</mn>\n   <mrow>\n    <mn>−1</mn>\n   </mrow>\n  </msup>\n  <mo stretchy=\"     \">)</mo><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mn>1</mn>\n     <mn>2</mn>\n    </mfrac>\n\n   </mrow>\n  <mo>)</mo></mrow><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mn>1.</mn>\n </mrow></annotation-xml></semantics></math></span> To solve a single linear equation <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi><mi>x</mi><mo>=</mo><mi>b</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi><mi>x</mi><mo>=</mo><mi>b</mi>\n      </mrow></annotation-xml></semantics></math></span> for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>x</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>x</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> we would simply multiply both sides of the equation by the multiplicative inverse (reciprocal) of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span> Thus,</p>",
+      "zh": "<p id=\"                  \">Recall the discussion earlier in this section regarding multiplying a real number by its inverse, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><msup>\n   <mn>2</mn>\n   <mrow>\n    <mn>−1</mn>\n   </mrow>\n  </msup>\n  <mo stretchy=\"     \">)</mo><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mn>1</mn>\n     <mn>2</mn>\n    </mfrac>\n\n   </mrow>\n  <mo>)</mo></mrow><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mn>1.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><msup>\n   <mn>2</mn>\n   <mrow>\n    <mn>−1</mn>\n   </mrow>\n  </msup>\n  <mo stretchy=\"     \">)</mo><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mn>1</mn>\n     <mn>2</mn>\n    </mfrac>\n\n   </mrow>\n  <mo>)</mo></mrow><mspace width=\"     \"></mspace><mn>2</mn><mo>=</mo><mn>1.</mn>\n </mrow></annotation-xml></semantics></math></span> To solve a single linear equation <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi><mi>x</mi><mo>=</mo><mi>b</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi><mi>x</mi><mo>=</mo><mi>b</mi>\n      </mrow></annotation-xml></semantics></math></span> for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>x</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>x</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> we would simply multiply both sides of the equation by the multiplicative inverse (reciprocal) of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n       <mi>a</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n       <mi>a</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span> Thus,</p>",
+      "text_en": "Recall the discussion earlier in this section regarding multiplying a real number by its inverse, ( 2 −1 ) 2 = ( 1 2 ) 2 = 1. ( 2 −1 ) 2 = ( 1 2 ) 2 = 1. To solve a single linear equation a x = b a x = b for x , x , we would simply multiply both sides of the equation by the multiplicative inverse (reciprocal) of a . a . Thus,",
+      "text_zh": "Recall the discussion earlier in this section regarding multiplying a real number by its inverse, ( 2 −1 ) 2 = ( 1 2 ) 2 = 1. ( 2 −1 ) 2 = ( 1 2 ) 2 = 1. To solve a single linear equation a x = b a x = b for x , x , we would simply multiply both sides of the equation by the multiplicative inverse (reciprocal) of a . a . Thus,"
+    },
+    {
+      "id": "blk-00100",
+      "tag": "p",
+      "en": "<p id=\"                  \">The only difference between a solving a linear equation and a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">system of equations</span> written in matrix form is that finding the inverse of a matrix is more complicated, and matrix multiplication is a longer process. However, the goal is the same—to isolate the variable.</p>",
+      "zh": "<p>一元一次方程与矩阵形式方程组求解的唯一区别在于：矩阵乘法不满足交换律，因此必须用逆矩阵左乘 <math display=\"inline\"><mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi></math> 两边。</p>",
+      "text_en": "The only difference between a solving a linear equation and a system of equations written in matrix form is that finding the inverse of a matrix is more complicated, and matrix multiplication is a longer process. However, the goal is the same—to isolate the variable.",
+      "text_zh": "一元一次方程与矩阵形式方程组求解的唯一区别在于：矩阵乘法不满足交换律，因此必须用逆矩阵左乘 A X = B 两边。"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "p",
+      "en": "<p id=\"                  \">We will investigate this idea in detail, but it is helpful to begin with a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span> system and then move on to a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>×</mo><mn>3</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>3</mn><mo>×</mo><mn>3</mn>\n </mrow></annotation-xml></semantics></math></span> system.</p>",
+      "zh": "<p>我们将详细研究这一思路，先从 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 方程组开始，再推广到 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 方程组。</p>",
+      "text_en": "We will investigate this idea in detail, but it is helpful to begin with a 2 × 2 2 × 2 system and then move on to a 3 × 3 3 × 3 system.",
+      "text_zh": "我们将详细研究这一思路，先从 2 × 2 方程组开始，再推广到 3 × 3 方程组。"
+    },
+    {
+      "id": "blk-00102",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given a system of equations, write the coefficient matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi><mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi><mo>,</mo>        </mrow></annotation-xml></semantics></math></span> the variable matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>X</mi><mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>X</mi><mo>,</mo>        </mrow></annotation-xml></semantics></math></span> and the constant matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>B</mi><mo>.</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>B</mi><mo>.</mo>        </mrow></annotation-xml></semantics></math></span> Then</p>",
+      "zh": "<p id=\"                  \">Given a system of equations, write the coefficient matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi><mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi><mo>,</mo>        </mrow></annotation-xml></semantics></math></span> the variable matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>X</mi><mo>,</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>X</mi><mo>,</mo>        </mrow></annotation-xml></semantics></math></span> and the constant matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>B</mi><mo>.</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>B</mi><mo>.</mo>        </mrow></annotation-xml></semantics></math></span> Then</p>",
+      "text_en": "Given a system of equations, write the coefficient matrix A , A , the variable matrix X , X , and the constant matrix B . B . Then",
+      "text_zh": "Given a system of equations, write the coefficient matrix A , A , the variable matrix X , X , and the constant matrix B . B . Then"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "p",
+      "en": "<p id=\"                  \">Multiply both sides by the inverse of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> to obtain the solution.</p>",
+      "zh": "<p>两边同乘 <math display=\"inline\"><mi>A</mi></math> 的逆，得到解。</p>",
+      "text_en": "Multiply both sides by the inverse of A A to obtain the solution.",
+      "text_zh": "两边同乘 A 的逆，得到解。"
+    },
+    {
+      "id": "blk-00104",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>If the coefficient matrix does not have an inverse, does that mean the system has no solution?</strong></p>",
+      "zh": "<p>若系数矩阵不可逆，是否意味着方程组无解？</p>",
+      "text_en": "If the coefficient matrix does not have an inverse, does that mean the system has no solution?",
+      "text_zh": "若系数矩阵不可逆，是否意味着方程组无解？"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving a 2 × 2 System Using the Inverse of a Matrix</h4>",
+      "zh": "<h4>用矩阵的逆解 2 × 2 方程组</h4>",
+      "text_en": "Solving a 2 × 2 System Using the Inverse of a Matrix",
+      "text_zh": "用矩阵的逆解 2 × 2 方程组"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the given system of equations using the inverse of a matrix.</p>",
+      "zh": "<p>用矩阵的逆解给定方程组。</p>",
+      "text_en": "Solve the given system of equations using the inverse of a matrix.",
+      "text_zh": "用矩阵的逆解给定方程组。"
+    },
+    {
+      "id": "blk-00106",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Can we solve for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>X</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>X</mi>        </mrow></annotation-xml></semantics></math></span> by finding the product <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>B</mi><msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>?</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>B</mi><msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>?</mo>\n        </mrow></annotation-xml></semantics></math></span>\n      </strong></p>",
+      "zh": "<p><strong>能否通过求乘积 <math display=\"inline\"><mi>B</mi><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math> 来解出 <math display=\"inline\"><mi>X</mi></math>？</strong></p>",
+      "text_en": "Can we solve for X X by finding the product B A −1 ? B A −1 ?",
+      "text_zh": "能否通过求乘积 B A − 1 来解出 X ？"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "p",
+      "en": "<p id=\"                  \"><em data-effect=\"       \">No, recall that matrix multiplication is not commutative, so <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mi>B</mi><mo>≠</mo><mi>B</mi><msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>.</mo>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mi>B</mi><mo>≠</mo><mi>B</mi><msup>\n            <mi>A</mi>\n            <mrow>\n              <mn>−1</mn>\n            </mrow>\n          </msup>\n          <mo>.</mo>        </mrow></annotation-xml></semantics></math></span> Consider our steps for solving the matrix equation.</em></p>",
+      "zh": "<p><em data-effect=\"italic\">不能。回想矩阵乘法不满足交换律，因此 <math display=\"inline\"><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup><mi>B</mi><mo>≠</mo><mi>B</mi><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math>。观察解矩阵方程的步骤：</em></p>",
+      "text_en": "No, recall that matrix multiplication is not commutative, so A −1 B ≠ B A −1 . A −1 B ≠ B A −1 . Consider our steps for solving the matrix equation.",
+      "text_zh": "不能。回想矩阵乘法不满足交换律，因此 A − 1 B ≠ B A − 1 。观察解矩阵方程的步骤："
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving a 3 × 3 System Using the Inverse of a Matrix</h4>",
+      "zh": "<h4>用矩阵的逆解 3 × 3 方程组</h4>",
+      "text_en": "Solving a 3 × 3 System Using the Inverse of a Matrix",
+      "text_zh": "用矩阵的逆解 3 × 3 方程组"
+    },
+    {
+      "id": "blk-00108",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the following system using the inverse of a matrix.</p>",
+      "zh": "<p>用矩阵的逆解下列方程组。</p>",
+      "text_en": "Solve the following system using the inverse of a matrix.",
+      "text_zh": "用矩阵的逆解下列方程组。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the system using the inverse of the coefficient matrix.</p>",
+      "zh": "<p>用系数矩阵的逆解方程组。</p>",
+      "text_en": "Solve the system using the inverse of the coefficient matrix.",
+      "text_zh": "用系数矩阵的逆解方程组。"
+    },
+    {
+      "id": "blk-00110",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given a system of equations, solve with matrix inverses using a calculator.\n      </strong></p>",
+      "zh": "<p>给定方程组，用计算器借助矩阵逆求解。</p>",
+      "text_en": "Given a system of equations, solve with matrix inverses using a calculator.",
+      "text_zh": "给定方程组，用计算器借助矩阵逆求解。"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Save the coefficient matrix and the constant matrix as matrix variables <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mrow><mo>[</mo> <mi>A</mi> <mo>]</mo></mrow>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mrow><mo>[</mo> <mi>A</mi> <mo>]</mo></mrow>\n          </mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n          <mrow>\n            <mrow><mo>[</mo> <mi>B</mi> <mo>]</mo></mrow><mo>.</mo>\n          </mrow>\n        </mrow><annotation-xml encoding=\"              \"><mrow>\n            <mrow><mo>[</mo> <mi>B</mi> <mo>]</mo></mrow><mo>.</mo>\n          </mrow></annotation-xml></semantics></math>\n        </li>\n      <li>Enter the multiplication into the calculator, calling up each matrix variable as needed.</li>\n      <li>If the coefficient matrix is invertible, the calculator will present the solution matrix; if the coefficient matrix is not invertible, the calculator will present an error message.</li></ol>",
+      "zh": "<ol><li>将系数矩阵与常数矩阵存为矩阵变量 <math display=\"inline\"><mo>[</mo><mi>A</mi><mo>]</mo></math> 与 <math display=\"inline\"><mo>[</mo><mi>B</mi><mo>]</mo></math>。</li>\n<li>在计算器中输入乘法 <math display=\"inline\"><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup><mi>B</mi></math>，按需调用矩阵变量。</li>\n<li>若系数矩阵可逆，计算器会给出解矩阵；若不可逆，计算器将显示错误信息，表明方程组无唯一解。</li></ol>",
+      "text_en": "Save the coefficient matrix and the constant matrix as matrix variables [ A ] [ A ] and [ B ] . [ B ] . Enter the multiplication into the calculator, calling up each matrix variable as needed. If the coefficient matrix is invertible, the calculator will present the solution matrix; if the coefficient matrix is not invertible, the calculator will present an error message.",
+      "text_zh": "将系数矩阵与常数矩阵存为矩阵变量 [ A ] 与 [ B ] 。 在计算器中输入乘法 A − 1 B ，按需调用矩阵变量。 若系数矩阵可逆，计算器会给出解矩阵；若不可逆，计算器将显示错误信息，表明方程组无唯一解。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using a Calculator to Solve a System of Equations with Matrix Inverses</h4>",
+      "zh": "<h4>用计算器通过矩阵逆解方程组</h4>",
+      "text_en": "Using a Calculator to Solve a System of Equations with Matrix Inverses",
+      "text_zh": "用计算器通过矩阵逆解方程组"
+    },
+    {
+      "id": "blk-00112",
+      "tag": "p",
+      "en": "<p id=\"                  \">Solve the system of equations with matrix inverses using a calculator</p>",
+      "zh": "<p>用计算器通过矩阵逆解方程组</p>",
+      "text_en": "Solve the system of equations with matrix inverses using a calculator",
+      "text_zh": "用计算器通过矩阵逆解方程组"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access these online resources for additional instruction and practice with solving systems with inverses.</p>",
+      "zh": "<p>访问以下在线资源，获得关于用逆矩阵解方程组的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with solving systems with inverses.",
+      "text_zh": "访问以下在线资源，获得关于用逆矩阵解方程组的更多讲解与练习。"
+    },
+    {
+      "id": "blk-00114",
+      "tag": "ul",
+      "en": "<ul id=\"                  \">\n        <li><a href=\"                                  \" target=\"      \" rel=\"                 \" aria-label=\"                         \">The Identity Matrix</a></li>\n        <li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                                  \">Determining Inverse Matrices</a></li>\n        <li><a href=\"                                   \" target=\"      \" rel=\"                 \" aria-label=\"                                                            \">Using a Matrix Equation to Solve a System of Equations</a></li></ul>",
+      "zh": "<ul><li><a href=\"https://openstax.org\">单位矩阵</a></li><li><a href=\"https://openstax.org\">求逆矩阵</a></li><li><a href=\"https://openstax.org\">用矩阵方程解方程组</a></li></ul>",
+      "text_en": "The Identity Matrix Determining Inverse Matrices Using a Matrix Equation to Solve a System of Equations",
+      "text_zh": "单位矩阵 求逆矩阵 用矩阵方程解方程组"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">11.7 Section Exercises</span></h3>",
+      "zh": "<h3>11.7 节习题</h3>",
+      "text_en": "11.7 Section Exercises",
+      "text_zh": "11.7 节习题"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4>代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "p",
+      "en": "<p id=\"                  \">In the following exercises, show that matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi>        </mrow></annotation-xml></semantics></math></span> is the inverse of matrix <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>B</mi><mo>.</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>B</mi><mo>.</mo>\n        </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>在以下习题中，证明矩阵 <math display=\"inline\"><mi>A</mi></math> 是矩阵 <math display=\"inline\"><mi>B</mi></math> 的逆。</p>",
+      "text_en": "In the following exercises, show that matrix A A is the inverse of matrix B . B .",
+      "text_zh": "在以下习题中，证明矩阵 A 是矩阵 B 的逆。"
+    },
+    {
+      "id": "blk-00116",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the multiplicative inverse of each matrix, if it exists.</p>",
+      "zh": "<p>对于以下习题，求各矩阵的乘法逆元（若存在）。</p>",
+      "text_en": "For the following exercises, find the multiplicative inverse of each matrix, if it exists.",
+      "text_zh": "对于以下习题，求各矩阵的乘法逆元（若存在）。"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, solve the system using the inverse of a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span> matrix.</p>",
+      "zh": "<p>对于以下习题，用 2 × 2 矩阵的逆解方程组。</p>",
+      "text_en": "For the following exercises, solve the system using the inverse of a 2 × 2 2 × 2 matrix.",
+      "text_zh": "对于以下习题，用 2 × 2 矩阵的逆解方程组。"
+    },
+    {
+      "id": "blk-00118",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, solve a system using the inverse of a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mn>3</mn><mtext></mtext><mo>×</mo><mtext></mtext><mn>3</mn>        </mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mn>3</mn><mtext></mtext><mo>×</mo><mtext></mtext><mn>3</mn>        </mrow></annotation-xml></semantics></math></span>\n        matrix.</p>",
+      "zh": "<p>对于以下习题，用 3 × 3 矩阵的逆解方程组。</p>",
+      "text_en": "For the following exercises, solve a system using the inverse of a 3 × 3 3 × 3 matrix.",
+      "text_zh": "对于以下习题，用 3 × 3 矩阵的逆解方程组。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Technology</h4>",
+      "zh": "<h4>技术题</h4>",
+      "text_en": "Technology",
+      "text_zh": "技术题"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use a calculator to solve the system of equations with matrix inverses.</p>",
+      "zh": "<p>对于以下习题，用计算器通过矩阵逆解方程组。</p>",
+      "text_en": "For the following exercises, use a calculator to solve the system of equations with matrix inverses.",
+      "text_zh": "对于以下习题，用计算器通过矩阵逆解方程组。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4>拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00120",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the inverse of the given matrix.</p>",
+      "zh": "<p>对于以下习题，求给定矩阵的逆。</p>",
+      "text_en": "For the following exercises, find the inverse of the given matrix.",
+      "text_zh": "对于以下习题，求给定矩阵的逆。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Real-World Applications</h4>",
+      "zh": "<h4>实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write a system of equations that represents the situation. Then, solve the system using the inverse of a matrix.</p>",
+      "zh": "<p>对于以下习题，写出描述该情境的方程组，然后用矩阵逆求解。</p>",
+      "text_en": "For the following exercises, write a system of equations that represents the situation. Then, solve the system using the inverse of a matrix.",
+      "text_zh": "对于以下习题，写出描述该情境的方程组，然后用矩阵逆求解。"
+    }
+  ]
+}

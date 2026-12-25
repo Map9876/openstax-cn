@@ -1,0 +1,591 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "11-8-solving-systems-with-cramers-rule",
+  "title": {
+    "en": "11.8 Solving Systems with Cramer's Rule",
+    "zh": "11.8 用克拉默法则解方程组"
+  },
+  "chapter": "",
+  "chapter_title": "11 Systems of Equations and Inequalities",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-8-solving-systems-with-cramers-rule",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-11-8-solving-systems-with-cramers-rule",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.8 Solving Systems with Cramer's Rule</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">11.8 用克拉默法则解方程组</span></h2>",
+      "text_en": " 11.8 Solving Systems with Cramer's Rule",
+      "text_zh": "11.8 用克拉默法则解方程组"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">11.8</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Solving Systems with Cramer's Rule</span></h2>",
+      "zh": "<h2><span class=\"os-number\">11.8</span> <span class=\"os-text\">用克拉默法则解方程组</span></h2>",
+      "text_en": "11.8 Solving Systems with Cramer's Rule",
+      "text_zh": "11.8 用克拉默法则解方程组"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p id=\"          \">在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00039",
+      "tag": "ul",
+      "en": "<ul id=\"          \"><li>Evaluate  2 × 2  determinants.</li>\n    <li>Use Cramer’s Rule to solve a system of equations in two variables.</li>\n    <li>Evaluate  3 × 3  determinants.</li>\n    <li>Use Cramer’s Rule to solve a system of three equations in three variables.</li>\n    <li>Know the properties of determinants.</li></ul>",
+      "zh": "<ul><li>计算 2 × 2 行列式。</li><li>用克拉默法则解二元方程组。</li><li>计算 3 × 3 行列式。</li><li>用克拉默法则解三元方程组。</li><li>了解行列式的性质。</li></ul>",
+      "text_en": "Evaluate 2 × 2 determinants. Use Cramer’s Rule to solve a system of equations in two variables. Evaluate 3 × 3 determinants. Use Cramer’s Rule to solve a system of three equations in three variables. Know the properties of determinants.",
+      "text_zh": "计算 2 × 2 行列式。 用克拉默法则解二元方程组。 计算 3 × 3 行列式。 用克拉默法则解三元方程组。 了解行列式的性质。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"            \">We have learned how to solve systems of equations in two variables and three variables, and by multiple methods: substitution, addition, Gaussian elimination, using the inverse of a matrix, and graphing. Some of these methods are easier to apply than others and are more appropriate in certain situations. In this section, we will study two more strategies for solving systems of equations.</p>",
+      "zh": "<p>我们已经学习了如何用多种方法解二元和三元方程组，包括代入法、消元法、高斯消元法和矩阵逆法。本节介绍最后一种利用行列式求解的方法——克拉默法则。</p>",
+      "text_en": "We have learned how to solve systems of equations in two variables and three variables, and by multiple methods: substitution, addition, Gaussian elimination, using the inverse of a matrix, and graphing. Some of these methods are easier to apply than others and are more appropriate in certain situations. In this section, we will study two more strategies for solving systems of equations.",
+      "text_zh": "我们已经学习了如何用多种方法解二元和三元方程组，包括代入法、消元法、高斯消元法和矩阵逆法。本节介绍最后一种利用行列式求解的方法——克拉默法则。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Evaluating the Determinant of a 2×2 Matrix</h3>",
+      "zh": "<h3>计算 2×2 矩阵的行列式</h3>",
+      "text_en": "Evaluating the Determinant of a 2×2 Matrix",
+      "text_zh": "计算 2×2 矩阵的行列式"
+    },
+    {
+      "id": "blk-00040",
+      "tag": "p",
+      "en": "<p id=\"            \">A determinant is a real number that can be very useful in mathematics because it has multiple applications, such as calculating area, volume, and other quantities. Here, we will use determinants to reveal whether a matrix is invertible by using the entries of a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">square matrix</span> to determine whether there is a solution to the system of equations. Perhaps one of the more interesting applications, however, is their use in cryptography. Secure signals or messages are sometimes sent encoded in a matrix. The data can only be decrypted with an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">invertible matrix</span> and the determinant. For our purposes, we focus on the determinant as an indication of the invertibility of the matrix. Calculating the determinant of a matrix involves following the specific patterns that are outlined in this section.</p>",
+      "zh": "<p id=\"            \">A determinant is a real number that can be very useful in mathematics because it has multiple applications, such as calculating area, volume, and other quantities. Here, we will use determinants to reveal whether a matrix is invertible by using the entries of a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">方阵</span> to determine whether there is a solution to the system of equations. Perhaps one of the more interesting applications, however, is their use in cryptography. Secure signals or messages are sometimes sent encoded in a matrix. The data can only be decrypted with an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">invertible matrix</span> and the determinant. For our purposes, we focus on the determinant as an indication of the invertibility of the matrix. Calculating the determinant of a matrix involves following the specific patterns that are outlined in this section.</p>",
+      "text_en": "A determinant is a real number that can be very useful in mathematics because it has multiple applications, such as calculating area, volume, and other quantities. Here, we will use determinants to reveal whether a matrix is invertible by using the entries of a square matrix to determine whether there is a solution to the system of equations. Perhaps one of the more interesting applications, however, is their use in cryptography. Secure signals or messages are sometimes sent encoded in a matrix. The data can only be decrypted with an invertible matrix and the determinant. For our purposes, we focus on the determinant as an indication of the invertibility of the matrix. Calculating the determinant of a matrix involves following the specific patterns that are outlined in this section.",
+      "text_zh": "A determinant is a real number that can be very useful in mathematics because it has multiple applications, such as calculating area, volume, and other quantities. Here, we will use determinants to reveal whether a matrix is invertible by using the entries of a 方阵 to determine whether there is a solution to the system of equations. Perhaps one of the more interesting applications, however, is their use in cryptography. Secure signals or messages are sometimes sent encoded in a matrix. The data can only be decrypted with an invertible matrix and the determinant. For our purposes, we focus on the determinant as an indication of the invertibility of the matrix. Calculating the determinant of a matrix involves following the specific patterns that are outlined in this section."
+    },
+    {
+      "id": "blk-00041",
+      "tag": "p",
+      "en": "<p id=\"            \">The <span data-type=\"    \" id=\"          \" group-by=\" \">determinant</span> of a <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn> </mrow></annotation-xml></semantics></math></span> matrix, given</p>",
+      "zh": "<p>给定 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 矩阵，其行列式</p>",
+      "text_en": "The determinant of a 2 × 2 2 × 2 matrix, given",
+      "text_zh": "给定 2 × 2 矩阵，其行列式"
+    },
+    {
+      "id": "blk-00042",
+      "tag": "p",
+      "en": "<p id=\"            \">is defined as</p>",
+      "zh": "<p>定义为</p>",
+      "text_en": "is defined as",
+      "text_zh": "定义为"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Determinant of a 2 × 2 Matrix</h4>",
+      "zh": "<h4>求 2 × 2 矩阵的行列式</h4>",
+      "text_en": "Finding the Determinant of a 2 × 2 Matrix",
+      "text_zh": "求 2 × 2 矩阵的行列式"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "p",
+      "en": "<p id=\"            \">Find the determinant of the given matrix.</p>",
+      "zh": "<p>求给定矩阵的行列式。</p>",
+      "text_en": "Find the determinant of the given matrix.",
+      "text_zh": "求给定矩阵的行列式。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using Cramer’s Rule to Solve a System of Two Equations in Two Variables</h3>",
+      "zh": "<h3>用克拉默法则解二元方程组</h3>",
+      "text_en": "Using Cramer’s Rule to Solve a System of Two Equations in Two Variables",
+      "text_zh": "用克拉默法则解二元方程组"
+    },
+    {
+      "id": "blk-00044",
+      "tag": "p",
+      "en": "<p id=\"            \">We will now introduce a final method for solving systems of equations that uses determinants. Known as <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Cramer’s Rule</span>, this technique dates back to the middle of the 18th century and is named for its innovator, the Swiss mathematician Gabriel Cramer (1704-1752), who introduced it in 1750 in <span data-type=\"       \">Introduction à l'Analyse des lignes Courbes algébriques</span>. Cramer’s Rule is a viable and efficient method for finding solutions to systems with an arbitrary number of unknowns, provided that we have the same number of equations as unknowns.</p>",
+      "zh": "<p id=\"            \">We will now introduce a final method for solving systems of equations that uses determinants. Known as <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">克拉默法则</span>，这一方法可追溯至 18 世纪中叶，以创立者瑞士数学家加布里埃尔·克拉默（Gabriel Cramer，1704—1752）命名，他于 1750 年在《代数分析教程》（Introduction à l’analyse des lignes courbes algébriques）中提出该法则。<span data-type=\"       \">Introduction à l'Analyse des lignes Courbes algébriques</span>. Cramer’s Rule is a viable and efficient method for finding solutions to systems with an arbitrary number of unknowns, provided that we have the same number of equations as unknowns.</p>",
+      "text_en": "We will now introduce a final method for solving systems of equations that uses determinants. Known as Cramer’s Rule , this technique dates back to the middle of the 18th century and is named for its innovator, the Swiss mathematician Gabriel Cramer (1704-1752), who introduced it in 1750 in Introduction à l'Analyse des lignes Courbes algébriques . Cramer’s Rule is a viable and efficient method for finding solutions to systems with an arbitrary number of unknowns, provided that we have the same number of equations as unknowns.",
+      "text_zh": "We will now introduce a final method for solving systems of equations that uses determinants. Known as 克拉默法则 ，这一方法可追溯至 18 世纪中叶，以创立者瑞士数学家加布里埃尔·克拉默（Gabriel Cramer，1704—1752）命名，他于 1750 年在《代数分析教程》（Introduction à l’analyse des lignes courbes algébriques）中提出该法则。 Introduction à l'Analyse des lignes Courbes algébriques . Cramer’s Rule is a viable and efficient method for finding solutions to systems with an arbitrary number of unknowns, provided that we have the same number of equations as unknowns."
+    },
+    {
+      "id": "blk-00045",
+      "tag": "p",
+      "en": "<p id=\"            \">Cramer’s Rule will give us the unique solution to a system of equations, if it exists. However, if the system has no solution or an infinite number of solutions, this will be indicated by a determinant of zero. To find out if the system is inconsistent or dependent, another method, such as elimination, will have to be used.</p>",
+      "zh": "<p id=\"            \">Cramer’s Rule will give us the unique solution to a system of equations, if it exists. However, if the system has no solution or an infinite number of solutions, this will be indicated by a determinant of zero. To find out if the system is inconsistent or dependent, another method, such as elimination, will have to be used.</p>",
+      "text_en": "Cramer’s Rule will give us the unique solution to a system of equations, if it exists. However, if the system has no solution or an infinite number of solutions, this will be indicated by a determinant of zero. To find out if the system is inconsistent or dependent, another method, such as elimination, will have to be used.",
+      "text_zh": "Cramer’s Rule will give us the unique solution to a system of equations, if it exists. However, if the system has no solution or an infinite number of solutions, this will be indicated by a determinant of zero. To find out if the system is inconsistent or dependent, another method, such as elimination, will have to be used."
+    },
+    {
+      "id": "blk-00046",
+      "tag": "p",
+      "en": "<p id=\"            \">To understand Cramer’s Rule, let’s look closely at how we solve systems of linear equations using basic row operations. Consider a system of two equations in two variables.</p>",
+      "zh": "<p>为理解克拉默法则，先仔细看看如何用基本行变换解线性方程组。</p>",
+      "text_en": "To understand Cramer’s Rule, let’s look closely at how we solve systems of linear equations using basic row operations. Consider a system of two equations in two variables.",
+      "text_zh": "为理解克拉默法则，先仔细看看如何用基本行变换解线性方程组。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "p",
+      "en": "<p id=\"            \">We eliminate one variable using row operations and solve for the other. Say that we wish to solve for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>.</mo> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>.</mo> </mrow></annotation-xml></semantics></math></span> If equation (2) is multiplied by the opposite of the coefficient of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> in equation (1), equation (1) is multiplied by the coefficient of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> in equation (2), and we add the two equations, the variable <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> will be eliminated.</p>",
+      "zh": "<p id=\"            \">We eliminate one variable using row operations and solve for the other. Say that we wish to solve for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>.</mo> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>.</mo> </mrow></annotation-xml></semantics></math></span> If equation (2) is multiplied by the opposite of the coefficient of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> in equation (1), equation (1) is multiplied by the coefficient of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> in equation (2), and we add the two equations, the variable <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> will be eliminated.</p>",
+      "text_en": "We eliminate one variable using row operations and solve for the other. Say that we wish to solve for x . x . If equation (2) is multiplied by the opposite of the coefficient of y y in equation (1), equation (1) is multiplied by the coefficient of y y in equation (2), and we add the two equations, the variable y y will be eliminated.",
+      "text_zh": "We eliminate one variable using row operations and solve for the other. Say that we wish to solve for x . x . If equation (2) is multiplied by the opposite of the coefficient of y y in equation (1), equation (1) is multiplied by the coefficient of y y in equation (2), and we add the two equations, the variable y y will be eliminated."
+    },
+    {
+      "id": "blk-00048",
+      "tag": "p",
+      "en": "<p id=\"            \">Now, solve for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>现在求 <math display=\"inline\"><mi>x</mi></math>。</p>",
+      "text_en": "Now, solve for x . x .",
+      "text_zh": "现在求 x 。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "p",
+      "en": "<p id=\"            \">Similarly, to solve for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we will eliminate <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>类似地，为求 <math display=\"inline\"><mi>y</mi></math>，要消去 <math display=\"inline\"><mi>x</mi></math>。</p>",
+      "text_en": "Similarly, to solve for y , y , we will eliminate x . x .",
+      "text_zh": "类似地，为求 y ，要消去 x 。"
+    },
+    {
+      "id": "blk-00050",
+      "tag": "p",
+      "en": "<p id=\"            \">Solving for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> gives</p>",
+      "zh": "<p>由此解出 <math display=\"inline\"><mi>y</mi></math> 得</p>",
+      "text_en": "Solving for y y gives",
+      "text_zh": "由此解出 y 得"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "p",
+      "en": "<p id=\"            \">Notice that the denominator for both <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi> </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> is the determinant of the coefficient matrix.</p>",
+      "zh": "<p>注意 <math display=\"inline\"><mi>x</mi></math> 与 <math display=\"inline\"><mi>y</mi></math> 的分母都是系数矩阵的行列式。</p>",
+      "text_en": "Notice that the denominator for both x x and y y is the determinant of the coefficient matrix.",
+      "text_zh": "注意 x 与 y 的分母都是系数矩阵的行列式。"
+    },
+    {
+      "id": "blk-00052",
+      "tag": "p",
+      "en": "<p id=\"            \">We can use these formulas to solve for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi> </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>,</mo> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi><mo>,</mo> </mrow></annotation-xml></semantics></math></span> but Cramer’s Rule also introduces new notation:</p>",
+      "zh": "<p>可用这些公式求 <math display=\"inline\"><mi>x</mi></math> 与 <math display=\"inline\"><mi>y</mi></math>，而克拉默法则还引入了新的记号：</p>",
+      "text_en": "We can use these formulas to solve for x x and y , y , but Cramer’s Rule also introduces new notation:",
+      "text_zh": "可用这些公式求 x 与 y ，而克拉默法则还引入了新的记号："
+    },
+    {
+      "id": "blk-00053",
+      "tag": "ul",
+      "en": "<ul id=\"            \" data-bullet-style=\"      \"><li> <math display=\"      \"><semantics><mrow>\n <mrow><mi>D</mi><mo>:</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow><mi>D</mi><mo>:</mo>\n </mrow></annotation-xml></semantics></math> determinant of the coefficient matrix</li>\n<li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>x</mi>\n  </msub>\n  <mo>:</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>x</mi>\n  </msub>\n  <mo>:</mo>\n </mrow></annotation-xml></semantics></math> determinant of the numerator in the solution of <math display=\"      \"><semantics><mrow>\n <mi>x</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>x</mi></annotation-xml></semantics></math> <div data-type=\"        \" id=\"            \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>=</mo><mfrac>\n   <mrow>\n    <msub>\n     <mi>D</mi>\n     <mi>x</mi>\n    </msub>\n\n   </mrow>\n   <mi>D</mi>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>=</mo><mfrac>\n   <mrow>\n    <msub>\n     <mi>D</mi>\n     <mi>x</mi>\n    </msub>\n\n   </mrow>\n   <mi>D</mi>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math>\n</div></li>\n<li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>y</mi>\n  </msub>\n  <mo>:</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>y</mi>\n  </msub>\n  <mo>:</mo>\n </mrow></annotation-xml></semantics></math> determinant of the numerator in the solution of <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi>\n </mrow></annotation-xml></semantics></math>\n<div data-type=\"        \" id=\"            \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><mfrac>\n   <mrow>\n    <msub>\n     <mi>D</mi>\n     <mi>y</mi>\n    </msub>\n\n   </mrow>\n   <mi>D</mi>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi><mo>=</mo><mfrac>\n   <mrow>\n    <msub>\n     <mi>D</mi>\n     <mi>y</mi>\n    </msub>\n\n   </mrow>\n   <mi>D</mi>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math>\n</div>\n</li></ul>",
+      "zh": "<ul><li><math display=\"inline\"><mi>D</mi></math>：系数矩阵的行列式</li>\n<li><math display=\"inline\"><msub><mi>D</mi><mi>x</mi></msub></math>：<math display=\"inline\"><mi>x</mi></math> 解的分子行列式\n<div data-type=\"equation\"><math display=\"block\"><msub><mi>D</mi><mi>x</mi></msub><mo>=</mo><mo>|</mo><mtable><mtr><mtd><msub><mi>c</mi><mn>1</mn></msub></mtd><mtd><msub><mi>b</mi><mn>1</mn></msub></mtd></mtr><mtr><mtd><msub><mi>c</mi><mn>2</mn></msub></mtd><mtd><msub><mi>b</mi><mn>2</mn></msub></mtd></mtr></mtable><mo>|</mo></math></div></li>\n<li><math display=\"inline\"><msub><mi>D</mi><mi>y</mi></msub></math>：<math display=\"inline\"><mi>y</mi></math> 解的分子行列式\n<div data-type=\"equation\"><math display=\"block\"><msub><mi>D</mi><mi>y</mi></msub><mo>=</mo><mo>|</mo><mtable><mtr><mtd><msub><mi>a</mi><mn>1</mn></msub></mtd><mtd><msub><mi>c</mi><mn>1</mn></msub></mtd></mtr><mtr><mtd><msub><mi>a</mi><mn>2</mn></msub></mtd><mtd><msub><mi>c</mi><mn>2</mn></msub></mtd></mtr></mtable><mo>|</mo></math></div></li></ul>",
+      "text_en": "D : D : determinant of the coefficient matrix D x : D x : determinant of the numerator in the solution of x x x = D x D x = D x D D y : D y : determinant of the numerator in the solution of y y y = D y D y = D y D",
+      "text_zh": "D ：系数矩阵的行列式 D x ： x 解的分子行列式 D x = | c 1 b 1 c 2 b 2 | D y ： y 解的分子行列式 D y = | a 1 c 1 a 2 c 2 |"
+    },
+    {
+      "id": "blk-00054",
+      "tag": "p",
+      "en": "<p id=\"            \">The key to Cramer’s Rule is replacing the variable column of interest with the constant column and calculating the determinants. We can then express <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi> </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> as a quotient of two determinants.</p>",
+      "zh": "<p>克拉默法则的关键是把所求变量所在的列替换为常数列，再计算行列式。于是可将 <math display=\"inline\"><mi>x</mi></math> 与 <math display=\"inline\"><mi>y</mi></math> 表示为两个行列式之商：<math display=\"inline\"><mi>x</mi><mo>=</mo><msub><mi>D</mi><mi>x</mi></msub><mo>/</mo><mi>D</mi></math>，<math display=\"inline\"><mi>y</mi><mo>=</mo><msub><mi>D</mi><mi>y</mi></msub><mo>/</mo><mi>D</mi></math>（其中 <math display=\"inline\"><mi>D</mi><mo>≠</mo><mn>0</mn></math>）。</p>",
+      "text_en": "The key to Cramer’s Rule is replacing the variable column of interest with the constant column and calculating the determinants. We can then express x x and y y as a quotient of two determinants.",
+      "text_zh": "克拉默法则的关键是把所求变量所在的列替换为常数列，再计算行列式。于是可将 x 与 y 表示为两个行列式之商： x = D x / D ， y = D y / D （其中 D ≠ 0 ）。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "p",
+      "en": "<p id=\"            \"><span data-type=\"    \" id=\"          \" group-by=\" \">Cramer’s Rule</span> is a method that uses determinants to solve systems of equations that have the same number of equations as variables.</p>",
+      "zh": "<p>克拉默法则是一种利用行列式求解方程数与被减数个数相同的方程组的方法。当系数矩阵的行列式非零时，该法则给出唯一解。</p>",
+      "text_en": "Cramer’s Rule is a method that uses determinants to solve systems of equations that have the same number of equations as variables.",
+      "text_zh": "克拉默法则是一种利用行列式求解方程数与被减数个数相同的方程组的方法。当系数矩阵的行列式非零时，该法则给出唯一解。"
+    },
+    {
+      "id": "blk-00056",
+      "tag": "p",
+      "en": "<p id=\"            \">Consider a system of two linear equations in two variables.</p>",
+      "zh": "<p>考虑如下二元一次方程组。</p>",
+      "text_en": "Consider a system of two linear equations in two variables.",
+      "text_zh": "考虑如下二元一次方程组。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "p",
+      "en": "<p id=\"            \">The solution using Cramer’s Rule is given as</p>",
+      "zh": "<p>用克拉默法则求解为</p>",
+      "text_en": "The solution using Cramer’s Rule is given as",
+      "text_zh": "用克拉默法则求解为"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using Cramer’s Rule to Solve a 2 × 2 System</h4>",
+      "zh": "<h4>用克拉默法则解 2 × 2 方程组</h4>",
+      "text_en": "Using Cramer’s Rule to Solve a 2 × 2 System",
+      "text_zh": "用克拉默法则解 2 × 2 方程组"
+    },
+    {
+      "id": "blk-00058",
+      "tag": "p",
+      "en": "<p id=\"            \">Solve the following <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>2</mn><mo>×</mo><mn>2</mn> </mrow></annotation-xml></semantics></math></span> system using Cramer’s Rule.</p>",
+      "zh": "<p>用克拉默法则解下列 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 方程组。</p>",
+      "text_en": "Solve the following 2 × 2 2 × 2 system using Cramer’s Rule.",
+      "text_zh": "用克拉默法则解下列 2 × 2 方程组。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "p",
+      "en": "<p id=\"            \">Use Cramer’s Rule to solve the 2 × 2 system of equations.</p>",
+      "zh": "<p>用克拉默法则解该 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 方程组。</p>",
+      "text_en": "Use Cramer’s Rule to solve the 2 × 2 system of equations.",
+      "text_zh": "用克拉默法则解该 2 × 2 方程组。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Evaluating the Determinant of a 3 × 3 Matrix</h3>",
+      "zh": "<h3>计算 3 × 3 矩阵的行列式</h3>",
+      "text_en": "Evaluating the Determinant of a 3 × 3 Matrix",
+      "text_zh": "计算 3 × 3 矩阵的行列式"
+    },
+    {
+      "id": "blk-00060",
+      "tag": "p",
+      "en": "<p id=\"            \">Finding the determinant of a 2×2 matrix is straightforward, but finding the determinant of a 3×3 matrix is more complicated. One method is to augment the 3×3 matrix with a repetition of the first two columns, giving a 3×5 matrix. Then we calculate the sum of the products of entries <em data-effect=\"       \">down</em> each of the three diagonals (upper left to lower right), and subtract the products of entries <em data-effect=\"       \">up</em> each of the three diagonals (lower left to upper right). This is more easily understood with a visual and an example.</p>",
+      "zh": "<p>求 <math display=\"inline\"><mn>2</mn><mo>×</mo><mn>2</mn></math> 矩阵的行列式很直接，但求 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的行列式较复杂。一种方法是把 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的前两列重复添在右侧，构成 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>5</mn></math> 矩阵。然后沿三条从左上到右下的对角线，把各对角线上元素的乘积<em data-effect=\"italic\">相加</em>，再减去沿三条从左下到右上的对角线各元素乘积之和。所得结果即为该 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的行列式。这一方法称为»规则»（对角线法则）。</p>",
+      "text_en": "Finding the determinant of a 2×2 matrix is straightforward, but finding the determinant of a 3×3 matrix is more complicated. One method is to augment the 3×3 matrix with a repetition of the first two columns, giving a 3×5 matrix. Then we calculate the sum of the products of entries down each of the three diagonals (upper left to lower right), and subtract the products of entries up each of the three diagonals (lower left to upper right). This is more easily understood with a visual and an example.",
+      "text_zh": "求 2 × 2 矩阵的行列式很直接，但求 3 × 3 矩阵的行列式较复杂。一种方法是把 3 × 3 矩阵的前两列重复添在右侧，构成 3 × 5 矩阵。然后沿三条从左上到右下的对角线，把各对角线上元素的乘积 相加 ，再减去沿三条从左下到右上的对角线各元素乘积之和。所得结果即为该 3 × 3 矩阵的行列式。这一方法称为»规则»（对角线法则）。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "p",
+      "en": "<p id=\"            \">Find the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">determinant</span> of the 3×3 matrix.</p>",
+      "zh": "<p>求该 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的行列式。</p>",
+      "text_en": "Find the determinant of the 3×3 matrix.",
+      "text_zh": "求该 3 × 3 矩阵的行列式。"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "ol",
+      "en": "<ol id=\"            \" type=\" \"><li>Augment <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>A</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>A</mi> </mrow></annotation-xml></semantics></math> with the first two columns.\n  <div data-type=\"        \" id=\"            \" class=\"          \" data-label=\"\"> <math display=\"     \"><semantics><mrow>\n <mrow>\n  <mi>det</mi><mo stretchy=\"     \">(</mo><mi>A</mi><mo stretchy=\"     \">)</mo><mo>=</mo><mrow><mo>|</mo> <mrow>\n   <mtable>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>a</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>c</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>a</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>c</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>a</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>c</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable><mrow><mo>|</mo><mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mrow>\n        <msub>\n         <mi>a</mi>\n         <mn>1</mn>\n        </msub>\n\n       </mrow>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mrow>\n        <msub>\n         <mi>a</mi>\n         <mn>2</mn>\n        </msub>\n\n       </mrow>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mrow>\n        <msub>\n         <mi>a</mi>\n         <mn>3</mn>\n        </msub>\n\n       </mrow>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow></mrow><mtable>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>|</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>det</mi><mo stretchy=\"     \">(</mo><mi>A</mi><mo stretchy=\"     \">)</mo><mo>=</mo><mrow><mo>|</mo> <mrow>\n   <mtable>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>a</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>c</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>a</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>c</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>a</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>c</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable><mrow><mo>|</mo><mrow>\n    <mtable>\n     <mtr>\n      <mtd>\n       <mrow>\n        <msub>\n         <mi>a</mi>\n         <mn>1</mn>\n        </msub>\n\n       </mrow>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mrow>\n        <msub>\n         <mi>a</mi>\n         <mn>2</mn>\n        </msub>\n\n       </mrow>\n      </mtd>\n     </mtr>\n     <mtr>\n      <mtd>\n       <mrow>\n        <msub>\n         <mi>a</mi>\n         <mn>3</mn>\n        </msub>\n\n       </mrow>\n      </mtd>\n     </mtr>\n\n    </mtable>\n   </mrow></mrow><mtable>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>1</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>2</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n    <mtr>\n     <mtd>\n      <mrow>\n       <msub>\n        <mi>b</mi>\n        <mn>3</mn>\n       </msub>\n\n      </mrow>\n     </mtd>\n    </mtr>\n\n   </mtable>\n  </mrow> <mo>|</mo></mrow>\n </mrow></annotation-xml></semantics></math>\n</div></li>\n<li>From upper left to lower right: Multiply the entries down the first diagonal. Add the result to the product of entries down the second diagonal. Add this result to the product of the entries down the third diagonal.</li>\n<li>From lower left to upper right: Subtract the product of entries up the first diagonal. From this result subtract the product of entries up the second diagonal. From this result, subtract the product of entries up the third diagonal.</li></ol>",
+      "zh": "<ol><li>在 <math display=\"inline\"><mi>A</mi></math> 右侧增广其前两列。</li>\n<li>从左上到右下：将第一条对角线上的元素相乘，加上第二条对角线元素的乘积，再加上第三条对角线元素的乘积。</li>\n<li>从左下到右上：减去第一条对角线元素的乘积，再减去第二条对角线元素的乘积，最后减去第三条对角线元素的乘积。</li></ol>",
+      "text_en": "Augment A A with the first two columns. det ( A ) = | a 1 b 1 c 1 a 2 b 2 c 2 a 3 b 3 c 3 | a 1 a 2 a 3 b 1 b 2 b 3 | det ( A ) = | a 1 b 1 c 1 a 2 b 2 c 2 a 3 b 3 c 3 | a 1 a 2 a 3 b 1 b 2 b 3 | From upper left to lower right: Multiply the entries down the first diagonal. Add the result to the product of entries down the second diagonal. Add this result to the product of the entries down the third diagonal. From lower left to upper right: Subtract the product of entries up the first diagonal. From this result subtract the product of entries up the second diagonal. From this result, subtract the product of entries up the third diagonal.",
+      "text_zh": "在 A 右侧增广其前两列。 从左上到右下：将第一条对角线上的元素相乘，加上第二条对角线元素的乘积，再加上第三条对角线元素的乘积。 从左下到右上：减去第一条对角线元素的乘积，再减去第二条对角线元素的乘积，最后减去第三条对角线元素的乘积。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"            \">The algebra is as follows:</p>",
+      "zh": "<p>代数运算如下：</p>",
+      "text_en": "The algebra is as follows:",
+      "text_zh": "代数运算如下："
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Determinant of a 3 × 3 Matrix</h4>",
+      "zh": "<h4>求 3 × 3 矩阵的行列式</h4>",
+      "text_en": "Finding the Determinant of a 3 × 3 Matrix",
+      "text_zh": "求 3 × 3 矩阵的行列式"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"            \">Find the determinant of the 3 × 3 matrix given</p>",
+      "zh": "<p>求下列 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的行列式</p>",
+      "text_en": "Find the determinant of the 3 × 3 matrix given",
+      "text_zh": "求下列 3 × 3 矩阵的行列式"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "p",
+      "en": "<p id=\"            \">Find the determinant of the 3 × 3 matrix.</p>",
+      "zh": "<p>求该 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵的行列式。</p>",
+      "text_en": "Find the determinant of the 3 × 3 matrix.",
+      "text_zh": "求该 3 × 3 矩阵的行列式。"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "p",
+      "en": "<p id=\"            \"><strong>Can we use the same method to find the determinant of a larger matrix?</strong></p>",
+      "zh": "<p>能否用同样方法求更大矩阵的行列式？</p>",
+      "text_en": "Can we use the same method to find the determinant of a larger matrix?",
+      "text_zh": "能否用同样方法求更大矩阵的行列式？"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using Cramer’s Rule to Solve a System of Three Equations in Three Variables</h3>",
+      "zh": "<h3>用克拉默法则解三元方程组</h3>",
+      "text_en": "Using Cramer’s Rule to Solve a System of Three Equations in Three Variables",
+      "text_zh": "用克拉默法则解三元方程组"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"            \">Now that we can find the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">determinant</span> of a 3 × 3 matrix, we can apply <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Cramer’s Rule</span> to solve a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">system of three equations in three variables</span>. Cramer’s Rule is straightforward, following a pattern consistent with Cramer’s Rule for 2 × 2 matrices. As the order of the matrix increases to 3 × 3, however, there are many more calculations required.</p>",
+      "zh": "<p id=\"            \">Now that we can find the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">行列式</span> of a 3 × 3 matrix, we can apply <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">克拉默法则</span> to solve a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">三元方程组</span>. Cramer’s Rule is straightforward, following a pattern consistent with Cramer’s Rule for 2 × 2 matrices. As the order of the matrix increases to 3 × 3, however, there are many more calculations required.</p>",
+      "text_en": "Now that we can find the determinant of a 3 × 3 matrix, we can apply Cramer’s Rule to solve a system of three equations in three variables . Cramer’s Rule is straightforward, following a pattern consistent with Cramer’s Rule for 2 × 2 matrices. As the order of the matrix increases to 3 × 3, however, there are many more calculations required.",
+      "text_zh": "Now that we can find the 行列式 of a 3 × 3 matrix, we can apply 克拉默法则 to solve a 三元方程组 . Cramer’s Rule is straightforward, following a pattern consistent with Cramer’s Rule for 2 × 2 matrices. As the order of the matrix increases to 3 × 3, however, there are many more calculations required."
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"            \">When we calculate the determinant to be zero, Cramer’s Rule gives no indication as to whether the system has no solution or an infinite number of solutions. To find out, we have to perform elimination on the system.</p>",
+      "zh": "<p>当算得的行列式 <math display=\"inline\"><mi>D</mi><mo>=</mo><mn>0</mn></math> 时，克拉默法则无法判断方程组是无解还是有无穷多解，必须用其他方法（如高斯消元法）进一步检验。</p>",
+      "text_en": "When we calculate the determinant to be zero, Cramer’s Rule gives no indication as to whether the system has no solution or an infinite number of solutions. To find out, we have to perform elimination on the system.",
+      "text_zh": "当算得的行列式 D = 0 时，克拉默法则无法判断方程组是无解还是有无穷多解，必须用其他方法（如高斯消元法）进一步检验。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "p",
+      "en": "<p id=\"            \">Consider a 3 × 3 system of equations.</p>",
+      "zh": "<p>考虑如下 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 方程组。</p>",
+      "text_en": "Consider a 3 × 3 system of equations.",
+      "text_zh": "考虑如下 3 × 3 方程组。"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"            \">where</p>",
+      "zh": "<p>其中</p>",
+      "text_en": "where",
+      "text_zh": "其中"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"            \">If we are writing the determinant <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>x</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>x</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we replace the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi> </mrow></annotation-xml></semantics></math></span> column with the constant column. If we are writing the determinant <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n<msub>\n   <mi>D</mi>\n   <mi>y</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n   <mi>D</mi>\n   <mi>y</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we replace the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> column with the constant column. If we are writing the determinant <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>z</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>z</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we replace the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>z</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>z</mi> </mrow></annotation-xml></semantics></math></span> column with the constant column. Always check the answer.</p>",
+      "zh": "<p id=\"            \">If we are writing the determinant <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>x</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>x</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we replace the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi> </mrow></annotation-xml></semantics></math></span> column with the constant column. If we are writing the determinant <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n<msub>\n   <mi>D</mi>\n   <mi>y</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n   <mi>D</mi>\n   <mi>y</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we replace the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi> </mrow></annotation-xml></semantics></math></span> column with the constant column. If we are writing the determinant <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>z</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>D</mi>\n   <mi>z</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we replace the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>z</mi> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>z</mi> </mrow></annotation-xml></semantics></math></span> column with the constant column. Always check the answer.</p>",
+      "text_en": "If we are writing the determinant D x , D x , we replace the x x column with the constant column. If we are writing the determinant D y , D y , we replace the y y column with the constant column. If we are writing the determinant D z , D z , we replace the z z column with the constant column. Always check the answer.",
+      "text_zh": "If we are writing the determinant D x , D x , we replace the x x column with the constant column. If we are writing the determinant D y , D y , we replace the y y column with the constant column. If we are writing the determinant D z , D z , we replace the z z column with the constant column. Always check the answer."
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving a 3 × 3 System Using Cramer’s Rule</h4>",
+      "zh": "<h4>用克拉默法则解 3 × 3 方程组</h4>",
+      "text_en": "Solving a 3 × 3 System Using Cramer’s Rule",
+      "text_zh": "用克拉默法则解 3 × 3 方程组"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"            \">Find the solution to the given 3 × 3 system using Cramer’s Rule.</p>",
+      "zh": "<p>用克拉默法则求给定 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 方程组的解。</p>",
+      "text_en": "Find the solution to the given 3 × 3 system using Cramer’s Rule.",
+      "text_zh": "用克拉默法则求给定 3 × 3 方程组的解。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"            \">Use Cramer’s Rule to solve the 3 × 3 matrix.</p>",
+      "zh": "<p>用克拉默法则解该 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 矩阵。</p>",
+      "text_en": "Use Cramer’s Rule to solve the 3 × 3 matrix.",
+      "text_zh": "用克拉默法则解该 3 × 3 矩阵。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using Cramer’s Rule to Solve an Inconsistent System</h4>",
+      "zh": "<h4>用克拉默法则解不相容方程组</h4>",
+      "text_en": "Using Cramer’s Rule to Solve an Inconsistent System",
+      "text_zh": "用克拉默法则解不相容方程组"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "p",
+      "en": "<p id=\"            \">Solve the system of equations using Cramer’s Rule.</p>",
+      "zh": "<p>用克拉默法则解方程组。</p>",
+      "text_en": "Solve the system of equations using Cramer’s Rule.",
+      "text_zh": "用克拉默法则解方程组。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Use Cramer’s Rule to Solve a Dependent System</h4>",
+      "zh": "<h4>用克拉默法则解依赖方程组</h4>",
+      "text_en": "Use Cramer’s Rule to Solve a Dependent System",
+      "text_zh": "用克拉默法则解依赖方程组"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"            \">Solve the system with an infinite number of solutions.</p>",
+      "zh": "<p>求解有无穷多解的方程组。</p>",
+      "text_en": "Solve the system with an infinite number of solutions.",
+      "text_zh": "求解有无穷多解的方程组。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Understanding Properties of Determinants</h3>",
+      "zh": "<h3>理解行列式的性质</h3>",
+      "text_en": "Understanding Properties of Determinants",
+      "text_zh": "理解行列式的性质"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"            \">There are many <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">properties of determinants</span>. Listed here are some properties that may be helpful in calculating the determinant of a matrix.</p>",
+      "zh": "<p>行列式有许多<span data-type=\"term\">性质</span>。下面列出一些在行列式计算中可能有用的性质。</p>",
+      "text_en": "There are many properties of determinants . Listed here are some properties that may be helpful in calculating the determinant of a matrix.",
+      "text_zh": "行列式有许多 性质 。下面列出一些在行列式计算中可能有用的性质。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "ol",
+      "en": "<ol id=\"            \" type=\" \"><li>If the matrix is in upper triangular form, the determinant equals the product of entries down the main diagonal.</li>\n<li>When two rows are interchanged, the determinant changes sign.</li>\n<li>If either two rows or two columns are identical, the determinant equals zero.</li>\n<li>If a matrix contains either a row of zeros or a column of zeros, the determinant equals zero.</li>\n<li>The determinant of an inverse matrix <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>A</mi>\n   <mrow>\n    <mo>−</mo><mn>1</mn>\n   </mrow>\n  </msup>\n   </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>A</mi>\n   <mrow>\n    <mo>−</mo><mn>1</mn>\n   </mrow>\n  </msup>\n   </mrow></annotation-xml></semantics></math> is the reciprocal of the determinant of the matrix <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>A</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>A</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>If any row or column is multiplied by a constant, the determinant is multiplied by the same factor.</li></ol>",
+      "zh": "<ol><li>若矩阵为上三角形式，则行列式等于主对角线上元素的乘积。</li>\n<li>交换两行时，行列式变号。</li>\n<li>若两行或两列相同，则行列式等于零。</li>\n<li>若矩阵含有一行全零或一列全零，则行列式等于零。</li>\n<li>逆矩阵 <math display=\"inline\"><msup><mi>A</mi><mo>−</mo><mn>1</mn></msup></math> 的行列式等于矩阵 <math display=\"inline\"><mi>A</mi></math> 行列式的倒数。</li>\n<li>若某一行或某一列乘以常数，则行列式也乘以同一因子。</li></ol>",
+      "text_en": "If the matrix is in upper triangular form, the determinant equals the product of entries down the main diagonal. When two rows are interchanged, the determinant changes sign. If either two rows or two columns are identical, the determinant equals zero. If a matrix contains either a row of zeros or a column of zeros, the determinant equals zero. The determinant of an inverse matrix A − 1 A − 1 is the reciprocal of the determinant of the matrix A . A . If any row or column is multiplied by a constant, the determinant is multiplied by the same factor.",
+      "text_zh": "若矩阵为上三角形式，则行列式等于主对角线上元素的乘积。 交换两行时，行列式变号。 若两行或两列相同，则行列式等于零。 若矩阵含有一行全零或一列全零，则行列式等于零。 逆矩阵 A − 1 的行列式等于矩阵 A 行列式的倒数。 若某一行或某一列乘以常数，则行列式也乘以同一因子。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Illustrating Properties of Determinants</h4>",
+      "zh": "<h4>说明行列式的性质</h4>",
+      "text_en": "Illustrating Properties of Determinants",
+      "text_zh": "说明行列式的性质"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using Cramer’s Rule and Determinant Properties to Solve a System</h4>",
+      "zh": "<h4>用克拉默法则与行列式性质解方程组</h4>",
+      "text_en": "Using Cramer’s Rule and Determinant Properties to Solve a System",
+      "text_zh": "用克拉默法则与行列式性质解方程组"
+    },
+    {
+      "id": "blk-00078",
+      "tag": "p",
+      "en": "<p id=\"            \">Find the solution to the given 3 × 3 system.</p>",
+      "zh": "<p>求给定 <math display=\"inline\"><mn>3</mn><mo>×</mo><mn>3</mn></math> 方程组的解。</p>",
+      "text_en": "Find the solution to the given 3 × 3 system.",
+      "text_zh": "求给定 3 × 3 方程组的解。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "p",
+      "en": "<p id=\"            \">Access these online resources for additional instruction and practice with Cramer’s Rule.</p>",
+      "zh": "<p>访问以下在线资源，获得关于克拉默法则的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with Cramer’s Rule.",
+      "text_zh": "访问以下在线资源，获得关于克拉默法则的更多讲解与练习。"
+    },
+    {
+      "id": "blk-00080",
+      "tag": "ul",
+      "en": "<ul id=\"            \"><li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                                                         \">Solve a System of Two Equations Using Cramer's Rule</a></li>\n<li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                                                            \">Solve a Systems of Three Equations using Cramer's Rule</a></li></ul>",
+      "zh": "<ul><li><a href=\"https://openstax.org\">用克拉默法则解二元方程组</a></li><li><a href=\"https://openstax.org\">用克拉默法则解三元方程组</a></li></ul>",
+      "text_en": "Solve a System of Two Equations Using Cramer's Rule Solve a Systems of Three Equations using Cramer's Rule",
+      "text_zh": "用克拉默法则解二元方程组 用克拉默法则解三元方程组"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">11.8 Section Exercises</span></h3>",
+      "zh": "<h3>11.8 节习题</h3>",
+      "text_en": "11.8 Section Exercises",
+      "text_zh": "11.8 节习题"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4>代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, find the determinant.</p>",
+      "zh": "<p>对于以下习题，求行列式。</p>",
+      "text_en": "For the following exercises, find the determinant.",
+      "text_zh": "对于以下习题，求行列式。"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, solve the system of linear equations using Cramer’s Rule.</p>",
+      "zh": "<p>对于以下习题，用克拉默法则解线性方程组。</p>",
+      "text_en": "For the following exercises, solve the system of linear equations using Cramer’s Rule.",
+      "text_zh": "对于以下习题，用克拉默法则解线性方程组。"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, solve the system of linear equations using Cramer’s Rule.</p>",
+      "zh": "<p id=\"            \">For the following exercises, solve the system of linear equations using Cramer’s Rule.</p>",
+      "text_en": "For the following exercises, solve the system of linear equations using Cramer’s Rule.",
+      "text_zh": "For the following exercises, solve the system of linear equations using Cramer’s Rule."
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Technology</h4>",
+      "zh": "<h4 data-type=\"     \">技术题</h4>",
+      "text_en": "Technology",
+      "text_zh": "技术题"
+    },
+    {
+      "id": "blk-00084",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, use the determinant function on a graphing utility.</p>",
+      "zh": "<p id=\"            \">For the following exercises, use the determinant function on a graphing utility.</p>",
+      "text_en": "For the following exercises, use the determinant function on a graphing utility.",
+      "text_zh": "For the following exercises, use the determinant function on a graphing utility."
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Real-World Applications</h4>",
+      "zh": "<h4 data-type=\"     \">实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, create a system of linear equations to describe the behavior. Then, calculate the determinant. Will there be a unique solution? If so, find the unique solution.</p>",
+      "zh": "<p id=\"            \">For the following exercises, create a system of linear equations to describe the behavior. Then, calculate the determinant. Will there be a unique solution? If so, find the unique solution.</p>",
+      "text_en": "For the following exercises, create a system of linear equations to describe the behavior. Then, calculate the determinant. Will there be a unique solution? If so, find the unique solution.",
+      "text_zh": "For the following exercises, create a system of linear equations to describe the behavior. Then, calculate the determinant. Will there be a unique solution? If so, find the unique solution."
+    },
+    {
+      "id": "blk-00086",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, create a system of linear equations to describe the behavior. Then, solve the system for all solutions using Cramer’s Rule.</p>",
+      "zh": "<p id=\"            \">For the following exercises, create a system of linear equations to describe the behavior. Then, solve the system for all solutions using Cramer’s Rule.</p>",
+      "text_en": "For the following exercises, create a system of linear equations to describe the behavior. Then, solve the system for all solutions using Cramer’s Rule.",
+      "text_zh": "For the following exercises, create a system of linear equations to describe the behavior. Then, solve the system for all solutions using Cramer’s Rule."
+    },
+    {
+      "id": "blk-00087",
+      "tag": "p",
+      "en": "<p id=\"            \">For the following exercises, use this scenario: A health-conscious company decides to make a trail mix out of almonds, dried cranberries, and chocolate-covered cashews. The nutritional information for these items is shown in <a href=\"                                                     \" class=\"                     \" aria-label=\"            \">Table 1</a>.</p>",
+      "zh": "<p id=\"            \">For the following exercises, use this scenario: A health-conscious company decides to make a trail mix out of almonds, dried cranberries, and chocolate-covered cashews. The nutritional information for these items is shown in <a href=\"                                                     \" class=\"                     \" aria-label=\"            \">Table 1</a>.</p>",
+      "text_en": "For the following exercises, use this scenario: A health-conscious company decides to make a trail mix out of almonds, dried cranberries, and chocolate-covered cashews. The nutritional information for these items is shown in Table 1 .",
+      "text_zh": "For the following exercises, use this scenario: A health-conscious company decides to make a trail mix out of almonds, dried cranberries, and chocolate-covered cashews. The nutritional information for these items is shown in Table 1 ."
+    },
+    {
+      "id": "blk-00037",
+      "tag": "table",
+      "en": "<table data-id=\"              \" data-summary=\"  \"><thead>\n  <tr>\n    <th scope=\"   \">\n    </th><th data-align=\"      \" scope=\"   \">Fat (g)</th>\n    <th data-align=\"      \" scope=\"   \">Protein (g)</th>\n    <th data-align=\"      \" scope=\"   \">Carbohydrates (g)</th>\n  </tr>\n</thead><tbody>\n  <tr>\n    <td data-align=\"      \"><strong>Almonds (10)</strong></td>\n    <td data-align=\"      \">6</td>\n    <td data-align=\"      \">2</td>\n    <td data-align=\"      \">3</td>\n  </tr>\n  <tr>\n    <td data-align=\"      \"><strong>Cranberries (10)</strong></td>\n    <td data-align=\"      \">0.02</td>\n    <td data-align=\"      \">0</td>\n    <td data-align=\"      \">8</td>\n  </tr>\n  <tr>\n    <td data-align=\"      \"><strong>Cashews (10)</strong></td>\n    <td data-align=\"      \">7</td>\n    <td data-align=\"      \">3.5</td>\n    <td data-align=\"      \">5.5</td>\n  </tr>\n</tbody>",
+      "zh": "<table><thead><tr><th></th><th>脂肪（克）</th><th>蛋白质（克）</th><th>碳水化合物（克）</th></tr></thead><tbody>\n<tr><td><strong>杏仁（10 颗）</strong></td><td>6</td><td>2</td><td>3</td></tr>\n<tr><td><strong>蔓越莓（10 颗）</strong></td><td>0.02</td><td>0</td><td>8</td></tr>\n<tr><td><strong>腰果（10 颗）</strong></td><td>7</td><td>3.5</td><td>5.5</td></tr></tbody></table>",
+      "text_en": "Fat (g) Protein (g) Carbohydrates (g) Almonds (10) 6 2 3 Cranberries (10) 0.02 0 8 Cashews (10) 7 3.5 5.5",
+      "text_zh": "脂肪（克） 蛋白质（克） 碳水化合物（克） 杏仁（10 颗） 6 2 3 蔓越莓（10 颗） 0.02 0 8 腰果（10 颗） 7 3.5 5.5"
+    }
+  ]
+}

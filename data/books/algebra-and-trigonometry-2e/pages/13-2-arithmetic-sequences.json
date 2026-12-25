@@ -1,0 +1,879 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "13-2-arithmetic-sequences",
+  "title": {
+    "en": "13.2 Arithmetic Sequences",
+    "zh": "13.2 等差数列"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-2-arithmetic-sequences",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-2-arithmetic-sequences",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.2 Arithmetic Sequences</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.2 等差数列</span></h2>",
+      "text_en": " 13.2 Arithmetic Sequences",
+      "text_zh": "13.2 等差数列"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">13.2</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Arithmetic Sequences</span></h2>",
+      "zh": "<h2><span class=\"os-number\">13.2</span> <span class=\"os-text\">等差数列</span></h2>",
+      "text_en": "13.2 Arithmetic Sequences",
+      "text_zh": "13.2 等差数列"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00059",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Find the common difference for an arithmetic sequence.</li>\n<li>Write terms of an arithmetic sequence.</li>\n<li>Use a recursive formula for an arithmetic sequence.</li>\n<li>Use an explicit formula for an arithmetic sequence.</li></ul>",
+      "zh": "<ul><li>求等差数列的公差。</li><li>写出等差数列的各项。</li><li>使用等差数列的递推公式与通项公式。</li><li>求有限等差数列的项数。</li><li>解决涉及等差数列的应用问题。</li></ul>",
+      "text_en": "Find the common difference for an arithmetic sequence. Write terms of an arithmetic sequence. Use a recursive formula for an arithmetic sequence. Use an explicit formula for an arithmetic sequence.",
+      "text_zh": "求等差数列的公差。 写出等差数列的各项。 使用等差数列的递推公式与通项公式。 求有限等差数列的项数。 解决涉及等差数列的应用问题。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"                  \">Companies often make large purchases, such as computers and vehicles, for business use. The book-value of these supplies decreases each year for tax purposes. This decrease in value is called depreciation. One method of calculating depreciation is straight-line depreciation, in which the value of the asset decreases by the same amount each year.</p>",
+      "zh": "<p>公司常为经营需要购置电脑、车辆等大额设备。这些资产的账面价值按直线折旧法每年减少固定金额，从而构成等差数列。</p>",
+      "text_en": "Companies often make large purchases, such as computers and vehicles, for business use. The book-value of these supplies decreases each year for tax purposes. This decrease in value is called depreciation. One method of calculating depreciation is straight-line depreciation, in which the value of the asset decreases by the same amount each year.",
+      "text_zh": "公司常为经营需要购置电脑、车辆等大额设备。这些资产的账面价值按直线折旧法每年减少固定金额，从而构成等差数列。"
+    },
+    {
+      "id": "blk-00060",
+      "tag": "p",
+      "en": "<p id=\"                  \">As an example, consider a woman who starts a small contracting business. She purchases a new truck for $25,000. After five years, she estimates that she will be able to sell the truck for $8,000. The loss in value of the truck will therefore be $17,000, which is $3,400 per year for five years. The truck will be worth $21,600 after the first year; $18,200 after two years; $14,800 after three years; $11,400 after four years; and $8,000 at the end of five years. In this section, we will consider specific kinds of sequences that will allow us to calculate depreciation, such as the truck’s value.</p>",
+      "zh": "<p>例如，一位女士开办一家小型承包公司，以 25,000 美元购买一辆新卡车。按直线折旧，卡车每年贬值 3,000 美元，于是五年后的账面价值依次为 22,000、19,000、16,000、13,000、10,000 美元。</p>",
+      "text_en": "As an example, consider a woman who starts a small contracting business. She purchases a new truck for $25,000. After five years, she estimates that she will be able to sell the truck for $8,000. The loss in value of the truck will therefore be $17,000, which is $3,400 per year for five years. The truck will be worth $21,600 after the first year; $18,200 after two years; $14,800 after three years; $11,400 after four years; and $8,000 at the end of five years. In this section, we will consider specific kinds of sequences that will allow us to calculate depreciation, such as the truck’s value.",
+      "text_zh": "例如，一位女士开办一家小型承包公司，以 25,000 美元购买一辆新卡车。按直线折旧，卡车每年贬值 3,000 美元，于是五年后的账面价值依次为 22,000、19,000、16,000、13,000、10,000 美元。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Finding Common Differences</h3>",
+      "zh": "<h3>求公差</h3>",
+      "text_en": "Finding Common Differences",
+      "text_zh": "求公差"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "p",
+      "en": "<p id=\"                  \">The values of the truck in the example are said to form an <strong>arithmetic sequence</strong> because they change by a constant amount each year. Each term increases or decreases by the same constant value called the <strong>common difference</strong> of the sequence. For this sequence, the common difference is –3,400.</p>",
+      "zh": "<p>上例中卡车的价值构成<span data-type=\"term\">等差数列</span>，因为相邻两项按固定数额变化：每年减少 3,000 美元。这个固定差值称为<span data-type=\"term\">公差</span>。</p>",
+      "text_en": "The values of the truck in the example are said to form an arithmetic sequence because they change by a constant amount each year. Each term increases or decreases by the same constant value called the common difference of the sequence. For this sequence, the common difference is –3,400.",
+      "text_zh": "上例中卡车的价值构成 等差数列 ，因为相邻两项按固定数额变化：每年减少 3,000 美元。这个固定差值称为 公差 。"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "p",
+      "en": "<p id=\"                  \">The sequence below is another example of an arithmetic sequence. In this case, the constant difference is 3. You can choose any <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">term</span> of the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">sequence</span>, and add 3 to find the subsequent term.</p>",
+      "zh": "<p>下面的数列也是等差数列，此时公差为 3：每加一项就比前一项多 3。</p>",
+      "text_en": "The sequence below is another example of an arithmetic sequence. In this case, the constant difference is 3. You can choose any term of the sequence , and add 3 to find the subsequent term.",
+      "text_zh": "下面的数列也是等差数列，此时公差为 3：每加一项就比前一项多 3。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"                  \">An <span data-type=\"    \" id=\"          \" group-by=\" \">arithmetic sequence</span> is a sequence that has the property that the difference between any two consecutive terms is a constant. This constant is called the <span data-type=\"    \" id=\"          \" group-by=\" \">common difference</span>. If <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub> </mrow></annotation-xml></semantics></math></span> is the first term of an arithmetic sequence and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n    <mi>d</mi></mrow><annotation-xml encoding=\"              \"><mi>d</mi></annotation-xml></semantics></math></span> is the common difference, the sequence will be:</p>",
+      "zh": "<p><span data-type=\"term\">等差数列</span>是任意相邻两项之差为常数的数列，该常数称为公差，通常记作 <math display=\"inline\"><mi>d</mi></math>。等差数列的图形是共线的离散点，其公差相当于直线斜率。</p>",
+      "text_en": "An arithmetic sequence is a sequence that has the property that the difference between any two consecutive terms is a constant. This constant is called the common difference . If a 1 a 1 is the first term of an arithmetic sequence and d d is the common difference, the sequence will be:",
+      "text_zh": "等差数列 是任意相邻两项之差为常数的数列，该常数称为公差，通常记作 d 。等差数列的图形是共线的离散点，其公差相当于直线斜率。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding Common Differences</h4>",
+      "zh": "<h4>求公差</h4>",
+      "text_en": "Finding Common Differences",
+      "text_zh": "求公差"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"                  \">Is each sequence arithmetic? If so, find the common difference.</p>",
+      "zh": "<p>下列各数列是等差数列吗？若是，求公差。</p>",
+      "text_en": "Is each sequence arithmetic? If so, find the common difference.",
+      "text_zh": "下列各数列是等差数列吗？若是，求公差。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span>\n <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>...</mn><mo>}</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>...</mn><mo>}</mo>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"     \">ⓑ</span>\n\n <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>{</mo><mo>−</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>13</mn><mo>,</mo><mn>...</mn><mo>}</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>{</mo><mo>−</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>13</mn><mo>,</mo><mn>...</mn><mo>}</mo>\n </mrow></annotation-xml></semantics></math>\n</li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>16</mn><mo>,</mo><mo>…</mo><mo>}</mo></math>　ⓑ <math display=\"inline\"><mo>{</mo><mo>−</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>13</mn><mo>,</mo><mo>…</mo><mo>}</mo></math></li></ol>",
+      "text_en": "ⓐ { 1 , 2 , 4 , 8 , 16 , ... } { 1 , 2 , 4 , 8 , 16 , ... } ⓑ { − 3 , 1 , 5 , 9 , 13 , ... } { − 3 , 1 , 5 , 9 , 13 , ... }",
+      "text_zh": "ⓐ { 1 , 2 , 4 , 8 , 16 , … } ⓑ { − 3 , 1 , 5 , 9 , 13 , … }"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "p",
+      "en": "<p id=\"                  \">Subtract each term from the subsequent term to determine whether a common difference exists.</p>",
+      "zh": "<p>用后一项减去前一项，判断是否存在公共差值。</p>",
+      "text_en": "Subtract each term from the subsequent term to determine whether a common difference exists.",
+      "text_zh": "用后一项减去前一项，判断是否存在公共差值。"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span>The sequence is not arithmetic because there is no common difference.\n<span data-type=\"     \" id=\"                  \" data-alt=\"                                                                                                                                                                                                                                                                                                                                 \" data-display=\"     \">\n<button type=\"      \" aria-label=\"                                                                                                                                                                                                                                                                                                                                                           \" class=\"                    \"><img src=\"                                                                                                         \" data-media-type=\"         \" alt=\"                                                                                                                                                                                                                                                                                                                                 \" width=\"   \" height=\"  \" loading=\"    \" data-original-src=\"                                                                                \"></button>\n</span></li>\n<li><span class=\"     \">ⓑ</span>The sequence is arithmetic because there is a common difference. The common difference is 4.\n<span data-type=\"     \" id=\"                   \" data-alt=\"                                                                                                                                                                             \" data-display=\"     \">\n<button type=\"      \" aria-label=\"                                                                                                                                                                                                       \" class=\"                    \"><img src=\"                                                                                                         \" data-media-type=\"         \" alt=\"                                                                                                                                                                             \" width=\"   \" height=\"  \" loading=\"    \" data-original-src=\"                                                                                \"></button>\n</span></li></ol>",
+      "zh": "<ol><li>ⓐ 该数列不是等差数列，因为相邻差分别为 1、2、4、8，没有公共差值。ⓑ 该数列是等差数列，因为相邻两项之差恒为 4，故公差 <math display=\"inline\"><mi>d</mi><mo>=</mo><mn>4</mn></math>。</li></ol>",
+      "text_en": "ⓐ The sequence is not arithmetic because there is no common difference. ⓑ The sequence is arithmetic because there is a common difference. The common difference is 4.",
+      "text_zh": "ⓐ 该数列不是等差数列，因为相邻差分别为 1、2、4、8，没有公共差值。ⓑ 该数列是等差数列，因为相邻两项之差恒为 4，故公差 d = 4 。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"                  \">The graph of each of these sequences is shown in <a href=\"                                                          \" class=\"                     \" aria-label=\"             \">Figure 1</a>. We can see from the graphs that, although both sequences show growth, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>a</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>a</mi></annotation-xml></semantics></math></span> is not linear whereas <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>b</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>b</mi></annotation-xml></semantics></math></span> is linear. Arithmetic sequences have a constant rate of change so their graphs will always be points on a line.</p>",
+      "zh": "<p>图 1 给出了两个数列的图像。可见尽管两列数都递增，但等差数列的点共线，而非等差数列的点呈曲线上升。</p>",
+      "text_en": "The graph of each of these sequences is shown in Figure 1 . We can see from the graphs that, although both sequences show growth, a a is not linear whereas b b is linear. Arithmetic sequences have a constant rate of change so their graphs will always be points on a line.",
+      "text_zh": "图 1 给出了两个数列的图像。可见尽管两列数都递增，但等差数列的点共线，而非等差数列的点呈曲线上升。"
+    },
+    {
+      "id": "blk-00069",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>If we are told that a sequence is arithmetic, do we have to subtract every term from the following term to find the common difference?</strong></p>",
+      "zh": "<p>若已知某数列为等差数列，是否必须逐项相减来求公差？</p>",
+      "text_en": "If we are told that a sequence is arithmetic, do we have to subtract every term from the following term to find the common difference?",
+      "text_zh": "若已知某数列为等差数列，是否必须逐项相减来求公差？"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"                  \">Is the given sequence arithmetic? If so, find the common difference.</p>",
+      "zh": "<p>给定数列是等差数列吗？若是，求公差。</p>",
+      "text_en": "Is the given sequence arithmetic? If so, find the common difference.",
+      "text_zh": "给定数列是等差数列吗？若是，求公差。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"                  \">Is the given sequence arithmetic? If so, find the common difference.</p>",
+      "zh": "<p>给定数列是等差数列吗？若是，求公差。</p>",
+      "text_en": "Is the given sequence arithmetic? If so, find the common difference.",
+      "text_zh": "给定数列是等差数列吗？若是，求公差。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Writing Terms of Arithmetic Sequences</h3>",
+      "zh": "<h3>写出等差数列的各项</h3>",
+      "text_en": "Writing Terms of Arithmetic Sequences",
+      "text_zh": "写出等差数列的各项"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"                  \">Now that we can recognize an arithmetic sequence, we will find the terms if we are given the first term and the common difference. The terms can be found by beginning with the first term and adding the common difference repeatedly. In addition, any term can also be found by plugging in the values of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>d</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>d</mi></annotation-xml></semantics></math></span> into formula below.</p>",
+      "zh": "<p>既然能识别等差数列，下面在已知首项与公差时求各项。只需从首项开始反复加公差即可。</p>",
+      "text_en": "Now that we can recognize an arithmetic sequence, we will find the terms if we are given the first term and the common difference. The terms can be found by beginning with the first term and adding the common difference repeatedly. In addition, any term can also be found by plugging in the values of n n and d d into formula below.",
+      "text_zh": "既然能识别等差数列，下面在已知首项与公差时求各项。只需从首项开始反复加公差即可。"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given the first term and the common difference of an arithmetic sequence, find the first several terms.</strong></p>",
+      "zh": "<p>已知等差数列的首项与公差，求前几项。</p>",
+      "text_en": "Given the first term and the common difference of an arithmetic sequence, find the first several terms.",
+      "text_zh": "已知等差数列的首项与公差，求前几项。"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n<li>Add the common difference to the first term to find the second term.</li>\n<li>Add the common difference to the second term to find the third term.</li>\n<li>Continue until all of the desired terms are identified.</li>\n<li>Write the terms separated by commas within brackets.</li></ol>",
+      "zh": "<ol><li>首项加公差得第二项。</li><li>第二项加公差得第三项，依此类推。</li></ol>",
+      "text_en": "Add the common difference to the first term to find the second term. Add the common difference to the second term to find the third term. Continue until all of the desired terms are identified. Write the terms separated by commas within brackets.",
+      "text_zh": "首项加公差得第二项。 第二项加公差得第三项，依此类推。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing Terms of Arithmetic Sequences</h4>",
+      "zh": "<h4>写出等差数列的各项</h4>",
+      "text_en": "Writing Terms of Arithmetic Sequences",
+      "text_zh": "写出等差数列的各项"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"                  \">Adding <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>3</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>−</mo><mn>3</mn>\n </mrow></annotation-xml></semantics></math></span> is the same as subtracting 3. Beginning with the first term, subtract 3 from each term to find the next term.</p>",
+      "zh": "<p>加 <math display=\"inline\"><mo>−</mo><mn>3</mn></math> 等于减 3。从首项开始逐项减 3，即可得到各项。</p>",
+      "text_en": "Adding − 3 − 3 is the same as subtracting 3. Beginning with the first term, subtract 3 from each term to find the next term.",
+      "text_zh": "加 − 3 等于减 3。从首项开始逐项减 3，即可得到各项。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"                  \">As expected, the graph of the sequence consists of points on a line as shown in <a href=\"                                                          \" class=\"                     \" aria-label=\"             \">Figure 2</a>.</p>",
+      "zh": "<p>如预期，该数列图像由一条直线上的离散点组成，如图 2 所示。</p>",
+      "text_en": "As expected, the graph of the sequence consists of points on a line as shown in Figure 2 .",
+      "text_zh": "如预期，该数列图像由一条直线上的离散点组成，如图 2 所示。"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given any first term and any other term in an arithmetic sequence, find a given term.</strong></p>",
+      "zh": "<p>已知等差数列的首项与另一项，求指定项。</p>",
+      "text_en": "Given any first term and any other term in an arithmetic sequence, find a given term.",
+      "text_zh": "已知等差数列的首项与另一项，求指定项。"
+    },
+    {
+      "id": "blk-00078",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Substitute the values given for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>,</mo><mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>,</mo><mi>n</mi>\n </mrow></annotation-xml></semantics></math> into the formula <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mi>d</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mi>d</mi>\n </mrow></annotation-xml></semantics></math> to solve for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>d</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>d</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>Find a given term by substituting the appropriate values for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><mi>n</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><mi>n</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>d</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>d</mi>\n </mrow></annotation-xml></semantics></math> into the formula <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mi>d</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mi>d</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>把给定的 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>、<math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub></math>、<math display=\"inline\"><mi>n</mi></math> 代入公式 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo><mi>d</mi></math>。</li>\n<li>解出公差 <math display=\"inline\"><mi>d</mi></math>，再求所需项。</li></ol>",
+      "text_en": "Substitute the values given for a 1 , a n , n a 1 , a n , n into the formula a n = a 1 + ( n − 1 ) d a n = a 1 + ( n − 1 ) d to solve for d . d . Find a given term by substituting the appropriate values for a 1 , n , a 1 , n , and d d into the formula a n = a 1 + ( n − 1 ) d . a n = a 1 + ( n − 1 ) d .",
+      "text_zh": "把给定的 a 1 、 a n 、 n 代入公式 a n = a 1 + ( n − 1 ) d 。 解出公差 d ，再求所需项。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing Terms of Arithmetic Sequences</h4>",
+      "zh": "<h4>写出等差数列的各项</h4>",
+      "text_en": "Writing Terms of Arithmetic Sequences",
+      "text_zh": "写出等差数列的各项"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "p",
+      "en": "<p id=\"                  \">The sequence can be written in terms of the initial term 8 and the common difference <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>d</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>d</mi></annotation-xml></semantics></math></span> .</p>",
+      "zh": "<p>该数列可用首项 8 与公差 <math display=\"inline\"><mi>d</mi></math> 表示。</p>",
+      "text_en": "The sequence can be written in terms of the initial term 8 and the common difference d d .",
+      "text_zh": "该数列可用首项 8 与公差 d 表示。"
+    },
+    {
+      "id": "blk-00080",
+      "tag": "p",
+      "en": "<p id=\"                  \">We know the fourth term equals 14; we know the fourth term has the form <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><mn>3</mn><mi>d</mi><mo>=</mo><mn>8</mn><mo>+</mo><mn>3</mn><mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><mn>3</mn><mi>d</mi><mo>=</mo><mn>8</mn><mo>+</mo><mn>3</mn><mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> .</p>",
+      "zh": "<p>已知第四项等于 14，而第四项为 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mn>3</mn><mi>d</mi><mo>=</mo><mn>8</mn><mo>+</mo><mn>3</mn><mi>d</mi></math>，故可建立方程求 <math display=\"inline\"><mi>d</mi></math>。</p>",
+      "text_en": "We know the fourth term equals 14; we know the fourth term has the form a 1 + 3 d = 8 + 3 d a 1 + 3 d = 8 + 3 d .",
+      "text_zh": "已知第四项等于 14，而第四项为 a 1 + 3 d = 8 + 3 d ，故可建立方程求 d 。"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can find the common difference <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>d</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>d</mi></annotation-xml></semantics></math></span> .</p>",
+      "zh": "<p>由此求出公差 <math display=\"inline\"><mi>d</mi></math>。</p>",
+      "text_en": "We can find the common difference d d .",
+      "text_zh": "由此求出公差 d 。"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the fifth term by adding the common difference to the fourth term.</p>",
+      "zh": "<p>把公差加到第四项上即得第五项。</p>",
+      "text_en": "Find the fifth term by adding the common difference to the fourth term.",
+      "text_zh": "把公差加到第四项上即得第五项。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using Recursive Formulas for Arithmetic Sequences</h3>",
+      "zh": "<h3>使用等差数列的递推公式</h3>",
+      "text_en": "Using Recursive Formulas for Arithmetic Sequences",
+      "text_zh": "使用等差数列的递推公式"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "p",
+      "en": "<p id=\"                  \">Some arithmetic sequences are defined in terms of the previous term using a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">recursive formula</span>. The formula provides an algebraic rule for determining the terms of the sequence. A recursive formula allows us to find any term of an arithmetic sequence using a function of the preceding term. Each term is the sum of the previous term and the common difference. For example, if the common difference is 5, then each term is the previous term plus 5. As with any recursive formula, the first term must be given.</p>",
+      "zh": "<p>有些等差数列用<span data-type=\"term\">递推公式</span>以前一项定义后一项。该公式给出首项，并规定每一项等于前一项加公差。</p>",
+      "text_en": "Some arithmetic sequences are defined in terms of the previous term using a recursive formula . The formula provides an algebraic rule for determining the terms of the sequence. A recursive formula allows us to find any term of an arithmetic sequence using a function of the preceding term. Each term is the sum of the previous term and the common difference. For example, if the common difference is 5, then each term is the previous term plus 5. As with any recursive formula, the first term must be given.",
+      "text_zh": "有些等差数列用 递推公式 以前一项定义后一项。该公式给出首项，并规定每一项等于前一项加公差。"
+    },
+    {
+      "id": "blk-00084",
+      "tag": "p",
+      "en": "<p id=\"                  \">The recursive formula for an arithmetic sequence with common difference <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>d</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>d</mi></annotation-xml></semantics></math></span> is:</p>",
+      "zh": "<p>公差为 <math display=\"inline\"><mi>d</mi></math> 的等差数列的递推公式为</p>",
+      "text_en": "The recursive formula for an arithmetic sequence with common difference d d is:",
+      "text_zh": "公差为 d 的等差数列的递推公式为"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "p",
+      "en": "<p id=\"                  \">\n<strong>Given an arithmetic sequence, write its recursive formula.</strong></p>",
+      "zh": "<p>已知等差数列，写出其递推公式。</p>",
+      "text_en": "Given an arithmetic sequence, write its recursive formula.",
+      "text_zh": "已知等差数列，写出其递推公式。"
+    },
+    {
+      "id": "blk-00086",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n<li>Subtract any term from the subsequent term to find the common difference.</li>\n<li>State the initial term and substitute the common difference into the recursive formula for arithmetic sequences.</li></ol>",
+      "zh": "<ol><li>用后一项减去任一项，求出公差 <math display=\"inline\"><mi>d</mi></math>。</li><li>写出首项，把 <math display=\"inline\"><mi>d</mi></math> 代入递推式。</li></ol>",
+      "text_en": "Subtract any term from the subsequent term to find the common difference. State the initial term and substitute the common difference into the recursive formula for arithmetic sequences.",
+      "text_zh": "用后一项减去任一项，求出公差 d 。 写出首项，把 d 代入递推式。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing a Recursive Formula for an Arithmetic Sequence</h4>",
+      "zh": "<h4>写出等差数列的递推公式</h4>",
+      "text_en": "Writing a Recursive Formula for an Arithmetic Sequence",
+      "text_zh": "写出等差数列的递推公式"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">recursive formula</span> for the\n    <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">arithmetic sequence</span>.</p>",
+      "zh": "<p>写出该等差数列的递推公式。</p>",
+      "text_en": "Write a recursive formula for the arithmetic sequence .",
+      "text_zh": "写出该等差数列的递推公式。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00088",
+      "tag": "p",
+      "en": "<p id=\"                  \">The first term is given as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mn>−18</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mn>−18</mn>\n</mrow></annotation-xml></semantics></math></span> . The common difference can be found by subtracting the first term from the second term.</p>",
+      "zh": "<p>首项为 <math display=\"inline\"><mo>−</mo><mn>18</mn></math>；公差可由第二项减去第一项求得。</p>",
+      "text_en": "The first term is given as −18 −18 . The common difference can be found by subtracting the first term from the second term.",
+      "text_zh": "首项为 − 18 ；公差可由第二项减去第一项求得。"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "p",
+      "en": "<p id=\"                  \">Substitute the initial term and the common difference into the recursive formula for arithmetic sequences.</p>",
+      "zh": "<p>把首项与公差代入等差数列的递推公式。</p>",
+      "text_en": "Substitute the initial term and the common difference into the recursive formula for arithmetic sequences.",
+      "text_zh": "把首项与公差代入等差数列的递推公式。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00090",
+      "tag": "p",
+      "en": "<p id=\"                  \">We see that the common difference is the slope of the line formed when we graph the terms of the sequence, as shown in <a href=\"                                                          \" class=\"                     \" aria-label=\"             \">Figure 3</a>. The growth pattern of the sequence shows the constant difference of 11 units.</p>",
+      "zh": "<p>可见公差就是把数列各项作图所得直线的斜率，如图 3 所示。</p>",
+      "text_en": "We see that the common difference is the slope of the line formed when we graph the terms of the sequence, as shown in Figure 3 . The growth pattern of the sequence shows the constant difference of 11 units.",
+      "text_zh": "可见公差就是把数列各项作图所得直线的斜率，如图 3 所示。"
+    },
+    {
+      "id": "dup-004",
+      "tag": "p",
+      "en": "<p id=\"                   \"><strong>Do we have to subtract the first term from the second term to find the common difference?</strong></p>",
+      "zh": "<p>是否必须用第二项减第一项来求公差？</p>",
+      "text_en": "Do we have to subtract the first term from the second term to find the common difference?",
+      "text_zh": "是否必须用第二项减第一项来求公差？"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write a recursive formula for the arithmetic sequence.</p>",
+      "zh": "<p>写出该等差数列的递推公式。</p>",
+      "text_en": "Write a recursive formula for the arithmetic sequence.",
+      "text_zh": "写出该等差数列的递推公式。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using Explicit Formulas for Arithmetic Sequences</h3>",
+      "zh": "<h3>使用等差数列的通项公式</h3>",
+      "text_en": "Using Explicit Formulas for Arithmetic Sequences",
+      "text_zh": "使用等差数列的通项公式"
+    },
+    {
+      "id": "blk-00092",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can think of an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">arithmetic sequence</span> as a function on the domain of the natural numbers; it is a linear function because it has a constant rate of change. The common difference is the constant rate of change, or the slope of the function. We can construct the linear function if we know the slope and the vertical intercept.</p>",
+      "zh": "<p>可把等差数列看作定义在自然数集上的函数：它是线性函数，其斜率即公差。</p>",
+      "text_en": "We can think of an arithmetic sequence as a function on the domain of the natural numbers; it is a linear function because it has a constant rate of change. The common difference is the constant rate of change, or the slope of the function. We can construct the linear function if we know the slope and the vertical intercept.",
+      "text_zh": "可把等差数列看作定义在自然数集上的函数：它是线性函数，其斜率即公差。"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "p",
+      "en": "<p id=\"                  \">To find the <em data-effect=\"       \">y</em>-intercept of the function, we can subtract the common difference from the first term of the sequence. Consider the following sequence.</p>",
+      "zh": "<p>求该函数的纵截距时，可从数列首项减去公差。</p>",
+      "text_en": "To find the y -intercept of the function, we can subtract the common difference from the first term of the sequence. Consider the following sequence.",
+      "text_zh": "求该函数的纵截距时，可从数列首项减去公差。"
+    },
+    {
+      "id": "blk-00094",
+      "tag": "p",
+      "en": "<p id=\"                  \">The common difference is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>−</mo><mn>50</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>−</mo><mn>50</mn>\n</mrow></annotation-xml></semantics></math></span> , so the sequence represents a linear function with a slope of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>−</mo><mn>50</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>−</mo><mn>50</mn>\n</mrow></annotation-xml></semantics></math></span> . To find the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>y</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>y</mi></annotation-xml></semantics></math></span> -intercept, we subtract <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>−</mo><mn>50</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>−</mo><mn>50</mn>\n</mrow></annotation-xml></semantics></math></span> from <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>200</mn><mo>:</mo><mspace width=\"     \"></mspace><mn>200</mn><mo>−</mo><mo stretchy=\"     \">(</mo><mo>−</mo><mn>50</mn><mo stretchy=\"     \">)</mo><mo>=</mo><mn>200</mn><mo>+</mo><mn>50</mn><mo>=</mo><mn>250</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>200</mn><mo>:</mo><mspace width=\"     \"></mspace><mn>200</mn><mo>−</mo><mo stretchy=\"     \">(</mo><mo>−</mo><mn>50</mn><mo stretchy=\"     \">)</mo><mo>=</mo><mn>200</mn><mo>+</mo><mn>50</mn><mo>=</mo><mn>250</mn>\n </mrow></annotation-xml></semantics></math></span> . You can also find the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>y</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>y</mi></annotation-xml></semantics></math></span> -intercept by graphing the function and determining where a line that connects the points would intersect the vertical axis. The graph is shown in <a href=\"                                                          \" class=\"                     \" aria-label=\"             \">Figure 4</a>.</p>",
+      "zh": "<p>公差为 <math display=\"inline\"><mo>−</mo><mn>50</mn></math>，因此该数列表示斜率为 <math display=\"inline\"><mo>−</mo><mn>50</mn></math> 的线性函数。例如，某账户初始余额 1,000 美元，每月固定支出 50 美元，则每月余额构成等差数列。</p>",
+      "text_en": "The common difference is − 50 − 50 , so the sequence represents a linear function with a slope of − 50 − 50 . To find the y y -intercept, we subtract − 50 − 50 from 200 : 200 − ( − 50 ) = 200 + 50 = 250 200 : 200 − ( − 50 ) = 200 + 50 = 250 . You can also find the y y -intercept by graphing the function and determining where a line that connects the points would intersect the vertical axis. The graph is shown in Figure 4 .",
+      "text_zh": "公差为 − 50 ，因此该数列表示斜率为 − 50 的线性函数。例如，某账户初始余额 1,000 美元，每月固定支出 50 美元，则每月余额构成等差数列。"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "p",
+      "en": "<p id=\"                  \">Recall the slope-intercept form of a line is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> When dealing with sequences, we use <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n   </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n   </mrow></annotation-xml></semantics></math></span> in place of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> in place of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> If we know the slope and vertical intercept of the function, we can substitute them for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>m</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>m</mi>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n<mi>b</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>b</mi>\n </mrow></annotation-xml></semantics></math></span> in the slope-intercept form of a line. Substituting <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>50</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>−</mo><mn>50</mn>\n </mrow></annotation-xml></semantics></math></span> for the slope and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>250</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>250</mn>\n </mrow></annotation-xml></semantics></math></span> for the vertical intercept, we get the following equation:</p>",
+      "zh": "<p>回想直线的斜截式为 <math display=\"inline\"><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>。处理数列时，用 <math display=\"inline\"><mi>n</mi></math> 代替 <math display=\"inline\"><mi>x</mi></math>，用 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub></math> 代替 <math display=\"inline\"><mi>y</mi></math>，于是等差数列写作 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mi>m</mi><mi>n</mi><mo>+</mo><mi>b</mi></math>。</p>",
+      "text_en": "Recall the slope-intercept form of a line is y = m x + b . y = m x + b . When dealing with sequences, we use a n a n in place of y y and n n in place of x . x . If we know the slope and vertical intercept of the function, we can substitute them for m m and b b in the slope-intercept form of a line. Substituting − 50 − 50 for the slope and 250 250 for the vertical intercept, we get the following equation:",
+      "text_zh": "回想直线的斜截式为 y = m x + b 。处理数列时，用 n 代替 x ，用 a n 代替 y ，于是等差数列写作 a n = m n + b 。"
+    },
+    {
+      "id": "blk-00096",
+      "tag": "p",
+      "en": "<p id=\"                  \">We do not need to find the vertical intercept to write an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">explicit formula</span> for an arithmetic sequence. Another explicit formula for this sequence is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mn>200</mn><mo>−</mo><mn>50</mn><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mn>200</mn><mo>−</mo><mn>50</mn><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo>\n</mrow></annotation-xml></semantics></math></span> , which simplifies to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mo>−</mo><mn>50</mn><mi>n</mi><mo>+</mo><mn>250.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mo>−</mo><mn>50</mn><mi>n</mi><mo>+</mo><mn>250.</mn>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>写等差数列的通项公式不必先求纵截距。另一种更直接的形式由首项与公差给出。</p>",
+      "text_en": "We do not need to find the vertical intercept to write an explicit formula for an arithmetic sequence. Another explicit formula for this sequence is a n = 200 − 50 ( n − 1 ) a n = 200 − 50 ( n − 1 ) , which simplifies to a n = − 50 n + 250. a n = − 50 n + 250.",
+      "text_zh": "写等差数列的通项公式不必先求纵截距。另一种更直接的形式由首项与公差给出。"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "p",
+      "en": "<p id=\"                  \">An explicit formula for the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of an arithmetic sequence is given by</p>",
+      "zh": "<p>等差数列第 <math display=\"inline\"><mi>n</mi></math> 项的通项公式为</p>",
+      "text_en": "An explicit formula for the n th n th term of an arithmetic sequence is given by",
+      "text_zh": "等差数列第 n 项的通项公式为"
+    },
+    {
+      "id": "blk-00098",
+      "tag": "p",
+      "en": "<p id=\"                  \">\n<strong>Given the first several terms for an arithmetic sequence, write an explicit formula.</strong></p>",
+      "zh": "<p>已知等差数列的前几项，写出通项公式。</p>",
+      "text_en": "Given the first several terms for an arithmetic sequence, write an explicit formula.",
+      "text_zh": "已知等差数列的前几项，写出通项公式。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Find the common difference, <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>2</mn>\n</msub>\n<mo>−</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>2</mn>\n</msub>\n<mo>−</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Substitute the common difference and the first term into <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><mi>d</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><mi>d</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>求公差 <math display=\"inline\"><msub><mi>a</mi><mn>2</mn></msub><mo>−</mo><msub><mi>a</mi><mn>1</mn></msub></math>。</li>\n<li>把公差与首项代入 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo><mi>d</mi></math> 并化简。</li></ol>",
+      "text_en": "Find the common difference, a 2 − a 1 . a 2 − a 1 . Substitute the common difference and the first term into a n = a 1 + d ( n − 1 ) . a n = a 1 + d ( n − 1 ) .",
+      "text_zh": "求公差 a 2 − a 1 。 把公差与首项代入 a n = a 1 + ( n − 1 ) d 并化简。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing the <em data-effect=\"       \">n</em>th Term Explicit Formula for an Arithmetic Sequence</h4>",
+      "zh": "<h4>写出等差数列第 n 项的通项公式</h4>",
+      "text_en": "Writing the n th Term Explicit Formula for an Arithmetic Sequence",
+      "text_zh": "写出等差数列第 n 项的通项公式"
+    },
+    {
+      "id": "blk-00100",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write an explicit formula for the arithmetic sequence.</p>",
+      "zh": "<p>写出该等差数列的通项公式。</p>",
+      "text_en": "Write an explicit formula for the arithmetic sequence.",
+      "text_zh": "写出该等差数列的通项公式。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4>解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "p",
+      "en": "<p id=\"                  \">The common difference can be found by subtracting the first term from the second term.</p>",
+      "zh": "<p>公差可由第二项减第一项求得。</p>",
+      "text_en": "The common difference can be found by subtracting the first term from the second term.",
+      "text_zh": "公差可由第二项减第一项求得。"
+    },
+    {
+      "id": "blk-00102",
+      "tag": "p",
+      "en": "<p id=\"                  \">The common difference is 10. Substitute the common difference and the first term of the sequence into the formula and simplify.</p>",
+      "zh": "<p>公差为 10。把公差与首项代入公式并化简。</p>",
+      "text_en": "The common difference is 10. Substitute the common difference and the first term of the sequence into the formula and simplify.",
+      "text_zh": "公差为 10。把公差与首项代入公式并化简。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis</span></h4>",
+      "zh": "<h4>分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "p",
+      "en": "<p id=\"                  \">The graph of this sequence, represented in <a href=\"                                                          \" class=\"                     \" aria-label=\"             \">Figure 5</a>, shows a slope of 10 and a vertical intercept of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>−</mo><mn>8</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>−</mo><mn>8</mn>\n</mrow></annotation-xml></semantics></math></span> .</p>",
+      "zh": "<p>图 5 所示该数列的图像斜率为 10、纵截距为 <math display=\"inline\"><mo>−</mo><mn>8</mn></math>。</p>",
+      "text_en": "The graph of this sequence, represented in Figure 5 , shows a slope of 10 and a vertical intercept of − 8 − 8 .",
+      "text_zh": "图 5 所示该数列的图像斜率为 10、纵截距为 − 8 。"
+    },
+    {
+      "id": "blk-00104",
+      "tag": "p",
+      "en": "<p id=\"                  \">Write an explicit formula for the following arithmetic sequence.</p>",
+      "zh": "<p>写出下列等差数列的通项公式。</p>",
+      "text_en": "Write an explicit formula for the following arithmetic sequence.",
+      "text_zh": "写出下列等差数列的通项公式。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Number of Terms in a Finite Arithmetic Sequence</h4>",
+      "zh": "<h4>求有限等差数列的项数</h4>",
+      "text_en": "Finding the Number of Terms in a Finite Arithmetic Sequence",
+      "text_zh": "求有限等差数列的项数"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "p",
+      "en": "<p id=\"                  \">Explicit formulas can be used to determine the number of terms in a finite arithmetic sequence. We need to find the common difference, and then determine how many times the common difference must be added to the first term to obtain the final term of the sequence.</p>",
+      "zh": "<p>通项公式还可用来确定有限等差数列的项数：令末项等于通项表达式，解出 <math display=\"inline\"><mi>n</mi></math>。</p>",
+      "text_en": "Explicit formulas can be used to determine the number of terms in a finite arithmetic sequence. We need to find the common difference, and then determine how many times the common difference must be added to the first term to obtain the final term of the sequence.",
+      "text_zh": "通项公式还可用来确定有限等差数列的项数：令末项等于通项表达式，解出 n 。"
+    },
+    {
+      "id": "blk-00106",
+      "tag": "p",
+      "en": "<p id=\"                  \">\n<strong>Given the first three terms and the last term of a finite arithmetic sequence, find the total number of terms.</strong></p>",
+      "zh": "<p>已知有限等差数列的前三项与末项，求总项数。</p>",
+      "text_en": "Given the first three terms and the last term of a finite arithmetic sequence, find the total number of terms.",
+      "text_zh": "已知有限等差数列的前三项与末项，求总项数。"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Find the common difference <math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Substitute the common difference and the first term into <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><mi>d</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>–</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><mi>d</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo>–</mo><mn>1</mn><mo stretchy=\"     \">)</mo><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Substitute the last term for <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub> </mrow></annotation-xml></semantics></math> and solve for <math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>n</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>n</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>求公差 <math display=\"inline\"><mi>d</mi></math>。</li>\n<li>把公差与首项代入 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo><mi>d</mi></math>。</li>\n<li>令其等于末项，解出 <math display=\"inline\"><mi>n</mi></math>。</li></ol>",
+      "text_en": "Find the common difference d . d . Substitute the common difference and the first term into a n = a 1 + d ( n – 1 ) . a n = a 1 + d ( n – 1 ) . Substitute the last term for a n a n and solve for n . n .",
+      "text_zh": "求公差 d 。 把公差与首项代入 a n = a 1 + ( n − 1 ) d 。 令其等于末项，解出 n 。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Number of Terms in a Finite Arithmetic Sequence</h4>",
+      "zh": "<h4>求有限等差数列的项数</h4>",
+      "text_en": "Finding the Number of Terms in a Finite Arithmetic Sequence",
+      "text_zh": "求有限等差数列的项数"
+    },
+    {
+      "id": "blk-00108",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the number of terms in the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">finite arithmetic sequence</span>.</p>",
+      "zh": "<p>求该有限等差数列的项数。</p>",
+      "text_en": "Find the number of terms in the finite arithmetic sequence .",
+      "text_zh": "求该有限等差数列的项数。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the number of terms in the finite arithmetic sequence.</p>",
+      "zh": "<p>求该有限等差数列的项数。</p>",
+      "text_en": "Find the number of terms in the finite arithmetic sequence.",
+      "text_zh": "求该有限等差数列的项数。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving Application Problems with Arithmetic Sequences</h4>",
+      "zh": "<h4>解决涉及等差数列的应用问题</h4>",
+      "text_en": "Solving Application Problems with Arithmetic Sequences",
+      "text_zh": "解决涉及等差数列的应用问题"
+    },
+    {
+      "id": "blk-00110",
+      "tag": "p",
+      "en": "<p id=\"                  \">In many application problems, it often makes sense to use an initial term of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>0</mn>\n</msub> </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>0</mn>\n</msub> </mrow></annotation-xml></semantics></math></span> instead of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> In these problems, we alter the explicit formula slightly to account for the difference in initial terms. We use the following formula:</p>",
+      "zh": "<p>在许多应用问题中，以 <math display=\"inline\"><msub><mi>a</mi><mn>0</mn></msub></math> 作为首项比 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math> 更方便，此时通项写作 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>0</mn></msub><mo>+</mo><mi>n</mi><mi>d</mi></math>，其中 <math display=\"inline\"><mi>n</mi></math> 表示经过的周期数。</p>",
+      "text_en": "In many application problems, it often makes sense to use an initial term of a 0 a 0 instead of a 1 . a 1 . In these problems, we alter the explicit formula slightly to account for the difference in initial terms. We use the following formula:",
+      "text_zh": "在许多应用问题中，以 a 0 作为首项比 a 1 更方便，此时通项写作 a n = a 0 + n d ，其中 n 表示经过的周期数。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving Application Problems with Arithmetic Sequences</h4>",
+      "zh": "<h4>解决涉及等差数列的应用问题</h4>",
+      "text_en": "Solving Application Problems with Arithmetic Sequences",
+      "text_zh": "解决涉及等差数列的应用问题"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "p",
+      "en": "<p id=\"                  \">A five-year old child receives an allowance of $1 each week. His parents promise him an annual increase of $2 per week.</p>",
+      "zh": "<p>一个五岁孩子每周得到 1 美元零花钱，父母承诺每年增加 2 美元。</p>",
+      "text_en": "A five-year old child receives an allowance of $1 each week. His parents promise him an annual increase of $2 per week.",
+      "text_zh": "一个五岁孩子每周得到 1 美元零花钱，父母承诺每年增加 2 美元。"
+    },
+    {
+      "id": "blk-00112",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span>Write a formula for the child’s weekly allowance in a given year.</li>\n<li><span class=\"     \">ⓑ</span>What will the child’s allowance be when he is 16 years old?</li></ol>",
+      "zh": "<ol><li>ⓐ 写出该孩子某一年每周零花钱的公式。ⓑ 他 16 岁时每周零花钱是多少？</li></ol>",
+      "text_en": "ⓐ Write a formula for the child’s weekly allowance in a given year. ⓑ What will the child’s allowance be when he is 16 years old?",
+      "text_zh": "ⓐ 写出该孩子某一年每周零花钱的公式。ⓑ 他 16 岁时每周零花钱是多少？"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access this online resource for additional instruction and practice with arithmetic sequences.</p>",
+      "zh": "<p>访问以下在线资源，获得关于等差数列的更多讲解与练习。</p>",
+      "text_en": "Access this online resource for additional instruction and practice with arithmetic sequences.",
+      "text_zh": "访问以下在线资源，获得关于等差数列的更多讲解与练习。"
+    },
+    {
+      "id": "dup-005",
+      "tag": "ul",
+      "en": "<ul id=\"        \" data-display=\"     \">\n<li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                          \">Arithmetic Sequences</a></li></ul>",
+      "zh": "<ul><li>等差数列</li></ul>",
+      "text_en": "Arithmetic Sequences",
+      "text_zh": "等差数列"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">13.2 Section Exercises</span></h3>",
+      "zh": "<h3>13.2 节习题</h3>",
+      "text_en": "13.2 Section Exercises",
+      "text_zh": "13.2 节习题"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4>代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00114",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the common difference for the arithmetic sequence provided.</p>",
+      "zh": "<p>对于以下习题，求所给等差数列的公差。</p>",
+      "text_en": "For the following exercises, find the common difference for the arithmetic sequence provided.",
+      "text_zh": "对于以下习题，求所给等差数列的公差。"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, determine whether the sequence is arithmetic. If so find the common difference.</p>",
+      "zh": "<p>对于以下习题，判断该数列是否为等差数列；若是，求公差。</p>",
+      "text_en": "For the following exercises, determine whether the sequence is arithmetic. If so find the common difference.",
+      "text_zh": "对于以下习题，判断该数列是否为等差数列；若是，求公差。"
+    },
+    {
+      "id": "blk-00116",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the first five terms of the arithmetic sequence given the first term and common difference.</p>",
+      "zh": "<p>对于以下习题，已知首项与公差，写出等差数列的前五项。</p>",
+      "text_en": "For the following exercises, write the first five terms of the arithmetic sequence given the first term and common difference.",
+      "text_zh": "对于以下习题，已知首项与公差，写出等差数列的前五项。"
+    },
+    {
+      "id": "blk-00117",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the first five terms of the arithmetic series given two terms.</p>",
+      "zh": "<p>对于以下习题，已知两项，写出等差级数的前五项。</p>",
+      "text_en": "For the following exercises, write the first five terms of the arithmetic series given two terms.",
+      "text_zh": "对于以下习题，已知两项，写出等差级数的前五项。"
+    },
+    {
+      "id": "blk-00118",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the specified term for the arithmetic sequence given the first term and common difference.</p>",
+      "zh": "<p>对于以下习题，已知首项与公差，求等差数列的指定项。</p>",
+      "text_en": "For the following exercises, find the specified term for the arithmetic sequence given the first term and common difference.",
+      "text_zh": "对于以下习题，已知首项与公差，求等差数列的指定项。"
+    },
+    {
+      "id": "blk-00119",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the first term given two terms from an arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，已知等差数列中的两项，求首项。</p>",
+      "text_en": "For the following exercises, find the first term given two terms from an arithmetic sequence.",
+      "text_zh": "对于以下习题，已知等差数列中的两项，求首项。"
+    },
+    {
+      "id": "blk-00120",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the specified term given two terms from an arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，已知等差数列中的两项，求指定项。</p>",
+      "text_en": "For the following exercises, find the specified term given two terms from an arithmetic sequence.",
+      "text_zh": "对于以下习题，已知等差数列中的两项，求指定项。"
+    },
+    {
+      "id": "blk-00121",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the recursive formula to write the first five terms of the arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，用递推公式写出等差数列的前五项。</p>",
+      "text_en": "For the following exercises, use the recursive formula to write the first five terms of the arithmetic sequence.",
+      "text_zh": "对于以下习题，用递推公式写出等差数列的前五项。"
+    },
+    {
+      "id": "blk-00122",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write a recursive formula for each arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，写出每个等差数列的递推公式。</p>",
+      "text_en": "For the following exercises, write a recursive formula for each arithmetic sequence.",
+      "text_zh": "对于以下习题，写出每个等差数列的递推公式。"
+    },
+    {
+      "id": "blk-00123",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write a recursive formula for the given arithmetic sequence, and then find the specified term.</p>",
+      "zh": "<p>对于以下习题，写出给定等差数列的递推公式，再求指定项。</p>",
+      "text_en": "For the following exercises, write a recursive formula for the given arithmetic sequence, and then find the specified term.",
+      "text_zh": "对于以下习题，写出给定等差数列的递推公式，再求指定项。"
+    },
+    {
+      "id": "blk-00124",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the explicit formula to write the first five terms of the arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，用通项公式写出等差数列的前五项。</p>",
+      "text_en": "For the following exercises, use the explicit formula to write the first five terms of the arithmetic sequence.",
+      "text_zh": "对于以下习题，用通项公式写出等差数列的前五项。"
+    },
+    {
+      "id": "blk-00125",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write an explicit formula for each arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，写出每个等差数列的通项公式。</p>",
+      "text_en": "For the following exercises, write an explicit formula for each arithmetic sequence.",
+      "text_zh": "对于以下习题，写出每个等差数列的通项公式。"
+    },
+    {
+      "id": "blk-00126",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the number of terms in the given finite arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，求给定有限等差数列的项数。</p>",
+      "text_en": "For the following exercises, find the number of terms in the given finite arithmetic sequence.",
+      "text_zh": "对于以下习题，求给定有限等差数列的项数。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Graphical</h4>",
+      "zh": "<h4>图形题</h4>",
+      "text_en": "Graphical",
+      "text_zh": "图形题"
+    },
+    {
+      "id": "blk-00127",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, determine whether the graph shown represents an arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，判断图示是否表示等差数列。</p>",
+      "text_en": "For the following exercises, determine whether the graph shown represents an arithmetic sequence.",
+      "text_zh": "对于以下习题，判断图示是否表示等差数列。"
+    },
+    {
+      "id": "blk-00128",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the information provided to graph the first 5 terms of the arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，利用所给信息画出等差数列的前 5 项。</p>",
+      "text_en": "For the following exercises, use the information provided to graph the first 5 terms of the arithmetic sequence.",
+      "text_zh": "对于以下习题，利用所给信息画出等差数列的前 5 项。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Technology</h4>",
+      "zh": "<h4>技术题</h4>",
+      "text_en": "Technology",
+      "text_zh": "技术题"
+    },
+    {
+      "id": "blk-00129",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, follow the steps to work with the arithmetic sequence <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mn>3</mn><mi>n</mi><mo>−</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mn>3</mn><mi>n</mi><mo>−</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span> using a graphing calculator:</p>",
+      "zh": "<p>对于以下习题，按步骤在图形计算器上处理等差数列 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mn>3</mn><mi>n</mi><mo>−</mo><mn>2</mn></math>：</p>",
+      "text_en": "For the following exercises, follow the steps to work with the arithmetic sequence a n = 3 n − 2 a n = 3 n − 2 using a graphing calculator:",
+      "text_zh": "对于以下习题，按步骤在图形计算器上处理等差数列 a n = 3 n − 2 ："
+    },
+    {
+      "id": "blk-00130",
+      "tag": "ul",
+      "en": "<ul id=\"                  \" data-bullet-style=\"      \"><li>Press <strong>[MODE]</strong>\n    <ul id=\"                  \" data-bullet-style=\"    \">\n    <li>Select SEQ in the fourth line</li>\n    <li>Select DOT in the fifth line</li>\n    <li>Press <strong>[ENTER]</strong></li>\n    </ul>\n</li>\n<li>Press <strong>[Y=]</strong>\n<ul id=\"                  \" data-bullet-style=\"    \"><li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>Min</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>Min</mtext>\n </mrow></annotation-xml></semantics></math> is the first counting number for the sequence. Set <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>Min</mtext><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>Min</mtext><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> </li>\n    <li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo stretchy=\"     \">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo stretchy=\"     \">)</mo>\n </mrow></annotation-xml></semantics></math> is the pattern for the sequence. Set <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo stretchy=\"     \">)</mo><mo>=</mo><mn>3</mn><mi>n</mi><mo>−</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mo stretchy=\"     \">)</mo><mo>=</mo><mn>3</mn><mi>n</mi><mo>−</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math>\n</li>\n    <li> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mtext>Min)</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mtext>Min)</mtext>\n </mrow></annotation-xml></semantics></math> is the first number in the sequence. Set <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mtext>Min)</mtext><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>u</mi><mo stretchy=\"     \">(</mo><mi>n</mi><mtext>Min)</mtext><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math>\n</li>\n    </ul></li>\n<li>Press <strong>[2ND]</strong> then <strong>[WINDOW]</strong> to go to <strong>TBLSET</strong>\n    <ul id=\"                  \" data-bullet-style=\"    \">\n<li>Set <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>TblStart</mtext><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>TblStart</mtext><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> </li>\n    <li>Set <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>Δ</mi><mtext>Tbl</mtext><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>Δ</mi><mtext>Tbl</mtext><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math> </li>\n    <li>Set Indpnt: Auto and Depend: Auto</li>\n    </ul></li>\n<li>Press <strong>[2ND]</strong> then <strong>[GRAPH]</strong> to go to the <strong>TABLE</strong></li></ul>",
+      "zh": "<p>按 [MODE]，第四行选 SEQ，第五行选 DOT，按 [ENTER]；按 [Y=]，设置 n Min = 1，输入 <math display=\"inline\"><mi>u</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>=</mo><mn>3</mn><mi>n</mi><mo>−</mo><mn>2</mn></math>，再按 [2ND] [TABLE] 查看各项。</p>",
+      "text_en": "Press [MODE] Select SEQ in the fourth line Select DOT in the fifth line Press [ENTER] Press [Y=] n Min n Min is the first counting number for the sequence. Set n Min = 1 n Min = 1 u ( n ) u ( n ) is the pattern for the sequence. Set u ( n ) = 3 n − 2 u ( n ) = 3 n − 2 u ( n Min) u ( n Min) is the first number in the sequence. Set u ( n Min) = 1 u ( n Min) = 1 Press [2ND] then [WINDOW] to go to TBLSET Set TblStart = 1 TblStart = 1 Set Δ Tbl = 1 Δ Tbl = 1 Set Indpnt: Auto and Depend: Auto Press [2ND] then [GRAPH] to go to the TABLE",
+      "text_zh": "按 [MODE]，第四行选 SEQ，第五行选 DOT，按 [ENTER]；按 [Y=]，设置 n Min = 1，输入 u ( n ) = 3 n − 2 ，再按 [2ND] [TABLE] 查看各项。"
+    },
+    {
+      "id": "blk-00131",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, follow the steps given above to work with the arithmetic sequence <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mi>n</mi><mo>+</mo><mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mi>n</mi><mo>+</mo><mn>5</mn>\n </mrow></annotation-xml></semantics></math></span> using a graphing calculator.</p>",
+      "zh": "<p>对于以下习题，按上述步骤处理等差数列 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>n</mi><mo>+</mo><mn>5</mn></math>。</p>",
+      "text_en": "For the following exercises, follow the steps given above to work with the arithmetic sequence a n = 1 2 n + 5 a n = 1 2 n + 5 using a graphing calculator.",
+      "text_zh": "对于以下习题，按上述步骤处理等差数列 a n = 1 2 n + 5 。"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4>拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    }
+  ]
+}

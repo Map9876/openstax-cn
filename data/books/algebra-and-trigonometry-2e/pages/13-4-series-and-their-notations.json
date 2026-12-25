@@ -1,0 +1,799 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "13-4-series-and-their-notations",
+  "title": {
+    "en": "13.4 Series and Their Notations",
+    "zh": "13.4 级数及其记法"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/13-4-series-and-their-notations",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-4-series-and-their-notations",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.4 Series and Their Notations</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.4 级数及其记法</span></h2>",
+      "text_en": " 13.4 Series and Their Notations",
+      "text_zh": "13.4 级数及其记法"
+    },
+    {
+      "id": "dup-001",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">13.4</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Series and Their Notations</span></h2>",
+      "zh": "<h2><span class=\"os-number\">13.4</span> <span class=\"os-text\">级数及其记法</span></h2>",
+      "text_en": "13.4 Series and Their Notations",
+      "text_zh": "13.4 级数及其记法"
+    },
+    {
+      "id": "dup-002",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00047",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Use summation notation.</li>\n<li>Use the formula for the sum of the ﬁrst n terms of an arithmetic series.</li>\n<li>Use the formula for the sum of the ﬁrst n terms of a geometric series.</li>\n<li>Use the formula for the sum of an inﬁnite geometric series.</li>\n<li>Solve annuity problems.</li></ul>",
+      "zh": "<ul><li>使用求和记号。</li><li>使用等差级数前 <math display=\"inline\"><mi>n</mi></math> 项和公式。</li><li>使用等比级数前 <math display=\"inline\"><mi>n</mi></math> 项和公式。</li><li>求无限等比级数的和。</li><li>解决年金问题。</li></ul>",
+      "text_en": "Use summation notation. Use the formula for the sum of the ﬁrst n terms of an arithmetic series. Use the formula for the sum of the ﬁrst n terms of a geometric series. Use the formula for the sum of an inﬁnite geometric series. Solve annuity problems.",
+      "text_zh": "使用求和记号。 使用等差级数前 n 项和公式。 使用等比级数前 n 项和公式。 求无限等比级数的和。 解决年金问题。"
+    },
+    {
+      "id": "dup-003",
+      "tag": "p",
+      "en": "<p id=\"                  \">A parent decides to start a college fund for their daughter. They plan to invest $50 in the fund each month. The fund pays 6% annual interest, compounded monthly. How much money will they have saved when their daughter is ready to start college in 6 years? In this section, we will learn how to answer this question. To do so, we need to consider the amount of money invested and the amount of interest earned.</p>",
+      "zh": "<p>一位家长决定为女儿设立大学教育基金，计划每月存入 50 美元。若账户按月利率 0.5% 复利计息，6 年后账户中会有多少钱？要回答这个问题，需要把每笔存款及其利息全部相加。</p>",
+      "text_en": "A parent decides to start a college fund for their daughter. They plan to invest $50 in the fund each month. The fund pays 6% annual interest, compounded monthly. How much money will they have saved when their daughter is ready to start college in 6 years? In this section, we will learn how to answer this question. To do so, we need to consider the amount of money invested and the amount of interest earned.",
+      "text_zh": "一位家长决定为女儿设立大学教育基金，计划每月存入 50 美元。若账户按月利率 0.5% 复利计息，6 年后账户中会有多少钱？要回答这个问题，需要把每笔存款及其利息全部相加。"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using Summation Notation</h3>",
+      "zh": "<h3>使用求和记号</h3>",
+      "text_en": "Using Summation Notation",
+      "text_zh": "使用求和记号"
+    },
+    {
+      "id": "blk-00048",
+      "tag": "p",
+      "en": "<p id=\"                  \">To find the total amount of money in the college fund and the sum of the amounts deposited, we need to add the amounts deposited each month and the amounts earned monthly. The sum of the terms of a sequence is called a <span data-type=\"    \" id=\"          \" group-by=\" \">series</span>. Consider, for example, the following series.</p>",
+      "zh": "<p>为求教育基金总额及所有存款之和，需要把数列的各项相加。<span data-type=\"term\">级数</span>就是数列各项之和。</p>",
+      "text_en": "To find the total amount of money in the college fund and the sum of the amounts deposited, we need to add the amounts deposited each month and the amounts earned monthly. The sum of the terms of a sequence is called a series . Consider, for example, the following series.",
+      "text_zh": "为求教育基金总额及所有存款之和，需要把数列的各项相加。 级数 就是数列各项之和。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \"><em data-effect=\"       \">n</em>th partial sum</span> of a series is the sum of a finite number of consecutive terms beginning with the first term. The notation <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n</mrow></annotation-xml></semantics></math></span> represents the partial sum.</p>",
+      "zh": "<p>级数的<span data-type=\"term\">第 n 个部分和</span>是从首项开始的前 <math display=\"inline\"><mi>n</mi></math> 个连续项之和。有限级数有部分和；无限级数则考虑项数趋于无穷时的和。</p>",
+      "text_en": "The n th partial sum of a series is the sum of a finite number of consecutive terms beginning with the first term. The notation S n S n represents the partial sum.",
+      "text_zh": "级数的 第 n 个部分和 是从首项开始的前 n 个连续项之和。有限级数有部分和；无限级数则考虑项数趋于无穷时的和。"
+    },
+    {
+      "id": "blk-00050",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Summation notation </strong>is used to represent series. Summation notation is often known as sigma notation because it uses the Greek capital letter <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">sigma</span>, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>Σ</mtext><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>Σ</mtext><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> to represent the sum. Summation notation includes an explicit formula and specifies the first and last terms in the series. An explicit formula for each term of the series is given to the right of the sigma. A variable called the <strong>index of summation </strong>is written below the sigma. The index of summation is set equal to the <strong>lower limit of summation</strong>, which is the number used to generate the first term in the series. The number above the sigma, called the <strong>upper limit of summation</strong>, is the number used to generate the last term in a series.</p>",
+      "zh": "<p>求和记号用于表示级数，常称为<span data-type=\"term\">西格玛记号</span>，因为它用希腊字母 Σ（sigma）表示求和。记号下方写出求和指标及其<span data-type=\"term\">下限</span>，上方写出<span data-type=\"term\">上限</span>。</p>",
+      "text_en": "Summation notation is used to represent series. Summation notation is often known as sigma notation because it uses the Greek capital letter sigma , Σ , Σ , to represent the sum. Summation notation includes an explicit formula and specifies the first and last terms in the series. An explicit formula for each term of the series is given to the right of the sigma. A variable called the index of summation is written below the sigma. The index of summation is set equal to the lower limit of summation , which is the number used to generate the first term in the series. The number above the sigma, called the upper limit of summation , is the number used to generate the last term in a series.",
+      "text_zh": "求和记号用于表示级数，常称为 西格玛记号 ，因为它用希腊字母 Σ（sigma）表示求和。记号下方写出求和指标及其 下限 ，上方写出 上限 。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "p",
+      "en": "<p id=\"                  \">If we interpret the given notation, we see that it asks us to find the sum of the terms in the series <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>k</mi>\n  </msub>\n  <mo>=</mo><mn>2</mn><mi>k</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>k</mi>\n  </msub>\n  <mo>=</mo><mn>2</mn><mi>k</mi>\n </mrow></annotation-xml></semantics></math></span> for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>k</mi><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>k</mi><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> through <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>k</mi><mo>=</mo><mn>5.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>k</mi><mo>=</mo><mn>5.</mn>\n </mrow></annotation-xml></semantics></math></span> We can begin by substituting the terms for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>k</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>k</mi></annotation-xml></semantics></math></span> and listing out the terms of this series.</p>",
+      "zh": "<p>解读该记号可知，它要求计算 <math display=\"inline\"><msub><mi>a</mi><mi>k</mi></msub><mo>=</mo><mn>2</mn><mi>k</mi></math> 从 <math display=\"inline\"><mi>k</mi><mo>=</mo><mn>1</mn></math> 到 <math display=\"inline\"><mi>k</mi><mo>=</mo><mn>5</mn></math> 的各项之和。</p>",
+      "text_en": "If we interpret the given notation, we see that it asks us to find the sum of the terms in the series a k = 2 k a k = 2 k for k = 1 k = 1 through k = 5. k = 5. We can begin by substituting the terms for k k and listing out the terms of this series.",
+      "text_zh": "解读该记号可知，它要求计算 a k = 2 k 从 k = 1 到 k = 5 的各项之和。"
+    },
+    {
+      "id": "blk-00052",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can find the sum of the series by adding the terms:</p>",
+      "zh": "<p>把各项相加即可求出级数的和：</p>",
+      "text_en": "We can find the sum of the series by adding the terms:",
+      "text_zh": "把各项相加即可求出级数的和："
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p id=\"                  \">The sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a <strong>series </strong>can be expressed in <span data-type=\"    \" id=\"          \" group-by=\" \">summation notation</span> as follows:</p>",
+      "zh": "<p>级数前 <math display=\"inline\"><mi>n</mi></math> 项的和可用求和记号表示为</p>",
+      "text_en": "The sum of the first n n terms of a series can be expressed in summation notation as follows:",
+      "text_zh": "级数前 n 项的和可用求和记号表示为"
+    },
+    {
+      "id": "blk-00054",
+      "tag": "p",
+      "en": "<p id=\"                  \">This notation tells us to find the sum of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mi>k</mi>\n</msub>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mi>k</mi>\n</msub>\n\n</mrow></annotation-xml></semantics></math></span> from <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow></annotation-xml></semantics></math></span> to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>k</mi><mo>=</mo><mi>n</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>k</mi><mo>=</mo><mi>n</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>该记号表示求 <math display=\"inline\"><msub><mi>a</mi><mi>k</mi></msub></math> 从 <math display=\"inline\"><mi>k</mi><mo>=</mo><mn>1</mn></math> 到 <math display=\"inline\"><mi>k</mi><mo>=</mo><mi>n</mi></math> 的和。</p>",
+      "text_en": "This notation tells us to find the sum of a k a k from k = 1 k = 1 to k = n . k = n .",
+      "text_zh": "该记号表示求 a k 从 k = 1 到 k = n 的和。"
+    },
+    {
+      "id": "dup-004",
+      "tag": "p",
+      "en": "<p id=\"                   \"><strong>Does the lower limit of summation have to be 1?</strong></p>",
+      "zh": "<p>求和下限必须是 1 吗？</p>",
+      "text_en": "Does the lower limit of summation have to be 1?",
+      "text_zh": "求和下限必须是 1 吗？"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given summation notation for a series, evaluate the value.</strong></p>",
+      "zh": "<p>已知级数的求和记号，求其值。</p>",
+      "text_en": "Given summation notation for a series, evaluate the value.",
+      "text_zh": "已知级数的求和记号，求其值。"
+    },
+    {
+      "id": "blk-00056",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Identify the lower limit of summation.</li>\n<li>Identify the upper limit of summation.</li>\n<li>Substitute each value of <math display=\"      \"><semantics><mrow>\n<mi>k</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>k</mi></annotation-xml></semantics></math> from the lower limit to the upper limit into the formula.</li>\n<li>Add to find the sum.</li></ol>",
+      "zh": "<ol><li>确定求和下限。</li><li>确定求和上限。</li><li>把 <math display=\"inline\"><mi>k</mi></math> 从下限到上限的每个取值代入通项公式。</li><li>将所得各项相加。</li></ol>",
+      "text_en": "Identify the lower limit of summation. Identify the upper limit of summation. Substitute each value of k k from the lower limit to the upper limit into the formula. Add to find the sum.",
+      "text_zh": "确定求和下限。 确定求和上限。 把 k 从下限到上限的每个取值代入通项公式。 将所得各项相加。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using Summation Notation</h4>",
+      "zh": "<h4>使用求和记号</h4>",
+      "text_en": "Using Summation Notation",
+      "text_zh": "使用求和记号"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using the Formula for Arithmetic Series</h3>",
+      "zh": "<h3>使用等差级数求和公式</h3>",
+      "text_en": "Using the Formula for Arithmetic Series",
+      "text_zh": "使用等差级数求和公式"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "p",
+      "en": "<p id=\"                  \">Just as we studied special types of sequences, we will look at special types of series. Recall that an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">arithmetic sequence</span> is a sequence in which the difference between any two consecutive terms is the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">common difference</span>, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>d</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> The sum of the terms of an arithmetic sequence is called an <strong>arithmetic series</strong>. We can write the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of an arithmetic series as:</p>",
+      "zh": "<p>正如研究特殊数列一样，下面研究特殊级数。回想等差数列是相邻两项之差为常数的数列，等差级数即等差数列各项之和。</p>",
+      "text_en": "Just as we studied special types of sequences, we will look at special types of series. Recall that an arithmetic sequence is a sequence in which the difference between any two consecutive terms is the common difference , d . d . The sum of the terms of an arithmetic sequence is called an arithmetic series . We can write the sum of the first n n terms of an arithmetic series as:",
+      "text_zh": "正如研究特殊数列一样，下面研究特殊级数。回想等差数列是相邻两项之差为常数的数列，等差级数即等差数列各项之和。"
+    },
+    {
+      "id": "blk-00058",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can also reverse the order of the terms and write the sum as</p>",
+      "zh": "<p>也可以倒序书写各项，把和写成</p>",
+      "text_en": "We can also reverse the order of the terms and write the sum as",
+      "text_zh": "也可以倒序书写各项，把和写成"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "p",
+      "en": "<p id=\"                  \">If we add these two expressions for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of an arithmetic series, we can derive a formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of any arithmetic series.</p>",
+      "zh": "<p id=\"                  \">If we add these two expressions for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of an arithmetic series, we can derive a formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of any arithmetic series.</p>",
+      "text_en": "If we add these two expressions for the sum of the first n n terms of an arithmetic series, we can derive a formula for the sum of the first n n terms of any arithmetic series.",
+      "text_zh": "If we add these two expressions for the sum of the first n n terms of an arithmetic series, we can derive a formula for the sum of the first n n terms of any arithmetic series."
+    },
+    {
+      "id": "blk-00060",
+      "tag": "p",
+      "en": "<p id=\"                  \">Because there are <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms in the series, we can simplify this sum to</p>",
+      "zh": "<p>因为级数共有 <math display=\"inline\"><mi>n</mi></math> 项，可把该和化简为</p>",
+      "text_en": "Because there are n n terms in the series, we can simplify this sum to",
+      "text_zh": "因为级数共有 n 项，可把该和化简为"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "p",
+      "en": "<p id=\"                  \">We divide by 2 to find the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of an arithmetic series.</p>",
+      "zh": "<p>再除以 2，即得等差级数前 <math display=\"inline\"><mi>n</mi></math> 项和公式。</p>",
+      "text_en": "We divide by 2 to find the formula for the sum of the first n n terms of an arithmetic series.",
+      "text_zh": "再除以 2，即得等差级数前 n 项和公式。"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "p",
+      "en": "<p id=\"                  \">An <span data-type=\"    \" id=\"          \" group-by=\" \">arithmetic series</span> is the sum of the terms of an arithmetic sequence. The formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of an arithmetic sequence is</p>",
+      "zh": "<p>等差级数是等差数列各项之和，其前 <math display=\"inline\"><mi>n</mi></math> 项和为 <math display=\"inline\"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>(</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><msub><mi>a</mi><mi>n</mi></msub><mo>)</mo></mrow><mn>2</mn></mfrac></math>。</p>",
+      "text_en": "An arithmetic series is the sum of the terms of an arithmetic sequence. The formula for the sum of the first n n terms of an arithmetic sequence is",
+      "text_zh": "等差级数是等差数列各项之和，其前 n 项和为 S n = n ( a 1 + a n ) 2 。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given terms of an arithmetic series, find the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms.</strong></p>",
+      "zh": "<p>已知等差级数的各项，求前 <math display=\"inline\"><mi>n</mi></math> 项的和。</p>",
+      "text_en": "Given terms of an arithmetic series, find the sum of the first n n terms.",
+      "text_zh": "已知等差级数的各项，求前 n 项的和。"
+    },
+    {
+      "id": "blk-00064",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Identify <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Determine <math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>n</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>n</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Substitute values for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mtext>,&nbsp;</mtext><msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mtext>,</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mtext>,&nbsp;</mtext><msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mtext>,</mtext>\n </mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math> into the formula <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mfrac>\n<mrow>\n<mi>n</mi><mo stretchy=\"     \">(</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo stretchy=\"     \">)</mo>\n</mrow>\n<mn>2</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mfrac>\n<mrow>\n<mi>n</mi><mo stretchy=\"     \">(</mo><msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>+</mo><msub>\n<mi>a</mi>\n<mi>n</mi>\n</msub>\n<mo stretchy=\"     \">)</mo>\n</mrow>\n<mn>2</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Simplify to find <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>确定 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math> 与 <math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub></math>。</li>\n<li>确定 <math display=\"inline\"><mi>n</mi></math>。</li>\n<li>把 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>、<math display=\"inline\"><msub><mi>a</mi><mi>n</mi></msub></math>、<math display=\"inline\"><mi>n</mi></math> 代入 <math display=\"inline\"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>(</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><msub><mi>a</mi><mi>n</mi></msub><mo>)</mo></mrow><mn>2</mn></mfrac></math> 并计算。</li></ol>",
+      "text_en": "Identify a 1 a 1 and a n . a n . Determine n . n . Substitute values for a 1 ,&nbsp; a n , a 1 ,&nbsp; a n , and n n into the formula S n = n ( a 1 + a n ) 2 . S n = n ( a 1 + a n ) 2 . Simplify to find S n . S n .",
+      "text_zh": "确定 a 1 与 a n 。 确定 n 。 把 a 1 、 a n 、 n 代入 S n = n ( a 1 + a n ) 2 并计算。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the First <em data-effect=\"       \">n</em> Terms of an Arithmetic Series</h4>",
+      "zh": "<h4>求等差级数的前 n 项</h4>",
+      "text_en": "Finding the First n Terms of an Arithmetic Series",
+      "text_zh": "求等差级数的前 n 项"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the sum of each arithmetic series.</p>",
+      "zh": "<p>求各等差级数的和。</p>",
+      "text_en": "Find the sum of each arithmetic series.",
+      "text_zh": "求各等差级数的和。"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>5&nbsp;+&nbsp;8&nbsp;+&nbsp;11&nbsp;+&nbsp;14&nbsp;+&nbsp;17&nbsp;+&nbsp;20&nbsp;+&nbsp;23&nbsp;+&nbsp;26&nbsp;+&nbsp;29&nbsp;+&nbsp;32</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>5&nbsp;+&nbsp;8&nbsp;+&nbsp;11&nbsp;+&nbsp;14&nbsp;+&nbsp;17&nbsp;+&nbsp;20&nbsp;+&nbsp;23&nbsp;+&nbsp;26&nbsp;+&nbsp;29&nbsp;+&nbsp;32</mtext>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>20&nbsp;+&nbsp;15&nbsp;+&nbsp;10&nbsp;+…+&nbsp;−50</mtext></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>20&nbsp;+&nbsp;15&nbsp;+&nbsp;10&nbsp;+…+&nbsp;−50</mtext></mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"     \">ⓒ</span> <math display=\"      \"><semantics><mrow>\n<mrow>\n<mstyle displaystyle=\"    \">\n<munderover>\n<mo>∑</mo>\n<mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow>\n<mrow>\n<mn>12</mn>\n</mrow>\n</munderover>\n<mrow>\n<mn>3</mn><mi>k</mi><mo>−</mo><mn>8</mn>\n</mrow>\n</mstyle>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mstyle displaystyle=\"    \">\n<munderover>\n<mo>∑</mo>\n<mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow>\n<mrow>\n<mn>12</mn>\n</mrow>\n</munderover>\n<mrow>\n<mn>3</mn><mi>k</mi><mo>−</mo><mn>8</mn>\n</mrow>\n</mstyle>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mn>5</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>14</mn><mo>+</mo><mn>17</mn><mo>+</mo><mn>20</mn><mo>+</mo><mn>23</mn><mo>+</mo><mn>26</mn><mo>+</mo><mn>29</mn><mo>+</mo><mn>32</mn></math>　ⓑ <math display=\"inline\"><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mn>12</mn></munderover><mo>(</mo><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn><mo>)</mo></math></li></ol>",
+      "text_en": "ⓐ 5&nbsp;+&nbsp;8&nbsp;+&nbsp;11&nbsp;+&nbsp;14&nbsp;+&nbsp;17&nbsp;+&nbsp;20&nbsp;+&nbsp;23&nbsp;+&nbsp;26&nbsp;+&nbsp;29&nbsp;+&nbsp;32 5&nbsp;+&nbsp;8&nbsp;+&nbsp;11&nbsp;+&nbsp;14&nbsp;+&nbsp;17&nbsp;+&nbsp;20&nbsp;+&nbsp;23&nbsp;+&nbsp;26&nbsp;+&nbsp;29&nbsp;+&nbsp;32 ⓑ 20&nbsp;+&nbsp;15&nbsp;+&nbsp;10&nbsp;+…+&nbsp;−50 20&nbsp;+&nbsp;15&nbsp;+&nbsp;10&nbsp;+…+&nbsp;−50 ⓒ ∑ k = 1 12 3 k − 8 ∑ k = 1 12 3 k − 8",
+      "text_zh": "ⓐ 5 + 8 + 11 + 14 + 17 + 20 + 23 + 26 + 29 + 32 ⓑ ∑ k = 1 12 ( 2 k + 1 )"
+    },
+    {
+      "id": "dup-005",
+      "tag": "p",
+      "en": "<p id=\"      \">Use the formula to find the sum of each arithmetic series.</p>",
+      "zh": "<p>用公式求各等差级数的和。</p>",
+      "text_en": "Use the formula to find the sum of each arithmetic series.",
+      "text_zh": "用公式求各等差级数的和。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving Application Problems with Arithmetic Series</h4>",
+      "zh": "<h4>解决涉及等差级数的应用问题</h4>",
+      "text_en": "Solving Application Problems with Arithmetic Series",
+      "text_zh": "解决涉及等差级数的应用问题"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using the Formula for Geometric Series</h3>",
+      "zh": "<h3>使用等比级数求和公式</h3>",
+      "text_en": "Using the Formula for Geometric Series",
+      "text_zh": "使用等比级数求和公式"
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"                  \">Just as the sum of the terms of an arithmetic sequence is called an arithmetic series, the sum of the terms in a geometric sequence is called a <strong>geometric series</strong>. Recall that a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">geometric sequence</span> is a sequence in which the ratio of any two consecutive terms is the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">common ratio</span>, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> We can write the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of a geometric series as</p>",
+      "zh": "<p>正如等差数列各项之和称为等差级数，等比数列各项之和称为<span data-type=\"term\">等比级数</span>。</p>",
+      "text_en": "Just as the sum of the terms of an arithmetic sequence is called an arithmetic series, the sum of the terms in a geometric sequence is called a geometric series . Recall that a geometric sequence is a sequence in which the ratio of any two consecutive terms is the common ratio , r . r . We can write the sum of the first n n terms of a geometric series as",
+      "text_zh": "正如等差数列各项之和称为等差级数，等比数列各项之和称为 等比级数 。"
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"                  \">Just as with arithmetic series, we can do some algebraic manipulation to derive a formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of a geometric series. We will begin by multiplying both sides of the equation by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">Just as with arithmetic series, we can do some algebraic manipulation to derive a formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of a geometric series. We will begin by multiplying both sides of the equation by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Just as with arithmetic series, we can do some algebraic manipulation to derive a formula for the sum of the first n n terms of a geometric series. We will begin by multiplying both sides of the equation by r . r .",
+      "text_zh": "Just as with arithmetic series, we can do some algebraic manipulation to derive a formula for the sum of the first n n terms of a geometric series. We will begin by multiplying both sides of the equation by r . r ."
+    },
+    {
+      "id": "blk-00069",
+      "tag": "p",
+      "en": "<p id=\"                  \">Next, we subtract this equation from the original equation.<span data-type=\"       \" data-count=\" \"><br></span></p>",
+      "zh": "<p>接着，用原方程减去该方程。</p>",
+      "text_en": "Next, we subtract this equation from the original equation.",
+      "text_zh": "接着，用原方程减去该方程。"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"                  \">Notice that when we subtract, all but the first term of the top equation and the last term of the bottom equation cancel out. To obtain a formula for <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> divide both sides by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mo stretchy=\"     \">(</mo><mn>1</mn><mo>−</mo><mi>r</mi><mo stretchy=\"     \">)</mo><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo stretchy=\"     \">(</mo><mn>1</mn><mo>−</mo><mi>r</mi><mo stretchy=\"     \">)</mo><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>注意相减后，除上面方程的首项与下面方程的末项外，其余各项全部消去，从而求得 <math display=\"inline\"><msub><mi>S</mi><mi>n</mi></math>。</p>",
+      "text_en": "Notice that when we subtract, all but the first term of the top equation and the last term of the bottom equation cancel out. To obtain a formula for S n , S n , divide both sides by ( 1 − r ) . ( 1 − r ) .",
+      "text_zh": "注意相减后，除上面方程的首项与下面方程的末项外，其余各项全部消去，从而求得 S n 。"
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"                  \">A <span data-type=\"    \" id=\"          \" group-by=\" \">geometric series</span> is the sum of the terms in a geometric sequence. The formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of a geometric sequence is represented as</p>",
+      "zh": "<p>等比级数是等比数列各项之和，当 <math display=\"inline\"><mi>r</mi><mo>≠</mo><mn>1</mn></math> 时，其前 <math display=\"inline\"><mi>n</mi></math> 项和为 <math display=\"inline\"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>r</mi><mi>n</mi></msup><mo>)</mo></mrow><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></math>。</p>",
+      "text_en": "A geometric series is the sum of the terms in a geometric sequence. The formula for the sum of the first n n terms of a geometric sequence is represented as",
+      "text_zh": "等比级数是等比数列各项之和，当 r ≠ 1 时，其前 n 项和为 S n = a 1 ( 1 − r n ) 1 − r 。"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Identify <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><mspace width=\"     \"></mspace><mi>r</mi><mo>,</mo><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mi>n</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><mspace width=\"     \"></mspace><mi>r</mi><mo>,</mo><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mi>n</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li>Substitute values for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><mspace width=\"     \"></mspace><mi>r</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo><mspace width=\"     \"></mspace><mi>r</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> into the formula <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mfrac>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo stretchy=\"     \">(</mo><mn>1</mn><mo>–</mo><msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n<mo stretchy=\"     \">)</mo>\n</mrow>\n<mrow>\n<mn>1</mn><mo>–</mo><mi>r</mi>\n</mrow>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mfrac>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo stretchy=\"     \">(</mo><mn>1</mn><mo>–</mo><msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n<mo stretchy=\"     \">)</mo>\n</mrow>\n<mrow>\n<mn>1</mn><mo>–</mo><mi>r</mi>\n</mrow>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Simplify to find <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>S</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>S</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math>\n</li></ol>",
+      "zh": "<ol><li>确定 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>、<math display=\"inline\"><mi>r</mi></math> 与 <math display=\"inline\"><mi>n</mi></math>。</li>\n<li>代入 <math display=\"inline\"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>r</mi><mi>n</mi></msup><mo>)</mo></mrow><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></math> 并计算。</li></ol>",
+      "text_en": "Identify a 1 , r , and n . a 1 , r , and n . Substitute values for a 1 , r , a 1 , r , and n n into the formula S n = a 1 ( 1 – r n ) 1 – r . S n = a 1 ( 1 – r n ) 1 – r . Simplify to find S n . S n .",
+      "text_zh": "确定 a 1 、 r 与 n 。 代入 S n = a 1 ( 1 − r n ) 1 − r 并计算。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the First <em data-effect=\"       \">n</em> Terms of a Geometric Series</h4>",
+      "zh": "<h4>求等比级数的前 n 项</h4>",
+      "text_en": "Finding the First n Terms of a Geometric Series",
+      "text_zh": "求等比级数的前 n 项"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \">Use the formula to find the indicated partial sum of each geometric series.</p>",
+      "zh": "<p>用公式求各等比级数指定的部分和。</p>",
+      "text_en": "Use the formula to find the indicated partial sum of each geometric series.",
+      "text_zh": "用公式求各等比级数指定的部分和。"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mrow>\n<mn>11</mn>\n</mrow>\n</msub>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mrow>\n<mn>11</mn>\n</mrow>\n</msub>\n\n</mrow></annotation-xml></semantics></math> for the series <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>8&nbsp;+&nbsp;-4&nbsp;+&nbsp;2&nbsp;+&nbsp;</mtext><mo>…</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>8&nbsp;+&nbsp;-4&nbsp;+&nbsp;2&nbsp;+&nbsp;</mtext><mo>…</mo>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <munderover>\n   <mrow>\n    <msup>\n     <mstyle displaystyle=\"    \" mathsize=\"   \"><mo>∑</mo></mstyle>\n     <mtext>​</mtext>\n    </msup>\n\n   </mrow>\n   <mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow>\n\n    <mn>6</mn>\n\n  </munderover>\n  <mn>3</mn><mo>⋅</mo><msup>\n   <mn>2</mn>\n   <mi>k</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <munderover>\n   <mrow>\n    <msup>\n     <mstyle displaystyle=\"    \" mathsize=\"   \"><mo>∑</mo></mstyle>\n     <mtext>​</mtext>\n    </msup>\n\n   </mrow>\n   <mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow>\n\n    <mn>6</mn>\n\n  </munderover>\n  <mn>3</mn><mo>⋅</mo><msup>\n   <mn>2</mn>\n   <mi>k</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li></ol>",
+      "zh": "<ol><li>ⓐ 级数 <math display=\"inline\"><mn>8</mn><mo>+</mo><mo>(</mo><mo>−</mo><mn>4</mn><mo>)</mo><mo>+</mo><mn>2</mn><mo>+</mo><mo>…</mo></math> 的 <math display=\"inline\"><msub><mi>S</mi><mn>11</mn></msub></math>　ⓑ 级数 <math display=\"inline\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>+</mo><mo>…</mo></math> 的 <math display=\"inline\"><msub><mi>S</mi><mn>10</mn></msub></math></li></ol>",
+      "text_en": "ⓐ S 11 S 11 for the series 8&nbsp;+&nbsp;-4&nbsp;+&nbsp;2&nbsp;+&nbsp; … 8&nbsp;+&nbsp;-4&nbsp;+&nbsp;2&nbsp;+&nbsp; … ⓑ ∑ ​ k = 1 6 3 ⋅ 2 k ∑ ​ k = 1 6 3 ⋅ 2 k",
+      "text_zh": "ⓐ 级数 8 + ( − 4 ) + 2 + … 的 S 11 ⓑ 级数 1 2 + 1 4 + 1 8 + … 的 S 10"
+    },
+    {
+      "id": "dup-006",
+      "tag": "p",
+      "en": "<p id=\"       \">Use the formula to find the indicated partial sum of each geometric series.</p>",
+      "zh": "<p>用公式求各等比级数指定的部分和。</p>",
+      "text_en": "Use the formula to find the indicated partial sum of each geometric series.",
+      "text_zh": "用公式求各等比级数指定的部分和。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving an Application Problem with a Geometric Series</h4>",
+      "zh": "<h4>解一道等比级数应用题</h4>",
+      "text_en": "Solving an Application Problem with a Geometric Series",
+      "text_zh": "解一道等比级数应用题"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using the Formula for the Sum of an Infinite Geometric Series</h3>",
+      "zh": "<h3>使用无限等比级数求和公式</h3>",
+      "text_en": "Using the Formula for the Sum of an Infinite Geometric Series",
+      "text_zh": "使用无限等比级数求和公式"
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"                  \">Thus far, we have looked only at finite series. Sometimes, however, we are interested in the sum of the terms of an infinite sequence rather than the sum of only the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms. An <span data-type=\"    \" id=\"          \" group-by=\" \">infinite series</span> is the sum of the terms of an infinite sequence. An example of an infinite series is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mn>2</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>...</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mn>2</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>...</mn>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>到目前为止，我们只讨论了有限级数。但有时需要求无限数列各项之和，例如 <math display=\"inline\"><mn>2</mn><mo>+</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>+</mo><mo>…</mo></math>。</p>",
+      "text_en": "Thus far, we have looked only at finite series. Sometimes, however, we are interested in the sum of the terms of an infinite sequence rather than the sum of only the first n n terms. An infinite series is the sum of the terms of an infinite sequence. An example of an infinite series is 2 + 4 + 6 + 8 + ... 2 + 4 + 6 + 8 + ...",
+      "text_zh": "到目前为止，我们只讨论了有限级数。但有时需要求无限数列各项之和，例如 2 + 1 + 1 2 + 1 4 + … 。"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"                  \">This series can also be written in summation notation as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mstyle displaystyle=\"    \">\n<munderover>\n<mo>∑</mo>\n<mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow>\n<mi>∞</mi>\n</munderover>\n<mrow>\n<mn>2</mn><mi>k</mi><mo>,</mo>\n</mrow>\n</mstyle>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mstyle displaystyle=\"    \">\n<munderover>\n<mo>∑</mo>\n<mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow>\n<mi>∞</mi>\n</munderover>\n<mrow>\n<mn>2</mn><mi>k</mi><mo>,</mo>\n</mrow>\n</mstyle>\n</mrow></annotation-xml></semantics></math></span> where the upper limit of summation is infinity. Because the terms are not tending to zero, the sum of the series increases without bound as we add more terms. Therefore, the sum of this infinite series is not defined. When the sum is not a real number, we say the series <span data-type=\"    \" id=\"          \" group-by=\" \">diverges</span>.</p>",
+      "zh": "<p>该级数也可用求和记号写成 <math display=\"inline\"><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mi>∞</mi></munderover><msup><mn>2</mn><mrow><mn>1</mn><mo>−</mo><mi>k</mi></mrow></msup></math>，其中上限为无穷，表示项数无限增加。</p>",
+      "text_en": "This series can also be written in summation notation as ∑ k = 1 ∞ 2 k , ∑ k = 1 ∞ 2 k , where the upper limit of summation is infinity. Because the terms are not tending to zero, the sum of the series increases without bound as we add more terms. Therefore, the sum of this infinite series is not defined. When the sum is not a real number, we say the series diverges .",
+      "text_zh": "该级数也可用求和记号写成 ∑ k = 1 ∞ 2 1 − k ，其中上限为无穷，表示项数无限增加。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Determining Whether the Sum of an Infinite Geometric Series is Defined</h4>",
+      "zh": "<h4>判断无限等比级数的和是否存在</h4>",
+      "text_en": "Determining Whether the Sum of an Infinite Geometric Series is Defined",
+      "text_zh": "判断无限等比级数的和是否存在"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p id=\"                  \">If the terms of an <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">infinite geometric sequence</span> approach 0, the sum of an infinite geometric series can be defined.  The terms in this series approach 0:</p>",
+      "zh": "<p>若无限等比数列的项趋于 0，即公比满足 <math display=\"inline\"><mo>|</mo><mi>r</mi><mo>|</mo><mo>&lt;</mo><mn>1</mn></math>，则无限等比级数的和存在；否则级数发散。</p>",
+      "text_en": "If the terms of an infinite geometric sequence approach 0, the sum of an infinite geometric series can be defined. The terms in this series approach 0:",
+      "text_zh": "若无限等比数列的项趋于 0，即公比满足 | r | &lt; 1 ，则无限等比级数的和存在；否则级数发散。"
+    },
+    {
+      "id": "blk-00078",
+      "tag": "p",
+      "en": "<p id=\"                  \">The common ratio <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mspace width=\"     \"></mspace><mtext>=&nbsp;0</mtext><mtext>.2</mtext><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mspace width=\"     \"></mspace><mtext>=&nbsp;0</mtext><mtext>.2</mtext><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>\n As <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> gets very large, the values of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> get very small and approach 0.   Each successive term affects the sum less than the preceding term. As each succeeding term gets closer to 0, the sum of the terms approaches a finite value. The terms of any infinite geometric series with <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn>\n</mrow></annotation-xml></semantics></math></span> approach 0; the sum of a geometric series is defined when <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1.</mn>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>公比 <math display=\"inline\"><mi>r</mi><mo>=</mo><mn>0.2</mn></math>。随着 <math display=\"inline\"><mi>n</mi></math> 增大，<math display=\"inline\"><msup><mi>r</mi><mi>n</mi></msup></math> 变得非常小并趋于 0，因此部分和趋于一个确定的极限。</p>",
+      "text_en": "The common ratio r =&nbsp;0 .2 . r =&nbsp;0 .2 . As n n gets very large, the values of r n r n get very small and approach 0. Each successive term affects the sum less than the preceding term. As each succeeding term gets closer to 0, the sum of the terms approaches a finite value. The terms of any infinite geometric series with − 1 &lt; r &lt; 1 − 1 &lt; r &lt; 1 approach 0; the sum of a geometric series is defined when − 1 &lt; r &lt; 1. − 1 &lt; r &lt; 1.",
+      "text_zh": "公比 r = 0.2 。随着 n 增大， r n 变得非常小并趋于 0，因此部分和趋于一个确定的极限。"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "p",
+      "en": "<p id=\"                   \"><strong>Given the first several terms of an infinite series, determine if the sum of the series exists.</strong></p>",
+      "zh": "<p>已知无限级数前几项，判断级数的和是否存在。</p>",
+      "text_en": "Given the first several terms of an infinite series, determine if the sum of the series exists.",
+      "text_zh": "已知无限级数前几项，判断级数的和是否存在。"
+    },
+    {
+      "id": "blk-00080",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Find the ratio of the second term to the first term.</li>\n<li>Find the ratio of the third term to the second term.</li>\n<li>Continue this process to ensure the ratio of a term to the preceding term is constant throughout. If so, the series is geometric.</li>\n<li>If a common ratio, <math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>r</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>r</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math> was found in step 3, check to see if <math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn>\n</mrow></annotation-xml></semantics></math> . If so, the sum is defined. If not, the sum is not defined.</li></ol>",
+      "zh": "<ol><li>求第二项与第一项之比。</li><li>求第三项与第二项之比。</li><li>继续检验，确认公比 <math display=\"inline\"><mi>r</mi></math> 恒定且 <math display=\"inline\"><mo>|</mo><mi>r</mi><mo>|</mo><mo>&lt;</mo><mn>1</mn></math>。</li></ol>",
+      "text_en": "Find the ratio of the second term to the first term. Find the ratio of the third term to the second term. Continue this process to ensure the ratio of a term to the preceding term is constant throughout. If so, the series is geometric. If a common ratio, r , r , was found in step 3, check to see if − 1 &lt; r &lt; 1 − 1 &lt; r &lt; 1 . If so, the sum is defined. If not, the sum is not defined.",
+      "text_zh": "求第二项与第一项之比。 求第三项与第二项之比。 继续检验，确认公比 r 恒定且 | r | &lt; 1 。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Determining Whether the Sum of an Infinite Series is Defined</h4>",
+      "zh": "<h4>判断无限级数的和是否存在</h4>",
+      "text_en": "Determining Whether the Sum of an Infinite Series is Defined",
+      "text_zh": "判断无限级数的和是否存在"
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"                  \">Determine whether the sum of each infinite series is defined.</p>",
+      "zh": "<p>判断各无限级数的和是否存在。</p>",
+      "text_en": "Determine whether the sum of each infinite series is defined.",
+      "text_zh": "判断各无限级数的和是否存在。"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>12&nbsp;+&nbsp;8&nbsp;+&nbsp;4&nbsp;+&nbsp;</mtext><mo>…</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>12&nbsp;+&nbsp;8&nbsp;+&nbsp;4&nbsp;+&nbsp;</mtext><mo>…</mo>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>3</mn>\n<mn>4</mn>\n</mfrac>\n<mo>+</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n<mo>+</mo><mfrac>\n<mn>1</mn>\n<mn>3</mn>\n</mfrac>\n<mo>+</mo><mn>...</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mfrac>\n<mn>3</mn>\n<mn>4</mn>\n</mfrac>\n<mo>+</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n<mo>+</mo><mfrac>\n<mn>1</mn>\n<mn>3</mn>\n</mfrac>\n<mo>+</mo><mn>...</mn>\n</mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓒ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <munderover>\n   <mstyle displaystyle=\"    \"><mo>∑</mo></mstyle>\n   <mrow>\n    <mi>k</mi><mo>=</mo><mn>1</mn>\n   </mrow>\n   <mi>∞</mi>\n  </munderover>\n  <mn>27</mn><mo>⋅</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mfrac>\n     <mn>1</mn>\n     <mn>3</mn>\n    </mfrac>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>k</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <munderover>\n   <mstyle displaystyle=\"    \"><mo>∑</mo></mstyle>\n   <mrow>\n    <mi>k</mi><mo>=</mo><mn>1</mn>\n   </mrow>\n   <mi>∞</mi>\n  </munderover>\n  <mn>27</mn><mo>⋅</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mfrac>\n     <mn>1</mn>\n     <mn>3</mn>\n    </mfrac>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>k</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li>\n<li> <span class=\"     \">ⓓ</span> <math display=\"      \"><semantics><mrow>\n<mrow>\n<mstyle displaystyle=\"    \">\n<munderover>\n<mo>∑</mo>\n<mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow>\n<mi>∞</mi>\n</munderover>\n<mrow>\n<mn>5</mn><mi>k</mi>\n</mrow>\n</mstyle>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mstyle displaystyle=\"    \">\n<munderover>\n<mo>∑</mo>\n<mrow>\n<mi>k</mi><mo>=</mo><mn>1</mn>\n</mrow>\n<mi>∞</mi>\n</munderover>\n<mrow>\n<mn>5</mn><mi>k</mi>\n</mrow>\n</mstyle>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mn>12</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>4</mn><mo>+</mo><mo>…</mo></math>　ⓑ <math display=\"inline\"><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mo>…</mo></math></li></ol>",
+      "text_en": "ⓐ 12&nbsp;+&nbsp;8&nbsp;+&nbsp;4&nbsp;+&nbsp; … 12&nbsp;+&nbsp;8&nbsp;+&nbsp;4&nbsp;+&nbsp; … ⓑ 3 4 + 1 2 + 1 3 + ... 3 4 + 1 2 + 1 3 + ... ⓒ ∑ k = 1 ∞ 27 ⋅ ( 1 3 ) k ∑ k = 1 ∞ 27 ⋅ ( 1 3 ) k ⓓ ∑ k = 1 ∞ 5 k ∑ k = 1 ∞ 5 k",
+      "text_zh": "ⓐ 12 + 8 + 4 + … ⓑ 3 4 + 1 2 + 1 3 + …"
+    },
+    {
+      "id": "blk-00083",
+      "tag": "p",
+      "en": "<p id=\"       \">Determine whether the sum of the infinite series is defined.</p>",
+      "zh": "<p>判断该无限级数的和是否存在。</p>",
+      "text_en": "Determine whether the sum of the infinite series is defined.",
+      "text_zh": "判断该无限级数的和是否存在。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding Sums of Infinite Series</h4>",
+      "zh": "<h4>求无限级数的和</h4>",
+      "text_en": "Finding Sums of Infinite Series",
+      "text_zh": "求无限级数的和"
+    },
+    {
+      "id": "blk-00084",
+      "tag": "p",
+      "en": "<p id=\"                  \">When the sum of an infinite geometric series exists, we can calculate the sum. The formula for the sum of an infinite series is related to the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a geometric series.</p>",
+      "zh": "<p>当无限等比级数的和存在时，可用公式 <math display=\"inline\"><mi>S</mi><mo>=</mo><mfrac><msub><mi>a</mi><mn>1</mn></msub><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></math> 计算。</p>",
+      "text_en": "When the sum of an infinite geometric series exists, we can calculate the sum. The formula for the sum of an infinite series is related to the formula for the sum of the first n n terms of a geometric series.",
+      "text_zh": "当无限等比级数的和存在时，可用公式 S = a 1 1 − r 计算。"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "p",
+      "en": "<p id=\"                  \">We will examine an infinite series with <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>r</mi><mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>r</mi><mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> What happens to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n<msup>\n   <mi>r</mi>\n   <mi>n</mi>\n  </msup>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msup>\n   <mi>r</mi>\n   <mi>n</mi>\n  </msup>\n </mrow></annotation-xml></semantics></math></span> as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> increases?</p>",
+      "zh": "<p>考察公比 <math display=\"inline\"><mi>r</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></math> 的无限级数。当 <math display=\"inline\"><mi>n</mi></math> 增大时，<math display=\"inline\"><msup><mi>r</mi><mi>n</mi></msup></math> 会怎样？</p>",
+      "text_en": "We will examine an infinite series with r = 1 2 . r = 1 2 . What happens to r n r n as n n increases?",
+      "text_zh": "考察公比 r = 1 2 的无限级数。当 n 增大时， r n 会怎样？"
+    },
+    {
+      "id": "blk-00086",
+      "tag": "p",
+      "en": "<p id=\"                  \">The value of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>r</mi>\n   <mi>n</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>r</mi>\n   <mi>n</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math></span> decreases rapidly. What happens for greater values of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>n</mi><mo>?</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>n</mi><mo>?</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p><math display=\"inline\"><msup><mi>r</mi><mi>n</mi></msup></math> 的值迅速减小。当 <math display=\"inline\"><mi>n</mi></math> 更大时又会怎样？</p>",
+      "text_en": "The value of r n r n decreases rapidly. What happens for greater values of n ? n ?",
+      "text_zh": "r n 的值迅速减小。当 n 更大时又会怎样？"
+    },
+    {
+      "id": "blk-00087",
+      "tag": "p",
+      "en": "<p id=\"                  \">As <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> gets very large, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> gets very small. We say that, as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> increases without bound, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> approaches 0. As <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>r</mi>\n   <mi>n</mi>\n  </msup>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mi>r</mi>\n   <mi>n</mi>\n  </msup>\n </mrow></annotation-xml></semantics></math></span> approaches 0, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mn>1</mn><mo>−</mo><msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mn>1</mn><mo>−</mo><msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> approaches 1. When this happens, the numerator approaches <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> This give us a formula for the sum of an infinite geometric series.</p>",
+      "zh": "<p>当 <math display=\"inline\"><mi>n</mi></math> 无限增大时，<math display=\"inline\"><msup><mi>r</mi><mi>n</mi></msup></math> 越来越小，趋近于 0；于是有限和公式中的 <math display=\"inline\"><msup><mi>r</mi><mi>n</mi></msup></math> 项消失，得到无限等比级数的和。</p>",
+      "text_en": "As n n gets very large, r n r n gets very small. We say that, as n n increases without bound, r n r n approaches 0. As r n r n approaches 0, 1 − r n 1 − r n approaches 1. When this happens, the numerator approaches a 1 . a 1 . This give us a formula for the sum of an infinite geometric series.",
+      "text_zh": "当 n 无限增大时， r n 越来越小，趋近于 0；于是有限和公式中的 r n 项消失，得到无限等比级数的和。"
+    },
+    {
+      "id": "blk-00088",
+      "tag": "p",
+      "en": "<p id=\"                  \">The formula for the sum of an infinite geometric series with <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mn>−1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mn>−1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn>\n</mrow></annotation-xml></semantics></math></span> is</p>",
+      "zh": "<p>当 <math display=\"inline\"><mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn></math> 时，无限等比级数的和公式为</p>",
+      "text_en": "The formula for the sum of an infinite geometric series with −1 &lt; r &lt; 1 −1 &lt; r &lt; 1 is",
+      "text_zh": "当 − 1 &lt; r &lt; 1 时，无限等比级数的和公式为"
+    },
+    {
+      "id": "blk-00089",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given an infinite geometric series, find its sum.</strong></p>",
+      "zh": "<p>已知无限等比级数，求其和。</p>",
+      "text_en": "Given an infinite geometric series, find its sum.",
+      "text_zh": "已知无限等比级数，求其和。"
+    },
+    {
+      "id": "blk-00090",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Identify <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>r</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>r</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Confirm that <math display=\"      \"><semantics><mrow>\n<mrow>\n<mo>–</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mo>–</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1.</mn>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Substitute values for <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow></annotation-xml></semantics></math> and <math display=\"      \"><semantics><mrow>\n<mi>r</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>r</mi></annotation-xml></semantics></math> into the formula, <math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>=</mo><mfrac>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow>\n<mrow>\n<mn>1</mn><mo>−</mo><mi>r</mi>\n</mrow>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>S</mi><mo>=</mo><mfrac>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n\n</mrow>\n<mrow>\n<mn>1</mn><mo>−</mo><mi>r</mi>\n</mrow>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math>\n</li>\n<li>Simplify to find <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>S</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>S</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol><li>确定 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math> 与 <math display=\"inline\"><mi>r</mi></math>。</li>\n<li>确认 <math display=\"inline\"><mo>−</mo><mn>1</mn><mo>&lt;</mo><mi>r</mi><mo>&lt;</mo><mn>1</mn></math>。</li>\n<li>把 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math> 与 <math display=\"inline\"><mi>r</mi></math> 代入 <math display=\"inline\"><mi>S</mi><mo>=</mo><mfrac><msub><mi>a</mi><mn>1</mn></msub><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></math> 计算。</li></ol>",
+      "text_en": "Identify a 1 a 1 and r . r . Confirm that – 1 &lt; r &lt; 1. – 1 &lt; r &lt; 1. Substitute values for a 1 a 1 and r r into the formula, S = a 1 1 − r . S = a 1 1 − r . Simplify to find S . S .",
+      "text_zh": "确定 a 1 与 r 。 确认 − 1 &lt; r &lt; 1 。 把 a 1 与 r 代入 S = a 1 1 − r 计算。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Sum of an Infinite Geometric Series</h4>",
+      "zh": "<h4>求无限等比级数的和</h4>",
+      "text_en": "Finding the Sum of an Infinite Geometric Series",
+      "text_zh": "求无限等比级数的和"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the sum, if it exists, for the following:</p>",
+      "zh": "<p>若和存在，求下列各式的和：</p>",
+      "text_en": "Find the sum, if it exists, for the following:",
+      "text_zh": "若和存在，求下列各式的和："
+    },
+    {
+      "id": "blk-00092",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> <math display=\"      \"><semantics><mrow>\n<mrow>\n<mn>10</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>7</mn><mo>+</mo><mo>…</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mn>10</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>7</mn><mo>+</mo><mo>…</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓑ</span> <math display=\"      \"><semantics><mrow>\n<mrow>\n<mn>248.6</mn><mo>+</mo><mn>99.44</mn><mo>+</mo><mn>39.776</mn><mo>+</mo><mspace width=\"     \"></mspace><mtext></mtext><mo>…</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mn>248.6</mn><mo>+</mo><mn>99.44</mn><mo>+</mo><mn>39.776</mn><mo>+</mo><mspace width=\"     \"></mspace><mtext></mtext><mo>…</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"     \">ⓒ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <munderover>\n   <mstyle displaystyle=\"    \"><mo>∑</mo></mstyle>\n   <mrow>\n    <mi>k</mi><mo>=</mo><mn>1</mn>\n   </mrow>\n   <mi>∞</mi>\n  </munderover>\n  <mn>4</mn><mtext>,</mtext><mn>374</mn><mo>⋅</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mo>–</mo><mfrac>\n     <mn>1</mn>\n     <mn>3</mn>\n    </mfrac>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mi>k</mi><mo>–</mo><mn>1</mn>\n   </mrow>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <munderover>\n   <mstyle displaystyle=\"    \"><mo>∑</mo></mstyle>\n   <mrow>\n    <mi>k</mi><mo>=</mo><mn>1</mn>\n   </mrow>\n   <mi>∞</mi>\n  </munderover>\n  <mn>4</mn><mtext>,</mtext><mn>374</mn><mo>⋅</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mo>–</mo><mfrac>\n     <mn>1</mn>\n     <mn>3</mn>\n    </mfrac>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mrow>\n    <mi>k</mi><mo>–</mo><mn>1</mn>\n   </mrow>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li>\n<li> <span class=\"     \">ⓓ</span> <math display=\"      \"><semantics><mrow>\n <mrow>\n  <munderover>\n   <mstyle displaystyle=\"    \"><mo>∑</mo></mstyle>\n   <mrow>\n    <mi>k</mi><mo>=</mo><mn>1</mn>\n   </mrow>\n   <mi>∞</mi>\n  </munderover>\n  <mfrac>\n   <mn>1</mn>\n   <mn>9</mn>\n  </mfrac>\n  <mo>⋅</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mfrac>\n     <mn>4</mn>\n     <mn>3</mn>\n    </mfrac>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>k</mi>\n  </msup>\n\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <munderover>\n   <mstyle displaystyle=\"    \"><mo>∑</mo></mstyle>\n   <mrow>\n    <mi>k</mi><mo>=</mo><mn>1</mn>\n   </mrow>\n   <mi>∞</mi>\n  </munderover>\n  <mfrac>\n   <mn>1</mn>\n   <mn>9</mn>\n  </mfrac>\n  <mo>⋅</mo><msup>\n   <mrow>\n    <mo stretchy=\"     \">(</mo><mfrac>\n     <mn>4</mn>\n     <mn>3</mn>\n    </mfrac>\n    <mo stretchy=\"     \">)</mo>\n   </mrow>\n   <mi>k</mi>\n  </msup>\n\n </mrow></annotation-xml></semantics></math>\n</li></ol>",
+      "zh": "<ol><li>ⓐ <math display=\"inline\"><mn>10</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>7</mn><mo>+</mo><mo>…</mo></math>　ⓑ <math display=\"inline\"><mn>248.6</mn><mo>+</mo><mn>99.44</mn><mo>+</mo><mn>39.776</mn><mo>+</mo><mo>…</mo></math>　ⓒ <math display=\"inline\"><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mi>∞</mi></munderover><mn>4</mn><msup><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow><mi>k</mi></msup></math></li></ol>",
+      "text_en": "ⓐ 10 + 9 + 8 + 7 + … 10 + 9 + 8 + 7 + … ⓑ 248.6 + 99.44 + 39.776 + … 248.6 + 99.44 + 39.776 + … ⓒ ∑ k = 1 ∞ 4 , 374 ⋅ ( – 1 3 ) k – 1 ∑ k = 1 ∞ 4 , 374 ⋅ ( – 1 3 ) k – 1 ⓓ ∑ k = 1 ∞ 1 9 ⋅ ( 4 3 ) k ∑ k = 1 ∞ 1 9 ⋅ ( 4 3 ) k",
+      "text_zh": "ⓐ 10 + 9 + 8 + 7 + … ⓑ 248.6 + 99.44 + 39.776 + … ⓒ ∑ k = 1 ∞ 4 ( 1 3 ) k"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding an Equivalent Fraction for a Repeating Decimal</h4>",
+      "zh": "<h4>求循环小数的等值分数</h4>",
+      "text_en": "Finding an Equivalent Fraction for a Repeating Decimal",
+      "text_zh": "求循环小数的等值分数"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "p",
+      "en": "<p id=\"       \">Find the sum, if it exists.</p>",
+      "zh": "<p>若和存在，求和。</p>",
+      "text_en": "Find the sum, if it exists.",
+      "text_zh": "若和存在，求和。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Solving Annuity Problems</h3>",
+      "zh": "<h3>解决年金问题</h3>",
+      "text_en": "Solving Annuity Problems",
+      "text_zh": "解决年金问题"
+    },
+    {
+      "id": "blk-00094",
+      "tag": "p",
+      "en": "<p id=\"                  \">At the beginning of the section, we looked at a problem in which a parent invested a set amount of money each month into a college fund for six years. An <span data-type=\"    \" id=\"          \" group-by=\" \">annuity</span> is an investment in which the purchaser makes a sequence of periodic, equal payments. To find the amount of an annuity, we need to find the sum of all the payments and the interest earned. In the example, the parent invests $50 each month. This is the value of the initial deposit. The account paid 6% <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">annual interest</span>, compounded monthly. To find the interest rate per payment period, we need to divide the 6% annual percentage interest (APR) rate by 12. So the monthly interest rate is 0.5%. We can multiply the amount in the account each month by 100.5% to find the value of the account after interest has been added.</p>",
+      "zh": "<p>在本节开头，我们考虑了一位家长每月向大学教育基金存入固定金额的问题。每次存款都按复利增长，因此各次存款在期末的价值构成等比数列，其总和就是年金价值。</p>",
+      "text_en": "At the beginning of the section, we looked at a problem in which a parent invested a set amount of money each month into a college fund for six years. An annuity is an investment in which the purchaser makes a sequence of periodic, equal payments. To find the amount of an annuity, we need to find the sum of all the payments and the interest earned. In the example, the parent invests $50 each month. This is the value of the initial deposit. The account paid 6% annual interest , compounded monthly. To find the interest rate per payment period, we need to divide the 6% annual percentage interest (APR) rate by 12. So the monthly interest rate is 0.5%. We can multiply the amount in the account each month by 100.5% to find the value of the account after interest has been added.",
+      "text_zh": "在本节开头，我们考虑了一位家长每月向大学教育基金存入固定金额的问题。每次存款都按复利增长，因此各次存款在期末的价值构成等比数列，其总和就是年金价值。"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can find the value of the annuity right after the last deposit by using a geometric series with <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>=</mo><mn>50</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>=</mo><mn>50</mn>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>r</mi><mo>=</mo><mn>100.5</mn><mi>%</mi><mo>=</mo><mn>1.005.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>r</mi><mo>=</mo><mn>100.5</mn><mi>%</mi><mo>=</mo><mn>1.005.</mn>\n</mrow></annotation-xml></semantics></math></span> After the first deposit, the value of the annuity will be $50. Let us see if we can determine the amount in the college fund and the interest earned.</p>",
+      "zh": "<p>紧接最后一次存款后，可用首项 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>50</mn></math>、公比 <math display=\"inline\"><mi>r</mi><mo>=</mo><mn>1.005</mn></math> 的等比级数求年金价值。</p>",
+      "text_en": "We can find the value of the annuity right after the last deposit by using a geometric series with a 1 = 50 a 1 = 50 and r = 100.5 % = 1.005. r = 100.5 % = 1.005. After the first deposit, the value of the annuity will be $50. Let us see if we can determine the amount in the college fund and the interest earned.",
+      "text_zh": "紧接最后一次存款后，可用首项 a 1 = 50 、公比 r = 1.005 的等比级数求年金价值。"
+    },
+    {
+      "id": "blk-00096",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can find the value of the annuity after <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> deposits using the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a geometric series. In 6 years, there are 72 months, so <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>n</mi><mo>=</mo><mn>72.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>n</mi><mo>=</mo><mn>72.</mn>\n</mrow></annotation-xml></semantics></math></span> We can substitute <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>=</mo><mn>50</mn><mo>,</mo><mo>&nbsp;</mo><mi>r</mi><mo>=</mo><mn>1.005</mn><mo>,</mo><mo>&nbsp;</mo><mtext>and</mtext><mo>&nbsp;</mo><mi>n</mi><mo>=</mo><mn>72</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>=</mo><mn>50</mn><mo>,</mo><mo>&nbsp;</mo><mi>r</mi><mo>=</mo><mn>1.005</mn><mo>,</mo><mo>&nbsp;</mo><mtext>and</mtext><mo>&nbsp;</mo><mi>n</mi><mo>=</mo><mn>72</mn>\n</mrow></annotation-xml></semantics></math></span> into the formula, and simplify to find the value of the annuity after 6 years.</p>",
+      "zh": "<p id=\"                  \">We can find the value of the annuity after <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> deposits using the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a geometric series. In 6 years, there are 72 months, so <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>n</mi><mo>=</mo><mn>72.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>n</mi><mo>=</mo><mn>72.</mn>\n</mrow></annotation-xml></semantics></math></span> We can substitute <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>=</mo><mn>50</mn><mo>,</mo><mo>&nbsp;</mo><mi>r</mi><mo>=</mo><mn>1.005</mn><mo>,</mo><mo>&nbsp;</mo><mtext>and</mtext><mo>&nbsp;</mo><mi>n</mi><mo>=</mo><mn>72</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo>=</mo><mn>50</mn><mo>,</mo><mo>&nbsp;</mo><mi>r</mi><mo>=</mo><mn>1.005</mn><mo>,</mo><mo>&nbsp;</mo><mtext>and</mtext><mo>&nbsp;</mo><mi>n</mi><mo>=</mo><mn>72</mn>\n</mrow></annotation-xml></semantics></math></span> into the formula, and simplify to find the value of the annuity after 6 years.</p>",
+      "text_en": "We can find the value of the annuity after n n deposits using the formula for the sum of the first n n terms of a geometric series. In 6 years, there are 72 months, so n = 72. n = 72. We can substitute a 1 = 50 , &nbsp; r = 1.005 , &nbsp; and &nbsp; n = 72 a 1 = 50 , &nbsp; r = 1.005 , &nbsp; and &nbsp; n = 72 into the formula, and simplify to find the value of the annuity after 6 years.",
+      "text_zh": "We can find the value of the annuity after n n deposits using the formula for the sum of the first n n terms of a geometric series. In 6 years, there are 72 months, so n = 72. n = 72. We can substitute a 1 = 50 , &nbsp; r = 1.005 , &nbsp; and &nbsp; n = 72 a 1 = 50 , &nbsp; r = 1.005 , &nbsp; and &nbsp; n = 72 into the formula, and simplify to find the value of the annuity after 6 years."
+    },
+    {
+      "id": "blk-00097",
+      "tag": "p",
+      "en": "<p id=\"                  \">After the last deposit, the parent will have a total of $4,320.44 in the account. Notice, the parent made 72 payments of $50 each for a total of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mtext>72(50)&nbsp;=&nbsp;$3,600</mtext><mtext>.</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mtext>72(50)&nbsp;=&nbsp;$3,600</mtext><mtext>.</mtext>\n </mrow></annotation-xml></semantics></math></span> This means that because of the annuity, the parent earned $720.44 interest in their college fund.</p>",
+      "zh": "<p>最后一次存款后，账户总额为 4,320.44 美元。注意，家长共存入 72 笔各 50 美元，本金合计 3,600 美元，其余为利息。</p>",
+      "text_en": "After the last deposit, the parent will have a total of $4,320.44 in the account. Notice, the parent made 72 payments of $50 each for a total of 72(50)&nbsp;=&nbsp;$3,600 . 72(50)&nbsp;=&nbsp;$3,600 . This means that because of the annuity, the parent earned $720.44 interest in their college fund.",
+      "text_zh": "最后一次存款后，账户总额为 4,320.44 美元。注意，家长共存入 72 笔各 50 美元，本金合计 3,600 美元，其余为利息。"
+    },
+    {
+      "id": "blk-00098",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given an initial deposit and an interest rate, find the value of an annuity.</strong></p>",
+      "zh": "<p>已知初始存款与利率，求年金价值。</p>",
+      "text_en": "Given an initial deposit and an interest rate, find the value of an annuity.",
+      "text_zh": "已知初始存款与利率，求年金价值。"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \"><li>Determine <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mtext>,</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mtext>,</mtext>\n </mrow></annotation-xml></semantics></math> the value of the initial deposit.</li>\n<li>Determine <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>,</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi><mtext>,</mtext>\n </mrow></annotation-xml></semantics></math> the number of deposits.</li>\n<li>Determine <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math>\n<ol id=\"                  \" type=\" \">\n<li>Divide the annual interest rate by the number of times per year that interest is compounded.</li>\n<li>Add 1 to this amount to find <math display=\"      \"><semantics><mrow>\n<mrow>\n<mi>r</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<mi>r</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n</ol></li>\n<li>Substitute values for <math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mtext>,</mtext><mspace width=\"     \"></mspace><mi>r</mi><mo>,</mo><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mtext>,</mtext><mspace width=\"     \"></mspace><mi>r</mi><mo>,</mo><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mi>n</mi>\n </mrow></annotation-xml></semantics></math>\ninto the formula for the sum of the first <math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> terms of a geometric series, <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mfrac>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo stretchy=\"     \">(</mo><mn>1</mn><mo>–</mo><msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n<mo stretchy=\"     \">)</mo>\n</mrow>\n<mrow>\n<mn>1</mn><mo>–</mo><mi>r</mi>\n</mrow>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>=</mo><mfrac>\n<mrow>\n<msub>\n<mi>a</mi>\n<mn>1</mn>\n</msub>\n<mo stretchy=\"     \">(</mo><mn>1</mn><mo>–</mo><msup>\n<mi>r</mi>\n<mi>n</mi>\n</msup>\n<mo stretchy=\"     \">)</mo>\n</mrow>\n<mrow>\n<mn>1</mn><mo>–</mo><mi>r</mi>\n</mrow>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Simplify to find <math display=\"      \"><semantics><mrow>\n<mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n<msub>\n<mi>S</mi>\n<mi>n</mi>\n</msub>\n<mo>,</mo>\n</mrow></annotation-xml></semantics></math> the value of the annuity after <math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math> deposits.</li></ol>",
+      "zh": "<ol><li>确定 <math display=\"inline\"><msub><mi>a</mi><mn>1</mn></msub></math>，即每次存款金额。</li>\n<li>确定 <math display=\"inline\"><mi>n</mi></math>，即存款次数。</li>\n<li>由每期利率确定 <math display=\"inline\"><mi>r</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>i</mi></math>（<math display=\"inline\"><mi>i</mi></math> 为每期利率）。</li>\n<li>代入公式 <math display=\"inline\"><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>(</mo><msup><mi>r</mi><mi>n</mi></msup><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><mi>r</mi><mo>−</mo><mn>1</mn></mrow></mfrac></math> 计算。</li></ol>",
+      "text_en": "Determine a 1 , a 1 , the value of the initial deposit. Determine n , n , the number of deposits. Determine r . r . Divide the annual interest rate by the number of times per year that interest is compounded. Add 1 to this amount to find r . r . Substitute values for a 1 , r , and n a 1 , r , and n into the formula for the sum of the first n n terms of a geometric series, S n = a 1 ( 1 – r n ) 1 – r . S n = a 1 ( 1 – r n ) 1 – r . Simplify to find S n , S n , the value of the annuity after n n deposits.",
+      "text_zh": "确定 a 1 ，即每次存款金额。 确定 n ，即存款次数。 由每期利率确定 r = 1 + i （ i 为每期利率）。 代入公式 S n = a 1 ( r n − 1 ) r − 1 计算。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving an Annuity Problem</h4>",
+      "zh": "<h4>解一道年金问题</h4>",
+      "text_en": "Solving an Annuity Problem",
+      "text_zh": "解一道年金问题"
+    },
+    {
+      "id": "blk-00100",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access these online resources for additional instruction and practice with series.</p>",
+      "zh": "<p>访问以下在线资源，获得关于级数的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with series.",
+      "text_zh": "访问以下在线资源，获得关于级数的更多讲解与练习。"
+    },
+    {
+      "id": "dup-007",
+      "tag": "ul",
+      "en": "<ul id=\"        \" data-display=\"     \">\n<li><a href=\"                                    \" target=\"      \" rel=\"                 \" aria-label=\"                       \">Arithmetic Series</a></li>\n<li><a href=\"                                   \" target=\"      \" rel=\"                 \" aria-label=\"                      \">Geometric Series</a></li>\n<li><a href=\"                                  \" target=\"      \" rel=\"                 \" aria-label=\"                        \">Summation Notation</a></li></ul>",
+      "zh": "<ul><li>等差级数</li><li>等比级数</li><li>求和记号</li></ul>",
+      "text_en": "Arithmetic Series Geometric Series Summation Notation",
+      "text_zh": "等差级数 等比级数 求和记号"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">13.4 Section Exercises</span></h3>",
+      "zh": "<h3>13.4 节习题</h3>",
+      "text_en": "13.4 Section Exercises",
+      "text_zh": "13.4 节习题"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4>口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4>代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00101",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, express each description of a sum using summation notation.</p>",
+      "zh": "<p>对于以下习题，用求和记号表示所给的和。</p>",
+      "text_en": "For the following exercises, express each description of a sum using summation notation.",
+      "text_zh": "对于以下习题，用求和记号表示所给的和。"
+    },
+    {
+      "id": "blk-00102",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, express each arithmetic sum using summation notation.</p>",
+      "zh": "<p>对于以下习题，用求和记号表示各等差和。</p>",
+      "text_en": "For the following exercises, express each arithmetic sum using summation notation.",
+      "text_zh": "对于以下习题，用求和记号表示各等差和。"
+    },
+    {
+      "id": "blk-00103",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n<mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of each arithmetic sequence.</p>",
+      "zh": "<p>对于以下习题，用等差级数前 <math display=\"inline\"><mi>n</mi></math> 项和公式计算。</p>",
+      "text_en": "For the following exercises, use the formula for the sum of the first n n terms of each arithmetic sequence.",
+      "text_zh": "对于以下习题，用等差级数前 n 项和公式计算。"
+    },
+    {
+      "id": "blk-00104",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, express each geometric sum using summation notation.</p>",
+      "zh": "<p>对于以下习题，用求和记号表示各等比和。</p>",
+      "text_en": "For the following exercises, express each geometric sum using summation notation.",
+      "text_zh": "对于以下习题，用求和记号表示各等比和。"
+    },
+    {
+      "id": "blk-00105",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> terms of each geometric sequence, and then state the indicated sum.</p>",
+      "zh": "<p>对于以下习题，用等比级数前 <math display=\"inline\"><mi>n</mi></math> 项和公式计算，并求 <math display=\"inline\"><msub><mi>S</mi><mi>n</mi></msub></math>。</p>",
+      "text_en": "For the following exercises, use the formula for the sum of the first n n terms of each geometric sequence, and then state the indicated sum.",
+      "text_zh": "对于以下习题，用等比级数前 n 项和公式计算，并求 S n 。"
+    },
+    {
+      "id": "blk-00106",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, determine whether the infinite series has a sum. If so, write the formula for the sum. If not, state the reason.</p>",
+      "zh": "<p>对于以下习题，判断无限级数是否有和；若有，写出求和公式并计算。</p>",
+      "text_en": "For the following exercises, determine whether the infinite series has a sum. If so, write the formula for the sum. If not, state the reason.",
+      "text_zh": "对于以下习题，判断无限级数是否有和；若有，写出求和公式并计算。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Graphical</h4>",
+      "zh": "<h4>图形题</h4>",
+      "text_en": "Graphical",
+      "text_zh": "图形题"
+    },
+    {
+      "id": "blk-00107",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the following scenario. Javier makes monthly deposits into a savings account. He opened the account with an initial deposit of $50. Each month thereafter he increased the previous deposit amount by $20.</p>",
+      "zh": "<p>对于以下习题，使用如下情境：哈维尔每月向储蓄账户存款。</p>",
+      "text_en": "For the following exercises, use the following scenario. Javier makes monthly deposits into a savings account. He opened the account with an initial deposit of $50. Each month thereafter he increased the previous deposit amount by $20.",
+      "text_zh": "对于以下习题，使用如下情境：哈维尔每月向储蓄账户存款。"
+    },
+    {
+      "id": "blk-00108",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the geometric series <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mstyle displaystyle=\"    \">\n     <munderover>\n      <mo>∑</mo>\n      <mrow>\n       <mi>k</mi><mo>=</mo><mn>1</mn>\n      </mrow>\n      <mi>∞</mi>\n     </munderover>\n     <mrow>\n      <mrow><mo>(</mo>\n       <mrow>\n        <mfrac>\n         <mn>1</mn>\n         <mn>2</mn>\n        </mfrac>\n\n       </mrow>\n      <mo>)</mo></mrow>\n     </mrow>\n    </mstyle>\n   </mrow>\n   <mi>k</mi>\n  </msup>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mstyle displaystyle=\"    \">\n     <munderover>\n      <mo>∑</mo>\n      <mrow>\n       <mi>k</mi><mo>=</mo><mn>1</mn>\n      </mrow>\n      <mi>∞</mi>\n     </munderover>\n     <mrow>\n      <mrow><mo>(</mo>\n       <mrow>\n        <mfrac>\n         <mn>1</mn>\n         <mn>2</mn>\n        </mfrac>\n\n       </mrow>\n      <mo>)</mo></mrow>\n     </mrow>\n    </mstyle>\n   </mrow>\n   <mi>k</mi>\n  </msup>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p>对于以下习题，使用等比级数 <math display=\"inline\"><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mi>∞</mi></munderover><mo>(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mo>)</mo><mi>k</mi></msup></math>。</p>",
+      "text_en": "For the following exercises, use the geometric series ∑ k = 1 ∞ ( 1 2 ) k . ∑ k = 1 ∞ ( 1 2 ) k .",
+      "text_zh": "对于以下习题，使用等比级数 ∑ k = 1 ∞ ( 1 2 ) k 。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Numeric</h4>",
+      "zh": "<h4>数值题</h4>",
+      "text_en": "Numeric",
+      "text_zh": "数值题"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the indicated sum.</p>",
+      "zh": "<p>对于以下习题，求指定的和。</p>",
+      "text_en": "For the following exercises, find the indicated sum.",
+      "text_zh": "对于以下习题，求指定的和。"
+    },
+    {
+      "id": "blk-00110",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of an arithmetic series to find the sum.</p>",
+      "zh": "<p>对于以下习题，用等差级数前 <math display=\"inline\"><mi>n</mi></math> 项和公式求所指定的和。</p>",
+      "text_en": "For the following exercises, use the formula for the sum of the first n n terms of an arithmetic series to find the sum.",
+      "text_zh": "对于以下习题，用等差级数前 n 项和公式求所指定的和。"
+    },
+    {
+      "id": "blk-00111",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the formula for the sum of the first <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mi>n</mi>\n</mrow><annotation-xml encoding=\"              \"><mi>n</mi></annotation-xml></semantics></math></span> terms of a geometric series to find the partial sum.</p>",
+      "zh": "<p>对于以下习题，用等比级数前 <math display=\"inline\"><mi>n</mi></math> 项和公式求所指定的和。</p>",
+      "text_en": "For the following exercises, use the formula for the sum of the first n n terms of a geometric series to find the partial sum.",
+      "text_zh": "对于以下习题，用等比级数前 n 项和公式求所指定的和。"
+    },
+    {
+      "id": "blk-00112",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the sum of the infinite geometric series.</p>",
+      "zh": "<p>对于以下习题，求无限等比级数的和。</p>",
+      "text_en": "For the following exercises, find the sum of the infinite geometric series.",
+      "text_zh": "对于以下习题，求无限等比级数的和。"
+    },
+    {
+      "id": "blk-00113",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, determine the value of the annuity for the indicated monthly deposit amount, the number of deposits, and the interest rate.</p>",
+      "zh": "<p>对于以下习题，根据给定的每月存款额、利率与存期求年金价值。</p>",
+      "text_en": "For the following exercises, determine the value of the annuity for the indicated monthly deposit amount, the number of deposits, and the interest rate.",
+      "text_zh": "对于以下习题，根据给定的每月存款额、利率与存期求年金价值。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4>拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Real-World Applications</h4>",
+      "zh": "<h4>实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    }
+  ]
+}
