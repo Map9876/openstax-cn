@@ -32,3 +32,5 @@ CI 自动派大批次 → Translator 一次翻完 12 页建 PR → 流水线自�
 - 2026-12-23：B004（biology-2e `3-introduction` + `3-key-terms`）由 PR #40 自动合并至 main（`a20ca5f`），已派 Closeout 收尾；#26 现 17 条评论，未达 40 条滚动下限。
 - 2026-12-23：B004（biology-2e `3-introduction` 6 块 + `3-key-terms` 52 块）由 PR #40 合并至 main（`a20ca5f`），en/zh 逐块 id 对齐、`translated_pages=11`、四份 check 与 `node --check` 全绿；Closeout 收尾完成，覆盖率 11/495（2.22%），`docs/ops/batches.json` 中 B004 标记 completed。
 - 2026-12-23：B004 收尾完成并交班（PR #40 / main `a20ca5f`），PM 核验合并结果与进度登记后推进下一词组 B005（`2-key-terms` + `2-chapter-summary`），在 #26 以工作模式派发 Translator；#26 现 22 条评论，未达 40 条滚动下限。
+
+# diag
