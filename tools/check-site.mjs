@@ -77,3 +77,18 @@ ok('两级面包屑 + 并列章节列表', !/cn-breadcrumb-fold/.test(readerJs +
 ok('笔记与收藏功能', /cn-drawer-notes/.test(html) && /cn-drawer-favorites/.test(html)
   && /saveNote/.test(app) && /toggleFavorite/.test(app) && /cn-fab/.test(html));
 ok('细线加深以减轻视觉疲劳', /--cn-line:\s*2px solid/.test(css));
+
+// v10 移动端收屏与输入法防抖
+ok('viewport 固定可视区防输入法顶起', /interactive-widget=resizes-content/.test(html)
+  && /visualViewport/.test(app) && /syncViewport/.test(app));
+ok('根容器禁止横向撑开', /html, body \{[^}]*overflow-x:\s*hidden/.test(css));
+ok('顶栏精简并右上单手可达', !/cn-book-title/.test(html) && !/cn-brand-text/.test(html)
+  && /cn-header-actions/.test(html) && /cn-lang-toggle/.test(html));
+ok('首页统计与书行超级紧凑', /\.cn-nav-stats\s*\{[^}]*padding:\s*2px/.test(css)
+  && /\.cn-nav-row\s*\{[^}]*padding:\s*2px/.test(css)
+  && /\.cn-nav-group\s*\{[^}]*margin-top:\s*4px/.test(css));
+ok('笔记弹窗仅留极窄头尾', /\.cn-modal-head\s*\{[^}]*height:\s*3\.2rem/.test(css)
+  && /\.cn-modal-foot\s*\{[^}]*height:\s*3\.2rem/.test(css)
+  && /\.cn-note-text\s*\{[^}]*flex:\s*1/.test(css));
+ok('收藏/重渲染不跳回搜索结果或段落', /scrollSemantic/.test(app)
+  && /state\.langSwitch/.test(app));

@@ -19,6 +19,23 @@ const hint = $('#cn-search-hint');
 const searchForm = $('#cn-search-form');
 const noteDialog = $('#cn-note-dialog');
 const noteText = $('#cn-note-text');
+// 把浮层定位到浏览器可视区域（visualViewport）：移动端输入法弹起时不再顶着浮层上下晃
+function syncViewport() {
+  const vv = window.visualViewport;
+  const set = (el, top) => {
+    if (!el) return;
+    el.style.top = `${top}px`;
+    el.style.height = `${vv.height}px`;
+  };
+  set(overlay, vv ? vv.offsetTop : 0);
+  set(noteDialog, vv ? vv.offsetTop : 0);
+  set(drawer, vv ? vv.offsetTop : 0);
+  set(mask, vv ? vv.offsetTop : 0);
+}
+window.addEventListener('resize', syncViewport);
+window.visualViewport?.addEventListener('resize', syncViewport);
+window.visualViewport?.addEventListener('scroll', syncViewport);
+syncViewport();
 let scopeBook = '';
 let noteKey = null;
 let uiApi = null;
@@ -35,7 +52,9 @@ const i18n = createI18n({
   onLangChange: (lang) => {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     updateSearchText(lang);
+    state.langSwitch = true;
     render();
+    state.langSwitch = false;
   }
 });
 
@@ -87,6 +106,9 @@ function updateFloatingButtons() {
   const fav = state.book && state.slug && isFavorite(state.book, state.slug);
   $('#cn-fab-fav').innerHTML = iconStar(!!fav, '收藏');
   $('#cn-fab-fav').classList.toggle('active', !!fav);
+  const noteBtn = $('#cn-fab-note');
+  noteBtn.innerHTML = iconNote('笔记');
+  noteBtn.classList.toggle('active', !!(state.book && state.slug && getNote(state.book, state.slug)));
 }
 
 async function loadRoute() {
@@ -105,8 +127,6 @@ async function loadRoute() {
   if (state.book === 'site') {
     state.toc = null; state.page = null; state.view = 'site';
     main.innerHTML = renderSiteDirectory(state.catalog, state.registry, i18n.getLang(), state.nav);
-    $('#cn-book-title').textContent = i18n.getLang() === 'zh' ? '全站目录' : 'Site Directory';
-  state.view = 'site';
     renderDrawerView();
     updateFloatingButtons();
     return;
@@ -132,13 +152,16 @@ async function loadRoute() {
 function renderHomeView() {
   state.view = 'home'; state.toc = null; state.page = null;
   main.innerHTML = renderHome(state.registry, state.ui, i18n.getLang(), state.catalog, state.nav);
-  $('#cn-book-title').textContent = 'OpenStax-cn';
   renderDrawerView();
   updateFloatingButtons();
 }
 
 function render() {
   const lang = i18n.getLang();
+  const scrollY = window.scrollY;
+  const scrollSemantic = state.langSwitch ? 'lang'
+    : (state.view === 'search' || state.block) ? 'anchor'
+    : (state.view || 'route');
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   updateToggle(document, lang);
   updateSearchText(lang);
@@ -147,15 +170,16 @@ function render() {
     : 'OpenStax-cn · 开放教材中文化';
   if (state.view === 'search') {
     main.innerHTML = renderSearchResults(state.search || { book: state.book || '', query: state.query, hits: [], lang, registry: state.registry });
+    window.scrollTo({ top: scrollY, behavior: 'instant' });
     return;
   }
   state.search = null;
   if (!state.book) return renderHomeView();
   const b = state.registry.books.find((x) => x.slug === state.book);
-  $('#cn-book-title').textContent = b ? bookTitle(b, lang) : state.book;
   if (!state.page) {
     main.innerHTML = renderChapterOrBook(state.toc, state.registry, state.book, state.ui, lang, state.nav);
     updateFloatingButtons();
+    if (scrollSemantic === 'route') window.scrollTo({ top: scrollY, behavior: 'instant' });
     return;
   }
   main.innerHTML = renderPage({
@@ -163,7 +187,8 @@ function render() {
     registry: state.registry, book: state.book, ui: state.ui, lang, nav: state.nav
   });
   updateFloatingButtons();
-  if (state.block) applySearchHighlight(state.query, state.block);
+  if (state.block && scrollSemantic === 'anchor') applySearchHighlight(state.query, state.block);
+  else if (scrollSemantic !== 'anchor') window.scrollTo({ top: scrollY, behavior: 'instant' });
 }
 
 function applySearchHighlight(query, blockId) {
@@ -172,7 +197,8 @@ function applySearchHighlight(query, blockId) {
   if (!el) return;
   highlightBlock(el, terms);
   el.classList.add('cn-search-target');
-  el.scrollIntoView({ block: 'center', behavior: 'instant' });
+  const top = el.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.25;
+  window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
   setTimeout(() => el.classList.remove('cn-search-target'), 2200);
 }
 
@@ -223,6 +249,7 @@ function closeNoteDialog() {
   noteDialog.classList.remove('open');
   noteDialog.setAttribute('aria-hidden', 'true');
   noteKey = null;
+  updateFloatingButtons();
 }
 function saveCurrentNote() {
   if (!noteKey) return;

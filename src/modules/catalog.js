@@ -12,19 +12,22 @@ function escapeAttr(s) {
   return escapeHtml(s).replace(/"/g, '&quot;');
 }
 
+// 首页只列「章」直达入口，不把全部 374 页铺成 chips 撑爆屏幕。
+// 章节 URL 用 nav 里已登记的章首 slug；缺失时回退到该教材首章，避免 #physics/1 404。
+function chapterSlug(nav, book, num) {
+  const pages = nav?.books?.[book]?.pages || {};
+  const slug = Object.keys(pages).find((s) => s.startsWith(`${num}-`)) || '';
+  return slug ? encodeURIComponent(slug) : '';
+}
+
 function chapterChips(book, catalog, lang, nav) {
-  const pages = catalog?.books?.find((b) => b.slug === book.slug)?.pages || [];
-  const seen = new Set();
-  const out = [];
-  for (const p of pages) {
-    const key = `${p.chapter || '0'}|${p.chapter_title || ''}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    const label = p.chapter
-      ? `${p.chapter} · ${navZh(nav, book.slug, 'chapters', p.chapter) || (lang === 'zh' ? p.chapter_title : p.chapter_title) || ''}`.trim()
-      : (lang === 'zh' ? (navZh(nav, book.slug, 'pages', p.slug) || p.title || p.slug) : (p.title || p.slug));
-    out.push(`<a class="cn-nav-chip" href="#${book.slug}/${p.slug}" title="${escapeAttr(label)}">${escapeHtml(label)}</a>`);
-  }
+  const chapters = (nav?.books?.[book.slug]?.chapters) || {};
+  const out = Object.entries(chapters).map(([num, title]) => {
+    const label = `${num} · ${title}`.trim();
+    const target = chapterSlug(nav, book.slug, num);
+    const href = target ? `#${book.slug}/${target}` : `#${book.slug}`;
+    return `<a class="cn-nav-chip" href="${href}" title="${escapeAttr(label)}">${escapeHtml(label)}</a>`;
+  });
   return `<div class="cn-nav-chapters">${out.join('')}</div>`;
 }
 
@@ -37,7 +40,6 @@ function bookRow(book, catalog, lang, checked, nav) {
   return `<div class="cn-nav-row${checked ? ' is-done' : ''}">
     <span class="cn-nav-check" aria-label="${checked ? '✓' : '☐'}">${checked ? '✓' : '☐'}</span>
     <a class="cn-nav-title" href="#${book.slug}">${escapeHtml(bookTitle(book, lang))}<small>${escapeHtml(book.title)}</small></a>
-    <span class="cn-nav-subject">${escapeHtml(book.subject || '')}${book.priority === 'P0' ? ' · ' + (zh ? '优先' : 'P0') : ''}</span>
     <span class="cn-nav-count">${count}</span>
     ${bar}
     ${searchBtn}
@@ -55,7 +57,8 @@ export function renderHome(registry, ui, lang, catalog, nav) {
   const partial = books.filter((b) => b.translated_pages > 0 && b.translated_pages < b.page_count);
   const pending = books.filter((b) => !b.translated_pages);
   const p0 = P0_ORDER.map((slug) => books.find((b) => b.slug === slug)).filter(Boolean);
-  const otherDone = [...done, ...partial].filter((b) => !P0_ORDER.includes(b.slug))
+  const p0Slugs = new Set(p0.map((b) => b.slug));
+  const otherDone = [...done, ...partial].filter((b) => !p0Slugs.has(b.slug))
     .sort((a, b) => b.translated_pages - a.translated_pages);
   const pendingSorted = [...pending].sort((a, b) => a.subject.localeCompare(b.subject) || b.page_count - a.page_count);
 
@@ -71,7 +74,7 @@ export function renderHome(registry, ui, lang, catalog, nav) {
 
   return `<div class="cn-nav-wrap">
     ${stats}
-    ${group(zh ? '✓ 已翻译 · 物理 / 化学 / 生物（优先）' : '✓ Translated · Physics / Chemistry / Biology (priority)', p0, true)}
+    ${group(zh ? '✓ 已翻译 · 优先' : '✓ Translated · Priority', p0, true)}
     ${group(zh ? '✓ 已翻译 · 其他教材' : '✓ Translated · Other Books', otherDone, true)}
     ${group(zh ? '☐ 待翻译' : '☐ Pending', pendingSorted, false)}
   </div>`;

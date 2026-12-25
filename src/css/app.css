@@ -1,4 +1,6 @@
 /* OpenStax-cn：沿用 OpenStax REX 品牌色，固定顶栏 + 抽屉目录 + 中央悬浮搜索 + 右下角快捷导航 */
+/* 禁止横向撑开与输入法弹起时的布局抖动；搜索/笔记浮层固定到 visualViewport */
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; overscroll-behavior-x: none; }
 html { font-size: 62.5%; }
 body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; color: var(--color-neutral-foreground, #424242); background: #fff; }
 :root { --cn-header-h: 5.6rem; --cn-drawer-w: min(80vw, 34rem); --cn-line: 2px solid #d9d9d9; --cn-link: var(--color-link, #027eb5); }
@@ -9,8 +11,6 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-header-actions { display: flex; align-items: center; gap: .6rem; flex: none; margin-left: auto; }
 .cn-header .cn-brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.6rem; text-decoration: none; color: #fff; white-space: nowrap; flex: none; }
 .cn-header .cn-brand-mark { display: none; }
-.cn-header .cn-book-title { font-size: 1.4rem; opacity: .95; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; flex: 0 1 auto; }
-.cn-header .cn-spacer { flex: 0 0 auto; }
 .cn-icon-btn { border: 1px solid rgba(255,255,255,.45); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; width: 4rem; height: 4rem; padding: 0; border-radius: .5rem; font-size: 1.9rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex: none; }
 .cn-icon-btn:hover { background: rgba(255,255,255,.22); border-color: #fff; }
 .cn-icon-btn .cn-icon { width: 2rem; height: 2rem; }
@@ -42,7 +42,7 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 /* 屏幕中央悬浮搜索框：仅关键词输入 + 搜索按钮，宽度自适应，不挤压顶栏 */
 .cn-search-overlay { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem; padding: 0 2.4rem; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .16s ease; }
 .cn-search-overlay.open { opacity: 1; pointer-events: auto; }
-.cn-search-float { width: 100%; max-width: 128rem; display: flex; align-items: center; gap: 1rem; height: 6.4rem; padding: 0 1.2rem 0 1.8rem; border: 2px solid #c8c8c8; border-radius: .8rem; background: #fff; box-shadow: 0 12px 36px rgba(0,0,0,.22); }
+.cn-search-float { width: 100%; max-width: min(128rem, 100%); display: flex; align-items: center; gap: 1rem; height: 6.4rem; padding: 0 1.2rem 0 1.8rem; border: 2px solid #c8c8c8; border-radius: .8rem; background: #fff; box-shadow: 0 12px 36px rgba(0,0,0,.22); }
 .cn-search-float-icon { display: grid; place-items: center; color: var(--cn-link); font-size: 2.2rem; flex: none; }
 .cn-search-float-icon .cn-icon { width: 2.2rem; height: 2.2rem; }
 .cn-search-float-input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; font-size: 1.8rem; color: #424242; }
@@ -58,15 +58,16 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-fab-btn.active { background: var(--cn-link); }
 .cn-fab-btn .cn-icon { width: 2.2rem; height: 2.2rem; }
 
-/* 笔记弹窗 */
-.cn-modal { position: fixed; inset: 0; z-index: 70; background: rgba(0,0,0,.35); display: none; align-items: center; justify-content: center; padding: 1.6rem; }
+/* 笔记弹窗：超级紧凑，只留一行标题与一行底栏，正文尽量占满可用高度 */
+.cn-modal { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; z-index: 70; background: rgba(0,0,0,.35); display: none; align-items: center; justify-content: center; padding: 0; }
 .cn-modal.open { display: flex; }
-.cn-modal-card { width: 100%; max-width: 56rem; background: #fff; border-radius: .8rem; box-shadow: 0 12px 36px rgba(0,0,0,.25); display: flex; flex-direction: column; overflow: hidden; }
-.cn-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.2rem 1.6rem; background: #f4f4f4; font-size: 1.5rem; }
-.cn-modal-close { border: 0; background: transparent; font-size: 1.8rem; cursor: pointer; }
-.cn-note-text { width: 100%; min-height: 22rem; border: 0; outline: 0; padding: 1.4rem 1.6rem; font: inherit; font-size: 1.5rem; line-height: 1.6; resize: vertical; }
-.cn-modal-foot { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.6rem; border-top: var(--cn-line); }
-.cn-btn-primary { border: 0; border-radius: .4rem; padding: .7rem 1.8rem; background: var(--cn-link); color: #fff; font-size: 1.35rem; font-weight: 700; cursor: pointer; }
+.cn-modal-card { width: 100%; max-width: 56rem; height: 100%; background: #fff; border-radius: 0; box-shadow: 0 12px 36px rgba(0,0,0,.25); display: flex; flex-direction: column; overflow: hidden; }
+.cn-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .4rem 1rem; height: 3.2rem; min-height: 3.2rem; background: #f4f4f4; font-size: 1.35rem; }
+.cn-modal-head strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cn-modal-close { border: 0; background: transparent; font-size: 1.7rem; line-height: 1; padding: .2rem .4rem; cursor: pointer; }
+.cn-note-text { flex: 1; width: 100%; min-height: 0; border: 0; outline: 0; padding: 1rem 1.2rem; font: inherit; font-size: 1.5rem; line-height: 1.6; resize: none; overflow-y: auto; }
+.cn-modal-foot { display: flex; align-items: center; justify-content: space-between; flex: none; padding: .3rem 1rem; height: 3.2rem; min-height: 3.2rem; border-top: var(--cn-line); }
+.cn-btn-primary { border: 0; border-radius: .3rem; padding: .3rem 1rem; background: var(--cn-link); color: #fff; font-size: 1.2rem; font-weight: 700; cursor: pointer; }
 
 .cn-main { margin-top: var(--cn-header-h); padding: 2.4rem 1.6rem 8rem; min-height: calc(100vh - var(--cn-header-h)); }
 .cn-content-wrap { max-width: 82.5rem; margin: 0 auto; padding-right: 5rem; }
@@ -120,15 +121,15 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 
 /* 翻译导航首页：OpenStax REX 风格、紧凑高密度 */
 .cn-nav-wrap { max-width: 118rem; margin: 0 auto; }
-.cn-nav-stats { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 18px; background: var(--color-primary-gray-base, #5e6062); color: #fff; padding: 8px 12px; border-radius: 4px; font-size: 1.25rem; }
-.cn-nav-stats strong { font-size: 1.5rem; }
-.cn-nav-stats em { font-style: normal; font-weight: 700; margin-left: 4px; }
-.cn-nav-links { display: flex; gap: 12px; }
+.cn-nav-stats { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 8px; background: var(--color-primary-gray-base, #5e6062); color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 1.05rem; line-height: 1.3; }
+.cn-nav-stats strong { font-size: 1.1rem; }
+.cn-nav-stats em { font-style: normal; font-weight: 700; margin-left: 2px; }
+.cn-nav-links { display: flex; gap: 8px; }
 .cn-nav-links a { color: #fff; text-decoration: underline; }
-.cn-nav-group { margin-top: 14px; }
-.cn-nav-group h3 { font-size: 1.4rem; margin: 0 0 5px; padding: 4px 8px; background: #f2f2f2; border-left: 3px solid var(--color-primary-gray-base, #5e6062); display: flex; justify-content: space-between; }
+.cn-nav-group { margin-top: 4px; }
+.cn-nav-group h3 { font-size: 1.2rem; margin: 0 0 2px; padding: 1px 8px; background: #f2f2f2; border-left: 3px solid var(--color-primary-gray-base, #5e6062); display: flex; justify-content: space-between; }
 .cn-nav-group h3 span { font-weight: 400; color: #666; }
-.cn-nav-row { display: grid; grid-template-columns: 18px minmax(0, 1.4fr) 110px 74px 56px auto; align-items: center; gap: 6px 10px; padding: 6px 8px; border-bottom: var(--cn-line); font-size: 1.25rem; line-height: 1.35; }
+.cn-nav-row { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto auto auto; align-items: center; gap: 3px 8px; padding: 2px 8px; border-bottom: var(--cn-line); font-size: 1.25rem; line-height: 1.3; }
 .cn-nav-row:hover { background: #f7fbfe; }
 .cn-nav-row:not(.is-done) { color: #666; }
 .cn-nav-check { font-weight: 700; color: #2e7d32; text-align: center; }
@@ -137,9 +138,9 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-nav-title small { color: #666; font-weight: 400; margin-left: 6px; }
 .cn-nav-subject { font-size: 1.1rem; color: #666; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cn-nav-count { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
-.cn-nav-bar { display: block; height: 6px; background: #e8e8e8; border-radius: 3px; overflow: hidden; }
+.cn-nav-bar { display: block; width: 100%; min-width: 28px; height: 6px; background: #e8e8e8; border-radius: 3px; overflow: hidden; }
 .cn-nav-bar i { display: block; height: 100%; background: #4c9b39; }
-.cn-nav-chapters { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 3px 8px; font-size: 1.1rem; padding: 1px 0 3px; }
+.cn-nav-chapters { grid-column: 2 / -1; display: flex; flex-wrap: nowrap; gap: 2px 10px; font-size: 1.05rem; line-height: 1.3; padding: 0 0 1px; overflow-x: auto; scrollbar-width: none; }
 .cn-nav-chip { color: #424242; text-decoration: none; white-space: nowrap; }
 .cn-nav-chip:hover { color: var(--cn-link); text-decoration: underline; }
 
@@ -177,15 +178,11 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 
 @media (max-width: 700px) {
   .cn-header { gap: .6rem; padding: 0 .8rem; }
-  .cn-header .cn-brand-text { display: none; }
-  .cn-header .cn-book-title { font-size: 1.35rem; }
   .cn-icon-btn { width: 3.6rem; height: 3.6rem; font-size: 1.7rem; }
   .cn-icon-btn .cn-icon { width: 1.8rem; height: 1.8rem; }
   .cn-lang-toggle { height: 3.6rem; }
   .cn-lang-toggle button { padding: 0 .8rem; font-size: 1.25rem; }
-  .cn-nav-row { grid-template-columns: 18px minmax(0, 1fr) 66px 42px auto; }
-  .cn-nav-subject, .cn-nav-row > .cn-nav-bar { display: none; }
-  .cn-nav-chapters { grid-column: 2 / -1; }
+  .cn-nav-row { grid-template-columns: 18px minmax(0, 1fr) auto auto auto; }
   .cn-content-wrap { padding-right: 0; padding-bottom: 6rem; }
   .cn-fab { right: 1rem; bottom: 1rem; }
   .cn-fab-btn { width: 4.8rem; height: 4.8rem; }
@@ -197,3 +194,4 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
   .cn-search-float-input { font-size: 1.5rem; }
   .cn-search-float-submit { padding: 0 1.2rem; height: 4rem; }
 }
+.cn-nav-chapters::-webkit-scrollbar { display: none; }
