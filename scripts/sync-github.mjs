@@ -20,7 +20,12 @@ const tryRun = (args) => {
 const url = target.replace(/^https:\/\//, `https://x-access-token:${token}@`);
 const sha = run(['rev-parse', 'HEAD']).trim();
 
-tryRun(['remote', 'set-url', 'github-sync', url]);
+try {
+  run(['remote', 'get-url', 'github-sync']);
+  tryRun(['remote', 'set-url', 'github-sync', url]);
+} catch {
+  tryRun(['remote', 'add', 'github-sync', url]);
+}
 tryRun(['fetch', 'github-sync', '+refs/heads/gh-pages:refs/remotes/github-sync/gh-pages']);
 tryRun(['push', '--force-with-lease', 'github-sync', 'HEAD:refs/heads/main']);
 tryRun(['push', '--force', 'github-sync', 'HEAD:refs/heads/gh-pages']);
