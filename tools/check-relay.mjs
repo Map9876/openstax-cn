@@ -102,6 +102,7 @@ const checks = [
   })()],
   ['github 实时同步', /sync-to-github/.test(push) && /github-sync/.test(push)
     && !/OpenStax-cn-secrets\/-\/blob\/main\/github\.yml/.test(push)
+    && /kfc50\/key\/-\/blob\/main\/envs\.yml/.test(push)
     && /GIT_PASSWORD/.test(read('scripts/sync-github.mjs'))
     && /node scripts\/sync-github\.mjs/.test(push)
     && fs.existsSync('scripts/sync-github.mjs')],
