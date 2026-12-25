@@ -15,7 +15,9 @@ const pageStart = raw.indexOf('<main class="page-content"');
 if (pageStart < 0) { console.error('no [data-type=page] found'); process.exit(1); }
 let body = raw.slice(raw.indexOf('>', pageStart) + 1, raw.indexOf('</main>', pageStart)).trim();
 // Mask quoted attribute values so stray '<' inside alt text cannot corrupt tag splitting.
-body = body.replace(/="[^"]*"/g, (m) => '="' + ' '.repeat(m.length - 3) + '"');
+const attrMask = new Map();
+body = body.replace(/="[^"]*"/g, (m) => { const key = `MASK${attrMask.size}MASK`; attrMask.set(key, m.slice(2, -1)); return `="${key}"`; });
+body = body.replace(/="MASK(\d+)MASK"/g, (m, i) => '="' + (attrMask.get(`MASK${i}MASK`) || '').trim().replace(/"/g, '&quot;') + '"');
 while ((body.match(/<div\b/g) || []).length > (body.match(/<\/div>/g) || []).length) body += '</div>';
 body = (body.match(/<\/?div\b/g) || []).length ? body.slice(body.indexOf('<div')) : body;
 const abstractMatch = raw.match(/<div data-type="abstract"[\s\S]*?<\/div>\s*<\/div>\s*<\/div>|<div data-type="abstract"[\s\S]*?(?=<p id=|<section )/);
@@ -84,7 +86,7 @@ function walk(html, depth = 0) {
       addBlock(closeTags(part), tag);
       continue;
     }
-    const inner = part.slice(part.indexOf('>') + 1).replace(/<\/[a-zA-Z0-9-]+>\s*$/, '');
+    const inner = part.slice(part.indexOf('>') + 1);
     if (inner.trim()) walk(balanced(inner), depth + 1);
   }
 }
