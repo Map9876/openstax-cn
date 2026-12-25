@@ -1,16 +1,77 @@
-// 目录层：首页教材卡片、抽屉目录与章列表
+// 目录层：紧凑高密度翻译导航首页、教材卡片、抽屉目录与章列表
 import { bookTitle, uiText } from './data.js';
 
-export function renderHome(registry, ui, lang) {
+const P0_ORDER = ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology'];
+
+function chapterChips(book, catalog, lang) {
+  const pages = catalog?.books?.find((b) => b.slug === book.slug)?.pages || [];
+  const seen = new Set();
+  const out = [];
+  for (const p of pages) {
+    const key = `${p.chapter || '0'}|${p.chapter_title || ''}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const label = p.chapter ? `${p.chapter} ${p.chapter_title || ''}`.trim() : (p.title || p.slug);
+    out.push(`<a class="cn-nav-chip" href="#${book.slug}/${p.slug}" title="${escapeAttr(label)}">${escapeHtml(label)}</a>`);
+  }
+  return `<div class="cn-nav-chapters">${out.join('')}</div>`;
+}
+
+function escapeHtml(s) {
+  return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function escapeAttr(s) {
+  return escapeHtml(s).replace(/"/g, '&quot;');
+}
+
+function bookRow(book, catalog, lang, checked) {
+  const pct = book.page_count ? Math.round((book.translated_pages / book.page_count) * 100) : 0;
+  const bar = `<span class="cn-nav-bar"><i style="width:${pct}%"></i></span>`;
+  const count = `${book.translated_pages}/${book.page_count}`;
+  return `<div class="cn-nav-row${checked ? ' is-done' : ''}">
+    <span class="cn-nav-check" aria-label="${checked ? '✓' : '☐'}">${checked ? '✓' : '☐'}</span>
+    <a class="cn-nav-title" href="#${book.slug}">${escapeHtml(bookTitle(book, lang))}<small>${escapeHtml(book.title)}</small></a>
+    <span class="cn-nav-subject">${escapeHtml(book.subject || '')}${book.priority === 'P0' ? ' · ' + (lang === 'zh' ? '优先' : 'P0') : ''}</span>
+    <span class="cn-nav-count">${count}</span>
+    ${bar}
+    ${checked && book.translated_pages > 0 ? chapterChips(book, catalog, lang) : ''}
+  </div>`;
+}
+
+export function renderHome(registry, ui, lang, catalog) {
+  const zh = lang === 'zh';
   const books = registry?.books || [];
-  const siteLink = `<div class="cn-site-dir"><a href="#site">${lang === 'zh' ? '全站目录主页 · 学科 / 教材 / 章节' : 'Site Directory · Subjects / Books / Chapters'} →</a></div>`;
-  const cards = books.map((b) => `<a class="cn-book-card" href="#${b.slug}">
-    <h3>${bookTitle(b, lang)}<span class="cn-tag">${b.subject} · ${b.level}</span></h3>
-    <div class="cn-meta">${b.title} · ${b.chapter_count} ${uiText(ui, lang, 'chapterUnit', '章')} · ${b.page_count} ${uiText(ui, lang, 'pageUnit', '页')} · ${uiText(ui, lang, 'translated', '已中文化')} ${b.translated_pages} ${uiText(ui, lang, 'pageUnit', '页')}</div>
-  </a>`).join('');
-  return `<div class="cn-content-wrap">${siteLink}<h2>${uiText(ui, lang, 'homeTitle', 'OpenStax 教材中文化')}</h2>
-    <p>${uiText(ui, lang, 'homeSubtitle', '优先物化生，按段落对齐中英切换，静态直达正文。')}</p>
-    <div class="cn-home-grid">${cards}</div></div>`;
+  const totalPages = books.reduce((n, b) => n + (b.page_count || 0), 0);
+  const translated = books.reduce((n, b) => n + (b.translated_pages || 0), 0);
+  const pct = totalPages ? ((translated / totalPages) * 100).toFixed(1) : '0.0';
+  const done = books.filter((b) => b.translated_pages >= b.page_count && b.page_count > 0);
+  const partial = books.filter((b) => b.translated_pages > 0 && b.translated_pages < b.page_count);
+  const pending = books.filter((b) => !b.translated_pages);
+  const rank = (b) => {
+    const i = P0_ORDER.indexOf(b.slug);
+    return i >= 0 ? i : 100;
+  };
+  const p0 = P0_ORDER.map((slug) => books.find((b) => b.slug === slug)).filter(Boolean);
+  const otherDone = [...done, ...partial].filter((b) => !P0_ORDER.includes(b.slug))
+    .sort((a, b) => b.translated_pages - a.translated_pages);
+  const pendingSorted = [...pending].sort((a, b) => a.subject.localeCompare(b.subject) || b.page_count - a.page_count);
+
+  const stats = `<div class="cn-nav-stats">
+    <div><strong>${translated}</strong> / ${totalPages} ${zh ? '页已中文化' : 'pages translated'} <em>${pct}%</em></div>
+    <div><strong>${done.length}</strong> ${zh ? '本全译' : 'complete'} · <strong>${partial.length}</strong> ${zh ? '本进行中' : 'in progress'} · <strong>${pending.length}</strong> ${zh ? '本待译' : 'pending'}</div>
+    <div class="cn-nav-links"><a href="#site">${zh ? '全站目录 →' : 'Site Directory →'}</a><a href="https://cnb.cool/kfc50/OpenStax-cn/" target="_blank" rel="noopener">CNB</a><a href="https://map9876.github.io/openstax-cn/" target="_blank" rel="noopener">GitHub Pages</a></div>
+  </div>`;
+
+  const group = (title, list, checked) => list.length
+    ? `<section class="cn-nav-group"><h3>${title} <span>${list.length}</span></h3>${list.map((b) => bookRow(b, catalog, lang, checked)).join('')}</section>`
+    : '';
+
+  return `<div class="cn-nav-wrap">
+    ${stats}
+    ${group(zh ? '✓ 已翻译 · 物理 / 化学 / 生物（优先）' : '✓ Translated · Physics / Chemistry / Biology (priority)', p0, true)}
+    ${group(zh ? '✓ 已翻译 · 其他教材' : '✓ Translated · Other Books', otherDone, true)}
+    ${group(zh ? '☐ 待翻译' : '☐ Pending', pendingSorted, false)}
+  </div>`;
 }
 
 export function renderChapterOrBook(toc, registry, book, ui, lang) {

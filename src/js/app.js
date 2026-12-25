@@ -48,7 +48,7 @@ async function loadRoute() {
 }
 
 function renderHomeView() {
-  main.innerHTML = renderHome(state.registry, state.ui, i18n.getLang());
+  main.innerHTML = renderHome(state.registry, state.ui, i18n.getLang(), state.catalog);
   $('#cn-book-title').textContent = 'OpenStax-cn';
   renderDrawerView();
 }

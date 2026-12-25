@@ -24,3 +24,11 @@ const dir = 'data/books/biology-2e/pages';
 const page = JSON.parse(read(path.join(dir, '3-3-lipids.json')));
 ok('3.3 Lipids 全段中文化', page.blocks.length > 0 && page.blocks.every((x) => x.zh && x.text_zh));
 if (bad) process.exit(1);
+
+const catalog = read('data/registry/site-catalog.json');
+ok('翻译导航高密度布局', /\.cn-nav-wrap/.test(css) && /\.cn-nav-chapters/.test(css) && /\.cn-nav-check/.test(css));
+ok('导航首页已翻译优先且分勾选态', /P0_ORDER/.test(read('src/modules/catalog.js'))
+  && /is-done/.test(read('src/modules/catalog.js')) && /☐/.test(read('src/modules/catalog.js'))
+  && /✓/.test(read('src/modules/catalog.js')));
+ok('导航首页读取 site-catalog 以展开章节', /renderHome\(state\.registry, state\.ui, i18n\.getLang\(\), state\.catalog\)/.test(app)
+  && catalog.includes('"physics"'));

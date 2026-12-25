@@ -68,3 +68,29 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-dir-book, .cn-dir-chapter { margin: 6px 0; padding: 4px 8px; border: 1px solid var(--cn-border, #eee); border-radius: 4px; }
 .cn-dir-book > summary, .cn-dir-chapter > summary { cursor: pointer; }
 .cn-dir-pages { display: flex; flex-wrap: wrap; gap: 4px 12px; padding: 6px 0 2px 14px; }
+
+/* 翻译导航首页：OpenStax REX 风格、紧凑高密度 */
+.cn-nav-wrap { max-width: 118rem; margin: 0 auto; }
+.cn-nav-stats { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 18px; background: var(--color-primary-gray-base, #5e6062); color: #fff; padding: 8px 12px; border-radius: 4px; font-size: 1.25rem; }
+.cn-nav-stats strong { font-size: 1.5rem; }
+.cn-nav-stats em { font-style: normal; font-weight: 700; margin-left: 4px; }
+.cn-nav-links { display: flex; gap: 12px; }
+.cn-nav-links a { color: #fff; text-decoration: underline; }
+.cn-nav-group { margin-top: 14px; }
+.cn-nav-group h3 { font-size: 1.4rem; margin: 0 0 5px; padding: 4px 8px; background: #f2f2f2; border-left: 3px solid var(--color-primary-gray-base, #5e6062); display: flex; justify-content: space-between; }
+.cn-nav-group h3 span { font-weight: 400; color: #767676; }
+.cn-nav-row { display: grid; grid-template-columns: 18px minmax(190px, 1.1fr) 110px 72px 56px; align-items: center; gap: 6px 10px; padding: 4px 8px; border-bottom: 1px solid #e8e8e8; font-size: 1.25rem; line-height: 1.35; }
+.cn-nav-row:hover { background: #f7fbfe; }
+.cn-nav-row:not(.is-done) { color: #767676; }
+.cn-nav-check { font-weight: 700; color: #2e7d32; text-align: center; }
+.cn-nav-row:not(.is-done) .cn-nav-check { color: #9e9e9e; }
+.cn-nav-title { color: var(--color-link, #027eb5); text-decoration: none; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cn-nav-title small { color: #767676; font-weight: 400; margin-left: 6px; }
+.cn-nav-subject { font-size: 1.1rem; color: #767676; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cn-nav-count { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.cn-nav-bar { display: block; height: 6px; background: #e8e8e8; border-radius: 3px; overflow: hidden; }
+.cn-nav-bar i { display: block; height: 100%; background: #4c9b39; }
+.cn-nav-chapters { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 3px 8px; font-size: 1.1rem; padding: 1px 0 3px; }
+.cn-nav-chip { color: #424242; text-decoration: none; white-space: nowrap; }
+.cn-nav-chip:hover { color: var(--color-link, #027eb5); text-decoration: underline; }
+@media (max-width: 700px) { .cn-nav-row { grid-template-columns: 18px 1fr 66px 42px; } .cn-nav-subject { display: none; } .cn-nav-bar { grid-column: 4; } }
