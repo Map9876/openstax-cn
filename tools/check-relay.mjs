@@ -70,6 +70,19 @@ const checks = [
   })()],
   ['无签发/监督脚本', !fs.existsSync('tools/dispatch-gate.mjs') && !fs.existsSync('tools/supervisor.mjs')
     && !fs.existsSync('docs/ops/supervisor.json')],
+  ['discover-site 拉取全站 CMS 书目并按批次去重', (() => {
+    const d = read('scripts/discover-site.mjs');
+    return d.includes('res.meta?.total_count') && d.includes('priorityOrder.has')
+      && d.includes('[...new Set(b.pages.map((p) => p.slug))]')
+      && !d.includes('const known = new Set(');
+  })()],
+  ['progress 按 (book,slug) 判完成并补齐目录缺口', (() => {
+    const p = read('tools/progress.mjs');
+    return p.includes('translated[b.book]?.length >= b.slugs.length')
+      && p.includes("data/registry/site-catalog.json")
+      && p.includes("source: 'catalog-gap'")
+      && p.includes('batches.issue = queue.issue');
+  })()],
   ['progress 只记账不唤醒 NPC', /check-data/.test(read('tools/progress.mjs'))
     && /translated_pages/.test(read('tools/progress.mjs'))
     && /saveJson\('docs\/ops\/queue\.json'/.test(read('tools/progress.mjs'))

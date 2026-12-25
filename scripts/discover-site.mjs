@@ -38,20 +38,25 @@ for (let offset = 0; offset < 300; offset += 20) {
   const res = fetchJson(`${cms}?type=books.Book&limit=20&offset=${offset}`);
   const chunk = res.items || [];
   items = items.concat(chunk);
-  if (chunk.length < 20) break;
+  if (items.length >= (res.meta?.total_count || 0) || chunk.length < 20) break;
 }
+// 物化生优先，其余按学科/字母序；retired 排除
+const priorityOrder = prioritySet();
+items = items.filter((x) => x.meta?.slug && x.book_state !== 'retired')
+  .sort((a, b) => {
+    const pa = priorityOrder.has(a.meta.slug) ? 0 : 1;
+    const pb = priorityOrder.has(b.meta.slug) ? 0 : 1;
+    if (pa !== pb) return pa - pb;
+    if (pa === 0) return [...priorityOrder].indexOf(a.meta.slug) - [...priorityOrder].indexOf(b.meta.slug);
+    return a.meta.slug.localeCompare(b.meta.slug);
+  });
 const existing = JSON.parse(fs.readFileSync('data/registry/books.json', 'utf8')).books || [];
 const bySlug = new Map(existing.map((b) => [b.slug, b]));
 
 // 2. 每本书的 REX 树：slug、标题、章、单元、页数，站点自己的目录主页
 let books = [];
-let targets = items.filter((x) => x.meta?.slug && x.book_state !== 'retired');
-if (!all) {
-  const priority = new Set(['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology']);
-  const core = targets.filter((x) => priority.has(x.meta.slug));
-  const more = targets.filter((x) => !priority.has(x.meta.slug) && /math|science|statistics/i.test(x.meta.slug)).slice(0, 6);
-  targets = [...core, ...more];
-}
+let targets = items;
+if (!all) targets = targets.slice(0, 8);
 if (limitBooks) targets = targets.slice(0, limitBooks);
 
 for (const it of targets) {
@@ -135,31 +140,26 @@ for (const x of existingBatches) {
   if (!covered.has(x.book)) covered.set(x.book, new Set());
   for (const s of x.slugs) covered.get(x.book).add(s);
 }
-const known = new Set(existingBatches.map((b) => b.book + '/' + b.slugs.join(',')));
 const queue = JSON.parse(fs.readFileSync('docs/ops/queue.json', 'utf8'));
 const newBatches = [];
 for (const b of books) {
   const existingSlugs = covered.get(b.slug) || new Set();
-  const todo = b.pages.map((p) => p.slug).filter((s) => !existingSlugs.has(s));
-  const chunked = [];
-  for (let i = 0; i < todo.length; i += batchSize) chunked.push(todo.slice(i, i + batchSize));
-  // 末批不足 batch_size 时用本书已覆盖页补齐，保证调度器批次大小恒定且不漏页
-  const pool = [...(existingSlugs || []), ...todo];
-  for (let i = 0; i < chunked.length; i++) {
-    let slugs = chunked[i];
-    if (slugs.length < batchSize) {
-      const pad = pool.filter((x) => !slugs.includes(x)).slice(0, batchSize - slugs.length);
-      slugs = slugs.concat(pad);
-      while (slugs.length < batchSize) slugs.push(todo[slugs.length % todo.length]);
-    }
-    const key = b.slug + '/' + slugs.join(',');
-    if (known.has(key)) continue;
-    known.add(key);
+  const todo = [...new Set(b.pages.map((p) => p.slug))].filter((s) => !existingSlugs.has(s));
+  for (let i = 0; i < todo.length; i += batchSize) {
     newBatches.push({
-      id: 'S' + String(newBatches.length + 1).padStart(3, '0'),
-      book: b.slug, slugs, issue: queue.issue, state: 'pending', source: 'site-discovery'
+      id: `D${String(batchSize).padStart(2, '0')}-` + String(newBatches.length + 1).padStart(3, '0'),
+      book: b.slug, slugs: todo.slice(i, i + batchSize),
+      issue: queue.issue, state: 'pending', source: 'site-discovery'
     });
   }
+}
+// 末批不足 batch_size 时用本书已覆盖页补齐，保证调度器批次大小恒定
+for (const batch of newBatches) {
+  if (batch.slugs.length >= batchSize) continue;
+  const pad = [...(covered.get(batch.book) || [])].filter((x) => !batch.slugs.includes(x))
+    .slice(0, batchSize - batch.slugs.length);
+  batch.slugs = batch.slugs.concat(pad);
+  while (batch.slugs.length < batchSize) batch.slugs.push(batch.slugs[batch.slugs.length % batch.slugs.length]);
 }
 batches.pending = [...(batches.pending || []), ...newBatches];
 if (!dryRun) fs.writeFileSync('docs/ops/batches.json', JSON.stringify(batches, null, 2) + '\n');

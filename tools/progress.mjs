@@ -57,24 +57,12 @@ for (const b of registry.books) {
 }
 saveJson(registryPath, registry);
 
-// 记账前先对齐 registry/toc 计数（auto-merge 未改数字段，以译文层为准）
-for (const b of registry.books) {
-  const trPath = `data/translations/${b.slug}`;
-  const trFiles = fs.existsSync(trPath) ? fs.readdirSync(trPath).filter((f) => f.endsWith('.json')) : [];
-  const tocPath = `data/books/${b.slug}/toc.json`;
-  const toc = json(tocPath);
-  b.translated_pages = trFiles.length;
-  toc.translated_pages = trFiles.length;
-  saveJson(tocPath, toc);
-}
-saveJson(registryPath, registry);
-
 for (const script of ['check-data', 'check-plan-docs', 'check-relay', 'check-site', 'check-site-catalog']) {
   run('node', [`tools/${script}.mjs`]);
 }
 
 const batches = json('docs/ops/batches.json');
-const done = (b) => b.slugs.every((s) => translated[b.book]?.includes(s));
+const done = (b) => translated[b.book]?.length >= b.slugs.length && b.slugs.every((s) => translated[b.book].includes(s));
 for (const b of batches.pending || []) {
   if (done(b)) {
     b.state = 'completed';
@@ -125,6 +113,40 @@ if (call) {
   const openList = list(call('GET', 'issues?state=open&page_size=50'), 'data') || [];
   const marker = `承接自 #${queue.issue}`;
   const fresh = openList.find((x) => (x.body || '').includes(marker));
+  // 目录页有缺口但队列为空时，仅补建 pending 批次，不新建/关闭承接 Issue
+  const catalog = json('data/registry/site-catalog.json');
+  const planned = new Set([...(batches.completed || []), ...(batches.pending || [])]
+    .flatMap((x) => x.slugs.map((s) => x.book + '/' + s)));
+  const missing = catalog.books.flatMap((bk) => bk.pages
+    .map((p) => bk.slug + '/' + p.slug).filter((s) => !planned.has(s)));
+  if (!next && missing.length) {
+    const byBook = new Map();
+    for (const key of missing) {
+      const [book, slug] = key.split('/');
+      if (!byBook.has(book)) byBook.set(book, []);
+      byBook.get(book).push(slug);
+    }
+    const filled = [];
+    for (const [book, slugs] of byBook) {
+      for (let i = 0; i < slugs.length; i += cfg.batch_size) {
+        const chunk = slugs.slice(i, i + cfg.batch_size);
+        const pad = [...(translated[book] || [])].filter((x) => !chunk.includes(x))
+          .slice(0, cfg.batch_size - chunk.length);
+        while (chunk.length + pad.length < cfg.batch_size) pad.push(chunk[pad.length % chunk.length]);
+        filled.push({ id: 'G' + Date.now().toString(36).toUpperCase() + '-' + String(filled.length + 1).padStart(3, '0'), book,
+          slugs: chunk.concat(pad), issue: queue.issue, state: 'pending', source: 'catalog-gap' });
+      }
+    }
+    batches.issue = queue.issue;
+    batches.pending = filled;
+    batches.current = filled[0]?.id || null;
+    queue.current = batches.current;
+    saveJson('docs/ops/queue.json', queue);
+    saveJson('docs/ops/batches.json', batches);
+    persistState();
+    console.log(`progress: refilled ${filled.length} batches from catalog gap (${missing.length} pages)`);
+  }
+
   if (fresh && Number(fresh.number) !== Number(queue.issue)) {
     const old = Number(queue.issue);
     queue.issue = Number(fresh.number);
