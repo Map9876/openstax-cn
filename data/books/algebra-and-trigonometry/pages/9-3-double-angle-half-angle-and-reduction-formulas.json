@@ -1,0 +1,727 @@
+{
+  "book": "algebra-and-trigonometry",
+  "slug": "9-3-double-angle-half-angle-and-reduction-formulas",
+  "title": {
+    "en": "9.3 Double-Angle, Half-Angle, and Reduction Formulas",
+    "zh": "9.3 二倍角、半角与降幂公式"
+  },
+  "chapter": "",
+  "chapter_title": "9 Trigonometric Identities and Equations",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry/pages/9-3-double-angle-half-angle-and-reduction-formulas",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-9-3-double-angle-half-angle-and-reduction-formulas",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">9.3 Double-Angle, Half-Angle, and Reduction Formulas</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">9.3 二倍角、半角与降幂公式</span></h2>",
+      "text_en": " 9.3 Double-Angle, Half-Angle, and Reduction Formulas",
+      "text_zh": "9.3 二倍角、半角与降幂公式"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "ul",
+      "en": "<ul><li>Use double-angle formulas to find exact values.</li><li>Use double-angle formulas to verify identities.</li><li>Use reduction formulas to simplify an expression.</li><li>Use half-angle formulas to find exact values.</li></ul>",
+      "zh": "利用二倍角公式求精确值。利用二倍角公式验证恒等式。利用降幂公式化简表达式。利用半角公式求精确值。",
+      "text_en": "Use double-angle formulas to find exact values. Use double-angle formulas to verify identities. Use reduction formulas to simplify an expression. Use half-angle formulas to find exact values.",
+      "text_zh": "利用二倍角公式求精确值。利用二倍角公式验证恒等式。利用降幂公式化简表达式。利用半角公式求精确值。"
+    },
+    {
+      "id": "page_147570d3-ebb8-45fa-83a2-15666c91072b_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_147570d3-ebb8-45fa-83a2-15666c91072b_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">9.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Double-Angle, Half-Angle, and Reduction Formulas</span></h2>",
+      "zh": "9.3 二倍角、半角与降幂公式",
+      "text_en": "9.3 Double-Angle, Half-Angle, and Reduction Formulas",
+      "text_zh": "9.3 二倍角、半角与降幂公式"
+    },
+    {
+      "id": "Figure_07_03_001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"Figure_07_03_001\"><figure data-id=\"Figure_07_03_001\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id2526438\" data-alt=\"Picture of two bicycle ramps, one with a steep slope and one with a gentle slope.\">\n      <button type=\"button\" aria-label=\"Click to enlarge image of Picture of two bicycle ramps, one with a steep slope and one with a gentle slope.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4fdd0ab05085a873936e9a70c72311ee137a9fb8\" data-media-type=\"image/jpg\" alt=\"Picture of two bicycle ramps, one with a steep slope and one with a gentle slope.\" width=\"979\" height=\"287\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4fdd0ab05085a873936e9a70c72311ee137a9fb8\"></button>\n    </span>\n\n  <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">1</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Bicycle ramps for advanced riders have a steeper incline than those designed for novices.</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"Figure_07_03_001\"><figure data-id=\"Figure_07_03_001\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id2526438\" data-alt=\"Picture of two bicycle ramps, one with a steep slope and one with a gentle slope.\"><button type=\"button\" aria-label=\"Click to enlarge image of Picture of two bicycle ramps, one with a steep slope and one with a gentle slope.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4fdd0ab05085a873936e9a70c72311ee137a9fb8\" data-media-type=\"image/jpg\" alt=\"Picture of two bicycle ramps, one with a steep slope and one with a gentle slope.\" width=\"979\" height=\"287\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4fdd0ab05085a873936e9a70c72311ee137a9fb8\"></button></span><figcaption class=\"os-caption-container\"><span class=\"os-title-label\">图</span><span class=\"os-number\"></span><span class=\"os-divider\"></span><span class=\"os-caption\">Bicycle ramps 对于 advanced riders 有 steeper incline 比 那些 designed 对于 novices.</span></figcaption></figure></div>",
+      "text_en": "Figure 1 Bicycle ramps for advanced riders have a steeper incline than those designed for novices.",
+      "text_zh": "图 Bicycle ramps 对于 advanced riders 有 steeper incline 比 那些 designed 对于 novices."
+    },
+    {
+      "id": "fs-id1368511",
+      "tag": "p",
+      "en": "<p id=\"fs-id1368511\">Bicycle ramps made for competition (see <a href=\"9-3-double-angle-half-angle-and-reduction-formulas#Figure_07_03_001\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">Figure 1</a>) must vary in height depending on the skill level of the competitors. For advanced competitors, the angle formed by the ramp and the ground should be <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n    <mrow>\n      <mi>θ</mi>\n    </mrow>\n  </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n      <mi>θ</mi>\n    </mrow></annotation-xml></semantics></math></span> such that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n    <mrow>\n      <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n        <mn>5</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>.</mo>\n    </mrow>\n  </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n      <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n        <mn>5</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>.</mo>\n    </mrow></annotation-xml></semantics></math></span> The angle is divided in half for novices. What is the steepness of the ramp for novices? In this section, we will investigate three additional categories of identities that we can use to answer questions such as this one.</p>",
+      "zh": "<p id=\"fs-id1368511\">Bicycle ramps made 对于 competition (see<a href=\"9-3-double-angle-half-angle-and-reduction-formulas#Figure_07_03_001\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">图 1</a>) 必须 vary 在 高度 depending 在 skill level 的 competitors。对于 advanced competitors，角 formed 由 ramp 与 ground 应 为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n    <mrow>\n      <mi>θ</mi>\n    </mrow>\n  </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n      <mi>θ</mi>\n    </mrow></annotation-xml></semantics></math></span>使得<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n    <mrow>\n      <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n        <mn>5</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>.</mo>\n    </mrow>\n  </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n      <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n        <mn>5</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>.</mo>\n    </mrow></annotation-xml></semantics></math></span>角 是 divided 在 half 对于 novices。什么 是 steepness 的 ramp 对于 novices? 在 此 节，我们 将 investigate 三个 更多 categories 的 恒等式 使得 我们 可以 使用 到 answer questions such 作为 此 一个.</p>",
+      "text_en": "Bicycle ramps made for competition (see Figure 1 ) must vary in height depending on the skill level of the competitors. For advanced competitors, the angle formed by the ramp and the ground should be θ θ such that tan θ = 5 3 . tan θ = 5 3 . The angle is divided in half for novices. What is the steepness of the ramp for novices? In this section, we will investigate three additional categories of identities that we can use to answer questions such as this one.",
+      "text_zh": "Bicycle ramps made 对于 competition (see 图 1 ) 必须 vary 在 高度 depending 在 skill level 的 competitors。对于 advanced competitors，角 formed 由 ramp 与 ground 应 为 θ θ 使得 tan θ = 5 3 . tan θ = 5 3 . 角 是 divided 在 half 对于 novices。什么 是 steepness 的 ramp 对于 novices? 在 此 节，我们 将 investigate 三个 更多 categories 的 恒等式 使得 我们 可以 使用 到 answer questions such 作为 此 一个."
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Double-Angle Formulas to Find Exact Values</h3>",
+      "zh": "<h3 data-type=\"title\">使用 二倍角公式 到 求 精确值</h3>",
+      "text_en": "Using Double-Angle Formulas to Find Exact Values",
+      "text_zh": "使用 二倍角公式 到 求 精确值"
+    },
+    {
+      "id": "fs-id1902399",
+      "tag": "p",
+      "en": "<p id=\"fs-id1902399\">In the previous section, we used addition and subtraction formulas for trigonometric functions. Now, we take another look at those same formulas. The <span data-type=\"term\" class=\"no-emphasis\" id=\"term551\" group-by=\"d\">double-angle formulas</span> are a special case of the sum formulas, where <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span> Deriving the double-angle formula for sine begins with the sum formula,</p>",
+      "zh": "<p id=\"fs-id1902399\">在 previous 节，我们 used addition 与 subtraction 公式 对于 三角函数。现在，我们 take 另一 查看 在 那些 相同 公式。<span data-type=\"term\" class=\"no-emphasis\" id=\"term551\" group-by=\"d\">二倍角公式</span>是 special 情形 的 和 公式，其中<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span>Deriving 二倍角 公式 对于 正弦 begins 用 和 公式,</p>",
+      "text_en": "In the previous section, we used addition and subtraction formulas for trigonometric functions. Now, we take another look at those same formulas. The double-angle formulas are a special case of the sum formulas, where α = β . α = β . Deriving the double-angle formula for sine begins with the sum formula,",
+      "text_zh": "在 previous 节，我们 used addition 与 subtraction 公式 对于 三角函数。现在，我们 take 另一 查看 在 那些 相同 公式。 二倍角公式 是 special 情形 的 和 公式，其中 α = β . α = β . Deriving 二倍角 公式 对于 正弦 begins 用 和 公式,"
+    },
+    {
+      "id": "fs-id1017955",
+      "tag": "p",
+      "en": "<p id=\"fs-id1017955\">If we let <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> then we have</p>",
+      "zh": "<p id=\"fs-id1017955\">若 我们 设<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span>然后 我们 有</p>",
+      "text_en": "If we let α = β = θ , α = β = θ , then we have",
+      "text_zh": "若 我们 设 α = β = θ , α = β = θ , 然后 我们 有"
+    },
+    {
+      "id": "fs-id1691770",
+      "tag": "p",
+      "en": "<p id=\"fs-id1691770\">Deriving the double-angle for cosine gives us three options. First, starting from the sum formula, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mi>α</mi><mo>+</mo><mi>β</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>−</mo><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mi>α</mi><mo>+</mo><mi>β</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>−</mo><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> and letting <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> we have</p>",
+      "zh": "<p id=\"fs-id1691770\">Deriving 二倍角 对于 余弦 gives us 三个 options。第一，starting 从 和 公式,<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mi>α</mi><mo>+</mo><mi>β</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>−</mo><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mi>α</mi><mo>+</mo><mi>β</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>−</mo><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mspace width=\"0.3em\"></mspace><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>β</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span>与 letting<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi><mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span>我们 有</p>",
+      "text_en": "Deriving the double-angle for cosine gives us three options. First, starting from the sum formula, cos ( α + β ) = cos α cos β − sin α sin β , cos ( α + β ) = cos α cos β − sin α sin β , and letting α = β = θ , α = β = θ , we have",
+      "text_zh": "Deriving 二倍角 对于 余弦 gives us 三个 options。第一，starting 从 和 公式, cos ( α + β ) = cos α cos β − sin α sin β , cos ( α + β ) = cos α cos β − sin α sin β , 与 letting α = β = θ , α = β = θ , 我们 有"
+    },
+    {
+      "id": "fs-id1679855",
+      "tag": "p",
+      "en": "<p id=\"fs-id1679855\">Using the Pythagorean properties, we can expand this double-angle formula for cosine and get two more variations. The first variation is:</p>",
+      "zh": "<p id=\"fs-id1679855\">使用 Pythagorean 性质，我们 可以 展开 此 二倍角 公式 对于 余弦 与 get 两个 更多 variations。第一 variation 是:</p>",
+      "text_en": "Using the Pythagorean properties, we can expand this double-angle formula for cosine and get two more variations. The first variation is:",
+      "text_zh": "使用 Pythagorean 性质，我们 可以 展开 此 二倍角 公式 对于 余弦 与 get 两个 更多 variations。第一 variation 是:"
+    },
+    {
+      "id": "fs-id1874226",
+      "tag": "p",
+      "en": "<p id=\"fs-id1874226\">The second variation is:</p>",
+      "zh": "<p id=\"fs-id1874226\">第二 variation 是:</p>",
+      "text_en": "The second variation is:",
+      "text_zh": "第二 variation 是:"
+    },
+    {
+      "id": "fs-id1541852",
+      "tag": "p",
+      "en": "<p id=\"fs-id1541852\">Similarly, to derive the double-angle formula for tangent, replacing <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi>\n      </mrow></annotation-xml></semantics></math></span> in the sum formula gives</p>",
+      "zh": "<p id=\"fs-id1541852\">Similarly，到 推导 二倍角 公式 对于 正切，replacing<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>α</mi><mo>=</mo><mi>β</mi><mo>=</mo><mi>θ</mi>\n      </mrow></annotation-xml></semantics></math></span>在 和 公式 gives</p>",
+      "text_en": "Similarly, to derive the double-angle formula for tangent, replacing α = β = θ α = β = θ in the sum formula gives",
+      "text_zh": "Similarly，到 推导 二倍角 公式 对于 正切，replacing α = β = θ α = β = θ 在 和 公式 gives"
+    },
+    {
+      "id": "fs-id1681037",
+      "tag": "p",
+      "en": "<p id=\"fs-id1681037\">The <span data-type=\"term\" id=\"term552\" group-by=\"d\">double-angle formulas</span> are summarized as follows:</p>",
+      "zh": "<p id=\"fs-id1681037\"><span data-type=\"term\" id=\"term552\" group-by=\"d\">二倍角公式</span>是 summarized 作为 follows:</p>",
+      "text_en": "The double-angle formulas are summarized as follows:",
+      "text_zh": "二倍角公式 是 summarized 作为 follows:"
+    },
+    {
+      "id": "fs-id1342627",
+      "tag": "p",
+      "en": "<p id=\"fs-id1342627\"><strong>Given the tangent of an angle and the quadrant in which it is located, use the double-angle formulas to find the exact value.\n      </strong></p>",
+      "zh": "<p id=\"fs-id1342627\"><strong>已知 正切 的 角 与 象限 在 其中 它 是 located，使用 二倍角公式 到 求 精确值.</strong></p>",
+      "text_en": "Given the tangent of an angle and the quadrant in which it is located, use the double-angle formulas to find the exact value.",
+      "text_zh": "已知 正切 的 角 与 象限 在 其中 它 是 located，使用 二倍角公式 到 求 精确值."
+    },
+    {
+      "id": "fs-id2248451",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id2248451\" type=\"1\">\n        <li>Draw a triangle to reflect the given information.</li>\n      <li>Determine the correct double-angle formula.</li>\n      <li>Substitute values into the formula based on the triangle.</li>\n      <li>Simplify.</li></ol>",
+      "zh": "<ol id=\"fs-id2248451\" type=\"1\"><li>画 三角形 到 reflect 已知 information.</li><li>确定 correct 二倍角 公式.</li><li>代入 值 化为 公式 based 在 三角形.</li><li>化简.</li></ol>",
+      "text_en": "Draw a triangle to reflect the given information. Determine the correct double-angle formula. Substitute values into the formula based on the triangle. Simplify.",
+      "text_zh": "画 三角形 到 reflect 已知 information. 确定 correct 二倍角 公式. 代入 值 化为 公式 based 在 三角形. 化简."
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using a Double-Angle Formula to Find the Exact Value Involving Tangent</h4>",
+      "zh": "<h4 data-type=\"title\">使用 二倍角 公式 到 求 精确值 涉及 正切</h4>",
+      "text_en": "Using a Double-Angle Formula to Find the Exact Value Involving Tangent",
+      "text_zh": "使用 二倍角 公式 到 求 精确值 涉及 正切"
+    },
+    {
+      "id": "fs-id1491583",
+      "tag": "p",
+      "en": "<p id=\"fs-id1491583\">Given that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mo>−</mo><mfrac>\n                <mn>3</mn>\n                <mn>4</mn>\n              </mfrac>\n\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mo>−</mo><mfrac>\n                <mn>3</mn>\n                <mn>4</mn>\n              </mfrac>\n\n            </mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mi>θ</mi>\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mi>θ</mi>\n            </mrow></annotation-xml></semantics></math></span> is in quadrant II, find the following:</p>",
+      "zh": "<p id=\"fs-id1491583\">已知 使得<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mo>−</mo><mfrac>\n                <mn>3</mn>\n                <mn>4</mn>\n              </mfrac>\n\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>=</mo><mo>−</mo><mfrac>\n                <mn>3</mn>\n                <mn>4</mn>\n              </mfrac>\n\n            </mrow></annotation-xml></semantics></math></span>与<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mi>θ</mi>\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mi>θ</mi>\n            </mrow></annotation-xml></semantics></math></span>是 在 象限 II，求 下列:</p>",
+      "text_en": "Given that tan θ = − 3 4 tan θ = − 3 4 and θ θ is in quadrant II, find the following:",
+      "text_zh": "已知 使得 tan θ = − 3 4 tan θ = − 3 4 与 θ θ 是 在 象限 II，求 下列:"
+    },
+    {
+      "id": "fs-id2182373",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id2182373\" type=\"1\" class=\"circled\">\n           <li><span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n             <mrow>\n               <mi>sin</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow>\n           </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n               <mi>sin</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow></annotation-xml></semantics></math>\n           </li>\n           <li><span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n             <mrow>\n               <mi>cos</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow>\n           </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n               <mi>cos</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow></annotation-xml></semantics></math>\n           </li>\n           <li><span class=\"token\">ⓒ</span> <math display=\"inline\"><semantics><mrow>\n             <mrow>\n               <mi>tan</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow>\n           </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n               <mi>tan</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow></annotation-xml></semantics></math>\n           </li></ol>",
+      "zh": "<ol id=\"fs-id2182373\" type=\"1\" class=\"circled\"><li><span class=\"token\"></span><math display=\"inline\"><semantics><mrow>\n             <mrow>\n               <mi>sin</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow>\n           </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n               <mi>sin</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow></annotation-xml></semantics></math></li><li><span class=\"token\"></span><math display=\"inline\"><semantics><mrow>\n             <mrow>\n               <mi>cos</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow>\n           </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n               <mi>cos</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow></annotation-xml></semantics></math></li><li><span class=\"token\"></span><math display=\"inline\"><semantics><mrow>\n             <mrow>\n               <mi>tan</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow>\n           </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n               <mi>tan</mi><mrow><mo>(</mo>\n                 <mrow>\n                   <mn>2</mn><mi>θ</mi>\n                 </mrow>\n                 <mo>)</mo></mrow>\n             </mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "ⓐ sin ( 2 θ ) sin ( 2 θ ) ⓑ cos ( 2 θ ) cos ( 2 θ ) ⓒ tan ( 2 θ ) tan ( 2 θ )",
+      "text_zh": "sin ( 2 θ ) sin ( 2 θ ) cos ( 2 θ ) cos ( 2 θ ) tan ( 2 θ ) tan ( 2 θ )"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Double-Angle Formula for Cosine without Exact Values</h4>",
+      "zh": "<h4 data-type=\"title\">使用 二倍角 公式 对于 余弦 不 精确值</h4>",
+      "text_en": "Using the Double-Angle Formula for Cosine without Exact Values",
+      "text_zh": "使用 二倍角 公式 对于 余弦 不 精确值"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "解",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "分析",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Double-Angle Formulas to Verify Identities</h3>",
+      "zh": "<h3 data-type=\"title\">使用 二倍角公式 到 验证 恒等式</h3>",
+      "text_en": "Using Double-Angle Formulas to Verify Identities",
+      "text_zh": "使用 二倍角公式 到 验证 恒等式"
+    },
+    {
+      "id": "fs-id1313018",
+      "tag": "p",
+      "en": "<p id=\"fs-id1313018\">Establishing identities using the double-angle formulas is performed using the same steps we used to derive the sum and difference formulas. Choose the more complicated side of the equation and rewrite it until it matches the other side.</p>",
+      "zh": "<p id=\"fs-id1313018\">Establishing 恒等式 使用 二倍角公式 是 performed 使用 相同 步骤 我们 used 到 推导 和角与差角公式。Choose 更多 complicated 边 的 方程 与 改写 它 until 它 matches 其他 边.</p>",
+      "text_en": "Establishing identities using the double-angle formulas is performed using the same steps we used to derive the sum and difference formulas. Choose the more complicated side of the equation and rewrite it until it matches the other side.",
+      "text_zh": "Establishing 恒等式 使用 二倍角公式 是 performed 使用 相同 步骤 我们 used 到 推导 和角与差角公式。Choose 更多 complicated 边 的 方程 与 改写 它 until 它 matches 其他 边."
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Double-Angle Formulas to Verify an Identity</h4>",
+      "zh": "<h4 data-type=\"title\">使用 二倍角公式 到 验证 恒等式</h4>",
+      "text_en": "Using the Double-Angle Formulas to Verify an Identity",
+      "text_zh": "使用 二倍角公式 到 验证 恒等式"
+    },
+    {
+      "id": "fs-id2067948",
+      "tag": "p",
+      "en": "<p id=\"fs-id2067948\">Verify the following identity using double-angle formulas:</p>",
+      "zh": "<p id=\"fs-id2067948\">验证 下列 恒等式 使用 二倍角公式:</p>",
+      "text_en": "Verify the following identity using double-angle formulas:",
+      "text_zh": "验证 下列 恒等式 使用 二倍角公式:"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "解",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id2208344",
+      "tag": "p",
+      "en": "<p id=\"fs-id2208344\">We will work on the right side of the equal sign and rewrite the expression until it matches the left side.</p>",
+      "zh": "<p id=\"fs-id2208344\">我们 将 处理 在 右 边 的 等于 sign 与 改写 表达式 until 它 matches 左 边.</p>",
+      "text_en": "We will work on the right side of the equal sign and rewrite the expression until it matches the left side.",
+      "text_zh": "我们 将 处理 在 右 边 的 等于 sign 与 改写 表达式 until 它 matches 左 边."
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "分析",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1351871",
+      "tag": "p",
+      "en": "<p id=\"fs-id1351871\">This process is not complicated, as long as we recall the perfect square formula from algebra:</p>",
+      "zh": "<p id=\"fs-id1351871\">此 process 是 不 complicated，作为 long 作为 我们 回顾 perfect square 公式 从 代数:</p>",
+      "text_en": "This process is not complicated, as long as we recall the perfect square formula from algebra:",
+      "text_zh": "此 process 是 不 complicated，作为 long 作为 我们 回顾 perfect square 公式 从 代数:"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verifying a Double-Angle Identity for Tangent</h4>",
+      "zh": "<h4 data-type=\"title\">验证 二倍角 恒等式 对于 正切</h4>",
+      "text_en": "Verifying a Double-Angle Identity for Tangent",
+      "text_zh": "验证 二倍角 恒等式 对于 正切"
+    },
+    {
+      "id": "fs-id1319888",
+      "tag": "p",
+      "en": "<p id=\"fs-id1319888\">Verify the identity:</p>",
+      "zh": "<p id=\"fs-id1319888\">验证 恒等式:</p>",
+      "text_en": "Verify the identity:",
+      "text_zh": "验证 恒等式:"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "解",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1333908",
+      "tag": "p",
+      "en": "<p id=\"fs-id1333908\">In this case, we will work with the left side of the equation and simplify or rewrite until it equals the right side of the equation.</p>",
+      "zh": "<p id=\"fs-id1333908\">在 此 情形，我们 将 处理 用 左 边 的 方程 与 化简 或 改写 until 它 equals 右 边 的 方程.</p>",
+      "text_en": "In this case, we will work with the left side of the equation and simplify or rewrite until it equals the right side of the equation.",
+      "text_zh": "在 此 情形，我们 将 处理 用 左 边 的 方程 与 化简 或 改写 until 它 equals 右 边 的 方程."
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "分析",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1302366",
+      "tag": "p",
+      "en": "<p id=\"fs-id1302366\">Here is a case where the more complicated side of the initial equation appeared on the right, but we chose to work the left side. However, if we had chosen the left side to rewrite, we would have been working backwards to arrive at the equivalency. For example, suppose that we wanted to show</p>",
+      "zh": "<p id=\"fs-id1302366\">Here 是 情形 其中 更多 complicated 边 的 初始 方程 appeared 在 右，但 我们 chose 到 处理 左 边。然而，若 我们 有 chosen 左 边 到 改写，我们 将 有 为 working backwards 到 arrive 在 equivalency。对于 例，假设 使得 我们 wanted 到 证明</p>",
+      "text_en": "Here is a case where the more complicated side of the initial equation appeared on the right, but we chose to work the left side. However, if we had chosen the left side to rewrite, we would have been working backwards to arrive at the equivalency. For example, suppose that we wanted to show",
+      "text_zh": "Here 是 情形 其中 更多 complicated 边 的 初始 方程 appeared 在 右，但 我们 chose 到 处理 左 边。然而，若 我们 有 chosen 左 边 到 改写，我们 将 有 为 working backwards 到 arrive 在 equivalency。对于 例，假设 使得 我们 wanted 到 证明"
+    },
+    {
+      "id": "fs-id1493924",
+      "tag": "p",
+      "en": "<p id=\"fs-id1493924\">Let’s work on the right side.</p>",
+      "zh": "<p id=\"fs-id1493924\">设’s 处理 在 右 边.</p>",
+      "text_en": "Let’s work on the right side.",
+      "text_zh": "设’s 处理 在 右 边."
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Use Reduction Formulas to Simplify an Expression</h3>",
+      "zh": "<h3 data-type=\"title\">使用 降幂公式 到 化简 表达式</h3>",
+      "text_en": "Use Reduction Formulas to Simplify an Expression",
+      "text_zh": "使用 降幂公式 到 化简 表达式"
+    },
+    {
+      "id": "fs-id1357641",
+      "tag": "p",
+      "en": "<p id=\"fs-id1357641\">The double-angle formulas can be used to derive the <span data-type=\"term\" class=\"no-emphasis\" id=\"term554\" group-by=\"r\">reduction formulas</span>, which are formulas we can use to reduce the power of a given expression involving even powers of sine or cosine. They allow us to rewrite the even powers of sine or cosine in terms of the first power of cosine. These formulas are especially important in higher-level math courses, calculus in particular. Also called the power-reducing formulas, three identities are included and are easily derived from the double-angle formulas.</p>",
+      "zh": "<p id=\"fs-id1357641\">二倍角公式 可以 为 used 到 推导<span data-type=\"term\" class=\"no-emphasis\" id=\"term554\" group-by=\"r\">降幂公式</span>其中 是 公式 我们 可以 使用 到 约简 幂 的 已知 表达式 涉及 偶 powers 的 正弦 或 余弦。它们 allow us 到 改写 偶 powers 的 正弦 或 余弦 用…表示 第一 幂 的 余弦。这些 公式 是 especially important 在 higher-level math courses，calculus 在 particular。也 called 降幂公式，三个 恒等式 是 included 与 是 easily 推导得出 从 二倍角公式.</p>",
+      "text_en": "The double-angle formulas can be used to derive the reduction formulas , which are formulas we can use to reduce the power of a given expression involving even powers of sine or cosine. They allow us to rewrite the even powers of sine or cosine in terms of the first power of cosine. These formulas are especially important in higher-level math courses, calculus in particular. Also called the power-reducing formulas, three identities are included and are easily derived from the double-angle formulas.",
+      "text_zh": "二倍角公式 可以 为 used 到 推导 降幂公式 其中 是 公式 我们 可以 使用 到 约简 幂 的 已知 表达式 涉及 偶 powers 的 正弦 或 余弦。它们 allow us 到 改写 偶 powers 的 正弦 或 余弦 用…表示 第一 幂 的 余弦。这些 公式 是 especially important 在 higher-level math courses，calculus 在 particular。也 called 降幂公式，三个 恒等式 是 included 与 是 easily 推导得出 从 二倍角公式."
+    },
+    {
+      "id": "fs-id2467783",
+      "tag": "p",
+      "en": "<p id=\"fs-id2467783\">We can use two of the three double-angle formulas for cosine to derive the reduction formulas for sine and cosine. Let’s begin with <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>sin</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>sin</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span> Solve for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <msup>\n          <mrow>\n            <mi>sin</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <msup>\n          <mrow>\n            <mi>sin</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id2467783\">我们 可以 使用 两个 的 三个 二倍角公式 对于 余弦 到 推导 降幂公式 对于 正弦 与 余弦。设’s 开始 用<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>sin</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>sin</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span>解 对于<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <msup>\n          <mrow>\n            <mi>sin</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <msup>\n          <mrow>\n            <mi>sin</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "We can use two of the three double-angle formulas for cosine to derive the reduction formulas for sine and cosine. Let’s begin with cos ( 2 θ ) = 1 − 2 sin 2 θ . cos ( 2 θ ) = 1 − 2 sin 2 θ . Solve for sin 2 θ : sin 2 θ :",
+      "text_zh": "我们 可以 使用 两个 的 三个 二倍角公式 对于 余弦 到 推导 降幂公式 对于 正弦 与 余弦。设’s 开始 用 cos ( 2 θ ) = 1 − 2 sin 2 θ . cos ( 2 θ ) = 1 − 2 sin 2 θ . 解 对于 sin 2 θ : sin 2 θ :"
+    },
+    {
+      "id": "fs-id2448468",
+      "tag": "p",
+      "en": "<p id=\"fs-id2448468\">Next, we use the formula <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>cos</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>−</mo><mn>1.</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>cos</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>−</mo><mn>1.</mn>\n      </mrow></annotation-xml></semantics></math></span> Solve for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <msup>\n          <mrow>\n            <mi>cos</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <msup>\n          <mrow>\n            <mi>cos</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id2448468\">下一步，我们 使用 公式<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>cos</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>−</mo><mn>1.</mn>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>cos</mi><mrow><mo>(</mo>\n          <mrow>\n            <mn>2</mn><mi>θ</mi>\n          </mrow>\n          <mo>)</mo></mrow><mo>=</mo><mn>2</mn><mspace width=\"0.3em\"></mspace><msup>\n            <mrow>\n              <mi>cos</mi>\n            </mrow>\n            <mn>2</mn>\n          </msup>\n        <mi>θ</mi><mo>−</mo><mn>1.</mn>\n      </mrow></annotation-xml></semantics></math></span>解 对于<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <msup>\n          <mrow>\n            <mi>cos</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <msup>\n          <mrow>\n            <mi>cos</mi>\n          </mrow>\n          <mn>2</mn>\n        </msup>\n        <mi>θ</mi><mo>:</mo>\n      </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Next, we use the formula cos ( 2 θ ) = 2 cos 2 θ − 1. cos ( 2 θ ) = 2 cos 2 θ − 1. Solve for cos 2 θ : cos 2 θ :",
+      "text_zh": "下一步，我们 使用 公式 cos ( 2 θ ) = 2 cos 2 θ − 1. cos ( 2 θ ) = 2 cos 2 θ − 1. 解 对于 cos 2 θ : cos 2 θ :"
+    },
+    {
+      "id": "fs-id1105729",
+      "tag": "p",
+      "en": "<p id=\"fs-id1105729\">The last reduction formula is derived by writing tangent in terms of sine and cosine:</p>",
+      "zh": "<p id=\"fs-id1105729\">last reduction 公式 是 推导得出 由 写出 正切 用…表示 正弦 与 余弦:</p>",
+      "text_en": "The last reduction formula is derived by writing tangent in terms of sine and cosine:",
+      "text_zh": "last reduction 公式 是 推导得出 由 写出 正切 用…表示 正弦 与 余弦:"
+    },
+    {
+      "id": "fs-id1864092",
+      "tag": "p",
+      "en": "<p id=\"fs-id1864092\">The <span data-type=\"term\" id=\"term555\" group-by=\"r\">reduction formulas</span> are summarized as follows:</p>",
+      "zh": "<p id=\"fs-id1864092\"><span data-type=\"term\" id=\"term555\" group-by=\"r\">降幂公式</span>是 summarized 作为 follows:</p>",
+      "text_en": "The reduction formulas are summarized as follows:",
+      "text_zh": "降幂公式 是 summarized 作为 follows:"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Writing an Equivalent Expression Not Containing Powers Greater Than 1</h4>",
+      "zh": "<h4 data-type=\"title\">写出 等价 表达式 不 含有 Powers Greater 比 1</h4>",
+      "text_en": "Writing an Equivalent Expression Not Containing Powers Greater Than 1",
+      "text_zh": "写出 等价 表达式 不 含有 Powers Greater 比 1"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "解",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id2164657",
+      "tag": "p",
+      "en": "<p id=\"fs-id2164657\">We will apply the reduction formula for cosine twice.</p>",
+      "zh": "<p id=\"fs-id2164657\">我们 将 应用 reduction 公式 对于 余弦 twice.</p>",
+      "text_en": "We will apply the reduction formula for cosine twice.",
+      "text_zh": "我们 将 应用 reduction 公式 对于 余弦 twice."
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "分析",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Power-Reducing Formulas to Prove an Identity</h4>",
+      "zh": "<h4 data-type=\"title\">使用 降幂公式 到 证明 恒等式</h4>",
+      "text_en": "Using the Power-Reducing Formulas to Prove an Identity",
+      "text_zh": "使用 降幂公式 到 证明 恒等式"
+    },
+    {
+      "id": "fs-id1154815",
+      "tag": "p",
+      "en": "<p id=\"fs-id1154815\">Use the power-reducing formulas to prove</p>",
+      "zh": "<p id=\"fs-id1154815\">使用 降幂公式 到 证明</p>",
+      "text_en": "Use the power-reducing formulas to prove",
+      "text_zh": "使用 降幂公式 到 证明"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "解",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1512827",
+      "tag": "p",
+      "en": "<p id=\"fs-id1512827\">We will work on simplifying the left side of the equation:</p>",
+      "zh": "<p id=\"fs-id1512827\">我们 将 处理 在 化简 左 边 的 方程:</p>",
+      "text_en": "We will work on simplifying the left side of the equation:",
+      "text_zh": "我们 将 处理 在 化简 左 边 的 方程:"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "分析",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id2715681",
+      "tag": "p",
+      "en": "<p id=\"fs-id2715681\">Note that in this example, we substituted</p>",
+      "zh": "<p id=\"fs-id2715681\">Note 使得 在 此 例，我们 substituted</p>",
+      "text_en": "Note that in this example, we substituted",
+      "text_zh": "Note 使得 在 此 例，我们 substituted"
+    },
+    {
+      "id": "fs-id1059525",
+      "tag": "p",
+      "en": "<p id=\"fs-id1059525\">for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <msup>\n                <mrow>\n                  <mi>sin</mi>\n                </mrow>\n                <mn>2</mn>\n              </msup>\n              <mrow><mo>(</mo>\n                <mrow>\n                  <mn>2</mn><mi>x</mi>\n                </mrow>\n                <mo>)</mo></mrow><mo>.</mo>\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <msup>\n                <mrow>\n                  <mi>sin</mi>\n                </mrow>\n                <mn>2</mn>\n              </msup>\n              <mrow><mo>(</mo>\n                <mrow>\n                  <mn>2</mn><mi>x</mi>\n                </mrow>\n                <mo>)</mo></mrow><mo>.</mo>\n            </mrow></annotation-xml></semantics></math></span> The formula states</p>",
+      "zh": "<p id=\"fs-id1059525\">对于<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <msup>\n                <mrow>\n                  <mi>sin</mi>\n                </mrow>\n                <mn>2</mn>\n              </msup>\n              <mrow><mo>(</mo>\n                <mrow>\n                  <mn>2</mn><mi>x</mi>\n                </mrow>\n                <mo>)</mo></mrow><mo>.</mo>\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <msup>\n                <mrow>\n                  <mi>sin</mi>\n                </mrow>\n                <mn>2</mn>\n              </msup>\n              <mrow><mo>(</mo>\n                <mrow>\n                  <mn>2</mn><mi>x</mi>\n                </mrow>\n                <mo>)</mo></mrow><mo>.</mo>\n            </mrow></annotation-xml></semantics></math></span>公式 states</p>",
+      "text_en": "for sin 2 ( 2 x ) . sin 2 ( 2 x ) . The formula states",
+      "text_zh": "对于 sin 2 ( 2 x ) . sin 2 ( 2 x ) . 公式 states"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> Using Half-Angle Formulas to Find Exact Values</h3>",
+      "zh": "<h3 data-type=\"title\">使用 半角公式 到 求 精确值</h3>",
+      "text_en": "Using Half-Angle Formulas to Find Exact Values",
+      "text_zh": "使用 半角公式 到 求 精确值"
+    },
+    {
+      "id": "fs-id1615430",
+      "tag": "p",
+      "en": "<p id=\"fs-id1615430\">The next set of identities is the set of <span data-type=\"term\" id=\"term556\" group-by=\"h\">half-angle formulas</span>, which can be derived from the reduction formulas and we can use when we have an angle that is half the size of a special angle. If we replace <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>θ</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>θ</mi>\n      </mrow></annotation-xml></semantics></math></span> with <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n        <mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n        <mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span> the half-angle formula for sine is found by simplifying the equation and solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>sin</mi><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mi>α</mi>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>sin</mi><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mi>α</mi>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span> Note that the half-angle formulas are preceded by a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mo>±</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mo>±</mo>\n      </mrow></annotation-xml></semantics></math></span> sign. This does not mean that both the positive and negative expressions are valid. Rather, it depends on the quadrant in which <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow></annotation-xml></semantics></math></span> terminates.</p>",
+      "zh": "<p id=\"fs-id1615430\">下一步 集合 的 恒等式 是 集合 的<span data-type=\"term\" id=\"term556\" group-by=\"h\">半角公式</span>其中 可以 为 推导得出 从 降幂公式 与 我们 可以 使用 当 我们 有 角 使得 是 half size 的 special 角。若 我们 replace<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>θ</mi>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>θ</mi>\n      </mrow></annotation-xml></semantics></math></span>用<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n        <mo>,</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n        <mo>,</mo>\n      </mrow></annotation-xml></semantics></math></span>半角 公式 对于 正弦 是 found 由 化简 方程 与 解 对于<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mi>sin</mi><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mi>α</mi>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mo>.</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mi>sin</mi><mrow><mo>(</mo>\n          <mrow>\n            <mfrac>\n              <mi>α</mi>\n              <mn>2</mn>\n            </mfrac>\n\n          </mrow>\n          <mo>)</mo></mrow><mo>.</mo>\n      </mrow></annotation-xml></semantics></math></span>Note 使得 半角公式 是 preceded 由<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mo>±</mo>\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mo>±</mo>\n      </mrow></annotation-xml></semantics></math></span>sign。此 不 mean 使得 两者 正 与 负 表达式 是 valid。Rather，它 depends 在 象限 在 其中<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n      <mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow>\n    </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mfrac>\n          <mi>α</mi>\n          <mn>2</mn>\n        </mfrac>\n\n      </mrow></annotation-xml></semantics></math></span>terminates.</p>",
+      "text_en": "The next set of identities is the set of half-angle formulas , which can be derived from the reduction formulas and we can use when we have an angle that is half the size of a special angle. If we replace θ θ with α 2 , α 2 , the half-angle formula for sine is found by simplifying the equation and solving for sin ( α 2 ) . sin ( α 2 ) . Note that the half-angle formulas are preceded by a ± ± sign. This does not mean that both the positive and negative expressions are valid. Rather, it depends on the quadrant in which α 2 α 2 terminates.",
+      "text_zh": "下一步 集合 的 恒等式 是 集合 的 半角公式 其中 可以 为 推导得出 从 降幂公式 与 我们 可以 使用 当 我们 有 角 使得 是 half size 的 special 角。若 我们 replace θ θ 用 α 2 , α 2 , 半角 公式 对于 正弦 是 found 由 化简 方程 与 解 对于 sin ( α 2 ) . sin ( α 2 ) . Note 使得 半角公式 是 preceded 由 ± ± sign。此 不 mean 使得 两者 正 与 负 表达式 是 valid。Rather，它 depends 在 象限 在 其中 α 2 α 2 terminates."
+    },
+    {
+      "id": "fs-id2637834",
+      "tag": "p",
+      "en": "<p id=\"fs-id2637834\">The half-angle formula for sine is derived as follows:</p>",
+      "zh": "<p id=\"fs-id2637834\">半角 公式 对于 正弦 是 推导得出 作为 follows:</p>",
+      "text_en": "The half-angle formula for sine is derived as follows:",
+      "text_zh": "半角 公式 对于 正弦 是 推导得出 作为 follows:"
+    },
+    {
+      "id": "fs-id2257759",
+      "tag": "p",
+      "en": "<p id=\"fs-id2257759\">To derive the half-angle formula for cosine, we have</p>",
+      "zh": "<p id=\"fs-id2257759\">到 推导 半角 公式 对于 余弦，我们 有</p>",
+      "text_en": "To derive the half-angle formula for cosine, we have",
+      "text_zh": "到 推导 半角 公式 对于 余弦，我们 有"
+    },
+    {
+      "id": "fs-id1471943",
+      "tag": "p",
+      "en": "<p id=\"fs-id1471943\">For the tangent identity, we have</p>",
+      "zh": "<p id=\"fs-id1471943\">对于 正切 恒等式，我们 有</p>",
+      "text_en": "For the tangent identity, we have",
+      "text_zh": "对于 正切 恒等式，我们 有"
+    },
+    {
+      "id": "fs-id2001532",
+      "tag": "p",
+      "en": "<p id=\"fs-id2001532\">The <span data-type=\"term\" id=\"term557\" group-by=\"h\">half-angle formulas</span> are as follows:</p>",
+      "zh": "<p id=\"fs-id2001532\"><span data-type=\"term\" id=\"term557\" group-by=\"h\">半角公式</span>是 作为 follows:</p>",
+      "text_en": "The half-angle formulas are as follows:",
+      "text_zh": "半角公式 是 作为 follows:"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using a Half-Angle Formula to Find the Exact Value of a Sine Function</h4>",
+      "zh": "<h4 data-type=\"title\">使用 半角 公式 到 求 精确值 的 正弦 函数</h4>",
+      "text_en": "Using a Half-Angle Formula to Find the Exact Value of a Sine Function",
+      "text_zh": "使用 半角 公式 到 求 精确值 的 正弦 函数"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "解",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id2281042",
+      "tag": "p",
+      "en": "<p id=\"fs-id2281042\">Since <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>15°</mn><mo>=</mo><mfrac>\n   <mrow>\n    <mn>30°</mn>\n   </mrow>\n   <mn>2</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>15°</mn><mo>=</mo><mfrac>\n   <mrow>\n    <mn>30°</mn>\n   </mrow>\n   <mn>2</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we use the half-angle formula for sine:</p>",
+      "zh": "<p id=\"fs-id2281042\">Since<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>15°</mn><mo>=</mo><mfrac>\n   <mrow>\n    <mn>30°</mn>\n   </mrow>\n   <mn>2</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>15°</mn><mo>=</mo><mfrac>\n   <mrow>\n    <mn>30°</mn>\n   </mrow>\n   <mn>2</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>我们 使用 半角 公式 对于 正弦:</p>",
+      "text_en": "Since 15° = 30° 2 , 15° = 30° 2 , we use the half-angle formula for sine:",
+      "text_zh": "Since 15° = 30° 2 , 15° = 30° 2 , 我们 使用 半角 公式 对于 正弦:"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "分析",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1936207",
+      "tag": "p",
+      "en": "<p id=\"fs-id1936207\"><strong>Given the tangent of an angle and the quadrant in which the angle lies, find the exact values of trigonometric functions of half of the angle.</strong></p>",
+      "zh": "<p id=\"fs-id1936207\"><strong>已知 正切 的 角 与 象限 在 其中 角 lies，求 精确值 的 三角函数 的 half 的 角.</strong></p>",
+      "text_en": "Given the tangent of an angle and the quadrant in which the angle lies, find the exact values of trigonometric functions of half of the angle.",
+      "text_zh": "已知 正切 的 角 与 象限 在 其中 角 lies，求 精确值 的 三角函数 的 half 的 角."
+    },
+    {
+      "id": "fs-id1936213",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1936213\" type=\"1\">\n        <li>Draw a triangle to represent the given information.</li>\n      <li>Determine the correct half-angle formula.</li>\n      <li>Substitute values into the formula based on the triangle.</li>\n      <li>Simplify.</li></ol>",
+      "zh": "<ol id=\"fs-id1936213\" type=\"1\"><li>画 三角形 到 表示 已知 information.</li><li>确定 correct 半角 公式.</li><li>代入 值 化为 公式 based 在 三角形.</li><li>化简.</li></ol>",
+      "text_en": "Draw a triangle to represent the given information. Determine the correct half-angle formula. Substitute values into the formula based on the triangle. Simplify.",
+      "text_zh": "画 三角形 到 表示 已知 information. 确定 correct 半角 公式. 代入 值 化为 公式 based 在 三角形. 化简."
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding Exact Values Using Half-Angle Identities</h4>",
+      "zh": "<h4 data-type=\"title\">求 精确值 使用 半角 恒等式</h4>",
+      "text_en": "Finding Exact Values Using Half-Angle Identities",
+      "text_zh": "求 精确值 使用 半角 恒等式"
+    },
+    {
+      "id": "fs-id1274803",
+      "tag": "p",
+      "en": "<p id=\"fs-id1274803\">Given that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mo>=</mo><mfrac>\n                <mn>8</mn>\n                <mrow>\n                  <mn>15</mn>\n                </mrow>\n              </mfrac>\n\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mo>=</mo><mfrac>\n                <mn>8</mn>\n                <mrow>\n                  <mn>15</mn>\n                </mrow>\n              </mfrac>\n\n            </mrow></annotation-xml></semantics></math></span>  and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mtext>  </mtext><mi>α</mi><mtext>  </mtext>\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mtext>  </mtext><mi>α</mi><mtext>  </mtext>\n            </mrow></annotation-xml></semantics></math></span> lies in quadrant III, find the exact value of the following:</p>",
+      "zh": "<p id=\"fs-id1274803\">已知 使得<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mo>=</mo><mfrac>\n                <mn>8</mn>\n                <mrow>\n                  <mn>15</mn>\n                </mrow>\n              </mfrac>\n\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mi>tan</mi><mspace width=\"0.3em\"></mspace><mi>α</mi><mo>=</mo><mfrac>\n                <mn>8</mn>\n                <mrow>\n                  <mn>15</mn>\n                </mrow>\n              </mfrac>\n\n            </mrow></annotation-xml></semantics></math></span>与<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n            <mrow>\n              <mtext>  </mtext><mi>α</mi><mtext>  </mtext>\n            </mrow>\n          </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n              <mtext>  </mtext><mi>α</mi><mtext>  </mtext>\n            </mrow></annotation-xml></semantics></math></span>lies 在 象限 III，求 精确值 的 下列:</p>",
+      "text_en": "Given that tan α = 8 15 tan α = 8 15 and α α lies in quadrant III, find the exact value of the following:",
+      "text_zh": "已知 使得 tan α = 8 15 tan α = 8 15 与 α α lies 在 象限 III，求 精确值 的 下列:"
+    },
+    {
+      "id": "fs-id3068887",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id3068887\" type=\"1\" class=\"circled\">\n            <li><span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n              <mrow>\n                <mi>sin</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow>\n            </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n                <mi>sin</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow></annotation-xml></semantics></math>\n            </li>\n            <li><span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n              <mrow>\n                <mi>cos</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow>\n            </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n                <mi>cos</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow></annotation-xml></semantics></math>\n            </li>\n            <li><span class=\"token\">ⓒ</span> <math display=\"inline\"><semantics><mrow>\n              <mrow>\n                <mi>tan</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow>\n            </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n                <mi>tan</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow></annotation-xml></semantics></math>\n            </li></ol>",
+      "zh": "<ol id=\"fs-id3068887\" type=\"1\" class=\"circled\"><li><span class=\"token\"></span><math display=\"inline\"><semantics><mrow>\n              <mrow>\n                <mi>sin</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow>\n            </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n                <mi>sin</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow></annotation-xml></semantics></math></li><li><span class=\"token\"></span><math display=\"inline\"><semantics><mrow>\n              <mrow>\n                <mi>cos</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow>\n            </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n                <mi>cos</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow></annotation-xml></semantics></math></li><li><span class=\"token\"></span><math display=\"inline\"><semantics><mrow>\n              <mrow>\n                <mi>tan</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow>\n            </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n                <mi>tan</mi><mrow><mo>(</mo>\n                  <mrow>\n                    <mfrac>\n                      <mi>α</mi>\n                      <mn>2</mn>\n                    </mfrac>\n\n                  </mrow>\n                  <mo>)</mo></mrow>\n              </mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "ⓐ sin ( α 2 ) sin ( α 2 ) ⓑ cos ( α 2 ) cos ( α 2 ) ⓒ tan ( α 2 ) tan ( α 2 )",
+      "text_zh": "sin ( α 2 ) sin ( α 2 ) cos ( α 2 ) cos ( α 2 ) tan ( α 2 ) tan ( α 2 )"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Measurement of a Half Angle</h4>",
+      "zh": "<h4 data-type=\"title\">求 测量值 的 Half 角</h4>",
+      "text_en": "Finding the Measurement of a Half Angle",
+      "text_zh": "求 测量值 的 Half 角"
+    },
+    {
+      "id": "fs-id2454717",
+      "tag": "p",
+      "en": "<p id=\"fs-id2454717\">Access these online resources for additional instruction and practice with double-angle, half-angle, and reduction formulas.</p>",
+      "zh": "<p id=\"fs-id2454717\">Access 这些 在线 资源 对于 更多 指导 与 练习 用 二倍角，半角，与 降幂公式.</p>",
+      "text_en": "Access these online resources for additional instruction and practice with double-angle, half-angle, and reduction formulas.",
+      "text_zh": "Access 这些 在线 资源 对于 更多 指导 与 练习 用 二倍角，半角，与 降幂公式."
+    },
+    {
+      "id": "fs-id2034632",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id2034632\">\n        <li><a href=\"http://openstax.org/l/doubleangiden\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Double-Angle Identities\">Double-Angle Identities</a></li>\n        <li><a href=\"http://openstax.org/l/halfangleident\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Half-Angle Identities\">Half-Angle Identities</a></li></ul>",
+      "zh": "<ul id=\"fs-id2034632\"><li><a href=\"http://openstax.org/l/doubleangiden\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Double-Angle Identities\">二倍角 恒等式</a></li><li><a href=\"http://openstax.org/l/halfangleident\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Half-Angle Identities\">半角 恒等式</a></li></ul>",
+      "text_en": "Double-Angle Identities Half-Angle Identities",
+      "text_zh": "二倍角 恒等式 半角 恒等式"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">9.3 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\"><span class=\"os-text\">9.3 节 练习</span></h3>",
+      "text_en": "9.3 Section Exercises",
+      "text_zh": "9.3 节 练习"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verbal</h4>",
+      "zh": "口头题",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Algebraic</h4>",
+      "zh": "代数题",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "fs-id2084638",
+      "tag": "p",
+      "en": "<p id=\"fs-id2084638\">For the following exercises, find the exact values of a) <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>  b) <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>  and c) <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow></annotation-xml></semantics></math></span> without solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>x</mi><mo>.</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>x</mi><mo>.</mo>\n        </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id2084638\">对于下列练习，求 精确值 的 )<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>与 c)<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>2</mn><mi>x</mi>\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow></annotation-xml></semantics></math></span>不 解 对于<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>x</mi><mo>.</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>x</mi><mo>.</mo>\n        </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "For the following exercises, find the exact values of a) sin ( 2 x ) , sin ( 2 x ) , b) cos ( 2 x ) , cos ( 2 x ) , and c) tan ( 2 x ) tan ( 2 x ) without solving for x . x .",
+      "text_zh": "对于下列练习，求 精确值 的 ) sin ( 2 x ) , sin ( 2 x ) , cos ( 2 x ) , cos ( 2 x ) , 与 c) tan ( 2 x ) tan ( 2 x ) 不 解 对于 x . x ."
+    },
+    {
+      "id": "fs-id2126716",
+      "tag": "p",
+      "en": "<p id=\"fs-id2126716\">For the following exercises, find the values of the six trigonometric functions if the conditions provided hold.</p>",
+      "zh": "<p id=\"fs-id2126716\">对于下列练习，求 值 的 six 三角函数 若 conditions provided hold.</p>",
+      "text_en": "For the following exercises, find the values of the six trigonometric functions if the conditions provided hold.",
+      "text_zh": "对于下列练习，求 值 的 six 三角函数 若 conditions provided hold."
+    },
+    {
+      "id": "fs-id2633017",
+      "tag": "p",
+      "en": "<p id=\"fs-id2633017\">For the following exercises, simplify to one trigonometric expression.</p>",
+      "zh": "<p id=\"fs-id2633017\">对于下列练习，化简 到 一个 三角表达式.</p>",
+      "text_en": "For the following exercises, simplify to one trigonometric expression.",
+      "text_zh": "对于下列练习，化简 到 一个 三角表达式."
+    },
+    {
+      "id": "fs-id2079018",
+      "tag": "p",
+      "en": "<p id=\"fs-id2079018\">For the following exercises, find the exact value using half-angle formulas.</p>",
+      "zh": "<p id=\"fs-id2079018\">对于下列练习，求 精确值 使用 半角公式.</p>",
+      "text_en": "For the following exercises, find the exact value using half-angle formulas.",
+      "text_zh": "对于下列练习，求 精确值 使用 半角公式."
+    },
+    {
+      "id": "fs-id1971088",
+      "tag": "p",
+      "en": "<p id=\"fs-id1971088\">For the following exercises, find the exact values of a) <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>  b) <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>  and c) <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow></annotation-xml></semantics></math></span> without solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>x</mi><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>x</mi><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span> when <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n       <mrow>\n        <mn>0°</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>360°</mn><mo>.</mo>\n       </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mn>0°</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>360°</mn><mo>.</mo>\n       </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1971088\">对于下列练习，求 精确值 的 )<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>sin</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>与 c)<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>tan</mi><mrow><mo>(</mo>\n            <mrow>\n              <mfrac>\n                <mi>x</mi>\n                <mn>2</mn>\n              </mfrac>\n\n            </mrow>\n            <mo>)</mo></mrow>\n        </mrow></annotation-xml></semantics></math></span>不 解 对于<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>x</mi><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>x</mi><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>当<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n       <mrow>\n        <mn>0°</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>360°</mn><mo>.</mo>\n       </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n        <mn>0°</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>360°</mn><mo>.</mo>\n       </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "For the following exercises, find the exact values of a) sin ( x 2 ) , sin ( x 2 ) , b) cos ( x 2 ) , cos ( x 2 ) , and c) tan ( x 2 ) tan ( x 2 ) without solving for x , x , when 0° ≤ x ≤ 360° . 0° ≤ x ≤ 360° .",
+      "text_zh": "对于下列练习，求 精确值 的 ) sin ( x 2 ) , sin ( x 2 ) , cos ( x 2 ) , cos ( x 2 ) , 与 c) tan ( x 2 ) tan ( x 2 ) 不 解 对于 x , x , 当 0° ≤ x ≤ 360° . 0° ≤ x ≤ 360° ."
+    },
+    {
+      "id": "fs-id1617236",
+      "tag": "p",
+      "en": "<p id=\"fs-id1617236\">For the following exercises, use <a href=\"9-3-double-angle-half-angle-and-reduction-formulas#Figure_07_03_201\" class=\"autogenerated-content\" aria-label=\"View Figure 5\">Figure 5</a> to find the requested half and double angles.</p>",
+      "zh": "<p id=\"fs-id1617236\">对于下列练习，使用<a href=\"9-3-double-angle-half-angle-and-reduction-formulas#Figure_07_03_201\" class=\"autogenerated-content\" aria-label=\"View Figure 5\">图 5</a>到 求 requested half 与 double 角.</p>",
+      "text_en": "For the following exercises, use Figure 5 to find the requested half and double angles.",
+      "text_zh": "对于下列练习，使用 图 5 到 求 requested half 与 double 角."
+    },
+    {
+      "id": "Figure_07_03_201",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"Figure_07_03_201\"><figure data-id=\"Figure_07_03_201\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1926556\" data-alt=\"Image of a right triangle. The base is length 12, and the height is length 5. The angle between the base and the height is 90 degrees, the angle between the base and the hypotenuse is theta, and the angle between the height and the hypotenuse is alpha degrees.\">\n        <button type=\"button\" aria-label=\"Click to enlarge image of Image of a right triangle. The base is length 12, and the height is length 5. The angle between the base and the height is 90 degrees, the angle between the base and the hypotenuse is theta, and the angle between the height and the hypotenuse is alpha degrees.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b529a32386ed140adb6a58e2720b42007ddc9672\" data-media-type=\"image/jpg\" alt=\"Image of a right triangle. The base is length 12, and the height is length 5. The angle between the base and the height is 90 degrees, the angle between the base and the hypotenuse is theta, and the angle between the height and the hypotenuse is alpha degrees.\" width=\"325\" height=\"152\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b529a32386ed140adb6a58e2720b42007ddc9672\"></button>\n      </span>\n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"Figure_07_03_201\"><figure data-id=\"Figure_07_03_201\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1926556\" data-alt=\"Image of a right triangle. The base is length 12, and the height is length 5. The angle between the base and the height is 90 degrees, the angle between the base and the hypotenuse is theta, and the angle between the height and the hypotenuse is alpha degrees.\"><button type=\"button\" aria-label=\"Click to enlarge image of Image of a right triangle. The base is length 12, and the height is length 5. The angle between the base and the height is 90 degrees, the angle between the base and the hypotenuse is theta, and the angle between the height and the hypotenuse is alpha degrees.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b529a32386ed140adb6a58e2720b42007ddc9672\" data-media-type=\"image/jpg\" alt=\"Image of a right triangle. The base is length 12, and the height is length 5. The angle between the base and the height is 90 degrees, the angle between the base and the hypotenuse is theta, and the angle between the height and the hypotenuse is alpha degrees.\" width=\"325\" height=\"152\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b529a32386ed140adb6a58e2720b42007ddc9672\"></button></span><figcaption class=\"os-caption-container\"><span class=\"os-title-label\">图</span><span class=\"os-number\"></span></figcaption></figure></div>",
+      "text_en": "Figure 5",
+      "text_zh": "图"
+    },
+    {
+      "id": "fs-id2780640",
+      "tag": "p",
+      "en": "<p id=\"fs-id2780640\">For the following exercises, simplify each expression. Do not evaluate.</p>",
+      "zh": "<p id=\"fs-id2780640\">对于下列练习，化简每个表达式。不 求值.</p>",
+      "text_en": "For the following exercises, simplify each expression. Do not evaluate.",
+      "text_zh": "对于下列练习，化简每个表达式。不 求值."
+    },
+    {
+      "id": "fs-id2586821",
+      "tag": "p",
+      "en": "<p id=\"fs-id2586821\">For the following exercises, prove the given identity.</p>",
+      "zh": "<p id=\"fs-id2586821\">对于下列练习，证明 已知 恒等式.</p>",
+      "text_en": "For the following exercises, prove the given identity.",
+      "text_zh": "对于下列练习，证明 已知 恒等式."
+    },
+    {
+      "id": "fs-id2307988",
+      "tag": "p",
+      "en": "<p id=\"fs-id2307988\">For the following exercises, rewrite the expression with an exponent no higher than 1.</p>",
+      "zh": "<p id=\"fs-id2307988\">对于下列练习，改写 表达式 用 exponent 无 higher 比 1.</p>",
+      "text_en": "For the following exercises, rewrite the expression with an exponent no higher than 1.",
+      "text_zh": "对于下列练习，改写 表达式 用 exponent 无 higher 比 1."
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Technology</h4>",
+      "zh": "技术题",
+      "text_en": "Technology",
+      "text_zh": "技术题"
+    },
+    {
+      "id": "fs-id1154359",
+      "tag": "p",
+      "en": "<p id=\"fs-id1154359\">For the following exercises, reduce the equations to powers of one, and then check the answer graphically.</p>",
+      "zh": "<p id=\"fs-id1154359\">对于下列练习，约简 方程 到 powers 的 一个，与 然后 检验 answer graphically.</p>",
+      "text_en": "For the following exercises, reduce the equations to powers of one, and then check the answer graphically.",
+      "text_zh": "对于下列练习，约简 方程 到 powers 的 一个，与 然后 检验 answer graphically."
+    },
+    {
+      "id": "fs-id2675176",
+      "tag": "p",
+      "en": "<p id=\"fs-id2675176\">For the following exercises, algebraically find an equivalent function, only in terms of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>x</mi>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>x</mi>\n        </mrow></annotation-xml></semantics></math></span> and/or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>x</mi><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>x</mi><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span> and then check the answer by graphing both functions.</p>",
+      "zh": "<p id=\"fs-id2675176\">对于下列练习，algebraically 求 等价 函数，仅 用…表示<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>x</mi>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>x</mi>\n        </mrow></annotation-xml></semantics></math></span>与/或<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n        <mrow>\n          <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>x</mi><mo>,</mo>\n        </mrow>\n      </mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n          <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>x</mi><mo>,</mo>\n        </mrow></annotation-xml></semantics></math></span>与 然后 检验 answer 由 作图 两者 函数.</p>",
+      "text_en": "For the following exercises, algebraically find an equivalent function, only in terms of sin x sin x and/or cos x , cos x , and then check the answer by graphing both functions.",
+      "text_zh": "对于下列练习，algebraically 求 等价 函数，仅 用…表示 sin x sin x 与/或 cos x , cos x , 与 然后 检验 answer 由 作图 两者 函数."
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Extensions</h4>",
+      "zh": "拓展题",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "fs-id1875788",
+      "tag": "p",
+      "en": "<p id=\"fs-id1875788\">For the following exercises, prove the identities.</p>",
+      "zh": "<p id=\"fs-id1875788\">对于下列练习，证明 恒等式.</p>",
+      "text_en": "For the following exercises, prove the identities.",
+      "text_zh": "对于下列练习，证明 恒等式."
+    }
+  ]
+}

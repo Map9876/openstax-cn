@@ -1,0 +1,567 @@
+{
+  "book": "algebra-and-trigonometry",
+  "slug": "10-5-polar-form-of-complex-numbers",
+  "title": {
+    "en": "10.5 Polar Form of Complex Numbers",
+    "zh": "10.5 复数的极坐标形式"
+  },
+  "chapter": "",
+  "chapter_title": "10 Further Applications of Trigonometry",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry/pages/10-5-polar-form-of-complex-numbers",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-10-5-polar-form-of-complex-numbers",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">10.5 Polar Form of Complex Numbers</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">10.5 复数的极坐标形式</span></h2>",
+      "text_en": " 10.5 Polar Form of Complex Numbers",
+      "text_zh": "10.5 复数的极坐标形式"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "在本节中，你将：",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "abstract-2",
+      "tag": "ul",
+      "en": "<ul><li>Plot complex numbers in the complex plane.</li><li>Find the absolute value of a complex number.</li><li>Write complex numbers in polar form.</li><li>Convert a complex number from polar to rectangular form.</li><li>Find products of complex numbers in polar form.</li><li>Find quotients of complex numbers in polar form.</li><li>Find powers of complex numbers in polar form.</li><li>Find roots of complex numbers in polar form.</li></ul>",
+      "zh": "在复平面中描出复数。求复数的绝对值。把复数写成极坐标形式。将复数由极坐标形式化为直角坐标形式。求极坐标形式下复数的乘积与商。求复数的幂与方根。",
+      "text_en": "Plot complex numbers in the complex plane. Find the absolute value of a complex number. Write complex numbers in polar form. Convert a complex number from polar to rectangular form. Find products of complex numbers in polar form. Find quotients of complex numbers in polar form. Find powers of complex numbers in polar form. Find roots of complex numbers in polar form.",
+      "text_zh": "在复平面中描出复数。求复数的绝对值。把复数写成极坐标形式。将复数由极坐标形式化为直角坐标形式。求极坐标形式下复数的乘积与商。求复数的幂与方根。"
+    },
+    {
+      "id": "page_5217ca36-7905-420a-b241-8d24df993e56_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_5217ca36-7905-420a-b241-8d24df993e56_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">10.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Polar Form of Complex Numbers</span></h2>",
+      "zh": "10.5 复数的极坐标形式",
+      "text_en": "10.5 Polar Form of Complex Numbers",
+      "text_zh": "10.5 复数的极坐标形式"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "在本节中，你将：",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00003",
+      "tag": "ul",
+      "en": "<ul>\n<li>Plot complex numbers in the complex plane.</li>\n<li>Find the absolute value of a complex number.</li>\n<li>Write complex numbers in polar form.</li>\n<li>Convert a complex number from polar to rectangular form.</li>\n<li>Find products of complex numbers in polar form.</li>\n<li>Find quotients of complex numbers in polar form.</li>\n<li>Find powers of complex numbers in polar form.</li>\n<li>Find roots of complex numbers in polar form.</li></ul>",
+      "zh": "<ul><li>描点 复数 在 复平面.</li><li>求 绝对值 的 复杂 数.</li><li>写出 复数 在 极坐标形式.</li><li>转换 复杂 数 从 polar 到 直角坐标形式.</li><li>求 products 的 复数 在 极坐标形式.</li><li>求 quotients 的 复数 在 极坐标形式.</li><li>求 powers 的 复数 在 极坐标形式.</li><li>求 roots 的 复数 在 极坐标形式.</li></ul>",
+      "text_en": "Plot complex numbers in the complex plane. Find the absolute value of a complex number. Write complex numbers in polar form. Convert a complex number from polar to rectangular form. Find products of complex numbers in polar form. Find quotients of complex numbers in polar form. Find powers of complex numbers in polar form. Find roots of complex numbers in polar form.",
+      "text_zh": "描点 复数 在 复平面. 求 绝对值 的 复杂 数. 写出 复数 在 极坐标形式. 转换 复杂 数 从 polar 到 直角坐标形式. 求 products 的 复数 在 极坐标形式. 求 quotients 的 复数 在 极坐标形式. 求 powers 的 复数 在 极坐标形式. 求 roots 的 复数 在 极坐标形式."
+    },
+    {
+      "id": "fs-id1165137543411",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137543411\">“God made the integers; all else is the work of man.” This rather famous quote by nineteenth-century German mathematician Leopold <span data-type=\"term\" class=\"no-emphasis\" id=\"term618\" group-by=\"K\">Kronecker</span> sets the stage for this section on the polar form of a complex number. Complex numbers were invented by people and represent over a thousand years of continuous investigation and struggle by mathematicians such as <span data-type=\"term\" class=\"no-emphasis\" id=\"term619\" group-by=\"P\">Pythagoras</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term620\" group-by=\"D\">Descartes</span>, De Moivre, <span data-type=\"term\" class=\"no-emphasis\" id=\"term621\" group-by=\"E\">Euler</span>, <span data-type=\"term\" class=\"no-emphasis\" id=\"term622\" group-by=\"G\">Gauss</span>, and others. Complex numbers answered questions that for centuries had puzzled the greatest minds in science.</p>",
+      "zh": "<p id=\"fs-id1165137543411\">“God made integers; 所有 else 是 处理 的 man.” 此 rather famous quote 由 nineteenth-century German mathematician Leopold<span data-type=\"term\" class=\"no-emphasis\" id=\"term618\" group-by=\"K\">Kronecker</span>sets stage 对于 此 节 在 极坐标形式 的 复杂 数。复数 是 invented 由 people 与 表示 在…上 thousand years 的 continuous investigation 与 struggle 由 mathematicians such 作为<span data-type=\"term\" class=\"no-emphasis\" id=\"term619\" group-by=\"P\">Pythagoras</span><span data-type=\"term\" class=\"no-emphasis\" id=\"term620\" group-by=\"D\">Descartes</span>De Moivre,<span data-type=\"term\" class=\"no-emphasis\" id=\"term621\" group-by=\"E\">Euler</span><span data-type=\"term\" class=\"no-emphasis\" id=\"term622\" group-by=\"G\">Gauss</span>与 others。复数 answered questions 使得 对于 centuries 有 puzzled greatest minds 在 science.</p>",
+      "text_en": "“God made the integers; all else is the work of man.” This rather famous quote by nineteenth-century German mathematician Leopold Kronecker sets the stage for this section on the polar form of a complex number. Complex numbers were invented by people and represent over a thousand years of continuous investigation and struggle by mathematicians such as Pythagoras , Descartes , De Moivre, Euler , Gauss , and others. Complex numbers answered questions that for centuries had puzzled the greatest minds in science.",
+      "text_zh": "“God made integers; 所有 else 是 处理 的 man.” 此 rather famous quote 由 nineteenth-century German mathematician Leopold Kronecker sets stage 对于 此 节 在 极坐标形式 的 复杂 数。复数 是 invented 由 people 与 表示 在…上 thousand years 的 continuous investigation 与 struggle 由 mathematicians such 作为 Pythagoras Descartes De Moivre, Euler Gauss 与 others。复数 answered questions 使得 对于 centuries 有 puzzled greatest minds 在 science."
+    },
+    {
+      "id": "fs-id1165134035955",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134035955\">We first encountered complex numbers in <a href=\"2-4-complex-numbers\" aria-label=\"Go to Complex Numbers\" data-page-slug=\"2-4-complex-numbers\" data-page-uuid=\"4aa9351c-019f-4c06-bb40-d58262ea7ec7\" data-page-fragment=\"\">Complex Numbers</a>. In this section, we will focus on the mechanics of working with complex numbers: translation of complex numbers from polar form to rectangular form and vice versa, interpretation of complex numbers in the scheme of applications, and application of De Moivre’s Theorem.</p>",
+      "zh": "<p id=\"fs-id1165134035955\">我们 第一 encountered 复数 在<a href=\"2-4-complex-numbers\" aria-label=\"Go to Complex Numbers\" data-page-slug=\"2-4-complex-numbers\" data-page-uuid=\"4aa9351c-019f-4c06-bb40-d58262ea7ec7\" data-page-fragment=\"\">复数</a>在 此 节，我们 将 focus 在 mechanics 的 working 用 复数: translation 的 复数 从 极坐标形式 到 直角坐标形式 与 vice versa，interpretation 的 复数 在 scheme 的 应用，与 应用 的 De Moivre’s 定理.</p>",
+      "text_en": "We first encountered complex numbers in Complex Numbers . In this section, we will focus on the mechanics of working with complex numbers: translation of complex numbers from polar form to rectangular form and vice versa, interpretation of complex numbers in the scheme of applications, and application of De Moivre’s Theorem.",
+      "text_zh": "我们 第一 encountered 复数 在 复数 在 此 节，我们 将 focus 在 mechanics 的 working 用 复数: translation 的 复数 从 极坐标形式 到 直角坐标形式 与 vice versa，interpretation 的 复数 在 scheme 的 应用，与 应用 的 De Moivre’s 定理."
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Plotting Complex Numbers in the Complex Plane</h3>",
+      "zh": "<h3 data-type=\"title\">描点 复数 在 复平面</h3>",
+      "text_en": "Plotting Complex Numbers in the Complex Plane",
+      "text_zh": "描点 复数 在 复平面"
+    },
+    {
+      "id": "fs-id1165134037549",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134037549\">Plotting a <span data-type=\"term\" class=\"no-emphasis\" id=\"term623\" group-by=\"c\">complex number</span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi></mrow></annotation-xml></semantics></math></span> is similar to plotting a real number, except that the horizontal axis represents the real part of the number, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> and the vertical axis represents the imaginary part of the number, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>b</mi><mi>i</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>b</mi><mi>i</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165134037549\">描点<span data-type=\"term\" class=\"no-emphasis\" id=\"term623\" group-by=\"c\">复杂 数</span><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi></mrow></annotation-xml></semantics></math></span>是 类似于 描点 real 数，except 使得 水平 轴 表示 real 部分 的 数,<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>与 竖直 轴 表示 imaginary 部分 的 数,<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>b</mi><mi>i</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>b</mi><mi>i</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Plotting a complex number a + b i a + b i is similar to plotting a real number, except that the horizontal axis represents the real part of the number, a , a , and the vertical axis represents the imaginary part of the number, b i . b i .",
+      "text_zh": "描点 复杂 数 a + b i a + b i 是 类似于 描点 real 数，except 使得 水平 轴 表示 real 部分 的 数, a , a , 与 竖直 轴 表示 imaginary 部分 的 数, b i . b i ."
+    },
+    {
+      "id": "fs-id1165134079788",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134079788\"><strong>Given a complex number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> plot it in the complex plane.</strong></p>",
+      "zh": "<p id=\"fs-id1165134079788\"><strong>已知 复杂 数<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>描点 它 在 复平面.</strong></p>",
+      "text_en": "Given a complex number a + b i , a + b i , plot it in the complex plane.",
+      "text_zh": "已知 复杂 数 a + b i , a + b i , 描点 它 在 复平面."
+    },
+    {
+      "id": "fs-id1165133192906",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165133192906\" type=\"1\"><li>Label the horizontal axis as the <em data-effect=\"italics\">real</em> axis and the vertical axis as the <em data-effect=\"italics\">imaginary axis.</em></li>\n<li>Plot the point in the complex plane by moving <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi></mrow></annotation-xml></semantics></math> units in the horizontal direction and <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>b</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>b</mi></mrow></annotation-xml></semantics></math> units in the vertical direction.</li></ol>",
+      "zh": "<ol id=\"fs-id1165133192906\" type=\"1\"><li>Label 水平 轴 作为<em data-effect=\"italics\">real</em>轴 与 竖直 轴 作为<em data-effect=\"italics\">虚轴.</em></li><li>描点 点 在 复平面 由 moving<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>a</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>a</mi></mrow></annotation-xml></semantics></math>units 在 水平 方向 与<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>b</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>b</mi></mrow></annotation-xml></semantics></math>units 在 竖直 方向.</li></ol>",
+      "text_en": "Label the horizontal axis as the real axis and the vertical axis as the imaginary axis. Plot the point in the complex plane by moving a a units in the horizontal direction and b b units in the vertical direction.",
+      "text_zh": "Label 水平 轴 作为 real 轴 与 竖直 轴 作为 虚轴. 描点 点 在 复平面 由 moving a a units 在 水平 方向 与 b b units 在 竖直 方向."
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Plotting a Complex Number in the Complex Plane</h4>",
+      "zh": "<h4 data-type=\"title\">描点 复杂 数 在 复平面</h4>",
+      "text_en": "Plotting a Complex Number in the Complex Plane",
+      "text_zh": "描点 复杂 数 在 复平面"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding the Absolute Value of a Complex Number</h3>",
+      "zh": "<h3 data-type=\"title\">求 绝对值 的 复杂 数</h3>",
+      "text_en": "Finding the Absolute Value of a Complex Number",
+      "text_zh": "求 绝对值 的 复杂 数"
+    },
+    {
+      "id": "fs-id1165134325179",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134325179\">The first step toward working with a complex number in <span data-type=\"term\" class=\"no-emphasis\" id=\"term625\" group-by=\"p\">polar form</span> is to find the absolute value. The absolute value of a complex number is the same as its <span data-type=\"term\" class=\"no-emphasis\" id=\"term626\" group-by=\"m\">magnitude</span>, or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> It measures the distance from the origin to a point in the plane. For example, the graph of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>4</mn><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>4</mn><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> in <a href=\"10-5-polar-form-of-complex-numbers#Figure_08_05_003\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">Figure 2</a>, shows <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165134325179\">第一 步骤 toward working 用 复杂 数 在<span data-type=\"term\" class=\"no-emphasis\" id=\"term625\" group-by=\"p\">极坐标形式</span>是 到 求 绝对值。绝对值 的 复杂 数 是 相同 作为 其<span data-type=\"term\" class=\"no-emphasis\" id=\"term626\" group-by=\"m\">模</span><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span>它 measures 距离 从 原点 到 点 在 平面。对于 例，作图 的<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>4</mn><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>4</mn><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span><a href=\"10-5-polar-form-of-complex-numbers#Figure_08_05_003\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">图 2</a>shows<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>|</mo> <mi>z</mi> <mo>|</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "The first step toward working with a complex number in polar form is to find the absolute value. The absolute value of a complex number is the same as its magnitude , or | z | . | z | . It measures the distance from the origin to a point in the plane. For example, the graph of z = 2 + 4 i , z = 2 + 4 i , in Figure 2 , shows | z | . | z | .",
+      "text_zh": "第一 步骤 toward working 用 复杂 数 在 极坐标形式 是 到 求 绝对值。绝对值 的 复杂 数 是 相同 作为 其 模 | z | . | z | . 它 measures 距离 从 原点 到 点 在 平面。对于 例，作图 的 z = 2 + 4 i , z = 2 + 4 i , 图 2 shows | z | . | z | ."
+    },
+    {
+      "id": "Figure_08_05_003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"Figure_08_05_003\"><figure data-id=\"Figure_08_05_003\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165134293070\" data-alt=\"Plot of 2+4i in the complex plane and its magnitude, |z| = rad 20.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Plot of 2+4i in the complex plane and its magnitude, |z| = rad 20.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dd7c9f2cc558cfbabb8b2ac1dcb341c5b7180923\" data-media-type=\"image/jpg\" alt=\"Plot of 2+4i in the complex plane and its magnitude, |z| = rad 20.\" width=\"489\" height=\"370\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dd7c9f2cc558cfbabb8b2ac1dcb341c5b7180923\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"Figure_08_05_003\"><figure data-id=\"Figure_08_05_003\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165134293070\" data-alt=\"Plot of 2+4i in the complex plane and its magnitude, |z| = rad 20.\"><button type=\"button\" aria-label=\"Click to enlarge image of Plot of 2+4i in the complex plane and its magnitude, |z| = rad 20.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dd7c9f2cc558cfbabb8b2ac1dcb341c5b7180923\" data-media-type=\"image/jpg\" alt=\"Plot of 2+4i in the complex plane and its magnitude, |z| = rad 20.\" width=\"489\" height=\"370\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dd7c9f2cc558cfbabb8b2ac1dcb341c5b7180923\"></button></span><figcaption class=\"os-caption-container\"><span class=\"os-title-label\">图</span><span class=\"os-number\"></span></figcaption></figure></div>",
+      "text_en": "Figure 2",
+      "text_zh": "图"
+    },
+    {
+      "id": "fs-id1165133353946",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165133353946\">Given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> a complex number, the absolute value of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi></mrow></annotation-xml></semantics></math></span> is defined as</p>",
+      "zh": "<p id=\"fs-id1165133353946\">已知<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>复杂 数，绝对值 的<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi></mrow></annotation-xml></semantics></math></span>是 定义 作为</p>",
+      "text_en": "Given z = x + y i , z = x + y i , a complex number, the absolute value of z z is defined as",
+      "text_zh": "已知 z = x + y i , z = x + y i , 复杂 数，绝对值 的 z z 是 定义 作为"
+    },
+    {
+      "id": "fs-id1165134199373",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134199373\">It is the distance from the origin to the point <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165134199373\">它 是 距离 从 原点 到 点<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "It is the distance from the origin to the point ( x , y ) . ( x , y ) .",
+      "text_zh": "它 是 距离 从 原点 到 点 ( x , y ) . ( x , y ) ."
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Absolute Value of a Complex Number with a Radical</h4>",
+      "zh": "<h4 data-type=\"title\">求 绝对值 的 复杂 数 用 Radical</h4>",
+      "text_en": "Finding the Absolute Value of a Complex Number with a Radical",
+      "text_zh": "求 绝对值 的 复杂 数 用 Radical"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Absolute Value of a Complex Number</h4>",
+      "zh": "<h4 data-type=\"title\">求 绝对值 的 复杂 数</h4>",
+      "text_en": "Finding the Absolute Value of a Complex Number",
+      "text_zh": "求 绝对值 的 复杂 数"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Writing Complex Numbers in Polar Form</h3>",
+      "zh": "<h3 data-type=\"title\">写出 复数 在 极坐标形式</h3>",
+      "text_en": "Writing Complex Numbers in Polar Form",
+      "text_zh": "写出 复数 在 极坐标形式"
+    },
+    {
+      "id": "fs-id1165132928617",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165132928617\">The <span data-type=\"term\" id=\"term627\" group-by=\"p\">polar form of a complex number</span> expresses a number in terms of an angle <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>θ</mi></mrow></annotation-xml></semantics></math></span> and its distance from the origin <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> Given a complex number in <span data-type=\"term\" class=\"no-emphasis\" id=\"term628\" group-by=\"r\">rectangular form</span> expressed as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> we use the same conversion formulas as we do to write the number in trigonometric form:</p>",
+      "zh": "<p id=\"fs-id1165132928617\"><span data-type=\"term\" id=\"term627\" group-by=\"p\">极坐标形式 的 复杂 数</span>expresses 数 用…表示 角<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>θ</mi></mrow></annotation-xml></semantics></math></span>与 其 距离 从 原点<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span>已知 复杂 数 在<span data-type=\"term\" class=\"no-emphasis\" id=\"term628\" group-by=\"r\">直角坐标形式</span>expressed 作为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>x</mi><mo>+</mo><mi>y</mi><mi>i</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>我们 使用 相同 conversion 公式 作为 我们 到 写出 数 在 trigonometric 形式:</p>",
+      "text_en": "The polar form of a complex number expresses a number in terms of an angle θ θ and its distance from the origin r . r . Given a complex number in rectangular form expressed as z = x + y i , z = x + y i , we use the same conversion formulas as we do to write the number in trigonometric form:",
+      "text_zh": "极坐标形式 的 复杂 数 expresses 数 用…表示 角 θ θ 与 其 距离 从 原点 r . r . 已知 复杂 数 在 直角坐标形式 expressed 作为 z = x + y i , z = x + y i , 我们 使用 相同 conversion 公式 作为 我们 到 写出 数 在 trigonometric 形式:"
+    },
+    {
+      "id": "fs-id1165135161485",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135161485\">We review these relationships in <a href=\"10-5-polar-form-of-complex-numbers#Figure_08_05_006\" class=\"autogenerated-content\" aria-label=\"View Figure 5\">Figure 5</a>.</p>",
+      "zh": "<p id=\"fs-id1165135161485\">我们 复习 这些 relationships 在<a href=\"10-5-polar-form-of-complex-numbers#Figure_08_05_006\" class=\"autogenerated-content\" aria-label=\"View Figure 5\">图 5</a></p>",
+      "text_en": "We review these relationships in Figure 5 .",
+      "text_zh": "我们 复习 这些 relationships 在 图 5"
+    },
+    {
+      "id": "Figure_08_05_006",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"Figure_08_05_006\"><figure data-id=\"Figure_08_05_006\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165135508549\" data-alt=\"Triangle plotted in the complex plane (x axis is real, y axis is imaginary). Base is along the x/real axis, height is some y/imaginary value in Q 1, and hypotenuse r extends from origin to that point (x+yi) in Q 1. The angle at the origin is theta. There is an arc going through (x+yi).\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Triangle plotted in the complex plane (x axis is real, y axis is imaginary). Base is along the x/real axis, height is some y/imaginary value in Q 1, and hypotenuse r extends from origin to that point (x+yi) in Q 1. The angle at the origin is theta. There is an arc going through (x+yi).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4f91609fe4d18f71b4a5d020c257a914cb0cb707\" data-media-type=\"image/jpg\" alt=\"Triangle plotted in the complex plane (x axis is real, y axis is imaginary). Base is along the x/real axis, height is some y/imaginary value in Q 1, and hypotenuse r extends from origin to that point (x+yi) in Q 1. The angle at the origin is theta. There is an arc going through (x+yi).\" width=\"489\" height=\"332\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4f91609fe4d18f71b4a5d020c257a914cb0cb707\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">5</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"Figure_08_05_006\"><figure data-id=\"Figure_08_05_006\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165135508549\" data-alt=\"Triangle plotted in the complex plane (x axis is real, y axis is imaginary). Base is along the x/real axis, height is some y/imaginary value in Q 1, and hypotenuse r extends from origin to that point (x+yi) in Q 1. The angle at the origin is theta. There is an arc going through (x+yi).\"><button type=\"button\" aria-label=\"Click to enlarge image of Triangle plotted in the complex plane (x axis is real, y axis is imaginary). Base is along the x/real axis, height is some y/imaginary value in Q 1, and hypotenuse r extends from origin to that point (x+yi) in Q 1. The angle at the origin is theta. There is an arc going through (x+yi).\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4f91609fe4d18f71b4a5d020c257a914cb0cb707\" data-media-type=\"image/jpg\" alt=\"Triangle plotted in the complex plane (x axis is real, y axis is imaginary). Base is along the x/real axis, height is some y/imaginary value in Q 1, and hypotenuse r extends from origin to that point (x+yi) in Q 1. The angle at the origin is theta. There is an arc going through (x+yi).\" width=\"489\" height=\"332\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4f91609fe4d18f71b4a5d020c257a914cb0cb707\"></button></span><figcaption class=\"os-caption-container\"><span class=\"os-title-label\">图</span><span class=\"os-number\"></span></figcaption></figure></div>",
+      "text_en": "Figure 5",
+      "text_zh": "图"
+    },
+    {
+      "id": "fs-id1165135245777",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135245777\">We use the term <strong>modulus</strong> to represent the absolute value of a complex number, or the distance from the origin to the point <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> The modulus, then, is the same as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> the radius in polar form. We use <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>θ</mi></mrow></annotation-xml></semantics></math></span> to indicate the angle of direction (just as with polar coordinates). Substituting, we have</p>",
+      "zh": "<p id=\"fs-id1165135245777\">我们 使用 项<strong>模</strong>到 表示 绝对值 的 复杂 数，或 距离 从 原点 到 点<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span>模，然后，是 相同 作为<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>半径 在 极坐标形式。我们 使用<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>θ</mi></mrow></annotation-xml></semantics></math></span>到 indicate 角 的 方向 (正 作为 用 极坐标)。代入，我们 有</p>",
+      "text_en": "We use the term modulus to represent the absolute value of a complex number, or the distance from the origin to the point ( x , y ) . ( x , y ) . The modulus, then, is the same as r , r , the radius in polar form. We use θ θ to indicate the angle of direction (just as with polar coordinates). Substituting, we have",
+      "text_zh": "我们 使用 项 模 到 表示 绝对值 的 复杂 数，或 距离 从 原点 到 点 ( x , y ) . ( x , y ) . 模，然后，是 相同 作为 r , r , 半径 在 极坐标形式。我们 使用 θ θ 到 indicate 角 的 方向 (正 作为 用 极坐标)。代入，我们 有"
+    },
+    {
+      "id": "fs-id1165137643584",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137643584\">Writing a complex number in polar form involves the following conversion formulas:</p>",
+      "zh": "<p id=\"fs-id1165137643584\">写出 复杂 数 在 极坐标形式 involves 下列 conversion 公式:</p>",
+      "text_en": "Writing a complex number in polar form involves the following conversion formulas:",
+      "text_zh": "写出 复杂 数 在 极坐标形式 involves 下列 conversion 公式:"
+    },
+    {
+      "id": "fs-id1165134073108",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134073108\">Making a direct substitution, we have</p>",
+      "zh": "<p id=\"fs-id1165134073108\">Making direct 代入法，我们 有</p>",
+      "text_en": "Making a direct substitution, we have",
+      "text_zh": "Making direct 代入法，我们 有"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Expressing a Complex Number Using Polar Coordinates</h4>",
+      "zh": "<h4 data-type=\"title\">表示 复杂 数 使用 极坐标</h4>",
+      "text_en": "Expressing a Complex Number Using Polar Coordinates",
+      "text_zh": "表示 复杂 数 使用 极坐标"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Polar Form of a Complex Number</h4>",
+      "zh": "<h4 data-type=\"title\">求 极坐标形式 的 复杂 数</h4>",
+      "text_en": "Finding the Polar Form of a Complex Number",
+      "text_zh": "求 极坐标形式 的 复杂 数"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Converting a Complex Number from Polar to Rectangular Form</h3>",
+      "zh": "<h3 data-type=\"title\">转换 复杂 数 从 Polar 到 直角坐标形式</h3>",
+      "text_en": "Converting a Complex Number from Polar to Rectangular Form",
+      "text_zh": "转换 复杂 数 从 Polar 到 直角坐标形式"
+    },
+    {
+      "id": "fs-id1165135664797",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135664797\">Converting a complex number from polar form to rectangular form is a matter of evaluating what is given and using the distributive property. In other words, given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> first evaluate the trigonometric functions <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> Then, multiply through by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165135664797\">转换 复杂 数 从 极坐标形式 到 直角坐标形式 是 matter 的 求值 什么 是 已知 与 使用 distributive 性质。在 其他 words，已知<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span>第一 求值 三角函数<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow></annotation-xml></semantics></math></span>与<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span>然后，乘 通过 由<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Converting a complex number from polar form to rectangular form is a matter of evaluating what is given and using the distributive property. In other words, given z = r ( cos θ + i sin θ ) , z = r ( cos θ + i sin θ ) , first evaluate the trigonometric functions cos θ cos θ and sin θ . sin θ . Then, multiply through by r . r .",
+      "text_zh": "转换 复杂 数 从 极坐标形式 到 直角坐标形式 是 matter 的 求值 什么 是 已知 与 使用 distributive 性质。在 其他 words，已知 z = r ( cos θ + i sin θ ) , z = r ( cos θ + i sin θ ) , 第一 求值 三角函数 cos θ cos θ 与 sin θ . sin θ . 然后，乘 通过 由 r . r ."
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Polar to Rectangular Form</h4>",
+      "zh": "<h4 data-type=\"title\">转换 从 Polar 到 直角坐标形式</h4>",
+      "text_en": "Converting from Polar to Rectangular Form",
+      "text_zh": "转换 从 Polar 到 直角坐标形式"
+    },
+    {
+      "id": "fs-id1165137732869",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137732869\">Convert the polar form of the given complex number to rectangular form:</p>",
+      "zh": "<p id=\"fs-id1165137732869\">转换 极坐标形式 的 已知 复杂 数 到 直角坐标形式:</p>",
+      "text_en": "Convert the polar form of the given complex number to rectangular form:",
+      "text_zh": "转换 极坐标形式 的 已知 复杂 数 到 直角坐标形式:"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Rectangular Form of a Complex Number</h4>",
+      "zh": "<h4 data-type=\"title\">求 直角坐标形式 的 复杂 数</h4>",
+      "text_en": "Finding the Rectangular Form of a Complex Number",
+      "text_zh": "求 直角坐标形式 的 复杂 数"
+    },
+    {
+      "id": "fs-id1165137571082",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137571082\">Convert the complex number to rectangular form:</p>",
+      "zh": "<p id=\"fs-id1165137571082\">转换 复杂 数 到 直角坐标形式:</p>",
+      "text_en": "Convert the complex number to rectangular form:",
+      "text_zh": "转换 复杂 数 到 直角坐标形式:"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding Products of Complex Numbers in Polar Form</h3>",
+      "zh": "<h3 data-type=\"title\">求 Products 的 复数 在 极坐标形式</h3>",
+      "text_en": "Finding Products of Complex Numbers in Polar Form",
+      "text_zh": "求 Products 的 复数 在 极坐标形式"
+    },
+    {
+      "id": "fs-id1165137660156",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137660156\">Now that we can convert complex numbers to polar form we will learn how to perform operations on complex numbers in polar form. For the rest of this section, we will work with formulas developed by French mathematician Abraham <span data-type=\"term\" class=\"no-emphasis\" id=\"term631\" group-by=\"D\">De Moivre</span> (1667-1754). These formulas have made working with products, quotients, powers, and roots of complex numbers much simpler than they appear. The rules are based on multiplying the moduli and adding the arguments.</p>",
+      "zh": "<p id=\"fs-id1165137660156\">现在 使得 我们 可以 转换 复数 到 极坐标形式 我们 将 learn 如何 到 perform operations 在 复数 在 极坐标形式。对于 rest 的 此 节，我们 将 处理 用 公式 developed 由 French mathematician Abraham<span data-type=\"term\" class=\"no-emphasis\" id=\"term631\" group-by=\"D\">De Moivre</span>(1667-1754)。这些 公式 有 made working 用 products，quotients，powers，与 roots 的 复数 much simpler 比 它们 appear。rules 是 based 在 乘 moduli 与 加 arguments.</p>",
+      "text_en": "Now that we can convert complex numbers to polar form we will learn how to perform operations on complex numbers in polar form. For the rest of this section, we will work with formulas developed by French mathematician Abraham De Moivre (1667-1754). These formulas have made working with products, quotients, powers, and roots of complex numbers much simpler than they appear. The rules are based on multiplying the moduli and adding the arguments.",
+      "text_zh": "现在 使得 我们 可以 转换 复数 到 极坐标形式 我们 将 learn 如何 到 perform operations 在 复数 在 极坐标形式。对于 rest 的 此 节，我们 将 处理 用 公式 developed 由 French mathematician Abraham De Moivre (1667-1754)。这些 公式 有 made working 用 products，quotients，powers，与 roots 的 复数 much simpler 比 它们 appear。rules 是 based 在 乘 moduli 与 加 arguments."
+    },
+    {
+      "id": "fs-id1165135178402",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135178402\">If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>  then the product of these numbers is given as:</p>",
+      "zh": "<p id=\"fs-id1165135178402\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow></annotation-xml></semantics></math></span>与<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>然后 积 的 这些 数 是 已知 作为:</p>",
+      "text_en": "If z 1 = r 1 ( cos θ 1 + i sin θ 1 ) z 1 = r 1 ( cos θ 1 + i sin θ 1 ) and z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , then the product of these numbers is given as:",
+      "text_zh": "z 1 = r 1 ( cos θ 1 + i sin θ 1 ) z 1 = r 1 ( cos θ 1 + i sin θ 1 ) 与 z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , 然后 积 的 这些 数 是 已知 作为:"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Product of Two Complex Numbers in Polar Form</h4>",
+      "zh": "<h4 data-type=\"title\">求 积 的 两个 复数 在 极坐标形式</h4>",
+      "text_en": "Finding the Product of Two Complex Numbers in Polar Form",
+      "text_zh": "求 积 的 两个 复数 在 极坐标形式"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding Quotients of Complex Numbers in Polar Form</h3>",
+      "zh": "<h3 data-type=\"title\">求 Quotients 的 复数 在 极坐标形式</h3>",
+      "text_en": "Finding Quotients of Complex Numbers in Polar Form",
+      "text_zh": "求 Quotients 的 复数 在 极坐标形式"
+    },
+    {
+      "id": "fs-id1165134389944",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134389944\">The quotient of two complex numbers in polar form is the quotient of the two moduli and the difference of the two arguments.</p>",
+      "zh": "<p id=\"fs-id1165134389944\">商 的 两个 复数 在 极坐标形式 是 商 的 两个 moduli 与 差 的 两个 arguments.</p>",
+      "text_en": "The quotient of two complex numbers in polar form is the quotient of the two moduli and the difference of the two arguments.",
+      "text_zh": "商 的 两个 复数 在 极坐标形式 是 商 的 两个 moduli 与 差 的 两个 arguments."
+    },
+    {
+      "id": "fs-id1165135541727",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135541727\">If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>  then the quotient of these numbers is</p>",
+      "zh": "<p id=\"fs-id1165135541727\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n </mrow></annotation-xml></semantics></math></span>与<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo><mi>cos</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>然后 商 的 这些 数 是</p>",
+      "text_en": "If z 1 = r 1 ( cos θ 1 + i sin θ 1 ) z 1 = r 1 ( cos θ 1 + i sin θ 1 ) and z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , then the quotient of these numbers is",
+      "text_zh": "z 1 = r 1 ( cos θ 1 + i sin θ 1 ) z 1 = r 1 ( cos θ 1 + i sin θ 1 ) 与 z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , z 2 = r 2 ( cos θ 2 + i sin θ 2 ) , 然后 商 的 这些 数 是"
+    },
+    {
+      "id": "fs-id1165135189946",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135189946\"><strong>Given two complex numbers in polar form, find the quotient.\n</strong></p>",
+      "zh": "<p id=\"fs-id1165135189946\"><strong>已知 两个 复数 在 极坐标形式，求 商.</strong></p>",
+      "text_en": "Given two complex numbers in polar form, find the quotient.",
+      "text_zh": "已知 两个 复数 在 极坐标形式，求 商."
+    },
+    {
+      "id": "fs-id1165135260707",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165135260707\" type=\"1\"><li>Divide <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>.</mo></mrow></annotation-xml></semantics></math> </li>\n<li>Find <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow></annotation-xml></semantics></math> </li>\n<li>Substitute the results into the formula: <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math> Replace <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi></mrow></annotation-xml></semantics></math> with <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>,</mo></mrow></annotation-xml></semantics></math> and replace <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>θ</mi></mrow></annotation-xml></semantics></math> with <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow></annotation-xml></semantics></math>\n</li>\n<li>Calculate the new trigonometric expressions and multiply through by <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math>\n</li></ol>",
+      "zh": "<ol id=\"fs-id1165135260707\" type=\"1\"><li>除<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></li><li>求<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></li><li>代入 results 化为 公式:<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math>Replace<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi></mrow></annotation-xml></semantics></math>用<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>r</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  <mo>,</mo></mrow></annotation-xml></semantics></math>与 replace<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>θ</mi></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>θ</mi></mrow></annotation-xml></semantics></math>用<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>θ</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>−</mo><msub>\n   <mi>θ</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></li><li>Calculate new 三角表达式 与 乘 通过 由<math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math></li></ol>",
+      "text_en": "Divide r 1 r 2 . r 1 r 2 . Find θ 1 − θ 2 . θ 1 − θ 2 . Substitute the results into the formula: z = r ( cos θ + i sin θ ) . z = r ( cos θ + i sin θ ) . Replace r r with r 1 r 2 , r 1 r 2 , and replace θ θ with θ 1 − θ 2 . θ 1 − θ 2 . Calculate the new trigonometric expressions and multiply through by r . r .",
+      "text_zh": "除 r 1 r 2 . r 1 r 2 . 求 θ 1 − θ 2 . θ 1 − θ 2 . 代入 results 化为 公式: z = r ( cos θ + i sin θ ) . z = r ( cos θ + i sin θ ) . Replace r r 用 r 1 r 2 , r 1 r 2 , 与 replace θ θ 用 θ 1 − θ 2 . θ 1 − θ 2 . Calculate new 三角表达式 与 乘 通过 由 r . r ."
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Quotient of Two Complex Numbers</h4>",
+      "zh": "<h4 data-type=\"title\">求 商 的 两个 复数</h4>",
+      "text_en": "Finding the Quotient of Two Complex Numbers",
+      "text_zh": "求 商 的 两个 复数"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding Powers of Complex Numbers in Polar Form</h3>",
+      "zh": "<h3 data-type=\"title\">求 Powers 的 复数 在 极坐标形式</h3>",
+      "text_en": "Finding Powers of Complex Numbers in Polar Form",
+      "text_zh": "求 Powers 的 复数 在 极坐标形式"
+    },
+    {
+      "id": "fs-id1165137673556",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137673556\">Finding powers of complex numbers is greatly simplified using <span data-type=\"term\" id=\"term632\" group-by=\"D\">De Moivre’s Theorem</span>. It states that, for a positive integer <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>,</mo><msup>\n   <mi>z</mi>\n   <mi>n</mi>\n  </msup>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mo>,</mo><msup>\n   <mi>z</mi>\n   <mi>n</mi>\n  </msup>\n  </mrow></annotation-xml></semantics></math></span> is found by raising the modulus to the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span> power and multiplying the argument by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> It is the standard method used in modern mathematics.</p>",
+      "zh": "<p id=\"fs-id1165137673556\">求 powers 的 复数 是 greatly 化简后的 使用<span data-type=\"term\" id=\"term632\" group-by=\"D\">De Moivre’s 定理</span>它 states 使得，对于 正 integer<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>,</mo><msup>\n   <mi>z</mi>\n   <mi>n</mi>\n  </msup>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mo>,</mo><msup>\n   <mi>z</mi>\n   <mi>n</mi>\n  </msup>\n  </mrow></annotation-xml></semantics></math></span>是 found 由 raising 模 到<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span>幂 与 乘 辐角 由<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span>它 是 standard 方法 used 在 modern mathematics.</p>",
+      "text_en": "Finding powers of complex numbers is greatly simplified using De Moivre’s Theorem . It states that, for a positive integer n , z n n , z n is found by raising the modulus to the n th n th power and multiplying the argument by n . n . It is the standard method used in modern mathematics.",
+      "text_zh": "求 powers 的 复数 是 greatly 化简后的 使用 De Moivre’s 定理 它 states 使得，对于 正 integer n , z n n , z n 是 found 由 raising 模 到 n th n th 幂 与 乘 辐角 由 n . n . 它 是 standard 方法 used 在 modern mathematics."
+    },
+    {
+      "id": "fs-id1165133349328",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165133349328\">If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> is a complex number, then</p>",
+      "zh": "<p id=\"fs-id1165133349328\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>z</mi><mo>=</mo><mi>r</mi><mrow><mo>(</mo>\n   <mrow>\n    <mi>cos</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi><mo>+</mo><mi>i</mi><mi>sin</mi><mspace width=\"0.3em\"></mspace><mi>θ</mi></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span>是 复杂 数，然后</p>",
+      "text_en": "If z = r ( cos θ + i sin θ ) z = r ( cos θ + i sin θ ) is a complex number, then",
+      "text_zh": "z = r ( cos θ + i sin θ ) z = r ( cos θ + i sin θ ) 是 复杂 数，然后"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Evaluating an Expression Using De Moivre’s Theorem</h4>",
+      "zh": "<h4 data-type=\"title\">求值 表达式 使用 De Moivre’s 定理</h4>",
+      "text_en": "Evaluating an Expression Using De Moivre’s Theorem",
+      "text_zh": "求值 表达式 使用 De Moivre’s 定理"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding Roots of Complex Numbers in Polar Form</h3>",
+      "zh": "<h3 data-type=\"title\">求 Roots 的 复数 在 极坐标形式</h3>",
+      "text_en": "Finding Roots of Complex Numbers in Polar Form",
+      "text_zh": "求 Roots 的 复数 在 极坐标形式"
+    },
+    {
+      "id": "fs-id1165135204421",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135204421\">To find the <span data-type=\"term\" class=\"no-emphasis\" id=\"term633\" group-by=\"n\"><em data-effect=\"italics\">n</em>th root of a complex number</span> in polar form, we use the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span> Root Theorem or <span data-type=\"term\" class=\"no-emphasis\" id=\"term634\" group-by=\"D\">De Moivre’s Theorem</span> and raise the complex number to a power with a rational exponent. There are several ways to represent a formula for finding <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow> <mrow>\n  <mspace width=\"0.3em\"></mspace><mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mspace width=\"0.3em\"></mspace><mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span> roots of complex numbers in polar form.</p>",
+      "zh": "<p id=\"fs-id1165135204421\">到 求<span data-type=\"term\" class=\"no-emphasis\" id=\"term633\" group-by=\"n\"><em data-effect=\"italics\"></em>th 方根 的 复杂 数</span>在 极坐标形式，我们 使用<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span>方根 定理 或<span data-type=\"term\" class=\"no-emphasis\" id=\"term634\" group-by=\"D\">De Moivre’s 定理</span>与 raise 复杂 数 到 幂 用 有理 exponent。There 是 several ways 到 表示 公式 对于 求<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow> <mrow>\n  <mspace width=\"0.3em\"></mspace><mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mspace width=\"0.3em\"></mspace><mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span>roots 的 复数 在 极坐标形式.</p>",
+      "text_en": "To find the n th root of a complex number in polar form, we use the n th n th Root Theorem or De Moivre’s Theorem and raise the complex number to a power with a rational exponent. There are several ways to represent a formula for finding n th n th roots of complex numbers in polar form.",
+      "text_zh": "到 求 th 方根 的 复杂 数 在 极坐标形式，我们 使用 n th n th 方根 定理 或 De Moivre’s 定理 与 raise 复杂 数 到 幂 用 有理 exponent。There 是 several ways 到 表示 公式 对于 求 n th n th roots 的 复数 在 极坐标形式."
+    },
+    {
+      "id": "fs-id1165135436403",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135436403\">To find the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span> root of a complex number in polar form, use the formula given as</p>",
+      "zh": "<p id=\"fs-id1165135436403\">到 求<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext></mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext></mrow></annotation-xml></semantics></math></span>方根 的 复杂 数 在 极坐标形式，使用 公式 已知 作为</p>",
+      "text_en": "To find the n th n th root of a complex number in polar form, use the formula given as",
+      "text_zh": "到 求 n th n th 方根 的 复杂 数 在 极坐标形式，使用 公式 已知 作为"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the <em data-effect=\"italics\">n</em>th Root of a Complex Number</h4>",
+      "zh": "<h4 data-type=\"title\">求<em data-effect=\"italics\"></em>th 方根 的 复杂 数</h4>",
+      "text_en": "Finding the n th Root of a Complex Number",
+      "text_zh": "求 th 方根 的 复杂 数"
+    },
+    {
+      "id": "fs-id1165133361914",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165133361914\">Access these online resources for additional instruction and practice with polar forms of complex numbers.</p>",
+      "zh": "<p id=\"fs-id1165133361914\">Access 这些 在线 资源 对于 更多 指导 与 练习 用 polar 形式 的 复数.</p>",
+      "text_en": "Access these online resources for additional instruction and practice with polar forms of complex numbers.",
+      "text_zh": "Access 这些 在线 资源 对于 更多 指导 与 练习 用 polar 形式 的 复数."
+    },
+    {
+      "id": "fs-id1165135329691",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165135329691\">\n<li><a href=\"http://openstax.org/l/prodquocomplex\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to The Product and Quotient of Complex Numbers in Trigonometric Form\">The Product and Quotient of Complex Numbers in Trigonometric Form</a></li>\n  <li><a href=\"http://openstax.org/l/demoivre\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to De Moivre’s Theorem\">De Moivre’s Theorem</a></li></ul>",
+      "zh": "<ul id=\"fs-id1165135329691\"><li><a href=\"http://openstax.org/l/prodquocomplex\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to The Product and Quotient of Complex Numbers in Trigonometric Form\">积 与 商 的 复数 在 Trigonometric 形式</a></li><li><a href=\"http://openstax.org/l/demoivre\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to De Moivre’s Theorem\">De Moivre’s 定理</a></li></ul>",
+      "text_en": "The Product and Quotient of Complex Numbers in Trigonometric Form De Moivre’s Theorem",
+      "text_zh": "积 与 商 的 复数 在 Trigonometric 形式 De Moivre’s 定理"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">10.5 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\"><span class=\"os-text\">10.5 节 练习</span></h3>",
+      "text_en": "10.5 Section Exercises",
+      "text_zh": "10.5 节 练习"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verbal</h4>",
+      "zh": "口头题",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Algebraic</h4>",
+      "zh": "代数题",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "fs-id1165135665413",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135665413\">For the following exercises, find the absolute value of the given complex number.</p>",
+      "zh": "<p id=\"fs-id1165135665413\">对于下列练习，求 绝对值 的 已知 复杂 数.</p>",
+      "text_en": "For the following exercises, find the absolute value of the given complex number.",
+      "text_zh": "对于下列练习，求 绝对值 的 已知 复杂 数."
+    },
+    {
+      "id": "fs-id1165134386618",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134386618\">For the following exercises, write the complex number in polar form.</p>",
+      "zh": "<p id=\"fs-id1165134386618\">对于下列练习，写出 复杂 数 在 极坐标形式.</p>",
+      "text_en": "For the following exercises, write the complex number in polar form.",
+      "text_zh": "对于下列练习，写出 复杂 数 在 极坐标形式."
+    },
+    {
+      "id": "fs-id1165135499587",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135499587\">For the following exercises, convert the complex number from polar to rectangular form.</p>",
+      "zh": "<p id=\"fs-id1165135499587\">对于下列练习，将复数由极坐标形式化为直角坐标形式。</p>",
+      "text_en": "For the following exercises, convert the complex number from polar to rectangular form.",
+      "text_zh": "对于下列练习，将复数由极坐标形式化为直角坐标形式。"
+    },
+    {
+      "id": "fs-id1165134357546",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165134357546\">For the following exercises, find <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span> in polar form.</p>",
+      "zh": "<p id=\"fs-id1165134357546\">对于下列练习，求<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>z</mi>\n   <mn>1</mn>\n  </msub>\n  <msub>\n   <mi>z</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span>在 极坐标形式.</p>",
+      "text_en": "For the following exercises, find z 1 z 2 z 1 z 2 in polar form.",
+      "text_zh": "对于下列练习，求 z 1 z 2 z 1 z 2 在 极坐标形式."
+    },
+    {
+      "id": "fs-id1165135662421",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135662421\">For the following exercises, find <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  </mrow></annotation-xml></semantics></math></span> in polar form.</p>",
+      "zh": "<p id=\"fs-id1165135662421\">对于下列练习，求<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n   <mrow>\n    <msub>\n     <mi>z</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  </mfrac>\n  </mrow></annotation-xml></semantics></math></span>在 极坐标形式.</p>",
+      "text_en": "For the following exercises, find z 1 z 2 z 1 z 2 in polar form.",
+      "text_zh": "对于下列练习，求 z 1 z 2 z 1 z 2 在 极坐标形式."
+    },
+    {
+      "id": "fs-id1165133028482",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165133028482\">For the following exercises, find the powers of each complex number in polar form.</p>",
+      "zh": "<p id=\"fs-id1165133028482\">对于下列练习，求极坐标形式下每个复数的幂。</p>",
+      "text_en": "For the following exercises, find the powers of each complex number in polar form.",
+      "text_zh": "对于下列练习，求极坐标形式下每个复数的幂。"
+    },
+    {
+      "id": "fs-id1165135352989",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135352989\">For the following exercises, evaluate each root.</p>",
+      "zh": "<p id=\"fs-id1165135352989\">对于下列练习，求各方根的值。</p>",
+      "text_en": "For the following exercises, evaluate each root.",
+      "text_zh": "对于下列练习，求各方根的值。"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Graphical</h4>",
+      "zh": "图象题",
+      "text_en": "Graphical",
+      "text_zh": "图象题"
+    },
+    {
+      "id": "fs-id1165137895099",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137895099\">For the following exercises, plot the complex number in the complex plane.</p>",
+      "zh": "<p id=\"fs-id1165137895099\">对于下列练习，在复平面中描出复数对应的点。</p>",
+      "text_en": "For the following exercises, plot the complex number in the complex plane.",
+      "text_zh": "对于下列练习，在复平面中描出复数对应的点。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Technology</h4>",
+      "zh": "技术题",
+      "text_en": "Technology",
+      "text_zh": "技术题"
+    },
+    {
+      "id": "fs-id1165137647538",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137647538\">For the following exercises, find all answers rounded to the nearest hundredth.</p>",
+      "zh": "<p id=\"fs-id1165137647538\">对于下列练习，求 所有 answers rounded 到 nearest hundredth.</p>",
+      "text_en": "For the following exercises, find all answers rounded to the nearest hundredth.",
+      "text_zh": "对于下列练习，求 所有 answers rounded 到 nearest hundredth."
+    }
+  ]
+}
