@@ -11,8 +11,8 @@ const i18n = read('src/js/i18n.js');
 const css = read('src/css/app.css');
 const reg = JSON.parse(read('data/registry/books.json'));
 
-ok('顶栏内嵌语言切换', /cn-header-actions/.test(html) && /<div class="cn-lang-toggle"/.test(html) && /\.cn-lang-toggle\s*\{[^}]*position:\s*static/.test(css));
-ok('顶栏无固定右内边距且不溢出', /\.cn-header\s*\{[^}]*padding:\s*0 1\.6rem/.test(css) && /max-width:\s*100vw/.test(css));
+ok('顶栏内嵌语言切换', /cn-header-actions/.test(html) && /<div class="cn-lang-toggle"/.test(html) && /\.cn-lang-toggle\s*\{[^}]*flex:\s*none/.test(css));
+ok('顶栏不溢出且语言按钮常驻可见', /\.cn-header\s*\{[^}]*max-width:\s*100vw/.test(css) && /\.cn-header\s*\{[^}]*overflow:\s*hidden/.test(css) && /\.cn-header-actions\s*\{[^}]*flex:\s*none/.test(css));
 ok('抽屉宽度 ≤80vw', /--cn-drawer-w:\s*min\(80vw/.test(css));
 ok('按段落锚定', /data-block-id/.test(i18n) && /data-block-id/.test(render));
 ok('切换捕获与还原', /captureAnchor/.test(i18n) && /restoreAnchor/.test(i18n));
@@ -44,7 +44,7 @@ const nav = JSON.parse(read('data/i18n/nav.zh.json'));
 ok('目录与上下页译文索引覆盖物化生四本', ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology']
   .every((b) => nav.books[b] && Object.keys(nav.books[b].pages).length > 200
     && Object.keys(nav.books[b].chapters).length >= 20));
-ok('面包屑可折叠跳转 + 上下页使用中文导航', /cn-breadcrumb-fold/.test(readerJs)
+ok('两段式面包屑 + 上下页使用中文导航', /cn-breadcrumb-line/.test(readerJs)
   && /pageTitle\(/.test(readerJs) && /chapterTitle\(/.test(readerJs) && /data-search-book/.test(readerJs));
 ok('抽屉目录与首页章节使用中文导航', /navZh\(nav, book/.test(catalogJs) && /chapterChips/.test(catalogJs));
 ok('搜索按钮使用手写 SVG 且界面无 emoji', /iconSearch/.test(read('src/modules/icons.js'))
@@ -56,7 +56,7 @@ ok('学科搜索入口 + 多页高亮 + 块跳转', /data-search-book/.test(cata
 ok('悬浮中央搜索框仅输入关键词且不占顶栏', /cn-search-overlay/.test(html) && /cn-search-float/.test(html)
   && !/cn-search-scope/.test(html) && /position:\s*fixed/.test(css) && /justify-content:\s*center/.test(css)
   && !/\.cn-header \.cn-search-form/.test(css));
-ok('搜索结果浅灰细线分隔', /\.cn-search-result\s*\{[^}]*border-bottom:\s*1px solid #e0e0e0/.test(css));
+ok('搜索结果清晰分隔线', /\.cn-search-result\s*\{[^}]*border-bottom:\s*var\(--cn-line\)/.test(css));
 ok('倒排索引与单请求检索', /data\/search\//.test(searchJs) && /parsePostings/.test(searchJs)
   && !/for \(const p of toc\.pages/.test(searchJs)
   && fs.existsSync('scripts/build-search-index.mjs')
@@ -65,3 +65,15 @@ ok('中英切换段落蓝色高亮', /cn-lang-flash/.test(i18n) && /@keyframes c
 ok('OpenStax 图片 CDN 兜底', /https:\/\/openstax\.org/.test(renderJs)
   && /image-cdn\/v1\/f=webp/.test(renderJs));
 ok('导航译文生成脚本可复现', fs.existsSync('scripts/build-nav-i18n.mjs') && /CHAPTER_ZH/.test(read('scripts/build-nav-i18n.mjs')));
+
+// v9 UI 修复与交互
+ok('悬浮搜索框仅保留搜索按钮', /cn-search-float-submit/.test(html) && !/cn-search-float-close/.test(html));
+ok('搜索结果仅高亮关键词，不整段刷蓝', /highlightSnippet/.test(searchJs) && !/\.cn-search-frag\s*\{[^}]*background:\s*#d6ecff/.test(css));
+ok('关闭搜索浮窗不残留上一轮结果状态', /state\.view = null/.test(app) && /state\.search = null/.test(app));
+ok('目录译文无 undefined 且章节页补齐中文名', !/undefined/.test(read('data/i18n/nav.zh.json'))
+  && /pageTitleZh\[c\.slug\] = zh/.test(read('scripts/build-nav-i18n.mjs')));
+ok('两级面包屑 + 并列章节列表', !/cn-breadcrumb-fold/.test(readerJs + catalogJs) && /cn-book-head/.test(catalogJs)
+  && /cn-page-head/.test(readerJs));
+ok('笔记与收藏功能', /cn-drawer-notes/.test(html) && /cn-drawer-favorites/.test(html)
+  && /saveNote/.test(app) && /toggleFavorite/.test(app) && /cn-fab/.test(html));
+ok('细线加深以减轻视觉疲劳', /--cn-line:\s*2px solid/.test(css));

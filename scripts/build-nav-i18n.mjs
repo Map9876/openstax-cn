@@ -56,6 +56,7 @@ const CHAPTER_ZH = {
 function build(book) {
   const toc = readJson(`data/books/${book}/toc.json`);
   const pages = toc.pages || [];
+  const chapters = toc.chapters || [];
   const pageTitleZh = {};
   const chapterTitleZh = {};
   const unitTitleZh = {};
@@ -112,7 +113,6 @@ function build(book) {
   });
 
   // 3) 章导言「本章大纲」按节号/位置与 TOC 对齐 -> 节中文标题
-  const chapters = toc.chapters || [];
   for (const c of chapters) {
     const intro = pages.find((p) => p.chapter === c.number && /-introduction$/.test(p.slug));
     const secs = pages.filter((p) => p.chapter === c.number && /^\d+\.\d+\s/.test(clean(p.title)));
@@ -153,6 +153,13 @@ function build(book) {
     if (!zh) zh = CHAPTER_ZH[clean(c.title).replace(/’/g, "'")] || CHAPTER_ZH[clean(c.title)] || '';
     if (zh) chapterTitleZh[c.number] = zh;
     chapterList.push({ number: c.number, slug: c.slug, en: clean(c.title), zh });
+    // 章节页（toc.chapters 的 slug 不在 toc.pages 中）：补章节中文名，避免导航显示英文/undefined
+    if (c.slug && !pageTitleZh[c.slug] && zh) pageTitleZh[c.slug] = zh;
+  }
+
+  // 清理无效译文键，避免目录出现 undefined
+  for (const [k, v] of Object.entries(pageTitleZh)) {
+    if (!v || /undefined|null|nan/i.test(String(v))) delete pageTitleZh[k];
   }
 
   return {

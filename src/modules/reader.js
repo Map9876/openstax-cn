@@ -1,7 +1,8 @@
-// 阅读层：折叠面包屑、正文区块渲染、上下页导航（全部跟随中英文）
+// 阅读层：简洁两段式面包屑（首页 / 当前学科）、正文区块、工具条与上下页导航
 import { renderBlocks } from '../js/render.js';
-import { bookTitle, uiText, cleanText, pageTitle, chapterTitle, unitTitle, navZh } from './data.js';
-import { iconSearch } from './icons.js';
+import { bookTitle, uiText, cleanText, pageTitle, chapterTitle, navZh } from './data.js';
+import { iconSearch, iconNote, iconBookmark } from './icons.js';
+import { isFavorite } from './userdata.js';
 
 function escapeHtml(s) {
   return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -16,13 +17,9 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
   const title = pageTitle(page, lang, nav, book, slug);
   const bTitle = bookTitle(b, lang);
   const chTitle = chapterTitle({ number: page.chapter, title: page.chapter_title }, lang, nav, book);
-  const uTitle = page.unit ? unitTitle(page.unit, lang, nav, book) : '';
-  const bookLabel = `<a href="#">${escapeHtml(bTitle)}</a>`;
-  const chapterLabel = page.chapter
-    ? `<a href="#${book}/${toc?.chapters?.find((c) => c.number === page.chapter)?.slug || ''}">${escapeHtml(chTitle)}</a>`
-    : '';
-  const unitLabel = uTitle ? `<span class="cn-crumb-unit">${escapeHtml(uTitle)}</span>` : '';
-  const crumb = [bookLabel, unitLabel, chapterLabel].filter(Boolean).join('<span class="cn-crumb-sep">›</span>');
+  const fav = isFavorite(book, slug);
+  // 不采用多级文件夹式面包屑：首页 → 学科，章节名作为页面副标题
+  const crumb = `<a href="#">${zh ? '首页' : 'Home'}</a><span class="cn-crumb-sep">›</span><a href="#${book}">${escapeHtml(bTitle)}</a>`;
   const html = renderBlocks(page, lang);
   const pages = toc?.pages || [];
   const idx = pages.findIndex((x) => x.slug === slug);
@@ -32,15 +29,14 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
   const nextText = uiText(ui, lang, 'next', '下一页');
   const label = (p) => pageTitle({ title: { en: p.title, zh: navZh(nav, book, 'pages', p.slug) } }, lang, nav, book, p.slug);
   return `<div class="cn-content-wrap">
-    <details class="cn-breadcrumb-fold" aria-label="${zh ? '路径导航' : 'Breadcrumb'}">
-      <summary>${crumb}<span class="cn-crumb-sep">›</span><strong>${escapeHtml(title)}</strong></summary>
-      <div class="cn-crumb-menu">
-        <a href="#">${escapeHtml(bTitle)}</a>
-        ${uTitle ? `<a href="#${book}">${escapeHtml(uTitle)}</a>` : ''}
-        ${chTitle ? `<a href="#${book}/${toc?.chapters?.find((c) => c.number === page.chapter)?.slug || ''}">${escapeHtml(chTitle)}</a>` : ''}
-        <a href="#${book}/${slug}">${escapeHtml(title)}</a>
+    <div class="cn-breadcrumb-line">${crumb}</div>
+    <div class="cn-page-head">
+      <div class="cn-page-titles"><h2>${escapeHtml(title)}</h2>${chTitle ? `<p class="cn-page-sub">${escapeHtml(page.chapter || '')} · ${escapeHtml(chTitle)}</p>` : ''}</div>
+      <div class="cn-page-tools">
+        <button type="button" class="cn-tool-btn" data-note-open="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '笔记' : 'Notes'}" aria-label="${zh ? '笔记' : 'Notes'}">${iconNote()}<span>${zh ? '笔记' : 'Note'}</span></button>
+        <button type="button" class="cn-tool-btn${fav ? ' active' : ''}" data-fav-toggle="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '收藏此页' : 'Bookmark'}" aria-label="${zh ? '收藏此页' : 'Bookmark'}">${iconBookmark(fav)}<span>${fav ? (zh ? '已收藏' : 'Saved') : (zh ? '收藏' : 'Save')}</span></button>
       </div>
-    </details>
+    </div>
     <div class="cn-breadcrumb-line"><a href="${page.source_url}" target="_blank" rel="noopener">${uiText(ui, lang, 'source', '查看原版')}</a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button></div>
     <article class="cn-content" aria-label="${escapeAttr(title)}">${html}</article>
     <nav class="cn-pager">

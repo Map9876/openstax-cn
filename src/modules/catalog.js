@@ -1,6 +1,7 @@
-// 目录层：紧凑高密度翻译导航首页、教材卡片、抽屉目录与章列表
+// 目录层：紧凑高密度翻译导航首页、教材卡片、抽屉目录（TOC/教材/笔记/收藏）与章列表
 import { bookTitle, uiText, cleanText, navZh, chapterTitle, unitTitle, tocItemTitle } from './data.js';
-import { iconSearch } from './icons.js';
+import { iconSearch, iconBook, iconNote } from './icons.js';
+import { getNotes, getFavorites, pageKey } from './userdata.js';
 
 const P0_ORDER = ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology'];
 
@@ -81,9 +82,21 @@ export function renderChapterOrBook(toc, registry, book, ui, lang, nav) {
   const b = registry?.books?.find((x) => x.slug === book) || toc;
   const title = bookTitle(b, lang);
   const chapters = toc?.chapters || [];
-  const list = chapters.map((c) => `<p><a href="#${book}/${c.slug}">${escapeHtml(c.number)} ${escapeHtml(chapterTitle(c, lang, nav, book))}</a></p>`).join('');
+  // 教材首页直接列出章节，章节是并列结构，不做多层嵌套
+  const list = chapters.map((c) => {
+    const label = chapterTitle(c, lang, nav, book);
+    const first = c.slug || (toc?.pages || []).find((p) => p.chapter === c.number && /-introduction$/.test(p.slug))?.slug;
+    return `<p><a href="#${book}/${first || ''}">${escapeHtml(c.number)} ${escapeHtml(label)}</a></p>`;
+  }).join('');
   const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button>`;
-  return `<div class="cn-content-wrap"><h2>${escapeHtml(title)}</h2>${searchBtn}${list}</div>`;
+  return `<div class="cn-content-wrap"><div class="cn-book-head"><h2>${escapeHtml(title)}</h2>${searchBtn}</div><div class="cn-chapter-list">${list}</div></div>`;
+}
+
+// 收藏与笔记列表；页面标题从 nav.zh.json / toc 推断
+function pageLabel(book, slug, registry, nav) {
+  const zh = navZh(nav, book, 'pages', slug);
+  const toc = registry?.books?.find((x) => x.slug === book);
+  return zh || (toc ? cleanText(toc.title) : '') || slug;
 }
 
 export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) {
@@ -107,8 +120,25 @@ export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) 
       tocHtml += `<a class="cn-page-link${p.slug === slug ? ' active' : ''}" href="#${book}/${p.slug}">${escapeHtml(label)}</a>`;
     }
   }
+  const notes = Object.entries(getNotes()).sort((a, b) => b[1].updated - a[1].updated);
+  const notesHtml = notes.length
+    ? notes.map(([k, v]) => {
+      const [bk, sl] = k.split('/');
+      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><p>${escapeHtml(cleanText(v.text).slice(0, 120))}</p><button type="button" class="cn-saved-del" data-del-note="${escapeAttr(k)}">${zh ? '删除' : 'Delete'}</button></div>`;
+    }).join('')
+    : `<p class="cn-meta">${zh ? '还没有笔记。在页面点 ✎ 记录。' : 'No notes yet. Tap ✎ on a page.'}</p>`;
+  const favs = getFavorites();
+  const favsHtml = favs.length
+    ? favs.slice().reverse().map((k) => {
+      const [bk, sl] = k.split('/');
+      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><button type="button" class="cn-saved-del" data-del-fav="${escapeAttr(k)}">${zh ? '取消收藏' : 'Remove'}</button></div>`;
+    }).join('')
+    : `<p class="cn-meta">${zh ? '还没有收藏页面。在页面点 ☆ 收藏。' : 'No favorites yet. Tap ☆ on a page.'}</p>`;
+
   dom.books.innerHTML = bookList;
   dom.toc.innerHTML = tocHtml || `<p>${uiText(ui, lang, 'selectBook', '选择教材后显示目录')}</p>`;
+  dom.notes.innerHTML = notesHtml;
+  dom.favorites.innerHTML = favsHtml;
 }
 
 export function renderSiteDirectory(catalog, registry, lang, nav) {

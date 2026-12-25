@@ -1,4 +1,4 @@
-// 交互层：语言切换按钮、抽屉开关与标签页
+// 交互层：语言切换、抽屉开关与四个标签页（目录/教材/笔记/收藏）
 export function updateToggle(root, lang) {
   for (const b of root.querySelectorAll('.cn-lang-toggle button')) {
     b.classList.toggle('active', b.dataset.lang === lang);
@@ -16,8 +16,10 @@ export function bindUi({ drawer, mask, langButtons, onLangChange }) {
     for (const b of drawer.querySelectorAll('.cn-drawer-tabs button')) {
       b.classList.toggle('active', b.dataset.tab === tab);
     }
-    document.getElementById('cn-drawer-books').style.display = tab === 'books' ? 'block' : 'none';
-    document.getElementById('cn-drawer-toc').style.display = tab === 'toc' ? 'block' : 'none';
+    for (const id of ['toc', 'books', 'notes', 'favorites']) {
+      const el = document.getElementById(`cn-drawer-${id}`);
+      if (el) el.style.display = id === tab ? 'block' : 'none';
+    }
   };
   for (const b of langButtons) b.addEventListener('click', () => onLangChange(b.dataset.lang));
   document.getElementById('cn-menu-btn').addEventListener('click', () => openDrawer('toc'));

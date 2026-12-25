@@ -4,22 +4,31 @@ import { renderHome, renderChapterOrBook, renderDrawer, renderSiteDirectory } fr
 import { renderPage } from '../modules/reader.js';
 import { updateToggle, bindUi } from '../modules/ui.js';
 import { searchBook, renderSearchResults, highlightBlock, preloadIndex } from '../modules/search.js';
-import { iconSearch } from '../modules/icons.js';
+import { iconSearch, iconBook, iconStar, iconNote } from '../modules/icons.js';
+import { saveNote, getNote, toggleFavorite, isFavorite } from '../modules/userdata.js';
 
 const state = { registry: null, catalog: null, nav: null, book: null, slug: null, query: '', block: '', toc: null, page: null, ui: null, view: null, search: null };
 const $ = (s) => document.querySelector(s);
 const main = $('#cn-main');
 const drawer = $('#cn-drawer');
 const mask = $('#cn-drawer-mask');
-const dom = { books: $('#cn-drawer-books'), toc: $('#cn-drawer-toc') };
+const dom = { books: $('#cn-drawer-books'), toc: $('#cn-drawer-toc'), notes: $('#cn-drawer-notes'), favorites: $('#cn-drawer-favorites') };
 const searchInput = $('#cn-search-input');
 const overlay = $('#cn-search-overlay');
 const hint = $('#cn-search-hint');
 const searchForm = $('#cn-search-form');
+const noteDialog = $('#cn-note-dialog');
+const noteText = $('#cn-note-text');
 let scopeBook = '';
+let noteKey = null;
+let uiApi = null;
 
 $('#cn-search-icon').innerHTML = iconSearch('搜索');
 $('#cn-search-open').innerHTML = iconSearch('搜索');
+$('#cn-books-btn').innerHTML = iconBook('教材列表');
+$('#cn-fab-menu').textContent = '☰';
+$('#cn-fab-note').innerHTML = iconNote('笔记');
+$('#cn-fab-fav').innerHTML = iconStar(false, '收藏');
 
 const i18n = createI18n({
   getBlocks: () => [...document.querySelectorAll('.cn-block')],
@@ -49,17 +58,17 @@ function updateSearchText(lang) {
   const scope = currentScope();
   searchInput.placeholder = zh ? '在此科目搜索关键词' : 'Search in this book';
   searchForm.querySelector('.cn-search-float-submit').textContent = zh ? '搜索' : 'Search';
-  searchForm.querySelector('.cn-search-float-close').textContent = zh ? '关闭' : 'Close';
   hint.textContent = zh ? `搜索范围：${bookTitle(state.registry?.books?.find((x) => x.slug === scope), lang) || scope}` : `Scope: ${scope}`;
 }
 
 function openSearchOverlay(book = '', query = '') {
+  // 每次打开都重置搜索状态，避免残留上一次关键词/结果
   scopeBook = book || state.book || defaultScope();
-  updateSearchText(i18n.getLang());
   searchInput.value = query || '';
+  updateSearchText(i18n.getLang());
   overlay.classList.add('open');
   overlay.setAttribute('aria-hidden', 'false');
-  setTimeout(() => searchInput.focus(), 30);
+  setTimeout(() => { searchInput.focus(); searchInput.select(); }, 30);
 }
 
 function closeSearchOverlay() {
@@ -72,6 +81,12 @@ function renderDrawerView() {
     registry: state.registry, toc: state.toc, book: state.book, slug: state.slug,
     ui: state.ui, lang: i18n.getLang(), nav: state.nav
   });
+}
+
+function updateFloatingButtons() {
+  const fav = state.book && state.slug && isFavorite(state.book, state.slug);
+  $('#cn-fab-fav').innerHTML = iconStar(!!fav, '收藏');
+  $('#cn-fab-fav').classList.toggle('active', !!fav);
 }
 
 async function loadRoute() {
@@ -91,7 +106,9 @@ async function loadRoute() {
     state.toc = null; state.page = null; state.view = 'site';
     main.innerHTML = renderSiteDirectory(state.catalog, state.registry, i18n.getLang(), state.nav);
     $('#cn-book-title').textContent = i18n.getLang() === 'zh' ? '全站目录' : 'Site Directory';
+  state.view = 'site';
     renderDrawerView();
+    updateFloatingButtons();
     return;
   }
   if (!state.book) return renderHomeView();
@@ -105,7 +122,7 @@ async function loadRoute() {
     }
   } catch (e) {
     state.toc = null; state.page = null;
-    main.innerHTML = `<div class="cn-content-wrap"><h2>未找到内容</h2><p>${e.message}</p></div>`;
+    main.innerHTML = `<div class="cn-content-wrap"><h2>未找到内容</h2><p>${cleanText(e.message)}</p></div>`;
     return;
   }
   render();
@@ -117,6 +134,7 @@ function renderHomeView() {
   main.innerHTML = renderHome(state.registry, state.ui, i18n.getLang(), state.catalog, state.nav);
   $('#cn-book-title').textContent = 'OpenStax-cn';
   renderDrawerView();
+  updateFloatingButtons();
 }
 
 function render() {
@@ -137,12 +155,14 @@ function render() {
   $('#cn-book-title').textContent = b ? bookTitle(b, lang) : state.book;
   if (!state.page) {
     main.innerHTML = renderChapterOrBook(state.toc, state.registry, state.book, state.ui, lang, state.nav);
+    updateFloatingButtons();
     return;
   }
   main.innerHTML = renderPage({
     page: state.page, toc: state.toc, slug: state.slug,
     registry: state.registry, book: state.book, ui: state.ui, lang, nav: state.nav
   });
+  updateFloatingButtons();
   if (state.block) applySearchHighlight(state.query, state.block);
 }
 
@@ -160,7 +180,7 @@ async function renderSearchView() {
   state.view = 'search';
   const lang = i18n.getLang();
   const book = state.book || defaultScope();
-  main.innerHTML = `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${lang === 'zh' ? '正在搜索' : 'Searching'}…</h2><button type="button" class="cn-search-close" data-search-close>${lang === 'zh' ? '关闭' : 'Close'}</button></div><p class="cn-meta">${bookTitle(state.registry.books.find((x) => x.slug === book), lang)} · “${cleanText(state.query)}”</p></div>`;
+  main.innerHTML = `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${lang === 'zh' ? '正在搜索' : 'Searching'}…</h2></div><p class="cn-meta">${bookTitle(state.registry.books.find((x) => x.slug === book), lang)} · “${cleanText(state.query)}”</p></div>`;
   renderDrawerView();
   try {
     const hits = await searchBook(book, state.query);
@@ -188,7 +208,31 @@ function openSearch(book, query) {
   location.hash = `#${scope}?q=${encodeURIComponent(q)}`;
 }
 
-bindUi({
+function openNoteDialog(key) {
+  if (!key) return;
+  noteKey = key;
+  const [book, slug] = key.split('/');
+  const title = state.nav?.books?.[book]?.pages?.[slug] || slug;
+  $('#cn-note-title').textContent = `${title} · ${i18n.getLang() === 'zh' ? '笔记' : 'Note'}`;
+  noteText.value = getNote(book, slug);
+  noteDialog.classList.add('open');
+  noteDialog.setAttribute('aria-hidden', 'false');
+  setTimeout(() => noteText.focus(), 30);
+}
+function closeNoteDialog() {
+  noteDialog.classList.remove('open');
+  noteDialog.setAttribute('aria-hidden', 'true');
+  noteKey = null;
+}
+function saveCurrentNote() {
+  if (!noteKey) return;
+  const [book, slug] = noteKey.split('/');
+  saveNote(book, slug, noteText.value);
+  $('#cn-note-status').textContent = i18n.getLang() === 'zh' ? '已自动保存' : 'Saved';
+  renderDrawerView();
+}
+
+uiApi = bindUi({
   drawer, mask,
   langButtons: document.querySelectorAll('.cn-lang-toggle button'),
   onLangChange: (lang) => i18n.setLang(lang)
@@ -199,13 +243,27 @@ searchForm.addEventListener('submit', (e) => {
   e.preventDefault();
   openSearch(currentScope(), searchInput.value);
 });
-searchForm.querySelector('.cn-search-float-close').addEventListener('click', closeSearchOverlay);
 overlay.addEventListener('click', (e) => { if (e.target === overlay) closeSearchOverlay(); });
+$('#cn-fab-menu').addEventListener('click', () => uiApi.openDrawer('toc'));
+$('#cn-fab-note').addEventListener('click', () => {
+  if (state.book && state.slug) openNoteDialog(`${state.book}/${state.slug}`);
+  else uiApi.openDrawer('notes');
+});
+$('#cn-fab-fav').addEventListener('click', () => {
+  if (state.book && state.slug) {
+    toggleFavorite(state.book, state.slug);
+    render();
+  } else uiApi.openDrawer('favorites');
+});
+$('#cn-note-close').addEventListener('click', closeNoteDialog);
+$('#cn-note-save').addEventListener('click', closeNoteDialog);
+noteText.addEventListener('input', saveCurrentNote);
+noteDialog.addEventListener('click', (e) => { if (e.target === noteDialog) closeNoteDialog(); });
 
 document.addEventListener('click', (e) => {
-  const btn = e.target.closest('[data-search-book]');
-  if (btn) {
-    const scope = btn.dataset.searchBook;
+  const searchBtn = e.target.closest('[data-search-book]');
+  if (searchBtn) {
+    const scope = searchBtn.dataset.searchBook;
     const q = currentScope() === scope ? searchInput.value : '';
     if (q) openSearch(scope, q);
     else {
@@ -215,14 +273,30 @@ document.addEventListener('click', (e) => {
     }
     return;
   }
-  if (e.target.closest('[data-search-close]')) {
-    searchInput.value = '';
-    location.hash = state.book ? `#${state.book}` : '#';
+  const noteBtn = e.target.closest('[data-note-open]');
+  if (noteBtn) { openNoteDialog(noteBtn.dataset.noteOpen); return; }
+  const favBtn = e.target.closest('[data-fav-toggle]');
+  if (favBtn) { toggleFavorite(...favBtn.dataset.favToggle.split('/')); render(); return; }
+  const delNote = e.target.closest('[data-del-note]');
+  if (delNote) {
+    const [b, s] = delNote.dataset.delNote.split('/');
+    saveNote(b, s, '');
+    renderDrawerView();
+    return;
+  }
+  const delFav = e.target.closest('[data-del-fav]');
+  if (delFav) {
+    toggleFavorite(...delFav.dataset.delFav.split('/'));
+    renderDrawerView();
+    updateFloatingButtons();
   }
 });
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && overlay.classList.contains('open')) closeSearchOverlay();
+  if (e.key === 'Escape') {
+    if (noteDialog.classList.contains('open')) closeNoteDialog();
+    if (overlay.classList.contains('open')) closeSearchOverlay();
+  }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
     e.preventDefault();
     openSearchOverlay(state.book || '');

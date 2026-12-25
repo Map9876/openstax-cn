@@ -61,12 +61,6 @@ function snippet(text, terms, radius = 42) {
   return (start > 0 ? '…' : '') + escapeHtml(text.slice(start, end)) + (end < text.length ? '…' : '');
 }
 
-function highlight(text, terms) {
-  if (!terms.length) return escapeHtml(text);
-  const re = new RegExp(`(${terms.map(escapeRegExp).join('|')})`, 'gi');
-  return escapeHtml(text).replace(re, '<mark class="cn-hit">$1</mark>');
-}
-
 function countHits(text, terms) {
   let n = 0;
   for (const t of terms) n += (text.toLowerCase().match(new RegExp(escapeRegExp(t), 'g')) || []).length;
@@ -80,7 +74,7 @@ export function highlightBlock(el, terms) {
   const nodes = [];
   while (walker.nextNode()) {
     const n = walker.currentNode;
-    if (n.parentElement?.closest('script,style,mark')) continue;
+    if (n.parentElement?.closest('script,style,mark,.cn-search-book-btn,.cn-search-book-btn *')) continue;
     if (re.test(n.nodeValue)) nodes.push(n);
     re.lastIndex = 0;
   }
@@ -89,6 +83,13 @@ export function highlightBlock(el, terms) {
     span.innerHTML = n.nodeValue.replace(re, '<mark class="cn-hit">$1</mark>');
     n.replaceWith(...span.childNodes);
   }
+}
+
+// 仅给搜索片段里的关键词上色，不把整段背景刷蓝
+function highlightSnippet(text, terms) {
+  if (!terms.length) return escapeHtml(text);
+  const re = new RegExp(`(${terms.map(escapeRegExp).join('|')})`, 'gi');
+  return escapeHtml(text).replace(re, '<mark class="cn-hit">$1</mark>');
 }
 
 export async function searchBook(book, query, { onProgress, limit = 120 } = {}) {
@@ -163,18 +164,18 @@ export function renderSearchResults({ book, query, hits, lang, registry }) {
   const b = registry?.books?.find((x) => x.slug === book);
   const title = bookTitle(b, lang) || book;
   if (!hits.length) {
-    return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2><button type="button" class="cn-search-close" data-search-close>${zh ? '关闭' : 'Close'}</button></div>
+    return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2></div>
       <p class="cn-meta">${escapeHtml(title)} · “${escapeHtml(query)}” · ${zh ? '未找到匹配内容' : 'No matches'}</p></div>`;
   }
   const total = hits.reduce((n, h) => n + h.count, 0);
   const list = hits.map((h) => {
     const label = lang === 'zh' ? (h.chapterZh ? `${h.chapter} · ${h.chapterZh} › ` : '') + h.titleZh : (h.chapter ? `${h.chapter} › ` : '') + h.titleEn;
     const blocks = h.blockHits.length
-      ? h.blockHits.map((bh) => `<a class="cn-search-frag" href="#${book}/${h.slug}?q=${encodeURIComponent(query)}&block=${encodeURIComponent(bh.id)}"><span class="cn-search-frag-text">${highlight(snippet(bh.text, terms, 38), terms)}</span><span class="cn-search-frag-pos">${zh ? '定位' : 'Jump'} ↓</span></a>`).join('')
-      : `<a class="cn-search-frag" href="#${book}/${h.slug}?q=${encodeURIComponent(query)}">${highlight(escapeHtml(label), terms)}</a>`;
-    return `<section class="cn-search-result"><h3><a href="#${book}/${h.slug}?q=${encodeURIComponent(query)}">${highlight(label, terms)}</a> <span class="cn-meta">${h.count} ${zh ? '处' : 'hits'}</span></h3>${blocks}</section>`;
+      ? h.blockHits.map((bh) => `<a class="cn-search-frag" href="#${book}/${h.slug}?q=${encodeURIComponent(query)}&block=${encodeURIComponent(bh.id)}"><span class="cn-search-frag-text">${highlightSnippet(snippet(bh.text, terms, 38), terms)}</span><span class="cn-search-frag-pos">${zh ? '定位' : 'Jump'} ↓</span></a>`).join('')
+      : `<a class="cn-search-frag" href="#${book}/${h.slug}?q=${encodeURIComponent(query)}">${highlightSnippet(label, terms)}</a>`;
+    return `<section class="cn-search-result"><h3><a href="#${book}/${h.slug}?q=${encodeURIComponent(query)}">${highlightSnippet(label, terms)}</a> <span class="cn-meta">${h.count} ${zh ? '处' : 'hits'}</span></h3>${blocks}</section>`;
   }).join('');
-  return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2><button type="button" class="cn-search-close" data-search-close>${zh ? '关闭' : 'Close'}</button></div>
-    <p class="cn-meta">${escapeHtml(title)} · “${escapeHtml(query)}” · ${hits.length} ${zh ? '页 / ' : 'pages / '}${total} ${zh ? '处匹配（蓝色高亮）' : 'matches (highlighted)'}</p>
+  return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2></div>
+    <p class="cn-meta">${escapeHtml(title)} · “${escapeHtml(query)}” · ${hits.length} ${zh ? '页 / ' : 'pages / '}${total} ${zh ? '处匹配' : 'matches'}</p>
     ${list}</div>`;
 }

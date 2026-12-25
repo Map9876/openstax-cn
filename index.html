@@ -9,27 +9,26 @@
 </head>
 <body>
   <header class="cn-header">
-    <button id="cn-menu-btn" class="cn-icon-btn" aria-label="打开目录">☰</button>
-    <a class="cn-brand" href="#"><span class="cn-brand-mark">OS</span>OpenStax-cn</a>
+    <button id="cn-menu-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="打开目录" title="目录">☰</button>
+    <a class="cn-brand" href="#" title="OpenStax-cn 首页"><span class="cn-brand-mark">OS</span><span class="cn-brand-text">OpenStax-cn</span></a>
     <span id="cn-book-title" class="cn-book-title"></span>
     <span class="cn-spacer"></span>
     <div class="cn-header-actions">
-      <button id="cn-search-open" class="cn-icon-btn" aria-label="搜索"></button>
-      <button id="cn-books-btn" class="cn-icon-btn" aria-label="教材列表">▤</button>
       <div class="cn-lang-toggle" role="group" aria-label="语言切换">
         <button type="button" data-lang="zh" class="active">中</button>
         <button type="button" data-lang="en">EN</button>
       </div>
+      <button id="cn-search-open" class="cn-icon-btn cn-icon-btn-strong" aria-label="在此科目搜索" title="搜索"></button>
+      <button id="cn-books-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="教材列表" title="教材列表">▤</button>
     </div>
   </header>
 
-  <!-- 屏幕中央悬浮搜索框：仅输入关键词，科目由当前页/搜索范围决定 -->
+  <!-- 屏幕中央悬浮搜索框：仅输入关键词与搜索按钮 -->
   <div id="cn-search-overlay" class="cn-search-overlay" aria-hidden="true">
     <form id="cn-search-form" class="cn-search-float" role="search">
       <span class="cn-search-float-icon" id="cn-search-icon"></span>
       <input id="cn-search-input" class="cn-search-float-input" type="search" placeholder="在此科目搜索关键词" aria-label="在此科目搜索关键词" autocomplete="off">
       <button type="submit" class="cn-search-float-submit" aria-label="搜索">搜索</button>
-      <button type="button" class="cn-search-float-close" aria-label="关闭搜索">关闭</button>
     </form>
     <p id="cn-search-hint" class="cn-search-hint"></p>
   </div>
@@ -39,12 +38,31 @@
     <div class="cn-drawer-tabs">
       <button type="button" data-tab="toc" class="active">目录</button>
       <button type="button" data-tab="books">教材</button>
+      <button type="button" data-tab="notes">笔记</button>
+      <button type="button" data-tab="favorites">收藏</button>
     </div>
     <div class="cn-drawer-body">
       <div id="cn-drawer-toc"></div>
       <div id="cn-drawer-books" style="display:none"></div>
+      <div id="cn-drawer-notes" style="display:none"></div>
+      <div id="cn-drawer-favorites" style="display:none"></div>
     </div>
   </aside>
+
+  <!-- 右下角浮动导航：单手可达的教材/目录、笔记、收藏入口 -->
+  <nav id="cn-fab" class="cn-fab" aria-label="快捷导航">
+    <button type="button" id="cn-fab-menu" class="cn-fab-btn" aria-label="打开目录" title="目录">☰</button>
+    <button type="button" id="cn-fab-note" class="cn-fab-btn" aria-label="笔记" title="笔记">✎</button>
+    <button type="button" id="cn-fab-fav" class="cn-fab-btn" aria-label="收藏" title="收藏">☆</button>
+  </nav>
+
+  <div id="cn-note-dialog" class="cn-modal" aria-hidden="true">
+    <div class="cn-modal-card" role="dialog" aria-modal="true" aria-label="笔记">
+      <div class="cn-modal-head"><strong id="cn-note-title">笔记</strong><button type="button" id="cn-note-close" class="cn-modal-close" aria-label="关闭">✕</button></div>
+      <textarea id="cn-note-text" class="cn-note-text" placeholder="写下这一页的笔记…（自动保存）"></textarea>
+      <div class="cn-modal-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary">保存</button></div>
+    </div>
+  </div>
 
   <main id="cn-main" class="cn-main"></main>
   <script type="module" src="src/js/app.js"></script>
