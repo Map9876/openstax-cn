@@ -1,0 +1,29 @@
+{
+  "title_zh": "7.4 仿真",
+  "blocks": {
+    "title-7-4-simulation": "7.4 仿真",
+    "page_091b6112-41b4-4788-8f84-553ed9d1c1db_titlecreatedbycookbook": "7.4 仿真",
+    "blk-00001": "学习目标",
+    "para-00001": "学完本节后，学生将能够：",
+    "list-00001": "描述仿真的用例及其对数字主线的影响。区分零件仿真、构建仿真与其他仿真类型。理解构建监测的重要性及若干实现手段。",
+    "para-00002": "零件仿真是增材制造工作流中日益普及的一环。可视化并分析零件的结构特性，是生产高质量、有效部件不可缺少的步骤，有望减少迭代次数与失败构建。我们在前几章已讨论过仿真方法，本节旨在将所介绍的技术方法与数字主线结构相衔接。在此语境下将重点考察仿真的两个主要方面：零件仿真与构建/工艺仿真。归根结底，这两种方法彼此高度依赖，也依赖于零件打印的完整上下文。",
+    "blk-00003": "零件仿真",
+    "para-00003": "零件仿真是指评估零件在多种不同条件下的机械性能。通过模拟施加不同物理载荷、温度、变形等，可帮助识别构成零件的各种几何结构是否具备结构完整性。这些过程对于最终确定既节省材料（因而节省成本）又具备足够机械强度以承受预期用途的零件设计极为有用。零件仿真的另一项内容是设计优化。许多面向增材制造的仿真软件都包含针对三维打印优化零件设计的能力。经设计优化的零件利用了三维打印的独特能力，采用传统制造无法实现的几何结构。我们将介绍的两类主要零件优化方式是点阵（晶格）创建与生成式设计。这两种设计优化技术都能使零件打印所需材料更少，同时保持与原设计相同的物理性能。",
+    "blk-00005": "点阵（晶格）创建",
+    "blk-00007": "生成式设计",
+    "blk-00009": "构建仿真",
+    "para-00006": "构建仿真是增材制造工作流的另一部分，用于可视化并深入理解零件的三维打印过程。构建仿真可在给定设备参数下预测三维打印工艺逐层产生的结果，并帮助确保打印作业不会失败。降低可能的打印失败风险，是维持增材制造运营效率与成本效益的关键。",
+    "para-00007": "工艺优化：模拟零件构建有助于找出所有可能导致打印失败的原因，并确保零件以尽可能高的质量打印。工艺仿真软件允许设置三维打印工艺的不同参数，并可视化其将如何影响最终打印零件。",
+    "para-00008": "构建速度：几乎所有增材制造构建仿真软件都会给出指定打印机生产某零件所需时间。该信息不仅有助于确定单个零件的交付周期，也有助于确保设备利用率高效。此外，打印零件的机械性能受其打印方向影响。不同方向会导致不同打印时间，因为需要更多支撑的方向通常比无需支撑的打印耗时更长。构建速度是增材制造生产线中需要跟踪的关键要素，因为它在优化设备开机时间与确保生产尽可能高效方面作用显著。",
+    "fig-00001": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n<span data-type=\"media\" data-alt=\"A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dfec2d43a84094d755ceac0dc0598dbf9303e53f\" data-media-type=\"image/jpeg\" alt=\"A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \" width=\"1300\" height=\"776\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dfec2d43a84094d755ceac0dc0598dbf9303e53f\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.7</span>\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 7.7 这款西门子软件可沿五个轴驱动多个打印头，并将多种制造方式整合进同一设计。构建前的仿真是理解顺序、时序与整体工艺的重要组成部分。（来源：Siemens PLS Software“NX Cam Hybrid Additive Manufacturing”，Flickr，CC BY-ND 2.0）</span>\n</figcaption></figure></div>",
+    "para-00009": "零件优化：从工艺仿真获得的洞见也可用于识别待打印零件的重要机械性能。零件变形是能够仿真的关键因素之一，可准确呈现三维打印件在打印完成后的变形情况。此外，还可仿真打印件的温度梯度，以识别机械性能可能受影响的区域。由于此类仿真比完整变形仿真更快，因此适合用于定位可能发生变形的位置。",
+    "para-00010": "支撑结构：一般而言，当零件具有下方无支撑的悬垂特征时，就需要支撑结构。这些结构通常以与零件本体不同的设置（密度、填充等）打印，并设计为易于从最终打印件上去除。多数构建仿真软件会根据零件的悬垂特征自动生成支撑。对支撑的需求也因打印机而异，有些设备能够打印更大角度的悬垂而无需任何支撑结构。在打印中加入支撑结构前，务必先确定所用打印机的能力，可通过网上可找到的多种“悬垂测试”来完成。虽然加入支撑结构会增加构建时间并带来额外后处理步骤，但为确保零件正确打印可能必不可少。",
+    "blk-00011": "达索系统：SIMULIA 产品组合提供可仿真结构力学、计算流体力学与电磁场的软件。Eviation Aircraft 计划打造一款可搭载 9 名乘客、100% 电动、巡航速度达 280 英里/小时的飞机。借助达索系统软件，Eviation 得以仿真设计的气动行为，并识别飞行中出现的动态与静态载荷；软件的云端能力便于跨专业共享想法与协作。nTopology：其平台提供高效轻量化零件设计以及自动优化零件几何拓扑的工具。美国无人机（UAV）设计商 Cobra Aero 希望设计制造更轻的发动机，以减小无人机阻力、提高飞行效率。借助 nTop 平台，Cobra Aero 在风冷发动机气缸中引入内部点阵结构，取代此前的外部散热片结构。测试中，新设计在每一种可能工况下的冷却效率都更高。",
+    "blk-00013": "构建监测",
+    "para-00011": "在继续构建增材制造工作流的数字主线模型时，可以说数据最多（按纯存储量计）的环节是对构建中每一层的监测。任何三维打印工艺都建立在逐层累加固结形成全致密零件的基础上。多数打印工艺的层厚在 40–150 微米之间，意味着单个零件可能包含数千个构建层。这最终成为三维打印零件最大的变异来源。从三维打印数字主线角度，我们将介绍若干概念。",
+    "para-00012": "第一是能够在构建过程中记录每次构建详细的工艺信息，并汇编每一层的数据。依打印机模态不同，过程中能够且应当监测的细节层级各异。几乎所有打印机都应记录设备运行的若干要素（温度、层厚、惰性气体流量、能量输入）。对多数设备，操作者在启动构建时可在这些方面进行一定调节。低成本打印机通常没有多少能输出至可访问软件数据流的传感器，使用户只能基于信任确信零件按要求构建。随着行业瞄准更多生产环境应用，客户对设备制造商提出要求，希望开放机内多种传感器以实现完整的构建可见性。",
+    "para-00013": "构建监测平台的若干示例见下表。EOS 与 Renishaw 通过其 DMLS 平台提供构建监测数据；3D Systems 则针对聚合物激光烧结检查构建过程。",
+    "blk-00015": "EOS：EOSTATE 是面向工业三维打印中所有生产与质量相关数据的端到端构建监测模块化方案。MTU Aero Engines 将 EOSTATE 用于空客 A320neo 发动机孔内窥镜凸台的增材批产工艺开发与质量保证，得以完全取消下游质量保证程序。Renishaw：Renishaw 的 InfiniteAM 可对进行中的构建提供近实时洞察，并对已完成构建开展深入分析。总部位于都柏林的制造公司 IMR 与多家客户合作探索三维打印医疗器械的能力，识别出可受益于增材制造的脊柱植入物；金属增材制造可将点阵结构集成到植入物设计中。使用 Renishaw RenAM 500M 金属三维打印机后，IMR 证实其增材制造脊柱植入物的机械性能优于传统制造同类产品。3D Systems：提供 DMP Monitoring 实时过程监测工具，让用户查看、分析并微调金属增材制造工艺。Node-Audio 生产高保真音箱，其箱体设计独具一格。借助 3D Systems SLS 打印机与三维音频仿真软件，Node-Audio 设计出的音箱音质接近现场聆听体验。",
+    "para-00014": "第二点同样重要，源于逐层叠加工艺：单层中任何错误都可能对构建过程造成灾难性影响，或使零件无法使用。因此，尽管我们此前讨论的数字主线许多方面属于历史性记录（记录已发生的数据），还存在另一种前瞻性应用：制造商可在构建过程中利用信息预防或纠偏易出错的成形方向。这虽是机遇，却带来巨大的数据负载：即便只是对构建每一层做简单热扫描，也会产生数 TB 需存储与分析的数据。要在多台设备上对每个构建规模化开展此项工作极其困难。不过，已有工具正在开发中，用于快速分析此类信息并解决构建中出现的问题。"
+  }
+}

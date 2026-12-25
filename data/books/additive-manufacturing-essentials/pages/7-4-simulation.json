@@ -1,0 +1,207 @@
+{
+  "book": "additive-manufacturing-essentials",
+  "slug": "7-4-simulation",
+  "title": {
+    "en": "7.4 Simulation",
+    "zh": "7.4 仿真"
+  },
+  "chapter": "",
+  "chapter_title": "7 The Additive Manufacturing Digital Thread",
+  "unit": null,
+  "source_url": "https://openstax.org/books/additive-manufacturing-essentials/pages/7-4-simulation",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-7-4-simulation",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">7.4 Simulation</span></h2>",
+      "zh": "7.4 仿真",
+      "text_en": " 7.4 Simulation",
+      "text_zh": "7.4 仿真"
+    },
+    {
+      "id": "page_091b6112-41b4-4788-8f84-553ed9d1c1db_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_091b6112-41b4-4788-8f84-553ed9d1c1db_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">7.4</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Simulation</span></h2>",
+      "zh": "7.4 仿真",
+      "text_en": "7.4 Simulation",
+      "text_zh": "7.4 仿真"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "学习目标",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, students will be able to:</p>",
+      "zh": "学完本节后，学生将能够：",
+      "text_en": "By the end of this section, students will be able to:",
+      "text_zh": "学完本节后，学生将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n      <li>Describe the use cases of simulation and their impact on the digital thread.</li>\n      <li>Differentiate between part simulation, build simulation, and other simulation types.</li>\n      <li>Understand the importance and several means of build monitoring.</li></ul>",
+      "zh": "描述仿真的用例及其对数字主线的影响。区分零件仿真、构建仿真与其他仿真类型。理解构建监测的重要性及若干实现手段。",
+      "text_en": "Describe the use cases of simulation and their impact on the digital thread. Differentiate between part simulation, build simulation, and other simulation types. Understand the importance and several means of build monitoring.",
+      "text_zh": "描述仿真的用例及其对数字主线的影响。区分零件仿真、构建仿真与其他仿真类型。理解构建监测的重要性及若干实现手段。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">Part simulation is a part of the additive manufacturing workflow that has been becoming increasingly more prevalent. Visualizing and analyzing the structural properties of a part is an integral step in producing high-quality, effective components with the hope to reduce iterations and failed builds. We discussed simulation approaches in earlier chapters and the aim of this section is to tie in the technical approaches we’ve covered with the digital thread structure. There are two main facets of simulation that will be considered for this context including part simulation and build/process simulation. Ultimately, these two approaches are heavily reliant on one another as well as the full context of the printing of a part.</p>",
+      "zh": "零件仿真是增材制造工作流中日益普及的一环。可视化并分析零件的结构特性，是生产高质量、有效部件不可缺少的步骤，有望减少迭代次数与失败构建。我们在前几章已讨论过仿真方法，本节旨在将所介绍的技术方法与数字主线结构相衔接。在此语境下将重点考察仿真的两个主要方面：零件仿真与构建/工艺仿真。归根结底，这两种方法彼此高度依赖，也依赖于零件打印的完整上下文。",
+      "text_en": "Part simulation is a part of the additive manufacturing workflow that has been becoming increasingly more prevalent. Visualizing and analyzing the structural properties of a part is an integral step in producing high-quality, effective components with the hope to reduce iterations and failed builds. We discussed simulation approaches in earlier chapters and the aim of this section is to tie in the technical approaches we’ve covered with the digital thread structure. There are two main facets of simulation that will be considered for this context including part simulation and build/process simulation. Ultimately, these two approaches are heavily reliant on one another as well as the full context of the printing of a part.",
+      "text_zh": "零件仿真是增材制造工作流中日益普及的一环。可视化并分析零件的结构特性，是生产高质量、有效部件不可缺少的步骤，有望减少迭代次数与失败构建。我们在前几章已讨论过仿真方法，本节旨在将所介绍的技术方法与数字主线结构相衔接。在此语境下将重点考察仿真的两个主要方面：零件仿真与构建/工艺仿真。归根结底，这两种方法彼此高度依赖，也依赖于零件打印的完整上下文。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Part simulation</h3>",
+      "zh": "零件仿真",
+      "text_en": "Part simulation",
+      "text_zh": "零件仿真"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">Part simulation consists of evaluating a part’s mechanical performance when subjected to a variety of different conditions. The simulated introduction of different physical loads, temperatures, deformations, etc can help identify the structural integrity of the various geometries that make up a part. These processes are incredibly useful in finalizing the design of a part that will be efficient in terms of material usage (and therefore cost) as well as mechanically sound enough to withstand its intended use. An additional aspect of part simulation is design optimization. Many simulation softwares geared towards additive manufacturing include the capability to optimize a part’s design for 3D printing. Design optimized parts take advantage of unique capabilities of 3D printing, utilizing geometries that would not be possible with traditional manufacturing. The two main types of part optimization we will go over are lattice creation and generative design. Both of these design optimization techniques result in parts that require less material to print, while maintaining the same physical properties of the original design.</p>",
+      "zh": "零件仿真是指评估零件在多种不同条件下的机械性能。通过模拟施加不同物理载荷、温度、变形等，可帮助识别构成零件的各种几何结构是否具备结构完整性。这些过程对于最终确定既节省材料（因而节省成本）又具备足够机械强度以承受预期用途的零件设计极为有用。零件仿真的另一项内容是设计优化。许多面向增材制造的仿真软件都包含针对三维打印优化零件设计的能力。经设计优化的零件利用了三维打印的独特能力，采用传统制造无法实现的几何结构。我们将介绍的两类主要零件优化方式是点阵（晶格）创建与生成式设计。这两种设计优化技术都能使零件打印所需材料更少，同时保持与原设计相同的物理性能。",
+      "text_en": "Part simulation consists of evaluating a part’s mechanical performance when subjected to a variety of different conditions. The simulated introduction of different physical loads, temperatures, deformations, etc can help identify the structural integrity of the various geometries that make up a part. These processes are incredibly useful in finalizing the design of a part that will be efficient in terms of material usage (and therefore cost) as well as mechanically sound enough to withstand its intended use. An additional aspect of part simulation is design optimization. Many simulation softwares geared towards additive manufacturing include the capability to optimize a part’s design for 3D printing. Design optimized parts take advantage of unique capabilities of 3D printing, utilizing geometries that would not be possible with traditional manufacturing. The two main types of part optimization we will go over are lattice creation and generative design. Both of these design optimization techniques result in parts that require less material to print, while maintaining the same physical properties of the original design.",
+      "text_zh": "零件仿真是指评估零件在多种不同条件下的机械性能。通过模拟施加不同物理载荷、温度、变形等，可帮助识别构成零件的各种几何结构是否具备结构完整性。这些过程对于最终确定既节省材料（因而节省成本）又具备足够机械强度以承受预期用途的零件设计极为有用。零件仿真的另一项内容是设计优化。许多面向增材制造的仿真软件都包含针对三维打印优化零件设计的能力。经设计优化的零件利用了三维打印的独特能力，采用传统制造无法实现的几何结构。我们将介绍的两类主要零件优化方式是点阵（晶格）创建与生成式设计。这两种设计优化技术都能使零件打印所需材料更少，同时保持与原设计相同的物理性能。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Lattice creation</h4>",
+      "zh": "点阵（晶格）创建",
+      "text_en": "Lattice creation",
+      "text_zh": "点阵（晶格）创建"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Generative design</h4>",
+      "zh": "生成式设计",
+      "text_en": "Generative design",
+      "text_zh": "生成式设计"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Build Simulation</h4>",
+      "zh": "构建仿真",
+      "text_en": "Build Simulation",
+      "text_zh": "构建仿真"
+    },
+    {
+      "id": "para-00006",
+      "tag": "p",
+      "en": "<p id=\"para-00006\">Build simulation is another part of the additive manufacturing workflow and is used to visualize and obtain insight of the 3D printing process of a part. Build simulations can be used to predict the layer-by-layer results of a 3D printing process under specified machine parameters and can help ensure that 3D printing jobs will not fail. Mitigating possible print failures is a key aspect of maintaining the efficiency and cost effectiveness of an additive manufacturing operation.</p>",
+      "zh": "构建仿真是增材制造工作流的另一部分，用于可视化并深入理解零件的三维打印过程。构建仿真可在给定设备参数下预测三维打印工艺逐层产生的结果，并帮助确保打印作业不会失败。降低可能的打印失败风险，是维持增材制造运营效率与成本效益的关键。",
+      "text_en": "Build simulation is another part of the additive manufacturing workflow and is used to visualize and obtain insight of the 3D printing process of a part. Build simulations can be used to predict the layer-by-layer results of a 3D printing process under specified machine parameters and can help ensure that 3D printing jobs will not fail. Mitigating possible print failures is a key aspect of maintaining the efficiency and cost effectiveness of an additive manufacturing operation.",
+      "text_zh": "构建仿真是增材制造工作流的另一部分，用于可视化并深入理解零件的三维打印过程。构建仿真可在给定设备参数下预测三维打印工艺逐层产生的结果，并帮助确保打印作业不会失败。降低可能的打印失败风险，是维持增材制造运营效率与成本效益的关键。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\"><em data-effect=\"italics\">Process optimization</em>: Simulating part builds helps identify all of the possible reasons for print failure, and will allow you to ensure that parts are printed at the best possible quality. Process simulation software will allow you to set the different parameters for the 3D printing process, and visualize how they will affect the final printed part.</p>",
+      "zh": "工艺优化：模拟零件构建有助于找出所有可能导致打印失败的原因，并确保零件以尽可能高的质量打印。工艺仿真软件允许设置三维打印工艺的不同参数，并可视化其将如何影响最终打印零件。",
+      "text_en": "Process optimization : Simulating part builds helps identify all of the possible reasons for print failure, and will allow you to ensure that parts are printed at the best possible quality. Process simulation software will allow you to set the different parameters for the 3D printing process, and visualize how they will affect the final printed part.",
+      "text_zh": "工艺优化：模拟零件构建有助于找出所有可能导致打印失败的原因，并确保零件以尽可能高的质量打印。工艺仿真软件允许设置三维打印工艺的不同参数，并可视化其将如何影响最终打印零件。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\"><em data-effect=\"italics\">Build speed</em>: Nearly all AM build simulation software will indicate the time in which it takes the specified printer to produce a part. This information is valuable not only for identifying the turnaround time on individual parts, but also for ensuring efficient machine utilization. Additionally, the mechanical properties of printed parts is affected by the orientation in which it was printed. Different orientations can result in different print times, as an orientation that requires more support will generally take longer than a print that does not. Build speed is a key element to track in an additive manufacturing production line, as it plays a notable role in optimizing machine uptime and ensuring that production is as efficient as possible.</p>",
+      "zh": "构建速度：几乎所有增材制造构建仿真软件都会给出指定打印机生产某零件所需时间。该信息不仅有助于确定单个零件的交付周期，也有助于确保设备利用率高效。此外，打印零件的机械性能受其打印方向影响。不同方向会导致不同打印时间，因为需要更多支撑的方向通常比无需支撑的打印耗时更长。构建速度是增材制造生产线中需要跟踪的关键要素，因为它在优化设备开机时间与确保生产尽可能高效方面作用显著。",
+      "text_en": "Build speed : Nearly all AM build simulation software will indicate the time in which it takes the specified printer to produce a part. This information is valuable not only for identifying the turnaround time on individual parts, but also for ensuring efficient machine utilization. Additionally, the mechanical properties of printed parts is affected by the orientation in which it was printed. Different orientations can result in different print times, as an orientation that requires more support will generally take longer than a print that does not. Build speed is a key element to track in an additive manufacturing production line, as it plays a notable role in optimizing machine uptime and ensuring that production is as efficient as possible.",
+      "text_zh": "构建速度：几乎所有增材制造构建仿真软件都会给出指定打印机生产某零件所需时间。该信息不仅有助于确定单个零件的交付周期，也有助于确保设备利用率高效。此外，打印零件的机械性能受其打印方向影响。不同方向会导致不同打印时间，因为需要更多支撑的方向通常比无需支撑的打印耗时更长。构建速度是增材制造生产线中需要跟踪的关键要素，因为它在优化设备开机时间与确保生产尽可能高效方面作用显著。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dfec2d43a84094d755ceac0dc0598dbf9303e53f\" data-media-type=\"image/jpeg\" alt=\"A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \" width=\"1300\" height=\"776\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dfec2d43a84094d755ceac0dc0598dbf9303e53f\"></button>\n  </span>\n\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">7.7</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">This Siemens software can drive multiple printer heads along five axes, and incorporate multiple types of manufacturing in one design. Simulation is an important component prior to the build to understand sequence, timing, and overall process. (credit: “NX Cam Hybrid Additive Manufacturing” by Siemens PLS Software/Flickr, CC BY-ND 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n<span data-type=\"media\" data-alt=\"A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/dfec2d43a84094d755ceac0dc0598dbf9303e53f\" data-media-type=\"image/jpeg\" alt=\"A software screen displays a complex part in the shape of a cylinder with external propeller or impellor fins. At one end of the cylinder an additional part tapers to a narrow opening, giving the appearance of a nozzle. Different components of the object have different colors and levels of transparency. A 3D printing head is visible near the top of the part. \" width=\"1300\" height=\"776\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/dfec2d43a84094d755ceac0dc0598dbf9303e53f\"></button>\n  </span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">7.7</span>\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">图 7.7 这款西门子软件可沿五个轴驱动多个打印头，并将多种制造方式整合进同一设计。构建前的仿真是理解顺序、时序与整体工艺的重要组成部分。（来源：Siemens PLS Software“NX Cam Hybrid Additive Manufacturing”，Flickr，CC BY-ND 2.0）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 7.7 This Siemens software can drive multiple printer heads along five axes, and incorporate multiple types of manufacturing in one design. Simulation is an important component prior to the build to understand sequence, timing, and overall process. (credit: “NX Cam Hybrid Additive Manufacturing” by Siemens PLS Software/Flickr, CC BY-ND 2.0)",
+      "text_zh": "图 7.7 这款西门子软件可沿五个轴驱动多个打印头，并将多种制造方式整合进同一设计。构建前的仿真是理解顺序、时序与整体工艺的重要组成部分。（来源：Siemens PLS Software“NX Cam Hybrid Additive Manufacturing”，Flickr，CC BY-ND 2.0）"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\"><em data-effect=\"italics\">Part optimization</em>: The insights gained from process simulation can also be used to identify important mechanical properties of the part to be printed. Part deformation is one of the key factors you are able to simulate, and provides an accurate representation of how a 3D printed part will deform after being printed. Additionally, the temperature gradient of a printed part can be simulated to help identify areas where mechanical properties may be affected. Since this simulation can be quicker than the full deformation simulation, it is useful for locating places where deformation may occur.</p>",
+      "zh": "零件优化：从工艺仿真获得的洞见也可用于识别待打印零件的重要机械性能。零件变形是能够仿真的关键因素之一，可准确呈现三维打印件在打印完成后的变形情况。此外，还可仿真打印件的温度梯度，以识别机械性能可能受影响的区域。由于此类仿真比完整变形仿真更快，因此适合用于定位可能发生变形的位置。",
+      "text_en": "Part optimization : The insights gained from process simulation can also be used to identify important mechanical properties of the part to be printed. Part deformation is one of the key factors you are able to simulate, and provides an accurate representation of how a 3D printed part will deform after being printed. Additionally, the temperature gradient of a printed part can be simulated to help identify areas where mechanical properties may be affected. Since this simulation can be quicker than the full deformation simulation, it is useful for locating places where deformation may occur.",
+      "text_zh": "零件优化：从工艺仿真获得的洞见也可用于识别待打印零件的重要机械性能。零件变形是能够仿真的关键因素之一，可准确呈现三维打印件在打印完成后的变形情况。此外，还可仿真打印件的温度梯度，以识别机械性能可能受影响的区域。由于此类仿真比完整变形仿真更快，因此适合用于定位可能发生变形的位置。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\"><em data-effect=\"italics\">Support Structures</em>: Support structures, generally, are needed when a part has overhanging features that are not supported by anything below them. These structures are usually printed at different settings (density, infill, etc) than the actual part, and are constructed so that they are easily removed from the final printed part. Most build simulation software will automatically generate supports based on the overhanging features of the part. The need for supports also varies from printer to printer, with some machines being capable of printing larger degree overhangs without any support structures. It is important to determine your printer’s capabilities before including support structures in your prints. This can be done with a number of “overhang tests” that can be found online. While including support structures will increase a part’s build time, and results in additional post-processing steps, it may be necessary to ensure that a part is properly printed.</p>",
+      "zh": "支撑结构：一般而言，当零件具有下方无支撑的悬垂特征时，就需要支撑结构。这些结构通常以与零件本体不同的设置（密度、填充等）打印，并设计为易于从最终打印件上去除。多数构建仿真软件会根据零件的悬垂特征自动生成支撑。对支撑的需求也因打印机而异，有些设备能够打印更大角度的悬垂而无需任何支撑结构。在打印中加入支撑结构前，务必先确定所用打印机的能力，可通过网上可找到的多种“悬垂测试”来完成。虽然加入支撑结构会增加构建时间并带来额外后处理步骤，但为确保零件正确打印可能必不可少。",
+      "text_en": "Support Structures : Support structures, generally, are needed when a part has overhanging features that are not supported by anything below them. These structures are usually printed at different settings (density, infill, etc) than the actual part, and are constructed so that they are easily removed from the final printed part. Most build simulation software will automatically generate supports based on the overhanging features of the part. The need for supports also varies from printer to printer, with some machines being capable of printing larger degree overhangs without any support structures. It is important to determine your printer’s capabilities before including support structures in your prints. This can be done with a number of “overhang tests” that can be found online. While including support structures will increase a part’s build time, and results in additional post-processing steps, it may be necessary to ensure that a part is properly printed.",
+      "text_zh": "支撑结构：一般而言，当零件具有下方无支撑的悬垂特征时，就需要支撑结构。这些结构通常以与零件本体不同的设置（密度、填充等）打印，并设计为易于从最终打印件上去除。多数构建仿真软件会根据零件的悬垂特征自动生成支撑。对支撑的需求也因打印机而异，有些设备能够打印更大角度的悬垂而无需任何支撑结构。在打印中加入支撑结构前，务必先确定所用打印机的能力，可通过网上可找到的多种“悬垂测试”来完成。虽然加入支撑结构会增加构建时间并带来额外后处理步骤，但为确保零件正确打印可能必不可少。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "table",
+      "en": "<table data-summary=\"A table containing 2 rows and 3 columns, indicating the name of a software, its relevance to the digital thread, and an application or use case for the software.\" data-id=\"table-00001\"><thead>  <tr>\n    <th scope=\"col\">Company</th>\n    <th scope=\"col\">Relation to Digital Thread</th>\n    <th scope=\"col\">Application or Use Case</th>\n  </tr></thead><tbody>\n  <tr>\n    <td>Dassault Systemes</td>\n    <td>Dassault Systeme’s SIMULIA Portfolio offers software that can simulate structural mechanics, computational fluid dynamics, and electromagnetic fields.</td>\n    <td>Eviation Aircraft set out to create a nine-passenger, 100% electric-powered aircraft that could reach a cruising speed of 280 miles per hour. Utilizing Dassault Systemes’s software, Eviation was able to simulate the aerodynamic behavior of their design, and identify the dynamic and static loads that would occur during flight. The cloud capabilities of the software allowed the easy sharing of ideas and collaboration across different disciplines.</td>\n  </tr>\n  <tr>\n    <td>nTopology</td>\n    <td>nToplogy’s platform provides the tools to effectively lightweight part design, as well as automatically optimize the topology of the part’s geometry.</td>\n    <td>Cobra Aero, a US-based UAV designer, wanted to find a way to design and manufacture lighter engines in order to decrease drag on their UAVs and increase flying efficiency. Utilizing the nTop platform, Cobra Aero was able to introduce an internal lattice structure to their air-cooled engine cylinder, replacing the external fin structure which they used previously. In testing, the new design was more efficient at cooling in every possible case.</td>\n  </tr>\n</tbody>",
+      "zh": "达索系统：SIMULIA 产品组合提供可仿真结构力学、计算流体力学与电磁场的软件。Eviation Aircraft 计划打造一款可搭载 9 名乘客、100% 电动、巡航速度达 280 英里/小时的飞机。借助达索系统软件，Eviation 得以仿真设计的气动行为，并识别飞行中出现的动态与静态载荷；软件的云端能力便于跨专业共享想法与协作。nTopology：其平台提供高效轻量化零件设计以及自动优化零件几何拓扑的工具。美国无人机（UAV）设计商 Cobra Aero 希望设计制造更轻的发动机，以减小无人机阻力、提高飞行效率。借助 nTop 平台，Cobra Aero 在风冷发动机气缸中引入内部点阵结构，取代此前的外部散热片结构。测试中，新设计在每一种可能工况下的冷却效率都更高。",
+      "text_en": "Company Relation to Digital Thread Application or Use Case Dassault Systemes Dassault Systeme’s SIMULIA Portfolio offers software that can simulate structural mechanics, computational fluid dynamics, and electromagnetic fields. Eviation Aircraft set out to create a nine-passenger, 100% electric-powered aircraft that could reach a cruising speed of 280 miles per hour. Utilizing Dassault Systemes’s software, Eviation was able to simulate the aerodynamic behavior of their design, and identify the dynamic and static loads that would occur during flight. The cloud capabilities of the software allowed the easy sharing of ideas and collaboration across different disciplines. nTopology nToplogy’s platform provides the tools to effectively lightweight part design, as well as automatically optimize the topology of the part’s geometry. Cobra Aero, a US-based UAV designer, wanted to find a way to design and manufacture lighter engines in order to decrease drag on their UAVs and increase flying efficiency. Utilizing the nTop platform, Cobra Aero was able to introduce an internal lattice structure to their air-cooled engine cylinder, replacing the external fin structure which they used previously. In testing, the new design was more efficient at cooling in every possible case.",
+      "text_zh": "达索系统：SIMULIA 产品组合提供可仿真结构力学、计算流体力学与电磁场的软件。Eviation Aircraft 计划打造一款可搭载 9 名乘客、100% 电动、巡航速度达 280 英里/小时的飞机。借助达索系统软件，Eviation 得以仿真设计的气动行为，并识别飞行中出现的动态与静态载荷；软件的云端能力便于跨专业共享想法与协作。nTopology：其平台提供高效轻量化零件设计以及自动优化零件几何拓扑的工具。美国无人机（UAV）设计商 Cobra Aero 希望设计制造更轻的发动机，以减小无人机阻力、提高飞行效率。借助 nTop 平台，Cobra Aero 在风冷发动机气缸中引入内部点阵结构，取代此前的外部散热片结构。测试中，新设计在每一种可能工况下的冷却效率都更高。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"><span data-type=\"term\" id=\"term-00001\" group-by=\"B\">Build Monitoring</span></h3>",
+      "zh": "构建监测",
+      "text_en": "Build Monitoring",
+      "text_zh": "构建监测"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">As we continue to build out a model of the digital thread that for the AM workflow the area that arguably has the most data (in terms of pure memory required) is monitoring of each layer in the build. Any 3D printing process is built on the concept of consolidating layers upon other layers to build a fully dense part. Most printing processes have a layer thickness somewhere in the range of 40-150 microns which translates to potentially thousands of build layers per part. This ultimately becomes the single biggest area for variability for a 3D Printed part. From a 3D printing digital thread perspective there are a few concepts that we will cover.</p>",
+      "zh": "在继续构建增材制造工作流的数字主线模型时，可以说数据最多（按纯存储量计）的环节是对构建中每一层的监测。任何三维打印工艺都建立在逐层累加固结形成全致密零件的基础上。多数打印工艺的层厚在 40–150 微米之间，意味着单个零件可能包含数千个构建层。这最终成为三维打印零件最大的变异来源。从三维打印数字主线角度，我们将介绍若干概念。",
+      "text_en": "As we continue to build out a model of the digital thread that for the AM workflow the area that arguably has the most data (in terms of pure memory required) is monitoring of each layer in the build. Any 3D printing process is built on the concept of consolidating layers upon other layers to build a fully dense part. Most printing processes have a layer thickness somewhere in the range of 40-150 microns which translates to potentially thousands of build layers per part. This ultimately becomes the single biggest area for variability for a 3D Printed part. From a 3D printing digital thread perspective there are a few concepts that we will cover.",
+      "text_zh": "在继续构建增材制造工作流的数字主线模型时，可以说数据最多（按纯存储量计）的环节是对构建中每一层的监测。任何三维打印工艺都建立在逐层累加固结形成全致密零件的基础上。多数打印工艺的层厚在 40–150 微米之间，意味着单个零件可能包含数千个构建层。这最终成为三维打印零件最大的变异来源。从三维打印数字主线角度，我们将介绍若干概念。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The first area is simply being able to document process details about each build during the process of construction as well as compiling data from each individual layer. Depending on the printer modality there are different levels of detail that can and should be monitored during the process. In nearly all printers some elements of the machine operation should be documented (temperature, layer thickness, inert gas flow, energy inputs). For most machines, the operator has some levers to pull on this when they start the build. Lower cost printers generally do not have much in the way of sensors that can output to an accessible software data stream. This leaves the user in a trusting position to make sure that the part is constructed in a way that meets the requirements. As the industry targets more applications in the production environment, the demand from customers is that machine manufacturers allow access to a variety of sensors within the machines to enable full build visibility.</p>",
+      "zh": "第一是能够在构建过程中记录每次构建详细的工艺信息，并汇编每一层的数据。依打印机模态不同，过程中能够且应当监测的细节层级各异。几乎所有打印机都应记录设备运行的若干要素（温度、层厚、惰性气体流量、能量输入）。对多数设备，操作者在启动构建时可在这些方面进行一定调节。低成本打印机通常没有多少能输出至可访问软件数据流的传感器，使用户只能基于信任确信零件按要求构建。随着行业瞄准更多生产环境应用，客户对设备制造商提出要求，希望开放机内多种传感器以实现完整的构建可见性。",
+      "text_en": "The first area is simply being able to document process details about each build during the process of construction as well as compiling data from each individual layer. Depending on the printer modality there are different levels of detail that can and should be monitored during the process. In nearly all printers some elements of the machine operation should be documented (temperature, layer thickness, inert gas flow, energy inputs). For most machines, the operator has some levers to pull on this when they start the build. Lower cost printers generally do not have much in the way of sensors that can output to an accessible software data stream. This leaves the user in a trusting position to make sure that the part is constructed in a way that meets the requirements. As the industry targets more applications in the production environment, the demand from customers is that machine manufacturers allow access to a variety of sensors within the machines to enable full build visibility.",
+      "text_zh": "第一是能够在构建过程中记录每次构建详细的工艺信息，并汇编每一层的数据。依打印机模态不同，过程中能够且应当监测的细节层级各异。几乎所有打印机都应记录设备运行的若干要素（温度、层厚、惰性气体流量、能量输入）。对多数设备，操作者在启动构建时可在这些方面进行一定调节。低成本打印机通常没有多少能输出至可访问软件数据流的传感器，使用户只能基于信任确信零件按要求构建。随着行业瞄准更多生产环境应用，客户对设备制造商提出要求，希望开放机内多种传感器以实现完整的构建可见性。"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">Some examples of build monitoring platforms are shown in the following table. EOS and Renishaw enable build monitoring data through their DMLS Platforms. 3D Systems Examines the Build Process of Polymer Laser Sintering</p>",
+      "zh": "构建监测平台的若干示例见下表。EOS 与 Renishaw 通过其 DMLS 平台提供构建监测数据；3D Systems 则针对聚合物激光烧结检查构建过程。",
+      "text_en": "Some examples of build monitoring platforms are shown in the following table. EOS and Renishaw enable build monitoring data through their DMLS Platforms. 3D Systems Examines the Build Process of Polymer Laser Sintering",
+      "text_zh": "构建监测平台的若干示例见下表。EOS 与 Renishaw 通过其 DMLS 平台提供构建监测数据；3D Systems 则针对聚合物激光烧结检查构建过程。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "table",
+      "en": "<table data-summary=\"A table containing 3 rows and 3 columns, indicating the name of a software, its relevance to the digital thread, and an application or use case for the software.\" data-id=\"table-00002\"><thead>  <tr>\n    <th scope=\"col\">Company</th>\n    <th scope=\"col\">Relation to Digital Thread</th>\n    <th scope=\"col\">Application or Use Case</th>\n  </tr></thead><tbody>\n  <tr>\n    <td>EOS</td>\n    <td>EOSTATE is a modular solution for end-to-end build monitoring of all production and quality-relevant data in industrial 3D printing.</td>\n    <td>MTU Aero Engines has been using EOSTATE for process development and quality assurance in the additive series production of borescope bosses for Airbus A320neo engines. This has allowed them to completely eliminate any downstream quality assurance procedures.</td>\n  </tr>\n  <tr>\n    <td>Renishaw</td>\n    <td>Renishaw’s InifniAM enables near real-time insight into ongoing builds and allows for the in depth analyses of completed builds.</td>\n    <td>IMR, a Dublin-based manufacturing company that has been working with a variety of clients to explore the capabilities of 3D printing medical devices. Spinal implants was a device that was identified that could benefit from being additively manufactured. Metal AM would allow for the integration of lattice structures into the implant’s design. Using Renishaw’s RenAM 500M metal 3D printer, IMR was able to confirm that their AM spinal implants had mechanical properties greater than those of their traditionally manufactured counterparts.</td>\n  </tr>\n  <tr>\n    <td>3D Systems</td>\n    <td>3D Systems offers DMP Monitoring, a real-time process monitoring tool that allows the user to see, analyze, and fine-tune their metal additive manufacturing processes.</td>\n    <td>Node-Audio manufactures high-fidelity speakers with a distinct cabinet design that distinguishes itself from the rest of the hi-fi speakers on the market. Using a 3D Systems SLS printer and 3D audio simulation software, Node-Audio was able to design speakers that produced sound similar to that of a live experience.</td>\n  </tr>\n</tbody>",
+      "zh": "EOS：EOSTATE 是面向工业三维打印中所有生产与质量相关数据的端到端构建监测模块化方案。MTU Aero Engines 将 EOSTATE 用于空客 A320neo 发动机孔内窥镜凸台的增材批产工艺开发与质量保证，得以完全取消下游质量保证程序。Renishaw：Renishaw 的 InfiniteAM 可对进行中的构建提供近实时洞察，并对已完成构建开展深入分析。总部位于都柏林的制造公司 IMR 与多家客户合作探索三维打印医疗器械的能力，识别出可受益于增材制造的脊柱植入物；金属增材制造可将点阵结构集成到植入物设计中。使用 Renishaw RenAM 500M 金属三维打印机后，IMR 证实其增材制造脊柱植入物的机械性能优于传统制造同类产品。3D Systems：提供 DMP Monitoring 实时过程监测工具，让用户查看、分析并微调金属增材制造工艺。Node-Audio 生产高保真音箱，其箱体设计独具一格。借助 3D Systems SLS 打印机与三维音频仿真软件，Node-Audio 设计出的音箱音质接近现场聆听体验。",
+      "text_en": "Company Relation to Digital Thread Application or Use Case EOS EOSTATE is a modular solution for end-to-end build monitoring of all production and quality-relevant data in industrial 3D printing. MTU Aero Engines has been using EOSTATE for process development and quality assurance in the additive series production of borescope bosses for Airbus A320neo engines. This has allowed them to completely eliminate any downstream quality assurance procedures. Renishaw Renishaw’s InifniAM enables near real-time insight into ongoing builds and allows for the in depth analyses of completed builds. IMR, a Dublin-based manufacturing company that has been working with a variety of clients to explore the capabilities of 3D printing medical devices. Spinal implants was a device that was identified that could benefit from being additively manufactured. Metal AM would allow for the integration of lattice structures into the implant’s design. Using Renishaw’s RenAM 500M metal 3D printer, IMR was able to confirm that their AM spinal implants had mechanical properties greater than those of their traditionally manufactured counterparts. 3D Systems 3D Systems offers DMP Monitoring, a real-time process monitoring tool that allows the user to see, analyze, and fine-tune their metal additive manufacturing processes. Node-Audio manufactures high-fidelity speakers with a distinct cabinet design that distinguishes itself from the rest of the hi-fi speakers on the market. Using a 3D Systems SLS printer and 3D audio simulation software, Node-Audio was able to design speakers that produced sound similar to that of a live experience.",
+      "text_zh": "EOS：EOSTATE 是面向工业三维打印中所有生产与质量相关数据的端到端构建监测模块化方案。MTU Aero Engines 将 EOSTATE 用于空客 A320neo 发动机孔内窥镜凸台的增材批产工艺开发与质量保证，得以完全取消下游质量保证程序。Renishaw：Renishaw 的 InfiniteAM 可对进行中的构建提供近实时洞察，并对已完成构建开展深入分析。总部位于都柏林的制造公司 IMR 与多家客户合作探索三维打印医疗器械的能力，识别出可受益于增材制造的脊柱植入物；金属增材制造可将点阵结构集成到植入物设计中。使用 Renishaw RenAM 500M 金属三维打印机后，IMR 证实其增材制造脊柱植入物的机械性能优于传统制造同类产品。3D Systems：提供 DMP Monitoring 实时过程监测工具，让用户查看、分析并微调金属增材制造工艺。Node-Audio 生产高保真音箱，其箱体设计独具一格。借助 3D Systems SLS 打印机与三维音频仿真软件，Node-Audio 设计出的音箱音质接近现场聆听体验。"
+    },
+    {
+      "id": "para-00014",
+      "tag": "p",
+      "en": "<p id=\"para-00014\">The second area that is important to consider due to the layer upon layer process is that any error in a single layer could potentially be catastrophic to the build process or render the part not usable. So while we have been talking about many aspects of the digital thread being historic in nature (recording data that has occurred) there is another forward-looking application: Manufacturers can use information during the build process to prevent or solve for error-prone directions in building a part. While this is an opportunity, it has a significant data load. Even a simple thermal scan of each layer of a build will result in terabytes of data that needs to be stored and analyzed. To do that at scale for multiple machines on every build is extremely challenging. However, there are tools that are being developed to quickly analyze this information use it to solve for issues in the build.</p>",
+      "zh": "第二点同样重要，源于逐层叠加工艺：单层中任何错误都可能对构建过程造成灾难性影响，或使零件无法使用。因此，尽管我们此前讨论的数字主线许多方面属于历史性记录（记录已发生的数据），还存在另一种前瞻性应用：制造商可在构建过程中利用信息预防或纠偏易出错的成形方向。这虽是机遇，却带来巨大的数据负载：即便只是对构建每一层做简单热扫描，也会产生数 TB 需存储与分析的数据。要在多台设备上对每个构建规模化开展此项工作极其困难。不过，已有工具正在开发中，用于快速分析此类信息并解决构建中出现的问题。",
+      "text_en": "The second area that is important to consider due to the layer upon layer process is that any error in a single layer could potentially be catastrophic to the build process or render the part not usable. So while we have been talking about many aspects of the digital thread being historic in nature (recording data that has occurred) there is another forward-looking application: Manufacturers can use information during the build process to prevent or solve for error-prone directions in building a part. While this is an opportunity, it has a significant data load. Even a simple thermal scan of each layer of a build will result in terabytes of data that needs to be stored and analyzed. To do that at scale for multiple machines on every build is extremely challenging. However, there are tools that are being developed to quickly analyze this information use it to solve for issues in the build.",
+      "text_zh": "第二点同样重要，源于逐层叠加工艺：单层中任何错误都可能对构建过程造成灾难性影响，或使零件无法使用。因此，尽管我们此前讨论的数字主线许多方面属于历史性记录（记录已发生的数据），还存在另一种前瞻性应用：制造商可在构建过程中利用信息预防或纠偏易出错的成形方向。这虽是机遇，却带来巨大的数据负载：即便只是对构建每一层做简单热扫描，也会产生数 TB 需存储与分析的数据。要在多台设备上对每个构建规模化开展此项工作极其困难。不过，已有工具正在开发中，用于快速分析此类信息并解决构建中出现的问题。"
+    }
+  ]
+}
