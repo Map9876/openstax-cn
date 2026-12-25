@@ -14,6 +14,8 @@ if (!meta) { console.error(`slug ${slug} not in ${book} toc`); process.exit(1); 
 const pageStart = raw.indexOf('<main class="page-content"');
 if (pageStart < 0) { console.error('no [data-type=page] found'); process.exit(1); }
 let body = raw.slice(raw.indexOf('>', pageStart) + 1, raw.indexOf('</main>', pageStart)).trim();
+// Mask quoted attribute values so stray '<' inside alt text cannot corrupt tag splitting.
+body = body.replace(/="[^"]*"/g, (m) => '="' + ' '.repeat(m.length - 3) + '"');
 while ((body.match(/<div\b/g) || []).length > (body.match(/<\/div>/g) || []).length) body += '</div>';
 body = (body.match(/<\/?div\b/g) || []).length ? body.slice(body.indexOf('<div')) : body;
 const abstractMatch = raw.match(/<div data-type="abstract"[\s\S]*?<\/div>\s*<\/div>\s*<\/div>|<div data-type="abstract"[\s\S]*?(?=<p id=|<section )/);
