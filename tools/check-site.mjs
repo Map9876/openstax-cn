@@ -46,6 +46,9 @@ ok('目录与上下页译文索引覆盖物化生四本', ['physics', 'chemistry
 ok('面包屑可折叠跳转 + 上下页使用中文导航', /cn-breadcrumb-fold/.test(readerJs)
   && /pageTitle\(/.test(readerJs) && /chapterTitle\(/.test(readerJs) && /data-search-book/.test(readerJs));
 ok('抽屉目录与首页章节使用中文导航', /navZh\(nav, book/.test(catalogJs) && /chapterChips/.test(catalogJs));
+ok('搜索按钮使用手写 SVG 且界面无 emoji', /iconSearch/.test(read('src/modules/icons.js'))
+  && /<svg[^>]*viewBox="0 0 24 24"/.test(read('src/modules/icons.js'))
+  && !/[\u{1F300}-\u{1FAFF}]/u.test(html + app + render + catalogJs + readerJs + searchJs + css));
 ok('学科搜索入口 + 多页高亮 + 块跳转', /data-search-book/.test(catalogJs)
   && /<mark class="cn-hit">/.test(searchJs) && /data-block-id|block=/.test(searchJs)
   && /cn-search-form/.test(html));

@@ -4,6 +4,10 @@ import { renderHome, renderChapterOrBook, renderDrawer, renderSiteDirectory } fr
 import { renderPage } from '../modules/reader.js';
 import { updateToggle, bindUi } from '../modules/ui.js';
 import { searchBook, renderSearchResults, highlightBlock } from '../modules/search.js';
+import { iconSearch } from '../modules/icons.js';
+
+const submitBtn = document.querySelector('.cn-search-submit');
+if (submitBtn) submitBtn.innerHTML = iconSearch('搜索');
 
 const state = { registry: null, catalog: null, nav: null, book: null, slug: null, query: '', block: '', toc: null, page: null, ui: null, view: null, search: null };
 const $ = (s) => document.querySelector(s);
@@ -109,7 +113,7 @@ async function renderSearchView() {
   state.view = 'search';
   const lang = i18n.getLang();
   const book = state.book || '';
-  main.innerHTML = `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${lang === 'zh' ? '正在搜索' : 'Searching'}…</h2><button type="button" class="cn-search-close" data-search-close>✕ ${lang === 'zh' ? '关闭' : 'Close'}</button></div><p class="cn-meta">${bookTitle(state.registry.books.find((x) => x.slug === book), lang)} · “${cleanText(state.query)}”</p></div>`;
+  main.innerHTML = `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${lang === 'zh' ? '正在搜索' : 'Searching'}…</h2><button type="button" class="cn-search-close" data-search-close>${lang === 'zh' ? '关闭' : 'Close'}</button></div><p class="cn-meta">${bookTitle(state.registry.books.find((x) => x.slug === book), lang)} · “${cleanText(state.query)}”</p></div>`;
   renderDrawerView();
   try {
     const hits = await searchBook(book, state.query, {

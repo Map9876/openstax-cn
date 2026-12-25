@@ -1,6 +1,7 @@
 // 阅读层：折叠面包屑、正文区块渲染、上下页导航（全部跟随中英文）
 import { renderBlocks } from '../js/render.js';
 import { bookTitle, uiText, cleanText, pageTitle, chapterTitle, unitTitle, navZh } from './data.js';
+import { iconSearch } from './icons.js';
 
 function escapeHtml(s) {
   return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -40,7 +41,7 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
         <a href="#${book}/${slug}">${escapeHtml(title)}</a>
       </div>
     </details>
-    <div class="cn-breadcrumb-line"><a href="${page.source_url}" target="_blank" rel="noopener">${uiText(ui, lang, 'source', '查看原版')}</a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}">${zh ? '🔍 在此科目搜索' : '🔍 Search in this book'}</button></div>
+    <div class="cn-breadcrumb-line"><a href="${page.source_url}" target="_blank" rel="noopener">${uiText(ui, lang, 'source', '查看原版')}</a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button></div>
     <article class="cn-content" aria-label="${escapeAttr(title)}">${html}</article>
     <nav class="cn-pager">
       ${prev ? `<a href="#${book}/${prev.slug}">← ${prevText}: ${escapeHtml(label(prev))}</a>` : '<span></span>'}

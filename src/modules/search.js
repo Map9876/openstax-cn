@@ -105,7 +105,7 @@ export function renderSearchResults({ book, query, hits, lang, registry }) {
   const b = registry?.books?.find((x) => x.slug === book);
   const title = bookTitle(b, lang) || book;
   if (!hits.length) {
-    return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2><button type="button" class="cn-search-close" data-search-close>✕ ${zh ? '关闭' : 'Close'}</button></div>
+    return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2><button type="button" class="cn-search-close" data-search-close>${zh ? '关闭' : 'Close'}</button></div>
       <p class="cn-meta">${escapeHtml(title)} · “${escapeHtml(query)}” · ${zh ? '未找到匹配内容' : 'No matches'}</p></div>`;
   }
   const total = hits.reduce((n, h) => n + h.count, 0);
@@ -116,7 +116,7 @@ export function renderSearchResults({ book, query, hits, lang, registry }) {
       : `<a class="cn-search-frag" href="#${book}/${h.slug}?q=${encodeURIComponent(query)}">${highlight(escapeHtml(label), terms)}</a>`;
     return `<section class="cn-search-result"><h3><a href="#${book}/${h.slug}?q=${encodeURIComponent(query)}">${highlight(label, terms)}</a> <span class="cn-meta">${h.count} ${zh ? '处' : 'hits'}</span></h3>${blocks}</section>`;
   }).join('');
-  return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2><button type="button" class="cn-search-close" data-search-close>✕ ${zh ? '关闭' : 'Close'}</button></div>
+  return `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${zh ? '搜索结果' : 'Search Results'}</h2><button type="button" class="cn-search-close" data-search-close>${zh ? '关闭' : 'Close'}</button></div>
     <p class="cn-meta">${escapeHtml(title)} · “${escapeHtml(query)}” · ${hits.length} ${zh ? '页 / ' : 'pages / '}${total} ${zh ? '处匹配（蓝色高亮）' : 'matches (highlighted)'}</p>
     ${list}</div>`;
 }

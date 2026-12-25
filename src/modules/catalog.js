@@ -1,5 +1,6 @@
 // 目录层：紧凑高密度翻译导航首页、教材卡片、抽屉目录与章列表
 import { bookTitle, uiText, cleanText, navZh, chapterTitle, unitTitle, tocItemTitle } from './data.js';
+import { iconSearch } from './icons.js';
 
 const P0_ORDER = ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology'];
 
@@ -31,7 +32,7 @@ function bookRow(book, catalog, lang, checked, nav) {
   const bar = `<span class="cn-nav-bar"><i style="width:${pct}%"></i></span>`;
   const count = `${book.translated_pages}/${book.page_count}`;
   const zh = lang === 'zh';
-  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book.slug)}" title="${zh ? '在此科目搜索' : 'Search in this book'}">${zh ? '🔍 搜本科目' : '🔍 Search'}</button>`;
+  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book.slug)}" title="${zh ? '在此科目搜索' : 'Search in this book'}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '搜本科目' : 'Search'}</span></button>`;
   return `<div class="cn-nav-row${checked ? ' is-done' : ''}">
     <span class="cn-nav-check" aria-label="${checked ? '✓' : '☐'}">${checked ? '✓' : '☐'}</span>
     <a class="cn-nav-title" href="#${book.slug}">${escapeHtml(bookTitle(book, lang))}<small>${escapeHtml(book.title)}</small></a>
@@ -81,14 +82,14 @@ export function renderChapterOrBook(toc, registry, book, ui, lang, nav) {
   const title = bookTitle(b, lang);
   const chapters = toc?.chapters || [];
   const list = chapters.map((c) => `<p><a href="#${book}/${c.slug}">${escapeHtml(c.number)} ${escapeHtml(chapterTitle(c, lang, nav, book))}</a></p>`).join('');
-  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}">${zh ? '🔍 在此科目搜索' : '🔍 Search in this book'}</button>`;
+  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button>`;
   return `<div class="cn-content-wrap"><h2>${escapeHtml(title)}</h2>${searchBtn}${list}</div>`;
 }
 
 export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) {
   const books = registry?.books || [];
   const zh = lang === 'zh';
-  const bookList = books.map((b) => `<div class="cn-book-row"><a class="cn-book-item" href="#${b.slug}">${escapeHtml(bookTitle(b, lang))}<span class="cn-meta">${escapeHtml(b.title)} · ${escapeHtml(b.subject || '')} · ${uiText(ui, lang, 'translated', '已中文化')} ${b.translated_pages} ${uiText(ui, lang, 'pageUnit', '页')}</span></a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(b.slug)}" title="${zh ? '在此科目搜索' : 'Search'}">🔍</button></div>`).join('');
+  const bookList = books.map((b) => `<div class="cn-book-row"><a class="cn-book-item" href="#${b.slug}">${escapeHtml(bookTitle(b, lang))}<span class="cn-meta">${escapeHtml(b.title)} · ${escapeHtml(b.subject || '')} · ${uiText(ui, lang, 'translated', '已中文化')} ${b.translated_pages} ${uiText(ui, lang, 'pageUnit', '页')}</span></a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(b.slug)}" title="${zh ? '在此科目搜索' : 'Search'}" aria-label="${zh ? '在此科目搜索' : 'Search'}">${iconSearch()}</button></div>`).join('');
   let tocHtml = '';
   if (toc) {
     let unit = '';

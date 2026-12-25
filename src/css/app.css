@@ -125,8 +125,9 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-header .cn-search-form { position: relative; display: flex; align-items: center; flex: 0 1 26rem; min-width: 12rem; }
 .cn-header .cn-search-input { width: 100%; height: 3.4rem; padding: 0 3.4rem 0 1rem; border: 1px solid rgba(255,255,255,.45); border-radius: .4rem; background: rgba(255,255,255,.14); color: #fff; font-size: 1.3rem; box-sizing: border-box; }
 .cn-header .cn-search-input::placeholder { color: rgba(255,255,255,.78); }
-.cn-header .cn-search-submit { position: absolute; right: 0; border: 0; background: transparent; color: #fff; width: 3.4rem; height: 3.4rem; cursor: pointer; font-size: 1.5rem; }
-.cn-search-book-btn { border: 1px solid #cfe3f0; background: #f2f8fc; color: var(--color-link, #027eb5); border-radius: .3rem; padding: .2rem .6rem; font-size: 1.1rem; cursor: pointer; white-space: nowrap; }
+.cn-header .cn-search-submit { position: absolute; right: 0; border: 0; background: transparent; color: #fff; width: 3.4rem; height: 3.4rem; padding: 0; cursor: pointer; display: grid; place-items: center; font-size: 1.7rem; }
+.cn-search-book-btn { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; border: 1px solid #cfe3f0; background: #f2f8fc; color: var(--color-link, #027eb5); border-radius: .3rem; padding: .2rem .6rem; font-size: 1.1rem; line-height: 1.4; cursor: pointer; white-space: nowrap; }
+.cn-icon { display: block; flex: none; vertical-align: middle; }
 .cn-search-book-btn:hover { background: #e3f2fb; }
 .cn-book-row { display: flex; align-items: center; gap: .4rem; border-bottom: 1px solid #eee; }
 .cn-book-row .cn-book-item { flex: 1; border-bottom: 0; }
