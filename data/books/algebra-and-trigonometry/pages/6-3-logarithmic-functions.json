@@ -1,0 +1,783 @@
+{
+  "book": "algebra-and-trigonometry",
+  "slug": "6-3-logarithmic-functions",
+  "title": {
+    "en": "6.3 Logarithmic Functions",
+    "zh": "6.3 对数函数"
+  },
+  "chapter": "",
+  "chapter_title": "6 Exponential and Logarithmic Functions",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry/pages/6-3-logarithmic-functions",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-6-3-logarithmic-functions",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">6.3 Logarithmic Functions</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">6.3 对数函数</span></h2>",
+      "text_en": " 6.3 Logarithmic Functions",
+      "text_zh": "6.3 对数函数"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "abstract-2",
+      "tag": "ul",
+      "en": "<ul><li>Convert from logarithmic to exponential form.</li><li>Convert from exponential to logarithmic form.</li><li>Evaluate logarithms.</li><li>Use common logarithms.</li><li>Use natural logarithms.</li></ul>",
+      "zh": "<ul><li>从对数形式转换为指数形式。</li><li>将指数形式转换为对数形式。</li><li>求对数的值。</li><li>使用常用对数。</li><li>使用自然对数。</li></ul>",
+      "text_en": "Convert from logarithmic to exponential form. Convert from exponential to logarithmic form. Evaluate logarithms. Use common logarithms. Use natural logarithms.",
+      "text_zh": "从对数形式转换为指数形式。 将指数形式转换为对数形式。 求对数的值。 使用常用对数。 使用自然对数。"
+    },
+    {
+      "id": "page_746b4be7-5dfd-4d01-8293-06ef750e0365_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_746b4be7-5dfd-4d01-8293-06ef750e0365_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">6.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Logarithmic Functions</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_746b4be7-5dfd-4d01-8293-06ef750e0365_titlecreatedbycookbook\" data-rex-keep=\"true\">6.3\n \n对数函数</h2>",
+      "text_en": "6.3 Logarithmic Functions",
+      "text_zh": "6.3 对数函数"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00003",
+      "tag": "ul",
+      "en": "<ul>\n<li>Convert from logarithmic to exponential form.</li>\n<li>Convert from exponential to logarithmic form.</li>\n<li>Evaluate logarithms.</li>\n<li>Use common logarithms.</li>\n<li>Use natural logarithms.</li></ul>",
+      "zh": "<ul>\n<li>从对数形式转换为指数形式。</li>\n<li>将指数形式转换为对数形式。</li>\n<li>求对数的值。</li>\n<li>使用常用对数。</li>\n<li>使用自然对数。</li></ul>",
+      "text_en": "Convert from logarithmic to exponential form. Convert from exponential to logarithmic form. Evaluate logarithms. Use common logarithms. Use natural logarithms.",
+      "text_zh": "从对数形式转换为指数形式。 将指数形式转换为对数形式。 求对数的值。 使用常用对数。 使用自然对数。"
+    },
+    {
+      "id": "CNX_Precalc_Figure_04_03_001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_04_03_001\"><figure data-id=\"CNX_Precalc_Figure_04_03_001\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165137526877\" data-alt=\"Photo of the aftermath of the earthquake in Japan with a focus on the Japanese flag.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Photo of the aftermath of the earthquake in Japan with a focus on the Japanese flag.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ea53bee0be8e568024032b7c5baf2783c090fed5\" data-media-type=\"image/jpg\" alt=\"Photo of the aftermath of the earthquake in Japan with a focus on the Japanese flag.\" width=\"488\" height=\"325\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ea53bee0be8e568024032b7c5baf2783c090fed5\"></button>\n</span>\n <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">1</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Devastation of March 11, 2011 earthquake in Honshu, Japan. (credit: Daniel Pierce)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_04_03_001\"><figure data-id=\"CNX_Precalc_Figure_04_03_001\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165137526877\" data-alt=\"Photo of the aftermath of the earthquake in Japan with a focus on the Japanese flag.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Photo of the aftermath of the earthquake in Japan with a focus on the Japanese flag.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ea53bee0be8e568024032b7c5baf2783c090fed5\" data-media-type=\"image/jpg\" alt=\"Photo of the aftermath of the earthquake in Japan with a focus on the Japanese flag.\" width=\"488\" height=\"325\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ea53bee0be8e568024032b7c5baf2783c090fed5\"></button>\n</span>\n <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">1</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">2011年3月11日日本本州岛地震造成的破坏。（图片来源：Daniel Pierce）</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 1 Devastation of March 11, 2011 earthquake in Honshu, Japan. (credit: Daniel Pierce)",
+      "text_zh": "图 1 2011年3月11日日本本州岛地震造成的破坏。（图片来源：Daniel Pierce）"
+    },
+    {
+      "id": "fs-id1165137557013",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137557013\" class=\"has-noteref\">In 2010, a major earthquake struck Haiti, destroying or damaging over 285,000 homes<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137805048\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 4\" data-type=\"footnote-link\">4</a></sup>. One year later, another, stronger earthquake devastated Honshu, Japan, destroying or damaging over 332,000 buildings,<sup id=\"footnote-ref2\" data-type=\"footnote-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137457231\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 5\" data-type=\"footnote-link\">5</a></sup> like those shown in <a href=\"6-3-logarithmic-functions#CNX_Precalc_Figure_04_03_001\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">Figure 1</a>. Even though both caused substantial damage, the earthquake in 2011 was 100 times stronger than the earthquake in Haiti. How do we know? The magnitudes of earthquakes are measured on a scale known as the Richter Scale. The Haitian earthquake registered a 7.0 on the Richter Scale<sup id=\"footnote-ref3\" data-type=\"footnote-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137827715\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 6\" data-type=\"footnote-link\">6</a></sup> whereas the Japanese earthquake registered a 9.0.<sup id=\"footnote-ref4\" data-type=\"footnote-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137611326\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 7\" data-type=\"footnote-link\">7</a></sup></p>",
+      "zh": "<p id=\"fs-id1165137557013\" class=\"has-不eref\">2010年，海地发生大地震，超过28.5万栋房屋被摧毁或损毁。<sup id=\"foot不e-ref1\" data-type=\"foot不e-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137805048\" role=\"doc-不eref\" epub:type=\"不eref\" aria-label=\"Go to 4\" data-type=\"foot不e-link\">4</a></sup>一年后，日本本州岛又发生了一次更强烈的地震，摧毁或损坏了33.2万多栋建筑，<sup id=\"foot不e-ref2\" data-type=\"foot不e-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137457231\" role=\"doc-不eref\" epub:type=\"不eref\" aria-label=\"Go to 5\" data-type=\"foot不e-link\">5</a></sup> 如以下所示： <a href=\"6-3-logarithmic-functions#CNX_Precalc_Figure_04_03_001\" class=\"autogenerated-content\" aria-label=\"View 图 1\">图1</a>。尽管这两次地震都造成了重大破坏，但2011年的地震强度是海地地震的100倍。我们怎么知道的？地震的震级是用一种名为“里氏震级”的标度来衡量的。海地地震在里氏震级上达到了7.0级。<sup id=\"foot不e-ref3\" data-type=\"foot不e-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137827715\" role=\"doc-不eref\" epub:type=\"不eref\" aria-label=\"Go to 6\" data-type=\"foot不e-link\">6</a></sup> 而日本地震的震级为9.0级。<sup id=\"foot不e-ref4\" data-type=\"foot不e-number\"><a href=\"6-3-logarithmic-functions#fs-id1165137611326\" role=\"doc-不eref\" epub:type=\"不eref\" aria-label=\"Go to 7\" data-type=\"foot不e-link\">7</a></sup></p>",
+      "text_en": "In 2010, a major earthquake struck Haiti, destroying or damaging over 285,000 homes 4 . One year later, another, stronger earthquake devastated Honshu, Japan, destroying or damaging over 332,000 buildings, 5 like those shown in Figure 1 . Even though both caused substantial damage, the earthquake in 2011 was 100 times stronger than the earthquake in Haiti. How do we know? The magnitudes of earthquakes are measured on a scale known as the Richter Scale. The Haitian earthquake registered a 7.0 on the Richter Scale 6 whereas the Japanese earthquake registered a 9.0. 7",
+      "text_zh": "2010年，海地发生大地震，超过28.5万栋房屋被摧毁或损毁。 4 一年后，日本本州岛又发生了一次更强烈的地震，摧毁或损坏了33.2万多栋建筑， 5 如以下所示： 图1 。尽管这两次地震都造成了重大破坏，但2011年的地震强度是海地地震的100倍。我们怎么知道的？地震的震级是用一种名为“里氏震级”的标度来衡量的。海地地震在里氏震级上达到了7.0级。 6 而日本地震的震级为9.0级。 7"
+    },
+    {
+      "id": "fs-id1165137760714",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137760714\">The Richter Scale is a base-ten logarithmic scale. In other words, an earthquake of magnitude 8 is not twice as great as an earthquake of magnitude 4. It is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mn>8</mn><mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>4</mn>\n</msup>\n<mo>=</mo><mn>10,000</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mn>8</mn><mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>4</mn>\n</msup>\n<mo>=</mo><mn>10,000</mn>\n</mrow></annotation-xml></semantics></math></span> times as great! In this lesson, we will investigate the nature of the Richter Scale and the base-ten function upon which it depends.</p>",
+      "zh": "<p id=\"fs-id1165137760714\">里氏震级是一底数个十进制对数标度。换句话说，8级地震的强度并不是4级地震的两倍。8级地震的强度是4级地震的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mn>8</mn><mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>4</mn>\n</msup>\n<mo>=</mo><mn>10,000</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mn>8</mn><mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>4</mn>\n</msup>\n<mo>=</mo><mn>10,000</mn>\n</mrow></an不ation-xml></semantics></math></span> 倍！在本课中，我们将研究里氏震级的性质及其所依赖的底数-十函数。</p>",
+      "text_en": "The Richter Scale is a base-ten logarithmic scale. In other words, an earthquake of magnitude 8 is not twice as great as an earthquake of magnitude 4. It is 10 8 − 4 = 10 4 = 10,000 10 8 − 4 = 10 4 = 10,000 times as great! In this lesson, we will investigate the nature of the Richter Scale and the base-ten function upon which it depends.",
+      "text_zh": "里氏震级是一底数个十进制对数标度。换句话说，8级地震的强度并不是4级地震的两倍。8级地震的强度是4级地震的 10 8 − 4 = 10 4 = 10,000 10 8 − 4 = 10 4 = 10,000 倍！在本课中，我们将研究里氏震级的性质及其所依赖的底数-十函数。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Converting from Logarithmic to Exponential Form</h3>",
+      "zh": "<h3 data-type=\"title\">从对数形式转换为指数形式</h3>",
+      "text_en": "Converting from Logarithmic to Exponential Form",
+      "text_zh": "从对数形式转换为指数形式"
+    },
+    {
+      "id": "fs-id1165135192781",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135192781\">In order to analyze the magnitude of earthquakes or compare the magnitudes of two different earthquakes, we need to be able to convert between logarithmic and exponential form. For example, suppose the amount of energy released from one earthquake were 500 times greater than the amount of energy released from another. We want to calculate the difference in magnitude. The equation that represents this problem is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> where <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> represents the difference in magnitudes on the <span data-type=\"term\" class=\"no-emphasis\" id=\"term371\" group-by=\"R\">Richter Scale</span>. How would we solve for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>?</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>?</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165135192781\">为了分析地震的震级或比较两次不同地震的震级，我们需要能够进行对数形式和指数形式之间的转换。例如，假设某次地震释放的能量是另一次地震释放能量的 500 倍。我们想计算震级的差异。表示这个问题的方程是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 其中 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 表示 <span data-type=\"term\" class=\"no-emphasis\" id=\"term371\" group-by=\"R\">里氏震级</span>. 我们将如何解决 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>?</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>?</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "In order to analyze the magnitude of earthquakes or compare the magnitudes of two different earthquakes, we need to be able to convert between logarithmic and exponential form. For example, suppose the amount of energy released from one earthquake were 500 times greater than the amount of energy released from another. We want to calculate the difference in magnitude. The equation that represents this problem is 10 x = 500 , 10 x = 500 , where x x represents the difference in magnitudes on the Richter Scale . How would we solve for x ? x ?",
+      "text_zh": "为了分析地震的震级或比较两次不同地震的震级，我们需要能够进行对数形式和指数形式之间的转换。例如，假设某次地震释放的能量是另一次地震释放能量的 500 倍。我们想计算震级的差异。表示这个问题的方程是 10 x = 500 , 10 x = 500 , 其中 x x 表示 里氏震级 . 我们将如何解决 x ? x ?"
+    },
+    {
+      "id": "fs-id1165135160312",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135160312\">We have not yet learned a method for solving exponential equations. None of the algebraic tools discussed so far is sufficient to solve <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500.</mn>\n</mrow></annotation-xml></semantics></math></span> We know that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> so it is clear that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> must be some value between 2 and 3, since <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> is increasing. We can examine a graph, as in <a href=\"6-3-logarithmic-functions#CNX_Precalc_Figure_04_03_002\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">Figure 2</a><strong>,</strong> to better estimate the solution.</p>",
+      "zh": "<p id=\"fs-id1165135160312\">我们尚未学习求解指数方程的方法。迄今为止讨论的代数工具中，没有一个足以求解 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n<mo>=</mo><mn>500.</mn>\n</mrow></an不ation-xml></semantics></math></span> 另外我们看 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow></an不ation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 很显然： <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 必须介于 2 和 3 之间，因为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>x</mi>\n</msup>\n\n</mrow></an不ation-xml></semantics></math></span> 正在增加。我们可以查看图表，例如 <a href=\"6-3-logarithmic-functions#CNX_Precalc_Figure_04_03_002\" class=\"autogenerated-content\" aria-label=\"View 图 2\">图2</a><strong>,</strong> 以便更好地评估解决方案。</p>",
+      "text_en": "We have not yet learned a method for solving exponential equations. None of the algebraic tools discussed so far is sufficient to solve 10 x = 500. 10 x = 500. We know that 10 2 = 100 10 2 = 100 and 10 3 = 1000 , 10 3 = 1000 , so it is clear that x x must be some value between 2 and 3, since y = 10 x y = 10 x is increasing. We can examine a graph, as in Figure 2 , to better estimate the solution.",
+      "text_zh": "我们尚未学习求解指数方程的方法。迄今为止讨论的代数工具中，没有一个足以求解 10 x = 500. 10 x = 500. 另外我们看 10 2 = 100 10 2 = 100 和 10 3 = 1000 , 10 3 = 1000 , 很显然： x x 必须介于 2 和 3 之间，因为 y = 10 x y = 10 x 正在增加。我们可以查看图表，例如 图2 , 以便更好地评估解决方案。"
+    },
+    {
+      "id": "CNX_Precalc_Figure_04_03_002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_04_03_002\"><figure data-id=\"CNX_Precalc_Figure_04_03_002\" class=\"small ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137645275\" data-alt=\"Graph of the intersections of the equations y=10^x and y=500.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of the intersections of the equations y=10^x and y=500.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/bd427257f2644ba05b3ba4c9bbfecd3aca76e414\" data-media-type=\"image/jpg\" alt=\"Graph of the intersections of the equations y=10^x and y=500.\" width=\"487\" height=\"477\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/bd427257f2644ba05b3ba4c9bbfecd3aca76e414\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_04_03_002\"><figure data-id=\"CNX_Precalc_Figure_04_03_002\" class=\"small ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137645275\" data-alt=\"Graph of the intersections of the equations y=10^x and y=500.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of the intersections of the equations y=10^x and y=500.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/bd427257f2644ba05b3ba4c9bbfecd3aca76e414\" data-media-type=\"image/jpg\" alt=\"Graph of the intersections of the equations y=10^x and y=500.\" width=\"487\" height=\"477\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/bd427257f2644ba05b3ba4c9bbfecd3aca76e414\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 2",
+      "text_zh": "图 2"
+    },
+    {
+      "id": "fs-id1165137662989",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137662989\">Estimating from a graph, however, is imprecise. To find an algebraic solution, we must introduce a new function. Observe that the graph in <a href=\"6-3-logarithmic-functions#CNX_Precalc_Figure_04_03_002\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">Figure 2</a> passes the horizontal line test. The exponential function <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> is <span data-type=\"term\" class=\"no-emphasis\" id=\"term372\" group-by=\"o\">one-to-one</span>, so its inverse, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> is also a function. As is the case with all inverse functions, we simply interchange <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math></span> and solve for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math></span> to find the inverse function. To represent <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math></span> as a function of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> we use a logarithmic function of the form <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> The base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> <strong>logarithm</strong> of a number is the exponent by which we must raise <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> to get that number.</p>",
+      "zh": "<p id=\"fs-id1165137662989\">然而，从图形中进行估算并不准确。要找到代数解，我们必须引入一个新的函数。请观察图中的曲线 <a href=\"6-3-logarithmic-functions#CNX_Precalc_Figure_04_03_002\" class=\"autogenerated-content\" aria-label=\"View 图 2\">图2</a> 通过水平线检验。指数函数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow></an不ation-xml></semantics></math></span> 是 <span data-type=\"term\" class=\"no-emphasis\" id=\"term372\" group-by=\"o\">一一对应</span>，所以是反函数， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n\n</mrow></an不ation-xml></semantics></math></span> 也是一个函数。与所有反函数函数一样，我们只需交换 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math></span> 并求解 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math></span> 找到反函数函数。要表示 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math></span> w funkcji czasu <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 我们使用如下形式的对数函数： <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 《22》 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> <strong>對數</strong> 的对数是必须将该数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> 才能得到那个数字。</p>",
+      "text_en": "Estimating from a graph, however, is imprecise. To find an algebraic solution, we must introduce a new function. Observe that the graph in Figure 2 passes the horizontal line test. The exponential function y = b x y = b x is one-to-one , so its inverse, x = b y x = b y is also a function. As is the case with all inverse functions, we simply interchange x x and y y and solve for y y to find the inverse function. To represent y y as a function of x , x , we use a logarithmic function of the form y = log b ( x ) . y = log b ( x ) . The base b b logarithm of a number is the exponent by which we must raise b b to get that number.",
+      "text_zh": "然而，从图形中进行估算并不准确。要找到代数解，我们必须引入一个新的函数。请观察图中的曲线 图2 通过水平线检验。指数函数 y = b x y = b x 是 一一对应 ，所以是反函数， x = b y x = b y 也是一个函数。与所有反函数函数一样，我们只需交换 x x 和 y y 并求解 y y 找到反函数函数。要表示 y y w funkcji czasu x , x , 我们使用如下形式的对数函数： y = 日志 b ( x ) . y = 日志 b ( x ) . 《22》 b b 對數 的对数是必须将该数 b b 才能得到那个数字。"
+    },
+    {
+      "id": "fs-id1165137404844",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137404844\">We read a logarithmic expression as, “The logarithm with base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> is equal to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> ” or, simplified, “log base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> ” We can also say, “ <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> raised to the power of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> ” because logs are exponents. For example, the base 2 logarithm of 32 is 5, because 5 is the exponent we must apply to 2 to get 32. Since <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>2</mn>\n<mn>5</mn>\n</msup>\n<mo>=</mo><mn>32</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>2</mn>\n<mn>5</mn>\n</msup>\n<mo>=</mo><mn>32</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> we can write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>32</mn><mo>=</mo><mn>5.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>32</mn><mo>=</mo><mn>5.</mn>\n</mrow></annotation-xml></semantics></math></span> We read this as “log base 2 of 32 is 5.”</p>",
+      "zh": "<p id=\"fs-id1165137404844\">我们这样读对数表达式：“以底数为底的对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> 关 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 等于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> ”或简化为“log 底数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> 关 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> “我们也可以说，‘ <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> 的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math></span> 是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> ”因为对数是指数。例如，32 的 底数 2 对数是 5，因为 5 是我们必须应用于 2 以得到 32 的指数。由于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>2</mn>\n<mn>5</mn>\n</msup>\n<mo>=</mo><mn>32</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>2</mn>\n<mn>5</mn>\n</msup>\n<mo>=</mo><mn>32</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 因此，我们可以得到一个等式 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>32</mn><mo>=</mo><mn>5.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>32</mn><mo>=</mo><mn>5.</mn>\n</mrow></an不ation-xml></semantics></math></span> 我们读作“log 底数 2 of 32 is 5”。</p>",
+      "text_en": "We read a logarithmic expression as, “The logarithm with base b b of x x is equal to y , y , ” or, simplified, “log base b b of x x is y . y . ” We can also say, “ b b raised to the power of y y is x , x , ” because logs are exponents. For example, the base 2 logarithm of 32 is 5, because 5 is the exponent we must apply to 2 to get 32. Since 2 5 = 32 , 2 5 = 32 , we can write log 2 32 = 5. log 2 32 = 5. We read this as “log base 2 of 32 is 5.”",
+      "text_zh": "我们这样读对数表达式：“以底数为底的对数 b b 关 x x 等于 y , y , ”或简化为“log 底数 b b 关 x x 是 y . y . “我们也可以说，‘ b b 的 y y 是 x , x , ”因为对数是指数。例如，32 的 底数 2 对数是 5，因为 5 是我们必须应用于 2 以得到 32 的指数。由于 2 5 = 32 , 2 5 = 32 , 因此，我们可以得到一个等式 日志 2 32 = 5. 日志 2 32 = 5. 我们读作“log 底数 2 of 32 is 5”。"
+    },
+    {
+      "id": "fs-id1165137597501",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137597501\">We can express the relationship between logarithmic form and its corresponding exponential form as follows:</p>",
+      "zh": "<p id=\"fs-id1165137597501\">我们可以将对数形式与其对应的指数形式之间的关系表示如下：</p>",
+      "text_en": "We can express the relationship between logarithmic form and its corresponding exponential form as follows:",
+      "text_zh": "我们可以将对数形式与其对应的指数形式之间的关系表示如下："
+    },
+    {
+      "id": "fs-id1165137678993",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137678993\">Note that the base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> is always positive.</p>",
+      "zh": "<p id=\"fs-id1165137678993\">请注意，底数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> 始终为正数。</p>",
+      "text_en": "Note that the base b b is always positive.",
+      "text_zh": "请注意，底数 b b 始终为正数。"
+    },
+    {
+      "id": "fs-id1165137400957",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137400957\">Because logarithm is a function, it is most correctly written as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> using parentheses to denote function evaluation, just as we would with <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> However, when the input is a single variable or number, it is common to see the parentheses dropped and the expression written without parentheses, as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> Note that many calculators require parentheses around the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137400957\">由于对数是一个函数，最正确的写法是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 使用括号来表示函数求值，就像我们使用 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 但是，当输入是单个变量或数字时，通常会省略括号，并将表达式写成不带括号的形式，例如： <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 请注意，许多计算器要求在 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "Because logarithm is a function, it is most correctly written as log b ( x ) , log b ( x ) , using parentheses to denote function evaluation, just as we would with f ( x ) . f ( x ) . However, when the input is a single variable or number, it is common to see the parentheses dropped and the expression written without parentheses, as log b x . log b x . Note that many calculators require parentheses around the x . x .",
+      "text_zh": "由于对数是一个函数，最正确的写法是 日志 b ( x ) , 日志 b ( x ) , 使用括号来表示函数求值，就像我们使用 f ( x ) . f ( x ) . 但是，当输入是单个变量或数字时，通常会省略括号，并将表达式写成不带括号的形式，例如： 日志 b x . 日志 b x . 请注意，许多计算器要求在 x . x ."
+    },
+    {
+      "id": "fs-id1165137827516",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137827516\">We can illustrate the notation of logarithms as follows:</p>",
+      "zh": "<p id=\"fs-id1165137827516\">我们可以如下所示说明对数的记法：</p>",
+      "text_en": "We can illustrate the notation of logarithms as follows:",
+      "text_zh": "我们可以如下所示说明对数的记法："
+    },
+    {
+      "id": "fs-id1165137575165",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137575165\">Notice that, comparing the logarithm function and the exponential function, the input and the output are switched.  This means <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow></annotation-xml></semantics></math></span> are inverse functions.</p>",
+      "zh": "<p id=\"fs-id1165137575165\">请注意，在对数函数和指数函数进行比较时，输入和输出是互换的。这意味着 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msup>\n<mi>b</mi>\n<mi>x</mi>\n</msup>\n\n</mrow></an不ation-xml></semantics></math></span> 是反函数个函数。</p>",
+      "text_en": "Notice that, comparing the logarithm function and the exponential function, the input and the output are switched. This means y = log b ( x ) y = log b ( x ) and y = b x y = b x are inverse functions.",
+      "text_zh": "请注意，在对数函数和指数函数进行比较时，输入和输出是互换的。这意味着 y = 日志 b ( x ) y = 日志 b ( x ) 和 y = b x y = b x 是反函数个函数。"
+    },
+    {
+      "id": "fs-id1165137704597",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137704597\">A <span data-type=\"term\" id=\"term373\" group-by=\"l\">logarithm</span> base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> of a positive number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> satisfies the following definition.</p>",
+      "zh": "<p id=\"fs-id1165137704597\">A <span data-type=\"term\" id=\"term373\" group-by=\"l\">對數</span> 底数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> 正数的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 符合以下定义。</p>",
+      "text_en": "A logarithm base b b of a positive number x x satisfies the following definition.",
+      "text_zh": "A 對數 底数 b b 正数的 x x 符合以下定义。"
+    },
+    {
+      "id": "fs-id1165137584967",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137584967\">For <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>≠</mo><mn>1</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>≠</mo><mn>1</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137584967\">对于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>></mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>></mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>≠</mo><mn>1</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>></mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>></mo><mn>0</mn><mo>,</mo><mi>b</mi><mo>≠</mo><mn>1</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "For x &gt; 0 , b &gt; 0 , b ≠ 1 , x &gt; 0 , b &gt; 0 , b ≠ 1 ,",
+      "text_zh": "对于 x > 0 , b > 0 , b ≠ 1 , x > 0 , b > 0 , b ≠ 1 ,"
+    },
+    {
+      "id": "fs-id1165137893373",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137893373\">where,</p>",
+      "zh": "<p id=\"fs-id1165137893373\">式中，</p>",
+      "text_en": "where,",
+      "text_zh": "式中，"
+    },
+    {
+      "id": "fs-id1165135530561",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165135530561\"><li>we read <math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math> as, “the logarithm with base <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math> of <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math> ” or the “log base <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math> of <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo><mo>\"</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo><mo>\"</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>the logarithm <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math> is the exponent to which <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math> must be raised to get <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li></ul>",
+      "zh": "<ul id=\"fs-id1165135530561\"><li>我们阅读 <math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math> 即“以底数为底的对数” <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math> 关 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math> ”或“日志底数 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math> 关 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo><mo>\"</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo><mo>\"</mo>\n</mrow></an不ation-xml></semantics></math> </li>\n<li>对数 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math> 是指数，其底数为 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math> 必须提高到  才能获得 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math> </li></ul>",
+      "text_en": "we read log b ( x ) log b ( x ) as, “the logarithm with base b b of x x ” or the “log base b b of x . \" x . \" the logarithm y y is the exponent to which b b must be raised to get x . x .",
+      "text_zh": "我们阅读 日志 b ( x ) 日志 b ( x ) 即“以底数为底的对数” b b 关 x x ”或“日志底数 b b 关 x . \" x . \" 对数 y y 是指数，其底数为 b b 必须提高到 才能获得 x . x ."
+    },
+    {
+      "id": "fs-id1165137547773",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137547773\">Also, since the logarithmic and exponential functions switch the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math></span> values, the domain and range of the exponential function are interchanged for the logarithmic function. Therefore,</p>",
+      "zh": "<p id=\"fs-id1165137547773\">此外，由于对数函数和指数函数会切换 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math></span> 值，对于对数函数，指数函数的定义域和值域是互换的。因此，</p>",
+      "text_en": "Also, since the logarithmic and exponential functions switch the x x and y y values, the domain and range of the exponential function are interchanged for the logarithmic function. Therefore,",
+      "text_zh": "此外，由于对数函数和指数函数会切换 x x 和 y y 值，对于对数函数，指数函数的定义域和值域是互换的。因此，"
+    },
+    {
+      "id": "fs-id1165137643167",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165137643167\">\n<li>the domain of the logarithm function with base <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>&nbsp;</mo><mtext>is</mtext><mo>&nbsp;</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>&nbsp;</mo><mtext>is</mtext><mo>&nbsp;</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>the range of the logarithm function with base <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>&nbsp;</mo><mtext>is</mtext><mo>&nbsp;</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>∞</mi><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>&nbsp;</mo><mtext>is</mtext><mo>&nbsp;</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>∞</mi><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li></ul>",
+      "zh": "<ul id=\"fs-id1165137643167\">\n<li>对数函数的定义域与底数 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo> </mo><mtext>是</mtext><mo> </mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo> </mo><mtext>是</mtext><mo> </mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></an不ation-xml></semantics></math> </li>\n<li>对数函数的值域与底数 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo> </mo><mtext>是</mtext><mo> </mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>∞</mi><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo> </mo><mtext>是</mtext><mo> </mo><mo stretchy=\"false\">(</mo><mo>−</mo><mi>∞</mi><mo>,</mo><mi>∞</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></an不ation-xml></semantics></math> </li></ul>",
+      "text_en": "the domain of the logarithm function with base b &nbsp; is &nbsp; ( 0 , ∞ ) . b &nbsp; is &nbsp; ( 0 , ∞ ) . the range of the logarithm function with base b &nbsp; is &nbsp; ( − ∞ , ∞ ) . b &nbsp; is &nbsp; ( − ∞ , ∞ ) .",
+      "text_zh": "对数函数的定义域与底数 b 是 ( 0 , ∞ ) . b 是 ( 0 , ∞ ) . 对数函数的值域与底数 b 是 ( − ∞ , ∞ ) . b 是 ( − ∞ , ∞ ) ."
+    },
+    {
+      "id": "eip-id1549475",
+      "tag": "p",
+      "en": "<p id=\"eip-id1549475\"><strong>Can we take the logarithm of a negative number?</strong></p>",
+      "zh": "<p id=\"eip-id1549475\"><strong>我们可以对负数取对数吗？</strong></p>",
+      "text_en": "Can we take the logarithm of a negative number?",
+      "text_zh": "我们可以对负数取对数吗？"
+    },
+    {
+      "id": "fs-id1165137806301",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137806301\"><strong>Given an equation in logarithmic form</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>=</mo><mi>y</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>=</mo><mi>y</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> <strong> convert it to exponential form.</strong></p>",
+      "zh": "<p id=\"fs-id1165137806301\"><strong>给定一个对数形式的方程</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>=</mo><mi>y</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>=</mo><mi>y</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> <strong> 将其转换为指数形式。</strong></p>",
+      "text_en": "Given an equation in logarithmic form log b ( x ) = y , log b ( x ) = y , convert it to exponential form.",
+      "text_zh": "给定一个对数形式的方程 日志 b ( x ) = y , 日志 b ( x ) = y , 将其转换为指数形式。"
+    },
+    {
+      "id": "fs-id1165137641669",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137641669\" type=\"1\"><li>Examine the equation <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo>\n</mrow></annotation-xml></semantics></math> and identify <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>,</mo><mo></mo><mi>y</mi><mo>,</mo><mo></mo><mtext>and</mtext><mo></mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>,</mo><mo></mo><mi>y</mi><mo>,</mo><mo></mo><mtext>and</mtext><mo></mo><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Rewrite <math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>y</mi>\n</mrow></annotation-xml></semantics></math> as <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol id=\"fs-id1165137641669\" type=\"1\"><li>检查方程式 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo>\n</mrow></an不ation-xml></semantics></math> 并识别 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>,</mo><mo></mo><mi>y</mi><mo>,</mo><mo></mo><mtext>和</mtext><mo></mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>,</mo><mo></mo><mi>y</mi><mo>,</mo><mo></mo><mtext>和</mtext><mo></mo><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math> </li>\n<li>重新编写 <math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>y</mi>\n</mrow></an不ation-xml></semantics></math> 称 <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math> </li></ol>",
+      "text_en": "Examine the equation y = log b ( x ) y = log b ( x ) and identify b , y , and x . b , y , and x . Rewrite log b ( x ) = y log b ( x ) = y as b y = x . b y = x .",
+      "text_zh": "检查方程式 y = 日志 b ( x ) y = 日志 b ( x ) 并识别 b , y , 和 x . b , y , 和 x . 重新编写 日志 b ( x ) = y 日志 b ( x ) = y 称 b y = x . b y = x ."
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Logarithmic Form to Exponential Form</h4>",
+      "zh": "<h4 data-type=\"title\">从对数形式转换为指数形式</h4>",
+      "text_en": "Converting from Logarithmic Form to Exponential Form",
+      "text_zh": "从对数形式转换为指数形式"
+    },
+    {
+      "id": "fs-id1165137580570",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137580570\">Write the following logarithmic equations in exponential form.</p>",
+      "zh": "<p id=\"fs-id1165137580570\">将以下对数方程写成指数形式。</p>",
+      "text_en": "Write the following logarithmic equations in exponential form.",
+      "text_zh": "将以下对数方程写成指数形式。"
+    },
+    {
+      "id": "fs-id1165137705346",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137705346\" type=\"1\" class=\"circled\"><li> <span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>6</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<msqrt>\n<mn>6</mn>\n</msqrt>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>6</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<msqrt>\n<mn>6</mn>\n</msqrt>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math> </li>\n<li> <span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mrow><mo>(</mo>\n<mn>9</mn>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mrow><mo>(</mo>\n<mn>9</mn>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol id=\"fs-id1165137705346\" type=\"1\" class=\"circled\"><li> <span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>6</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<msqrt>\n<mn>6</mn>\n</msqrt>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>6</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<msqrt>\n<mn>6</mn>\n</msqrt>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></an不ation-xml></semantics></math> </li>\n<li> <span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mrow><mo>(</mo>\n<mn>9</mn>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mrow><mo>(</mo>\n<mn>9</mn>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow></an不ation-xml></semantics></math> </li></ol>",
+      "text_en": "ⓐ log 6 ( 6 ) = 1 2 log 6 ( 6 ) = 1 2 ⓑ log 3 ( 9 ) = 2 log 3 ( 9 ) = 2",
+      "text_zh": "ⓐ 日志 6 ( 6 ) = 1 2 日志 6 ( 6 ) = 1 2 ⓑ 日志 3 ( 9 ) = 2 日志 3 ( 9 ) = 2"
+    },
+    {
+      "id": "fs-id1165137418681",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137418681\">Write the following logarithmic equations in exponential form.</p>",
+      "zh": "<p id=\"fs-id1165137418681\">将以下对数方程写成指数形式。</p>",
+      "text_en": "Write the following logarithmic equations in exponential form.",
+      "text_zh": "将以下对数方程写成指数形式。"
+    },
+    {
+      "id": "fs-id1165137772342",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137772342\" type=\"1\" class=\"circled\"><li><span class=\"token\">ⓐ</span><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>1,</mn><mn>000,</mn><mn>000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>6</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>1,</mn><mn>000,</mn><mn>000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>6</mn>\n</mrow></annotation-xml></semantics></math> </li>\n<li><span class=\"token\">ⓑ</span><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>5</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>25</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>5</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>25</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol id=\"fs-id1165137772342\" type=\"1\" class=\"circled\"><li><span class=\"token\">ⓐ</span><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>1,</mn><mn>000,</mn><mn>000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>6</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>1,</mn><mn>000,</mn><mn>000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>6</mn>\n</mrow></an不ation-xml></semantics></math> </li>\n<li><span class=\"token\">ⓑ</span><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>5</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>25</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>5</mn>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mn>25</mn>\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2</mn>\n</mrow></an不ation-xml></semantics></math> </li></ol>",
+      "text_en": "ⓐ log 10 ( 1, 000, 000 ) = 6 log 10 ( 1, 000, 000 ) = 6 ⓑ log 5 ( 25 ) = 2 log 5 ( 25 ) = 2",
+      "text_zh": "ⓐ 日志 10 ( 1, 000, 000 ) = 6 日志 10 ( 1, 000, 000 ) = 6 ⓑ 日志 5 ( 25 ) = 2 日志 5 ( 25 ) = 2"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Converting from Exponential to Logarithmic Form</h3>",
+      "zh": "<h3 data-type=\"title\">从指数形式转换为对数形式</h3>",
+      "text_en": "Converting from Exponential to Logarithmic Form",
+      "text_zh": "从指数形式转换为对数形式"
+    },
+    {
+      "id": "fs-id1165137933968",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137933968\">To convert from exponents to logarithms, we follow the same steps in reverse. We identify the base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> exponent <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> and output <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> Then we write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>y</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>y</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137933968\">要将指数转换为对数，我们按照相反的步骤进行。我们识别出 底数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 指数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 和输出 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 然后我们可以写 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>y</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>y</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "To convert from exponents to logarithms, we follow the same steps in reverse. We identify the base b , b , exponent x , x , and output y . y . Then we write x = log b ( y ) . x = log b ( y ) .",
+      "text_zh": "要将指数转换为对数，我们按照相反的步骤进行。我们识别出 底数 b , b , 指数 x , x , 和输出 y . y . 然后我们可以写 x = 日志 b ( y ) . x = 日志 b ( y ) ."
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Converting from Exponential Form to Logarithmic Form</h4>",
+      "zh": "<h4 data-type=\"title\">从指数形式转换为对数形式</h4>",
+      "text_en": "Converting from Exponential Form to Logarithmic Form",
+      "text_zh": "从指数形式转换为对数形式"
+    },
+    {
+      "id": "fs-id1165137804412",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137804412\">Write the following exponential equations in logarithmic form.</p>",
+      "zh": "<p id=\"fs-id1165137804412\">将以下指数方程写成对数形式。</p>",
+      "text_en": "Write the following exponential equations in logarithmic form.",
+      "text_zh": "将以下指数方程写成对数形式。"
+    },
+    {
+      "id": "fs-id1165135192287",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165135192287\" type=\"a\"><li> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn>\n</mrow></annotation-xml></semantics></math> </li>\n<li> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>5</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>25</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>5</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>25</mn>\n</mrow></annotation-xml></semantics></math> </li>\n<li> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mrow>\n<mn>10,000</mn>\n</mrow>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mrow>\n<mn>10,000</mn>\n</mrow>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol id=\"fs-id1165135192287\" type=\"a\"><li> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn>\n</mrow></an不ation-xml></semantics></math> </li>\n<li> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>5</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>25</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>5</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>25</mn>\n</mrow></an不ation-xml></semantics></math> </li>\n<li> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mrow>\n<mn>10,000</mn>\n</mrow>\n</mfrac>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mrow>\n<mo>−</mo><mn>4</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mrow>\n<mn>10,000</mn>\n</mrow>\n</mfrac>\n\n</mrow></an不ation-xml></semantics></math> </li></ol>",
+      "text_en": "2 3 = 8 2 3 = 8 5 2 = 25 5 2 = 25 10 − 4 = 1 10,000 10 − 4 = 1 10,000",
+      "text_zh": "2 3 = 8 2 3 = 8 5 2 = 25 5 2 = 25 10 − 4 = 1 10,000 10 − 4 = 1 10,000"
+    },
+    {
+      "id": "fs-id1165137566762",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137566762\">Write the following exponential equations in logarithmic form.</p>",
+      "zh": "<p id=\"fs-id1165137566762\">将以下指数方程写成对数形式。</p>",
+      "text_en": "Write the following exponential equations in logarithmic form.",
+      "text_zh": "将以下指数方程写成对数形式。"
+    },
+    {
+      "id": "fs-id1165137771963",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137771963\" type=\"a\" class=\"circled\">\n<li>  <span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn>\n</mrow></annotation-xml></semantics></math> </li>\n<li> <span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>5</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>125</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>5</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>125</mn>\n</mrow></annotation-xml></semantics></math> </li>\n<li> <span class=\"token\">ⓒ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>2</mn>\n<mrow>\n<mo>−</mo><mn>1</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>2</mn>\n<mrow>\n<mo>−</mo><mn>1</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math> </li></ol>",
+      "zh": "<ol id=\"fs-id1165137771963\" type=\"a\" class=\"circled\">\n<li>  <span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn>\n</mrow></an不ation-xml></semantics></math> </li>\n<li> <span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>5</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>125</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>5</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>125</mn>\n</mrow></an不ation-xml></semantics></math> </li>\n<li> <span class=\"token\">ⓒ</span> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mn>2</mn>\n<mrow>\n<mo>−</mo><mn>1</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mn>2</mn>\n<mrow>\n<mo>−</mo><mn>1</mn>\n</mrow>\n</msup>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></an不ation-xml></semantics></math> </li></ol>",
+      "text_en": "ⓐ 3 2 = 9 3 2 = 9 ⓑ 5 3 = 125 5 3 = 125 ⓒ 2 − 1 = 1 2 2 − 1 = 1 2",
+      "text_zh": "ⓐ 3 2 = 9 3 2 = 9 ⓑ 5 3 = 125 5 3 = 125 ⓒ 2 − 1 = 1 2 2 − 1 = 1 2"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Evaluating Logarithms</h3>",
+      "zh": "<h3 data-type=\"title\">求对数的值</h3>",
+      "text_en": "Evaluating Logarithms",
+      "text_zh": "求对数的值"
+    },
+    {
+      "id": "fs-id1165137422589",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137422589\">Knowing the squares, cubes, and roots of numbers allows us to evaluate many logarithms mentally. For example, consider <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8.</mn>\n</mrow></annotation-xml></semantics></math></span> We ask, “To what exponent must <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mn>2</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn>\n</mrow></annotation-xml></semantics></math></span> be raised in order to get 8?” Because we already know <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> it follows that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8</mn><mo>=</mo><mn>3.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8</mn><mo>=</mo><mn>3.</mn>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137422589\">了解数字的平方、立方和开方，使我们能够在脑海中估算许多对数。例如，考虑 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8.</mn>\n</mrow></an不ation-xml></semantics></math></span> 我们问：“必须用几次方 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mn>2</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn>\n</mrow></an不ation-xml></semantics></math></span> 需要加多少才能得到 8？” 因为我们已经知道了 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>2</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>8</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 由此得出结论 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8</mn><mo>=</mo><mn>3.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>2</mn>\n</msub>\n<mn>8</mn><mo>=</mo><mn>3.</mn>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "Knowing the squares, cubes, and roots of numbers allows us to evaluate many logarithms mentally. For example, consider log 2 8. log 2 8. We ask, “To what exponent must 2 2 be raised in order to get 8?” Because we already know 2 3 = 8 , 2 3 = 8 , it follows that log 2 8 = 3. log 2 8 = 3.",
+      "text_zh": "了解数字的平方、立方和开方，使我们能够在脑海中估算许多对数。例如，考虑 日志 2 8. 日志 2 8. 我们问：“必须用几次方 2 2 需要加多少才能得到 8？” 因为我们已经知道了 2 3 = 8 , 2 3 = 8 , 由此得出结论 日志 2 8 = 3. 日志 2 8 = 3."
+    },
+    {
+      "id": "fs-id1165137733822",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137733822\">Now consider solving <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>7</mn>\n</msub>\n<mn>49</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>7</mn>\n</msub>\n<mn>49</mn>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mn>27</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mn>27</mn>\n</mrow></annotation-xml></semantics></math></span> mentally.</p>",
+      "zh": "<p id=\"fs-id1165137733822\">现在考虑解决 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>7</mn>\n</msub>\n<mn>49</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>7</mn>\n</msub>\n<mn>49</mn>\n</mrow></an不ation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mn>27</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mn>3</mn>\n</msub>\n<mn>27</mn>\n</mrow></an不ation-xml></semantics></math></span> 精神上</p>",
+      "text_en": "Now consider solving log 7 49 log 7 49 and log 3 27 log 3 27 mentally.",
+      "text_zh": "现在考虑解决 日志 7 49 日志 7 49 和 日志 3 27 日志 3 27 精神上"
+    },
+    {
+      "id": "fs-id1165137937690",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165137937690\"><li>We ask, “To what exponent must 7 be raised in order to get 49?” We know <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>7</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>49.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>7</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>49.</mn>\n</mrow></annotation-xml></semantics></math> Therefore, <math display=\"inline\"><semantics><mrow>\n<msub>\n<mi>log</mi>\n<mn>7</mn>\n</msub>\n<mn>49</mn><mo>=</mo><mn>2</mn>\n</mrow><annotation-xml encoding=\"MathML-Content\"><msub>\n<mi>log</mi>\n<mn>7</mn>\n</msub><mn>49</mn><mo>=</mo><mn>2</mn></annotation-xml></semantics></math>\n</li>\n<li>We ask, “To what exponent must 3 be raised in order to get 27?” We know <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>3</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>27.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>3</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>27.</mn>\n</mrow></annotation-xml></semantics></math> Therefore, <math display=\"inline\"><semantics><mrow>\n<msub>\n<mi>log</mi>\n<mn>3</mn>\n</msub>\n<mn>27</mn><mo>=</mo><mn>3</mn>\n</mrow><annotation-xml encoding=\"MathML-Content\"><msub>\n<mi>log</mi>\n<mn>3</mn>\n</msub><mn>27</mn><mo>=</mo><mn>3</mn></annotation-xml></semantics></math>\n</li></ul>",
+      "zh": "<ul id=\"fs-id1165137937690\"><li>我们问：“7必须是多少次方才能得到49？”我们知道 <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>7</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>49.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>7</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>49.</mn>\n</mrow></an不ation-xml></semantics></math> 因此， <math display=\"inline\"><semantics><mrow>\n<msub>\n<mi>日志</mi>\n<mn>7</mn>\n</msub>\n<mn>49</mn><mo>=</mo><mn>2</mn>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><msub>\n<mi>日志</mi>\n<mn>7</mn>\n</msub><mn>49</mn><mo>=</mo><mn>2</mn></an不ation-xml></semantics></math>\n</li>\n<li>我们问：“3 必须是多少次方才能得到 27？”我们知道 <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>3</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>27.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>3</mn>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>27.</mn>\n</mrow></an不ation-xml></semantics></math> 因此， <math display=\"inline\"><semantics><mrow>\n<msub>\n<mi>日志</mi>\n<mn>3</mn>\n</msub>\n<mn>27</mn><mo>=</mo><mn>3</mn>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><msub>\n<mi>日志</mi>\n<mn>3</mn>\n</msub><mn>27</mn><mo>=</mo><mn>3</mn></an不ation-xml></semantics></math>\n</li></ul>",
+      "text_en": "We ask, “To what exponent must 7 be raised in order to get 49?” We know 7 2 = 49. 7 2 = 49. Therefore, log 7 49 = 2 log 7 49 = 2 We ask, “To what exponent must 3 be raised in order to get 27?” We know 3 3 = 27. 3 3 = 27. Therefore, log 3 27 = 3 log 3 27 = 3",
+      "text_zh": "我们问：“7必须是多少次方才能得到49？”我们知道 7 2 = 49. 7 2 = 49. 因此， 日志 7 49 = 2 日志 7 49 = 2 我们问：“3 必须是多少次方才能得到 27？”我们知道 3 3 = 27. 3 3 = 27. 因此， 日志 3 27 = 3 日志 3 27 = 3"
+    },
+    {
+      "id": "fs-id1165137456358",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137456358\">Even some seemingly more complicated logarithms can be evaluated without a calculator. For example, let’s evaluate <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math></span> mentally.</p>",
+      "zh": "<p id=\"fs-id1165137456358\">即使是一些看似更复杂的对数，也可以在不使用计算器的情况下求值。例如，我们来求值 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow></an不ation-xml></semantics></math></span> 精神上</p>",
+      "text_en": "Even some seemingly more complicated logarithms can be evaluated without a calculator. For example, let’s evaluate log 2 3 4 9 log 2 3 4 9 mentally.",
+      "text_zh": "即使是一些看似更复杂的对数，也可以在不使用计算器的情况下求值。例如，我们来求值 日志 2 3 4 9 日志 2 3 4 9 精神上"
+    },
+    {
+      "id": "fs-id1165137584208",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165137584208\"><li>We ask, “To what exponent must <math display=\"inline\"><semantics><mrow>\n<mrow><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math> be raised in order to get <math display=\"inline\"><semantics><mrow>\n<mrow><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>?</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>?</mo>\n</mrow></annotation-xml></semantics></math> ” We know <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>2</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>4</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>2</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>4</mn>\n</mrow></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math> so <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math> Therefore, <math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2.</mn>\n</mrow></annotation-xml></semantics></math>\n</li></ul>",
+      "zh": "<ul id=\"fs-id1165137584208\"><li>我们问：“必须用几次方 <math display=\"inline\"><semantics><mrow>\n<mrow><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow></an不ation-xml></semantics></math> 被提出，以便获得 <math display=\"inline\"><semantics><mrow>\n<mrow><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>?</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>?</mo>\n</mrow></an不ation-xml></semantics></math> “这我们知道。 <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>2</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>4</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>2</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>4</mn>\n</mrow></an不ation-xml></semantics></math> 和 <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mn>3</mn>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>9</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math> 所以 <math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></an不ation-xml></semantics></math> 因此， <math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>9</mn>\n</mfrac>\n\n</mrow>\n<mo>)</mo></mrow><mo>=</mo><mn>2.</mn>\n</mrow></an不ation-xml></semantics></math>\n</li></ul>",
+      "text_en": "We ask, “To what exponent must 2 3 2 3 be raised in order to get 4 9 ? 4 9 ? ” We know 2 2 = 4 2 2 = 4 and 3 2 = 9 , 3 2 = 9 , so ( 2 3 ) 2 = 4 9 . ( 2 3 ) 2 = 4 9 . Therefore, log 2 3 ( 4 9 ) = 2. log 2 3 ( 4 9 ) = 2.",
+      "text_zh": "我们问：“必须用几次方 2 3 2 3 被提出，以便获得 4 9 ? 4 9 ? “这我们知道。 2 2 = 4 2 2 = 4 和 3 2 = 9 , 3 2 = 9 , 所以 ( 2 3 ) 2 = 4 9 . ( 2 3 ) 2 = 4 9 . 因此， 日志 2 3 ( 4 9 ) = 2. 日志 2 3 ( 4 9 ) = 2."
+    },
+    {
+      "id": "fs-id1165137453770",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137453770\"><strong>Given a logarithm of the form <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> evaluate it mentally.</strong></p>",
+      "zh": "<p id=\"fs-id1165137453770\"><strong>给定形式的对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>b</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 在脑海中评估一下。</strong></p>",
+      "text_en": "Given a logarithm of the form y = log b ( x ) , y = log b ( x ) , evaluate it mentally.",
+      "text_zh": "给定形式的对数 y = 日志 b ( x ) , y = 日志 b ( x ) , 在脑海中评估一下。"
+    },
+    {
+      "id": "fs-id1165134079724",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165134079724\" type=\"1\"><li>Rewrite the argument <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math> as a power of <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>:</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>:</mo>\n</mrow></annotation-xml></semantics></math> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Use previous knowledge of powers of <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math> identify <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math> by asking, “To what exponent should <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math> be raised in order to get <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>?</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>?</mo>\n</mrow></annotation-xml></semantics></math> ”</li></ol>",
+      "zh": "<ol id=\"fs-id1165134079724\" type=\"1\"><li>重写参数 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math> 作为……的权力 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi><mo>:</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi><mo>:</mo>\n</mrow></an不ation-xml></semantics></math> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mi>b</mi>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math> </li>\n<li>运用先前对幂的知识 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math> 识别 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math> 通过提问：“应该用什么指数 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math> 被提出，以便获得 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>?</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>?</mo>\n</mrow></an不ation-xml></semantics></math> ”</li></ol>",
+      "text_en": "Rewrite the argument x x as a power of b : b : b y = x . b y = x . Use previous knowledge of powers of b b identify y y by asking, “To what exponent should b b be raised in order to get x ? x ? ”",
+      "text_zh": "重写参数 x x 作为……的权力 b : b : b y = x . b y = x . 运用先前对幂的知识 b b 识别 y y 通过提问：“应该用什么指数 b b 被提出，以便获得 x ? x ? ”"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solving Logarithms Mentally</h4>",
+      "zh": "<h4 data-type=\"title\">在脑海中求解对数</h4>",
+      "text_en": "Solving Logarithms Mentally",
+      "text_zh": "在脑海中求解对数"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Evaluating the Logarithm of a Reciprocal</h4>",
+      "zh": "<h4 data-type=\"title\">求倒数的对数</h4>",
+      "text_en": "Evaluating the Logarithm of a Reciprocal",
+      "text_zh": "求倒数的对数"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Common Logarithms</h3>",
+      "zh": "<h3 data-type=\"title\">使用常用对数</h3>",
+      "text_en": "Using Common Logarithms",
+      "text_zh": "使用常用对数"
+    },
+    {
+      "id": "fs-id1165137574205",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137574205\">Sometimes we may see a logarithm written without a base. In this case, we assume that the base is 10. In other words, the expression <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> means <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> We call a base-10 logarithm a <strong>common logarithm</strong>. Common logarithms are used to measure the Richter Scale mentioned at the beginning of the section. Scales for measuring the brightness of stars and the pH of acids and bases also use common logarithms.</p>",
+      "zh": "<p id=\"fs-id1165137574205\">有时我们可能会看到没有写出 底数 的对数。在这种情况下，我们假设 底数 为 10。换句话说，表达式 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 指 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 我们将底数-10对数称为a <strong>常用对数</strong>. 本节开头提到的里氏震级就是使用常用对数来测量的。用于测量恒星亮度和酸碱度 pH 的标度也使用常用对数。</p>",
+      "text_en": "Sometimes we may see a logarithm written without a base. In this case, we assume that the base is 10. In other words, the expression log ( x ) log ( x ) means log 10 ( x ) . log 10 ( x ) . We call a base-10 logarithm a common logarithm . Common logarithms are used to measure the Richter Scale mentioned at the beginning of the section. Scales for measuring the brightness of stars and the pH of acids and bases also use common logarithms.",
+      "text_zh": "有时我们可能会看到没有写出 底数 的对数。在这种情况下，我们假设 底数 为 10。换句话说，表达式 日志 ( x ) 日志 ( x ) 指 日志 10 ( x ) . 日志 10 ( x ) . 我们将底数-10对数称为a 常用对数 . 本节开头提到的里氏震级就是使用常用对数来测量的。用于测量恒星亮度和酸碱度 pH 的标度也使用常用对数。"
+    },
+    {
+      "id": "fs-id1165135609332",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135609332\">A <span data-type=\"term\" id=\"term374\" group-by=\"c\">common logarithm</span> is a logarithm with base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mn>10.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10.</mn>\n</mrow></annotation-xml></semantics></math></span> We write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> simply as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> The common logarithm of a positive number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> satisfies the following definition.</p>",
+      "zh": "<p id=\"fs-id1165135609332\">A <span data-type=\"term\" id=\"term374\" group-by=\"c\">常用对数</span> 是底数为底数的对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mn>10.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mn>10.</mn>\n</mrow></an不ation-xml></semantics></math></span> 我们撰写 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mrow>\n<mn>10</mn>\n</mrow>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 仅作为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 正数的常用对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 符合以下定义。</p>",
+      "text_en": "A common logarithm is a logarithm with base 10. 10. We write log 10 ( x ) log 10 ( x ) simply as log ( x ) . log ( x ) . The common logarithm of a positive number x x satisfies the following definition.",
+      "text_zh": "A 常用对数 是底数为底数的对数 10. 10. 我们撰写 日志 10 ( x ) 日志 10 ( x ) 仅作为 日志 ( x ) . 日志 ( x ) . 正数的常用对数 x x 符合以下定义。"
+    },
+    {
+      "id": "fs-id1165137601579",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137601579\">For <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137601579\">对于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>></mo><mn>0</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>></mo><mn>0</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "For x &gt; 0 , x &gt; 0 ,",
+      "text_zh": "对于 x > 0 , x > 0 ,"
+    },
+    {
+      "id": "fs-id1165137559681",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137559681\">We read <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> as, “the logarithm with base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn>\n</mrow></annotation-xml></semantics></math></span> of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> ” or “log base 10 of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> ”</p>",
+      "zh": "<p id=\"fs-id1165137559681\">我们阅读 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 即“以底数为底的对数” <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn>\n</mrow></an不ation-xml></semantics></math></span> 关 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> ”或“log 底数 10 of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> ”</p>",
+      "text_en": "We read log ( x ) log ( x ) as, “the logarithm with base 10 10 of x x ” or “log base 10 of x . x . ”",
+      "text_zh": "我们阅读 日志 ( x ) 日志 ( x ) 即“以底数为底的对数” 10 10 关 x x ”或“log 底数 10 of x . x . ”"
+    },
+    {
+      "id": "fs-id1165137810781",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137810781\"><strong>Given a common logarithm of the form <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> evaluate it mentally.</strong></p>",
+      "zh": "<p id=\"fs-id1165137810781\"><strong>给定一个形式为常用对数的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 在脑海中评估一下。</strong></p>",
+      "text_en": "Given a common logarithm of the form y = log ( x ) , y = log ( x ) , evaluate it mentally.",
+      "text_zh": "给定一个形式为常用对数的 y = 日志 ( x ) , y = 日志 ( x ) , 在脑海中评估一下。"
+    },
+    {
+      "id": "fs-id1165137828334",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137828334\" type=\"1\">\n<li>Rewrite the argument <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math> as a power of <math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn><mo>:</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>:</mo>\n</mrow></annotation-xml></semantics></math> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math> </li>\n<li>Use previous knowledge of powers of <math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn>\n</mrow></annotation-xml></semantics></math> to identify <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math> by asking, “To what exponent must <math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn>\n</mrow></annotation-xml></semantics></math> be raised in order to get <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>?</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>?</mo>\n</mrow></annotation-xml></semantics></math> ”</li></ol>",
+      "zh": "<ol id=\"fs-id1165137828334\" type=\"1\">\n<li>重写参数 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math> 作为……的权力 <math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn><mo>:</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn><mo>:</mo>\n</mrow></an不ation-xml></semantics></math> <math display=\"inline\"><semantics><mrow>\n<mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mi>y</mi>\n</msup>\n<mo>=</mo><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math> </li>\n<li>运用先前对幂的知识 <math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn>\n</mrow></an不ation-xml></semantics></math> 识别 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math> 通过提问：“必须用几次方 <math display=\"inline\"><semantics><mrow>\n<mrow><mn>10</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mn>10</mn>\n</mrow></an不ation-xml></semantics></math> 被提出，以便获得 <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>?</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>?</mo>\n</mrow></an不ation-xml></semantics></math> ”</li></ol>",
+      "text_en": "Rewrite the argument x x as a power of 10 : 10 : 10 y = x . 10 y = x . Use previous knowledge of powers of 10 10 to identify y y by asking, “To what exponent must 10 10 be raised in order to get x ? x ? ”",
+      "text_zh": "重写参数 x x 作为……的权力 10 : 10 : 10 y = x . 10 y = x . 运用先前对幂的知识 10 10 识别 y y 通过提问：“必须用几次方 10 10 被提出，以便获得 x ? x ? ”"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Value of a Common Logarithm Mentally</h4>",
+      "zh": "<h4 data-type=\"title\">在脑海中求出常用对数的数值</h4>",
+      "text_en": "Finding the Value of a Common Logarithm Mentally",
+      "text_zh": "在脑海中求出常用对数的数值"
+    },
+    {
+      "id": "fs-id1165137827812",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137827812\"><strong>Given a common logarithm with the form <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><mi>log</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> evaluate it using a calculator.</strong></p>",
+      "zh": "<p id=\"fs-id1165137827812\"><strong>给定一个形式为常用对数的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><mi>日志</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 使用计算器计算。</strong></p>",
+      "text_en": "Given a common logarithm with the form y = log ( x ) , y = log ( x ) , evaluate it using a calculator.",
+      "text_zh": "给定一个形式为常用对数的 y = 日志 ( x ) , y = 日志 ( x ) , 使用计算器计算。"
+    },
+    {
+      "id": "fs-id1165137418685",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137418685\" type=\"1\">\n<li>Press <strong>[LOG]</strong>.</li>\n<li>Enter the value given for <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math> followed by <strong>[ ) ]</strong>.</li>\n<li>Press <strong>[ENTER]</strong>.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137418685\" type=\"1\">\n<li>按 <strong>轮盘日志</strong>.</li>\n<li>请输入以下项的值： <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math> 其后是 <strong>[ ) ]</strong>.</li>\n<li>按 <strong>输入</strong>.</li></ol>",
+      "text_en": "Press [LOG] . Enter the value given for x , x , followed by [ ) ] . Press [ENTER] .",
+      "text_zh": "按 轮盘日志 . 请输入以下项的值： x , x , 其后是 [ ) ] . 按 输入 ."
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Value of a Common Logarithm Using a Calculator</h4>",
+      "zh": "<h4 data-type=\"title\">使用计算器求常用对数的值</h4>",
+      "text_en": "Finding the Value of a Common Logarithm Using a Calculator",
+      "text_zh": "使用计算器求常用对数的值"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "<h4 data-type=\"solution-title\">解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1165137786486",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165137786486\">\n<li>Press <strong>[LOG]</strong>.</li>\n<li>Enter 321<em data-effect=\"italics\">,</em> followed by <strong>[ ) ]</strong>.</li>\n<li>Press <strong>[ENTER]</strong>.</li></ul>",
+      "zh": "<ul id=\"fs-id1165137786486\">\n<li>按 <strong>轮盘日志</strong>.</li>\n<li>输入 321<em data-effect=\"italics\">,</em> 其后是 <strong>[ ) ]</strong>.</li>\n<li>按 <strong>输入</strong>.</li></ul>",
+      "text_en": "Press [LOG] . Enter 321 , followed by [ ) ] . Press [ENTER] .",
+      "text_zh": "按 轮盘日志 . 输入 321 , 其后是 [ ) ] . 按 输入 ."
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "<h4 data-type=\"commentary-title\">分析</h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1165137789015",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137789015\">Note that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow></annotation-xml></semantics></math></span> and that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000.</mn>\n</mrow></annotation-xml></semantics></math></span> Since 321 is between 100 and 1000, we know that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>log</mi><mrow><mo>(</mo>\n<mrow>\n<mn>321</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>log</mi><mrow><mo>(</mo>\n<mrow>\n<mn>321</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> must be between <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>log</mi><mrow><mo>(</mo>\n<mrow>\n<mn>100</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>log</mi><mrow><mo>(</mo>\n<mrow>\n<mn>100</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>log</mi><mrow><mo>(</mo>\n<mrow>\n<mn>1000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>log</mi><mrow><mo>(</mo>\n<mrow>\n<mn>1000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> This gives us the following:</p>",
+      "zh": "<p id=\"fs-id1165137789015\">注意 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>2</mn>\n</msup>\n<mo>=</mo><mn>100</mn>\n</mrow></an不ation-xml></semantics></math></span> 并且 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msup>\n<mrow>\n<mn>10</mn>\n</mrow>\n<mn>3</mn>\n</msup>\n<mo>=</mo><mn>1000.</mn>\n</mrow></an不ation-xml></semantics></math></span> 由于321介于100和1000之间，我们知道 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>日志</mi><mrow><mo>(</mo>\n<mrow>\n<mn>321</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>日志</mi><mrow><mo>(</mo>\n<mrow>\n<mn>321</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 必须介于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>日志</mi><mrow><mo>(</mo>\n<mrow>\n<mn>100</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>日志</mi><mrow><mo>(</mo>\n<mrow>\n<mn>100</mn>\n</mrow>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>日志</mi><mrow><mo>(</mo>\n<mrow>\n<mn>1000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>日志</mi><mrow><mo>(</mo>\n<mrow>\n<mn>1000</mn>\n</mrow>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 这使我们得到以下结果：</p>",
+      "text_en": "Note that 10 2 = 100 10 2 = 100 and that 10 3 = 1000. 10 3 = 1000. Since 321 is between 100 and 1000, we know that log ( 321 ) log ( 321 ) must be between log ( 100 ) log ( 100 ) and log ( 1000 ) . log ( 1000 ) . This gives us the following:",
+      "text_zh": "注意 10 2 = 100 10 2 = 100 并且 10 3 = 1000. 10 3 = 1000. 由于321介于100和1000之间，我们知道 日志 ( 321 ) 日志 ( 321 ) 必须介于 日志 ( 100 ) 日志 ( 100 ) 和 日志 ( 1000 ) . 日志 ( 1000 ) . 这使我们得到以下结果："
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Rewriting and Solving a Real-World Exponential Model</h4>",
+      "zh": "<h4 data-type=\"title\">重写和求解现实世界的指数模型</h4>",
+      "text_en": "Rewriting and Solving a Real-World Exponential Model",
+      "text_zh": "重写和求解现实世界的指数模型"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Natural Logarithms</h3>",
+      "zh": "<h3 data-type=\"title\">使用自然对数</h3>",
+      "text_en": "Using Natural Logarithms",
+      "text_zh": "使用自然对数"
+    },
+    {
+      "id": "fs-id1165137661970",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137661970\">The most frequently used base for logarithms is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> Base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></annotation-xml></semantics></math></span> logarithms are important in calculus and some scientific applications; they are called <strong>natural logarithms</strong>. The base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></annotation-xml></semantics></math></span> logarithm, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> has its own notation, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137661970\">最常用于对数的 底数 是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 军团据点 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></an不ation-xml></semantics></math></span> 对数在微积分和一些科学应用中非常重要；它们被称为 <strong>自然对数</strong>. 底数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></an不ation-xml></semantics></math></span> 對數 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 有自己的记谱法， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "The most frequently used base for logarithms is e . e . Base e e logarithms are important in calculus and some scientific applications; they are called natural logarithms . The base e e logarithm, log e ( x ) , log e ( x ) , has its own notation, ln ( x ) . ln ( x ) .",
+      "text_zh": "最常用于对数的 底数 是 e . e . 军团据点 e e 对数在微积分和一些科学应用中非常重要；它们被称为 自然对数 . 底数 e e 對數 日志 e ( x ) , 日志 e ( x ) , 有自己的记谱法， ln ( x ) . ln ( x ) ."
+    },
+    {
+      "id": "fs-id1165137473872",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137473872\">Most values of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> can be found only using a calculator. The major exception is that, because the logarithm of 1 is always 0 in any base, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mn>1</mn><mo>=</mo><mn>0.</mn>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mn>1</mn><mo>=</mo><mn>0.</mn>\n</mrow></annotation-xml></semantics></math></span> For other natural logarithms, we can use the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi>\n</mrow></annotation-xml></semantics></math></span> key that can be found on most scientific calculators. We can also find the natural logarithm of any power of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></annotation-xml></semantics></math></span> using the inverse property of logarithms.</p>",
+      "zh": "<p id=\"fs-id1165137473872\">大多数值： <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 只能使用计算器才能找到。主要例外情况是，由于在任何底数中，1 的对数始终为 0， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mn>1</mn><mo>=</mo><mn>0.</mn>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mn>1</mn><mo>=</mo><mn>0.</mn>\n</mrow></an不ation-xml></semantics></math></span> 对于其他自然对数，我们可以使用 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi>\n</mrow></an不ation-xml></semantics></math></span> 大多数科学计算器上都有这个键。我们还可以找到任何幂的自然对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></an不ation-xml></semantics></math></span> 使用对数的反函数性质。</p>",
+      "text_en": "Most values of ln ( x ) ln ( x ) can be found only using a calculator. The major exception is that, because the logarithm of 1 is always 0 in any base, ln 1 = 0. ln 1 = 0. For other natural logarithms, we can use the ln ln key that can be found on most scientific calculators. We can also find the natural logarithm of any power of e e using the inverse property of logarithms.",
+      "text_zh": "大多数值： ln ( x ) ln ( x ) 只能使用计算器才能找到。主要例外情况是，由于在任何底数中，1 的对数始终为 0， ln 1 = 0. ln 1 = 0. 对于其他自然对数，我们可以使用 ln ln 大多数科学计算器上都有这个键。我们还可以找到任何幂的自然对数 e e 使用对数的反函数性质。"
+    },
+    {
+      "id": "fs-id1165137579241",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137579241\">A <span data-type=\"term\" id=\"term375\" group-by=\"n\">natural logarithm</span> is a logarithm with base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> We write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>log</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> simply as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> The natural logarithm of a positive number <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> satisfies the following definition.</p>",
+      "zh": "<p id=\"fs-id1165137579241\">A <span data-type=\"term\" id=\"term375\" group-by=\"n\">自然对数</span> 是底数为底数的对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 我们撰写 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n<mrow>\n<mi>日志</mi>\n</mrow>\n<mi>e</mi>\n</msub>\n<mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 仅作为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span> 正数的自然对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow>\n<mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 符合以下定义。</p>",
+      "text_en": "A natural logarithm is a logarithm with base e . e . We write log e ( x ) log e ( x ) simply as ln ( x ) . ln ( x ) . The natural logarithm of a positive number x x satisfies the following definition.",
+      "text_zh": "A 自然对数 是底数为底数的对数 e . e . 我们撰写 日志 e ( x ) 日志 e ( x ) 仅作为 ln ( x ) . ln ( x ) . 正数的自然对数 x x 符合以下定义。"
+    },
+    {
+      "id": "fs-id1165135613642",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135613642\">For <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165135613642\">对于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>></mo><mn>0</mn><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>></mo><mn>0</mn><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "For x &gt; 0 , x &gt; 0 ,",
+      "text_zh": "对于 x > 0 , x > 0 ,"
+    },
+    {
+      "id": "fs-id1165137658264",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137658264\">We read <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></annotation-xml></semantics></math></span> as, “the logarithm with base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></annotation-xml></semantics></math></span> of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span>” or “the natural logarithm of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span>”</p>",
+      "zh": "<p id=\"fs-id1165137658264\">我们阅读 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow>\n</mrow></an不ation-xml></semantics></math></span> 即“以底数为底的对数” <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></an不ation-xml></semantics></math></span> 关 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span>”或“的自然对数” <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span>”</p>",
+      "text_en": "We read ln ( x ) ln ( x ) as, “the logarithm with base e e of x x ” or “the natural logarithm of x . x . ”",
+      "text_zh": "我们阅读 ln ( x ) ln ( x ) 即“以底数为底的对数” e e 关 x x ”或“的自然对数” x . x . ”"
+    },
+    {
+      "id": "fs-id1165137566720",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137566720\">The logarithm <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></annotation-xml></semantics></math></span> is the exponent to which <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></annotation-xml></semantics></math></span> must be raised to get <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137566720\">对数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi>\n</mrow></an不ation-xml></semantics></math></span> 是指数，其底数为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>e</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>e</mi>\n</mrow></an不ation-xml></semantics></math></span> 必须提高到  才能获得 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>.</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>.</mo>\n</mrow></an不ation-xml></semantics></math></span></p>",
+      "text_en": "The logarithm y y is the exponent to which e e must be raised to get x . x .",
+      "text_zh": "对数 y y 是指数，其底数为 e e 必须提高到 才能获得 x . x ."
+    },
+    {
+      "id": "fs-id1165137832169",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137832169\"><strong>Given a natural logarithm with the form <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> evaluate it using a calculator.</strong></p>",
+      "zh": "<p id=\"fs-id1165137832169\"><strong>给定一个 自然对数，其形式为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>y</mi><mo>=</mo><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>y</mi><mo>=</mo><mi>ln</mi><mrow><mo>(</mo>\n<mi>x</mi>\n<mo>)</mo></mrow><mo>,</mo>\n</mrow></an不ation-xml></semantics></math></span> 使用计算器计算。</strong></p>",
+      "text_en": "Given a natural logarithm with the form y = ln ( x ) , y = ln ( x ) , evaluate it using a calculator.",
+      "text_zh": "给定一个 自然对数，其形式为 y = ln ( x ) , y = ln ( x ) , 使用计算器计算。"
+    },
+    {
+      "id": "fs-id1165135407195",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165135407195\" type=\"1\"><li>Press <strong>[LN]</strong>.</li>\n<li>Enter the value given for <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math> followed by <strong>[ ) ]</strong>.</li>\n<li>Press <strong>[ENTER]</strong>.</li></ol>",
+      "zh": "<ol id=\"fs-id1165135407195\" type=\"1\"><li>按 <strong>LN</strong>.</li>\n<li>请输入以下项的值： <math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi><mo>,</mo>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi><mo>,</mo>\n</mrow></an不ation-xml></semantics></math> 其后是 <strong>[ ) ]</strong>.</li>\n<li>按 <strong>输入</strong>.</li></ol>",
+      "text_en": "Press [LN] . Enter the value given for x , x , followed by [ ) ] . Press [ENTER] .",
+      "text_zh": "按 LN . 请输入以下项的值： x , x , 其后是 [ ) ] . 按 输入 ."
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Evaluating a Natural Logarithm Using a Calculator</h4>",
+      "zh": "<h4 data-type=\"title\">使用计算器计算自然对数</h4>",
+      "text_en": "Evaluating a Natural Logarithm Using a Calculator",
+      "text_zh": "使用计算器计算自然对数"
+    },
+    {
+      "id": "fs-id1165137451079",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137451079\">Access this online resource for additional instruction and practice with logarithms.</p>",
+      "zh": "<p id=\"fs-id1165137451079\">访问此在线资源，获取有关对数的更多指导和练习。</p>",
+      "text_en": "Access this online resource for additional instruction and practice with logarithms.",
+      "text_zh": "访问此在线资源，获取有关对数的更多指导和练习。"
+    },
+    {
+      "id": "fs-id1165137732886",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165137732886\">\n<li><a href=\"http://openstax.org/l/intrologarithms\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to Logarithms\">Introduction to Logarithms</a></li></ul>",
+      "zh": "<ul id=\"fs-id1165137732886\">\n<li><a href=\"http://openstax.org/l/intrologarithms\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to Logarithms\">对数的简介</a></li></ul>",
+      "text_en": "Introduction to Logarithms",
+      "text_zh": "对数的简介"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">6.3 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">6.3 章节练习</h3>",
+      "text_en": "6.3 Section Exercises",
+      "text_zh": "6.3 章节练习"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verbal</h4>",
+      "zh": "<h4 data-type=\"title\">文字描述</h4>",
+      "text_en": "Verbal",
+      "text_zh": "文字描述"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Algebraic</h4>",
+      "zh": "<h4 data-type=\"title\">代数</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数"
+    },
+    {
+      "id": "fs-id1165137414571",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137414571\">For the following exercises, rewrite each equation in exponential form.</p>",
+      "zh": "<p id=\"fs-id1165137414571\">对于以下练习，请将每个方程改写成指数形式。</p>",
+      "text_en": "For the following exercises, rewrite each equation in exponential form.",
+      "text_zh": "对于以下练习，请将每个方程改写成指数形式。"
+    },
+    {
+      "id": "fs-id1165137810335",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137810335\">For the following exercises, rewrite each equation in logarithmic form.</p>",
+      "zh": "<p id=\"fs-id1165137810335\">对于以下练习，请将每个方程改写成对数形式。</p>",
+      "text_en": "For the following exercises, rewrite each equation in logarithmic form.",
+      "text_zh": "对于以下练习，请将每个方程改写成对数形式。"
+    },
+    {
+      "id": "fs-id1165137762947",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137762947\">For the following exercises, solve for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></annotation-xml></semantics></math></span> by converting the logarithmic equation to exponential form.</p>",
+      "zh": "<p id=\"fs-id1165137762947\">对于以下练习，求出 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>x</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>x</mi>\n</mrow></an不ation-xml></semantics></math></span> 将对数方程转换为指数形式。</p>",
+      "text_en": "For the following exercises, solve for x x by converting the logarithmic equation to exponential form.",
+      "text_zh": "对于以下练习，求出 x x 将对数方程转换为指数形式。"
+    },
+    {
+      "id": "fs-id1165137634430",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137634430\">For the following exercises, use the definition of common and natural logarithms to simplify.</p>",
+      "zh": "<p id=\"fs-id1165137634430\">对于以下练习，请使用常用对数和自然对数的定义进行化简。</p>",
+      "text_en": "For the following exercises, use the definition of common and natural logarithms to simplify.",
+      "text_zh": "对于以下练习，请使用常用对数和自然对数的定义进行化简。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Numeric</h4>",
+      "zh": "<h4 data-type=\"title\">数值</h4>",
+      "text_en": "Numeric",
+      "text_zh": "数值"
+    },
+    {
+      "id": "fs-id1165137564770",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137564770\">For the following exercises, evaluate the base <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> logarithmic expression without using a calculator.</p>",
+      "zh": "<p id=\"fs-id1165137564770\">对于以下练习，评估底数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow><mi>b</mi>\n</mrow>\n</mrow><an不ation-xml encoding=\"MathML-Content\"><mrow><mi>b</mi>\n</mrow></an不ation-xml></semantics></math></span> 不使用计算器计算对数表达式。</p>",
+      "text_en": "For the following exercises, evaluate the base b b logarithmic expression without using a calculator.",
+      "text_zh": "对于以下练习，评估底数 b b 不使用计算器计算对数表达式。"
+    },
+    {
+      "id": "fs-id1165137532658",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137532658\">For the following exercises, evaluate the common logarithmic expression without using a calculator.</p>",
+      "zh": "<p id=\"fs-id1165137532658\">对于以下练习，请在不使用计算器的情况下估算常用对数表达式。</p>",
+      "text_en": "For the following exercises, evaluate the common logarithmic expression without using a calculator.",
+      "text_zh": "对于以下练习，请在不使用计算器的情况下估算常用对数表达式。"
+    },
+    {
+      "id": "fs-id1165137570442",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137570442\">For the following exercises, evaluate the natural logarithmic expression without using a calculator.</p>",
+      "zh": "<p id=\"fs-id1165137570442\">对于以下练习，请在不使用计算器的情况下估算自然对数表达式。</p>",
+      "text_en": "For the following exercises, evaluate the natural logarithmic expression without using a calculator.",
+      "text_zh": "对于以下练习，请在不使用计算器的情况下估算自然对数表达式。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Technology</h4>",
+      "zh": "<h4 data-type=\"title\">技术工具</h4>",
+      "text_en": "Technology",
+      "text_zh": "技术工具"
+    },
+    {
+      "id": "fs-id1165137401108",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137401108\">For the following exercises, evaluate each expression using a calculator. Round to the nearest thousandth.</p>",
+      "zh": "<p id=\"fs-id1165137401108\">对于以下练习，请使用计算器计算每个表达式的值。四舍五入到最接近的千分位。</p>",
+      "text_en": "For the following exercises, evaluate each expression using a calculator. Round to the nearest thousandth.",
+      "text_zh": "对于以下练习，请使用计算器计算每个表达式的值。四舍五入到最接近的千分位。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Extensions</h4>",
+      "zh": "<h4 data-type=\"title\">拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Real-World Applications</h4>",
+      "zh": "<h4 data-type=\"title\">实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h3",
+      "en": "<h3 data-type=\"footnote-refs-title\">Footnotes</h3>",
+      "zh": "<h3 data-type=\"foot不e-refs-title\">脚注</h3>",
+      "text_en": "Footnotes",
+      "text_zh": "脚注"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "ul",
+      "en": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"fs-id1165137805048\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">4</a><span data-type=\"footnote-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary</a>. Accessed 3/4/2013.</span></li><li id=\"fs-id1165137457231\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">5</a><span data-type=\"footnote-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary</a>. Accessed 3/4/2013.</span></li><li id=\"fs-id1165137827715\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref3\">6</a><span data-type=\"footnote-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/</a>. Accessed 3/4/2013.</span></li><li id=\"fs-id1165137611326\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref4\">7</a><span data-type=\"footnote-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details</a>. Accessed 3/4/2013.</span></li><li id=\"fs-id1165137863319\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref5\">8</a><span data-type=\"footnote-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/world/historical.php\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/world/historical.php\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/world/historical.php</a>. Accessed 3/4/2014.</span></li></ul>",
+      "zh": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"fs-id1165137805048\" data-type=\"foot不e-ref\"><a role=\"doc-backlink\" href=\"#foot不e-ref1\">4</a><span data-type=\"foot不e-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary</a>。访问日期：2013年3月4日。</span></li><li id=\"fs-id1165137457231\" data-type=\"foot不e-ref\"><a role=\"doc-backlink\" href=\"#foot不e-ref2\">5</a><span data-type=\"foot不e-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary</a>。访问日期：2013年3月4日。</span></li><li id=\"fs-id1165137827715\" data-type=\"foot不e-ref\"><a role=\"doc-backlink\" href=\"#foot不e-ref3\">6</a><span data-type=\"foot不e-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/</a>。访问日期：2013年3月4日。</span></li><li id=\"fs-id1165137611326\" data-type=\"foot不e-ref\"><a role=\"doc-backlink\" href=\"#foot不e-ref4\">7</a><span data-type=\"foot不e-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details</a>。访问日期：2013年3月4日。</span></li><li id=\"fs-id1165137863319\" data-type=\"foot不e-ref\"><a role=\"doc-backlink\" href=\"#foot不e-ref5\">8</a><span data-type=\"foot不e-ref-content\"><a href=\"http://earthquake.usgs.gov/earthquakes/world/historical.php\" aria-label=\"Go to http://earthquake.usgs.gov/earthquakes/world/historical.php\" data-bare-link=\"true\">http://earthquake.usgs.gov/earthquakes/world/historical.php</a>。访问日期：2014年3月4日。</span></li></ul>",
+      "text_en": "4 http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary . Accessed 3/4/2013. 5 http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary . Accessed 3/4/2013. 6 http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/ . Accessed 3/4/2013. 7 http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details . Accessed 3/4/2013. 8 http://earthquake.usgs.gov/earthquakes/world/historical.php . Accessed 3/4/2014.",
+      "text_zh": "4 http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/#summary 。访问日期：2013年3月4日。 5 http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#summary 。访问日期：2013年3月4日。 6 http://earthquake.usgs.gov/earthquakes/eqinthenews/2010/us2010rja6/ 。访问日期：2013年3月4日。 7 http://earthquake.usgs.gov/earthquakes/eqinthenews/2011/usc0001xgp/#details 。访问日期：2013年3月4日。 8 http://earthquake.usgs.gov/earthquakes/world/historical.php 。访问日期：2014年3月4日。"
+    }
+  ]
+}
