@@ -57,6 +57,18 @@ for (const b of registry.books) {
 }
 saveJson(registryPath, registry);
 
+// 记账前先对齐 registry/toc 计数（auto-merge 未改数字段，以译文层为准）
+for (const b of registry.books) {
+  const trPath = `data/translations/${b.slug}`;
+  const trFiles = fs.existsSync(trPath) ? fs.readdirSync(trPath).filter((f) => f.endsWith('.json')) : [];
+  const tocPath = `data/books/${b.slug}/toc.json`;
+  const toc = json(tocPath);
+  b.translated_pages = trFiles.length;
+  toc.translated_pages = trFiles.length;
+  saveJson(tocPath, toc);
+}
+saveJson(registryPath, registry);
+
 for (const script of ['check-data', 'check-plan-docs', 'check-relay', 'check-site', 'check-site-catalog']) {
   run('node', [`tools/${script}.mjs`]);
 }
