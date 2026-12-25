@@ -26,7 +26,11 @@ try {
 } catch {
   tryRun(['remote', 'add', 'github-sync', url]);
 }
-tryRun(['fetch', 'github-sync', '+refs/heads/gh-pages:refs/remotes/github-sync/gh-pages']);
+try {
+  tryRun(['fetch', 'github-sync', '+refs/heads/gh-pages:refs/remotes/github-sync/gh-pages']);
+} catch {
+  // gh-pages 首次不存在，后续 push 会创建
+}
 tryRun(['push', '--force-with-lease', 'github-sync', 'HEAD:refs/heads/main']);
 tryRun(['push', '--force', 'github-sync', 'HEAD:refs/heads/gh-pages']);
 console.log(`github-sync: pushed ${sha} to main and gh-pages`);
