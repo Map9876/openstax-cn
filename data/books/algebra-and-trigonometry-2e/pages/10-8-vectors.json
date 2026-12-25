@@ -1,0 +1,775 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "10-8-vectors",
+  "title": {
+    "en": "10.8 Vectors",
+    "zh": "10.8 向量"
+  },
+  "chapter": "",
+  "chapter_title": "10 Further Applications of Trigonometry",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-8-vectors",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-10-8-vectors",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">10.8 Vectors</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">10.8 向量</span></h2>",
+      "text_en": " 10.8 Vectors",
+      "text_zh": "10.8 向量"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "p",
+      "en": "<p>In this section you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "abstract-2",
+      "tag": "ul",
+      "en": "<ul><li>View vectors geometrically.</li><li>Find magnitude and direction.</li><li>Perform vector addition and scalar multiplication.</li><li>Find the component form of a vector.</li><li>Find the unit vector in the direction of  <math display=\"inline\"><semantics><mrow><mrow><mstyle mathvariant=\"bold\"><mi>v</mi></mstyle></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mstyle mathvariant=\"bold\"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math>.</li><li>Perform operations with vectors in terms of  <math display=\"inline\"><semantics><mrow><mrow><mstyle mathvariant=\"bold\"><mi>i</mi></mstyle></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mstyle mathvariant=\"bold\"><mi>i</mi></mstyle></mrow></annotation-xml></semantics></math>  and  <math display=\"inline\"><semantics><mrow><mrow><mstyle mathvariant=\"bold\"><mi>j</mi></mstyle></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mstyle mathvariant=\"bold\"><mi>j</mi></mstyle></mrow></annotation-xml></semantics></math>.</li><li>Find the dot product of two vectors.</li></ul>",
+      "zh": "<ul><li>从几何角度认识向量。</li><li>求模与方向。</li><li>进行向量加法与数乘。</li><li>求向量的分量形式。</li><li>求 the 单位向量 in the 方向 of  <math display=\"inline\"><semantics><mrow><mrow><mstyle mathvariant=\"bold\"><mi>v</mi></mstyle></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mstyle mathvariant=\"bold\"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math>.</li><li>Perform operations with 向量 用……表示  <math display=\"inline\"><semantics><mrow><mrow><mstyle mathvariant=\"bold\"><mi>i</mi></mstyle></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mstyle mathvariant=\"bold\"><mi>i</mi></mstyle></mrow></annotation-xml></semantics></math>  and  <math display=\"inline\"><semantics><mrow><mrow><mstyle mathvariant=\"bold\"><mi>j</mi></mstyle></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mstyle mathvariant=\"bold\"><mi>j</mi></mstyle></mrow></annotation-xml></semantics></math>.</li><li>求 the 点积 of two 向量.</li></ul>",
+      "text_en": "View vectors geometrically. Find magnitude and direction. Perform vector addition and scalar multiplication. Find the component form of a vector. Find the unit vector in the direction of v v . Perform operations with vectors in terms of i i and j j . Find the dot product of two vectors.",
+      "text_zh": "从几何角度认识向量。 求模与方向。 进行向量加法与数乘。 求向量的分量形式。 求 the 单位向量 in the 方向 of v v . Perform operations with 向量 用……表示 i i and j j . 求 the 点积 of two 向量."
+    },
+    {
+      "id": "                                                                ",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">10.8</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Vectors</span></h2>",
+      "zh": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">10.8</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">向量</span></h2>",
+      "text_en": "10.8 Vectors",
+      "text_zh": "10.8 向量"
+    },
+    {
+      "id": "          ",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section you will:</p>",
+      "zh": "<p id=\"          \">在本节中，你将：</p>",
+      "text_en": "In this section you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00071",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>    View vectors geometrically.</li>\n<li>    Find magnitude and direction.</li>\n<li>    Perform vector addition and scalar multiplication.</li>\n<li>    Find the component form of a vector.</li>\n<li>    Find the unit vector in the direction of  <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math>.</li>\n<li>    Perform operations with vectors in terms of  <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow></annotation-xml></semantics></math>  and  <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>j</mi></mstyle></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>j</mi></mstyle></mrow></annotation-xml></semantics></math>.</li>\n<li>    Find the dot product of two vectors.</li></ul>",
+      "zh": "<ul id=\"          \">\n<li>    从几何角度认识向量。</li>\n<li>    求模与方向。</li>\n<li>    进行向量加法与数乘。</li>\n<li>    求向量的分量形式。</li>\n<li>    求 the 单位向量 in the 方向 of  <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math>.</li>\n<li>    Perform operations with 向量 用……表示  <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow></annotation-xml></semantics></math>  and  <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>j</mi></mstyle></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>j</mi></mstyle></mrow></annotation-xml></semantics></math>.</li>\n<li>    求 the 点积 of two 向量.</li></ul>",
+      "text_en": "View vectors geometrically. Find magnitude and direction. Perform vector addition and scalar multiplication. Find the component form of a vector. Find the unit vector in the direction of v v . Perform operations with vectors in terms of i i and j j . Find the dot product of two vectors.",
+      "text_zh": "从几何角度认识向量。 求模与方向。 进行向量加法与数乘。 求向量的分量形式。 求 the 单位向量 in the 方向 of v v . Perform operations with 向量 用……表示 i i and j j . 求 the 点积 of two 向量."
+    },
+    {
+      "id": "                  ",
+      "tag": "p",
+      "en": "<p id=\"                  \">An airplane is flying at an airspeed of 200 miles per hour headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 miles per hour, as shown in <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 1</a>. What are the ground speed and actual bearing of the plane?</p>",
+      "zh": "<p id=\"                  \">An airplane is flying at an 空速 of 200 英里 每 小时 headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 英里 每 小时, as shown in <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 1</a>. What are the 地速 and actual bearing of the 平面?</p>",
+      "text_en": "An airplane is flying at an airspeed of 200 miles per hour headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 miles per hour, as shown in Figure 1 . What are the ground speed and actual bearing of the plane?",
+      "text_zh": "An airplane is flying at an 空速 of 200 英里 每 小时 headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 英里 每 小时, as shown in Figure 1 . What are the 地速 and actual bearing of the 平面?"
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"                  \">Ground speed refers to the speed of a plane relative to the ground. Airspeed refers to the speed a plane can travel relative to its surrounding air mass. These two quantities are not the same because of the effect of wind. In an earlier section, we used triangles to solve a similar problem involving the movement of boats. Later in this section, we will find the airplane’s groundspeed and bearing, while investigating another approach to problems of this type. First, however, let’s examine the basics of vectors.</p>",
+      "zh": "<p id=\"                  \">地速 refers to the speed of a 平面 relative to the ground. 空速 refers to the speed a 平面 can travel relative to its surrounding air mass. 这些 two quantities are not 同一个 因为 of the effect of wind. In an earlier section, we 使用 三角形 to 解 a 相似 问题 含 the movement of boats. Later in this section, we will 求 the airplane’s groundspeed and bearing, 当……时 investigating 另一 approach to 问题 of this type. 第一个, 然而, 设’s examine the basics of 向量.</p>",
+      "text_en": "Ground speed refers to the speed of a plane relative to the ground. Airspeed refers to the speed a plane can travel relative to its surrounding air mass. These two quantities are not the same because of the effect of wind. In an earlier section, we used triangles to solve a similar problem involving the movement of boats. Later in this section, we will find the airplane’s groundspeed and bearing, while investigating another approach to problems of this type. First, however, let’s examine the basics of vectors.",
+      "text_zh": "地速 refers to the speed of a 平面 relative to the ground. 空速 refers to the speed a 平面 can travel relative to its surrounding air mass. 这些 two quantities are not 同一个 因为 of the effect of wind. In an earlier section, we 使用 三角形 to 解 a 相似 问题 含 the movement of boats. Later in this section, we will 求 the airplane’s groundspeed and bearing, 当……时 investigating 另一 approach to 问题 of this type. 第一个, 然而, 设’s examine the basics of 向量."
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">A Geometric View of Vectors</h3>",
+      "zh": "<h3 data-type=\"     \">向量的几何观点</h3>",
+      "text_en": "A Geometric View of Vectors",
+      "text_zh": "向量的几何观点"
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \">A <span data-type=\"    \" id=\"          \" group-by=\" \">vector</span> is a specific quantity drawn as a line segment with an arrowhead at one end. It has an <span data-type=\"    \" id=\"          \" group-by=\" \">initial point</span>, where it begins, and a <span data-type=\"    \" id=\"          \" group-by=\" \">terminal point</span>, where it ends. A vector is defined by its <span data-type=\"    \" id=\"          \" group-by=\" \">magnitude</span>, or the length of the line, and its direction, indicated by an arrowhead at the terminal point. Thus, a vector is a directed line segment. There are various symbols that distinguish vectors from other quantities:</p>",
+      "zh": "<p id=\"                  \">A <span data-type=\"    \" id=\"          \" group-by=\" \">向量</span> is a specific quantity drawn as a 直线 线段 with an arrowhead at one end. It has an <span data-type=\"    \" id=\"          \" group-by=\" \">起点</span>, where it begins, and a <span data-type=\"    \" id=\"          \" group-by=\" \">终点</span>, where it ends. A 向量 is 定义 by its <span data-type=\"    \" id=\"          \" group-by=\" \">模</span>, or the 长度 of the 直线, and its 方向, indicated by an arrowhead at the 终点. 因此, a 向量 is a directed 直线 线段. There are various symbols that distinguish 向量 from other quantities:</p>",
+      "text_en": "A vector is a specific quantity drawn as a line segment with an arrowhead at one end. It has an initial point , where it begins, and a terminal point , where it ends. A vector is defined by its magnitude , or the length of the line, and its direction, indicated by an arrowhead at the terminal point. Thus, a vector is a directed line segment. There are various symbols that distinguish vectors from other quantities:",
+      "text_zh": "A 向量 is a specific quantity drawn as a 直线 线段 with an arrowhead at one end. It has an 起点 , where it begins, and a 终点 , where it ends. A 向量 is 定义 by its 模 , or the 长度 of the 直线, and its 方向, indicated by an arrowhead at the 终点. 因此, a 向量 is a directed 直线 线段. There are various symbols that distinguish 向量 from other quantities:"
+    },
+    {
+      "id": "blk-00074",
+      "tag": "ul",
+      "en": "<ul id=\"                  \"><li>Lower case, boldfaced type, with or without an arrow on top such as <strong> <math display=\"      \"><semantics><mrow>\n <mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mi mathvariant=\"    \">w</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mi mathvariant=\"    \">w</mi><mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>u</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo><mspace width=\"     \"></mspace><mover accent=\"    \">\n   <mi mathvariant=\"    \">w</mi>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>u</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo><mspace width=\"     \"></mspace><mover accent=\"    \">\n   <mi mathvariant=\"    \">w</mi>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> </strong>\n</li>\n<li>Given initial point <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>P</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>P</mi></mrow></annotation-xml></semantics></math> and terminal point <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>Q</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>Q</mi><mo>,</mo></mrow></annotation-xml></semantics></math> a vector can be represented as <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>P</mi><mi>Q</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>P</mi><mi>Q</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover><mo>.</mo></mrow></annotation-xml></semantics></math> The arrowhead on top is what indicates that it is not just a line, but a directed line segment.</li>\n<li>Given an initial point of <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math> and terminal point <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math> a vector may be represented as <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math> </li></ul>",
+      "zh": "<ul id=\"                  \"><li>Lower case, boldfaced type, with or 无需 an arrow on top 例如 <strong> <math display=\"      \"><semantics><mrow>\n <mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mi mathvariant=\"    \">w</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mi mathvariant=\"    \">w</mi><mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo></mrow></annotation-xml></semantics></math> <math display=\"      \"><semantics><mrow><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>u</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo><mspace width=\"     \"></mspace><mover accent=\"    \">\n   <mi mathvariant=\"    \">w</mi>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow><mover accent=\"    \">\n   <mstyle mathvariant=\"    \"><mi>u</mi></mstyle>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>,</mo><mspace width=\"     \"></mspace><mover accent=\"    \">\n   <mi mathvariant=\"    \">w</mi>\n   <mrow><mrow><mo stretchy=\"     \">→</mo></mrow></mrow>\n  </mover>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math> </strong>\n</li>\n<li>给定 起点 <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>P</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>P</mi></mrow></annotation-xml></semantics></math> and 终点 <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>Q</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>Q</mi><mo>,</mo></mrow></annotation-xml></semantics></math> a 向量 can be represented as <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>P</mi><mi>Q</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>P</mi><mi>Q</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover><mo>.</mo></mrow></annotation-xml></semantics></math> The arrowhead on top is what indicates that it is not 正如 a 直线, but a directed 直线 线段.</li>\n<li>给定 an 起点 of <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math> and 终点 <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math> a 向量 may be represented as <math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math> </li></ul>",
+      "text_en": "Lower case, boldfaced type, with or without an arrow on top such as v , v , u , u , w , w , v → , v → , u → , w → . u → , w → . Given initial point P P and terminal point Q , Q , a vector can be represented as P Q → . P Q → . The arrowhead on top is what indicates that it is not just a line, but a directed line segment. Given an initial point of ( 0 , 0 ) ( 0 , 0 ) and terminal point ( a b ) , ( a b ) , a vector may be represented as 〈 a , b 〉 . 〈 a , b 〉 .",
+      "text_zh": "Lower case, boldfaced type, with or 无需 an arrow on top 例如 v , v , u , u , w , w , v → , v → , u → , w → . u → , w → . 给定 起点 P P and 终点 Q , Q , a 向量 can be represented as P Q → . P Q → . The arrowhead on top is what indicates that it is not 正如 a 直线, but a directed 直线 线段. 给定 an 起点 of ( 0 , 0 ) ( 0 , 0 ) and 终点 ( a b ) , ( a b ) , a 向量 may be represented as 〈 a , b 〉 . 〈 a , b 〉 ."
+    },
+    {
+      "id": "blk-00075",
+      "tag": "p",
+      "en": "<p id=\"                  \">This last symbol <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span>  has special significance. It is called the <span data-type=\"    \" id=\"          \" group-by=\" \">standard position</span>. The <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">position vector</span> has an initial point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow><mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow><mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and a terminal point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mstyle mathvariant=\"    \"><mi>b</mi></mstyle></mrow> <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mstyle mathvariant=\"    \"><mi>b</mi></mstyle></mrow> <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> To change any vector into the position vector, we think about the change in the <em data-effect=\"       \">x</em>-coordinates and the change in the <em data-effect=\"       \">y</em>-coordinates. Thus, if the initial point of a vector <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>C</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and the terminal point is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>D</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>D</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> then the position vector is found by calculating</p>",
+      "zh": "<p id=\"                  \">This last symbol <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span>  has 特殊 significance. It is called the <span data-type=\"    \" id=\"          \" group-by=\" \">标准位置</span>. The <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">位置向量</span> has an 起点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow><mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow><mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and a 终点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mstyle mathvariant=\"    \"><mi>b</mi></mstyle></mrow> <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mstyle mathvariant=\"    \"><mi>b</mi></mstyle></mrow> <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> To 改变 any 向量 into the 位置向量, we think about the 改变 in the <em data-effect=\"       \">x</em>-坐标 and the 改变 in the <em data-effect=\"       \">y</em>-坐标. 因此, if the 起点 of a 向量 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow></annotation-xml></semantics></math></span> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>C</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and the 终点 is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>D</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>D</mi><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> then the 位置向量 is found by calculating</p>",
+      "text_en": "This last symbol 〈 a , b 〉 〈 a , b 〉 has special significance. It is called the standard position . The position vector has an initial point ( 0 , 0 ) ( 0 , 0 ) and a terminal point ( a , b ) . ( a , b ) . To change any vector into the position vector, we think about the change in the x -coordinates and the change in the y -coordinates. Thus, if the initial point of a vector C D → C D → is C ( x 1 , y 1 ) C ( x 1 , y 1 ) and the terminal point is D ( x 2 , y 2 ) , D ( x 2 , y 2 ) , then the position vector is found by calculating",
+      "text_zh": "This last symbol 〈 a , b 〉 〈 a , b 〉 has 特殊 significance. It is called the 标准位置 . The 位置向量 has an 起点 ( 0 , 0 ) ( 0 , 0 ) and a 终点 ( a , b ) . ( a , b ) . To 改变 any 向量 into the 位置向量, we think about the 改变 in the x -坐标 and the 改变 in the y -坐标. 因此, if the 起点 of a 向量 C D → C D → is C ( x 1 , y 1 ) C ( x 1 , y 1 ) and the 终点 is D ( x 2 , y 2 ) , D ( x 2 , y 2 ) , then the 位置向量 is found by calculating"
+    },
+    {
+      "id": "blk-00076",
+      "tag": "p",
+      "en": "<p id=\"                  \">In <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 2</a>, we see the original vector <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow></annotation-xml></semantics></math></span> and the position vector <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>A</mi><mi>B</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>A</mi><mi>B</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">In <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 2</a>, we see the original 向量 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>C</mi><mi>D</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  </mrow></annotation-xml></semantics></math></span> and the 位置向量 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>A</mi><mi>B</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mover accent=\"    \">\n   <mrow>\n    <mi>A</mi><mi>B</mi></mrow>\n   <mo stretchy=\"    \">→</mo>\n  </mover>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "In Figure 2 , we see the original vector C D → C D → and the position vector A B → . A B → .",
+      "text_zh": "In Figure 2 , we see the original 向量 C D → C D → and the 位置向量 A B → . A B → ."
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Find the Position Vector</h4>",
+      "zh": "<h4 data-type=\"     \">求位置向量</h4>",
+      "text_en": "Find the Position Vector",
+      "text_zh": "求位置向量"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Drawing a Vector with the Given Criteria and Its Equivalent Position Vector</h4>",
+      "zh": "<h4 data-type=\"     \">按给定条件画向量及其等价位置向量</h4>",
+      "text_en": "Drawing a Vector with the Given Criteria and Its Equivalent Position Vector",
+      "text_zh": "按给定条件画向量及其等价位置向量"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Finding Magnitude and Direction</h3>",
+      "zh": "<h3 data-type=\"     \">求模与方向</h3>",
+      "text_en": "Finding Magnitude and Direction",
+      "text_zh": "求模与方向"
+    },
+    {
+      "id": "blk-00077",
+      "tag": "p",
+      "en": "<p id=\"                  \">To work with a vector, we need to be able to find its magnitude and its direction. We find its magnitude using the Pythagorean Theorem or the distance formula, and we find its direction using the inverse tangent function.</p>",
+      "zh": "<p id=\"                  \">To work with a 向量, we need to be able to 求 its 模 and its 方向. We 求 its 模 使用 the 勾股定理 or the 距离公式, and we 求 its 方向 使用 the 反 正切 函数.</p>",
+      "text_en": "To work with a vector, we need to be able to find its magnitude and its direction. We find its magnitude using the Pythagorean Theorem or the distance formula, and we find its direction using the inverse tangent function.",
+      "text_zh": "To work with a 向量, we need to be able to 求 its 模 and its 方向. We 求 its 模 使用 the 勾股定理 or the 距离公式, and we 求 its 方向 使用 the 反 正切 函数."
+    },
+    {
+      "id": "blk-00078",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given a position vector<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n </mrow></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> the magnitude is found by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n    </mrow>\n  </msqrt>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n    </mrow>\n  </msqrt>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span> The direction is equal to the angle formed with the <em data-effect=\"       \">x</em>-axis, or with the <em data-effect=\"       \">y</em>-axis, depending on the application. For a position vector, the direction is found by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo stretchy=\"     \">⇒</mo><mi>θ</mi><mo>=</mo><msup>\n   <mrow>\n    <mi>tan</mi></mrow>\n   <mrow>\n    <mo>−</mo><mn>1</mn></mrow>\n  </msup>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo stretchy=\"     \">⇒</mo><mi>θ</mi><mo>=</mo><msup>\n   <mrow>\n    <mi>tan</mi></mrow>\n   <mrow>\n    <mo>−</mo><mn>1</mn></mrow>\n  </msup>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> as illustrated in <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 5</a>.</p>",
+      "zh": "<p id=\"                  \">给定 a 位置向量<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n </mrow></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> the 模 is found by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n    </mrow>\n  </msqrt>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n    </mrow>\n  </msqrt>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span> The 方向 is 等于 to the 角 formed with the <em data-effect=\"       \">x</em>-轴, or with the <em data-effect=\"       \">y</em>-轴, depending on the 应用. For a 位置向量, the 方向 is found by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo stretchy=\"     \">⇒</mo><mi>θ</mi><mo>=</mo><msup>\n   <mrow>\n    <mi>tan</mi></mrow>\n   <mrow>\n    <mo>−</mo><mn>1</mn></mrow>\n  </msup>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo stretchy=\"     \">⇒</mo><mi>θ</mi><mo>=</mo><msup>\n   <mrow>\n    <mi>tan</mi></mrow>\n   <mrow>\n    <mo>−</mo><mn>1</mn></mrow>\n  </msup>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mi>b</mi>\n     <mi>a</mi>\n    </mfrac>\n    </mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> as illustrated in <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 5</a>.</p>",
+      "text_en": "Given a position vector v v = 〈 a , b 〉 , = 〈 a , b 〉 , the magnitude is found by | v | = a 2 + b 2 . | v | = a 2 + b 2 . The direction is equal to the angle formed with the x -axis, or with the y -axis, depending on the application. For a position vector, the direction is found by tan θ = ( b a ) ⇒ θ = tan − 1 ( b a ) , tan θ = ( b a ) ⇒ θ = tan − 1 ( b a ) , as illustrated in Figure 5 .",
+      "text_zh": "给定 a 位置向量 v v = 〈 a , b 〉 , = 〈 a , b 〉 , the 模 is found by | v | = a 2 + b 2 . | v | = a 2 + b 2 . The 方向 is 等于 to the 角 formed with the x -轴, or with the y -轴, depending on the 应用. For a 位置向量, the 方向 is found by tan θ = ( b a ) ⇒ θ = tan − 1 ( b a ) , tan θ = ( b a ) ⇒ θ = tan − 1 ( b a ) , as illustrated in Figure 5 ."
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Magnitude and Direction of a Vector</h4>",
+      "zh": "<h4 data-type=\"     \">求向量的模与方向</h4>",
+      "text_en": "Finding the Magnitude and Direction of a Vector",
+      "text_zh": "求向量的模与方向"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Showing That Two Vectors Are Equal</h4>",
+      "zh": "<h4 data-type=\"     \">证明两个向量相等</h4>",
+      "text_en": "Showing That Two Vectors Are Equal",
+      "text_zh": "证明两个向量相等"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Performing Vector Addition and Scalar Multiplication</h3>",
+      "zh": "<h3 data-type=\"     \">进行向量加法与数乘</h3>",
+      "text_en": "Performing Vector Addition and Scalar Multiplication",
+      "text_zh": "进行向量加法与数乘"
+    },
+    {
+      "id": "blk-00079",
+      "tag": "p",
+      "en": "<p id=\"                  \">Now that we understand the properties of vectors, we can perform operations involving them. While it is convenient to think of the vector <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow><mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>u</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span> as an arrow or directed line segment from the origin to the point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo><mo>,</mo></mrow></annotation-xml></semantics></math></span> vectors can be situated anywhere in the plane. The sum of two vectors <strong><em data-effect=\"       \">u</em></strong> and <strong><em data-effect=\"       \">v</em></strong>, or <span data-type=\"    \" id=\"          \" group-by=\" \">vector addition</span>, produces a third vector <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, the <span data-type=\"    \" id=\"          \" group-by=\" \">resultant</span> vector.</p>",
+      "zh": "<p id=\"                  \">现在 that we understand the 性质 of 向量, we can perform operations 含 它们. 当……时 it is convenient to think of the 向量 <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow><mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>u</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span> as an arrow or directed 直线 线段 from the 原点 to the 点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo><mo>,</mo></mrow></annotation-xml></semantics></math></span> 向量 can be situated anywhere in the 平面. The 和 of two 向量 <strong><em data-effect=\"       \">u</em></strong> and <strong><em data-effect=\"       \">v</em></strong>, or <span data-type=\"    \" id=\"          \" group-by=\" \">向量加法</span>, produces a 第三个 向量 <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, the <span data-type=\"    \" id=\"          \" group-by=\" \">合向量</span> 向量.</p>",
+      "text_en": "Now that we understand the properties of vectors, we can perform operations involving them. While it is convenient to think of the vector u u = 〈 x , y 〉 = 〈 x , y 〉 as an arrow or directed line segment from the origin to the point ( x , y ) , ( x , y ) , vectors can be situated anywhere in the plane. The sum of two vectors u and v , or vector addition , produces a third vector u + v , the resultant vector.",
+      "text_zh": "现在 that we understand the 性质 of 向量, we can perform operations 含 它们. 当……时 it is convenient to think of the 向量 u u = 〈 x , y 〉 = 〈 x , y 〉 as an arrow or directed 直线 线段 from the 原点 to the 点 ( x , y ) , ( x , y ) , 向量 can be situated anywhere in the 平面. The 和 of two 向量 u and v , or 向量加法 , produces a 第三个 向量 u + v , the 合向量 向量."
+    },
+    {
+      "id": "blk-00080",
+      "tag": "p",
+      "en": "<p id=\"                  \">To find <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, we first draw the vector <strong><em data-effect=\"       \">u</em></strong>, and from the terminal end of <strong><em data-effect=\"       \">u</em></strong>, we drawn the vector <strong><em data-effect=\"       \">v</em></strong>. In other words, we have the initial point of <strong><em data-effect=\"       \">v</em></strong> meet the terminal end of <strong><em data-effect=\"       \">u</em></strong>. This position corresponds to the notion that we move along the first vector and then, from its terminal point, we move along the second vector. The sum <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong> is the resultant vector because it results from addition or subtraction of two vectors. The resultant vector travels directly from the beginning of <strong><em data-effect=\"       \">u</em></strong> to the end of <strong><em data-effect=\"       \">v</em></strong> in a straight path, as shown in <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 8</a>.</p>",
+      "zh": "<p id=\"                  \">To 求 <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, we 第一个 画出 the 向量 <strong><em data-effect=\"       \">u</em></strong>, and from the 终点 end of <strong><em data-effect=\"       \">u</em></strong>, we drawn the 向量 <strong><em data-effect=\"       \">v</em></strong>. In other words, we have the 起点 of <strong><em data-effect=\"       \">v</em></strong> meet the 终点 end of <strong><em data-effect=\"       \">u</em></strong>. This position corresponds to the notion that we move 沿 the 第一个 向量 and then, from its 终点, we move 沿 the 第二个 向量. The 和 <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong> is the 合向量 向量 因为 it 结果 from addition or subtraction of two 向量. The 合向量 向量 travels directly from the beginning of <strong><em data-effect=\"       \">u</em></strong> to the end of <strong><em data-effect=\"       \">v</em></strong> in a straight path, as shown in <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 8</a>.</p>",
+      "text_en": "To find u + v , we first draw the vector u , and from the terminal end of u , we drawn the vector v . In other words, we have the initial point of v meet the terminal end of u . This position corresponds to the notion that we move along the first vector and then, from its terminal point, we move along the second vector. The sum u + v is the resultant vector because it results from addition or subtraction of two vectors. The resultant vector travels directly from the beginning of u to the end of v in a straight path, as shown in Figure 8 .",
+      "text_zh": "To 求 u + v , we 第一个 画出 the 向量 u , and from the 终点 end of u , we drawn the 向量 v . In other words, we have the 起点 of v meet the 终点 end of u . This position corresponds to the notion that we move 沿 the 第一个 向量 and then, from its 终点, we move 沿 the 第二个 向量. The 和 u + v is the 合向量 向量 因为 it 结果 from addition or subtraction of two 向量. The 合向量 向量 travels directly from the beginning of u to the end of v in a straight path, as shown in Figure 8 ."
+    },
+    {
+      "id": "blk-00081",
+      "tag": "p",
+      "en": "<p id=\"                  \">Vector subtraction is similar to vector addition. To find <strong><em data-effect=\"       \">u</em></strong> − <strong><em data-effect=\"       \">v</em></strong>, view it as <strong><em data-effect=\"       \">u</em></strong> + (−<strong><em data-effect=\"       \">v</em></strong>). Adding −<strong><em data-effect=\"       \">v</em></strong> is reversing direction of <strong><em data-effect=\"       \">v</em></strong> and adding it to the end of  <strong><em data-effect=\"       \">u</em></strong>. The new vector begins at the start of  <strong><em data-effect=\"       \">u</em></strong> and stops at the end point of −<strong><em data-effect=\"       \">v</em></strong>. See <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 9</a> for a visual that compares vector addition and vector subtraction using <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">parallelograms</span>.</p>",
+      "zh": "<p id=\"                  \">向量 subtraction is 相似 to 向量加法. To 求 <strong><em data-effect=\"       \">u</em></strong> − <strong><em data-effect=\"       \">v</em></strong>, view it as <strong><em data-effect=\"       \">u</em></strong> + (−<strong><em data-effect=\"       \">v</em></strong>). 加 −<strong><em data-effect=\"       \">v</em></strong> is reversing 方向 of <strong><em data-effect=\"       \">v</em></strong> and 加 it to the end of  <strong><em data-effect=\"       \">u</em></strong>. The new 向量 begins at the start of  <strong><em data-effect=\"       \">u</em></strong> and stops at the end 点 of −<strong><em data-effect=\"       \">v</em></strong>. See <a href=\"                             \" class=\"                     \" aria-label=\"             \">Figure 9</a> for a visual that compares 向量加法 and 向量 subtraction 使用 <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">parallelograms</span>.</p>",
+      "text_en": "Vector subtraction is similar to vector addition. To find u − v , view it as u + (− v ). Adding − v is reversing direction of v and adding it to the end of u . The new vector begins at the start of u and stops at the end point of − v . See Figure 9 for a visual that compares vector addition and vector subtraction using parallelograms .",
+      "text_zh": "向量 subtraction is 相似 to 向量加法. To 求 u − v , view it as u + (− v ). 加 − v is reversing 方向 of v and 加 it to the end of u . The new 向量 begins at the start of u and stops at the end 点 of − v . See Figure 9 for a visual that compares 向量加法 and 向量 subtraction 使用 parallelograms ."
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Adding and Subtracting Vectors</h4>",
+      "zh": "<h4 data-type=\"     \">向量的加法与减法</h4>",
+      "text_en": "Adding and Subtracting Vectors",
+      "text_zh": "向量的加法与减法"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Multiplying By a Scalar</h3>",
+      "zh": "<h3 data-type=\"     \">向量与标量相乘</h3>",
+      "text_en": "Multiplying By a Scalar",
+      "text_zh": "向量与标量相乘"
+    },
+    {
+      "id": "blk-00082",
+      "tag": "p",
+      "en": "<p id=\"                  \">While adding and subtracting vectors gives us a new vector with a different magnitude and direction, the process of multiplying a vector by a <span data-type=\"    \" id=\"          \" group-by=\" \">scalar</span>, a constant, changes only the magnitude of the vector or the length of the line. Scalar multiplication has no effect on the direction unless the scalar is negative, in which case the direction of the resulting vector is opposite the direction of the original vector.</p>",
+      "zh": "<p id=\"                  \">当……时 加 and 减 向量 gives us a new 向量 with a 不同 模 and 方向, the process of 乘以 a 向量 by a <span data-type=\"    \" id=\"          \" group-by=\" \">标量</span>, a 常数, changes only the 模 of the 向量 or the 长度 of the 直线. 数乘 has no effect on the 方向 unless the 标量 is 负, in which case the 方向 of the resulting 向量 is 相反 the 方向 of the original 向量.</p>",
+      "text_en": "While adding and subtracting vectors gives us a new vector with a different magnitude and direction, the process of multiplying a vector by a scalar , a constant, changes only the magnitude of the vector or the length of the line. Scalar multiplication has no effect on the direction unless the scalar is negative, in which case the direction of the resulting vector is opposite the direction of the original vector.",
+      "text_zh": "当……时 加 and 减 向量 gives us a new 向量 with a 不同 模 and 方向, the process of 乘以 a 向量 by a 标量 , a 常数, changes only the 模 of the 向量 or the 长度 of the 直线. 数乘 has no effect on the 方向 unless the 标量 is 负, in which case the 方向 of the resulting 向量 is 相反 the 方向 of the original 向量."
+    },
+    {
+      "id": "blk-00083",
+      "tag": "p",
+      "en": "<p id=\"                  \"><span data-type=\"    \" id=\"          \" group-by=\" \">Scalar multiplication</span> involves the product of a vector and a scalar. Each component of the vector is multiplied by the scalar. Thus, to multiply <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span>  by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>k</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>k</mi></mrow></annotation-xml></semantics></math></span>, we have</p>",
+      "zh": "<p id=\"                  \"><span data-type=\"    \" id=\"          \" group-by=\" \">数乘</span> involves the 积 of a 向量 and a 标量. Each 分量 of the 向量 is multiplied by the 标量. 因此, to 乘以 <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span>  by <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n <mi>k</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n <mi>k</mi></mrow></annotation-xml></semantics></math></span>, we have</p>",
+      "text_en": "Scalar multiplication involves the product of a vector and a scalar. Each component of the vector is multiplied by the scalar. Thus, to multiply v v = 〈 a , b 〉 = 〈 a , b 〉 by k k , we have",
+      "text_zh": "数乘 involves the 积 of a 向量 and a 标量. Each 分量 of the 向量 is multiplied by the 标量. 因此, to 乘以 v v = 〈 a , b 〉 = 〈 a , b 〉 by k k , we have"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Performing Scalar Multiplication</h4>",
+      "zh": "<h4 data-type=\"     \">进行数乘运算</h4>",
+      "text_en": "Performing Scalar Multiplication",
+      "text_zh": "进行数乘运算"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4 data-type=\"              \">\n  <span class=\"              \">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00084",
+      "tag": "p",
+      "en": "<p id=\"                  \">See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 11</a> for a geometric interpretation. If<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mn>3</mn><mo>,</mo><mn>1</mn></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mn>3</mn><mo>,</mo><mn>1</mn></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> then</p>",
+      "zh": "<p id=\"                  \">See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 11</a> for a geometric interpretation. If<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mn>3</mn><mo>,</mo><mn>1</mn></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mn>3</mn><mo>,</mo><mn>1</mn></mrow> <mo>〉</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> then</p>",
+      "text_en": "See Figure 11 for a geometric interpretation. If v v = 〈 3 , 1 〉 , = 〈 3 , 1 〉 , then",
+      "text_zh": "See Figure 11 for a geometric interpretation. If v v = 〈 3 , 1 〉 , = 〈 3 , 1 〉 , then"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis </span></h4>",
+      "zh": "<h4 data-type=\"                \"><span class=\"              \">分析 </span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using Vector Addition and Scalar Multiplication to Find a New Vector</h4>",
+      "zh": "<h4 data-type=\"     \">用向量加法与数乘求新向量</h4>",
+      "text_en": "Using Vector Addition and Scalar Multiplication to Find a New Vector",
+      "text_zh": "用向量加法与数乘求新向量"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Finding Component Form</h3>",
+      "zh": "<h3 data-type=\"     \">求分量形式</h3>",
+      "text_en": "Finding Component Form",
+      "text_zh": "求分量形式"
+    },
+    {
+      "id": "blk-00085",
+      "tag": "p",
+      "en": "<p id=\"                  \">In some applications involving vectors, it is helpful for us to be able to break a vector down into its components. Vectors are comprised of two components: the horizontal component is the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi></mrow></annotation-xml></semantics></math></span> direction, and the vertical component is the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi></mrow></annotation-xml></semantics></math></span> direction. For example, we can see in the graph in <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 12</a> that the position vector <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>〈</mo> <mrow>\n   <mn>2</mn><mo>,</mo><mn>3</mn></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>〈</mo> <mrow>\n   <mn>2</mn><mo>,</mo><mn>3</mn></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span> comes from adding the vectors <strong><em data-effect=\"       \">v</em></strong><sub>1</sub> and <strong><em data-effect=\"       \">v</em></strong><sub>2</sub>. We have <strong><em data-effect=\"       \">v</em></strong><sub>1</sub> with initial point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and terminal point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>2</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>2</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">In some 应用 含 向量, it is helpful for us to be able to break a 向量 down into its 分量. 向量 are comprised of two 分量: the 水平 分量 is the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi></mrow></annotation-xml></semantics></math></span> 方向, and the 竖直 分量 is the <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi></mrow></annotation-xml></semantics></math></span> 方向. For example, we can see in the 图像 in <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 12</a> that the 位置向量 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>〈</mo> <mrow>\n   <mn>2</mn><mo>,</mo><mn>3</mn></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>〈</mo> <mrow>\n   <mn>2</mn><mo>,</mo><mn>3</mn></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span> comes from 加 the 向量 <strong><em data-effect=\"       \">v</em></strong><sub>1</sub> and <strong><em data-effect=\"       \">v</em></strong><sub>2</sub>. We have <strong><em data-effect=\"       \">v</em></strong><sub>1</sub> with 起点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and 终点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>2</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>2</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "In some applications involving vectors, it is helpful for us to be able to break a vector down into its components. Vectors are comprised of two components: the horizontal component is the x x direction, and the vertical component is the y y direction. For example, we can see in the graph in Figure 12 that the position vector 〈 2 , 3 〉 〈 2 , 3 〉 comes from adding the vectors v 1 and v 2 . We have v 1 with initial point ( 0 , 0 ) ( 0 , 0 ) and terminal point ( 2 , 0 ) . ( 2 , 0 ) .",
+      "text_zh": "In some 应用 含 向量, it is helpful for us to be able to break a 向量 down into its 分量. 向量 are comprised of two 分量: the 水平 分量 is the x x 方向, and the 竖直 分量 is the y y 方向. For example, we can see in the 图像 in Figure 12 that the 位置向量 〈 2 , 3 〉 〈 2 , 3 〉 comes from 加 the 向量 v 1 and v 2 . We have v 1 with 起点 ( 0 , 0 ) ( 0 , 0 ) and 终点 ( 2 , 0 ) . ( 2 , 0 ) ."
+    },
+    {
+      "id": "blk-00086",
+      "tag": "p",
+      "en": "<p id=\"                  \">We also have <strong><em data-effect=\"       \">v</em></strong><sub>2</sub> with initial point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and terminal point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mspace width=\"     \"></mspace><mn>3</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mspace width=\"     \"></mspace><mn>3</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">We also have <strong><em data-effect=\"       \">v</em></strong><sub>2</sub> with 起点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and 终点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mspace width=\"     \"></mspace><mn>3</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mspace width=\"     \"></mspace><mn>3</mn></mrow>\n  <mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "We also have v 2 with initial point ( 0 , 0 ) ( 0 , 0 ) and terminal point ( 0 , 3 ) . ( 0 , 3 ) .",
+      "text_zh": "We also have v 2 with 起点 ( 0 , 0 ) ( 0 , 0 ) and 终点 ( 0 , 3 ) . ( 0 , 3 ) ."
+    },
+    {
+      "id": "blk-00087",
+      "tag": "p",
+      "en": "<p id=\"                  \">Therefore, the position vector is</p>",
+      "zh": "<p id=\"                  \">因此, the 位置向量 is</p>",
+      "text_en": "Therefore, the position vector is",
+      "text_zh": "因此, the 位置向量 is"
+    },
+    {
+      "id": "blk-00088",
+      "tag": "p",
+      "en": "<p id=\"                  \">Using the Pythagorean Theorem, the magnitude of <strong><em data-effect=\"       \">v</em></strong><sub>1</sub> is 2, and the magnitude of <strong><em data-effect=\"       \">v</em></strong><sub>2</sub> is 3. To find the magnitude of <strong><em data-effect=\"       \">v</em></strong>, use the formula with the position vector.</p>",
+      "zh": "<p id=\"                  \">使用 the 勾股定理, the 模 of <strong><em data-effect=\"       \">v</em></strong><sub>1</sub> is 2, and the 模 of <strong><em data-effect=\"       \">v</em></strong><sub>2</sub> is 3. To 求 the 模 of <strong><em data-effect=\"       \">v</em></strong>, 使用 the 公式 with the 位置向量.</p>",
+      "text_en": "Using the Pythagorean Theorem, the magnitude of v 1 is 2, and the magnitude of v 2 is 3. To find the magnitude of v , use the formula with the position vector.",
+      "text_zh": "使用 the 勾股定理, the 模 of v 1 is 2, and the 模 of v 2 is 3. To 求 the 模 of v , 使用 the 公式 with the 位置向量."
+    },
+    {
+      "id": "blk-00089",
+      "tag": "p",
+      "en": "<p id=\"                  \">The magnitude of <strong><em data-effect=\"       \">v</em></strong> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span> To find the direction, we use the tangent function <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n   <mi>y</mi>\n   <mi>x</mi>\n  </mfrac>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n   <mi>y</mi>\n   <mi>x</mi>\n  </mfrac>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">The 模 of <strong><em data-effect=\"       \">v</em></strong> is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span> To 求 the 方向, we 使用 the 正切 函数 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n   <mi>y</mi>\n   <mi>x</mi>\n  </mfrac>\n  <mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>tan</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>=</mo><mfrac>\n   <mi>y</mi>\n   <mi>x</mi>\n  </mfrac>\n  <mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "The magnitude of v is 13 . 13 . To find the direction, we use the tangent function tan θ = y x . tan θ = y x .",
+      "text_zh": "The 模 of v is 13 . 13 . To 求 the 方向, we 使用 the 正切 函数 tan θ = y x . tan θ = y x ."
+    },
+    {
+      "id": "blk-00090",
+      "tag": "p",
+      "en": "<p id=\"                  \">Thus, the magnitude of<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  </mrow></annotation-xml></semantics></math></span> and the direction is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mn>56.3</mn></mrow>\n   <mo>∘</mo>\n  </msup>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mn>56.3</mn></mrow>\n   <mo>∘</mo>\n  </msup>\n  </mrow></annotation-xml></semantics></math></span> off the horizontal.</p>",
+      "zh": "<p id=\"                  \">因此, the 模 of<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msqrt>\n   <mrow>\n    <mn>13</mn></mrow>\n  </msqrt>\n  </mrow></annotation-xml></semantics></math></span> and the 方向 is <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msup>\n   <mrow>\n    <mn>56.3</mn></mrow>\n   <mo>∘</mo>\n  </msup>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msup>\n   <mrow>\n    <mn>56.3</mn></mrow>\n   <mo>∘</mo>\n  </msup>\n  </mrow></annotation-xml></semantics></math></span> off the 水平.</p>",
+      "text_en": "Thus, the magnitude of v v is 13 13 and the direction is 56.3 ∘ 56.3 ∘ off the horizontal.",
+      "text_zh": "因此, the 模 of v v is 13 13 and the 方向 is 56.3 ∘ 56.3 ∘ off the 水平."
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Components of the Vector</h4>",
+      "zh": "<h4 data-type=\"     \">求向量的分量</h4>",
+      "text_en": "Finding the Components of the Vector",
+      "text_zh": "求向量的分量"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Finding the Unit Vector in the Direction of <em data-effect=\"       \">v</em></h3>",
+      "zh": "<h3 data-type=\"     \">求 the 单位向量 in the 方向 of <em data-effect=\"       \">v</em></h3>",
+      "text_en": "Finding the Unit Vector in the Direction of v",
+      "text_zh": "求 the 单位向量 in the 方向 of v"
+    },
+    {
+      "id": "blk-00091",
+      "tag": "p",
+      "en": "<p id=\"                  \">In addition to finding a vector’s components, it is also useful in solving problems to find a vector in the same direction as the given vector, but of magnitude 1. We call a vector with a magnitude of 1 a <span data-type=\"    \" id=\"          \" group-by=\" \">unit vector</span>. We can then preserve the direction of the original vector while simplifying calculations.</p>",
+      "zh": "<p id=\"                  \">In addition to 求 a 向量’s 分量, it is also useful in 解 问题 to 求 a 向量 in 同一个 方向 as the 给定 向量, but of 模 1. We call a 向量 with a 模 of 1 a <span data-type=\"    \" id=\"          \" group-by=\" \">单位向量</span>. We can then preserve the 方向 of the original 向量 当……时 化简 calculations.</p>",
+      "text_en": "In addition to finding a vector’s components, it is also useful in solving problems to find a vector in the same direction as the given vector, but of magnitude 1. We call a vector with a magnitude of 1 a unit vector . We can then preserve the direction of the original vector while simplifying calculations.",
+      "text_zh": "In addition to 求 a 向量’s 分量, it is also useful in 解 问题 to 求 a 向量 in 同一个 方向 as the 给定 向量, but of 模 1. We call a 向量 with a 模 of 1 a 单位向量 . We can then preserve the 方向 of the original 向量 当……时 化简 calculations."
+    },
+    {
+      "id": "blk-00092",
+      "tag": "p",
+      "en": "<p id=\"                  \">Unit vectors are defined in terms of components. The horizontal unit vector is written as <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>i</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>1</mn><mo>,</mo><mn>0</mn>\n </mrow> <mo>〉</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>1</mn><mo>,</mo><mn>0</mn>\n </mrow> <mo>〉</mo></mrow></annotation-xml></semantics></math></span> and is directed along the positive horizontal axis. The vertical unit vector is written as<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>j</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>j</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>0</mn><mo>,</mo><mn>1</mn>\n </mrow> <mo>〉</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>0</mn><mo>,</mo><mn>1</mn>\n </mrow> <mo>〉</mo></mrow></annotation-xml></semantics></math></span> and is directed along the positive vertical axis. See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 14</a>.</p>",
+      "zh": "<p id=\"                  \">Unit 向量 are 定义 用……表示 分量. The 水平 单位向量 is written as <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>i</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>1</mn><mo>,</mo><mn>0</mn>\n </mrow> <mo>〉</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>1</mn><mo>,</mo><mn>0</mn>\n </mrow> <mo>〉</mo></mrow></annotation-xml></semantics></math></span> and is directed 沿 the 正 水平 轴. The 竖直 单位向量 is written as<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>j</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>j</mi></mstyle></annotation-xml></semantics></math></span> </strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>0</mn><mo>,</mo><mn>1</mn>\n </mrow> <mo>〉</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mn>0</mn><mo>,</mo><mn>1</mn>\n </mrow> <mo>〉</mo></mrow></annotation-xml></semantics></math></span> and is directed 沿 the 正 竖直 轴. See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 14</a>.</p>",
+      "text_en": "Unit vectors are defined in terms of components. The horizontal unit vector is written as i i = 〈 1 , 0 〉 = 〈 1 , 0 〉 and is directed along the positive horizontal axis. The vertical unit vector is written as j j = 〈 0 , 1 〉 = 〈 0 , 1 〉 and is directed along the positive vertical axis. See Figure 14 .",
+      "text_zh": "Unit 向量 are 定义 用……表示 分量. The 水平 单位向量 is written as i i = 〈 1 , 0 〉 = 〈 1 , 0 〉 and is directed 沿 the 正 水平 轴. The 竖直 单位向量 is written as j j = 〈 0 , 1 〉 = 〈 0 , 1 〉 and is directed 沿 the 正 竖直 轴. See Figure 14 ."
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Unit Vector in the Direction of <em data-effect=\"       \">v</em></h4>",
+      "zh": "<h4 data-type=\"     \">求 the 单位向量 in the 方向 of <em data-effect=\"       \">v</em></h4>",
+      "text_en": "Finding the Unit Vector in the Direction of v",
+      "text_zh": "求 the 单位向量 in the 方向 of v"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Performing Operations with Vectors in Terms of <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j </em></h3>",
+      "zh": "<h3 data-type=\"     \">Performing Operations with 向量 用……表示 <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j </em></h3>",
+      "text_en": "Performing Operations with Vectors in Terms of i and j",
+      "text_zh": "Performing Operations with 向量 用……表示 i and j"
+    },
+    {
+      "id": "blk-00093",
+      "tag": "p",
+      "en": "<p id=\"                  \">So far, we have investigated the basics of vectors: magnitude and direction, vector addition and subtraction, scalar multiplication, the components of vectors, and the representation of vectors geometrically. Now that we are familiar with the general strategies used in working with vectors, we will represent vectors in rectangular coordinates in terms of <strong>i</strong> and <strong>j</strong>.</p>",
+      "zh": "<p id=\"                  \">So far, we have investigated the basics of 向量: 模 and 方向, 向量加法 and subtraction, 数乘, the 分量 of 向量, and the representation of 向量 geometrically. 现在 that we are familiar with the 一般 strategies 使用 in working with 向量, we will represent 向量 in 直角坐标 用……表示 <strong>i</strong> and <strong>j</strong>.</p>",
+      "text_en": "So far, we have investigated the basics of vectors: magnitude and direction, vector addition and subtraction, scalar multiplication, the components of vectors, and the representation of vectors geometrically. Now that we are familiar with the general strategies used in working with vectors, we will represent vectors in rectangular coordinates in terms of i and j .",
+      "text_zh": "So far, we have investigated the basics of 向量: 模 and 方向, 向量加法 and subtraction, 数乘, the 分量 of 向量, and the representation of 向量 geometrically. 现在 that we are familiar with the 一般 strategies 使用 in working with 向量, we will represent 向量 in 直角坐标 用……表示 i and j ."
+    },
+    {
+      "id": "blk-00094",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given a vector<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>with initial point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>P</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>P</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and terminal point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>Q</mi><mo>=</mo><mo stretchy=\"     \">(</mo><msub>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo><msub>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"     \">),</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>Q</mi><mo>=</mo><mo stretchy=\"     \">(</mo><msub>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo><msub>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"     \">),</mo>\n </mrow></annotation-xml></semantics></math></span>  <strong><em data-effect=\"       \">v</em></strong> is written as</p>",
+      "zh": "<p id=\"                  \">给定 a 向量<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>with 起点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>P</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>P</mi><mo>=</mo><mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    <mo>,</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> and 终点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>Q</mi><mo>=</mo><mo stretchy=\"     \">(</mo><msub>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo><msub>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"     \">),</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>Q</mi><mo>=</mo><mo stretchy=\"     \">(</mo><msub>\n   <mi>x</mi>\n   <mn>2</mn>\n  </msub>\n  <mo>,</mo><msub>\n   <mi>y</mi>\n   <mn>2</mn>\n  </msub>\n  <mo stretchy=\"     \">),</mo>\n </mrow></annotation-xml></semantics></math></span>  <strong><em data-effect=\"       \">v</em></strong> is written as</p>",
+      "text_en": "Given a vector v v with initial point P = ( x 1 , y 1 ) P = ( x 1 , y 1 ) and terminal point Q = ( x 2 , y 2 ), Q = ( x 2 , y 2 ), v is written as",
+      "text_zh": "给定 a 向量 v v with 起点 P = ( x 1 , y 1 ) P = ( x 1 , y 1 ) and 终点 Q = ( x 2 , y 2 ), Q = ( x 2 , y 2 ), v is written as"
+    },
+    {
+      "id": "blk-00095",
+      "tag": "p",
+      "en": "<p id=\"                  \">The position vector from <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> where <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>a</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>a</mi></mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>b</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>b</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> is written as <strong><em data-effect=\"       \">v</em></strong> = <em data-effect=\"       \">ai</em> + <em data-effect=\"       \">bj</em>. This vector sum is called a linear combination of the vectors <strong><em data-effect=\"       \">i</em></strong> and <strong><em data-effect=\"       \">j</em></strong>.</p>",
+      "zh": "<p id=\"                  \">The 位置向量 from <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mn>0</mn><mo>,</mo><mn>0</mn></mrow>\n  <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> to <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mi>a</mi><mo>,</mo><mi>b</mi></mrow>\n  <mo>)</mo></mrow><mo>,</mo></mrow></annotation-xml></semantics></math></span> where <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>a</mi></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>x</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>x</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>a</mi></mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>b</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <msub>\n     <mi>y</mi>\n     <mn>2</mn>\n    </msub>\n    <mo>−</mo><msub>\n     <mi>y</mi>\n     <mn>1</mn>\n    </msub>\n    </mrow>\n  <mo>)</mo></mrow><mo>=</mo><mi>b</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> is written as <strong><em data-effect=\"       \">v</em></strong> = <em data-effect=\"       \">ai</em> + <em data-effect=\"       \">bj</em>. This 向量 和 is called a 线性 combination of the 向量 <strong><em data-effect=\"       \">i</em></strong> and <strong><em data-effect=\"       \">j</em></strong>.</p>",
+      "text_en": "The position vector from ( 0 , 0 ) ( 0 , 0 ) to ( a , b ) , ( a , b ) , where ( x 2 − x 1 ) = a ( x 2 − x 1 ) = a and ( y 2 − y 1 ) = b , ( y 2 − y 1 ) = b , is written as v = ai + bj . This vector sum is called a linear combination of the vectors i and j .",
+      "text_zh": "The 位置向量 from ( 0 , 0 ) ( 0 , 0 ) to ( a , b ) , ( a , b ) , where ( x 2 − x 1 ) = a ( x 2 − x 1 ) = a and ( y 2 − y 1 ) = b , ( y 2 − y 1 ) = b , is written as v = ai + bj . This 向量 和 is called a 线性 combination of the 向量 i and j ."
+    },
+    {
+      "id": "blk-00096",
+      "tag": "p",
+      "en": "<p id=\"                  \">The magnitude of <strong><em data-effect=\"       \">v</em></strong> = <em data-effect=\"       \">ai</em> + <em data-effect=\"       \">bj</em> is given as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n\n   </mrow>\n  </msqrt>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n\n   </mrow>\n  </msqrt>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 16</a>.</p>",
+      "zh": "<p id=\"                  \">The 模 of <strong><em data-effect=\"       \">v</em></strong> = <em data-effect=\"       \">ai</em> + <em data-effect=\"       \">bj</em> is 给定 as <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n\n   </mrow>\n  </msqrt>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow><mo>=</mo><msqrt>\n   <mrow>\n    <msup>\n     <mi>a</mi>\n     <mn>2</mn>\n    </msup>\n    <mo>+</mo><msup>\n     <mi>b</mi>\n     <mn>2</mn>\n    </msup>\n\n   </mrow>\n  </msqrt>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 16</a>.</p>",
+      "text_en": "The magnitude of v = ai + bj is given as | v | = a 2 + b 2 . | v | = a 2 + b 2 . See Figure 16 .",
+      "text_zh": "The 模 of v = ai + bj is 给定 as | v | = a 2 + b 2 . | v | = a 2 + b 2 . See Figure 16 ."
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing a Vector in Terms of <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j</em></h4>",
+      "zh": "<h4 data-type=\"     \">写出 a 向量 用……表示 <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j</em></h4>",
+      "text_en": "Writing a Vector in Terms of i and j",
+      "text_zh": "写出 a 向量 用……表示 i and j"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing a Vector in Terms of <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j</em> Using Initial and Terminal Points</h4>",
+      "zh": "<h4 data-type=\"     \">写出 a 向量 用……表示 <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j</em> 使用 起始 and 终点 点</h4>",
+      "text_en": "Writing a Vector in Terms of i and j Using Initial and Terminal Points",
+      "text_zh": "写出 a 向量 用……表示 i and j 使用 起始 and 终点 点"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Performing Operations on Vectors in Terms of <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j</em></h3>",
+      "zh": "<h3 data-type=\"     \">Performing Operations on 向量 用……表示 <em data-effect=\"       \">i</em> and <em data-effect=\"       \">j</em></h3>",
+      "text_en": "Performing Operations on Vectors in Terms of i and j",
+      "text_zh": "Performing Operations on 向量 用……表示 i and j"
+    },
+    {
+      "id": "blk-00097",
+      "tag": "p",
+      "en": "<p id=\"                  \">When vectors are written in terms of<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>and<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math></span> </strong>we can carry out addition, subtraction, and scalar multiplication by performing operations on corresponding components.</p>",
+      "zh": "<p id=\"                  \">When 向量 are written 用……表示<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>and<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math></span> </strong>we can carry out addition, subtraction, and 数乘 by performing operations on corresponding 分量.</p>",
+      "text_en": "When vectors are written in terms of i i and j , j , we can carry out addition, subtraction, and scalar multiplication by performing operations on corresponding components.",
+      "text_zh": "When 向量 are written 用……表示 i i and j , j , we can carry out addition, subtraction, and 数乘 by performing operations on corresponding 分量."
+    },
+    {
+      "id": "blk-00098",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given <strong><em data-effect=\"       \">v</em></strong> = <em data-effect=\"       \">ai</em> + <em data-effect=\"       \">bj</em> and <strong><em data-effect=\"       \">u</em></strong> = <em data-effect=\"       \">ci</em> + <em data-effect=\"       \">dj</em>, then</p>",
+      "zh": "<p id=\"                  \">给定 <strong><em data-effect=\"       \">v</em></strong> = <em data-effect=\"       \">ai</em> + <em data-effect=\"       \">bj</em> and <strong><em data-effect=\"       \">u</em></strong> = <em data-effect=\"       \">ci</em> + <em data-effect=\"       \">dj</em>, then</p>",
+      "text_en": "Given v = ai + bj and u = ci + dj , then",
+      "text_zh": "给定 v = ai + bj and u = ci + dj , then"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Sum of the Vectors</h4>",
+      "zh": "<h4 data-type=\"     \">求向量的和</h4>",
+      "text_en": "Finding the Sum of the Vectors",
+      "text_zh": "求向量的和"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Calculating the Component Form of a Vector: Direction</h3>",
+      "zh": "<h3 data-type=\"     \">求向量的分量形式：方向</h3>",
+      "text_en": "Calculating the Component Form of a Vector: Direction",
+      "text_zh": "求向量的分量形式：方向"
+    },
+    {
+      "id": "blk-00099",
+      "tag": "p",
+      "en": "<p id=\"                  \">We have seen how to draw vectors according to their initial and terminal points and how to find the position vector. We have also examined notation for vectors drawn specifically in the Cartesian coordinate plane using <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>.</mo></mrow></annotation-xml></semantics></math></span> For any of these vectors, we can calculate the magnitude. Now, we want to combine the key points, and look further at the ideas of magnitude and direction.</p>",
+      "zh": "<p id=\"                  \">We have 见过 how to 画出 向量 according to their 起始 and 终点 点 and how to 求 the 位置向量. We have also examined notation for 向量 drawn specifically in the 笛卡尔 坐标 平面 使用 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>i</mi></mstyle><mspace width=\"     \"></mspace><mtext>and</mtext><mspace width=\"     \"></mspace><mstyle mathvariant=\"    \"><mi>j</mi></mstyle><mo>.</mo></mrow></annotation-xml></semantics></math></span> For any of 这些 向量, we can calculate the 模. 现在, we want to combine the key 点, and look further at the ideas of 模 and 方向.</p>",
+      "text_en": "We have seen how to draw vectors according to their initial and terminal points and how to find the position vector. We have also examined notation for vectors drawn specifically in the Cartesian coordinate plane using i and j . i and j . For any of these vectors, we can calculate the magnitude. Now, we want to combine the key points, and look further at the ideas of magnitude and direction.",
+      "text_zh": "We have 见过 how to 画出 向量 according to their 起始 and 终点 点 and how to 求 the 位置向量. We have also examined notation for 向量 drawn specifically in the 笛卡尔 坐标 平面 使用 i and j . i and j . For any of 这些 向量, we can calculate the 模. 现在, we want to combine the key 点, and look further at the ideas of 模 and 方向."
+    },
+    {
+      "id": "blk-00100",
+      "tag": "p",
+      "en": "<p id=\"                  \">Calculating direction follows the same straightforward process we used for polar coordinates. We find the direction of the vector by finding the angle to the horizontal. We do this by using the basic trigonometric identities, but with<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow></mrow></annotation-xml></semantics></math></span> </strong>replacing<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> </strong></p>",
+      "zh": "<p id=\"                  \">Calculating 方向 follows 同一个 straightforward process we 使用 for 极坐标. We 求 the 方向 of the 向量 by 求 the 角 to the 水平. We do this by 使用 the 基本 三角 恒等式, but with<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mrow><mo>|</mo> <mstyle mathvariant=\"    \"><mi>v</mi></mstyle> <mo>|</mo></mrow></mrow></annotation-xml></semantics></math></span> </strong>replacing<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>r</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> </strong></p>",
+      "text_en": "Calculating direction follows the same straightforward process we used for polar coordinates. We find the direction of the vector by finding the angle to the horizontal. We do this by using the basic trigonometric identities, but with | v | | v | replacing r . r .",
+      "text_zh": "Calculating 方向 follows 同一个 straightforward process we 使用 for 极坐标. We 求 the 方向 of the 向量 by 求 the 角 to the 水平. We do this by 使用 the 基本 三角 恒等式, but with | v | | v | replacing r . r ."
+    },
+    {
+      "id": "blk-00101",
+      "tag": "p",
+      "en": "<p id=\"                  \">Given a position vector <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span> and a direction angle <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>θ</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>θ</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">给定 a 位置向量 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>x</mi><mo>,</mo><mi>y</mi></mrow> <mo>〉</mo></mrow></mrow></annotation-xml></semantics></math></span> and a 方向 角 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>θ</mi><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>θ</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Given a position vector v = 〈 x , y 〉 v = 〈 x , y 〉 and a direction angle θ , θ ,",
+      "text_zh": "给定 a 位置向量 v = 〈 x , y 〉 v = 〈 x , y 〉 and a 方向 角 θ , θ ,"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Writing a Vector in Component Form When It Is Given in Magnitude and Direction Form</h4>",
+      "zh": "<h4 data-type=\"     \">已知模与方向时写出向量的分量形式</h4>",
+      "text_en": "Writing a Vector in Component Form When It Is Given in Magnitude and Direction Form",
+      "text_zh": "已知模与方向时写出向量的分量形式"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Finding the Dot Product of Two Vectors</h3>",
+      "zh": "<h3 data-type=\"     \">求两个向量的点积</h3>",
+      "text_en": "Finding the Dot Product of Two Vectors",
+      "text_zh": "求两个向量的点积"
+    },
+    {
+      "id": "blk-00102",
+      "tag": "p",
+      "en": "<p id=\"                  \">As we discussed earlier in the section, scalar multiplication involves multiplying a vector by a scalar, and the result is a vector. As we have seen, multiplying a vector by a number is called scalar multiplication. If we multiply a vector by a vector, there are two possibilities: the <em data-effect=\"       \">dot product</em> and the <em data-effect=\"       \">cross product</em>. We will only examine the dot product here; you may encounter the cross product in more advanced mathematics courses.</p>",
+      "zh": "<p id=\"                  \">As we discussed earlier in the section, 数乘 involves 乘以 a 向量 by a 标量, and the 结果 is a 向量. As we have 见过, 乘以 a 向量 by a 数 is called 数乘. If we 乘以 a 向量 by a 向量, there are two possibilities: the <em data-effect=\"       \">点积</em> and the <em data-effect=\"       \">cross 积</em>. We will only examine the 点积 这里; you may encounter the cross 积 in more advanced mathematics courses.</p>",
+      "text_en": "As we discussed earlier in the section, scalar multiplication involves multiplying a vector by a scalar, and the result is a vector. As we have seen, multiplying a vector by a number is called scalar multiplication. If we multiply a vector by a vector, there are two possibilities: the dot product and the cross product . We will only examine the dot product here; you may encounter the cross product in more advanced mathematics courses.",
+      "text_zh": "As we discussed earlier in the section, 数乘 involves 乘以 a 向量 by a 标量, and the 结果 is a 向量. As we have 见过, 乘以 a 向量 by a 数 is called 数乘. If we 乘以 a 向量 by a 向量, there are two possibilities: the 点积 and the cross 积 . We will only examine the 点积 这里; you may encounter the cross 积 in more advanced mathematics courses."
+    },
+    {
+      "id": "blk-00103",
+      "tag": "p",
+      "en": "<p id=\"                  \">The dot product of two vectors involves multiplying two vectors together, and the result is a scalar.</p>",
+      "zh": "<p id=\"                  \">The 点积 of two 向量 involves 乘以 two 向量 together, and the 结果 is a 标量.</p>",
+      "text_en": "The dot product of two vectors involves multiplying two vectors together, and the result is a scalar.",
+      "text_zh": "The 点积 of two 向量 involves 乘以 two 向量 together, and the 结果 is a 标量."
+    },
+    {
+      "id": "blk-00104",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \">dot product</span> of two vectors <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>c</mi><mo>,</mo><mi>d</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>c</mi><mo>,</mo><mi>d</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> is the sum of the product of the horizontal components and the product of the vertical components.</p>",
+      "zh": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \">点积</span> of two 向量 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>c</mi><mo>,</mo><mi>d</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle><mo>=</mo><mrow><mo>〈</mo> <mrow>\n   <mi>c</mi><mo>,</mo><mi>d</mi>\n  </mrow> <mo>〉</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> is the 和 of the 积 of the 水平 分量 and the 积 of the 竖直 分量.</p>",
+      "text_en": "The dot product of two vectors v = 〈 a , b 〉 v = 〈 a , b 〉 and u = 〈 c , d 〉 u = 〈 c , d 〉 is the sum of the product of the horizontal components and the product of the vertical components.",
+      "text_zh": "The 点积 of two 向量 v = 〈 a , b 〉 v = 〈 a , b 〉 and u = 〈 c , d 〉 u = 〈 c , d 〉 is the 和 of the 积 of the 水平 分量 and the 积 of the 竖直 分量."
+    },
+    {
+      "id": "blk-00105",
+      "tag": "p",
+      "en": "<p id=\"                  \">To find the angle between the two vectors, use the formula below.</p>",
+      "zh": "<p id=\"                  \">To 求 the 角 在……之间 the two 向量, 使用 the 公式 如下.</p>",
+      "text_en": "To find the angle between the two vectors, use the formula below.",
+      "text_zh": "To 求 the 角 在……之间 the two 向量, 使用 the 公式 如下."
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Dot Product of Two Vectors</h4>",
+      "zh": "<h4 data-type=\"     \">求两个向量的点积</h4>",
+      "text_en": "Finding the Dot Product of Two Vectors",
+      "text_zh": "求两个向量的点积"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Dot Product of Two Vectors and the Angle between Them</h4>",
+      "zh": "<h4 data-type=\"     \">求两个向量的点积及夹角</h4>",
+      "text_en": "Finding the Dot Product of Two Vectors and the Angle between Them",
+      "text_zh": "求两个向量的点积及夹角"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Angle between Two Vectors</h4>",
+      "zh": "<h4 data-type=\"     \">求两个向量的夹角</h4>",
+      "text_en": "Finding the Angle between Two Vectors",
+      "text_zh": "求两个向量的夹角"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding Ground Speed and Bearing Using Vectors</h4>",
+      "zh": "<h4 data-type=\"     \">用向量求地速与航向</h4>",
+      "text_en": "Finding Ground Speed and Bearing Using Vectors",
+      "text_zh": "用向量求地速与航向"
+    },
+    {
+      "id": "blk-00106",
+      "tag": "p",
+      "en": "<p id=\"                  \">We now have the tools to solve the problem we introduced in the opening of the section.</p>",
+      "zh": "<p id=\"                  \">We 现在 have the tools to 解 the 问题 we introduced in the opening of the section.</p>",
+      "text_en": "We now have the tools to solve the problem we introduced in the opening of the section.",
+      "text_zh": "We 现在 have the tools to 解 the 问题 we introduced in the opening of the section."
+    },
+    {
+      "id": "blk-00107",
+      "tag": "p",
+      "en": "<p id=\"                  \">An airplane is flying at an airspeed of 200 miles per hour headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 miles per hour. What are the ground speed and actual bearing of the plane? See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 19</a>.</p>",
+      "zh": "<p id=\"                  \">An airplane is flying at an 空速 of 200 英里 每 小时 headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 英里 每 小时. What are the 地速 and actual bearing of the 平面? See <a href=\"                             \" class=\"                     \" aria-label=\"              \">Figure 19</a>.</p>",
+      "text_en": "An airplane is flying at an airspeed of 200 miles per hour headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 miles per hour. What are the ground speed and actual bearing of the plane? See Figure 19 .",
+      "text_zh": "An airplane is flying at an 空速 of 200 英里 每 小时 headed on a SE bearing of 140°. A north wind (from north to south) is blowing at 16.2 英里 每 小时. What are the 地速 and actual bearing of the 平面? See Figure 19 ."
+    },
+    {
+      "id": "blk-00108",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access these online resources for additional instruction and practice with vectors.</p>",
+      "zh": "<p id=\"                  \">访问以下在线资源，获得向量的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with vectors.",
+      "text_zh": "访问以下在线资源，获得向量的更多讲解与练习。"
+    },
+    {
+      "id": "blk-00109",
+      "tag": "ul",
+      "en": "<ul id=\"                  \">\n<li><a href=\"                                   \" target=\"      \" rel=\"                 \" aria-label=\"                             \">Introduction to Vectors</a></li>\n<li><a href=\"                                      \" target=\"      \" rel=\"                 \" aria-label=\"                       \">Vector Operations</a></li>\n<li><a href=\"                                 \" target=\"      \" rel=\"                 \" aria-label=\"                     \">The Unit Vector</a></li></ul>",
+      "zh": "<ul id=\"                  \">\n<li><a href=\"                                   \" target=\"      \" rel=\"                 \" aria-label=\"                             \">向量导论</a></li>\n<li><a href=\"                                      \" target=\"      \" rel=\"                 \" aria-label=\"                       \">向量运算</a></li>\n<li><a href=\"                                 \" target=\"      \" rel=\"                 \" aria-label=\"                     \">单位向量</a></li></ul>",
+      "text_en": "Introduction to Vectors Vector Operations The Unit Vector",
+      "text_zh": "向量导论 向量运算 单位向量"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">10.8 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"              \">\n  <span class=\"       \">10.8 Section 习题</span></h3>",
+      "text_en": "10.8 Section Exercises",
+      "text_zh": "10.8 Section 习题"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4 data-type=\"     \">口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4 data-type=\"     \">代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00110",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, determine whether the two vectors<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>and<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>are equal, where<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>has an initial point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>1</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>1</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span> and a terminal point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span> and <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></annotation-xml></semantics></math></span> </strong> has an initial point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>3</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>3</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span> and a terminal point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>4</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>4</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，判断两个向量<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>and<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>are 等于, where<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>u</mi></mstyle></mrow></annotation-xml></semantics></math></span> </strong>has an 起点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>1</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>1</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span> and a 终点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>2</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span> and <strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mstyle mathvariant=\"    \"><mi>v</mi></mstyle>\n</mrow><annotation-xml encoding=\"              \"><mstyle mathvariant=\"    \"><mi>v</mi></mstyle></annotation-xml></semantics></math></span> </strong> has an 起点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>3</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>3</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span> and a 终点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>4</mn>\n  </msub>\n  </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <msub>\n   <mi>P</mi>\n   <mn>4</mn>\n  </msub>\n  </mrow></annotation-xml></semantics></math></span>.</p>",
+      "text_en": "For the following exercises, determine whether the two vectors u u and v v are equal, where u u has an initial point P 1 P 1 and a terminal point P 2 P 2 and v v has an initial point P 3 P 3 and a terminal point P 4 P 4 .",
+      "text_zh": "对于下列练习，判断两个向量 u u and v v are 等于, where u u has an 起点 P 1 P 1 and a 终点 P 2 P 2 and v v has an 起点 P 3 P 3 and a 终点 P 4 P 4 ."
+    },
+    {
+      "id": "blk-00111",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the vectors <strong><em data-effect=\"       \">u</em></strong> = <strong><em data-effect=\"       \">i</em></strong> + 5<strong><em data-effect=\"       \">j</em></strong>, <strong><em data-effect=\"       \">v</em></strong> = −2<strong><em data-effect=\"       \">i</em></strong>− 3<strong><em data-effect=\"       \">j</em></strong>,  and <strong><em data-effect=\"       \">w</em></strong> = 4<strong><em data-effect=\"       \">i</em></strong> − <strong><em data-effect=\"       \">j</em></strong>.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，使用向量 <strong><em data-effect=\"       \">u</em></strong> = <strong><em data-effect=\"       \">i</em></strong> + 5<strong><em data-effect=\"       \">j</em></strong>, <strong><em data-effect=\"       \">v</em></strong> = −2<strong><em data-effect=\"       \">i</em></strong>− 3<strong><em data-effect=\"       \">j</em></strong>,  and <strong><em data-effect=\"       \">w</em></strong> = 4<strong><em data-effect=\"       \">i</em></strong> − <strong><em data-effect=\"       \">j</em></strong>.</p>",
+      "text_en": "For the following exercises, use the vectors u = i + 5 j , v = −2 i − 3 j , and w = 4 i − j .",
+      "text_zh": "对于下列练习，使用向量 u = i + 5 j , v = −2 i − 3 j , and w = 4 i − j ."
+    },
+    {
+      "id": "blk-00112",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the given vectors to compute <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, <strong><em data-effect=\"       \">u</em></strong> − <strong><em data-effect=\"       \">v</em></strong>, and 2<strong><em data-effect=\"       \">u</em></strong> − 3<strong><em data-effect=\"       \">v</em></strong>.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，用给定向量计算 <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, <strong><em data-effect=\"       \">u</em></strong> − <strong><em data-effect=\"       \">v</em></strong>, and 2<strong><em data-effect=\"       \">u</em></strong> − 3<strong><em data-effect=\"       \">v</em></strong>.</p>",
+      "text_en": "For the following exercises, use the given vectors to compute u + v , u − v , and 2 u − 3 v .",
+      "text_zh": "对于下列练习，用给定向量计算 u + v , u − v , and 2 u − 3 v ."
+    },
+    {
+      "id": "blk-00113",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find a unit vector in the same direction as the given vector.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，求与给定向量同方向的单位向量。</p>",
+      "text_en": "For the following exercises, find a unit vector in the same direction as the given vector.",
+      "text_zh": "对于下列练习，求与给定向量同方向的单位向量。"
+    },
+    {
+      "id": "blk-00114",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the magnitude and direction of the vector, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>0</mn><mo>≤</mo><mi>θ</mi><mo>&lt;</mo><mn>2</mn><mi>π</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>0</mn><mo>≤</mo><mi>θ</mi><mo>&lt;</mo><mn>2</mn><mi>π</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">对于下列练习，求向量的模与方向, <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mn>0</mn><mo>≤</mo><mi>θ</mi><mo>&lt;</mo><mn>2</mn><mi>π</mi><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mn>0</mn><mo>≤</mo><mi>θ</mi><mo>&lt;</mo><mn>2</mn><mi>π</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "For the following exercises, find the magnitude and direction of the vector, 0 ≤ θ &lt; 2 π . 0 ≤ θ &lt; 2 π .",
+      "text_zh": "对于下列练习，求向量的模与方向, 0 ≤ θ &lt; 2 π . 0 ≤ θ &lt; 2 π ."
+    },
+    {
+      "id": "blk-00065",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Graphical</h4>",
+      "zh": "<h4 data-type=\"     \">图形题</h4>",
+      "text_en": "Graphical",
+      "text_zh": "图形题"
+    },
+    {
+      "id": "blk-00115",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, given<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math></span> </strong>draw<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> </strong>3<strong><em data-effect=\"       \">v</em></strong> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">对于下列练习, 给定<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo></mrow></annotation-xml></semantics></math></span> </strong>画出<strong> <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> </strong>3<strong><em data-effect=\"       \">v</em></strong> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>.</mo></mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mstyle mathvariant=\"    \"><mi>v</mi></mstyle><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "For the following exercises, given v , v , draw v , v , 3 v and 1 2 v . 1 2 v .",
+      "text_zh": "对于下列练习, 给定 v , v , 画出 v , v , 3 v and 1 2 v . 1 2 v ."
+    },
+    {
+      "id": "blk-00116",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the vectors shown to sketch <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, <strong><em data-effect=\"       \">u</em></strong> − <strong><em data-effect=\"       \">v</em></strong>, and 2<strong><em data-effect=\"       \">u</em></strong>.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，用图示向量草绘 <strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>, <strong><em data-effect=\"       \">u</em></strong> − <strong><em data-effect=\"       \">v</em></strong>, and 2<strong><em data-effect=\"       \">u</em></strong>.</p>",
+      "text_en": "For the following exercises, use the vectors shown to sketch u + v , u − v , and 2 u .",
+      "text_zh": "对于下列练习，用图示向量草绘 u + v , u − v , and 2 u ."
+    },
+    {
+      "id": "blk-00117",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the vectors shown to sketch 2<strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，用图示向量草绘 2<strong><em data-effect=\"       \">u</em></strong> + <strong><em data-effect=\"       \">v</em></strong>.</p>",
+      "text_en": "For the following exercises, use the vectors shown to sketch 2 u + v .",
+      "text_zh": "对于下列练习，用图示向量草绘 2 u + v ."
+    },
+    {
+      "id": "blk-00118",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the vectors shown to sketch <strong><em data-effect=\"       \">u</em></strong> − 3<strong><em data-effect=\"       \">v</em></strong>.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，用图示向量草绘 <strong><em data-effect=\"       \">u</em></strong> − 3<strong><em data-effect=\"       \">v</em></strong>.</p>",
+      "text_en": "For the following exercises, use the vectors shown to sketch u − 3 v .",
+      "text_zh": "对于下列练习，用图示向量草绘 u − 3 v ."
+    },
+    {
+      "id": "blk-00119",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, write the vector shown in component form.</p>",
+      "zh": "<p id=\"                  \">对于下列练习, 写出 the 向量 shown in 分量形式.</p>",
+      "text_en": "For the following exercises, write the vector shown in component form.",
+      "text_zh": "对于下列练习, 写出 the 向量 shown in 分量形式."
+    },
+    {
+      "id": "blk-00067",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4 data-type=\"     \">拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00120",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the given magnitude and direction in standard position, write the vector in component form.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，使用 the 给定 模 and 方向 in 标准位置, 写出 the 向量 in 分量形式.</p>",
+      "text_en": "For the following exercises, use the given magnitude and direction in standard position, write the vector in component form.",
+      "text_zh": "对于下列练习，使用 the 给定 模 and 方向 in 标准位置, 写出 the 向量 in 分量形式."
+    },
+    {
+      "id": "blk-00121",
+      "tag": "p",
+      "en": "<p id=\"                  \">A 60-pound box is resting on a ramp that is inclined 12°. Rounding to the nearest tenth,</p>",
+      "zh": "<p id=\"                  \">A 60-pound box is resting on a ramp that is inclined 12°. Rounding 保留到十分之一,</p>",
+      "text_en": "A 60-pound box is resting on a ramp that is inclined 12°. Rounding to the nearest tenth,",
+      "text_zh": "A 60-pound box is resting on a ramp that is inclined 12°. Rounding 保留到十分之一,"
+    },
+    {
+      "id": "blk-00122",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> Find the magnitude of the normal (perpendicular) component of the force.</li>\n<li><span class=\"     \">ⓑ</span> Find the magnitude of the component of the force that is parallel to the ramp.</li></ol>",
+      "zh": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> 求 the 模 of the normal (perpendicular) 分量 of the force.</li>\n<li><span class=\"     \">ⓑ</span> 求 the 模 of the 分量 of the force that is parallel to the ramp.</li></ol>",
+      "text_en": "ⓐ Find the magnitude of the normal (perpendicular) component of the force. ⓑ Find the magnitude of the component of the force that is parallel to the ramp.",
+      "text_zh": "ⓐ 求 the 模 of the normal (perpendicular) 分量 of the force. ⓑ 求 the 模 of the 分量 of the force that is parallel to the ramp."
+    },
+    {
+      "id": "blk-00123",
+      "tag": "p",
+      "en": "<p id=\"                  \">A 25-pound box is resting on a ramp that is inclined 8°. Rounding to the nearest tenth,</p>",
+      "zh": "<p id=\"                  \">A 25-pound box is resting on a ramp that is inclined 8°. Rounding 保留到十分之一,</p>",
+      "text_en": "A 25-pound box is resting on a ramp that is inclined 8°. Rounding to the nearest tenth,",
+      "text_zh": "A 25-pound box is resting on a ramp that is inclined 8°. Rounding 保留到十分之一,"
+    },
+    {
+      "id": "blk-00124",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> Find the magnitude of the normal (perpendicular) component of the force.</li>\n<li><span class=\"     \">ⓑ</span> Find the magnitude of the component of the force that is parallel to the ramp.</li></ol>",
+      "zh": "<ol id=\"                  \" type=\" \" class=\"       \">\n<li><span class=\"     \">ⓐ</span> 求 the 模 of the normal (perpendicular) 分量 of the force.</li>\n<li><span class=\"     \">ⓑ</span> 求 the 模 of the 分量 of the force that is parallel to the ramp.</li></ol>",
+      "text_en": "ⓐ Find the magnitude of the normal (perpendicular) component of the force. ⓑ Find the magnitude of the component of the force that is parallel to the ramp.",
+      "text_zh": "ⓐ 求 the 模 of the normal (perpendicular) 分量 of the force. ⓑ 求 the 模 of the 分量 of the force that is parallel to the ramp."
+    },
+    {
+      "id": "blk-00069",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Real-World Applications</h4>",
+      "zh": "<h4 data-type=\"     \">实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    }
+  ]
+}

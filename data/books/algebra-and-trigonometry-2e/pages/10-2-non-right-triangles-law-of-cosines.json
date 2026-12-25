@@ -1,0 +1,527 @@
+{
+  "book": "algebra-and-trigonometry-2e",
+  "slug": "10-2-non-right-triangles-law-of-cosines",
+  "title": {
+    "en": "10.2 Non-right Triangles: Law of Cosines",
+    "zh": "10.2 非直角三角形：余弦定理"
+  },
+  "chapter": "",
+  "chapter_title": "10 Further Applications of Trigonometry",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-2-non-right-triangles-law-of-cosines",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-10-2-non-right-triangles-law-of-cosines",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">10.2 Non-right Triangles: Law of Cosines</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">10.2 非直角三角形：余弦定理</span></h2>",
+      "text_en": " 10.2 Non-right Triangles: Law of Cosines",
+      "text_zh": "10.2 非直角三角形：余弦定理"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "abstract-2",
+      "tag": "ul",
+      "en": "<ul><li>Use the Law of Cosines to solve oblique triangles.</li><li>Solve applied problems using the Law of Cosines.</li><li>Use Heron’s formula to ﬁnd the area of a triangle.</li></ul>",
+      "zh": "<ul><li>用余弦定理解斜三角形。</li><li>用余弦定理解应用题。</li><li>用海伦公式求三角形面积。</li></ul>",
+      "text_en": "Use the Law of Cosines to solve oblique triangles. Solve applied problems using the Law of Cosines. Use Heron’s formula to ﬁnd the area of a triangle.",
+      "text_zh": "用余弦定理解斜三角形。 用余弦定理解应用题。 用海伦公式求三角形面积。"
+    },
+    {
+      "id": "                                                                ",
+      "tag": "h2",
+      "en": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">10.2</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">Non-right Triangles: Law of Cosines</span></h2>",
+      "zh": "<h2 data-type=\"              \" id=\"                                                                \" data-rex-keep=\"    \"><span class=\"         \">10.2</span>\n<span class=\"          \"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"       \">非直角三角形: 余弦定理</span></h2>",
+      "text_en": "10.2 Non-right Triangles: Law of Cosines",
+      "text_zh": "10.2 非直角三角形: 余弦定理"
+    },
+    {
+      "id": "          ",
+      "tag": "p",
+      "en": "<p id=\"          \">In this section, you will:</p>",
+      "zh": "<p id=\"          \">在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00035",
+      "tag": "ul",
+      "en": "<ul id=\"          \">\n<li>Use the Law of Cosines to solve oblique triangles.</li>\n<li>Solve applied problems using the Law of Cosines.</li>\n<li>Use Heron’s formula to ﬁnd the area of a triangle.</li></ul>",
+      "zh": "<ul id=\"          \">\n<li>用余弦定理解斜三角形。</li>\n<li>用余弦定理解应用题。</li>\n<li>用海伦公式求三角形面积。</li></ul>",
+      "text_en": "Use the Law of Cosines to solve oblique triangles. Solve applied problems using the Law of Cosines. Use Heron’s formula to ﬁnd the area of a triangle.",
+      "text_zh": "用余弦定理解斜三角形。 用余弦定理解应用题。 用海伦公式求三角形面积。"
+    },
+    {
+      "id": "                  ",
+      "tag": "p",
+      "en": "<p id=\"                  \">Suppose a boat leaves port, travels 10 miles, turns 20 degrees, and travels another 8 miles as shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 1</a>. How far from port is the boat?</p>",
+      "zh": "<p id=\"                  \">假设 a boat leaves port, travels 10 英里, turns 20 度, and travels 另一 8 英里 as shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 1</a>. How far from port is the boat?</p>",
+      "text_en": "Suppose a boat leaves port, travels 10 miles, turns 20 degrees, and travels another 8 miles as shown in Figure 1 . How far from port is the boat?",
+      "text_zh": "假设 a boat leaves port, travels 10 英里, turns 20 度, and travels 另一 8 英里 as shown in Figure 1 . How far from port is the boat?"
+    },
+    {
+      "id": "blk-00036",
+      "tag": "p",
+      "en": "<p id=\"                  \">Unfortunately, while the Law of Sines enables us to address many non-right triangle cases, it does not help us with triangles where the known angle is between two known sides, a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">SAS (side-angle-side) triangle</span>, or when all three sides are known, but no angles are known, a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">SSS (side-side-side) triangle</span>. In this section, we will investigate another tool for solving oblique triangles described by these last two cases.</p>",
+      "zh": "<p id=\"                  \">Unfortunately, 当……时 the 正弦定理 enables us to address many 非直角三角形 cases, it does not help us with 三角形 where the 已知 角 is 在……之间 two 已知 端, a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">SAS（边角边） 三角形</span>, or when all three 端 are 已知, but no 角 are 已知, a <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">SSS（边边边） 三角形</span>. 在本节中，我们将 investigate 另一 tool for 解 斜 三角形 described by 这些 last two cases.</p>",
+      "text_en": "Unfortunately, while the Law of Sines enables us to address many non-right triangle cases, it does not help us with triangles where the known angle is between two known sides, a SAS (side-angle-side) triangle , or when all three sides are known, but no angles are known, a SSS (side-side-side) triangle . In this section, we will investigate another tool for solving oblique triangles described by these last two cases.",
+      "text_zh": "Unfortunately, 当……时 the 正弦定理 enables us to address many 非直角三角形 cases, it does not help us with 三角形 where the 已知 角 is 在……之间 two 已知 端, a SAS（边角边） 三角形 , or when all three 端 are 已知, but no 角 are 已知, a SSS（边边边） 三角形 . 在本节中，我们将 investigate 另一 tool for 解 斜 三角形 described by 这些 last two cases."
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using the Law of Cosines to Solve Oblique Triangles</h3>",
+      "zh": "<h3 data-type=\"     \">用余弦定理解斜三角形</h3>",
+      "text_en": "Using the Law of Cosines to Solve Oblique Triangles",
+      "text_zh": "用余弦定理解斜三角形"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "p",
+      "en": "<p id=\"                  \">The tool we need to solve the problem of the boat’s distance from the port is the <strong>Law of Cosines</strong>, which defines the relationship among angle measurements and side lengths in oblique triangles. Three formulas make up the Law of Cosines. At first glance, the formulas may appear complicated because they include many variables. However, once the pattern is understood, the Law of Cosines is easier to work with than most formulas at this mathematical level.</p>",
+      "zh": "<p id=\"                  \">The tool we need to 解 the 问题 of the boat’s 距离 from the port is the <strong>余弦定理</strong>, which defines the relationship 在……之中 角 度量 and 端 lengths in 斜 三角形. Three 公式 列出 up the 余弦定理. At 第一个 glance, the 公式 may appear 复杂 因为 they include many 变量. 然而, once the pattern is understood, the 余弦定理 is easier to work with than most 公式 at this mathematical level.</p>",
+      "text_en": "The tool we need to solve the problem of the boat’s distance from the port is the Law of Cosines , which defines the relationship among angle measurements and side lengths in oblique triangles. Three formulas make up the Law of Cosines. At first glance, the formulas may appear complicated because they include many variables. However, once the pattern is understood, the Law of Cosines is easier to work with than most formulas at this mathematical level.",
+      "text_zh": "The tool we need to 解 the 问题 of the boat’s 距离 from the port is the 余弦定理 , which defines the relationship 在……之中 角 度量 and 端 lengths in 斜 三角形. Three 公式 列出 up the 余弦定理. At 第一个 glance, the 公式 may appear 复杂 因为 they include many 变量. 然而, once the pattern is understood, the 余弦定理 is easier to work with than most 公式 at this mathematical level."
+    },
+    {
+      "id": "blk-00038",
+      "tag": "p",
+      "en": "<p id=\"                  \">Understanding how the Law of Cosines is derived will be helpful in using the formulas. The derivation begins with the <span data-type=\"    \" id=\"          \" group-by=\" \">Generalized Pythagorean Theorem</span>, which is an extension of the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Pythagorean Theorem</span> to non-right triangles. Here is how it works: An arbitrary non-right triangle <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>A</mi><mi>B</mi><mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>A</mi><mi>B</mi><mi>C</mi></mrow></annotation-xml></semantics></math></span> is placed in the coordinate plane with vertex <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>A</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>A</mi></mrow></annotation-xml></semantics></math></span> at the origin, side <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>c</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>c</mi></mrow></annotation-xml></semantics></math></span> drawn along the <em data-effect=\"       \">x</em>-axis, and vertex <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>C</mi></mrow></annotation-xml></semantics></math></span> located at some point <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n          <mo>)</mo></mrow></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n          <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> in the plane, as illustrated in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 2</a>. Generally, triangles exist anywhere in the plane, but for this explanation we will place the triangle as noted.</p>",
+      "zh": "<p id=\"                  \">Understanding how the 余弦定理 is derived will be helpful in 使用 the 公式. The derivation begins with the <span data-type=\"    \" id=\"          \" group-by=\" \">广义勾股定理</span>, which is an extension of the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">勾股定理</span> to 非直角三角形. 这里 is how it works: An arbitrary 非直角三角形 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>A</mi><mi>B</mi><mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>A</mi><mi>B</mi><mi>C</mi></mrow></annotation-xml></semantics></math></span> is placed in the 坐标 平面 with vertex <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>A</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>A</mi></mrow></annotation-xml></semantics></math></span> at the 原点, 端 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>c</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>c</mi></mrow></annotation-xml></semantics></math></span> drawn 沿 the <em data-effect=\"       \">x</em>-轴, and vertex <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>C</mi></mrow></annotation-xml></semantics></math></span> located at some 点 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n          <mo>)</mo></mrow></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>,</mo><mi>y</mi></mrow>\n          <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> in the 平面, as illustrated in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 2</a>. Generally, 三角形 exist anywhere in the 平面, but for this explanation we will 位 the 三角形 as noted.</p>",
+      "text_en": "Understanding how the Law of Cosines is derived will be helpful in using the formulas. The derivation begins with the Generalized Pythagorean Theorem , which is an extension of the Pythagorean Theorem to non-right triangles. Here is how it works: An arbitrary non-right triangle A B C A B C is placed in the coordinate plane with vertex A A at the origin, side c c drawn along the x -axis, and vertex C C located at some point ( x , y ) ( x , y ) in the plane, as illustrated in Figure 2 . Generally, triangles exist anywhere in the plane, but for this explanation we will place the triangle as noted.",
+      "text_zh": "Understanding how the 余弦定理 is derived will be helpful in 使用 the 公式. The derivation begins with the 广义勾股定理 , which is an extension of the 勾股定理 to 非直角三角形. 这里 is how it works: An arbitrary 非直角三角形 A B C A B C is placed in the 坐标 平面 with vertex A A at the 原点, 端 c c drawn 沿 the x -轴, and vertex C C located at some 点 ( x , y ) ( x , y ) in the 平面, as illustrated in Figure 2 . Generally, 三角形 exist anywhere in the 平面, but for this explanation we will 位 the 三角形 as noted."
+    },
+    {
+      "id": "blk-00039",
+      "tag": "p",
+      "en": "<p id=\"                  \">We can drop a perpendicular from <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>C</mi></mrow></annotation-xml></semantics></math></span> to the <em data-effect=\"       \">x-</em>axis (this is the altitude or height). Recalling the basic <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">trigonometric identities</span>, we know that</p>",
+      "zh": "<p id=\"                  \">We can drop a perpendicular from <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>C</mi></mrow></annotation-xml></semantics></math></span> to the <em data-effect=\"       \">x-</em>轴 (this is the 高线 or 高度). Recalling the 基本 <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">三角 恒等式</span>, we know that</p>",
+      "text_en": "We can drop a perpendicular from C C to the x- axis (this is the altitude or height). Recalling the basic trigonometric identities , we know that",
+      "text_zh": "We can drop a perpendicular from C C to the x- 轴 (this is the 高线 or 高度). Recalling the 基本 三角 恒等式 , we know that"
+    },
+    {
+      "id": "blk-00040",
+      "tag": "p",
+      "en": "<p id=\"                  \">In terms of <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow><mi>θ</mi><mo>,</mo><mspace width=\"     \"></mspace><mi>x</mi><mo>=</mo><mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow><mi>θ</mi><mo>,</mo><mspace width=\"     \"></mspace><mi>x</mi><mo>=</mo><mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi><mo>=</mo><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> \n The <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo></mrow></annotation-xml></semantics></math></span> point located at <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>C</mi></mrow></annotation-xml></semantics></math></span> has coordinates <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow><mo>(</mo>\n            <mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mo>(</mo>\n            <mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>\n          <span class=\"               \"><math display=\"      \"><semantics><mrow><mrow><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n          <mrow><mo>)</mo></mrow><mo>.</mo></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n          <mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> Using the side <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>−</mo><mi>c</mi></mrow>\n          <mo>)</mo></mrow></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>−</mo><mi>c</mi></mrow>\n          <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> as one leg of a right triangle and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>y</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>y</mi></mrow></annotation-xml></semantics></math></span> as the second leg, we can find the length of hypotenuse <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>a</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>a</mi></mrow></annotation-xml></semantics></math></span> using the Pythagorean Theorem. Thus,</p>",
+      "zh": "<p id=\"                  \">用……表示 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow><mi>θ</mi><mo>,</mo><mspace width=\"     \"></mspace><mi>x</mi><mo>=</mo><mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow><mi>θ</mi><mo>,</mo><mspace width=\"     \"></mspace><mi>x</mi><mo>=</mo><mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>y</mi><mo>=</mo><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>y</mi><mo>=</mo><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> \n The <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mo stretchy=\"     \">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"     \">)</mo></mrow></annotation-xml></semantics></math></span> 点 located at <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>C</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>C</mi></mrow></annotation-xml></semantics></math></span> has 坐标 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow><mo>(</mo>\n            <mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>,</mo></mrow></mrow><annotation-xml encoding=\"              \"><mrow><mo>(</mo>\n            <mi>b</mi><mi>cos</mi><mspace width=\"     \"></mspace><mi>θ</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>\n          <span class=\"               \"><math display=\"      \"><semantics><mrow><mrow><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n          <mrow><mo>)</mo></mrow><mo>.</mo></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow><mi>b</mi><mi>sin</mi><mspace width=\"     \"></mspace><mi>θ</mi>\n          <mrow><mo>)</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> 使用 the 端 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>−</mo><mi>c</mi></mrow>\n          <mo>)</mo></mrow></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mrow><mo>(</mo>\n          <mrow>\n            <mi>x</mi><mo>−</mo><mi>c</mi></mrow>\n          <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> as one leg of a 直角三角形 and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>y</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>y</mi></mrow></annotation-xml></semantics></math></span> as the 第二个 leg, we can 求 the 长度 of 斜边 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n      <mrow>\n        <mi>a</mi></mrow>\n    </mrow><annotation-xml encoding=\"              \"><mrow>\n        <mi>a</mi></mrow></annotation-xml></semantics></math></span> 使用 the 勾股定理. 因此,</p>",
+      "text_en": "In terms of θ , x = b cos θ θ , x = b cos θ and y = b sin θ . y = b sin θ . The ( x , y ) ( x , y ) point located at C C has coordinates ( b cos θ , ( b cos θ , b sin θ ) . b sin θ ) . Using the side ( x − c ) ( x − c ) as one leg of a right triangle and y y as the second leg, we can find the length of hypotenuse a a using the Pythagorean Theorem. Thus,",
+      "text_zh": "用……表示 θ , x = b cos θ θ , x = b cos θ and y = b sin θ . y = b sin θ . The ( x , y ) ( x , y ) 点 located at C C has 坐标 ( b cos θ , ( b cos θ , b sin θ ) . b sin θ ) . 使用 the 端 ( x − c ) ( x − c ) as one leg of a 直角三角形 and y y as the 第二个 leg, we can 求 the 长度 of 斜边 a a 使用 the 勾股定理. 因此,"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "p",
+      "en": "<p id=\"                  \">The formula derived is one of the three equations of the Law of Cosines. The other equations are found in a similar fashion.</p>",
+      "zh": "<p id=\"                  \">The 公式 derived is one of the three 方程 of the 余弦定理. The other 方程 are found in a 相似 fashion.</p>",
+      "text_en": "The formula derived is one of the three equations of the Law of Cosines. The other equations are found in a similar fashion.",
+      "text_zh": "The 公式 derived is one of the three 方程 of the 余弦定理. The other 方程 are found in a 相似 fashion."
+    },
+    {
+      "id": "blk-00042",
+      "tag": "p",
+      "en": "<p id=\"                  \">Keep in mind that it is always helpful to sketch the triangle when solving for angles or sides. In a real-world scenario, try to draw a diagram of the situation. As more information emerges, the diagram may have to be altered. Make those alterations to the diagram and, in the end, the problem will be easier to solve.</p>",
+      "zh": "<p id=\"                  \">Keep in mind that it is always helpful to 草绘 the 三角形 when 解 for 角 or 端. In a 实际 scenario, try to 画出 a diagram of the situation. As more information emerges, the diagram may have to be altered. 列出 那些 alterations to the diagram and, in the end, the 问题 will be easier to 解.</p>",
+      "text_en": "Keep in mind that it is always helpful to sketch the triangle when solving for angles or sides. In a real-world scenario, try to draw a diagram of the situation. As more information emerges, the diagram may have to be altered. Make those alterations to the diagram and, in the end, the problem will be easier to solve.",
+      "text_zh": "Keep in mind that it is always helpful to 草绘 the 三角形 when 解 for 角 or 端. In a 实际 scenario, try to 画出 a diagram of the situation. As more information emerges, the diagram may have to be altered. 列出 那些 alterations to the diagram and, in the end, the 问题 will be easier to 解."
+    },
+    {
+      "id": "blk-00043",
+      "tag": "p",
+      "en": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \">Law of Cosines</span> states that the square of any side of a triangle is equal to the sum of the squares of the other two sides minus twice the product of the other two sides and the cosine of the included angle. For triangles labeled as in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 3</a>, with angles <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>α</mi><mo>,</mo><mi>β</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>α</mi><mo>,</mo><mi>β</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>  and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>γ</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>γ</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>  and opposite corresponding sides <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>  and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>c</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>c</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> respectively, the Law of Cosines is given as three equations.</p>",
+      "zh": "<p id=\"                  \">The <span data-type=\"    \" id=\"          \" group-by=\" \">余弦定理</span> states that the 平方 of any 端 of a 三角形 is 等于 to the 和 of the 平方 of the other two 端 minus twice the 积 of the other two 端 and the 余弦 of the 包括 角. For 三角形 labeled as in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 3</a>, with 角 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>α</mi><mo>,</mo><mi>β</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>α</mi><mo>,</mo><mi>β</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>  and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>γ</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>γ</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>  and 相反 corresponding 端 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span>  and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>c</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>c</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> respectively, the 余弦定理 is 给定 as three 方程.</p>",
+      "text_en": "The Law of Cosines states that the square of any side of a triangle is equal to the sum of the squares of the other two sides minus twice the product of the other two sides and the cosine of the included angle. For triangles labeled as in Figure 3 , with angles α , β , α , β , and γ , γ , and opposite corresponding sides a , b , a , b , and c , c , respectively, the Law of Cosines is given as three equations.",
+      "text_zh": "The 余弦定理 states that the 平方 of any 端 of a 三角形 is 等于 to the 和 of the 平方 of the other two 端 minus twice the 积 of the other two 端 and the 余弦 of the 包括 角. For 三角形 labeled as in Figure 3 , with 角 α , β , α , β , and γ , γ , and 相反 corresponding 端 a , b , a , b , and c , c , respectively, the 余弦定理 is 给定 as three 方程."
+    },
+    {
+      "id": "blk-00044",
+      "tag": "p",
+      "en": "<p id=\"                  \">To solve for a missing side measurement, the corresponding opposite angle measure is needed.</p>",
+      "zh": "<p id=\"                  \">To 解 for a 未知 端 measurement, the corresponding 相反 角 度量 is needed.</p>",
+      "text_en": "To solve for a missing side measurement, the corresponding opposite angle measure is needed.",
+      "text_zh": "To 解 for a 未知 端 measurement, the corresponding 相反 角 度量 is needed."
+    },
+    {
+      "id": "blk-00045",
+      "tag": "p",
+      "en": "<p id=\"                  \">When solving for an angle, the corresponding opposite side measure is needed. We can use another version of the Law of Cosines to solve for an angle.</p>",
+      "zh": "<p id=\"                  \">When 解 for an 角, the corresponding 相反 端 度量 is needed. We can 使用 另一 version of the 余弦定理 to 解 for an 角.</p>",
+      "text_en": "When solving for an angle, the corresponding opposite side measure is needed. We can use another version of the Law of Cosines to solve for an angle.",
+      "text_zh": "When 解 for an 角, the corresponding 相反 端 度量 is needed. We can 使用 另一 version of the 余弦定理 to 解 for an 角."
+    },
+    {
+      "id": "blk-00046",
+      "tag": "p",
+      "en": "<p id=\"                  \"><strong>Given two sides and the angle between them (SAS), find the measures of the remaining side and angles of a triangle.</strong></p>",
+      "zh": "<p id=\"                  \"><strong>给定 two 端 and the 角 在……之间 它们 (SAS), 求 the measures of the 其余 端 and 角 of a 三角形.</strong></p>",
+      "text_en": "Given two sides and the angle between them (SAS), find the measures of the remaining side and angles of a triangle.",
+      "text_zh": "给定 two 端 and the 角 在……之间 它们 (SAS), 求 the measures of the 其余 端 and 角 of a 三角形."
+    },
+    {
+      "id": "blk-00047",
+      "tag": "ol",
+      "en": "<ol id=\"                  \" type=\" \">\n      <li>Sketch the triangle. Identify the measures of the known sides and angles. Use variables to represent the measures of the unknown sides and angles.</li>\n    <li>Apply the Law of Cosines to find the length of the unknown side or angle.</li>\n    <li>Apply the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Law of Sines</span> or Cosines to find the measure of a second angle.</li>\n    <li>Compute the measure of the remaining angle.</li></ol>",
+      "zh": "<ol id=\"                  \" type=\" \">\n      <li>草绘 the 三角形. 识别 the measures of the 已知 端 and 角. 使用 变量 to represent the measures of the 未知数 端 and 角.</li>\n    <li>Apply the 余弦定理 to 求 the 长度 of the 未知数 端 or 角.</li>\n    <li>Apply the <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">正弦定理</span> or 余弦 to 求 the 度量 of a 第二个 角.</li>\n    <li>Compute the 度量 of the 其余 角.</li></ol>",
+      "text_en": "Sketch the triangle. Identify the measures of the known sides and angles. Use variables to represent the measures of the unknown sides and angles. Apply the Law of Cosines to find the length of the unknown side or angle. Apply the Law of Sines or Cosines to find the measure of a second angle. Compute the measure of the remaining angle.",
+      "text_zh": "草绘 the 三角形. 识别 the measures of the 已知 端 and 角. 使用 变量 to represent the measures of the 未知数 端 and 角. Apply the 余弦定理 to 求 the 长度 of the 未知数 端 or 角. Apply the 正弦定理 or 余弦 to 求 the 度量 of a 第二个 角. Compute the 度量 of the 其余 角."
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Finding the Unknown Side and Angles of a SAS Triangle</h4>",
+      "zh": "<h4 data-type=\"     \">求边角边三角形的未知边与角</h4>",
+      "text_en": "Finding the Unknown Side and Angles of a SAS Triangle",
+      "text_zh": "求边角边三角形的未知边与角"
+    },
+    {
+      "id": "blk-00048",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the unknown side and angles of the triangle in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 4</a>.</p>",
+      "zh": "<p id=\"                  \">求 the 未知数 端 and 角 of the 三角形 in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 4</a>.</p>",
+      "text_en": "Find the unknown side and angles of the triangle in Figure 4 .",
+      "text_zh": "求 the 未知数 端 and 角 of the 三角形 in Figure 4 ."
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Solving for an Angle of a SSS Triangle</h4>",
+      "zh": "<h4 data-type=\"     \">求边边边三角形的角</h4>",
+      "text_en": "Solving for an Angle of a SSS Triangle",
+      "text_zh": "求边边边三角形的角"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"              \">\n  <span class=\"              \">Solution</span></h4>",
+      "zh": "<h4 data-type=\"              \">\n  <span class=\"              \">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "p",
+      "en": "<p id=\"                  \">For this example, we have no angles. We can solve for any angle using the Law of Cosines. To solve for angle <span class=\"               \"><math display=\"      \"><semantics><mrow>\n            <mrow>\n              <mi>α</mi><mo>,</mo></mrow>\n          </mrow><annotation-xml encoding=\"              \"><mrow>\n              <mi>α</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> we have</p>",
+      "zh": "<p id=\"                  \">For this example, we have no 角. We can 解 for any 角 使用 the 余弦定理. To 解 for 角 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n            <mrow>\n              <mi>α</mi><mo>,</mo></mrow>\n          </mrow><annotation-xml encoding=\"              \"><mrow>\n              <mi>α</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> we have</p>",
+      "text_en": "For this example, we have no angles. We can solve for any angle using the Law of Cosines. To solve for angle α , α , we have",
+      "text_zh": "For this example, we have no 角. We can 解 for any 角 使用 the 余弦定理. To 解 for 角 α , α , we have"
+    },
+    {
+      "id": "blk-00050",
+      "tag": "p",
+      "en": "<p id=\"                  \">See <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 5</a>.</p>",
+      "zh": "<p id=\"                  \">See <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 5</a>.</p>",
+      "text_en": "See Figure 5 .",
+      "text_zh": "See Figure 5 ."
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"                \"><span class=\"              \">Analysis </span></h4>",
+      "zh": "<h4 data-type=\"                \"><span class=\"              \">分析 </span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Solving Applied Problems Using the Law of Cosines</h3>",
+      "zh": "<h3 data-type=\"     \">用余弦定理解应用题</h3>",
+      "text_en": "Solving Applied Problems Using the Law of Cosines",
+      "text_zh": "用余弦定理解应用题"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "p",
+      "en": "<p id=\"                  \">Just as the Law of Sines provided the appropriate equations to solve a number of applications, the Law of Cosines is applicable to situations in which the given data fits the cosine models. We may see these in the fields of navigation, surveying, astronomy, and geometry, just to name a few.</p>",
+      "zh": "<p id=\"                  \">正如 as the 正弦定理 所给 the appropriate 方程 to 解 a 数 of 应用, the 余弦定理 is applicable to situations in which the 给定 data fits the 余弦 models. We may see 这些 in the fields of navigation, surveying, astronomy, and geometry, 正如 to name a few.</p>",
+      "text_en": "Just as the Law of Sines provided the appropriate equations to solve a number of applications, the Law of Cosines is applicable to situations in which the given data fits the cosine models. We may see these in the fields of navigation, surveying, astronomy, and geometry, just to name a few.",
+      "text_zh": "正如 as the 正弦定理 所给 the appropriate 方程 to 解 a 数 of 应用, the 余弦定理 is applicable to situations in which the 给定 data fits the 余弦 models. We may see 这些 in the fields of navigation, surveying, astronomy, and geometry, 正如 to name a few."
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using the Law of Cosines to Solve a Communication Problem</h4>",
+      "zh": "<h4 data-type=\"     \">用余弦定理解通信问题</h4>",
+      "text_en": "Using the Law of Cosines to Solve a Communication Problem",
+      "text_zh": "用余弦定理解通信问题"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Calculating Distance Traveled Using a SAS Triangle</h4>",
+      "zh": "<h4 data-type=\"     \">用边角边三角形计算行进距离</h4>",
+      "text_en": "Calculating Distance Traveled Using a SAS Triangle",
+      "text_zh": "用边角边三角形计算行进距离"
+    },
+    {
+      "id": "blk-00052",
+      "tag": "p",
+      "en": "<p id=\"                  \">Returning to our problem at the beginning of this section, suppose a boat leaves port, travels 10 miles, turns 20 degrees, and travels another 8 miles. How far from port is the boat? The diagram is repeated here in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 8</a>.</p>",
+      "zh": "<p id=\"                  \">Returning to our 问题 at the beginning of this section, 假设 a boat leaves port, travels 10 英里, turns 20 度, and travels 另一 8 英里. How far from port is the boat? The diagram is 重复 这里 in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 8</a>.</p>",
+      "text_en": "Returning to our problem at the beginning of this section, suppose a boat leaves port, travels 10 miles, turns 20 degrees, and travels another 8 miles. How far from port is the boat? The diagram is repeated here in Figure 8 .",
+      "text_zh": "Returning to our 问题 at the beginning of this section, 假设 a boat leaves port, travels 10 英里, turns 20 度, and travels 另一 8 英里. How far from port is the boat? The diagram is 重复 这里 in Figure 8 ."
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"     \">Using Heron’s Formula to Find the Area of a Triangle</h3>",
+      "zh": "<h3 data-type=\"     \">用海伦公式求三角形面积</h3>",
+      "text_en": "Using Heron’s Formula to Find the Area of a Triangle",
+      "text_zh": "用海伦公式求三角形面积"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "p",
+      "en": "<p id=\"                  \">We already learned how to find the area of an oblique triangle when we know two sides and an angle. We also know the formula to find the area of a triangle using the base and the height. When we know the three sides, however, we can use <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Heron’s formula</span> instead of finding the height. <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">Heron of Alexandria</span> was a geometer who lived during the first century A.D. He discovered a formula for finding the area of oblique triangles when three sides are known.</p>",
+      "zh": "<p id=\"                  \">We already learned how to 求 the 面积 of an 斜三角形 when we know two 端 and an 角. We also know the 公式 to 求 the 面积 of a 三角形 使用 the base and the 高度. When we know the three 端, 然而, we can 使用 <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">海伦公式</span> instead of 求 the 高度. <span data-type=\"    \" class=\"           \" id=\"          \" group-by=\" \">海伦 of Alexandria</span> was a geometer who lived during the 第一个 century A.D. 他 discovered a 公式 for 求 the 面积 of 斜 三角形 when three 端 are 已知.</p>",
+      "text_en": "We already learned how to find the area of an oblique triangle when we know two sides and an angle. We also know the formula to find the area of a triangle using the base and the height. When we know the three sides, however, we can use Heron’s formula instead of finding the height. Heron of Alexandria was a geometer who lived during the first century A.D. He discovered a formula for finding the area of oblique triangles when three sides are known.",
+      "text_zh": "We already learned how to 求 the 面积 of an 斜三角形 when we know two 端 and an 角. We also know the 公式 to 求 the 面积 of a 三角形 使用 the base and the 高度. When we know the three 端, 然而, we can 使用 海伦公式 instead of 求 the 高度. 海伦 of Alexandria was a geometer who lived during the 第一个 century A.D. 他 discovered a 公式 for 求 the 面积 of 斜 三角形 when three 端 are 已知."
+    },
+    {
+      "id": "blk-00054",
+      "tag": "p",
+      "en": "<p id=\"                  \">Heron’s formula finds the area of oblique triangles in which sides <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi><mtext>,</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi><mtext>,</mtext>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>c</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>c</mi></mrow></annotation-xml></semantics></math></span> are known.</p>",
+      "zh": "<p id=\"                  \">海伦公式 finds the 面积 of 斜 三角形 in which 端 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi><mtext>,</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>a</mi><mo>,</mo><mi>b</mi><mtext>,</mtext>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>c</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>c</mi></mrow></annotation-xml></semantics></math></span> are 已知.</p>",
+      "text_en": "Heron’s formula finds the area of oblique triangles in which sides a , b , a , b , and c c are known.",
+      "text_zh": "海伦公式 finds the 面积 of 斜 三角形 in which 端 a , b , a , b , and c c are 已知."
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Using Heron’s Formula to Find the Area of a Given Triangle</h4>",
+      "zh": "<h4 data-type=\"     \">用海伦公式求给定三角形的面积</h4>",
+      "text_en": "Using Heron’s Formula to Find the Area of a Given Triangle",
+      "text_zh": "用海伦公式求给定三角形的面积"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the area of the triangle in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 9</a> using Heron’s formula.</p>",
+      "zh": "<p id=\"                  \">求 the 面积 of the 三角形 in <a href=\"                                                        \" class=\"                     \" aria-label=\"             \">Figure 9</a> 使用 海伦公式.</p>",
+      "text_en": "Find the area of the triangle in Figure 9 using Heron’s formula.",
+      "text_zh": "求 the 面积 of the 三角形 in Figure 9 使用 海伦公式."
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Applying Heron’s Formula to a Real-World Problem</h4>",
+      "zh": "<h4 data-type=\"     \">将海伦公式应用于实际问题</h4>",
+      "text_en": "Applying Heron’s Formula to a Real-World Problem",
+      "text_zh": "将海伦公式应用于实际问题"
+    },
+    {
+      "id": "blk-00056",
+      "tag": "p",
+      "en": "<p id=\"                  \">A Chicago city developer wants to construct a building consisting of artist’s lofts on a triangular lot bordered by Rush Street, Wabash Avenue, and Pearson Street. The frontage along Rush Street is approximately 62.4 meters, along Wabash Avenue it is approximately 43.5 meters, and along Pearson Street it is approximately 34.1 meters. How many square meters are available to the developer? See <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 10</a> for a view of the city property.</p>",
+      "zh": "<p id=\"                  \">A Chicago city developer wants to 构造 a building consisting of artist’s lofts on a triangular lot bordered by Rush Street, Wabash Avenue, and Pearson Street. The frontage 沿 Rush Street is 近似 62.4 米, 沿 Wabash Avenue it is 近似 43.5 米, and 沿 Pearson Street it is 近似 34.1 米. How many 平方 米 are available to the developer? See <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 10</a> for a view of the city 性质.</p>",
+      "text_en": "A Chicago city developer wants to construct a building consisting of artist’s lofts on a triangular lot bordered by Rush Street, Wabash Avenue, and Pearson Street. The frontage along Rush Street is approximately 62.4 meters, along Wabash Avenue it is approximately 43.5 meters, and along Pearson Street it is approximately 34.1 meters. How many square meters are available to the developer? See Figure 10 for a view of the city property.",
+      "text_zh": "A Chicago city developer wants to 构造 a building consisting of artist’s lofts on a triangular lot bordered by Rush Street, Wabash Avenue, and Pearson Street. The frontage 沿 Rush Street is 近似 62.4 米, 沿 Wabash Avenue it is 近似 43.5 米, and 沿 Pearson Street it is 近似 34.1 米. How many 平方 米 are available to the developer? See Figure 10 for a view of the city 性质."
+    },
+    {
+      "id": "blk-00057",
+      "tag": "p",
+      "en": "<p id=\"                  \">Access these online resources for additional instruction and practice with the Law of Cosines.</p>",
+      "zh": "<p id=\"                  \">访问以下在线资源，获得余弦定理的更多讲解与练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with the Law of Cosines.",
+      "text_zh": "访问以下在线资源，获得余弦定理的更多讲解与练习。"
+    },
+    {
+      "id": "                   ",
+      "tag": "ul",
+      "en": "<ul id=\"                   \">\n<li><a href=\"                                 \" target=\"      \" rel=\"                 \" aria-label=\"                    \">Law of Cosines</a></li>\n      <li><a href=\"                                \" target=\"      \" rel=\"                 \" aria-label=\"                                  \">Law of Cosines: Applications</a></li>\n      <li><a href=\"                                 \" target=\"      \" rel=\"                 \" aria-label=\"                                    \">Law of Cosines: Applications 2</a></li></ul>",
+      "zh": "<ul id=\"                   \">\n<li><a href=\"                                 \" target=\"      \" rel=\"                 \" aria-label=\"                    \">余弦定理</a></li>\n      <li><a href=\"                                \" target=\"      \" rel=\"                 \" aria-label=\"                                  \">余弦定理：应用</a></li>\n      <li><a href=\"                                 \" target=\"      \" rel=\"                 \" aria-label=\"                                    \">余弦定理：应用 2</a></li></ul>",
+      "text_en": "Law of Cosines Law of Cosines: Applications Law of Cosines: Applications 2",
+      "text_zh": "余弦定理 余弦定理：应用 余弦定理：应用 2"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h3",
+      "en": "<h3 data-type=\"              \">\n  <span class=\"       \">10.2 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"              \">\n  <span class=\"       \">10.2 Section 习题</span></h3>",
+      "text_en": "10.2 Section Exercises",
+      "text_zh": "10.2 Section 习题"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Verbal</h4>",
+      "zh": "<h4 data-type=\"     \">口头题</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头题"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Algebraic</h4>",
+      "zh": "<h4 data-type=\"     \">代数题</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数题"
+    },
+    {
+      "id": "blk-00058",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, assume <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>α</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>α</mi></mrow></annotation-xml></semantics></math></span> is opposite side <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>a</mi><mo>,</mo><mi>β</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>a</mi><mo>,</mo><mi>β</mi></mrow></annotation-xml></semantics></math></span>  is opposite side <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>b</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>b</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>γ</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>γ</mi></mrow></annotation-xml></semantics></math></span>  is opposite side <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>c</mi><mo>.</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>c</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> If possible, solve each triangle for the unknown side. Round to the nearest tenth.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，假设 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>α</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>α</mi></mrow></annotation-xml></semantics></math></span> 的对边为 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>a</mi><mo>,</mo><mi>β</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>a</mi><mo>,</mo><mi>β</mi></mrow></annotation-xml></semantics></math></span>  的对边为 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>b</mi><mo>,</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>b</mi><mo>,</mo></mrow></annotation-xml></semantics></math></span> and <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>γ</mi></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>γ</mi></mrow></annotation-xml></semantics></math></span>  的对边为 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>c</mi><mo>.</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>c</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span> If 可能, 解 each 三角形 for the 未知数 端. 保留到十分之一。</p>",
+      "text_en": "For the following exercises, assume α α is opposite side a , β a , β is opposite side b , b , and γ γ is opposite side c . c . If possible, solve each triangle for the unknown side. Round to the nearest tenth.",
+      "text_zh": "对于下列练习，假设 α α 的对边为 a , β a , β 的对边为 b , b , and γ γ 的对边为 c . c . If 可能, 解 each 三角形 for the 未知数 端. 保留到十分之一。"
+    },
+    {
+      "id": "blk-00059",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use the Law of Cosines to solve for the missing angle of the oblique triangle. Round to the nearest tenth.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，使用 the 余弦定理 to 解 for the 未知 角 of the 斜三角形. 保留到十分之一。</p>",
+      "text_en": "For the following exercises, use the Law of Cosines to solve for the missing angle of the oblique triangle. Round to the nearest tenth.",
+      "text_zh": "对于下列练习，使用 the 余弦定理 to 解 for the 未知 角 of the 斜三角形. 保留到十分之一。"
+    },
+    {
+      "id": "blk-00060",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, solve the triangle. Round to the nearest tenth.</p>",
+      "zh": "<p id=\"                  \">对于下列练习, 解 the 三角形. 保留到十分之一。</p>",
+      "text_en": "For the following exercises, solve the triangle. Round to the nearest tenth.",
+      "text_zh": "对于下列练习, 解 the 三角形. 保留到十分之一。"
+    },
+    {
+      "id": "blk-00061",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, use Heron’s formula to find the area of the triangle. Round to the nearest hundredth.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，使用 海伦公式 to 求 the 面积 of the 三角形. 保留两位小数。</p>",
+      "text_en": "For the following exercises, use Heron’s formula to find the area of the triangle. Round to the nearest hundredth.",
+      "text_zh": "对于下列练习，使用 海伦公式 to 求 the 面积 of the 三角形. 保留两位小数。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Graphical</h4>",
+      "zh": "<h4 data-type=\"     \">图形题</h4>",
+      "text_en": "Graphical",
+      "text_zh": "图形题"
+    },
+    {
+      "id": "blk-00062",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the length of side <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>  Round to the nearest tenth.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，求边长 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n <mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"              \"><mrow>\n  <mi>x</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>  保留到十分之一。</p>",
+      "text_en": "For the following exercises, find the length of side x . x . Round to the nearest tenth.",
+      "text_zh": "对于下列练习，求边长 x . x . 保留到十分之一。"
+    },
+    {
+      "id": "blk-00063",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the measurement of angle <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi><mo>.</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"                  \">对于下列练习, 求 the measurement of 角 <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <mi>A</mi><mo>.</mo></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <mi>A</mi><mo>.</mo></mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "For the following exercises, find the measurement of angle A . A .",
+      "text_zh": "对于下列练习, 求 the measurement of 角 A . A ."
+    },
+    {
+      "id": "blk-00064",
+      "tag": "p",
+      "en": "<p id=\"                  \">Find the measure of each angle in the triangle shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 11</a>. Round to the nearest tenth.</p>",
+      "zh": "<p id=\"                  \">求 the 度量 of each 角 in the 三角形 shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 11</a>. 保留到十分之一。</p>",
+      "text_en": "Find the measure of each angle in the triangle shown in Figure 11 . Round to the nearest tenth.",
+      "text_zh": "求 the 度量 of each 角 in the 三角形 shown in Figure 11 . 保留到十分之一。"
+    },
+    {
+      "id": "       ",
+      "tag": "p",
+      "en": "<p id=\"       \">For the following exercises, solve for the unknown side. Round to the nearest tenth.</p>",
+      "zh": "<p id=\"       \">对于下列练习, 解 for the 未知数 端. 保留到十分之一。</p>",
+      "text_en": "For the following exercises, solve for the unknown side. Round to the nearest tenth.",
+      "text_zh": "对于下列练习, 解 for the 未知数 端. 保留到十分之一。"
+    },
+    {
+      "id": "blk-00065",
+      "tag": "p",
+      "en": "<p id=\"       \">For the following exercises, find the area of the triangle. Round to the nearest hundredth.</p>",
+      "zh": "<p id=\"       \">对于下列练习，求三角形面积，保留两位小数。</p>",
+      "text_en": "For the following exercises, find the area of the triangle. Round to the nearest hundredth.",
+      "text_zh": "对于下列练习，求三角形面积，保留两位小数。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Extensions</h4>",
+      "zh": "<h4 data-type=\"     \">拓展题</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展题"
+    },
+    {
+      "id": "blk-00066",
+      "tag": "p",
+      "en": "<p id=\"                  \">A regular octagon is inscribed in a circle with a radius of 8 inches. (See <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 12</a>.) Find the perimeter of the octagon.</p>",
+      "zh": "<p id=\"                  \">A regular octagon is inscribed in a 圆 with a 半径 of 8 英寸. (See <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 12</a>.) 求 the 周长 of the octagon.</p>",
+      "text_en": "A regular octagon is inscribed in a circle with a radius of 8 inches. (See Figure 12 .) Find the perimeter of the octagon.",
+      "text_zh": "A regular octagon is inscribed in a 圆 with a 半径 of 8 英寸. (See Figure 12 .) 求 the 周长 of the octagon."
+    },
+    {
+      "id": "blk-00067",
+      "tag": "p",
+      "en": "<p id=\"                  \">A regular pentagon is inscribed in a circle of radius 12 cm. (See <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 13</a>.) Find the perimeter of the pentagon.  Round to the nearest tenth of a centimeter.</p>",
+      "zh": "<p id=\"                  \">A regular pentagon is inscribed in a 圆 of 半径 12 cm. (See <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 13</a>.) 求 the 周长 of the pentagon.  保留 保留到十分之一 of a centimeter.</p>",
+      "text_en": "A regular pentagon is inscribed in a circle of radius 12 cm. (See Figure 13 .) Find the perimeter of the pentagon. Round to the nearest tenth of a centimeter.",
+      "text_zh": "A regular pentagon is inscribed in a 圆 of 半径 12 cm. (See Figure 13 .) 求 the 周长 of the pentagon. 保留 保留到十分之一 of a centimeter."
+    },
+    {
+      "id": "blk-00068",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, suppose that <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <msup>\n            <mi>x</mi>\n            <mn>2</mn>\n          </msup>\n          <mo>=</mo><mn>25</mn><mo>+</mo><mn>36</mn><mo>−</mo><mn>60</mn><mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>52</mn></mrow>\n            <mo>)</mo></mrow></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <msup>\n            <mi>x</mi>\n            <mn>2</mn>\n          </msup>\n          <mo>=</mo><mn>25</mn><mo>+</mo><mn>36</mn><mo>−</mo><mn>60</mn><mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>52</mn></mrow>\n            <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> represents the relationship of three sides of a triangle and the cosine of an angle.</p>",
+      "zh": "<p id=\"                  \">对于下列练习，假设 that <span class=\"               \"><math display=\"      \"><semantics><mrow>\n        <mrow>\n          <msup>\n            <mi>x</mi>\n            <mn>2</mn>\n          </msup>\n          <mo>=</mo><mn>25</mn><mo>+</mo><mn>36</mn><mo>−</mo><mn>60</mn><mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>52</mn></mrow>\n            <mo>)</mo></mrow></mrow>\n      </mrow><annotation-xml encoding=\"              \"><mrow>\n          <msup>\n            <mi>x</mi>\n            <mn>2</mn>\n          </msup>\n          <mo>=</mo><mn>25</mn><mo>+</mo><mn>36</mn><mo>−</mo><mn>60</mn><mi>cos</mi><mrow><mo>(</mo>\n            <mrow>\n              <mn>52</mn></mrow>\n            <mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> represents the relationship of three 端 of a 三角形 and the 余弦 of an 角.</p>",
+      "text_en": "For the following exercises, suppose that x 2 = 25 + 36 − 60 cos ( 52 ) x 2 = 25 + 36 − 60 cos ( 52 ) represents the relationship of three sides of a triangle and the cosine of an angle.",
+      "text_zh": "对于下列练习，假设 that x 2 = 25 + 36 − 60 cos ( 52 ) x 2 = 25 + 36 − 60 cos ( 52 ) represents the relationship of three 端 of a 三角形 and the 余弦 of an 角."
+    },
+    {
+      "id": "blk-00069",
+      "tag": "p",
+      "en": "<p id=\"                  \">For the following exercises, find the area of the triangle.</p>",
+      "zh": "<p id=\"                  \">对于下列练习, 求 the 面积 of the 三角形.</p>",
+      "text_en": "For the following exercises, find the area of the triangle.",
+      "text_zh": "对于下列练习, 求 the 面积 of the 三角形."
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"     \">Real-World Applications</h4>",
+      "zh": "<h4 data-type=\"     \">实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "blk-00070",
+      "tag": "p",
+      "en": "<p id=\"                  \">A surveyor has taken the measurements shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 14</a>. Find the distance across the lake. Round answers to the nearest tenth.</p>",
+      "zh": "<p id=\"                  \">A surveyor has taken the 度量 shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 14</a>. 求 the 距离 跨越 the lake. 保留 答案 保留到十分之一.</p>",
+      "text_en": "A surveyor has taken the measurements shown in Figure 14 . Find the distance across the lake. Round answers to the nearest tenth.",
+      "text_zh": "A surveyor has taken the 度量 shown in Figure 14 . 求 the 距离 跨越 the lake. 保留 答案 保留到十分之一."
+    },
+    {
+      "id": "blk-00071",
+      "tag": "p",
+      "en": "<p id=\"                  \">A satellite calculates the distances and angle shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 15</a> (not to scale). Find the distance between the two cities. Round answers to the nearest tenth.</p>",
+      "zh": "<p id=\"                  \">A satellite calculates the distances and 角 shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 15</a> (not to scale). 求 the 距离 在……之间 the two cities. 保留 答案 保留到十分之一.</p>",
+      "text_en": "A satellite calculates the distances and angle shown in Figure 15 (not to scale). Find the distance between the two cities. Round answers to the nearest tenth.",
+      "text_zh": "A satellite calculates the distances and 角 shown in Figure 15 (not to scale). 求 the 距离 在……之间 the two cities. 保留 答案 保留到十分之一."
+    },
+    {
+      "id": "blk-00072",
+      "tag": "p",
+      "en": "<p id=\"                  \">A 113-foot tower is located on a hill that is inclined 34° to the horizontal, as shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 16</a>. A guy-wire is to be attached to the top of the tower and anchored at a point 98 feet uphill from the base of the tower.  Find the length of wire needed.</p>",
+      "zh": "<p id=\"                  \">A 113-英尺 tower is located on a hill that is inclined 34° to the 水平, as shown in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 16</a>. A guy-wire is to be attached to the top of the tower and anchored at a 点 98 英尺 uphill from the base of the tower.  求 the 长度 of wire needed.</p>",
+      "text_en": "A 113-foot tower is located on a hill that is inclined 34° to the horizontal, as shown in Figure 16 . A guy-wire is to be attached to the top of the tower and anchored at a point 98 feet uphill from the base of the tower. Find the length of wire needed.",
+      "text_zh": "A 113-英尺 tower is located on a hill that is inclined 34° to the 水平, as shown in Figure 16 . A guy-wire is to be attached to the top of the tower and anchored at a 点 98 英尺 uphill from the base of the tower. 求 the 长度 of wire needed."
+    },
+    {
+      "id": "blk-00073",
+      "tag": "p",
+      "en": "<p id=\"                  \">The graph in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 17</a> represents two boats departing at the same time from the same dock. The first boat is traveling at 18 miles per hour at a heading of 327° and the second boat is traveling at 4 miles per hour at a heading of 60°. Find the distance between the two boats after 2 hours.</p>",
+      "zh": "<p id=\"                  \">The 图像 in <a href=\"                                                        \" class=\"                     \" aria-label=\"              \">Figure 17</a> represents two boats departing at 同一个 time from 同一个 dock. The 第一个 boat is traveling at 18 英里 每 小时 at a heading of 327° and the 第二个 boat is traveling at 4 英里 每 小时 at a heading of 60°. 求 the 距离 在……之间 the two boats 之后 2 小时.</p>",
+      "text_en": "The graph in Figure 17 represents two boats departing at the same time from the same dock. The first boat is traveling at 18 miles per hour at a heading of 327° and the second boat is traveling at 4 miles per hour at a heading of 60°. Find the distance between the two boats after 2 hours.",
+      "text_zh": "The 图像 in Figure 17 represents two boats departing at 同一个 time from 同一个 dock. The 第一个 boat is traveling at 18 英里 每 小时 at a heading of 327° and the 第二个 boat is traveling at 4 英里 每 小时 at a heading of 60°. 求 the 距离 在……之间 the two boats 之后 2 小时."
+    }
+  ]
+}
