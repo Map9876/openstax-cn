@@ -52,6 +52,13 @@ ok('搜索按钮使用手写 SVG 且界面无 emoji', /iconSearch/.test(read('sr
 ok('学科搜索入口 + 多页高亮 + 块跳转', /data-search-book/.test(catalogJs)
   && /<mark class="cn-hit">/.test(searchJs) && /data-block-id|block=/.test(searchJs)
   && /cn-search-form/.test(html));
+ok('悬浮中央搜索框且不占顶栏', /cn-search-overlay/.test(html) && /cn-search-float/.test(html)
+  && /cn-search-scope/.test(html) && /position:\s*fixed/.test(css) && /justify-content:\s*center/.test(css)
+  && !/\.cn-header \.cn-search-form/.test(css));
+ok('倒排索引与单请求检索', /data\/search\//.test(searchJs) && /parsePostings/.test(searchJs)
+  && !/for \(const p of toc\.pages/.test(searchJs)
+  && fs.existsSync('scripts/build-search-index.mjs')
+  && fs.existsSync('data/search/manifest.json'));
 ok('中英切换段落蓝色高亮', /cn-lang-flash/.test(i18n) && /@keyframes cn-lang-flash-key/.test(css));
 ok('OpenStax 图片 CDN 兜底', /https:\/\/openstax\.org/.test(renderJs)
   && /image-cdn\/v1\/f=webp/.test(renderJs));

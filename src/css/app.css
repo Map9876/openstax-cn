@@ -1,14 +1,14 @@
-/* OpenStax-cn：沿用 OpenStax REX 变量名与品牌色，抽屉式目录 + 固定顶栏 */
+/* OpenStax-cn：沿用 OpenStax REX 变量名与品牌色，抽屉式目录 + 固定顶栏 + 中央悬浮搜索 */
 html { font-size: 62.5%; }
 body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; color: var(--color-neutral-foreground, #424242); background: #fff; }
 :root { --cn-header-h: 5.6rem; --cn-drawer-w: min(80vw, 34rem); }
 
-.cn-header { position: fixed; top: 0; left: 0; right: 0; height: var(--cn-header-h); z-index: 40; display: flex; align-items: center; gap: 1.2rem; padding: 0 1.6rem; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+.cn-header { position: fixed; top: 0; left: 0; right: 0; height: var(--cn-header-h); z-index: 40; display: flex; align-items: center; gap: 1.2rem; padding: 0 10.5rem 0 1.6rem; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
 .cn-header .cn-brand { display: flex; align-items: center; gap: .8rem; font-weight: 600; font-size: 1.6rem; text-decoration: none; color: #fff; white-space: nowrap; }
 .cn-header .cn-brand-mark { width: 2.8rem; height: 2.8rem; border-radius: 50%; background: #fff; color: var(--color-primary-gray-base); display: grid; place-items: center; font-weight: 800; font-size: 1.3rem; }
 .cn-header .cn-book-title { font-size: 1.4rem; opacity: .92; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .cn-header .cn-spacer { flex: 1; }
-.cn-icon-btn { border: 0; background: transparent; color: #fff; cursor: pointer; width: 3.8rem; height: 3.8rem; border-radius: .4rem; font-size: 2rem; display: grid; place-items: center; }
+.cn-icon-btn { border: 0; background: transparent; color: #fff; cursor: pointer; width: auto; min-width: 3.8rem; height: 3.8rem; padding: 0 .9rem; border-radius: .4rem; font-size: 1.3rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; }
 .cn-icon-btn:hover { background: rgba(255,255,255,.14); }
 .cn-lang-toggle { position: fixed; top: 1rem; right: 1.6rem; z-index: 50; display: inline-flex; border: 1px solid rgba(255,255,255,.6); border-radius: .4rem; overflow: hidden; height: 3.6rem; }
 .cn-lang-toggle button { border: 0; background: rgba(255,255,255,.12); color: #fff; padding: 0 1.1rem; font-size: 1.3rem; cursor: pointer; }
@@ -31,6 +31,23 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-book-item { display: block; padding: 1rem .8rem; border-bottom: 1px solid #eee; font-size: 1.4rem; }
 .cn-book-item .cn-meta { display: block; font-size: 1.15rem; color: #767676; margin-top: .3rem; }
 .cn-search-input { width: 100%; padding: .9rem 1rem; border: 1px solid #d5d5d5; border-radius: .4rem; font-size: 1.4rem; box-sizing: border-box; }
+
+/* 屏幕中央悬浮搜索框：宽矩形占满左右并留边，不挤压顶栏 */
+.cn-search-overlay { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem; padding: 0 2.4rem; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .16s ease; }
+.cn-search-overlay.open { opacity: 1; pointer-events: auto; }
+.cn-search-float { width: 100%; max-width: 128rem; display: flex; align-items: center; gap: 1rem; height: 6.4rem; padding: 0 1.2rem 0 1.8rem; border: 1px solid #d5d5d5; border-radius: .8rem; background: #fff; box-shadow: 0 12px 36px rgba(0,0,0,.22); box-sizing: border-box; }
+.cn-search-float-icon { display: grid; place-items: center; color: var(--color-link, #027eb5); font-size: 2.2rem; flex: none; }
+.cn-search-float-icon .cn-icon { width: 2.2rem; height: 2.2rem; }
+.cn-search-float-scope { flex: none; max-width: 22rem; height: 3.6rem; border: 1px solid #d5d5d5; border-radius: .4rem; background: #f7f9fb; color: #424242; font-size: 1.3rem; padding: 0 .6rem; cursor: pointer; }
+.cn-search-float-input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; font-size: 1.8rem; color: #424242; }
+.cn-search-float-input::placeholder { color: #9e9e9e; }
+.cn-search-float-submit, .cn-search-float-close { border: 0; border-radius: .4rem; height: 4rem; padding: 0 1.4rem; font-size: 1.3rem; cursor: pointer; white-space: nowrap; flex: none; }
+.cn-search-float-submit { background: var(--color-link, #027eb5); color: #fff; }
+.cn-search-float-submit:hover { background: #026a99; }
+.cn-search-float-close { background: #f2f2f2; color: #5e6062; }
+.cn-search-float-close:hover { background: #e5e5e5; }
+.cn-search-hint { margin: 0; font-size: 1.25rem; color: #5e6062; background: rgba(255,255,255,.88); padding: .3rem 1rem; border-radius: .4rem; text-align: center; }
+@media (max-width: 600px) { .cn-search-overlay { padding: 0 1.2rem; } .cn-search-float { height: 5.4rem; padding: 0 .8rem 0 1.2rem; } .cn-search-float-input { font-size: 1.5rem; } .cn-search-float-submit, .cn-search-float-close { padding: 0 .8rem; } }
 
 .cn-main { margin-top: var(--cn-header-h); padding: 2.4rem 1.6rem 8rem; min-height: calc(100vh - var(--cn-header-h)); }
 .cn-content-wrap { max-width: 82.5rem; margin: 0 auto; }
@@ -121,11 +138,7 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-breadcrumb-line { display: flex; align-items: center; gap: 1rem; font-size: 1.25rem; margin-bottom: 1.2rem; }
 .cn-breadcrumb-line a { color: var(--color-link, #027eb5); }
 
-/* 顶栏搜索 + 科目搜索结果 */
-.cn-header .cn-search-form { position: relative; display: flex; align-items: center; flex: 0 1 26rem; min-width: 12rem; }
-.cn-header .cn-search-input { width: 100%; height: 3.4rem; padding: 0 3.4rem 0 1rem; border: 1px solid rgba(255,255,255,.45); border-radius: .4rem; background: rgba(255,255,255,.14); color: #fff; font-size: 1.3rem; box-sizing: border-box; }
-.cn-header .cn-search-input::placeholder { color: rgba(255,255,255,.78); }
-.cn-header .cn-search-submit { position: absolute; right: 0; border: 0; background: transparent; color: #fff; width: 3.4rem; height: 3.4rem; padding: 0; cursor: pointer; display: grid; place-items: center; font-size: 1.7rem; }
+/* 科目搜索按钮与搜索结果 */
 .cn-search-book-btn { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; border: 1px solid #cfe3f0; background: #f2f8fc; color: var(--color-link, #027eb5); border-radius: .3rem; padding: .2rem .6rem; font-size: 1.1rem; line-height: 1.4; cursor: pointer; white-space: nowrap; }
 .cn-icon { display: block; flex: none; vertical-align: middle; }
 .cn-search-book-btn:hover { background: #e3f2fb; }
@@ -144,4 +157,4 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-search-frag:hover { background: #edf7fd; border-left-color: var(--color-link, #027eb5); }
 .cn-search-frag-pos { color: var(--color-link, #027eb5); white-space: nowrap; font-size: 1.15rem; }
 .cn-search-target { background: rgba(2, 126, 181, .18); border-radius: .3rem; box-shadow: 0 0 0 3px rgba(2, 126, 181, .12); }
-@media (max-width: 700px) { .cn-header .cn-search-form { flex: 1 1 auto; } .cn-nav-row { grid-template-columns: 18px 1fr 66px 42px auto; } .cn-nav-bar { grid-column: 4; } }
+@media (max-width: 700px) { .cn-nav-row { grid-template-columns: 18px 1fr 66px 42px auto; } .cn-nav-bar { grid-column: 4; } }

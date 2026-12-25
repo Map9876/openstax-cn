@@ -3,11 +3,8 @@ import { loadJson, parseRoute, getLayers, bookTitle, tocPath, pagePath, translat
 import { renderHome, renderChapterOrBook, renderDrawer, renderSiteDirectory } from '../modules/catalog.js';
 import { renderPage } from '../modules/reader.js';
 import { updateToggle, bindUi } from '../modules/ui.js';
-import { searchBook, renderSearchResults, highlightBlock } from '../modules/search.js';
+import { searchBook, renderSearchResults, highlightBlock, preloadIndex } from '../modules/search.js';
 import { iconSearch } from '../modules/icons.js';
-
-const submitBtn = document.querySelector('.cn-search-submit');
-if (submitBtn) submitBtn.innerHTML = iconSearch('搜索');
 
 const state = { registry: null, catalog: null, nav: null, book: null, slug: null, query: '', block: '', toc: null, page: null, ui: null, view: null, search: null };
 const $ = (s) => document.querySelector(s);
@@ -16,14 +13,72 @@ const drawer = $('#cn-drawer');
 const mask = $('#cn-drawer-mask');
 const dom = { books: $('#cn-drawer-books'), toc: $('#cn-drawer-toc') };
 const searchInput = $('#cn-search-input');
+const overlay = $('#cn-search-overlay');
+const hint = $('#cn-search-hint');
+const searchForm = $('#cn-search-form');
+const scopeSelect = $('#cn-search-scope');
+
+$('#cn-search-icon').innerHTML = iconSearch('搜索');
+$('#cn-search-open').innerHTML = `${iconSearch('搜索')}<span>搜索</span>`;
+searchForm.querySelector('.cn-search-float-submit').textContent = '搜索';
+searchForm.querySelector('.cn-search-float-close').textContent = '关闭';
 
 const i18n = createI18n({
   getBlocks: () => [...document.querySelectorAll('.cn-block')],
   onLangChange: (lang) => {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    updateSearchText(lang);
     render();
   }
 });
+
+function defaultScope() {
+  const saved = sessionStorage.getItem('cn-search-scope');
+  const books = state.registry?.books || [];
+  if (saved && books.some((x) => x.slug === saved && x.translated_pages)) return saved;
+  return books.find((x) => x.slug === 'biology-2e' && x.translated_pages)?.slug
+    || books.find((x) => x.translated_pages)?.slug || '';
+}
+
+function fillScopeOptions(lang) {
+  const books = (state.registry?.books || []).filter((x) => x.translated_pages);
+  const current = scopeSelect.value || state.book || defaultScope();
+  scopeSelect.innerHTML = books.map((x) => `<option value="${x.slug}">${bookTitle(x, lang) || x.slug}</option>`).join('');
+  if (books.some((x) => x.slug === current)) scopeSelect.value = current;
+}
+
+function updateSearchText(lang) {
+  const zh = lang === 'zh';
+  fillScopeOptions(lang);
+  const scope = scopeSelect.value || defaultScope();
+  searchInput.placeholder = zh ? '在此科目搜索关键词' : 'Search in this book';
+  searchForm.querySelector('.cn-search-float-submit').textContent = zh ? '搜索' : 'Search';
+  searchForm.querySelector('.cn-search-float-close').textContent = zh ? '关闭' : 'Close';
+  hint.textContent = zh ? `搜索范围：${bookTitle(state.registry?.books?.find((x) => x.slug === scope), lang) || scope}` : `Scope: ${scope}`;
+}
+
+function openSearchOverlay(book = '', query = '') {
+  updateSearchText(i18n.getLang());
+  if (book) scopeSelect.value = book;
+  else if (state.book) scopeSelect.value = state.book;
+  else if (!scopeSelect.value) scopeSelect.value = defaultScope();
+  searchInput.value = query || '';
+  overlay.classList.add('open');
+  overlay.setAttribute('aria-hidden', 'false');
+  setTimeout(() => searchInput.focus(), 30);
+}
+
+function closeSearchOverlay() {
+  overlay.classList.remove('open');
+  overlay.setAttribute('aria-hidden', 'true');
+}
+
+function renderDrawerView() {
+  renderDrawer(dom, {
+    registry: state.registry, toc: state.toc, book: state.book, slug: state.slug,
+    ui: state.ui, lang: i18n.getLang(), nav: state.nav
+  });
+}
 
 async function loadRoute() {
   const route = parseRoute();
@@ -32,8 +87,6 @@ async function loadRoute() {
   state.query = route.query;
   state.block = route.block;
   main.innerHTML = '<div class="cn-content-wrap">加载中…</div>';
-  // 带 block 参数的是搜索结果中的定位跳转；其它带 q 的路由进入搜索结果页
-  // 搜索页内部 hash 变化不重新触发搜索，避免搜索结果被覆盖
   if (state.query && !state.block && state.view !== 'search') return renderSearchView();
   if (state.view === 'search') {
     if (state.query && !state.block) return renderSearchView();
@@ -76,10 +129,10 @@ function render() {
   const lang = i18n.getLang();
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   updateToggle(document, lang);
+  updateSearchText(lang);
   document.title = state.view === 'search'
     ? (lang === 'zh' ? '搜索 · OpenStax-cn' : 'Search · OpenStax-cn')
     : 'OpenStax-cn · 开放教材中文化';
-  searchInput.placeholder = lang === 'zh' ? (state.book ? '在此科目搜索关键词' : '搜索关键词') : (state.book ? 'Search in this book' : 'Search');
   if (state.view === 'search') {
     main.innerHTML = renderSearchResults(state.search || { book: state.book || '', query: state.query, hits: [], lang, registry: state.registry });
     return;
@@ -112,41 +165,31 @@ function applySearchHighlight(query, blockId) {
 async function renderSearchView() {
   state.view = 'search';
   const lang = i18n.getLang();
-  const book = state.book || '';
+  const book = state.book || defaultScope();
   main.innerHTML = `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${lang === 'zh' ? '正在搜索' : 'Searching'}…</h2><button type="button" class="cn-search-close" data-search-close>${lang === 'zh' ? '关闭' : 'Close'}</button></div><p class="cn-meta">${bookTitle(state.registry.books.find((x) => x.slug === book), lang)} · “${cleanText(state.query)}”</p></div>`;
   renderDrawerView();
   try {
-    const hits = await searchBook(book, state.query, {
-      onProgress: (n, total) => {
-        if (state.view !== 'search') return;
-        const p = main.querySelector('.cn-meta');
-        if (p) p.textContent = `${lang === 'zh' ? '已扫描' : 'Scanned'} ${n} / ${total} ${lang === 'zh' ? '页' : 'pages'}…`;
-      }
-    });
+    const hits = await searchBook(book, state.query);
     if (state.view !== 'search' || state.query !== parseRoute().query) return;
     state.search = { book, query: state.query, hits, lang, registry: state.registry };
     render();
-  } catch (e) {
+  } catch {
     state.search = { book, query: state.query, hits: [], lang, registry: state.registry };
     render();
   }
 }
 
-function renderDrawerView() {
-  renderDrawer(dom, {
-    registry: state.registry, toc: state.toc, book: state.book, slug: state.slug,
-    ui: state.ui, lang: i18n.getLang(), nav: state.nav
-  });
-}
-
 function openSearch(book, query) {
-  const scope = book || state.book || '';
+  const scope = book || scopeSelect.value || defaultScope();
+  sessionStorage.setItem('cn-search-scope', scope);
   const q = String(query || '').trim();
   if (!q) {
     searchInput.value = '';
     searchInput.focus();
     return;
   }
+  scopeSelect.value = scope;
+  closeSearchOverlay();
   searchInput.value = q;
   location.hash = `#${scope}?q=${encodeURIComponent(q)}`;
 }
@@ -157,10 +200,13 @@ bindUi({
   onLangChange: (lang) => i18n.setLang(lang)
 });
 
-document.getElementById('cn-search-form').addEventListener('submit', (e) => {
+$('#cn-search-open').addEventListener('click', () => openSearchOverlay(state.book || ''));
+searchForm.addEventListener('submit', (e) => {
   e.preventDefault();
-  openSearch(state.book || '', searchInput.value);
+  openSearch(scopeSelect.value, searchInput.value);
 });
+searchForm.querySelector('.cn-search-float-close').addEventListener('click', closeSearchOverlay);
+overlay.addEventListener('click', (e) => { if (e.target === overlay) closeSearchOverlay(); });
 
 document.addEventListener('click', (e) => {
   const btn = e.target.closest('[data-search-book]');
@@ -171,15 +217,21 @@ document.addEventListener('click', (e) => {
     else {
       drawer.classList.remove('open');
       mask.classList.remove('open');
-      searchInput.value = '';
-      searchInput.placeholder = i18n.getLang() === 'zh' ? '在此科目搜索关键词' : 'Search in this book';
-      searchInput.focus();
+      openSearchOverlay(scope, '');
     }
     return;
   }
   if (e.target.closest('[data-search-close]')) {
     searchInput.value = '';
     location.hash = state.book ? `#${state.book}` : '#';
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && overlay.classList.contains('open')) closeSearchOverlay();
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+    e.preventDefault();
+    openSearchOverlay(state.book || '');
   }
 });
 
@@ -194,4 +246,5 @@ window.addEventListener('hashchange', () => {
   try { state.nav = await loadJson('data/i18n/nav.zh.json'); } catch { state.nav = null; }
   state.ui = await loadJson('data/i18n/ui.json');
   await loadRoute();
+  preloadIndex(state.book || 'biology-2e', state.registry);
 })();
