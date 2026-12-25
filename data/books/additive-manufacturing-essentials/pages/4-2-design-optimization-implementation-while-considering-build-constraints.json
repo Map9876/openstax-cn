@@ -1,0 +1,383 @@
+{
+  "book": "additive-manufacturing-essentials",
+  "slug": "4-2-design-optimization-implementation-while-considering-build-constraints",
+  "title": {
+    "en": "4.2 Design Optimization: Implementation while Considering Build Constraints",
+    "zh": "4.2 设计优化：在考虑成形约束下的实施"
+  },
+  "chapter": "",
+  "chapter_title": "4 Design for Additive Manufacturing",
+  "unit": null,
+  "source_url": "https://openstax.org/books/additive-manufacturing-essentials/pages/4-2-design-optimization-implementation-while-considering-build-constraints",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-4-2-design-optimization-implementation-while-considering-build-constraints",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">4.2 Design Optimization: Implementation while Considering Build Constraints</span></h2>",
+      "zh": "4.2 设计优化：在考虑成形约束下的实施",
+      "text_en": " 4.2 Design Optimization: Implementation while Considering Build Constraints",
+      "text_zh": "4.2 设计优化：在考虑成形约束下的实施"
+    },
+    {
+      "id": "page_299ba47c-4f97-4da2-a94b-f68ce4d8b6a1_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_299ba47c-4f97-4da2-a94b-f68ce4d8b6a1_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">4.2</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Design Optimization: Implementation while Considering Build Constraints </span></h2>",
+      "zh": "4.2 设计优化：在考虑成形约束下的实施",
+      "text_en": "4.2 Design Optimization: Implementation while Considering Build Constraints",
+      "text_zh": "4.2 设计优化：在考虑成形约束下的实施"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "学习目标",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, students will be able to:</p>",
+      "zh": "学完本节后，学生应能够：",
+      "text_en": "By the end of this section, students will be able to:",
+      "text_zh": "学完本节后，学生应能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n      <li>Understand design nuances of powder bed fusion AM processes.</li>\n      <li>Learn a number of different types of AM features used to lighten designs and add more functional efficiency.</li>\n      <li>Describe the nuances of directed energy deposition AM processes.</li></ul>",
+      "zh": "理解粉末床熔融增材制造工艺的设计细微之处。学习多种用于减轻设计重量、提高功能效率的增材制造特征。了解定向能量沉积增材制造工艺的细微之处。",
+      "text_en": "Understand design nuances of powder bed fusion AM processes. Learn a number of different types of AM features used to lighten designs and add more functional efficiency. Describe the nuances of directed energy deposition AM processes.",
+      "text_zh": "理解粉末床熔融增材制造工艺的设计细微之处。学习多种用于减轻设计重量、提高功能效率的增材制造特征。了解定向能量沉积增材制造工艺的细微之处。"
+    },
+    {
+      "id": "para-00002",
+      "tag": "p",
+      "en": "<p id=\"para-00002\">AM provides a vast amount of design and manufacturing opportunities, and there is an abundance of tools and programs to help. But there is much development yet to take place in the industry, which creates unique challenges for optimizing the performance of AM parts. This section provides additional guidelines and strategies for overcoming specific build process constraints and achieving the most optimal designs. It demonstrates how to leverage both MfAM and DfAM skills at the same time for greater success.</p>",
+      "zh": "增材制造提供了巨大的设计与制造机遇，也有大量工具与程序可供辅助。但行业内仍有诸多有待发展之处，这给优化增材制造零件性能带来了独特挑战。本节提供额外指南与策略，以克服特定成形工艺约束并实现最优设计，展示如何同时运用 MfAM 与 DfAM 技能以取得更大成效。",
+      "text_en": "AM provides a vast amount of design and manufacturing opportunities, and there is an abundance of tools and programs to help. But there is much development yet to take place in the industry, which creates unique challenges for optimizing the performance of AM parts. This section provides additional guidelines and strategies for overcoming specific build process constraints and achieving the most optimal designs. It demonstrates how to leverage both MfAM and DfAM skills at the same time for greater success.",
+      "text_zh": "增材制造提供了巨大的设计与制造机遇，也有大量工具与程序可供辅助。但行业内仍有诸多有待发展之处，这给优化增材制造零件性能带来了独特挑战。本节提供额外指南与策略，以克服特定成形工艺约束并实现最优设计，展示如何同时运用 MfAM 与 DfAM 技能以取得更大成效。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Internal Passageways</h3>",
+      "zh": "内部流道",
+      "text_en": "Internal Passageways",
+      "text_zh": "内部流道"
+    },
+    {
+      "id": "para-00003",
+      "tag": "p",
+      "en": "<p id=\"para-00003\">When designing for AM processes such as PBF, binder jet, or polymer SLS, one of the major benefits of AM is the ability to create <span data-type=\"term\" id=\"term-00001\" group-by=\"i\">internal passageways</span>, or open cavities that pass through the inside of the part. However, there are some nuances when designing these types of features. For example, AM PBF creates walls that are inherently rough. If the internal passageway needs to be smooth, expect to add cost with a post-processing step to smooth out the passageways. And even with the extra post-processing costs, don’t expect mirror finish smooth surfaces like those of machined parts.</p>",
+      "zh": "在设计面向 PBF、粘结剂喷射或聚合物 SLS 等增材制造工艺时，增材制造的一大主要优势是能够形成内部流道，即贯穿零件内部的开放型腔。但设计此类特征时有若干细微之处。例如，增材制造 PBF 形成的壁面天然粗糙。若内部流道需要光滑，应预期增加后处理步骤以光整流道，带来额外成本；即便付出额外后处理费用，也不要指望达到机加工零件那样的镜面光洁度。",
+      "text_en": "When designing for AM processes such as PBF, binder jet, or polymer SLS, one of the major benefits of AM is the ability to create internal passageways , or open cavities that pass through the inside of the part. However, there are some nuances when designing these types of features. For example, AM PBF creates walls that are inherently rough. If the internal passageway needs to be smooth, expect to add cost with a post-processing step to smooth out the passageways. And even with the extra post-processing costs, don’t expect mirror finish smooth surfaces like those of machined parts.",
+      "text_zh": "在设计面向 PBF、粘结剂喷射或聚合物 SLS 等增材制造工艺时，增材制造的一大主要优势是能够形成内部流道，即贯穿零件内部的开放型腔。但设计此类特征时有若干细微之处。例如，增材制造 PBF 形成的壁面天然粗糙。若内部流道需要光滑，应预期增加后处理步骤以光整流道，带来额外成本；即便付出额外后处理费用，也不要指望达到机加工零件那样的镜面光洁度。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Complex Sweeps and Surfaces</h3>",
+      "zh": "复杂扫掠与曲面",
+      "text_en": "Complex Sweeps and Surfaces",
+      "text_zh": "复杂扫掠与曲面"
+    },
+    {
+      "id": "para-00005",
+      "tag": "p",
+      "en": "<p id=\"para-00005\">With AM, geometries don’t need to be made using simple extrude, sweep, and revolve commands found in traditional 3D CAD software methods. Complex curves and surfaces can be used to generate unique geometries and organic shapes; provided designers know how to use the tools to create these structures.</p>",
+      "zh": "借助增材制造，几何体不必再用传统三维 CAD 软件中的简单拉伸、扫掠、旋转命令构造。只要设计者懂得如何使用相关工具创建这些结构，便可用复杂曲线与曲面生成独特几何与有机形态。",
+      "text_en": "With AM, geometries don’t need to be made using simple extrude, sweep, and revolve commands found in traditional 3D CAD software methods. Complex curves and surfaces can be used to generate unique geometries and organic shapes; provided designers know how to use the tools to create these structures.",
+      "text_zh": "借助增材制造，几何体不必再用传统三维 CAD 软件中的简单拉伸、扫掠、旋转命令构造。只要设计者懂得如何使用相关工具创建这些结构，便可用复杂曲线与曲面生成独特几何与有机形态。"
+    },
+    {
+      "id": "para-00007",
+      "tag": "p",
+      "en": "<p id=\"para-00007\">A <span data-type=\"term\" id=\"term-00002\" group-by=\"C\">Cellular feature</span>, or type of mechanical structure that repeats a specific structural pattern, in order to offer a lightweight design solution. These repeating patterns encompass 3D or 2D space and are adjusted to accommodate different loading conditions. Of cellular features, two of the most common found in DfAM are honeycomb structures and lattice structures.</p>",
+      "zh": "胞元特征（Cellular feature）是一种重复特定结构图案的机械结构，用于提供轻量化设计方案。这些重复图案覆盖三维或二维空间，并可调整以适应不同载荷条件。DfAM 中最常见的两类胞元特征是蜂窝结构与点阵结构。",
+      "text_en": "A Cellular feature , or type of mechanical structure that repeats a specific structural pattern, in order to offer a lightweight design solution. These repeating patterns encompass 3D or 2D space and are adjusted to accommodate different loading conditions. Of cellular features, two of the most common found in DfAM are honeycomb structures and lattice structures.",
+      "text_zh": "胞元特征（Cellular feature）是一种重复特定结构图案的机械结构，用于提供轻量化设计方案。这些重复图案覆盖三维或二维空间，并可调整以适应不同载荷条件。DfAM 中最常见的两类胞元特征是蜂窝结构与点阵结构。"
+    },
+    {
+      "id": "para-00008",
+      "tag": "p",
+      "en": "<p id=\"para-00008\"><span data-type=\"term\" id=\"term-00003\" group-by=\"H\">Honeycomb structures</span> follow a form of biomimicry which draws inspiration from bee honeycombs. These types of structures are typically used in the aerospace industry made from metal or composite to form a core.</p>",
+      "zh": "蜂窝结构遵循仿生学的一种形式，灵感来自蜜蜂蜂巢。此类结构通常由金属或复合材料制成，在航空航天工业中用作芯材。",
+      "text_en": "Honeycomb structures follow a form of biomimicry which draws inspiration from bee honeycombs. These types of structures are typically used in the aerospace industry made from metal or composite to form a core.",
+      "text_zh": "蜂窝结构遵循仿生学的一种形式，灵感来自蜜蜂蜂巢。此类结构通常由金属或复合材料制成，在航空航天工业中用作芯材。"
+    },
+    {
+      "id": "para-00009",
+      "tag": "p",
+      "en": "<p id=\"para-00009\">“<span data-type=\"term\" id=\"term-00004\" group-by=\"L\">Lattice structures</span> are topologically ordered, three-dimensional open-celled structures composed of one or more repeating unit cells. These cells are defined by the dimensions and connectivity of their constituent strut elements, which are connected at specific nodes”. (L. Hao, et al., 2011). These types of structures fulfill specific stiffness requirements, and simultaneously achieve weight reduction relative to bulk structure. An AM example is shown in <a href=\"4-2-design-optimization-implementation-while-considering-build-constraints#F05_02_lattice\" class=\"autogenerated-content\" aria-label=\"View Figure 4.9\">Figure 4.9</a>.</p>",
+      "zh": "“点阵结构（Lattice structures）是拓扑有序的三维开孔结构，由一个或多个重复单胞组成。这些单胞由其构成杆系元素的尺寸与连接性定义，并在特定节点处相连。”（L. Hao 等，2011）。此类结构可满足特定刚度要求，同时相对实体结构实现减重。增材制造示例见图 4.9。",
+      "text_en": "“ Lattice structures are topologically ordered, three-dimensional open-celled structures composed of one or more repeating unit cells. These cells are defined by the dimensions and connectivity of their constituent strut elements, which are connected at specific nodes”. (L. Hao, et al., 2011). These types of structures fulfill specific stiffness requirements, and simultaneously achieve weight reduction relative to bulk structure. An AM example is shown in Figure 4.9 .",
+      "text_zh": "“点阵结构（Lattice structures）是拓扑有序的三维开孔结构，由一个或多个重复单胞组成。这些单胞由其构成杆系元素的尺寸与连接性定义，并在特定节点处相连。”（L. Hao 等，2011）。此类结构可满足特定刚度要求，同时相对实体结构实现减重。增材制造示例见图 4.9。"
+    },
+    {
+      "id": "para-00010",
+      "tag": "p",
+      "en": "<p id=\"para-00010\">Creating honeycomb or lattice is becoming a very popular AM design engineer’s tool in the toolbox as these types of features can be created in polymer SLS or Material Extrusion (FDM), as well as metal PBF and BJP technologies. However, there remains some challenges in using these structures in a part that exhibits high loading requirements or stringent inspection criteria.</p>",
+      "zh": "创建蜂窝或点阵正成为增材制造设计工程师工具箱中颇受欢迎的工具，因为这些特征既可在聚合物 SLS 或材料挤出（FDM）中生成，也可在金属 PBF 与 BJP 技术中生成。然而，在承受高载荷要求或严格检验标准的零件中使用这些结构仍存在挑战。",
+      "text_en": "Creating honeycomb or lattice is becoming a very popular AM design engineer’s tool in the toolbox as these types of features can be created in polymer SLS or Material Extrusion (FDM), as well as metal PBF and BJP technologies. However, there remains some challenges in using these structures in a part that exhibits high loading requirements or stringent inspection criteria.",
+      "text_zh": "创建蜂窝或点阵正成为增材制造设计工程师工具箱中颇受欢迎的工具，因为这些特征既可在聚合物 SLS 或材料挤出（FDM）中生成，也可在金属 PBF 与 BJP 技术中生成。然而，在承受高载荷要求或严格检验标准的零件中使用这些结构仍存在挑战。"
+    },
+    {
+      "id": "F05_02_lattice",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"F05_02_lattice\"><figure data-id=\"F05_02_lattice\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A 3D printer is shown printing a rectangular object that is structured in a lattice, with diamond-shaped cutouts throughout the object. \">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A 3D printer is shown printing a rectangular object that is structured in a lattice, with diamond-shaped cutouts throughout the object. \" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/3f82fde87e5f5dcfb0b3ee531c77dd6a12fc3222\" data-media-type=\"image/jpeg\" alt=\"A 3D printer is shown printing a rectangular object that is structured in a lattice, with diamond-shaped cutouts throughout the object. \" width=\"400\" height=\"506\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/3f82fde87e5f5dcfb0b3ee531c77dd6a12fc3222\"></button>\n  </span>\n\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.9</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">An example of a lattice structure. (credit: Modification of “Form 2 closed lattice” by Creative Tools/Flickr CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "图 4.9 点阵结构示例。（来源：Creative Tools/Flickr 的“Form 2 closed lattice”之修改版，CC BY 2.0）",
+      "text_en": "Figure 4.9 An example of a lattice structure. (credit: Modification of “Form 2 closed lattice” by Creative Tools/Flickr CC BY 2.0)",
+      "text_zh": "图 4.9 点阵结构示例。（来源：Creative Tools/Flickr 的“Form 2 closed lattice”之修改版，CC BY 2.0）"
+    },
+    {
+      "id": "para-00011",
+      "tag": "p",
+      "en": "<p id=\"para-00011\">First, these features are difficult to produce with traditional 3D CAD software. On the other hand, they can be produced, but should they be? Honeycombs, lattices, and other lightweight features are great for additive, but they can be difficult to create and analyze in current tools. Software such as nTopology makes the process of creating cellular features easier as they have approaches that generate the geometry in more efficient ways. The program easily computes and displays complex lattices and organic structures.</p>",
+      "zh": "首先，这些特征难以用传统三维 CAD 软件生成。另一方面，虽能生成，但是否应当生成？蜂窝、点阵及其他轻量化特征非常适合增材制造，但在现有工具中难以创建和分析。nTopology 等软件让创建胞元特征更简便，其方法可更高效生成几何，轻松计算并展示复杂点阵与有机结构。",
+      "text_en": "First, these features are difficult to produce with traditional 3D CAD software. On the other hand, they can be produced, but should they be? Honeycombs, lattices, and other lightweight features are great for additive, but they can be difficult to create and analyze in current tools. Software such as nTopology makes the process of creating cellular features easier as they have approaches that generate the geometry in more efficient ways. The program easily computes and displays complex lattices and organic structures.",
+      "text_zh": "首先，这些特征难以用传统三维 CAD 软件生成。另一方面，虽能生成，但是否应当生成？蜂窝、点阵及其他轻量化特征非常适合增材制造，但在现有工具中难以创建和分析。nTopology 等软件让创建胞元特征更简便，其方法可更高效生成几何，轻松计算并展示复杂点阵与有机结构。"
+    },
+    {
+      "id": "para-00012",
+      "tag": "p",
+      "en": "<p id=\"para-00012\">The second challenge is structural evaluation. Just as creating these structures is difficult in 3D CAD, they are even harder to mesh in FEA software. Simply exporting these types of structures into FEA software is a challenge. At a higher level, structural analysts see every surface profile as ‘defect’ potential for a stress fracture. The rougher the surface, the higher risk of failure, especially with high and low cycle fatigue conditions. With honeycomb, lattice or cellular features, the designer exponentially increases the potential of premature failure if any significant load is passed through these types of rough surface structures. On the other hand, as a way to increase heat transfer efficiency, that same increase in surface roughness might be a desirable feature for complex heat exchangers composed of lattice.</p>",
+      "zh": "第二项挑战是结构评估。正如在三维 CAD 中难以创建这些结构，在 FEA 软件中为其划分网格更为困难，仅将这些结构导入 FEA 软件就是一大难题。更高层面上，结构分析人员将每个表面轮廓都视为应力断裂的潜在“缺陷”。表面越粗糙，失效风险越高，在高周与低周疲劳条件下尤其如此。对于蜂窝、点阵或胞元特征，若有显著载荷穿过这些粗糙表面结构，设计者会成倍增加过早失效的可能性。另一方面，作为提高传热效率的手段，同样的表面粗糙度增量对由点阵构成的复杂换热器却可能是理想特性。",
+      "text_en": "The second challenge is structural evaluation. Just as creating these structures is difficult in 3D CAD, they are even harder to mesh in FEA software. Simply exporting these types of structures into FEA software is a challenge. At a higher level, structural analysts see every surface profile as ‘defect’ potential for a stress fracture. The rougher the surface, the higher risk of failure, especially with high and low cycle fatigue conditions. With honeycomb, lattice or cellular features, the designer exponentially increases the potential of premature failure if any significant load is passed through these types of rough surface structures. On the other hand, as a way to increase heat transfer efficiency, that same increase in surface roughness might be a desirable feature for complex heat exchangers composed of lattice.",
+      "text_zh": "第二项挑战是结构评估。正如在三维 CAD 中难以创建这些结构，在 FEA 软件中为其划分网格更为困难，仅将这些结构导入 FEA 软件就是一大难题。更高层面上，结构分析人员将每个表面轮廓都视为应力断裂的潜在“缺陷”。表面越粗糙，失效风险越高，在高周与低周疲劳条件下尤其如此。对于蜂窝、点阵或胞元特征，若有显著载荷穿过这些粗糙表面结构，设计者会成倍增加过早失效的可能性。另一方面，作为提高传热效率的手段，同样的表面粗糙度增量对由点阵构成的复杂换热器却可能是理想特性。"
+    },
+    {
+      "id": "para-00013",
+      "tag": "p",
+      "en": "<p id=\"para-00013\">The third challenge is inspection. If a part consists of many cellular or lattice features, how will it be inspected for conformance to design intent in a cost-effective way? With the current state of inspection technology available, it would be difficult to find an inspection method that could be used on these types of structures in a serialized production environment.</p>",
+      "zh": "第三项挑战是检验。若零件由大量胞元或点阵特征构成，如何以经济高效的方式检验其是否符合设计意图？以现有检验技术水平，很难找到可用于系列化生产环境中此类结构的检验方法。",
+      "text_en": "The third challenge is inspection. If a part consists of many cellular or lattice features, how will it be inspected for conformance to design intent in a cost-effective way? With the current state of inspection technology available, it would be difficult to find an inspection method that could be used on these types of structures in a serialized production environment.",
+      "text_zh": "第三项挑战是检验。若零件由大量胞元或点阵特征构成，如何以经济高效的方式检验其是否符合设计意图？以现有检验技术水平，很难找到可用于系列化生产环境中此类结构的检验方法。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Isogrids</h3>",
+      "zh": "等网格结构",
+      "text_en": "Isogrids",
+      "text_zh": "等网格结构"
+    },
+    {
+      "id": "para-00015",
+      "tag": "p",
+      "en": "<p id=\"para-00015\"><span data-type=\"term\" id=\"term-00005\" group-by=\"I\">Isogrid</span> features are stiffening ribs, typically triangular in shape, protruding from a surface at a defined distance from the surface. These features have been used for several years in industry as a light weighting practice for CNC machining and composite fabrication industries.</p>",
+      "zh": "等网格（Isogrid）特征是加劲肋，通常呈三角形，以与表面相隔一定距离的方式从表面突出。多年来，工业界一直将其用于 CNC 机加工与复合材料制造中的轻量化做法。",
+      "text_en": "Isogrid features are stiffening ribs, typically triangular in shape, protruding from a surface at a defined distance from the surface. These features have been used for several years in industry as a light weighting practice for CNC machining and composite fabrication industries.",
+      "text_zh": "等网格（Isogrid）特征是加劲肋，通常呈三角形，以与表面相隔一定距离的方式从表面突出。多年来，工业界一直将其用于 CNC 机加工与复合材料制造中的轻量化做法。"
+    },
+    {
+      "id": "fig-00001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fig-00001\"><figure data-id=\"fig-00001\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"A large cylindrical vessel sits in a manufacturing facility. Visible on the outside are many triangular shapes protruding from the main surface.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of A large cylindrical vessel sits in a manufacturing facility. Visible on the outside are many triangular shapes protruding from the main surface.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/569684345c2bc77bc21c024afef168d9a8cc949e\" data-media-type=\"image/jpeg\" alt=\"A large cylindrical vessel sits in a manufacturing facility. Visible on the outside are many triangular shapes protruding from the main surface.\" width=\"1200\" height=\"800\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/569684345c2bc77bc21c024afef168d9a8cc949e\"></button>\n  </span>\n\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.10</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Isogrids on the pressure vessel for the CST-100 spacecraft. (credit: NASA, Public Domain)</span>\n</figcaption></figure></div>",
+      "zh": "图 4.10 CST-100 航天器压力容器上的等网格结构。（来源：NASA，公有领域）",
+      "text_en": "Figure 4.10 Isogrids on the pressure vessel for the CST-100 spacecraft. (credit: NASA, Public Domain)",
+      "text_zh": "图 4.10 CST-100 航天器压力容器上的等网格结构。（来源：NASA，公有领域）"
+    },
+    {
+      "id": "para-00016",
+      "tag": "p",
+      "en": "<p id=\"para-00016\">Whereas lattice and cellular features are linked to PBF processes, isogriding offers flexibility across AM process types. This type of feature offers structural stiffness with reduced weight. It is also noteworthy that since applying isogrid features has been used in industry for a number of years, structural analysts will have greater ease analyzing this type of structure relative to cellular or lattice features. As a result, this type of design sees less certification scrutiny and analysis.</p>",
+      "zh": "点阵与胞元特征多与 PBF 工艺相关，而等网格则可跨增材制造工艺类型灵活应用。此类特征以较小重量提供结构刚度。还值得指出的是，由于等网格特征在工业中已应用多年，结构分析人员分析此类结构比分析胞元或点阵特征更容易，因而这类设计受到的认证审查与分析较少。",
+      "text_en": "Whereas lattice and cellular features are linked to PBF processes, isogriding offers flexibility across AM process types. This type of feature offers structural stiffness with reduced weight. It is also noteworthy that since applying isogrid features has been used in industry for a number of years, structural analysts will have greater ease analyzing this type of structure relative to cellular or lattice features. As a result, this type of design sees less certification scrutiny and analysis.",
+      "text_zh": "点阵与胞元特征多与 PBF 工艺相关，而等网格则可跨增材制造工艺类型灵活应用。此类特征以较小重量提供结构刚度。还值得指出的是，由于等网格特征在工业中已应用多年，结构分析人员分析此类结构比分析胞元或点阵特征更容易，因而这类设计受到的认证审查与分析较少。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">PBF Machine Process Constraints</h3>",
+      "zh": "PBF 设备工艺约束",
+      "text_en": "PBF Machine Process Constraints",
+      "text_zh": "PBF 设备工艺约束"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">DED Machine Process Constraints</h3>",
+      "zh": "DED 设备工艺约束",
+      "text_en": "DED Machine Process Constraints",
+      "text_zh": "DED 设备工艺约束"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> Hybrid vs Conventional</h3>",
+      "zh": "混合式与传统式",
+      "text_en": "Hybrid vs Conventional",
+      "text_zh": "混合式与传统式"
+    },
+    {
+      "id": "para-00020",
+      "tag": "p",
+      "en": "<p id=\"para-00020\">Hybrid DED machines integrate a milling step during the layered process of fabricating parts and as a result, offer superior surface finished parts than conventional DED machines. This process approach allows for the AM part to exhibit machined finish across all surfaces of the part if desired. Traditional DED machines require a part to be milled after a part is produced and removed from the chamber.</p>",
+      "zh": "混合式 DED 设备在逐层制造零件的过程中集成铣削工序，因此所得零件表面光洁度优于传统 DED 设备。该工艺方式可让增材制造零件按需在所有表面呈现机加工光洁度。传统 DED 设备则须在零件制造完成并移出腔室后再进行铣削。",
+      "text_en": "Hybrid DED machines integrate a milling step during the layered process of fabricating parts and as a result, offer superior surface finished parts than conventional DED machines. This process approach allows for the AM part to exhibit machined finish across all surfaces of the part if desired. Traditional DED machines require a part to be milled after a part is produced and removed from the chamber.",
+      "text_zh": "混合式 DED 设备在逐层制造零件的过程中集成铣削工序，因此所得零件表面光洁度优于传统 DED 设备。该工艺方式可让增材制造零件按需在所有表面呈现机加工光洁度。传统 DED 设备则须在零件制造完成并移出腔室后再进行铣削。"
+    },
+    {
+      "id": "para-00021",
+      "tag": "p",
+      "en": "<p id=\"para-00021\">The upside to using a hybrid DED process is the absence of a post-process milling operation and the avoidance of tooling setups for secondary milling operations. This allows for faster throughput of the overall AM fabrication cycle. However, the downside to this approach is the added complexity of programming requirements for a hybrid DED process and hybrid DED machines are typically smaller in build envelope compared to conventional DED machines due to the added complexities of the hybrid machine. The catch-all nature of the process also precludes the part from going through a stress relief cycle or heat treatment before machining, which can be problematic for final dimensions staying in tolerance.</p>",
+      "zh": "采用混合式 DED 工艺的好处是省去后处理铣削工序，并避免二次铣削的装夹调整，从而加快增材制造整体制造周期。但其缺点是混合式 DED 工艺的编程要求更复杂，且由于混合设备附加复杂度，其成形空间通常小于传统 DED 设备。该工艺的一体化特性还使零件无法在机加工前进行去应力循环或热处理，这可能给最终尺寸保持在公差内带来麻烦。",
+      "text_en": "The upside to using a hybrid DED process is the absence of a post-process milling operation and the avoidance of tooling setups for secondary milling operations. This allows for faster throughput of the overall AM fabrication cycle. However, the downside to this approach is the added complexity of programming requirements for a hybrid DED process and hybrid DED machines are typically smaller in build envelope compared to conventional DED machines due to the added complexities of the hybrid machine. The catch-all nature of the process also precludes the part from going through a stress relief cycle or heat treatment before machining, which can be problematic for final dimensions staying in tolerance.",
+      "text_zh": "采用混合式 DED 工艺的好处是省去后处理铣削工序，并避免二次铣削的装夹调整，从而加快增材制造整体制造周期。但其缺点是混合式 DED 工艺的编程要求更复杂，且由于混合设备附加复杂度，其成形空间通常小于传统 DED 设备。该工艺的一体化特性还使零件无法在机加工前进行去应力循环或热处理，这可能给最终尺寸保持在公差内带来麻烦。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Wire Fed vs Blown Powder DED</h3>",
+      "zh": "送丝式与送粉式 DED",
+      "text_en": "Wire Fed vs Blown Powder DED",
+      "text_zh": "送丝式与送粉式 DED"
+    },
+    {
+      "id": "para-00023",
+      "tag": "p",
+      "en": "<p id=\"para-00023\">DED systems have different deposition rates and use different material feedstocks (wire vs. powder), which have implications on design and post-processing. This allows for flexibility if a part need be constructed in freeform or have features added in a repair or modification scenario.</p>",
+      "zh": "DED 系统沉积速率不同，所用原料也不同（丝材与粉末），这对设计与后处理均有影响。当零件需以自由形式构建，或在维修/改型场景中增材附加特征时，这提供了灵活性。",
+      "text_en": "DED systems have different deposition rates and use different material feedstocks (wire vs. powder), which have implications on design and post-processing. This allows for flexibility if a part need be constructed in freeform or have features added in a repair or modification scenario.",
+      "text_zh": "DED 系统沉积速率不同，所用原料也不同（丝材与粉末），这对设计与后处理均有影响。当零件需以自由形式构建，或在维修/改型场景中增材附加特征时，这提供了灵活性。"
+    },
+    {
+      "id": "para-00024",
+      "tag": "p",
+      "en": "<p id=\"para-00024\">Typically, large scale systems deposit a thick melt puddle in scale and are wire fed. From a design perspective, if a part needs to have features less than .39 inches (10mm) thick, then recognize that these features would be difficult to produce using large scale wire DED systems without post-process milling operations. In addition, due to the relative thickness of the melt puddle, note that sharp transitioning, overhanging features are problematic to produce with wire fed DED systems.</p>",
+      "zh": "通常，大型系统沉积较厚的熔池，采用送丝方式。从设计角度看，若零件需要厚度小于 0.39 英寸（10 mm）的特征，则须认识到这些特征难以用大型送丝 DED 系统在不经后处理铣削的情况下制造。此外，由于熔池相对较厚，急剧过渡的悬垂特征对送丝 DED 系统而言也难以制造。",
+      "text_en": "Typically, large scale systems deposit a thick melt puddle in scale and are wire fed. From a design perspective, if a part needs to have features less than .39 inches (10mm) thick, then recognize that these features would be difficult to produce using large scale wire DED systems without post-process milling operations. In addition, due to the relative thickness of the melt puddle, note that sharp transitioning, overhanging features are problematic to produce with wire fed DED systems.",
+      "text_zh": "通常，大型系统沉积较厚的熔池，采用送丝方式。从设计角度看，若零件需要厚度小于 0.39 英寸（10 mm）的特征，则须认识到这些特征难以用大型送丝 DED 系统在不经后处理铣削的情况下制造。此外，由于熔池相对较厚，急剧过渡的悬垂特征对送丝 DED 系统而言也难以制造。"
+    },
+    {
+      "id": "para-00025",
+      "tag": "p",
+      "en": "<p id=\"para-00025\">However, there is an upside to large scale AM DED wire fed systems. For these larger metal components, DED may be the only answer. In <a href=\"4-2-design-optimization-implementation-while-considering-build-constraints#boom\" class=\"autogenerated-content\" aria-label=\"View Figure 4.11\">Figure 4.11</a>, nearly 400 lbs of material was deposited to make the 7-foot boom on this mini excavator. The boom was built vertically; so, the substrate was not integral to the structure. Holes were designed to be self-supporting, and the geometry was hollowed out and symmetric to mitigate warping during the build. After deposition, only the mating interfaces had to be machined at the connection points. “The 7-foot-long, 400 lbs. ‘stick’ was printed entirely of low-cost steel on the Wolf Robotics Wolf Pack printer in only 5 days.”</p>",
+      "zh": "不过，大型增材制造送丝 DED 系统也有其优势。对于这些大型金属部件，DED 可能是唯一方案。图 4.11 中，为制造这台小型挖掘机上 7 英尺长的动臂，共沉积了近 400 磅材料。动臂竖直成形，因此基板并非结构的组成部分；孔道设计为自支撑，几何挖空并对称布置以减轻成形过程中的翘曲。沉积后，仅连接点处的配合接口需要机加工。“这条 7 英尺长、400 磅重的‘斗杆’完全由低成本钢材在 Wolf Robotics 的 Wolf Pack 打印机上仅用 5 天打印完成。”",
+      "text_en": "However, there is an upside to large scale AM DED wire fed systems. For these larger metal components, DED may be the only answer. In Figure 4.11 , nearly 400 lbs of material was deposited to make the 7-foot boom on this mini excavator. The boom was built vertically; so, the substrate was not integral to the structure. Holes were designed to be self-supporting, and the geometry was hollowed out and symmetric to mitigate warping during the build. After deposition, only the mating interfaces had to be machined at the connection points. “The 7-foot-long, 400 lbs. ‘stick’ was printed entirely of low-cost steel on the Wolf Robotics Wolf Pack printer in only 5 days.”",
+      "text_zh": "不过，大型增材制造送丝 DED 系统也有其优势。对于这些大型金属部件，DED 可能是唯一方案。图 4.11 中，为制造这台小型挖掘机上 7 英尺长的动臂，共沉积了近 400 磅材料。动臂竖直成形，因此基板并非结构的组成部分；孔道设计为自支撑，几何挖空并对称布置以减轻成形过程中的翘曲。沉积后，仅连接点处的配合接口需要机加工。“这条 7 英尺长、400 磅重的‘斗杆’完全由低成本钢材在 Wolf Robotics 的 Wolf Pack 打印机上仅用 5 天打印完成。”"
+    },
+    {
+      "id": "para-00026",
+      "tag": "p",
+      "en": "<p id=\"para-00026\">Features of this build included:</p>",
+      "zh": "此次成形的特点包括：",
+      "text_en": "Features of this build included:",
+      "text_zh": "此次成形的特点包括："
+    },
+    {
+      "id": "list-00002",
+      "tag": "ul",
+      "en": "<ul id=\"list-00002\">\n<li>“Throw Away” build substrate</li>\n<li>Hollow symmetrical structure mitigated distortion</li>\n<li>Holes designed with “tear drop” shape to accommodate self-supporting angle of DED process</li>\n<li>Minimal machining (i.e., mating surfaces)</li></ul>",
+      "zh": "“可弃用”成形基板；中空对称结构减轻变形；孔道采用“泪滴”形以适配 DED 工艺自支撑角度；最少机加工（即配合面）。",
+      "text_en": "“Throw Away” build substrate Hollow symmetrical structure mitigated distortion Holes designed with “tear drop” shape to accommodate self-supporting angle of DED process Minimal machining (i.e., mating surfaces)",
+      "text_zh": "“可弃用”成形基板；中空对称结构减轻变形；孔道采用“泪滴”形以适配 DED 工艺自支撑角度；最少机加工（即配合面）。"
+    },
+    {
+      "id": "boom",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"boom\"><figure data-id=\"boom\" class=\"ui-has-child-figcaption\">\n  <span data-type=\"media\" data-alt=\"An excavator is shown with its boom extended. A one-person cab sits on top of track wheels, and a three-part arm fitted with hydraulics is extended, with a clawed scoop at the end.\">\n    <button type=\"button\" aria-label=\"Click to enlarge image of An excavator is shown with its boom extended. A one-person cab sits on top of track wheels, and a three-part arm fitted with hydraulics is extended, with a clawed scoop at the end.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5f14b3b6cba3fd4920ffb1748271f9f2fc6c7696\" data-media-type=\"image/jpeg\" alt=\"An excavator is shown with its boom extended. A one-person cab sits on top of track wheels, and a three-part arm fitted with hydraulics is extended, with a clawed scoop at the end.\" width=\"1200\" height=\"800\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5f14b3b6cba3fd4920ffb1748271f9f2fc6c7696\"></button>\n  </span>\n\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">4.11</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Large-scale DED excavator boom 3D printed at the U.S. Department of Energy’s Manufacturing Demonstration Facility at Oak Ridge National Laboratory (credit: Modification of “Project AME” by Oak Ridge National Laboratory/Flickr CC BY 2.0)</span>\n</figcaption></figure></div>",
+      "zh": "图 4.11 在美国能源部橡树岭国家实验室制造演示设施 3D 打印的大型 DED 挖掘机斗臂。（来源：Oak Ridge National Laboratory/Flickr 的“Project AME”之修改版，CC BY 2.0）",
+      "text_en": "Figure 4.11 Large-scale DED excavator boom 3D printed at the U.S. Department of Energy’s Manufacturing Demonstration Facility at Oak Ridge National Laboratory (credit: Modification of “Project AME” by Oak Ridge National Laboratory/Flickr CC BY 2.0)",
+      "text_zh": "图 4.11 在美国能源部橡树岭国家实验室制造演示设施 3D 打印的大型 DED 挖掘机斗臂。（来源：Oak Ridge National Laboratory/Flickr 的“Project AME”之修改版，CC BY 2.0）"
+    },
+    {
+      "id": "para-00027",
+      "tag": "p",
+      "en": "<p id=\"para-00027\">For large scale wire fed DED design, it is very important to consider the build plate substrate as a sacrificial element to the design. This is why it is helpful to pick AM candidates that are symmetric about a build plate as the build plate becomes the part during the fabrication process.</p>",
+      "zh": "对于大型送丝 DED 设计，务必将成形板基板视为设计中的牺牲性元素。正因如此，选择关于成形板对称的增材制造候选件很有帮助，因为成形板在制造过程中会成为零件的一部分。",
+      "text_en": "For large scale wire fed DED design, it is very important to consider the build plate substrate as a sacrificial element to the design. This is why it is helpful to pick AM candidates that are symmetric about a build plate as the build plate becomes the part during the fabrication process.",
+      "text_zh": "对于大型送丝 DED 设计，务必将成形板基板视为设计中的牺牲性元素。正因如此，选择关于成形板对称的增材制造候选件很有帮助，因为成形板在制造过程中会成为零件的一部分。"
+    },
+    {
+      "id": "para-00028",
+      "tag": "p",
+      "en": "<p id=\"para-00028\">Medium scale systems typically require blown powder feedstock and can be hybrid or utilize conventional DED processing. From a design approach, these blown powder DED machines allow for easy buildup and repair of conventionally manufactured parts. Compared to conventional repair technologies such as welding, blown powder DED yields exceptional metallurgical bonding, less warping and distortion, lower dilution rates, is capable of automation, and lower heat input due to a smaller heat affected zone.</p>",
+      "zh": "中型系统通常采用送粉原料，可为混合式或传统 DED 工艺。从设计角度看，这些送粉 DED 设备便于堆焊增量制造与修复传统制造零件。与传统焊接等修复技术相比，送粉 DED 具有优异的冶金结合、更少翘曲与变形、更低稀释率、可自动化以及因热影响区更小而更低的热输入。",
+      "text_en": "Medium scale systems typically require blown powder feedstock and can be hybrid or utilize conventional DED processing. From a design approach, these blown powder DED machines allow for easy buildup and repair of conventionally manufactured parts. Compared to conventional repair technologies such as welding, blown powder DED yields exceptional metallurgical bonding, less warping and distortion, lower dilution rates, is capable of automation, and lower heat input due to a smaller heat affected zone.",
+      "text_zh": "中型系统通常采用送粉原料，可为混合式或传统 DED 工艺。从设计角度看，这些送粉 DED 设备便于堆焊增量制造与修复传统制造零件。与传统焊接等修复技术相比，送粉 DED 具有优异的冶金结合、更少翘曲与变形、更低稀释率、可自动化以及因热影响区更小而更低的热输入。"
+    },
+    {
+      "id": "para-00029",
+      "tag": "p",
+      "en": "<p id=\"para-00029\">However, the most fascinating aspect of blown powder DED systems is the ability to have multiple powder feedstock input streams. This allows for multiple materials to feed the laser deposition concurrently. In a practical sense, this allows designers to customize materials within a single part. Being able to gradually blend different composition of materials throughout a part produces what is known as <span data-type=\"term\" id=\"term-00006\" group-by=\"F\">Functionally Gradient Materials (FGM)</span>. From a design perspective imagine if a part had features that were 99% Tungsten to withstand abrasion or thermal loads, while on a different area of the same part could be comprised of 99% Titanium for its lightweight nature. Between the two areas of the part would be a gradual blend between Tungsten and Titanium. If these two materials were able to be functionally graded without adverse cracking effects, perhaps this could be possible. There exists an entire field of materials research looking into alloy and material compatibility for FGM. It is remarkable that a technology such as blown powder DED could enable the application of FGM into physical hardware.</p>",
+      "zh": "然而，送粉 DED 系统最引人之处是具备多路粉末原料输入流的能力，使多种材料可同时送入激光沉积区。在实用意义上，这让设计者能在单个零件内定制材料。能够在零件各处逐渐混合不同成分的材料，即产生所谓功能梯度材料（Functionally Gradient Materials，FGM）。从设计角度设想：若零件某处特征含 99% 钨以耐受磨蚀或热载荷，而同一零件另一区域含 99% 钛以利用其轻量特性，两区域之间则是钨与钛的渐进过渡。若这两种材料能在不产生有害开裂的情况下实现功能梯度，或许就能实现。围绕 FGM 的合金与材料相容性，存在一个完整的研究领域。送粉 DED 这样的技术能使 FGM 应用于实体硬件，实属令人瞩目。",
+      "text_en": "However, the most fascinating aspect of blown powder DED systems is the ability to have multiple powder feedstock input streams. This allows for multiple materials to feed the laser deposition concurrently. In a practical sense, this allows designers to customize materials within a single part. Being able to gradually blend different composition of materials throughout a part produces what is known as Functionally Gradient Materials (FGM) . From a design perspective imagine if a part had features that were 99% Tungsten to withstand abrasion or thermal loads, while on a different area of the same part could be comprised of 99% Titanium for its lightweight nature. Between the two areas of the part would be a gradual blend between Tungsten and Titanium. If these two materials were able to be functionally graded without adverse cracking effects, perhaps this could be possible. There exists an entire field of materials research looking into alloy and material compatibility for FGM. It is remarkable that a technology such as blown powder DED could enable the application of FGM into physical hardware.",
+      "text_zh": "然而，送粉 DED 系统最引人之处是具备多路粉末原料输入流的能力，使多种材料可同时送入激光沉积区。在实用意义上，这让设计者能在单个零件内定制材料。能够在零件各处逐渐混合不同成分的材料，即产生所谓功能梯度材料（Functionally Gradient Materials，FGM）。从设计角度设想：若零件某处特征含 99% 钨以耐受磨蚀或热载荷，而同一零件另一区域含 99% 钛以利用其轻量特性，两区域之间则是钨与钛的渐进过渡。若这两种材料能在不产生有害开裂的情况下实现功能梯度，或许就能实现。围绕 FGM 的合金与材料相容性，存在一个完整的研究领域。送粉 DED 这样的技术能使 FGM 应用于实体硬件，实属令人瞩目。"
+    },
+    {
+      "id": "para-00030",
+      "tag": "p",
+      "en": "<p id=\"para-00030\">The small-scale blown powder systems offer a finer deposition melt puddle width achieved through a blown powder, but are typically reserved for smaller laboratory scale research. These smaller systems offer most of the functional capability of the medium scale systems, however, in a smaller format machine size.</p>",
+      "zh": "小型送粉系统通过送粉可获得更细的沉积熔池宽度，但通常仅用于较小尺度的实验室研究。这些小型系统具备中型系统大部分功能，只是设备尺寸更小。",
+      "text_en": "The small-scale blown powder systems offer a finer deposition melt puddle width achieved through a blown powder, but are typically reserved for smaller laboratory scale research. These smaller systems offer most of the functional capability of the medium scale systems, however, in a smaller format machine size.",
+      "text_zh": "小型送粉系统通过送粉可获得更细的沉积熔池宽度，但通常仅用于较小尺度的实验室研究。这些小型系统具备中型系统大部分功能，只是设备尺寸更小。"
+    },
+    {
+      "id": "para-00031",
+      "tag": "p",
+      "en": "<p id=\"para-00031\">At the time of writing the below offers a snapshot of the manufacturers offering each type of system.</p>",
+      "zh": "撰写本书时，以下为提供各类系统的制造商概览。",
+      "text_en": "At the time of writing the below offers a snapshot of the manufacturers offering each type of system.",
+      "text_zh": "撰写本书时，以下为提供各类系统的制造商概览。"
+    },
+    {
+      "id": "para-00032",
+      "tag": "p",
+      "en": "<p id=\"para-00032\">Manufacturers of wire fed large scale DED systems include:</p>",
+      "zh": "大型送丝 DED 系统制造商包括：",
+      "text_en": "Manufacturers of wire fed large scale DED systems include:",
+      "text_zh": "大型送丝 DED 系统制造商包括："
+    },
+    {
+      "id": "list-00003",
+      "tag": "ul",
+      "en": "<ul id=\"list-00003\">\n<li>Sciaky</li>\n<li>Norsk Titanium</li>\n<li>WAAM</li>\n<li>Lincoln Electric</li>\n<li>EVOBEAM</li>\n<li>Prodways</li>\n<li>Gefertec </li></ul>",
+      "zh": "Sciaky、Norsk Titanium、WAAM、Lincoln Electric、EVOBEAM、Prodways、Gefertec",
+      "text_en": "Sciaky Norsk Titanium WAAM Lincoln Electric EVOBEAM Prodways Gefertec",
+      "text_zh": "Sciaky、Norsk Titanium、WAAM、Lincoln Electric、EVOBEAM、Prodways、Gefertec"
+    },
+    {
+      "id": "para-00033",
+      "tag": "p",
+      "en": "<p id=\"para-00033\">Manufacturers of blown powder large scale DED systems include:</p>",
+      "zh": "大型送粉 DED 系统制造商包括：",
+      "text_en": "Manufacturers of blown powder large scale DED systems include:",
+      "text_zh": "大型送粉 DED 系统制造商包括："
+    },
+    {
+      "id": "list-00004",
+      "tag": "ul",
+      "en": "<ul id=\"list-00004\">\n<li>DMG Mori (hybrid)</li>\n<li>BeAM</li>\n<li>RPM Innovations</li>\n<li>Formalloy</li>\n<li>MAZAK (hybrid)</li></ul>",
+      "zh": "DMG Mori（混合式）、BeAM、RPM Innovations、Formalloy、MAZAK（混合式）",
+      "text_en": "DMG Mori (hybrid) BeAM RPM Innovations Formalloy MAZAK (hybrid)",
+      "text_zh": "DMG Mori（混合式）、BeAM、RPM Innovations、Formalloy、MAZAK（混合式）"
+    },
+    {
+      "id": "para-00034",
+      "tag": "p",
+      "en": "<p id=\"para-00034\">Manufacturers of blown powder small scale DED systems include:</p>",
+      "zh": "小型送粉 DED 系统制造商包括：",
+      "text_en": "Manufacturers of blown powder small scale DED systems include:",
+      "text_zh": "小型送粉 DED 系统制造商包括："
+    },
+    {
+      "id": "list-00005",
+      "tag": "ul",
+      "en": "<ul id=\"list-00005\">\n<li>Optomec</li>\n<li>RPM Innovations</li>\n<li>Formalloy</li></ul>",
+      "zh": "Optomec、RPM Innovations、Formalloy",
+      "text_en": "Optomec RPM Innovations Formalloy",
+      "text_zh": "Optomec、RPM Innovations、Formalloy"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\"> Material Extrusion</h3>",
+      "zh": "材料挤出",
+      "text_en": "Material Extrusion",
+      "text_zh": "材料挤出"
+    }
+  ]
+}
