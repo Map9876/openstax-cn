@@ -64,13 +64,12 @@ $:
             node tools/check-site-catalog.mjs
 
     # CNB -> GitHub 实时镜像：每次 push 同步 main 与 gh-pages（GitHub Pages 静态站点）。
-    # 令牌由密钥仓库 kfc50/OpenStax-cn-secrets/-/blob/main/github.yml 注入 GH_TOKEN，绝不落代码库。
+    # 直接使用项目设置里已更新的 GIT_PASSWORD 环境变量，不另建密钥仓库文件。
     - lock:
         key: github-sync
         wait: true
         timeout: 600
         expires: 3600
-      imports: https://cnb.cool/kfc50/OpenStax-cn-secrets/-/blob/main/github.yml
       stages:
         - name: sync-to-github
           image: node:20

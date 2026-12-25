@@ -101,7 +101,8 @@ const checks = [
       && ['last_run_at', 'last_action', 'last_issue', 'last_role', 'last_n'].every((k) => Object.hasOwn(h, k));
   })()],
   ['github 实时同步', /sync-to-github/.test(push) && /github-sync/.test(push)
-    && /OpenStax-cn-secrets\/-\/blob\/main\/github\.yml/.test(push)
+    && !/OpenStax-cn-secrets\/-\/blob\/main\/github\.yml/.test(push)
+    && /GIT_PASSWORD/.test(read('scripts/sync-github.mjs'))
     && /node scripts\/sync-github\.mjs/.test(push)
     && fs.existsSync('scripts/sync-github.mjs')],
   ['README pages 与 CNB 链接', /map9876\.github\.io\/openstax-cn/.test(read('README.md'))

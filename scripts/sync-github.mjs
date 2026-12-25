@@ -1,11 +1,11 @@
-// CNB -> GitHub 实时镜像：按 .cnb.yml 的 imports 注入密钥仓库令牌推送 main 与 gh-pages。
-// 本脚本不保存、不打印任何凭证；无 GH_TOKEN 时静默跳过（避免误伤普通 push 校验）。
+// CNB -> GitHub 实时镜像：直接使用项目环境变量 GIT_PASSWORD 推送 main 与 gh-pages。
+// 本脚本不保存、不打印任何凭证；无令牌时静默跳过（避免误伤普通 push 校验）。
 import { execFileSync } from 'node:child_process';
 
-const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
+const token = process.env.GIT_PASSWORD || process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 const target = process.env.GH_TARGET || 'https://github.com/Map9876/openstax-cn.git';
 if (!token) {
-  console.log('github-sync: GH_TOKEN missing, skip');
+  console.log('github-sync: GIT_PASSWORD missing, skip');
   process.exit(0);
 }
 const run = (args) => execFileSync('git', args, {
