@@ -1,0 +1,591 @@
+{
+  "book": "algebra-and-trigonometry",
+  "slug": "13-7-probability",
+  "title": {
+    "en": "13.7 Probability",
+    "zh": "13.7 概率"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry/pages/13-7-probability",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-7-probability",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.7 Probability</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.7 概率</span></h2>",
+      "text_en": " 13.7 Probability",
+      "text_zh": "13.7 概率"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "abstract-2",
+      "tag": "ul",
+      "en": "<ul><li>Construct probability models.</li><li>Compute probabilities of equally likely outcomes.</li><li>Compute probabilities of the union of two events.</li><li>Use the complement rule to find probabilities.</li><li>Compute probability using counting theory.</li></ul>",
+      "zh": "<ul><li>构建概率模型。</li><li>计算同样可能结果的概率。</li><li>计算两个事件并集的概率。</li><li>使用补码规则求概率。</li><li>使用计数理论计算概率。</li></ul>",
+      "text_en": "Construct probability models. Compute probabilities of equally likely outcomes. Compute probabilities of the union of two events. Use the complement rule to find probabilities. Compute probability using counting theory.",
+      "text_zh": "构建概率模型。 计算同样可能结果的概率。 计算两个事件并集的概率。 使用补码规则求概率。 使用计数理论计算概率。"
+    },
+    {
+      "id": "page_0dfbb287-a541-4944-8ce7-5a848962a2ca_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_0dfbb287-a541-4944-8ce7-5a848962a2ca_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">13.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Probability</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_0dfbb287-a541-4944-8ce7-5a848962a2ca_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">13.7</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">概率</span></h2>",
+      "text_en": "13.7 Probability",
+      "text_zh": "13.7 概率"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00003",
+      "tag": "ul",
+      "en": "<ul>\n<li>Construct probability models.</li>\n<li>Compute probabilities of equally likely outcomes.</li>\n<li>Compute probabilities of the union of two events.</li>\n<li>Use the complement rule to find probabilities.</li>\n<li>Compute probability using counting theory.</li></ul>",
+      "zh": "<ul>\n<li>构建概率模型。</li>\n<li>计算同样可能结果的概率。</li>\n<li>计算两个事件并集的概率。</li>\n<li>使用补码规则求概率。</li>\n<li>使用计数理论计算概率。</li></ul>",
+      "text_en": "Construct probability models. Compute probabilities of equally likely outcomes. Compute probabilities of the union of two events. Use the complement rule to find probabilities. Compute probability using counting theory.",
+      "text_zh": "构建概率模型。 计算同样可能结果的概率。 计算两个事件并集的概率。 使用补码规则求概率。 使用计数理论计算概率。"
+    },
+    {
+      "id": "CNX_Precalc_Figure_11_07_001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_07_001\"><figure data-id=\"CNX_Precalc_Figure_11_07_001\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1585419\" data-alt=\"Spaghetti map of the possible paths for a hurricane over the Southeastern United States\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Spaghetti map of the possible paths for a hurricane over the Southeastern United States\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/9b32a76099c3c98bff199a44fe66f5b1814b15a4\" data-media-type=\"image/jpg\" alt=\"Spaghetti map of the possible paths for a hurricane over the Southeastern United States\" width=\"878\" height=\"571\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/9b32a76099c3c98bff199a44fe66f5b1814b15a4\"></button>\n</span>\n\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">1</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">An example of a “spaghetti model,” which can be used to predict possible paths of a tropical storm.<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"13-7-probability#eip-id1165135209268\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 1\" data-type=\"footnote-link\">1</a></sup></span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_07_001\"><figure data-id=\"CNX_Precalc_Figure_11_07_001\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1585419\" data-alt=\"Spaghetti map of the possible paths for a hurricane over the Southeastern United States\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Spaghetti map of the possible paths for a hurricane over the Southeastern United States\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/9b32a76099c3c98bff199a44fe66f5b1814b15a4\" data-media-type=\"image/jpg\" alt=\"Spaghetti map of the possible paths for a hurricane over the Southeastern United States\" width=\"878\" height=\"571\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/9b32a76099c3c98bff199a44fe66f5b1814b15a4\"></button>\n</span>\n\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">1</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">“意大利面条模型”的示例，可用于预测热带风暴的可能路径。<sup id=\"footnote-ref1\" data-type=\"footnote-number\"><a href=\"13-7-probability#eip-id1165135209268\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 1\" data-type=\"footnote-link\">1</a></sup></span>\n</figcaption></figure></div>",
+      "text_en": "Figure 1 An example of a “spaghetti model,” which can be used to predict possible paths of a tropical storm. 1",
+      "text_zh": "图 1 “意大利面条模型”的示例，可用于预测热带风暴的可能路径。 1"
+    },
+    {
+      "id": "fs-id1648117",
+      "tag": "p",
+      "en": "<p id=\"fs-id1648117\">Residents of the Southeastern United States are all too familiar with charts, known as spaghetti models, such as the one in <a href=\"13-7-probability#CNX_Precalc_Figure_11_07_001\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">Figure 1</a>. They combine a collection of weather data to predict the most likely path of a hurricane. Each colored line represents one possible path. The group of squiggly lines can begin to resemble strands of spaghetti, hence the name. In this section, we will investigate methods for making these types of predictions.</p>",
+      "zh": "<p id=\"fs-id1648117\">美国东南部的居民对图象非常熟悉，称为意大利面条模型，例如 <a href=\"13-7-probability#CNX_Precalc_Figure_11_07_001\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">图 1</a>。他们结合收集的天气数据来预测飓风最有可能的路径。每条彩色线代表一条可能的路径。这组波浪线开始像意大利面条，因此得名。在本节中，我们将研究进行此类预测的方法。</p>",
+      "text_en": "Residents of the Southeastern United States are all too familiar with charts, known as spaghetti models, such as the one in Figure 1 . They combine a collection of weather data to predict the most likely path of a hurricane. Each colored line represents one possible path. The group of squiggly lines can begin to resemble strands of spaghetti, hence the name. In this section, we will investigate methods for making these types of predictions.",
+      "text_zh": "美国东南部的居民对图象非常熟悉，称为意大利面条模型，例如 图 1 。他们结合收集的天气数据来预测飓风最有可能的路径。每条彩色线代表一条可能的路径。这组波浪线开始像意大利面条，因此得名。在本节中，我们将研究进行此类预测的方法。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Constructing Probability Models</h3>",
+      "zh": "<h3 data-type=\"title\">构建概率模型</h3>",
+      "text_en": "Constructing Probability Models",
+      "text_zh": "构建概率模型"
+    },
+    {
+      "id": "fs-id1599191",
+      "tag": "p",
+      "en": "<p id=\"fs-id1599191\">Suppose we roll a six-sided number cube. Rolling a number cube is an example of an <span data-type=\"term\" id=\"term931\" group-by=\"e\">experiment</span>, or an activity with an observable result. The numbers on the cube are possible results, or <span data-type=\"term\" id=\"term932\" group-by=\"o\">outcomes</span>, of this experiment. The set of all possible outcomes of an experiment is called the <span data-type=\"term\" id=\"term933\" group-by=\"s\">sample space</span> of the experiment. The sample space for this experiment is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span> An <span data-type=\"term\" id=\"term934\" group-by=\"e\">event</span> is any subset of a sample space.</p>",
+      "zh": "<p id=\"fs-id1599191\">假设我们滚动一个六面数字立方体。滚动数字立方体是一个例子 <span data-type=\"term\" id=\"term931\" group-by=\"e\">实验</span>，或具有可观察结果的活动。立方体上的数字是可能的结果，或者 <span data-type=\"term\" id=\"term932\" group-by=\"o\">结果</span>，这个实验。一个实验的所有可能结果的集合称为 <span data-type=\"term\" id=\"term933\" group-by=\"s\">样本空间</span>实验的。本实验的样本空间为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>{</mo><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow> <mo>}</mo></mrow><mo>.</mo></mrow></annotation-xml></semantics></math></span>一个 <span data-type=\"term\" id=\"term934\" group-by=\"e\">事件</span>是样本空间的任意子集。</p>",
+      "text_en": "Suppose we roll a six-sided number cube. Rolling a number cube is an example of an experiment , or an activity with an observable result. The numbers on the cube are possible results, or outcomes , of this experiment. The set of all possible outcomes of an experiment is called the sample space of the experiment. The sample space for this experiment is { 1 , 2 , 3 , 4 , 5 , 6 } . { 1 , 2 , 3 , 4 , 5 , 6 } . An event is any subset of a sample space.",
+      "text_zh": "假设我们滚动一个六面数字立方体。滚动数字立方体是一个例子 实验 ，或具有可观察结果的活动。立方体上的数字是可能的结果，或者 结果 ，这个实验。一个实验的所有可能结果的集合称为 样本空间 实验的。本实验的样本空间为 { 1 , 2 , 3 , 4 , 5 , 6 } . { 1 , 2 , 3 , 4 , 5 , 6 } . 一个 事件 是样本空间的任意子集。"
+    },
+    {
+      "id": "fs-id1587181",
+      "tag": "p",
+      "en": "<p id=\"fs-id1587181\">The likelihood of an event is known as <span data-type=\"term\" id=\"term935\" group-by=\"p\">probability</span>. The probability of an event <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>p</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>p</mi>\n</mrow></annotation-xml></semantics></math></span> is a number that always satisfies <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> where 0 indicates an impossible event and 1 indicates a certain event. A <span data-type=\"term\" id=\"term936\" group-by=\"p\">probability model</span> is a mathematical description of an experiment listing all possible outcomes and their associated probabilities. For instance, if there is a 1% chance of winning a raffle and a 99% chance of losing the raffle, a probability model would look much like <a href=\"13-7-probability#Table_11_07_01\" class=\"autogenerated-content\" aria-label=\"View Table 1\">Table 1</a>.</p>",
+      "zh": "<p id=\"fs-id1587181\">事件发生的可能性称为 <span data-type=\"term\" id=\"term935\" group-by=\"p\">概率</span>。事件发生的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>p</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>p</mi>\n</mrow></annotation-xml></semantics></math></span>是一个总是满足的数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>其中0表示不可能事件，1表示一定事件。一个 <span data-type=\"term\" id=\"term936\" group-by=\"p\">概率模型</span>是对实验的数学描述，列出了所有可能的结果及其相关概率。例如，如果赢得抽奖的机会为 1%，失去抽奖的机会为 99%，则概率模型将类似于 <a href=\"13-7-probability#Table_11_07_01\" class=\"autogenerated-content\" aria-label=\"View Table 1\">表 1</a>.</p>",
+      "text_en": "The likelihood of an event is known as probability . The probability of an event p p is a number that always satisfies 0 ≤ p ≤ 1 , 0 ≤ p ≤ 1 , where 0 indicates an impossible event and 1 indicates a certain event. A probability model is a mathematical description of an experiment listing all possible outcomes and their associated probabilities. For instance, if there is a 1% chance of winning a raffle and a 99% chance of losing the raffle, a probability model would look much like Table 1 .",
+      "text_zh": "事件发生的可能性称为 概率 。事件发生的概率 p p 是一个总是满足的数 0 ≤ p ≤ 1 , 0 ≤ p ≤ 1 , 其中0表示不可能事件，1表示一定事件。一个 概率模型 是对实验的数学描述，列出了所有可能的结果及其相关概率。例如，如果赢得抽奖的机会为 1%，失去抽奖的机会为 99%，则概率模型将类似于 表 1 ."
+    },
+    {
+      "id": "blk-00007",
+      "tag": "table",
+      "en": "<table data-id=\"Table_11_07_01\" data-summary=\"..\"><thead>\n\n<tr>\n<th data-align=\"center\" scope=\"col\">Outcome</th>\n<th data-align=\"center\" scope=\"col\">Probability</th>\n</tr>\n</thead><tbody>\n<tr>\n<td data-align=\"center\">Winning the raffle</td>\n<td data-align=\"center\">1%</td>\n</tr>\n<tr>\n<td data-align=\"center\">Losing the raffle</td>\n<td data-align=\"center\">99%</td>\n</tr>\n</tbody>",
+      "zh": "<table data-id=\"Table_11_07_01\" data-summary=\"..\"><thead>\n\n<tr>\n<th data-align=\"center\" scope=\"col\">结果</th>\n<th data-align=\"center\" scope=\"col\">概率</th>\n</tr>\n</thead><tbody>\n<tr>\n<td data-align=\"center\">赢得抽奖</td>\n<td data-align=\"center\">1%</td>\n</tr>\n<tr>\n<td data-align=\"center\">失去抽奖机会</td>\n<td data-align=\"center\">99%</td>\n</tr>\n</tbody>",
+      "text_en": "Outcome Probability Winning the raffle 1% Losing the raffle 99%",
+      "text_zh": "结果 概率 赢得抽奖 1% 失去抽奖机会 99%"
+    },
+    {
+      "id": "fs-id1697257",
+      "tag": "p",
+      "en": "<p id=\"fs-id1697257\">The sum of the probabilities listed in a probability model must equal 1, or 100%.</p>",
+      "zh": "<p id=\"fs-id1697257\">概率模型中列出的概率之和必须等于 1 或 100%。</p>",
+      "text_en": "The sum of the probabilities listed in a probability model must equal 1, or 100%.",
+      "text_zh": "概率模型中列出的概率之和必须等于 1 或 100%。"
+    },
+    {
+      "id": "fs-id1644742",
+      "tag": "p",
+      "en": "<p id=\"fs-id1644742\"><strong>Given a probability event where each event is equally likely, construct a probability model.</strong></p>",
+      "zh": "<p id=\"fs-id1644742\"><strong>给定一个概率事件，其中每个事件的可能性相同，构建一个概率模型。</strong></p>",
+      "text_en": "Given a probability event where each event is equally likely, construct a probability model.",
+      "text_zh": "给定一个概率事件，其中每个事件的可能性相同，构建一个概率模型。"
+    },
+    {
+      "id": "fs-id934544",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id934544\" type=\"1\">\n<li>Identify every outcome.</li>\n<li>Determine the total number of possible outcomes.</li>\n<li>Compare each outcome to the total number of possible outcomes.</li></ol>",
+      "zh": "<ol id=\"fs-id934544\" type=\"1\">\n<li>确定每一个结果。</li>\n<li>确定可能结果的总数。</li>\n<li>将每个结果与可能结果的总数进行比较。</li></ol>",
+      "text_en": "Identify every outcome. Determine the total number of possible outcomes. Compare each outcome to the total number of possible outcomes.",
+      "text_zh": "确定每一个结果。 确定可能结果的总数。 将每个结果与可能结果的总数进行比较。"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Constructing a Probability Model</h4>",
+      "zh": "<h4 data-type=\"title\">构建概率模型</h4>",
+      "text_en": "Constructing a Probability Model",
+      "text_zh": "构建概率模型"
+    },
+    {
+      "id": "fs-id1420644",
+      "tag": "p",
+      "en": "<p id=\"fs-id1420644\"><strong>Do probabilities always have to be expressed as fractions?</strong></p>",
+      "zh": "<p id=\"fs-id1420644\"><strong>概率总是必须用分数表示吗？</strong></p>",
+      "text_en": "Do probabilities always have to be expressed as fractions?",
+      "text_zh": "概率总是必须用分数表示吗？"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Computing Probabilities of Equally Likely Outcomes</h3>",
+      "zh": "<h3 data-type=\"title\">计算等可能结果的概率</h3>",
+      "text_en": "Computing Probabilities of Equally Likely Outcomes",
+      "text_zh": "计算等可能结果的概率"
+    },
+    {
+      "id": "fs-id1300748",
+      "tag": "p",
+      "en": "<p id=\"fs-id1300748\">Let <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi>\n</mrow></annotation-xml></semantics></math></span> be a sample space for an experiment. When investigating probability, an event is any subset of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> When the outcomes of an experiment are all equally likely, we can find the probability of an event by dividing the number of outcomes in the event by the total number of outcomes in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> Suppose a number cube is rolled, and we are interested in finding the probability of the event “rolling a number less than or equal to 4.” There are 4 possible outcomes in the event and 6 possible outcomes in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> so the probability of the event is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1300748\">设 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi>\n</mrow></annotation-xml></semantics></math></span>是一个实验的样本空间。在研究概率时，事件是以下事件的任意子集 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span>当实验的结果都具有相同的可能性时，我们可以通过将事件中结果的数量除以事件中结果的总数来求出事件的概率。 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span>假设滚动了一个数字立方体，我们有兴趣找到“滚动小于或等于 4 的数字”事件的概率。该事件有 4 种可能的结果，并且有 6 种可能的结果 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>S</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>S</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span>所以事件发生的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Let S S be a sample space for an experiment. When investigating probability, an event is any subset of S . S . When the outcomes of an experiment are all equally likely, we can find the probability of an event by dividing the number of outcomes in the event by the total number of outcomes in S . S . Suppose a number cube is rolled, and we are interested in finding the probability of the event “rolling a number less than or equal to 4.” There are 4 possible outcomes in the event and 6 possible outcomes in S , S , so the probability of the event is 4 6 = 2 3 . 4 6 = 2 3 .",
+      "text_zh": "设 S S 是一个实验的样本空间。在研究概率时，事件是以下事件的任意子集 S . S . 当实验的结果都具有相同的可能性时，我们可以通过将事件中结果的数量除以事件中结果的总数来求出事件的概率。 S . S . 假设滚动了一个数字立方体，我们有兴趣找到“滚动小于或等于 4 的数字”事件的概率。该事件有 4 种可能的结果，并且有 6 种可能的结果 S , S , 所以事件发生的概率是 4 6 = 2 3 . 4 6 = 2 3 ."
+    },
+    {
+      "id": "fs-id1348125",
+      "tag": "p",
+      "en": "<p id=\"fs-id1348125\">The probability of an event <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi>\n </mrow></annotation-xml></semantics></math></span> in an experiment with sample space <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>S</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>S</mi>\n </mrow></annotation-xml></semantics></math></span> with equally likely outcomes is given by</p>",
+      "zh": "<p id=\"fs-id1348125\">事件发生的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi>\n </mrow></annotation-xml></semantics></math></span>在样本空间实验中 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>S</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>S</mi>\n </mrow></annotation-xml></semantics></math></span>具有同样可能的结果由下式给出</p>",
+      "text_en": "The probability of an event E E in an experiment with sample space S S with equally likely outcomes is given by",
+      "text_zh": "事件发生的概率 E E 在样本空间实验中 S S 具有同样可能的结果由下式给出"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing the Probability of an Event with Equally Likely Outcomes</h4>",
+      "zh": "<h4 data-type=\"title\">计算具有同等可能结果的事件的概率</h4>",
+      "text_en": "Computing the Probability of an Event with Equally Likely Outcomes",
+      "text_zh": "计算具有同等可能结果的事件的概率"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Computing the Probability of the Union of Two Events</h3>",
+      "zh": "<h3 data-type=\"title\">计算两个事件并集的概率</h3>",
+      "text_en": "Computing the Probability of the Union of Two Events",
+      "text_zh": "计算两个事件并集的概率"
+    },
+    {
+      "id": "fs-id1316365",
+      "tag": "p",
+      "en": "<p id=\"fs-id1316365\">We are often interested in finding the probability that one of multiple events occurs. Suppose we are playing a card game, and we will win if the next card drawn is either a heart or a king. We would be interested in finding the probability of the next card being a heart or a king. The <span data-type=\"term\" id=\"term937\" group-by=\"u\">union of two events</span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>F</mi><mo>,</mo><mtext>written&nbsp;</mtext><mi>E</mi><mo>∪</mo><mi>F</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>F</mi><mo>,</mo><mtext>written&nbsp;</mtext><mi>E</mi><mo>∪</mo><mi>F</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> is the event that occurs if either or both events occur.</p>",
+      "zh": "<p id=\"fs-id1316365\">我们经常对找出多个事件之一发生的概率感兴趣。假设我们正在玩纸牌游戏，如果下一张抽出的牌是红心或国王，我们就赢了。我们有兴趣找出下一张牌是红心或国王的概率。这 <span data-type=\"term\" id=\"term937\" group-by=\"u\">两个事件的并集</span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>F</mi><mo>,</mo><mtext>written&nbsp;</mtext><mi>E</mi><mo>∪</mo><mi>F</mi><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>F</mi><mo>,</mo><mtext>written&nbsp;</mtext><mi>E</mi><mo>∪</mo><mi>F</mi><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>是当其中一个事件或两个事件发生时发生的事件。</p>",
+      "text_en": "We are often interested in finding the probability that one of multiple events occurs. Suppose we are playing a card game, and we will win if the next card drawn is either a heart or a king. We would be interested in finding the probability of the next card being a heart or a king. The union of two events E and&nbsp; F , written&nbsp; E ∪ F , E and&nbsp; F , written&nbsp; E ∪ F , is the event that occurs if either or both events occur.",
+      "text_zh": "我们经常对找出多个事件之一发生的概率感兴趣。假设我们正在玩纸牌游戏，如果下一张抽出的牌是红心或国王，我们就赢了。我们有兴趣找出下一张牌是红心或国王的概率。这 两个事件的并集 E and&nbsp; F , written&nbsp; E ∪ F , E and&nbsp; F , written&nbsp; E ∪ F , 是当其中一个事件或两个事件发生时发生的事件。"
+    },
+    {
+      "id": "fs-id1509253",
+      "tag": "p",
+      "en": "<p id=\"fs-id1509253\">Suppose the spinner in <a href=\"13-7-probability#Figure_11_07_002\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">Figure 2</a> is spun. We want to find the probability of spinning orange or spinning a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>b</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>b</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1509253\">假设旋转器在 <a href=\"13-7-probability#Figure_11_07_002\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">图 2</a>被旋转。我们想要找到旋转橙色或旋转a的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>b</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>b</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Suppose the spinner in Figure 2 is spun. We want to find the probability of spinning orange or spinning a b . b .",
+      "text_zh": "假设旋转器在 图 2 被旋转。我们想要找到旋转橙色或旋转a的概率 b . b ."
+    },
+    {
+      "id": "Figure_11_07_002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"Figure_11_07_002\"><figure data-id=\"Figure_11_07_002\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1327158\" data-alt=\"A pie chart with six pieces with two a's colored orange, one b colored orange and another b colored red, one d colored blue, and one c colored green.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of A pie chart with six pieces with two a's colored orange, one b colored orange and another b colored red, one d colored blue, and one c colored green.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8de2784f1239071ccb98e3247e356c221a4210c3\" data-media-type=\"image/jpg\" alt=\"A pie chart with six pieces with two a's colored orange, one b colored orange and another b colored red, one d colored blue, and one c colored green.\" width=\"303\" height=\"303\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8de2784f1239071ccb98e3247e356c221a4210c3\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"Figure_11_07_002\"><figure data-id=\"Figure_11_07_002\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1327158\" data-alt=\"A pie chart with six pieces with two a's colored orange, one b colored orange and another b colored red, one d colored blue, and one c colored green.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of A pie chart with six pieces with two a's colored orange, one b colored orange and another b colored red, one d colored blue, and one c colored green.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8de2784f1239071ccb98e3247e356c221a4210c3\" data-media-type=\"image/jpg\" alt=\"A pie chart with six pieces with two a's colored orange, one b colored orange and another b colored red, one d colored blue, and one c colored green.\" width=\"303\" height=\"303\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8de2784f1239071ccb98e3247e356c221a4210c3\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 2",
+      "text_zh": "图 2"
+    },
+    {
+      "id": "fs-id1432292",
+      "tag": "p",
+      "en": "<p id=\"fs-id1432292\">There are a total of 6 sections, and 3 of them are orange. So the probability of spinning orange is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>3</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mn>3</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> There are a total of 6 sections, and 2 of them have a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> So the probability of spinning a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>2</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>3</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mn>2</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>3</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> If we added these two probabilities, we would be counting the sector that is both orange and a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> twice. To find the probability of spinning an orange or a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> we need to subtract the probability that the sector is both orange and has a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1432292\">总共有6个部分，其中3个是橙色的。所以旋转橙色的概率是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>3</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mn>3</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>2</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>共有6个部分，其中2个有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span>所以旋转 a 的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span>是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mfrac>\n   <mn>2</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>3</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mfrac>\n   <mn>2</mn>\n   <mn>6</mn>\n  </mfrac>\n  <mo>=</mo><mfrac>\n   <mn>1</mn>\n   <mn>3</mn>\n  </mfrac>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>如果我们将这两个概率相加，我们将计算同时为橙色和 a 的扇区 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span>两次。求旋转一个橙子或一个物体的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span>我们需要减去该扇区既是橙色又具有 a 的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "There are a total of 6 sections, and 3 of them are orange. So the probability of spinning orange is 3 6 = 1 2 . 3 6 = 1 2 . There are a total of 6 sections, and 2 of them have a b . b . So the probability of spinning a b b is 2 6 = 1 3 . 2 6 = 1 3 . If we added these two probabilities, we would be counting the sector that is both orange and a b b twice. To find the probability of spinning an orange or a b , b , we need to subtract the probability that the sector is both orange and has a b . b .",
+      "text_zh": "总共有6个部分，其中3个是橙色的。所以旋转橙色的概率是 3 6 = 1 2 . 3 6 = 1 2 . 共有6个部分，其中2个有 b . b . 所以旋转 a 的概率 b b 是 2 6 = 1 3 . 2 6 = 1 3 . 如果我们将这两个概率相加，我们将计算同时为橙色和 a 的扇区 b b 两次。求旋转一个橙子或一个物体的概率 b , b , 我们需要减去该扇区既是橙色又具有 a 的概率 b . b ."
+    },
+    {
+      "id": "fs-id1586194",
+      "tag": "p",
+      "en": "<p id=\"fs-id1586194\">The probability of spinning orange or a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1586194\">旋转橙色或a的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>b</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>b</mi>\n</mrow></annotation-xml></semantics></math></span>是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "The probability of spinning orange or a b b is 2 3 . 2 3 .",
+      "text_zh": "旋转橙色或a的概率 b b 是 2 3 . 2 3 ."
+    },
+    {
+      "id": "fs-id1658947",
+      "tag": "p",
+      "en": "<p id=\"fs-id1658947\">The probability of the union of two events <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mi>F</mi>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math></span> (written <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>∪</mo><mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi><mo>∪</mo><mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> ) equals the sum of the probability of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and the probability of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> minus the probability of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> occurring together <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mtext>(</mtext></mrow><annotation-xml encoding=\"MathML-Content\"><mtext>(</mtext></annotation-xml></semantics></math></span> which is called the <span data-type=\"term\" class=\"no-emphasis\" id=\"term938\" group-by=\"i\">intersection</span> of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> and is written as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mo>∩</mo><mi>F</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi><mo>∩</mo><mi>F</mi>\n </mrow></annotation-xml></semantics></math></span> ).</p>",
+      "zh": "<p id=\"fs-id1658947\">两个事件并集的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span>和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mi>F</mi>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mi>F</mi></annotation-xml></semantics></math></span>（书面 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>∪</mo><mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi><mo>∪</mo><mi>F</mi>\n</mrow></annotation-xml></semantics></math></span>) 等于概率之和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span>和概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span>减去的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span>和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span>一起发生 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mtext>(</mtext></mrow><annotation-xml encoding=\"MathML-Content\"><mtext>(</mtext></annotation-xml></semantics></math></span>这就是所谓的 <span data-type=\"term\" class=\"no-emphasis\" id=\"term938\" group-by=\"i\">交点</span>的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span>和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span>并写为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mo>∩</mo><mi>F</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi><mo>∩</mo><mi>F</mi>\n </mrow></annotation-xml></semantics></math></span> ).</p>",
+      "text_en": "The probability of the union of two events E E and F F (written E ∪ F E ∪ F ) equals the sum of the probability of E E and the probability of F F minus the probability of E E and F F occurring together ( ( which is called the intersection of E E and F F and is written as E ∩ F E ∩ F ).",
+      "text_zh": "两个事件并集的概率 E E 和 F F （书面 E ∪ F E ∪ F ) 等于概率之和 E E 和概率 F F 减去的概率 E E 和 F F 一起发生 ( ( 这就是所谓的 交点 的 E E 和 F F 并写为 E ∩ F E ∩ F )."
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing the Probability of the Union of Two Events</h4>",
+      "zh": "<h4 data-type=\"title\">计算两个事件并集的概率</h4>",
+      "text_en": "Computing the Probability of the Union of Two Events",
+      "text_zh": "计算两个事件并集的概率"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Computing the Probability of Mutually Exclusive Events</h3>",
+      "zh": "<h3 data-type=\"title\">计算互斥事件的概率</h3>",
+      "text_en": "Computing the Probability of Mutually Exclusive Events",
+      "text_zh": "计算互斥事件的概率"
+    },
+    {
+      "id": "fs-id1585848",
+      "tag": "p",
+      "en": "<p id=\"fs-id1585848\">Suppose the spinner in <a href=\"13-7-probability#Figure_11_07_002\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">Figure 2</a> is spun again, but this time we are interested in the probability of spinning an orange or a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> There are no sectors that are both orange and contain a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> so these two events have no outcomes in common. Events are said to be <span data-type=\"term\" id=\"term939\" group-by=\"m\">mutually exclusive events</span> when they have no outcomes in common. Because there is no overlap, there is nothing to subtract, so the general formula is</p>",
+      "zh": "<p id=\"fs-id1585848\">假设旋转器在 <a href=\"13-7-probability#Figure_11_07_002\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">图 2</a>再次旋转，但这次我们感兴趣的是旋转一个橙子或一个 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span>不存在既是橙色又包含 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span>所以这两个事件没有共同的结果。活动据说是 <span data-type=\"term\" id=\"term939\" group-by=\"m\">互斥事件</span>当他们没有共同的结果时。因为没有重叠，所以没有什么可以减去的，所以一般公式是</p>",
+      "text_en": "Suppose the spinner in Figure 2 is spun again, but this time we are interested in the probability of spinning an orange or a d . d . There are no sectors that are both orange and contain a d , d , so these two events have no outcomes in common. Events are said to be mutually exclusive events when they have no outcomes in common. Because there is no overlap, there is nothing to subtract, so the general formula is",
+      "text_zh": "假设旋转器在 图 2 再次旋转，但这次我们感兴趣的是旋转一个橙子或一个 d . d . 不存在既是橙色又包含 d , d , 所以这两个事件没有共同的结果。活动据说是 互斥事件 当他们没有共同的结果时。因为没有重叠，所以没有什么可以减去的，所以一般公式是"
+    },
+    {
+      "id": "fs-id1615913",
+      "tag": "p",
+      "en": "<p id=\"fs-id1615913\">Notice that with mutually exclusive events, the intersection of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span> is the empty set. The probability of spinning an orange is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math></span> and the probability of spinning a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> We can find the probability of spinning an orange or a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> simply by adding the two probabilities.</p>",
+      "zh": "<p id=\"fs-id1615913\">请注意，对于互斥事件，交集 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi>\n</mrow></annotation-xml></semantics></math></span>和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>F</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>F</mi>\n</mrow></annotation-xml></semantics></math></span>是空集。旋转橙子的概率为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>3</mn>\n<mn>6</mn>\n</mfrac>\n<mo>=</mo><mfrac>\n<mn>1</mn>\n<mn>2</mn>\n</mfrac>\n\n</mrow></annotation-xml></semantics></math></span>和旋转 a 的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span>是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span>我们可以求出旋转一个橙子或一个 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span>只需将两个概率相加即可。</p>",
+      "text_en": "Notice that with mutually exclusive events, the intersection of E E and F F is the empty set. The probability of spinning an orange is 3 6 = 1 2 3 6 = 1 2 and the probability of spinning a d d is 1 6 . 1 6 . We can find the probability of spinning an orange or a d d simply by adding the two probabilities.",
+      "text_zh": "请注意，对于互斥事件，交集 E E 和 F F 是空集。旋转橙子的概率为 3 6 = 1 2 3 6 = 1 2 和旋转 a 的概率 d d 是 1 6 . 1 6 . 我们可以求出旋转一个橙子或一个 d d 只需将两个概率相加即可。"
+    },
+    {
+      "id": "fs-id1526712",
+      "tag": "p",
+      "en": "<p id=\"fs-id1526712\">The probability of spinning an orange or a <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1526712\">旋转一个橙子或一个的概率 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>d</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>d</mi>\n</mrow></annotation-xml></semantics></math></span>是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>2</mn>\n<mn>3</mn>\n</mfrac>\n<mo>.</mo>\n</mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "The probability of spinning an orange or a d d is 2 3 . 2 3 .",
+      "text_zh": "旋转一个橙子或一个的概率 d d 是 2 3 . 2 3 ."
+    },
+    {
+      "id": "fs-id1670450",
+      "tag": "p",
+      "en": "<p id=\"fs-id1670450\">The probability of the union of two <em data-effect=\"italics\">mutually exclusive</em> events <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>and</mtext><mspace width=\"0.8em\"></mspace><mi>F</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>and</mtext><mspace width=\"0.8em\"></mspace><mi>F</mi>\n </mrow></annotation-xml></semantics></math></span> is given by</p>",
+      "zh": "<p id=\"fs-id1670450\">两个人结合的概率 <em data-effect=\"italics\">互斥</em>事件 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>和</mtext><mspace width=\"0.8em\"></mspace><mi>F</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>E</mi><mspace width=\"0.8em\"></mspace><mtext>和</mtext><mspace width=\"0.8em\"></mspace><mi>F</mi>\n </mrow></annotation-xml></semantics></math></span>由……给出</p>",
+      "text_en": "The probability of the union of two mutually exclusive events E and F E and F is given by",
+      "text_zh": "两个人结合的概率 互斥 事件 E 和 F E 和 F 由……给出"
+    },
+    {
+      "id": "fs-id1584623",
+      "tag": "p",
+      "en": "<p id=\"fs-id1584623\"><strong>Given a set of events, compute the probability of the union of mutually exclusive events.</strong></p>",
+      "zh": "<p id=\"fs-id1584623\"><strong>给定一组事件，计算互斥事件的并集概率。</strong></p>",
+      "text_en": "Given a set of events, compute the probability of the union of mutually exclusive events.",
+      "text_zh": "给定一组事件，计算互斥事件的并集概率。"
+    },
+    {
+      "id": "fs-id1646963",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1646963\" type=\"1\">\n<li>Determine the total number of outcomes for the first event.</li>\n<li>Find the probability of the first event.</li>\n<li>Determine the total number of outcomes for the second event.</li>\n<li>Find the probability of the second event.</li>\n<li>Add the probabilities.</li></ol>",
+      "zh": "<ol id=\"fs-id1646963\" type=\"1\">\n<li>确定第一个事件的结果总数。</li>\n<li>求第一个事件的概率。</li>\n<li>确定第二个事件的结果总数。</li>\n<li>求第二个事件发生的概率。</li>\n<li>相加概率。</li></ol>",
+      "text_en": "Determine the total number of outcomes for the first event. Find the probability of the first event. Determine the total number of outcomes for the second event. Find the probability of the second event. Add the probabilities.",
+      "text_zh": "确定第一个事件的结果总数。 求第一个事件的概率。 确定第二个事件的结果总数。 求第二个事件发生的概率。 相加概率。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing the Probability of the Union of Mutually Exclusive Events</h4>",
+      "zh": "<h4 data-type=\"title\">计算互斥事件并集的概率</h4>",
+      "text_en": "Computing the Probability of the Union of Mutually Exclusive Events",
+      "text_zh": "计算互斥事件并集的概率"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using the Complement Rule to Compute Probabilities</h3>",
+      "zh": "<h3 data-type=\"title\">使用补数规则计算概率</h3>",
+      "text_en": "Using the Complement Rule to Compute Probabilities",
+      "text_zh": "使用补数规则计算概率"
+    },
+    {
+      "id": "fs-id1374658",
+      "tag": "p",
+      "en": "<p id=\"fs-id1374658\">We have discussed how to calculate the probability that an event will happen. Sometimes, we are interested in finding the probability that an event will <em data-effect=\"italics\">not</em> happen. The <strong>complement of an event</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> denoted <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>E</mi>\n   <mo>′</mo>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msup>\n   <mi>E</mi>\n   <mo>′</mo>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> is the set of outcomes in the sample space that are not in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span> For example, suppose we are interested in the probability that a horse will lose a race. If event <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>W</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>W</mi>\n</mrow></annotation-xml></semantics></math></span> is the horse winning the race, then the complement of event <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>W</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>W</mi>\n</mrow></annotation-xml></semantics></math></span> is the horse losing the race.</p>",
+      "zh": "<p id=\"fs-id1374658\">我们已经讨论了如何计算事件发生的概率。有时，我们有兴趣找出某个事件发生的概率 <em data-effect=\"italics\">不</em>发生。这 <strong>事件的对立事件</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi><mo>,</mo>\n</mrow></annotation-xml></semantics></math></span>记作 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msup>\n   <mi>E</mi>\n   <mo>′</mo>\n  </msup>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msup>\n   <mi>E</mi>\n   <mo>′</mo>\n  </msup>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>是样本空间中不存在的结果集 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>E</mi><mo>.</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>E</mi><mo>.</mo>\n</mrow></annotation-xml></semantics></math></span>例如，假设我们对一匹马输掉比赛的概率感兴趣。如果事件 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>W</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>W</mi>\n</mrow></annotation-xml></semantics></math></span>是马匹赢得了比赛，那么是赛事的补充 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>W</mi>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>W</mi>\n</mrow></annotation-xml></semantics></math></span>是那匹马输掉了比赛。</p>",
+      "text_en": "We have discussed how to calculate the probability that an event will happen. Sometimes, we are interested in finding the probability that an event will not happen. The complement of an event E , E , denoted E ′ , E ′ , is the set of outcomes in the sample space that are not in E . E . For example, suppose we are interested in the probability that a horse will lose a race. If event W W is the horse winning the race, then the complement of event W W is the horse losing the race.",
+      "text_zh": "我们已经讨论了如何计算事件发生的概率。有时，我们有兴趣找出某个事件发生的概率 不 发生。这 事件的对立事件 E , E , 记作 E ′ , E ′ , 是样本空间中不存在的结果集 E . E . 例如，假设我们对一匹马输掉比赛的概率感兴趣。如果事件 W W 是马匹赢得了比赛，那么是赛事的补充 W W 是那匹马输掉了比赛。"
+    },
+    {
+      "id": "fs-id1333236",
+      "tag": "p",
+      "en": "<p id=\"fs-id1333236\">To find the probability that the horse loses the race, we need to use the fact that the sum of all probabilities in a probability model must be 1.</p>",
+      "zh": "<p id=\"fs-id1333236\">为了找到马输掉比赛的概率，我们需要利用概率模型中所有概率之和必须为 1 的事实。</p>",
+      "text_en": "To find the probability that the horse loses the race, we need to use the fact that the sum of all probabilities in a probability model must be 1.",
+      "text_zh": "为了找到马输掉比赛的概率，我们需要利用概率模型中所有概率之和必须为 1 的事实。"
+    },
+    {
+      "id": "fs-id1421502",
+      "tag": "p",
+      "en": "<p id=\"fs-id1421502\">The probability of the horse winning added to the probability of the horse losing must be equal to 1. Therefore, if the probability of the horse winning the race is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>1</mn>\n<mn>9</mn>\n</mfrac>\n<mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>1</mn>\n<mn>9</mn>\n</mfrac>\n<mo>,</mo>\n</mrow></annotation-xml></semantics></math></span> the probability of the horse losing the race is simply</p>",
+      "zh": "<p id=\"fs-id1421502\">马获胜的概率加上马失败的概率必须等于 1。因此，如果马赢得比赛的概率为 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mfrac>\n<mn>1</mn>\n<mn>9</mn>\n</mfrac>\n<mo>,</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n<mn>1</mn>\n<mn>9</mn>\n</mfrac>\n<mo>,</mo>\n</mrow></annotation-xml></semantics></math></span>马输掉比赛的概率是</p>",
+      "text_en": "The probability of the horse winning added to the probability of the horse losing must be equal to 1. Therefore, if the probability of the horse winning the race is 1 9 , 1 9 , the probability of the horse losing the race is simply",
+      "text_zh": "马获胜的概率加上马失败的概率必须等于 1。因此，如果马赢得比赛的概率为 1 9 , 1 9 , 马输掉比赛的概率是"
+    },
+    {
+      "id": "fs-id1649416",
+      "tag": "p",
+      "en": "<p id=\"fs-id1649416\">The probability that the <span data-type=\"term\" id=\"term940\" group-by=\"c\">complement of an event </span> will occur is given by</p>",
+      "zh": "<p id=\"fs-id1649416\">的概率 <span data-type=\"term\" id=\"term940\" group-by=\"c\">事件的对立事件 </span>将发生的情况由下式给出</p>",
+      "text_en": "The probability that the complement of an event will occur is given by",
+      "text_zh": "的概率 事件的对立事件 将发生的情况由下式给出"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Complement Rule to Calculate Probabilities</h4>",
+      "zh": "<h4 data-type=\"title\">使用补数规则计算概率</h4>",
+      "text_en": "Using the Complement Rule to Calculate Probabilities",
+      "text_zh": "使用补数规则计算概率"
+    },
+    {
+      "id": "fs-id1392348",
+      "tag": "p",
+      "en": "<p id=\"fs-id1392348\">Two six-sided number cubes are rolled.</p>",
+      "zh": "<p id=\"fs-id1392348\">两个六面数字立方体被滚动。</p>",
+      "text_en": "Two six-sided number cubes are rolled.",
+      "text_zh": "两个六面数字立方体被滚动。"
+    },
+    {
+      "id": "fs-id1537969",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1537969\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>Find the probability that the sum of the numbers rolled is less than or equal to 3.</li>\n<li><span class=\"token\">ⓑ</span>Find the probability that the sum of the numbers rolled is greater than 3.</li></ol>",
+      "zh": "<ol id=\"fs-id1537969\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>求掷出的数字之和小于或等于 3 的概率。</li>\n<li><span class=\"token\">ⓑ</span>求掷出的数字之和大于 3 的概率。</li></ol>",
+      "text_en": "ⓐ Find the probability that the sum of the numbers rolled is less than or equal to 3. ⓑ Find the probability that the sum of the numbers rolled is greater than 3.",
+      "text_zh": "ⓐ 求掷出的数字之和小于或等于 3 的概率。 ⓑ 求掷出的数字之和大于 3 的概率。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Computing Probability Using Counting Theory</h3>",
+      "zh": "<h3 data-type=\"title\">使用计数理论计算概率</h3>",
+      "text_en": "Computing Probability Using Counting Theory",
+      "text_zh": "使用计数理论计算概率"
+    },
+    {
+      "id": "fs-id1457106",
+      "tag": "p",
+      "en": "<p id=\"fs-id1457106\">Many interesting probability problems involve counting principles, permutations, and combinations. In these problems, we will use permutations and combinations to find the number of elements in events and sample spaces. These problems can be complicated, but they can be made easier by breaking them down into smaller counting problems.</p>",
+      "zh": "<p id=\"fs-id1457106\">许多有趣的概率问题都涉及计数原理、排列和组合。在这些问题中，我们将使用排列和组合来查找事件和样本空间中的元素数量。这些问题可能很复杂，但通过将它们分解为更小的计数问题可以使它们变得更容易。</p>",
+      "text_en": "Many interesting probability problems involve counting principles, permutations, and combinations. In these problems, we will use permutations and combinations to find the number of elements in events and sample spaces. These problems can be complicated, but they can be made easier by breaking them down into smaller counting problems.",
+      "text_zh": "许多有趣的概率问题都涉及计数原理、排列和组合。在这些问题中，我们将使用排列和组合来查找事件和样本空间中的元素数量。这些问题可能很复杂，但通过将它们分解为更小的计数问题可以使它们变得更容易。"
+    },
+    {
+      "id": "fs-id1033498",
+      "tag": "p",
+      "en": "<p id=\"fs-id1033498\">Assume, for example, that a store has 8 cellular phones and that 3 of those are defective. We might want to find the probability that a couple purchasing 2 phones receives 2 phones that are not defective. To solve this problem, we need to calculate all of the ways to select 2 phones that are not defective as well as all of the ways to select 2 phones. There are 5 phones that are not defective, so there are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow></annotation-xml></semantics></math></span> ways to select 2 phones that are not defective. There are 8 phones, so there are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>8</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>8</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow></annotation-xml></semantics></math></span> ways to select 2 phones. The probability of selecting 2 phones that are not defective is:</p>",
+      "zh": "<p id=\"fs-id1033498\">例如，假设一家商店有 8 部手机，其中 3 部有缺陷。我们可能想要计算一对购买 2 部手机的夫妇收到 2 部没有缺陷的手机的概率。为了解决这个问题，我们需要计算选择2部没有缺陷的手机的所有方法以及选择2部手机的所有方法。有 5 部手机没有缺陷，因此有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow></annotation-xml></semantics></math></span>如何选择 2 部没有缺陷的手机。有 8 部电话，因此有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n<mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>8</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>C</mi><mo stretchy=\"false\">(</mo><mn>8</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo>\n</mrow></annotation-xml></semantics></math></span>选择 2 部手机的方法。选择 2 部没有缺陷的手机的概率为：</p>",
+      "text_en": "Assume, for example, that a store has 8 cellular phones and that 3 of those are defective. We might want to find the probability that a couple purchasing 2 phones receives 2 phones that are not defective. To solve this problem, we need to calculate all of the ways to select 2 phones that are not defective as well as all of the ways to select 2 phones. There are 5 phones that are not defective, so there are C ( 5 , 2 ) C ( 5 , 2 ) ways to select 2 phones that are not defective. There are 8 phones, so there are C ( 8 , 2 ) C ( 8 , 2 ) ways to select 2 phones. The probability of selecting 2 phones that are not defective is:",
+      "text_zh": "例如，假设一家商店有 8 部手机，其中 3 部有缺陷。我们可能想要计算一对购买 2 部手机的夫妇收到 2 部没有缺陷的手机的概率。为了解决这个问题，我们需要计算选择2部没有缺陷的手机的所有方法以及选择2部手机的所有方法。有 5 部手机没有缺陷，因此有 C ( 5 , 2 ) C ( 5 , 2 ) 如何选择 2 部没有缺陷的手机。有 8 部电话，因此有 C ( 8 , 2 ) C ( 8 , 2 ) 选择 2 部手机的方法。选择 2 部没有缺陷的手机的概率为："
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Computing Probability Using Counting Theory</h4>",
+      "zh": "<h4 data-type=\"title\">使用计数理论计算概率</h4>",
+      "text_en": "Computing Probability Using Counting Theory",
+      "text_zh": "使用计数理论计算概率"
+    },
+    {
+      "id": "fs-id1583226",
+      "tag": "p",
+      "en": "<p id=\"fs-id1583226\">A child randomly selects 5 toys from a bin containing 3 bunnies, 5 dogs, and 6 bears.</p>",
+      "zh": "<p id=\"fs-id1583226\">一个孩子从装有 3 只兔子、5 只狗和 6 只熊的垃圾箱中随机选择 5 个玩具。</p>",
+      "text_en": "A child randomly selects 5 toys from a bin containing 3 bunnies, 5 dogs, and 6 bears.",
+      "text_zh": "一个孩子从装有 3 只兔子、5 只狗和 6 只熊的垃圾箱中随机选择 5 个玩具。"
+    },
+    {
+      "id": "fs-id1693582",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1693582\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>Find the probability that only bears are chosen.</li>\n<li><span class=\"token\">ⓑ</span>Find the probability that 2 bears and 3 dogs are chosen.</li>\n<li><span class=\"token\">ⓒ</span>Find the probability that at least 2 dogs are chosen.</li></ol>",
+      "zh": "<ol id=\"fs-id1693582\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>求只选择熊的概率。</li>\n<li><span class=\"token\">ⓑ</span>求选择 2 只熊和 3 只狗的概率。</li>\n<li><span class=\"token\">ⓒ</span>求至少选择 2 只狗的概率。</li></ol>",
+      "text_en": "ⓐ Find the probability that only bears are chosen. ⓑ Find the probability that 2 bears and 3 dogs are chosen. ⓒ Find the probability that at least 2 dogs are chosen.",
+      "text_zh": "ⓐ 求只选择熊的概率。 ⓑ 求选择 2 只熊和 3 只狗的概率。 ⓒ 求至少选择 2 只狗的概率。"
+    },
+    {
+      "id": "fs-id1503479",
+      "tag": "p",
+      "en": "<p id=\"fs-id1503479\">A child randomly selects 3 gumballs from a container holding 4 purple gumballs, 8 yellow gumballs, and 2 green gumballs.</p>",
+      "zh": "<p id=\"fs-id1503479\">一个孩子从装有 4 个紫色口香糖、8 个黄色口香糖和 2 个绿色口香糖的容器中随机选择 3 个口香糖。</p>",
+      "text_en": "A child randomly selects 3 gumballs from a container holding 4 purple gumballs, 8 yellow gumballs, and 2 green gumballs.",
+      "text_zh": "一个孩子从装有 4 个紫色口香糖、8 个黄色口香糖和 2 个绿色口香糖的容器中随机选择 3 个口香糖。"
+    },
+    {
+      "id": "fs-id1464583",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1464583\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>Find the probability that all 3 gumballs selected are purple.</li>\n<li><span class=\"token\">ⓑ</span>Find the probability that no yellow gumballs are selected.</li>\n<li><span class=\"token\">ⓒ</span>Find the probability that at least 1 yellow gumball is selected.</li></ol>",
+      "zh": "<ol id=\"fs-id1464583\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>求所选的 3 个口香糖全部为紫色的概率。</li>\n<li><span class=\"token\">ⓑ</span>求没有黄色口香糖球被选中的概率。</li>\n<li><span class=\"token\">ⓒ</span>求至少选择 1 个黄色口香糖的概率。</li></ol>",
+      "text_en": "ⓐ Find the probability that all 3 gumballs selected are purple. ⓑ Find the probability that no yellow gumballs are selected. ⓒ Find the probability that at least 1 yellow gumball is selected.",
+      "text_zh": "ⓐ 求所选的 3 个口香糖全部为紫色的概率。 ⓑ 求没有黄色口香糖球被选中的概率。 ⓒ 求至少选择 1 个黄色口香糖的概率。"
+    },
+    {
+      "id": "fs-id1659455",
+      "tag": "p",
+      "en": "<p id=\"fs-id1659455\">Access these online resources for additional instruction and practice with probability.</p>",
+      "zh": "<p id=\"fs-id1659455\">访问这些在线资源以获得额外的指导和概率练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with probability.",
+      "text_zh": "访问这些在线资源以获得额外的指导和概率练习。"
+    },
+    {
+      "id": "fs-id1582738",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1582738\">\n<li><a href=\"http://openstax.org/l/introprob\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to Probability\">Introduction to Probability</a></li>\n<li><a href=\"http://openstax.org/l/determineprob\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Determining Probability\">Determining Probability</a></li></ul>",
+      "zh": "<ul id=\"fs-id1582738\">\n<li><a href=\"http://openstax.org/l/introprob\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Introduction to Probability\">概率导论</a></li>\n<li><a href=\"http://openstax.org/l/determineprob\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Determining Probability\">确定概率</a></li></ul>",
+      "text_en": "Introduction to Probability Determining Probability",
+      "text_zh": "概率导论 确定概率"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">13.7 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">13.7 小节练习</span></h3>",
+      "text_en": "13.7 Section Exercises",
+      "text_zh": "13.7 小节练习"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verbal</h4>",
+      "zh": "<h4 data-type=\"title\">口头练习</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头练习"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Numeric</h4>",
+      "zh": "<h4 data-type=\"title\">数值练习</h4>",
+      "text_en": "Numeric",
+      "text_zh": "数值练习"
+    },
+    {
+      "id": "fs-id1210672",
+      "tag": "p",
+      "en": "<p id=\"fs-id1210672\">For the following exercises, use the spinner shown in <a href=\"13-7-probability#CNX_Precalc_Figure_11_07_201\" class=\"autogenerated-content\" aria-label=\"View Figure 3\">Figure 3</a> to find the probabilities indicated.</p>",
+      "zh": "<p id=\"fs-id1210672\">对于以下练习，请使用如图所示的旋转器 <a href=\"13-7-probability#CNX_Precalc_Figure_11_07_201\" class=\"autogenerated-content\" aria-label=\"View Figure 3\">图 3</a>找出指定的概率。</p>",
+      "text_en": "For the following exercises, use the spinner shown in Figure 3 to find the probabilities indicated.",
+      "text_zh": "对于以下练习，请使用如图所示的旋转器 图 3 找出指定的概率。"
+    },
+    {
+      "id": "CNX_Precalc_Figure_11_07_201",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_07_201\"><figure data-id=\"CNX_Precalc_Figure_11_07_201\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1460534\" data-alt=\"A pie chart with eight pieces with one A colored blue, one B colored purple, once C colored orange, one D colored blue, one E colored red, one F colored green, one I colored green, and one O colored yellow.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of A pie chart with eight pieces with one A colored blue, one B colored purple, once C colored orange, one D colored blue, one E colored red, one F colored green, one I colored green, and one O colored yellow.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5fa1d916e94196f2511506efa90bc52ca7459325\" data-media-type=\"image/jpg\" alt=\"A pie chart with eight pieces with one A colored blue, one B colored purple, once C colored orange, one D colored blue, one E colored red, one F colored green, one I colored green, and one O colored yellow.\" width=\"344\" height=\"344\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5fa1d916e94196f2511506efa90bc52ca7459325\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_07_201\"><figure data-id=\"CNX_Precalc_Figure_11_07_201\" class=\"small ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1460534\" data-alt=\"A pie chart with eight pieces with one A colored blue, one B colored purple, once C colored orange, one D colored blue, one E colored red, one F colored green, one I colored green, and one O colored yellow.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of A pie chart with eight pieces with one A colored blue, one B colored purple, once C colored orange, one D colored blue, one E colored red, one F colored green, one I colored green, and one O colored yellow.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5fa1d916e94196f2511506efa90bc52ca7459325\" data-media-type=\"image/jpg\" alt=\"A pie chart with eight pieces with one A colored blue, one B colored purple, once C colored orange, one D colored blue, one E colored red, one F colored green, one I colored green, and one O colored yellow.\" width=\"344\" height=\"344\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5fa1d916e94196f2511506efa90bc52ca7459325\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 3",
+      "text_zh": "图 3"
+    },
+    {
+      "id": "fs-id1126554",
+      "tag": "p",
+      "en": "<p id=\"fs-id1126554\">For the following exercises, two coins are tossed.</p>",
+      "zh": "<p id=\"fs-id1126554\">在下面的练习中，抛掷两枚硬币。</p>",
+      "text_en": "For the following exercises, two coins are tossed.",
+      "text_zh": "在下面的练习中，抛掷两枚硬币。"
+    },
+    {
+      "id": "fs-id1527976",
+      "tag": "p",
+      "en": "<p id=\"fs-id1527976\">For the following exercises, four coins are tossed.</p>",
+      "zh": "<p id=\"fs-id1527976\">在下面的练习中，扔了四个硬币。</p>",
+      "text_en": "For the following exercises, four coins are tossed.",
+      "text_zh": "在下面的练习中，扔了四个硬币。"
+    },
+    {
+      "id": "fs-id1655960",
+      "tag": "p",
+      "en": "<p id=\"fs-id1655960\">For the following exercises, one card is drawn from a standard deck of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>52</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>52</mn>\n </mrow></annotation-xml></semantics></math></span> cards. Find the probability of drawing the following:</p>",
+      "zh": "<p id=\"fs-id1655960\">对于以下练习，从标准牌组中抽取一张牌 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>52</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>52</mn>\n </mrow></annotation-xml></semantics></math></span>牌。求绘制下列图形的概率：</p>",
+      "text_en": "For the following exercises, one card is drawn from a standard deck of 52 52 cards. Find the probability of drawing the following:",
+      "text_zh": "对于以下练习，从标准牌组中抽取一张牌 52 52 牌。求绘制下列图形的概率："
+    },
+    {
+      "id": "fs-id1464396",
+      "tag": "p",
+      "en": "<p id=\"fs-id1464396\">For the following exercises, two dice are rolled, and the results are summed.</p>",
+      "zh": "<p id=\"fs-id1464396\">对于以下练习，掷两个骰子，然后将结果相加。</p>",
+      "text_en": "For the following exercises, two dice are rolled, and the results are summed.",
+      "text_zh": "对于以下练习，掷两个骰子，然后将结果相加。"
+    },
+    {
+      "id": "fs-id1370163",
+      "tag": "p",
+      "en": "<p id=\"fs-id1370163\">For the following exercises, a coin is tossed, and a card is pulled from a standard deck. Find the probability of the following:</p>",
+      "zh": "<p id=\"fs-id1370163\">对于以下练习，将掷一枚硬币，并从标准牌组中抽出一张牌。求下列情况的概率：</p>",
+      "text_en": "For the following exercises, a coin is tossed, and a card is pulled from a standard deck. Find the probability of the following:",
+      "text_zh": "对于以下练习，将掷一枚硬币，并从标准牌组中抽出一张牌。求下列情况的概率："
+    },
+    {
+      "id": "fs-id962975",
+      "tag": "p",
+      "en": "<p id=\"fs-id962975\">For the following exercises, use this scenario: a bag of M&amp;Ms contains <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>12</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>12</mn>\n </mrow></annotation-xml></semantics></math></span> blue, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>6</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>6</mn>\n </mrow></annotation-xml></semantics></math></span> brown, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>10</mn>\n </mrow></annotation-xml></semantics></math></span> orange, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>8</mn>\n </mrow></annotation-xml></semantics></math></span> yellow, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>8</mn>\n </mrow></annotation-xml></semantics></math></span> red, and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>4</mn>\n </mrow></annotation-xml></semantics></math></span> green M&amp;Ms. Reaching into the bag, a person grabs 5 M&amp;Ms.</p>",
+      "zh": "<p id=\"fs-id962975\">对于以下练习，请使用以下场景：一袋 M&M 巧克力豆包含 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>12</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>12</mn>\n </mrow></annotation-xml></semantics></math></span>蓝色的， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>6</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>6</mn>\n </mrow></annotation-xml></semantics></math></span>棕色的， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>10</mn>\n </mrow></annotation-xml></semantics></math></span>橙子， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>8</mn>\n </mrow></annotation-xml></semantics></math></span>黄色的， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>8</mn>\n </mrow></annotation-xml></semantics></math></span>红色，和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>4</mn>\n </mrow></annotation-xml></semantics></math></span>绿色巧克力豆。一个人把手伸进袋子里，抓起 5 颗 M&M 巧克力豆。</p>",
+      "text_en": "For the following exercises, use this scenario: a bag of M&amp;Ms contains 12 12 blue, 6 6 brown, 10 10 orange, 8 8 yellow, 8 8 red, and 4 4 green M&amp;Ms. Reaching into the bag, a person grabs 5 M&amp;Ms.",
+      "text_zh": "对于以下练习，请使用以下场景：一袋 M&M 巧克力豆包含 12 12 蓝色的， 6 6 棕色的， 10 10 橙子， 8 8 黄色的， 8 8 红色，和 4 4 绿色巧克力豆。一个人把手伸进袋子里，抓起 5 颗 M&M 巧克力豆。"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Extensions</h4>",
+      "zh": "<h4 data-type=\"title\">拓展练习</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展练习"
+    },
+    {
+      "id": "fs-id1658091",
+      "tag": "p",
+      "en": "<p id=\"fs-id1658091\">Use the following scenario for the exercises that follow: In the game of Keno, a player starts by selecting <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span> numbers from the numbers <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>80.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>80.</mn>\n </mrow></annotation-xml></semantics></math></span> After the player makes his selections, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span> winning numbers are randomly selected from numbers <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>80.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>80.</mn>\n </mrow></annotation-xml></semantics></math></span> A win occurs if the player has correctly selected <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>5</mn>\n </mrow></annotation-xml></semantics></math></span> of the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span> winning numbers. (Round all answers to the nearest hundredth of a percent.)</p>",
+      "zh": "<p id=\"fs-id1658091\">使用以下场景进行后续练习： 在基诺游戏中，玩家首先选择 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span>来自数字的数字 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>1</mn>\n </mrow></annotation-xml></semantics></math></span>到 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>80.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>80.</mn>\n </mrow></annotation-xml></semantics></math></span>玩家做出选择后， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span>中奖号码是从号码中随机选择的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>1</mn>\n </mrow></annotation-xml></semantics></math></span>到 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>80.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>80.</mn>\n </mrow></annotation-xml></semantics></math></span>如果玩家选择正确，则获胜 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>或 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>5</mn>\n </mrow></annotation-xml></semantics></math></span>的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>20</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>20</mn>\n </mrow></annotation-xml></semantics></math></span>中奖号码。 （所有答案四舍五入到最接近的百分之一。）</p>",
+      "text_en": "Use the following scenario for the exercises that follow: In the game of Keno, a player starts by selecting 20 20 numbers from the numbers 1 1 to 80. 80. After the player makes his selections, 20 20 winning numbers are randomly selected from numbers 1 1 to 80. 80. A win occurs if the player has correctly selected 3 , 4 , 3 , 4 , or 5 5 of the 20 20 winning numbers. (Round all answers to the nearest hundredth of a percent.)",
+      "text_zh": "使用以下场景进行后续练习： 在基诺游戏中，玩家首先选择 20 20 来自数字的数字 1 1 到 80. 80. 玩家做出选择后， 20 20 中奖号码是从号码中随机选择的 1 1 到 80. 80. 如果玩家选择正确，则获胜 3 , 4 , 3 , 4 , 或 5 5 的 20 20 中奖号码。 （所有答案四舍五入到最接近的百分之一。）"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Real-World Applications</h4>",
+      "zh": "<h4 data-type=\"title\">实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "fs-id1434249",
+      "tag": "p",
+      "en": "<p id=\"fs-id1434249\" class=\"has-noteref\">Use this data for the exercises that follow: In 2013, there were roughly 317 million citizens in the United States, and about 40 million were elderly (aged 65 and over).<sup id=\"footnote-ref2\" data-type=\"footnote-number\"><a href=\"13-7-probability#fs-id1246430\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 2\" data-type=\"footnote-link\">2</a></sup></p>",
+      "zh": "<p id=\"fs-id1434249\" class=\"has-noteref\">使用此数据进行以下练习：2013 年，美国大约有 3.17 亿公民，其中约 4000 万是老年人（65 岁及以上）。<sup id=\"footnote-ref2\" data-type=\"footnote-number\"><a href=\"13-7-probability#fs-id1246430\" role=\"doc-noteref\" epub:type=\"noteref\" aria-label=\"Go to 2\" data-type=\"footnote-link\">2</a></sup></p>",
+      "text_en": "Use this data for the exercises that follow: In 2013, there were roughly 317 million citizens in the United States, and about 40 million were elderly (aged 65 and over). 2",
+      "text_zh": "使用此数据进行以下练习：2013 年，美国大约有 3.17 亿公民，其中约 4000 万是老年人（65 岁及以上）。 2"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"footnote-refs-title\">Footnotes</h3>",
+      "zh": "<h3 data-type=\"footnote-refs-title\">脚注</h3>",
+      "text_en": "Footnotes",
+      "text_zh": "脚注"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "ul",
+      "en": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"eip-id1165135209268\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">The figure is for illustrative purposes only and does not model any particular storm.</span></li><li id=\"fs-id1246430\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">2</a><span data-type=\"footnote-ref-content\">United States Census Bureau. <a href=\"http://www.census.gov\" aria-label=\"Go to http://www.census.gov\" data-bare-link=\"true\">http://www.census.gov</a></span></li></ul>",
+      "zh": "<ul data-list-type=\"bulleted\" data-bullet-style=\"none\"><li id=\"eip-id1165135209268\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref1\">1</a><span data-type=\"footnote-ref-content\">该图仅作示意，并不对应任何特定风暴。</span></li><li id=\"fs-id1246430\" data-type=\"footnote-ref\"><a role=\"doc-backlink\" href=\"#footnote-ref2\">2</a><span data-type=\"footnote-ref-content\">美国人口普查局。 <a href=\"http://www.census.gov\" aria-label=\"Go to http://www.census.gov\" data-bare-link=\"true\">http://www.census.gov</a></span></li></ul>",
+      "text_en": "1 The figure is for illustrative purposes only and does not model any particular storm. 2 United States Census Bureau. http://www.census.gov",
+      "text_zh": "1 该图仅作示意，并不对应任何特定风暴。 2 美国人口普查局。 http://www.census.gov"
+    }
+  ]
+}

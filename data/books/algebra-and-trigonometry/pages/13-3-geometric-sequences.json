@@ -1,0 +1,719 @@
+{
+  "book": "algebra-and-trigonometry",
+  "slug": "13-3-geometric-sequences",
+  "title": {
+    "en": "13.3 Geometric Sequences",
+    "zh": "13.3 等比数列"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry/pages/13-3-geometric-sequences",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-3-geometric-sequences",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.3 Geometric Sequences</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.3 等比数列</span></h2>",
+      "text_en": " 13.3 Geometric Sequences",
+      "text_zh": "13.3 等比数列"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "abstract-2",
+      "tag": "ul",
+      "en": "<ul><li>Find the common ratio for a geometric sequence.</li><li>List the terms of a geometric sequence.</li><li>Use a recursive formula for a geometric sequence.</li><li>Use an explicit formula for a geometric sequence.</li></ul>",
+      "zh": "<ul><li>求几何数列的公比。</li><li>列出几何数列的项。</li><li>对几何数列使用递归公式。</li><li>对几何数列使用通项公式。</li></ul>",
+      "text_en": "Find the common ratio for a geometric sequence. List the terms of a geometric sequence. Use a recursive formula for a geometric sequence. Use an explicit formula for a geometric sequence.",
+      "text_zh": "求几何数列的公比。 列出几何数列的项。 对几何数列使用递归公式。 对几何数列使用通项公式。"
+    },
+    {
+      "id": "page_94ee3a01-1ca8-4d05-8e23-a5baba74e1a6_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_94ee3a01-1ca8-4d05-8e23-a5baba74e1a6_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">13.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Geometric Sequences</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_94ee3a01-1ca8-4d05-8e23-a5baba74e1a6_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">13.3</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">等比数列</span></h2>",
+      "text_en": "13.3 Geometric Sequences",
+      "text_zh": "13.3 等比数列"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00003",
+      "tag": "ul",
+      "en": "<ul>\n<li>Find the common ratio for a geometric sequence.</li>\n<li>List the terms of a geometric sequence.</li>\n<li>Use a recursive formula for a geometric sequence.</li>\n<li>Use an explicit formula for a geometric sequence.</li></ul>",
+      "zh": "<ul>\n<li>求几何数列的公比。</li>\n<li>列出几何数列的项。</li>\n<li>对几何数列使用递归公式。</li>\n<li>对几何数列使用通项公式。</li></ul>",
+      "text_en": "Find the common ratio for a geometric sequence. List the terms of a geometric sequence. Use a recursive formula for a geometric sequence. Use an explicit formula for a geometric sequence.",
+      "text_zh": "求几何数列的公比。 列出几何数列的项。 对几何数列使用递归公式。 对几何数列使用通项公式。"
+    },
+    {
+      "id": "fs-id1165137639564",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137639564\">Many jobs offer an annual cost-of-living increase to keep salaries consistent with inflation. Suppose, for example, a recent college graduate finds a position as a sales manager earning an annual salary of $26,000. He is promised a 2% cost of living increase each year. His annual salary in any given year can be found by multiplying his salary from the previous year by 102%. His salary will be $26,520 after one year; $27,050.40 after two years; $27,591.41 after three years; and so on. When a salary increases by a constant rate each year, the salary grows by a constant factor. In this section, we will review sequences that grow in this way.</p>",
+      "zh": "<p id=\"fs-id1165137639564\">许多工作的生活费用每年都会增加，以保持工资与通货膨胀保持一致。例如，假设一名刚毕业的大学毕业生找到了一份销售经理的职位，年薪为 26,000 美元。他被承诺生活费用每年增加 2%。任何一年他的年薪都可以通过上一年的薪水乘以102%得出。一年后他的薪水将为$26,520；两年后 27,050.40 美元；三年后 27,591.41 美元；等等。当工资每年以恒定的速度增长时，工资就会以恒定的系数增长。在本节中，我们将回顾以这种方式生长的数列。</p>",
+      "text_en": "Many jobs offer an annual cost-of-living increase to keep salaries consistent with inflation. Suppose, for example, a recent college graduate finds a position as a sales manager earning an annual salary of $26,000. He is promised a 2% cost of living increase each year. His annual salary in any given year can be found by multiplying his salary from the previous year by 102%. His salary will be $26,520 after one year; $27,050.40 after two years; $27,591.41 after three years; and so on. When a salary increases by a constant rate each year, the salary grows by a constant factor. In this section, we will review sequences that grow in this way.",
+      "text_zh": "许多工作的生活费用每年都会增加，以保持工资与通货膨胀保持一致。例如，假设一名刚毕业的大学毕业生找到了一份销售经理的职位，年薪为 26,000 美元。他被承诺生活费用每年增加 2%。任何一年他的年薪都可以通过上一年的薪水乘以102%得出。一年后他的薪水将为$26,520；两年后 27,050.40 美元；三年后 27,591.41 美元；等等。当工资每年以恒定的速度增长时，工资就会以恒定的系数增长。在本节中，我们将回顾以这种方式生长的数列。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding Common Ratios</h3>",
+      "zh": "<h3 data-type=\"title\">寻找共同比率</h3>",
+      "text_en": "Finding Common Ratios",
+      "text_zh": "寻找共同比率"
+    },
+    {
+      "id": "fs-id1165137894517",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137894517\">The yearly salary values described form a <strong>geometric sequence</strong> because they change by a constant factor each year. Each term of a geometric sequence increases or decreases by a constant factor called the <strong>common ratio</strong>. The sequence below is an example of a geometric sequence because each term increases by a constant factor of 6. Multiplying any term of the sequence by the common ratio 6 generates the subsequent term.</p>",
+      "zh": "<p id=\"fs-id1165137894517\">所描述的年薪值形成 <strong>等比数列</strong>因为它们每年都会发生恒定的变化。等比数列的每一项增加或减少一个常数因子，称为 <strong>公比</strong>。下面的数列是等比数列的示例，因为每一项都以常数因子 6 增加。将数列的任何一项乘以公比 6 都会生成后续项。</p>",
+      "text_en": "The yearly salary values described form a geometric sequence because they change by a constant factor each year. Each term of a geometric sequence increases or decreases by a constant factor called the common ratio . The sequence below is an example of a geometric sequence because each term increases by a constant factor of 6. Multiplying any term of the sequence by the common ratio 6 generates the subsequent term.",
+      "text_zh": "所描述的年薪值形成 等比数列 因为它们每年都会发生恒定的变化。等比数列的每一项增加或减少一个常数因子，称为 公比 。下面的数列是等比数列的示例，因为每一项都以常数因子 6 增加。将数列的任何一项乘以公比 6 都会生成后续项。"
+    },
+    {
+      "id": "fs-id1165137855264",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137855264\">A <span data-type=\"term\" id=\"term898\" group-by=\"g\">geometric sequence</span> is one in which any term divided by the previous term is a constant. This constant is called the <span data-type=\"term\" id=\"term899\" group-by=\"c\">common ratio</span> of the sequence. The common ratio can be found by dividing any term in the sequence by the previous term. If <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span> is the initial term of a geometric sequence and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mi>r</mi>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> is the common ratio, the sequence will be</p>",
+      "zh": "<p id=\"fs-id1165137855264\">A <span data-type=\"term\" id=\"term898\" group-by=\"g\">等比数列</span>是其中任何一项除以前一项都是常数的项。这个常数称为 <span data-type=\"term\" id=\"term899\" group-by=\"c\">公比</span>的数列。公比可以通过将数列中的任何一项除以前一项来找到。如果 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span>是几何数列的首项， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mi>r</mi>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span>是公比，数列将是</p>",
+      "text_en": "A geometric sequence is one in which any term divided by the previous term is a constant. This constant is called the common ratio of the sequence. The common ratio can be found by dividing any term in the sequence by the previous term. If a 1 a 1 is the initial term of a geometric sequence and r r is the common ratio, the sequence will be",
+      "text_zh": "A 等比数列 是其中任何一项除以前一项都是常数的项。这个常数称为 公比 的数列。公比可以通过将数列中的任何一项除以前一项来找到。如果 a 1 a 1 是几何数列的首项， r r 是公比，数列将是"
+    },
+    {
+      "id": "fs-id1165135388542",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135388542\"><strong>Given a set of numbers, determine if they represent a geometric sequence.</strong></p>",
+      "zh": "<p id=\"fs-id1165135388542\"><strong>给定一组数字，确定它们是否表示几何数列。</strong></p>",
+      "text_en": "Given a set of numbers, determine if they represent a geometric sequence.",
+      "text_zh": "给定一组数字，确定它们是否表示几何数列。"
+    },
+    {
+      "id": "fs-id1165137399185",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137399185\" type=\"1\">\n<li>Divide each term by the previous term.</li>\n<li>Compare the quotients. If they are the same, a common ratio exists and the sequence is geometric.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137399185\" type=\"1\">\n<li>将每一项除以前一项。</li>\n<li>比较商。如果它们相同，则存在公共比率并且数列是几何的。</li></ol>",
+      "text_en": "Divide each term by the previous term. Compare the quotients. If they are the same, a common ratio exists and the sequence is geometric.",
+      "text_zh": "将每一项除以前一项。 比较商。如果它们相同，则存在公共比率并且数列是几何的。"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding Common Ratios</h4>",
+      "zh": "<h4 data-type=\"title\">寻找共同比率</h4>",
+      "text_en": "Finding Common Ratios",
+      "text_zh": "寻找共同比率"
+    },
+    {
+      "id": "fs-id1165137462087",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137462087\">Is the sequence geometric? If so, find the common ratio.</p>",
+      "zh": "<p id=\"fs-id1165137462087\">该数列是等比数列吗？若是，求公比。</p>",
+      "text_en": "Is the sequence geometric? If so, find the common ratio.",
+      "text_zh": "该数列是等比数列吗？若是，求公比。"
+    },
+    {
+      "id": "fs-id1165137911197",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137911197\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>1</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>8</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>16</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>1</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>8</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>16</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>48</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>12</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,&nbsp;</mtext><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>48</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>12</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,&nbsp;</mtext><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow></annotation-xml></semantics></math>\n\n</li></ol>",
+      "zh": "<ol id=\"fs-id1165137911197\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>1</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>8</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>16</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>1</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>8</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>16</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow></annotation-xml></semantics></math>\n</li>\n<li><span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>48</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>12</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,&nbsp;</mtext><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>48</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>12</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>4</mn><mtext>,&nbsp;</mtext><mn>2</mn><mtext>,</mtext><mspace width=\"0.8em\"></mspace><mn>...</mn>\n </mrow></annotation-xml></semantics></math>\n\n</li></ol>",
+      "text_en": "ⓐ 1 , 2 , 4 , 8 , 16 , ... 1 , 2 , 4 , 8 , 16 , ... ⓑ 48 , 12 , 4 ,&nbsp; 2 , ... 48 , 12 , 4 ,&nbsp; 2 , ...",
+      "text_zh": "ⓐ 1 , 2 , 4 , 8 , 16 , ... 1 , 2 , 4 , 8 , 16 , ... ⓑ 48 , 12 , 4 ,&nbsp; 2 , ... 48 , 12 , 4 ,&nbsp; 2 , ..."
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1165137635400",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137635400\">Divide each term by the previous term to determine whether a common ratio exists.</p>",
+      "zh": "<p id=\"fs-id1165137635400\">将每一项除以前一项以确定是否存在公比。</p>",
+      "text_en": "Divide each term by the previous term to determine whether a common ratio exists.",
+      "text_zh": "将每一项除以前一项以确定是否存在公比。"
+    },
+    {
+      "id": "fs-id1165137410224",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137410224\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>1</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mn>2</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>8</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>16</mn>\n       </mrow>\n       <mn>8</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>1</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mn>2</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>8</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>16</mn>\n       </mrow>\n       <mn>8</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow></annotation-xml></semantics></math>\n\n<p id=\"fs-id1165137837038\">The sequence is geometric because there is a common ratio. The common ratio is 2.</p>\n</li>\n<li><span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n       <mrow>\n        <mn>48</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>4</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>3</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>2</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n       <mrow>\n        <mn>48</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>4</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>3</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>2</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow></annotation-xml></semantics></math>\n\n\n<p id=\"fs-id1165137603152\">The sequence is not geometric because there is not a common ratio.</p>\n</li></ol>",
+      "zh": "<ol id=\"fs-id1165137410224\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>1</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mn>2</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>8</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>16</mn>\n       </mrow>\n       <mn>8</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>1</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mn>2</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>8</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>16</mn>\n       </mrow>\n       <mn>8</mn>\n      </mfrac>\n      <mo>=</mo><mn>2</mn>\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow></annotation-xml></semantics></math>\n\n<p id=\"fs-id1165137837038\">该数列是几何的，因为有一个共同的比率。公比为2。</p>\n</li>\n<li><span class=\"token\">ⓑ</span> <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n       <mrow>\n        <mn>48</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>4</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>3</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>2</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtable columnalign=\"left\">\n   <mtr columnalign=\"left\">\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n       <mrow>\n        <mn>48</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>4</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>4</mn>\n       <mrow>\n        <mn>12</mn>\n       </mrow>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>3</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow></mrow>\n    </mtd>\n    <mtd columnalign=\"left\">\n     <mrow>\n      <mfrac>\n       <mn>2</mn>\n       <mn>4</mn>\n      </mfrac>\n      <mo>=</mo><mfrac>\n       <mn>1</mn>\n       <mn>2</mn>\n      </mfrac>\n\n     </mrow>\n    </mtd>\n   </mtr>\n\n  </mtable>\n </mrow></annotation-xml></semantics></math>\n\n\n<p id=\"fs-id1165137603152\">该数列不是几何数列，因为没有共同的比率。</p>\n</li></ol>",
+      "text_en": "ⓐ 2 1 = 2 4 2 = 2 8 4 = 2 16 8 = 2 2 1 = 2 4 2 = 2 8 4 = 2 16 8 = 2 The sequence is geometric because there is a common ratio. The common ratio is 2. ⓑ 12 48 = 1 4 4 12 = 1 3 2 4 = 1 2 12 48 = 1 4 4 12 = 1 3 2 4 = 1 2 The sequence is not geometric because there is not a common ratio.",
+      "text_zh": "ⓐ 2 1 = 2 4 2 = 2 8 4 = 2 16 8 = 2 2 1 = 2 4 2 = 2 8 4 = 2 16 8 = 2 该数列是几何的，因为有一个共同的比率。公比为2。 ⓑ 12 48 = 1 4 4 12 = 1 3 2 4 = 1 2 12 48 = 1 4 4 12 = 1 3 2 4 = 1 2 该数列不是几何数列，因为没有共同的比率。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis</span></h4>",
+      "zh": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">分析</span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1165137448166",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137448166\">The graph of each sequence is shown in <a href=\"13-3-geometric-sequences#CNX_Precalc_Figure_11_03_002\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">Figure 1</a>. It seems from the graphs that both (a) and (b) appear have the form of the graph of an exponential function in this viewing window. However, we know that (a) is geometric and so this interpretation holds, but (b) is not.</p>",
+      "zh": "<p id=\"fs-id1165137448166\">每个数列的图显示在 <a href=\"13-3-geometric-sequences#CNX_Precalc_Figure_11_03_002\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">图 1</a>。从图中可以看出，(a)和(b)在该观察窗口中都呈现出指数函数图形的形式。然而，我们知道 (a) 是几何的，因此这种解释成立，但 (b) 则不然。</p>",
+      "text_en": "The graph of each sequence is shown in Figure 1 . It seems from the graphs that both (a) and (b) appear have the form of the graph of an exponential function in this viewing window. However, we know that (a) is geometric and so this interpretation holds, but (b) is not.",
+      "text_zh": "每个数列的图显示在 图 1 。从图中可以看出，(a)和(b)在该观察窗口中都呈现出指数函数图形的形式。然而，我们知道 (a) 是几何的，因此这种解释成立，但 (b) 则不然。"
+    },
+    {
+      "id": "CNX_Precalc_Figure_11_03_002",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_03_002\"><figure data-id=\"CNX_Precalc_Figure_11_03_002\" class=\"ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137644904\" data-alt=\"Graph of two sequences where graph (a) is geometric and graph (b) is exponential.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of two sequences where graph (a) is geometric and graph (b) is exponential.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/668eabfc353abae76514e1d8ff4e078ce4d3bf0b\" data-media-type=\"image/jpg\" alt=\"Graph of two sequences where graph (a) is geometric and graph (b) is exponential.\" width=\"801\" height=\"386\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/668eabfc353abae76514e1d8ff4e078ce4d3bf0b\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">1</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_03_002\"><figure data-id=\"CNX_Precalc_Figure_11_03_002\" class=\"ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137644904\" data-alt=\"Graph of two sequences where graph (a) is geometric and graph (b) is exponential.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of two sequences where graph (a) is geometric and graph (b) is exponential.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/668eabfc353abae76514e1d8ff4e078ce4d3bf0b\" data-media-type=\"image/jpg\" alt=\"Graph of two sequences where graph (a) is geometric and graph (b) is exponential.\" width=\"801\" height=\"386\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/668eabfc353abae76514e1d8ff4e078ce4d3bf0b\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">1</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 1",
+      "text_zh": "图 1"
+    },
+    {
+      "id": "fs-id1165137611774",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137611774\"><strong>If you are told that a sequence is geometric, do you have to divide every term by the previous term to find the common ratio?</strong></p>",
+      "zh": "<p id=\"fs-id1165137611774\"><strong>如果你被告知一个数列是几何数列，你是否必须将每一项除以前一项才能找到公比？</strong></p>",
+      "text_en": "If you are told that a sequence is geometric, do you have to divide every term by the previous term to find the common ratio?",
+      "text_zh": "如果你被告知一个数列是几何数列，你是否必须将每一项除以前一项才能找到公比？"
+    },
+    {
+      "id": "fs-id1165135408468",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135408468\">Is the sequence geometric? If so, find the common ratio.</p>",
+      "zh": "<p id=\"fs-id1165135408468\">该数列是等比数列吗？若是，求公比。</p>",
+      "text_en": "Is the sequence geometric? If so, find the common ratio.",
+      "text_zh": "该数列是等比数列吗？若是，求公比。"
+    },
+    {
+      "id": "fs-id1165137462478",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137462478\">Is the sequence geometric? If so, find the common ratio.</p>",
+      "zh": "<p id=\"fs-id1165137462478\">该数列是等比数列吗？若是，求公比。</p>",
+      "text_en": "Is the sequence geometric? If so, find the common ratio.",
+      "text_zh": "该数列是等比数列吗？若是，求公比。"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Writing Terms of Geometric Sequences</h3>",
+      "zh": "<h3 data-type=\"title\">写出等比数列的各项</h3>",
+      "text_en": "Writing Terms of Geometric Sequences",
+      "text_zh": "写出等比数列的各项"
+    },
+    {
+      "id": "fs-id1165137659713",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137659713\">Now that we can identify a geometric sequence, we will learn how to find the terms of a geometric sequence if we are given the first term and the common ratio. The terms of a geometric sequence can be found by beginning with the first term and multiplying by the common ratio repeatedly. For instance, if the first term of a geometric sequence is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><mo>−</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><mo>−</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span> and the common ratio is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>=</mo><mn>4, </mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>=</mo><mn>4, </mn>\n </mrow></annotation-xml></semantics></math></span> we can find subsequent terms by multiplying <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>2</mn><mo>⋅</mo><mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>2</mn><mo>⋅</mo><mn>4</mn>\n </mrow></annotation-xml></semantics></math></span> to get <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>8</mn>\n </mrow></annotation-xml></semantics></math></span> then multiplying the result <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>8</mn><mo>⋅</mo><mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>8</mn><mo>⋅</mo><mn>4</mn>\n </mrow></annotation-xml></semantics></math></span> to get <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>32</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>32</mn>\n </mrow></annotation-xml></semantics></math></span> and so on.</p>",
+      "zh": "<p id=\"fs-id1165137659713\">现在我们可以识别几何数列，如果给定第一项和公比，我们将学习如何找到几何数列的项。等比数列的项可以通过从第一项开始并反复乘以公比来找到。例如，如果几何数列的第一项是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><mo>−</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>=</mo><mo>−</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span>公比是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>=</mo><mn>4, </mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>=</mo><mn>4, </mn>\n </mrow></annotation-xml></semantics></math></span>我们可以通过乘法找到后续项 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>2</mn><mo>⋅</mo><mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>2</mn><mo>⋅</mo><mn>4</mn>\n </mrow></annotation-xml></semantics></math></span>要得到 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>8</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>8</mn>\n </mrow></annotation-xml></semantics></math></span>然后将结果相乘 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>8</mn><mo>⋅</mo><mn>4</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>8</mn><mo>⋅</mo><mn>4</mn>\n </mrow></annotation-xml></semantics></math></span>要得到 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>−</mo><mn>32</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>−</mo><mn>32</mn>\n </mrow></annotation-xml></semantics></math></span>等等。</p>",
+      "text_en": "Now that we can identify a geometric sequence, we will learn how to find the terms of a geometric sequence if we are given the first term and the common ratio. The terms of a geometric sequence can be found by beginning with the first term and multiplying by the common ratio repeatedly. For instance, if the first term of a geometric sequence is a 1 = − 2 a 1 = − 2 and the common ratio is r = 4, r = 4, we can find subsequent terms by multiplying − 2 ⋅ 4 − 2 ⋅ 4 to get − 8 − 8 then multiplying the result − 8 ⋅ 4 − 8 ⋅ 4 to get − 32 − 32 and so on.",
+      "text_zh": "现在我们可以识别几何数列，如果给定第一项和公比，我们将学习如何找到几何数列的项。等比数列的项可以通过从第一项开始并反复乘以公比来找到。例如，如果几何数列的第一项是 a 1 = − 2 a 1 = − 2 公比是 r = 4, r = 4, 我们可以通过乘法找到后续项 − 2 ⋅ 4 − 2 ⋅ 4 要得到 − 8 − 8 然后将结果相乘 − 8 ⋅ 4 − 8 ⋅ 4 要得到 − 32 − 32 等等。"
+    },
+    {
+      "id": "fs-id1165137472075",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137472075\">The first four terms are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>{</mo><mn>–2</mn><mtext>,&nbsp;</mtext><mn>–8</mn><mtext>,&nbsp;</mtext><mn>–32</mn><mtext>,&nbsp;</mtext><mn>–128</mn><mo>}</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>{</mo><mn>–2</mn><mtext>,&nbsp;</mtext><mn>–8</mn><mtext>,&nbsp;</mtext><mn>–32</mn><mtext>,&nbsp;</mtext><mn>–128</mn><mo>}</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137472075\">前四项是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>{</mo><mn>–2</mn><mtext>,&nbsp;</mtext><mn>–8</mn><mtext>,&nbsp;</mtext><mn>–32</mn><mtext>,&nbsp;</mtext><mn>–128</mn><mo>}</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>{</mo><mn>–2</mn><mtext>,&nbsp;</mtext><mn>–8</mn><mtext>,&nbsp;</mtext><mn>–32</mn><mtext>,&nbsp;</mtext><mn>–128</mn><mo>}</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "The first four terms are { –2 ,&nbsp; –8 ,&nbsp; –32 ,&nbsp; –128 } . { –2 ,&nbsp; –8 ,&nbsp; –32 ,&nbsp; –128 } .",
+      "text_zh": "前四项是 { –2 ,&nbsp; –8 ,&nbsp; –32 ,&nbsp; –128 } . { –2 ,&nbsp; –8 ,&nbsp; –32 ,&nbsp; –128 } ."
+    },
+    {
+      "id": "fs-id1165137473764",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137473764\"><strong>Given the first term and the common factor, find the first four terms of a geometric sequence.</strong></p>",
+      "zh": "<p id=\"fs-id1165137473764\"><strong>给定第一项和公因数，找到等比数列的前四项。</strong></p>",
+      "text_en": "Given the first term and the common factor, find the first four terms of a geometric sequence.",
+      "text_zh": "给定第一项和公因数，找到等比数列的前四项。"
+    },
+    {
+      "id": "fs-id1165137409884",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137409884\" type=\"1\"><li>Multiply the initial term, <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math> by the common ratio to find the next term, <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>Repeat the process, using <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> to find <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> and then <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> to find <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>4,</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>4,</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math> until all four terms have been identified.</li>\n<li>Write the terms separated by commons within brackets.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137409884\" type=\"1\"><li>乘以初始项， <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math>通过公比找到下一项， <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub><mo>.</mo>\n </mrow></annotation-xml></semantics></math> </li>\n<li>重复该过程，使用 <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mi>n</mi>\n  </msub>\n  <mo>=</mo><msub>\n   <mi>a</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math>找到 <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math>进而 <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math>找到 <math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>4,</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>4,</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math>直到所有四个项都被确定。</li>\n<li>将项写在括号内，并用常用符号分隔。</li></ol>",
+      "text_en": "Multiply the initial term, a 1 , a 1 , by the common ratio to find the next term, a 2 . a 2 . Repeat the process, using a n = a 2 a n = a 2 to find a 3 a 3 and then a 3 a 3 to find a 4, a 4, until all four terms have been identified. Write the terms separated by commons within brackets.",
+      "text_zh": "乘以初始项， a 1 , a 1 , 通过公比找到下一项， a 2 . a 2 . 重复该过程，使用 a n = a 2 a n = a 2 找到 a 3 a 3 进而 a 3 a 3 找到 a 4, a 4, 直到所有四个项都被确定。 将项写在括号内，并用常用符号分隔。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Writing the Terms of a Geometric Sequence</h4>",
+      "zh": "<h4 data-type=\"title\">写出几何数列的项</h4>",
+      "text_en": "Writing the Terms of a Geometric Sequence",
+      "text_zh": "写出几何数列的项"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Recursive Formulas for Geometric Sequences</h3>",
+      "zh": "<h3 data-type=\"title\">使用几何数列的递归公式</h3>",
+      "text_en": "Using Recursive Formulas for Geometric Sequences",
+      "text_zh": "使用几何数列的递归公式"
+    },
+    {
+      "id": "fs-id1165137641691",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137641691\">A <span data-type=\"term\" class=\"no-emphasis\" id=\"term900\" group-by=\"r\">recursive formula</span> allows us to find any term of a geometric sequence by using the previous term. Each term is the product of the common ratio and the previous term. For example, suppose the common ratio is 9. Then each term is nine times the previous term. As with any recursive formula, the initial term must be given.</p>",
+      "zh": "<p id=\"fs-id1165137641691\">A <span data-type=\"term\" class=\"no-emphasis\" id=\"term900\" group-by=\"r\">递推公式</span>允许我们通过使用前一项来找到几何数列的任何一项。每一项都是公比与前一项的乘积。例如，假设公比是9。那么每一项都是前一项的九倍。与任何递归公式一样，必须给出初始项。</p>",
+      "text_en": "A recursive formula allows us to find any term of a geometric sequence by using the previous term. Each term is the product of the common ratio and the previous term. For example, suppose the common ratio is 9. Then each term is nine times the previous term. As with any recursive formula, the initial term must be given.",
+      "text_zh": "A 递推公式 允许我们通过使用前一项来找到几何数列的任何一项。每一项都是公比与前一项的乘积。例如，假设公比是9。那么每一项都是前一项的九倍。与任何递归公式一样，必须给出初始项。"
+    },
+    {
+      "id": "fs-id1165137463184",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137463184\">The recursive formula for a geometric sequence with common ratio <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mi>r</mi>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span> and first term <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span> is</p>",
+      "zh": "<p id=\"fs-id1165137463184\">等比数列的递推公式 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mi>r</mi>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mi>r</mi></annotation-xml></semantics></math></span>和第一学期 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span>是</p>",
+      "text_en": "The recursive formula for a geometric sequence with common ratio r r and first term a 1 a 1 is",
+      "text_zh": "等比数列的递推公式 r r 和第一学期 a 1 a 1 是"
+    },
+    {
+      "id": "fs-id1165137559120",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137559120\"><strong>Given the first several terms of a geometric sequence, write its recursive formula.</strong></p>",
+      "zh": "<p id=\"fs-id1165137559120\"><strong>给定几何数列的前几项，写出它的递归公式。</strong></p>",
+      "text_en": "Given the first several terms of a geometric sequence, write its recursive formula.",
+      "text_zh": "给定几何数列的前几项，写出它的递归公式。"
+    },
+    {
+      "id": "fs-id1165137442323",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137442323\" type=\"1\">\n<li>State the initial term.</li>\n<li>Find the common ratio by dividing any term by the preceding term.</li>\n<li>Substitute the common ratio into the recursive formula for a geometric sequence.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137442323\" type=\"1\">\n<li>说出初始项。</li>\n<li>将任意一项除以前一项即可求出公比。</li>\n<li>将公比代入等比数列的递归公式中。</li></ol>",
+      "text_en": "State the initial term. Find the common ratio by dividing any term by the preceding term. Substitute the common ratio into the recursive formula for a geometric sequence.",
+      "text_zh": "说出初始项。 将任意一项除以前一项即可求出公比。 将公比代入等比数列的递归公式中。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using Recursive Formulas for Geometric Sequences</h4>",
+      "zh": "<h4 data-type=\"title\">使用几何数列的递归公式</h4>",
+      "text_en": "Using Recursive Formulas for Geometric Sequences",
+      "text_zh": "使用几何数列的递归公式"
+    },
+    {
+      "id": "fs-id1165137470342",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137470342\">Write a recursive formula for the following geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137470342\">写出下列等比数列的递推公式。</p>",
+      "text_en": "Write a recursive formula for the following geometric sequence.",
+      "text_zh": "写出下列等比数列的递推公式。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1165137645992",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137645992\">The first term is given as 6. The common ratio can be found by dividing the second term by the first term.</p>",
+      "zh": "<p id=\"fs-id1165137645992\">第一项给出为 6。可以通过将第二项除以第一项来找到公比。</p>",
+      "text_en": "The first term is given as 6. The common ratio can be found by dividing the second term by the first term.",
+      "text_zh": "第一项给出为 6。可以通过将第二项除以第一项来找到公比。"
+    },
+    {
+      "id": "fs-id1165137539505",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137539505\">Substitute the common ratio into the recursive formula for geometric sequences and define <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137539505\">将公比代入等比数列的递推公式并定义 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Substitute the common ratio into the recursive formula for geometric sequences and define a 1 . a 1 .",
+      "text_zh": "将公比代入等比数列的递推公式并定义 a 1 . a 1 ."
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis</span></h4>",
+      "zh": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">分析</span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1165137409471",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137409471\">The sequence of data points follows an exponential pattern. The common ratio is also the base of an exponential function as shown in <a href=\"13-3-geometric-sequences#CNX_Precalc_Figure_11_03_003\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">Figure 2</a></p>",
+      "zh": "<p id=\"fs-id1165137409471\">数据点的数列遵循指数规律。公比也是指数函数的基础，如下所示 <a href=\"13-3-geometric-sequences#CNX_Precalc_Figure_11_03_003\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">图 2</a></p>",
+      "text_en": "The sequence of data points follows an exponential pattern. The common ratio is also the base of an exponential function as shown in Figure 2",
+      "text_zh": "数据点的数列遵循指数规律。公比也是指数函数的基础，如下所示 图 2"
+    },
+    {
+      "id": "CNX_Precalc_Figure_11_03_003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_03_003\"><figure data-id=\"CNX_Precalc_Figure_11_03_003\" class=\"ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137804290\" data-alt=\"Graph of the geometric sequence.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of the geometric sequence.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8cf714ff4a58989ca07f0b0c841a89e2c5f04b79\" data-media-type=\"image/jpg\" alt=\"Graph of the geometric sequence.\" width=\"338\" height=\"301\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8cf714ff4a58989ca07f0b0c841a89e2c5f04b79\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_03_003\"><figure data-id=\"CNX_Precalc_Figure_11_03_003\" class=\"ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137804290\" data-alt=\"Graph of the geometric sequence.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of the geometric sequence.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/8cf714ff4a58989ca07f0b0c841a89e2c5f04b79\" data-media-type=\"image/jpg\" alt=\"Graph of the geometric sequence.\" width=\"338\" height=\"301\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/8cf714ff4a58989ca07f0b0c841a89e2c5f04b79\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 2",
+      "text_zh": "图 2"
+    },
+    {
+      "id": "fs-id1165137594708",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137594708\"><strong>Do we have to divide the second term by the first term to find the common ratio?</strong></p>",
+      "zh": "<p id=\"fs-id1165137594708\"><strong>我们是否必须将第二项除以第一项才能找到公比？</strong></p>",
+      "text_en": "Do we have to divide the second term by the first term to find the common ratio?",
+      "text_zh": "我们是否必须将第二项除以第一项才能找到公比？"
+    },
+    {
+      "id": "fs-id1165137418734",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137418734\">Write a recursive formula for the following geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137418734\">写出下列等比数列的递推公式。</p>",
+      "text_en": "Write a recursive formula for the following geometric sequence.",
+      "text_zh": "写出下列等比数列的递推公式。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using Explicit Formulas for Geometric Sequences</h3>",
+      "zh": "<h3 data-type=\"title\">使用几何数列的通项公式</h3>",
+      "text_en": "Using Explicit Formulas for Geometric Sequences",
+      "text_zh": "使用几何数列的通项公式"
+    },
+    {
+      "id": "fs-id1165137507452",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137507452\">Because a geometric sequence is an exponential function whose domain is the set of positive integers, and the common ratio is the base of the function, we can write explicit formulas that allow us to find particular terms.</p>",
+      "zh": "<p id=\"fs-id1165137507452\">因为几何数列是一个指数函数，其定义域是正整数集合，而公比是函数的基数，所以我们可以编写通项公式来找到特定的项。</p>",
+      "text_en": "Because a geometric sequence is an exponential function whose domain is the set of positive integers, and the common ratio is the base of the function, we can write explicit formulas that allow us to find particular terms.",
+      "text_zh": "因为几何数列是一个指数函数，其定义域是正整数集合，而公比是函数的基数，所以我们可以编写通项公式来找到特定的项。"
+    },
+    {
+      "id": "fs-id1165137410536",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137410536\">Let’s take a look at the sequence <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>{</mo><mn>18</mn><mtext>,&nbsp;</mtext><mn>36</mn><mtext>,&nbsp;</mtext><mn>72</mn><mtext>,&nbsp;</mtext><mn>144</mn><mtext>,&nbsp;</mtext><mn>288</mn><mtext>,&nbsp;</mtext><mn>...</mn><mo>}</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>{</mo><mn>18</mn><mtext>,&nbsp;</mtext><mn>36</mn><mtext>,&nbsp;</mtext><mn>72</mn><mtext>,&nbsp;</mtext><mn>144</mn><mtext>,&nbsp;</mtext><mn>288</mn><mtext>,&nbsp;</mtext><mn>...</mn><mo>}</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> This is a geometric sequence with a common ratio of 2 and an exponential function with a base of 2. An explicit formula for this sequence is</p>",
+      "zh": "<p id=\"fs-id1165137410536\">我们先看一下顺序 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mo>{</mo><mn>18</mn><mtext>,&nbsp;</mtext><mn>36</mn><mtext>,&nbsp;</mtext><mn>72</mn><mtext>,&nbsp;</mtext><mn>144</mn><mtext>,&nbsp;</mtext><mn>288</mn><mtext>,&nbsp;</mtext><mn>...</mn><mo>}</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mo>{</mo><mn>18</mn><mtext>,&nbsp;</mtext><mn>36</mn><mtext>,&nbsp;</mtext><mn>72</mn><mtext>,&nbsp;</mtext><mn>144</mn><mtext>,&nbsp;</mtext><mn>288</mn><mtext>,&nbsp;</mtext><mn>...</mn><mo>}</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>这是一个公比为 2 的等比数列，也是一个以 2 为底的指数函数。该数列的通项公式为</p>",
+      "text_en": "Let’s take a look at the sequence { 18 ,&nbsp; 36 ,&nbsp; 72 ,&nbsp; 144 ,&nbsp; 288 ,&nbsp; ... } . { 18 ,&nbsp; 36 ,&nbsp; 72 ,&nbsp; 144 ,&nbsp; 288 ,&nbsp; ... } . This is a geometric sequence with a common ratio of 2 and an exponential function with a base of 2. An explicit formula for this sequence is",
+      "text_zh": "我们先看一下顺序 { 18 ,&nbsp; 36 ,&nbsp; 72 ,&nbsp; 144 ,&nbsp; 288 ,&nbsp; ... } . { 18 ,&nbsp; 36 ,&nbsp; 72 ,&nbsp; 144 ,&nbsp; 288 ,&nbsp; ... } . 这是一个公比为 2 的等比数列，也是一个以 2 为底的指数函数。该数列的通项公式为"
+    },
+    {
+      "id": "fs-id1165137473099",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137473099\">The graph of the sequence is shown in <a href=\"13-3-geometric-sequences#CNX_Precalc_Figure_11_03_004\" class=\"autogenerated-content\" aria-label=\"View Figure 3\">Figure 3</a>.</p>",
+      "zh": "<p id=\"fs-id1165137473099\">数列图如图所示 <a href=\"13-3-geometric-sequences#CNX_Precalc_Figure_11_03_004\" class=\"autogenerated-content\" aria-label=\"View Figure 3\">图 3</a>.</p>",
+      "text_en": "The graph of the sequence is shown in Figure 3 .",
+      "text_zh": "数列图如图所示 图 3 ."
+    },
+    {
+      "id": "CNX_Precalc_Figure_11_03_004",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_03_004\"><figure data-id=\"CNX_Precalc_Figure_11_03_004\" class=\"small ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137423053\" data-alt=\"Graph of the geometric sequence.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of the geometric sequence.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f80cefc97907cdc250dfe7949abf7d406fdc14ed\" data-media-type=\"image/jpg\" alt=\"Graph of the geometric sequence.\" width=\"393\" height=\"597\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f80cefc97907cdc250dfe7949abf7d406fdc14ed\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">3</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_03_004\"><figure data-id=\"CNX_Precalc_Figure_11_03_004\" class=\"small ui-has-child-figcaption\">\n<span data-type=\"media\" id=\"fs-id1165137423053\" data-alt=\"Graph of the geometric sequence.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of Graph of the geometric sequence.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/f80cefc97907cdc250dfe7949abf7d406fdc14ed\" data-media-type=\"image/jpg\" alt=\"Graph of the geometric sequence.\" width=\"393\" height=\"597\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/f80cefc97907cdc250dfe7949abf7d406fdc14ed\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">3</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 3",
+      "text_zh": "图 3"
+    },
+    {
+      "id": "fs-id1165137835426",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137835426\">The <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span> th term of a geometric sequence is given by the <span data-type=\"term\" class=\"no-emphasis\" id=\"term901\" group-by=\"e\">explicit formula</span>:</p>",
+      "zh": "<p id=\"fs-id1165137835426\">该 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math></span>几何数列的第一项由下式给出 <span data-type=\"term\" class=\"no-emphasis\" id=\"term901\" group-by=\"e\">通项公式</span>:</p>",
+      "text_en": "The n n th term of a geometric sequence is given by the explicit formula :",
+      "text_zh": "该 n n 几何数列的第一项由下式给出 通项公式 :"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Writing Terms of Geometric Sequences Using the Explicit Formula</h4>",
+      "zh": "<h4 data-type=\"title\">使用通项公式编写几何数列项</h4>",
+      "text_en": "Writing Terms of Geometric Sequences Using the Explicit Formula",
+      "text_zh": "使用通项公式编写几何数列项"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1165137566318",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137566318\">The sequence can be written in terms of the initial term and the common ratio <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137566318\">该数列可以用初项和公比来写 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "The sequence can be written in terms of the initial term and the common ratio r . r .",
+      "text_zh": "该数列可以用初项和公比来写 r . r ."
+    },
+    {
+      "id": "fs-id1165137432346",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137432346\">Find the common ratio using the given fourth term.</p>",
+      "zh": "<p id=\"fs-id1165137432346\">使用给定的第四项求公比。</p>",
+      "text_en": "Find the common ratio using the given fourth term.",
+      "text_zh": "使用给定的第四项求公比。"
+    },
+    {
+      "id": "fs-id1165137455556",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137455556\">Find the second term by multiplying the first term by the common ratio.</p>",
+      "zh": "<p id=\"fs-id1165137455556\">将第一项乘以公比求出第二项。</p>",
+      "text_en": "Find the second term by multiplying the first term by the common ratio.",
+      "text_zh": "将第一项乘以公比求出第二项。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis</span></h4>",
+      "zh": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">分析</span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Writing an Explicit Formula for the <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math> th Term of a Geometric Sequence</h4>",
+      "zh": "<h4 data-type=\"title\">写一个通项公式 <math display=\"inline\"><semantics><mrow><mi>n</mi></mrow><annotation-xml encoding=\"MathML-Content\"><mi>n</mi></annotation-xml></semantics></math>几何数列的第一项</h4>",
+      "text_en": "Writing an Explicit Formula for the n n th Term of a Geometric Sequence",
+      "text_zh": "写一个通项公式 n n 几何数列的第一项"
+    },
+    {
+      "id": "fs-id1165137414859",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137414859\">Write an explicit formula for the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span> term of the following geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137414859\">写出数列的通项公式： <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi><mtext>th</mtext>\n </mrow></annotation-xml></semantics></math></span>以下几何数列的项。</p>",
+      "text_en": "Write an explicit formula for the n th n th term of the following geometric sequence.",
+      "text_zh": "写出数列的通项公式： n th n th 以下几何数列的项。"
+    },
+    {
+      "id": "fs-id1165137528367",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137528367\">Write an explicit formula for the following geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137528367\">写出下列几何数列的通项公式。</p>",
+      "text_en": "Write an explicit formula for the following geometric sequence.",
+      "text_zh": "写出下列几何数列的通项公式。"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Solving Application Problems with Geometric Sequences</h3>",
+      "zh": "<h3 data-type=\"title\">用几何数列解决应用问题</h3>",
+      "text_en": "Solving Application Problems with Geometric Sequences",
+      "text_zh": "用几何数列解决应用问题"
+    },
+    {
+      "id": "fs-id1165137436841",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137436841\">In real-world scenarios involving geometric sequences, we may need to use an initial term of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>0</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>0</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span> instead of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> In these problems, we can alter the explicit formula slightly by using the following formula:</p>",
+      "zh": "<p id=\"fs-id1165137436841\">在涉及几何数列的现实场景中，我们可能需要使用初始项 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>0</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>a</mi>\n   <mn>0</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span>而不是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<msub>\n   <mi>a</mi>\n   <mn>1</mn>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>在这些问题中，我们可以使用以下公式稍微改变通项公式：</p>",
+      "text_en": "In real-world scenarios involving geometric sequences, we may need to use an initial term of a 0 a 0 instead of a 1 . a 1 . In these problems, we can alter the explicit formula slightly by using the following formula:",
+      "text_zh": "在涉及几何数列的现实场景中，我们可能需要使用初始项 a 0 a 0 而不是 a 1 . a 1 . 在这些问题中，我们可以使用以下公式稍微改变通项公式："
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solving Application Problems with Geometric Sequences</h4>",
+      "zh": "<h4 data-type=\"title\">用几何数列解决应用问题</h4>",
+      "text_en": "Solving Application Problems with Geometric Sequences",
+      "text_zh": "用几何数列解决应用问题"
+    },
+    {
+      "id": "fs-id1165137724701",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137724701\">In 2013, the number of students in a small school is 284. It is estimated that the student population will increase by 4% each year.</p>",
+      "zh": "<p id=\"fs-id1165137724701\">2013年，小型学校的学生人数为284人。预计学生人数每年将增加4%。</p>",
+      "text_en": "In 2013, the number of students in a small school is 284. It is estimated that the student population will increase by 4% each year.",
+      "text_zh": "2013年，小型学校的学生人数为284人。预计学生人数每年将增加4%。"
+    },
+    {
+      "id": "fs-id1165137724573",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137724573\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>Write a formula for the student population.</li>\n<li><span class=\"token\">ⓑ</span>Estimate the student population in 2020.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137724573\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>写出学生人数的公式。</li>\n<li><span class=\"token\">ⓑ</span>估计2020年的学生人数。</li></ol>",
+      "text_en": "ⓐ Write a formula for the student population. ⓑ Estimate the student population in 2020.",
+      "text_zh": "ⓐ 写出学生人数的公式。 ⓑ 估计2020年的学生人数。"
+    },
+    {
+      "id": "fs-id1165137834028",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137834028\">A business starts a new website. Initially the number of hits is 293 due to the curiosity factor. The business estimates the number of hits will increase by 2.6% per week.</p>",
+      "zh": "<p id=\"fs-id1165137834028\">一家企业开设了一个新网站。由于好奇心的因素，最初的点击数为293。该公司预计点击量每周将增加 2.6%。</p>",
+      "text_en": "A business starts a new website. Initially the number of hits is 293 due to the curiosity factor. The business estimates the number of hits will increase by 2.6% per week.",
+      "text_zh": "一家企业开设了一个新网站。由于好奇心的因素，最初的点击数为293。该公司预计点击量每周将增加 2.6%。"
+    },
+    {
+      "id": "eip-id1165134294794",
+      "tag": "ol",
+      "en": "<ol id=\"eip-id1165134294794\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>Write a formula for the number of hits.</li>\n<li><span class=\"token\">ⓑ</span>Estimate the number of hits in 5 weeks.</li></ol>",
+      "zh": "<ol id=\"eip-id1165134294794\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>写出命中次数的公式。</li>\n<li><span class=\"token\">ⓑ</span>估计 5 周内的点击次数。</li></ol>",
+      "text_en": "ⓐ Write a formula for the number of hits. ⓑ Estimate the number of hits in 5 weeks.",
+      "text_zh": "ⓐ 写出命中次数的公式。 ⓑ 估计 5 周内的点击次数。"
+    },
+    {
+      "id": "fs-id1165137817563",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137817563\">Access these online resources for additional instruction and practice with geometric sequences.</p>",
+      "zh": "<p id=\"fs-id1165137817563\">访问这些在线资源以获得几何数列的额外指导和练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with geometric sequences.",
+      "text_zh": "访问这些在线资源以获得几何数列的额外指导和练习。"
+    },
+    {
+      "id": "url-list",
+      "tag": "ul",
+      "en": "<ul id=\"url-list\" data-display=\"block\">\n<li><a href=\"http://openstax.org/l/geometricseq\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Geometric Sequences\">Geometric Sequences</a></li>\n<li><a href=\"http://openstax.org/l/sequencetype\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Determine the Type of Sequence\">Determine the Type of Sequence</a></li>\n<li><a href=\"http://openstax.org/l/sequenceformula\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Find the Formula for a Sequence\">Find the Formula for a Sequence</a></li></ul>",
+      "zh": "<ul id=\"url-list\" data-display=\"block\">\n<li><a href=\"http://openstax.org/l/geometricseq\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Geometric Sequences\">等比数列</a></li>\n<li><a href=\"http://openstax.org/l/sequencetype\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Determine the Type of Sequence\">确定数列的类型</a></li>\n<li><a href=\"http://openstax.org/l/sequenceformula\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Find the Formula for a Sequence\">求数列的公式</a></li></ul>",
+      "text_en": "Geometric Sequences Determine the Type of Sequence Find the Formula for a Sequence",
+      "text_zh": "等比数列 确定数列的类型 求数列的公式"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">13.3 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">13.3 小节练习</span></h3>",
+      "text_en": "13.3 Section Exercises",
+      "text_zh": "13.3 小节练习"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verbal</h4>",
+      "zh": "<h4 data-type=\"title\">口头练习</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头练习"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Algebraic</h4>",
+      "zh": "<h4 data-type=\"title\">代数练习</h4>",
+      "text_en": "Algebraic",
+      "text_zh": "代数练习"
+    },
+    {
+      "id": "fs-id1165137481390",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137481390\">For the following exercises, find the common ratio for the geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137481390\">在下面的练习中，找出等比数列的公比。</p>",
+      "text_en": "For the following exercises, find the common ratio for the geometric sequence.",
+      "text_zh": "在下面的练习中，找出等比数列的公比。"
+    },
+    {
+      "id": "fs-id1165137648090",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137648090\">For the following exercises, determine whether the sequence is geometric. If so, find the common ratio.</p>",
+      "zh": "<p id=\"fs-id1165137648090\">对于下列练习，判断数列是否为等比数列；若是，求公比。</p>",
+      "text_en": "For the following exercises, determine whether the sequence is geometric. If so, find the common ratio.",
+      "text_zh": "对于下列练习，判断数列是否为等比数列；若是，求公比。"
+    },
+    {
+      "id": "fs-id1165137578676",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137578676\">For the following exercises, write the first five terms of the geometric sequence, given the first term and common ratio.</p>",
+      "zh": "<p id=\"fs-id1165137578676\">在下面的练习中，给定第一项和公比，写出等比数列的前五项。</p>",
+      "text_en": "For the following exercises, write the first five terms of the geometric sequence, given the first term and common ratio.",
+      "text_zh": "在下面的练习中，给定第一项和公比，写出等比数列的前五项。"
+    },
+    {
+      "id": "fs-id1165135152167",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135152167\">For the following exercises, write the first five terms of the geometric sequence, given any two terms.</p>",
+      "zh": "<p id=\"fs-id1165135152167\">在下面的练习中，给定任意两项，写出等比数列的前五项。</p>",
+      "text_en": "For the following exercises, write the first five terms of the geometric sequence, given any two terms.",
+      "text_zh": "在下面的练习中，给定任意两项，写出等比数列的前五项。"
+    },
+    {
+      "id": "fs-id1165137889906",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137889906\">For the following exercises, find the specified term for the geometric sequence, given the first term and common ratio.</p>",
+      "zh": "<p id=\"fs-id1165137889906\">对于以下练习，在给定第一项和公比的情况下，找到等比数列的指定项。</p>",
+      "text_en": "For the following exercises, find the specified term for the geometric sequence, given the first term and common ratio.",
+      "text_zh": "对于以下练习，在给定第一项和公比的情况下，找到等比数列的指定项。"
+    },
+    {
+      "id": "fs-id1165137460391",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137460391\">For the following exercises, find the specified term for the geometric sequence, given the first four terms.</p>",
+      "zh": "<p id=\"fs-id1165137460391\">对于以下练习，请在给定前四项的情况下找到几何数列的指定项。</p>",
+      "text_en": "For the following exercises, find the specified term for the geometric sequence, given the first four terms.",
+      "text_zh": "对于以下练习，请在给定前四项的情况下找到几何数列的指定项。"
+    },
+    {
+      "id": "fs-id1165137642161",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137642161\">For the following exercises, write the first five terms of the geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137642161\">在下面的练习中，写出等比数列的前五项。</p>",
+      "text_en": "For the following exercises, write the first five terms of the geometric sequence.",
+      "text_zh": "在下面的练习中，写出等比数列的前五项。"
+    },
+    {
+      "id": "fs-id1165137698447",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137698447\">For the following exercises, write a recursive formula for each geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137698447\">对于以下练习，为每个几何数列编写一个递归公式。</p>",
+      "text_en": "For the following exercises, write a recursive formula for each geometric sequence.",
+      "text_zh": "对于以下练习，为每个几何数列编写一个递归公式。"
+    },
+    {
+      "id": "fs-id1165137610897",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137610897\">For the following exercises, write the first five terms of the geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137610897\">在下面的练习中，写出等比数列的前五项。</p>",
+      "text_en": "For the following exercises, write the first five terms of the geometric sequence.",
+      "text_zh": "在下面的练习中，写出等比数列的前五项。"
+    },
+    {
+      "id": "fs-id1165135194312",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135194312\">For the following exercises, write an explicit formula for each geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165135194312\">对于以下练习，为每个几何数列写出一个通项公式。</p>",
+      "text_en": "For the following exercises, write an explicit formula for each geometric sequence.",
+      "text_zh": "对于以下练习，为每个几何数列写出一个通项公式。"
+    },
+    {
+      "id": "fs-id1165137936625",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137936625\">For the following exercises, find the specified term for the geometric sequence given.</p>",
+      "zh": "<p id=\"fs-id1165137936625\">对于以下练习，请找到给定几何数列的指定项。</p>",
+      "text_en": "For the following exercises, find the specified term for the geometric sequence given.",
+      "text_zh": "对于以下练习，请找到给定几何数列的指定项。"
+    },
+    {
+      "id": "fs-id1165137871199",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137871199\">For the following exercises, find the number of terms in the given finite geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137871199\">对于以下练习，找出给定有限几何数列中的项数。</p>",
+      "text_en": "For the following exercises, find the number of terms in the given finite geometric sequence.",
+      "text_zh": "对于以下练习，找出给定有限几何数列中的项数。"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Graphical</h4>",
+      "zh": "<h4 data-type=\"title\">图象</h4>",
+      "text_en": "Graphical",
+      "text_zh": "图象"
+    },
+    {
+      "id": "fs-id1165135531584",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135531584\">For the following exercises, determine whether the graph shown represents a geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165135531584\">对于以下练习，确定所示的图形是否代表几何数列。</p>",
+      "text_en": "For the following exercises, determine whether the graph shown represents a geometric sequence.",
+      "text_zh": "对于以下练习，确定所示的图形是否代表几何数列。"
+    },
+    {
+      "id": "fs-id1165137627922",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137627922\">For the following exercises, use the information provided to graph the first five terms of the geometric sequence.</p>",
+      "zh": "<p id=\"fs-id1165137627922\">在以下练习中，使用提供的信息绘制等比数列的前五项的图象。</p>",
+      "text_en": "For the following exercises, use the information provided to graph the first five terms of the geometric sequence.",
+      "text_zh": "在以下练习中，使用提供的信息绘制等比数列的前五项的图象。"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Extensions</h4>",
+      "zh": "<h4 data-type=\"title\">拓展练习</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展练习"
+    }
+  ]
+}

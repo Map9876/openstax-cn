@@ -1,0 +1,743 @@
+{
+  "book": "algebra-and-trigonometry",
+  "slug": "13-5-counting-principles",
+  "title": {
+    "en": "13.5 Counting Principles",
+    "zh": "13.5 计数原理"
+  },
+  "chapter": "",
+  "chapter_title": "13 Sequences, Probability, and Counting Theory",
+  "unit": null,
+  "source_url": "https://openstax.org/books/algebra-and-trigonometry/pages/13-5-counting-principles",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-13-5-counting-principles",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.5 Counting Principles</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">13.5 计数原理</span></h2>",
+      "text_en": " 13.5 Counting Principles",
+      "text_zh": "13.5 计数原理"
+    },
+    {
+      "id": "abstract-1",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "abstract-2",
+      "tag": "ul",
+      "en": "<ul><li>Solve counting problems using the Addition Principle.</li><li>Solve counting problems using the Multiplication Principle.</li><li>Solve counting problems using permutations involving n distinct objects.</li><li>Solve counting problems using combinations.</li><li>Find the number of subsets of a given set.</li><li>Solve counting problems using permutations involving n non-distinct objects.</li></ul>",
+      "zh": "<ul><li>使用加法原理解决计数问题。</li><li>使用乘法原理解决计数问题。</li><li>使用涉及 n 个不同对象的排列解决计数问题。</li><li>使用组合解决计数问题。</li><li>求给定集合的子集数。</li><li>使用涉及 n 个非不同对象的排列解决计数问题。</li></ul>",
+      "text_en": "Solve counting problems using the Addition Principle. Solve counting problems using the Multiplication Principle. Solve counting problems using permutations involving n distinct objects. Solve counting problems using combinations. Find the number of subsets of a given set. Solve counting problems using permutations involving n non-distinct objects.",
+      "text_zh": "使用加法原理解决计数问题。 使用乘法原理解决计数问题。 使用涉及 n 个不同对象的排列解决计数问题。 使用组合解决计数问题。 求给定集合的子集数。 使用涉及 n 个非不同对象的排列解决计数问题。"
+    },
+    {
+      "id": "page_3183f5f9-230d-4777-b547-67eda9631a22_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_3183f5f9-230d-4777-b547-67eda9631a22_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">13.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Counting Principles</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_3183f5f9-230d-4777-b547-67eda9631a22_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">13.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">计数原理</span></h2>",
+      "text_en": "13.5 Counting Principles",
+      "text_zh": "13.5 计数原理"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "p",
+      "en": "<p>In this section, you will:</p>",
+      "zh": "<p>在本节中，你将：</p>",
+      "text_en": "In this section, you will:",
+      "text_zh": "在本节中，你将："
+    },
+    {
+      "id": "blk-00003",
+      "tag": "ul",
+      "en": "<ul>\n<li>    Solve counting problems using the Addition Principle.</li>\n<li>    Solve counting problems using the Multiplication Principle.</li>\n<li>    Solve counting problems using permutations involving n distinct objects.</li>\n<li>    Solve counting problems using combinations.</li>\n<li>    Find the number of subsets of a given set.</li>\n<li>    Solve counting problems using permutations involving n non-distinct objects.</li></ul>",
+      "zh": "<ul>\n<li>使用加法原理解决计数问题。</li>\n<li>使用乘法原理解决计数问题。</li>\n<li>使用涉及 n 个不同对象的排列解决计数问题。</li>\n<li>使用组合解决计数问题。</li>\n<li>求给定集合的子集数。</li>\n<li>使用涉及 n 个非不同对象的排列解决计数问题。</li></ul>",
+      "text_en": "Solve counting problems using the Addition Principle. Solve counting problems using the Multiplication Principle. Solve counting problems using permutations involving n distinct objects. Solve counting problems using combinations. Find the number of subsets of a given set. Solve counting problems using permutations involving n non-distinct objects.",
+      "text_zh": "使用加法原理解决计数问题。 使用乘法原理解决计数问题。 使用涉及 n 个不同对象的排列解决计数问题。 使用组合解决计数问题。 求给定集合的子集数。 使用涉及 n 个非不同对象的排列解决计数问题。"
+    },
+    {
+      "id": "fs-id1165137432308",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137432308\">A new company sells customizable cases for tablets and smartphones. Each case comes in a variety of colors and can be personalized for an additional fee with images or a monogram. A customer can choose not to personalize or could choose to have one, two, or three images or a monogram. The customer can choose the order of the images and the letters in the monogram. The company is working with an agency to develop a marketing campaign with a focus on the huge number of options they offer. Counting the possibilities is challenging!</p>",
+      "zh": "<p id=\"fs-id1165137432308\">一家新公司销售平板电脑和智能手机的可定制外壳。每个箱子都有多种颜色可供选择，并且可以通过额外付费使用图像或字母组合进行个性化定制。客户可以选择不进行个性化，也可以选择使用一张、两张或三张图像或字母组合。客户可以选择字母组合中图像和字母的顺序。该公司正在与一家机构合作开展营销活动，重点关注他们提供的大量选择。计算可能性是具有挑战性的！</p>",
+      "text_en": "A new company sells customizable cases for tablets and smartphones. Each case comes in a variety of colors and can be personalized for an additional fee with images or a monogram. A customer can choose not to personalize or could choose to have one, two, or three images or a monogram. The customer can choose the order of the images and the letters in the monogram. The company is working with an agency to develop a marketing campaign with a focus on the huge number of options they offer. Counting the possibilities is challenging!",
+      "text_zh": "一家新公司销售平板电脑和智能手机的可定制外壳。每个箱子都有多种颜色可供选择，并且可以通过额外付费使用图像或字母组合进行个性化定制。客户可以选择不进行个性化，也可以选择使用一张、两张或三张图像或字母组合。客户可以选择字母组合中图像和字母的顺序。该公司正在与一家机构合作开展营销活动，重点关注他们提供的大量选择。计算可能性是具有挑战性的！"
+    },
+    {
+      "id": "fs-id1165135313702",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135313702\">We encounter a wide variety of counting problems every day. There is a branch of mathematics devoted to the study of counting problems such as this one. Other applications of counting include secure passwords, horse racing outcomes, and college scheduling choices. We will examine this type of mathematics in this section.</p>",
+      "zh": "<p id=\"fs-id1165135313702\">我们每天都会遇到各种各样的计数问题。数学中有一个分支专门研究诸如此类的计数问题。计数的其他应用包括安全密码、赛马结果和大学日程选择。我们将在本节中研究这种类型的数学。</p>",
+      "text_en": "We encounter a wide variety of counting problems every day. There is a branch of mathematics devoted to the study of counting problems such as this one. Other applications of counting include secure passwords, horse racing outcomes, and college scheduling choices. We will examine this type of mathematics in this section.",
+      "text_zh": "我们每天都会遇到各种各样的计数问题。数学中有一个分支专门研究诸如此类的计数问题。计数的其他应用包括安全密码、赛马结果和大学日程选择。我们将在本节中研究这种类型的数学。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using the Addition Principle</h3>",
+      "zh": "<h3 data-type=\"title\">使用加法原理</h3>",
+      "text_en": "Using the Addition Principle",
+      "text_zh": "使用加法原理"
+    },
+    {
+      "id": "fs-id1165137832066",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137832066\">The company that sells customizable cases offers cases for tablets and smartphones. There are 3 supported tablet models and 5 supported smartphone models. The <strong>Addition Principle</strong> tells us that we can add the number of tablet options to the number of smartphone options to find the total number of options. By the Addition Principle, there are 8 total options, as we can see in <a href=\"13-5-counting-principles#CNX_Precalc_Figure_11_05_001\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">Figure 1</a>.</p>",
+      "zh": "<p id=\"fs-id1165137832066\">这家销售可定制保护壳的公司提供平板电脑和智能手机保护壳。有 3 种支持的平板电脑型号和 5 种支持的智能手机型号。这 <strong>加法原理</strong>告诉我们，我们可以将平板电脑选项的数量相加到智能手机选项的数量，以找到选项的总数。根据加法原理，总共有 8 个选项，如我们在 <a href=\"13-5-counting-principles#CNX_Precalc_Figure_11_05_001\" class=\"autogenerated-content\" aria-label=\"View Figure 1\">图 1</a>.</p>",
+      "text_en": "The company that sells customizable cases offers cases for tablets and smartphones. There are 3 supported tablet models and 5 supported smartphone models. The Addition Principle tells us that we can add the number of tablet options to the number of smartphone options to find the total number of options. By the Addition Principle, there are 8 total options, as we can see in Figure 1 .",
+      "text_zh": "这家销售可定制保护壳的公司提供平板电脑和智能手机保护壳。有 3 种支持的平板电脑型号和 5 种支持的智能手机型号。这 加法原理 告诉我们，我们可以将平板电脑选项的数量相加到智能手机选项的数量，以找到选项的总数。根据加法原理，总共有 8 个选项，如我们在 图 1 ."
+    },
+    {
+      "id": "CNX_Precalc_Figure_11_05_001",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_05_001\"><figure data-id=\"CNX_Precalc_Figure_11_05_001\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165137447202\" data-alt=\"The addition of 3 iPods and 4 iPhones.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of The addition of 3 iPods and 4 iPhones.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c00b9e6605fb76457df48f9778613dbea2f7e260\" data-media-type=\"image/jpg\" alt=\"The addition of 3 iPods and 4 iPhones.\" width=\"651\" height=\"479\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c00b9e6605fb76457df48f9778613dbea2f7e260\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">1</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalc_Figure_11_05_001\"><figure data-id=\"CNX_Precalc_Figure_11_05_001\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165137447202\" data-alt=\"The addition of 3 iPods and 4 iPhones.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of The addition of 3 iPods and 4 iPhones.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/c00b9e6605fb76457df48f9778613dbea2f7e260\" data-media-type=\"image/jpg\" alt=\"The addition of 3 iPods and 4 iPhones.\" width=\"651\" height=\"479\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/c00b9e6605fb76457df48f9778613dbea2f7e260\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">1</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 1",
+      "text_zh": "图 1"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Addition Principle</h4>",
+      "zh": "<h4 data-type=\"title\">使用加法原理</h4>",
+      "text_en": "Using the Addition Principle",
+      "text_zh": "使用加法原理"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Using the Multiplication Principle</h3>",
+      "zh": "<h3 data-type=\"title\">使用乘法原理</h3>",
+      "text_en": "Using the Multiplication Principle",
+      "text_zh": "使用乘法原理"
+    },
+    {
+      "id": "fs-id1165137767730",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137767730\">The <strong>Multiplication Principle</strong> applies when we are making more than one selection. Suppose we are choosing an appetizer, an entrée, and a dessert. If there are 2 appetizer options, 3 entrée options, and 2 dessert options on a fixed-price dinner menu, there are a total of 12 possible choices of one each as shown in the tree diagram in <a href=\"13-5-counting-principles#CNX_Precalculus_Figure_11_05_003\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">Figure 2</a>.</p>",
+      "zh": "<p id=\"fs-id1165137767730\">该 <strong>乘法原理</strong>当我们进行不止一项选择时适用。假设我们正在选择开胃菜、主菜和甜点。如果固定价格晚餐菜单上有 2 种开胃菜选项、3 种主菜选项和 2 种甜点选项，则总共有 12 种可能的选择，每种选择一种，如树状图所示 <a href=\"13-5-counting-principles#CNX_Precalculus_Figure_11_05_003\" class=\"autogenerated-content\" aria-label=\"View Figure 2\">图 2</a>.</p>",
+      "text_en": "The Multiplication Principle applies when we are making more than one selection. Suppose we are choosing an appetizer, an entrée, and a dessert. If there are 2 appetizer options, 3 entrée options, and 2 dessert options on a fixed-price dinner menu, there are a total of 12 possible choices of one each as shown in the tree diagram in Figure 2 .",
+      "text_zh": "该 乘法原理 当我们进行不止一项选择时适用。假设我们正在选择开胃菜、主菜和甜点。如果固定价格晚餐菜单上有 2 种开胃菜选项、3 种主菜选项和 2 种甜点选项，则总共有 12 种可能的选择，每种选择一种，如树状图所示 图 2 ."
+    },
+    {
+      "id": "CNX_Precalculus_Figure_11_05_003",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"CNX_Precalculus_Figure_11_05_003\"><figure data-id=\"CNX_Precalculus_Figure_11_05_003\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165135160562\" data-alt=\"A tree diagram of the different menu combinations.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of A tree diagram of the different menu combinations.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/609bde3291c93dd11627e24aa93f979aa522752f\" data-media-type=\"image/jpg\" alt=\"A tree diagram of the different menu combinations.\" width=\"1296\" height=\"369\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/609bde3291c93dd11627e24aa93f979aa522752f\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"CNX_Precalculus_Figure_11_05_003\"><figure data-id=\"CNX_Precalculus_Figure_11_05_003\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id1165135160562\" data-alt=\"A tree diagram of the different menu combinations.\">\n<button type=\"button\" aria-label=\"Click to enlarge image of A tree diagram of the different menu combinations.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/609bde3291c93dd11627e24aa93f979aa522752f\" data-media-type=\"image/jpg\" alt=\"A tree diagram of the different menu combinations.\" width=\"1296\" height=\"369\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/609bde3291c93dd11627e24aa93f979aa522752f\"></button>\n</span>\n<figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">2</span>\n\n\n\n  \n  \n</figcaption></figure></div>",
+      "text_en": "Figure 2",
+      "text_zh": "图 2"
+    },
+    {
+      "id": "eip-646",
+      "tag": "p",
+      "en": "<p id=\"eip-646\">The possible choices are:</p>",
+      "zh": "<p id=\"eip-646\">可能的选择是：</p>",
+      "text_en": "The possible choices are:",
+      "text_zh": "可能的选择是："
+    },
+    {
+      "id": "fs-id1165137641640",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137641640\" type=\"1\"><li>soup, chicken, cake</li>\n<li>soup, chicken, pudding</li>\n<li>soup, fish, cake</li>\n<li>soup, fish, pudding</li>\n<li>soup, steak, cake</li>\n<li>soup, steak, pudding</li>\n<li>salad, chicken, cake</li>\n<li>salad, chicken, pudding</li>\n<li>salad, fish, cake</li>\n<li>salad, fish, pudding</li>\n<li>salad, steak, cake</li>\n<li>salad, steak, pudding</li></ol>",
+      "zh": "<ol id=\"fs-id1165137641640\" type=\"1\"><li>汤、鸡肉、蛋糕</li>\n<li>汤、鸡肉、布丁</li>\n<li>汤、鱼、蛋糕</li>\n<li>汤、鱼、布丁</li>\n<li>汤、牛排、蛋糕</li>\n<li>汤、牛排、布丁</li>\n<li>沙拉、鸡肉、蛋糕</li>\n<li>沙拉、鸡肉、布丁</li>\n<li>沙拉、鱼、蛋糕</li>\n<li>沙拉、鱼、布丁</li>\n<li>沙拉、牛排、蛋糕</li>\n<li>沙拉、牛排、布丁</li></ol>",
+      "text_en": "soup, chicken, cake soup, chicken, pudding soup, fish, cake soup, fish, pudding soup, steak, cake soup, steak, pudding salad, chicken, cake salad, chicken, pudding salad, fish, cake salad, fish, pudding salad, steak, cake salad, steak, pudding",
+      "text_zh": "汤、鸡肉、蛋糕 汤、鸡肉、布丁 汤、鱼、蛋糕 汤、鱼、布丁 汤、牛排、蛋糕 汤、牛排、布丁 沙拉、鸡肉、蛋糕 沙拉、鸡肉、布丁 沙拉、鱼、蛋糕 沙拉、鱼、布丁 沙拉、牛排、蛋糕 沙拉、牛排、布丁"
+    },
+    {
+      "id": "eip-234",
+      "tag": "p",
+      "en": "<p id=\"eip-234\">We can also find the total number of possible dinners by multiplying.</p>",
+      "zh": "<p id=\"eip-234\">我们还可以通过乘法找到可能的晚餐总数。</p>",
+      "text_en": "We can also find the total number of possible dinners by multiplying.",
+      "text_zh": "我们还可以通过乘法找到可能的晚餐总数。"
+    },
+    {
+      "id": "eip-933",
+      "tag": "p",
+      "en": "<p id=\"eip-933\">We could also conclude that there are 12 possible dinner choices simply by applying the Multiplication Principle.</p>",
+      "zh": "<p id=\"eip-933\">通过应用乘法原理，我们还可以得出结论，有 12 种可能的晚餐选择。</p>",
+      "text_en": "We could also conclude that there are 12 possible dinner choices simply by applying the Multiplication Principle.",
+      "text_zh": "通过应用乘法原理，我们还可以得出结论，有 12 种可能的晚餐选择。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Using the Multiplication Principle</h4>",
+      "zh": "<h4 data-type=\"title\">使用乘法原理</h4>",
+      "text_en": "Using the Multiplication Principle",
+      "text_zh": "使用乘法原理"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding the Number of Permutations of <em data-effect=\"italics\">n</em> Distinct Objects</h3>",
+      "zh": "<h3 data-type=\"title\">求……的排列数 <em data-effect=\"italics\">n</em>不同的对象</h3>",
+      "text_en": "Finding the Number of Permutations of n Distinct Objects",
+      "text_zh": "求……的排列数 n 不同的对象"
+    },
+    {
+      "id": "fs-id1165137461547",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137461547\">The Multiplication Principle can be used to solve a variety of problem types. One type of problem involves placing objects in order. We arrange letters into words and digits into numbers, line up for photographs, decorate rooms, and more. An ordering of objects is called a <span data-type=\"term\" id=\"term923\" group-by=\"p\">permutation</span>.</p>",
+      "zh": "<p id=\"fs-id1165137461547\">乘法原理可用于解决各种问题类型。一类问题涉及按顺序放置对象。我们将字母排列成单词，将数字排列成数字，排列照片，装饰房间等等。对象的排序称为 <span data-type=\"term\" id=\"term923\" group-by=\"p\">排列</span>.</p>",
+      "text_en": "The Multiplication Principle can be used to solve a variety of problem types. One type of problem involves placing objects in order. We arrange letters into words and digits into numbers, line up for photographs, decorate rooms, and more. An ordering of objects is called a permutation .",
+      "text_zh": "乘法原理可用于解决各种问题类型。一类问题涉及按顺序放置对象。我们将字母排列成单词，将数字排列成数字，排列照片，装饰房间等等。对象的排序称为 排列 ."
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Number of Permutations of <em data-effect=\"italics\">n</em> Distinct Objects Using the Multiplication Principle</h4>",
+      "zh": "<h4 data-type=\"title\">求……的排列数 <em data-effect=\"italics\">n</em>使用乘法原理区分不同对象</h4>",
+      "text_en": "Finding the Number of Permutations of n Distinct Objects Using the Multiplication Principle",
+      "text_zh": "求……的排列数 n 使用乘法原理区分不同对象"
+    },
+    {
+      "id": "fs-id1165137725216",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137725216\">To solve permutation problems, it is often helpful to draw line segments for each option. That enables us to determine the number of each option so we can multiply. For instance, suppose we have four paintings, and we want to find the number of ways we can hang three of the paintings in order on the wall. We can draw three lines to represent the three places on the wall.</p>",
+      "zh": "<p id=\"fs-id1165137725216\">为了解决排列问题，为每个选项绘制线段通常很有帮助。这使我们能够确定每个选项的数量，以便我们可以进行乘法运算。例如，假设我们有四幅画，我们想找到将其中三幅画按顺序挂在墙上的方式有多少种。我们可以画三条线来代表墙上的三个地方。</p>",
+      "text_en": "To solve permutation problems, it is often helpful to draw line segments for each option. That enables us to determine the number of each option so we can multiply. For instance, suppose we have four paintings, and we want to find the number of ways we can hang three of the paintings in order on the wall. We can draw three lines to represent the three places on the wall.",
+      "text_zh": "为了解决排列问题，为每个选项绘制线段通常很有帮助。这使我们能够确定每个选项的数量，以便我们可以进行乘法运算。例如，假设我们有四幅画，我们想找到将其中三幅画按顺序挂在墙上的方式有多少种。我们可以画三条线来代表墙上的三个地方。"
+    },
+    {
+      "id": "fs-id1165137732561",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137732561\">There are four options for the first place, so we write a 4 on the first line.</p>",
+      "zh": "<p id=\"fs-id1165137732561\">第一个有四个选项，所以我们在第一行写一个4。</p>",
+      "text_en": "There are four options for the first place, so we write a 4 on the first line.",
+      "text_zh": "第一个有四个选项，所以我们在第一行写一个4。"
+    },
+    {
+      "id": "fs-id1165137597142",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137597142\">After the first place has been filled, there are three options for the second place so we write a 3 on the second line.</p>",
+      "zh": "<p id=\"fs-id1165137597142\">第一个位置填完后，第二个位置有三个选项，所以我们在第二行写一个 3。</p>",
+      "text_en": "After the first place has been filled, there are three options for the second place so we write a 3 on the second line.",
+      "text_zh": "第一个位置填完后，第二个位置有三个选项，所以我们在第二行写一个 3。"
+    },
+    {
+      "id": "fs-id1165137529516",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137529516\">After the second place has been filled, there are two options for the third place so we write a 2 on the third line. Finally, we find the product.</p>",
+      "zh": "<p id=\"fs-id1165137529516\">当第二个位置填满后，第三个位置有两个选项，所以我们在第三行写一个 2。最后，我们找到了产品。</p>",
+      "text_en": "After the second place has been filled, there are two options for the third place so we write a 2 on the third line. Finally, we find the product.",
+      "text_zh": "当第二个位置填满后，第三个位置有两个选项，所以我们在第三行写一个 2。最后，我们找到了产品。"
+    },
+    {
+      "id": "fs-id1165135208984",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135208984\">There are 24 possible permutations of the paintings.</p>",
+      "zh": "<p id=\"fs-id1165135208984\">这些画有 24 种可能的排列。</p>",
+      "text_en": "There are 24 possible permutations of the paintings.",
+      "text_zh": "这些画有 24 种可能的排列。"
+    },
+    {
+      "id": "fs-id1165137436230",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137436230\"><strong>Given</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> <strong>distinct options, determine how many permutations there are.</strong></p>",
+      "zh": "<p id=\"fs-id1165137436230\"><strong>已知</strong> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> <strong>不同的选项，确定有多少种排列。</strong></p>",
+      "text_en": "Given n n distinct options, determine how many permutations there are.",
+      "text_zh": "已知 n n 不同的选项，确定有多少种排列。"
+    },
+    {
+      "id": "fs-id1165137552251",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137552251\" type=\"1\"><li>Determine how many options there are for the first situation.</li>\n<li>Determine how many options are left for the second situation.</li>\n<li>Continue until all of the spots are filled.</li>\n<li>Multiply the numbers together.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137552251\" type=\"1\"><li>确定第一种情况有多少种选择。</li>\n<li>确定第二种情况还剩下多少个选项。</li>\n<li>继续，直到所有位置都被填满。</li>\n<li>将数字相乘。</li></ol>",
+      "text_en": "Determine how many options there are for the first situation. Determine how many options are left for the second situation. Continue until all of the spots are filled. Multiply the numbers together.",
+      "text_zh": "确定第一种情况有多少种选择。 确定第二种情况还剩下多少个选项。 继续，直到所有位置都被填满。 将数字相乘。"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Number of Permutations Using the Multiplication Principle</h4>",
+      "zh": "<h4 data-type=\"title\">使用乘法原理求排列数</h4>",
+      "text_en": "Finding the Number of Permutations Using the Multiplication Principle",
+      "text_zh": "使用乘法原理求排列数"
+    },
+    {
+      "id": "fs-id1165135259631",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135259631\">At a swimming competition, nine swimmers compete in a race.</p>",
+      "zh": "<p id=\"fs-id1165135259631\">在游泳比赛中，九名游泳运动员参加比赛。</p>",
+      "text_en": "At a swimming competition, nine swimmers compete in a race.",
+      "text_zh": "在游泳比赛中，九名游泳运动员参加比赛。"
+    },
+    {
+      "id": "fs-id1165137803400",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137803400\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>How many ways can they place first, second, and third?</li>\n<li><span class=\"token\">ⓑ</span>How many ways can they place first, second, and third if a swimmer named Ariel wins first place? (Assume there is only one contestant named Ariel.)</li>\n<li><span class=\"token\">ⓒ</span>How many ways can all nine swimmers line up for a photo?</li></ol>",
+      "zh": "<ol id=\"fs-id1165137803400\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>他们可以以多少种方式获得第一、第二和第三？</li>\n<li><span class=\"token\">ⓑ</span>如果一位名叫艾丽尔的游泳运动员获得第一名，他们有多少种方式获得第一、第二和第三名？ （假设只有一名参赛者，名叫 Ariel。）</li>\n<li><span class=\"token\">ⓒ</span>九名游泳者可以以多少种方式排队拍照？</li></ol>",
+      "text_en": "ⓐ How many ways can they place first, second, and third? ⓑ How many ways can they place first, second, and third if a swimmer named Ariel wins first place? (Assume there is only one contestant named Ariel.) ⓒ How many ways can all nine swimmers line up for a photo?",
+      "text_zh": "ⓐ 他们可以以多少种方式获得第一、第二和第三？ ⓑ 如果一位名叫艾丽尔的游泳运动员获得第一名，他们有多少种方式获得第一、第二和第三名？ （假设只有一名参赛者，名叫 Ariel。） ⓒ 九名游泳者可以以多少种方式排队拍照？"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1165135177686",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165135177686\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>Draw lines for each place.\n<span data-type=\"media\" id=\"eip-id1165133349418\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/24dda8540561ab86a669e0838450485f5b2efee4\" data-media-type=\"image/jpg\" alt=\"\" width=\"731\" height=\"37\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/24dda8540561ab86a669e0838450485f5b2efee4\"></button>\n</span>\n<p id=\"fs-id1165137827584\">There are 9 options for first place. Once someone has won first place, there are 8 remaining options for second place. Once first and second place have been won, there are 7 remaining options for third place.</p>\n<span data-type=\"media\" id=\"eip-id1165135317102\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/88e48995d956531f398c98cdc8a2687032429922\" data-media-type=\"image/jpg\" alt=\"\" width=\"487\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/88e48995d956531f398c98cdc8a2687032429922\"></button>\n</span>\n<p id=\"fs-id1165137533708\">Multiply to find that there are 504 ways for the swimmers to place.</p>\n</li>\n<li><span class=\"token\">ⓑ</span>Draw lines for describing each place.\n<span data-type=\"media\" id=\"eip-id1165133101712\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5b56f0db5d5ca40d0e342249cebd348333e11dec\" data-media-type=\"image/jpg\" alt=\"\" width=\"731\" height=\"37\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5b56f0db5d5ca40d0e342249cebd348333e11dec\"></button>\n</span>\n<p id=\"fs-id1165137527991\">We know Ariel must win first place, so there is only 1 option for first place. There are 8 remaining options for second place, and then 7 remaining options for third place.</p>\n<span data-type=\"media\" id=\"eip-id1165137580736\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/70f13afb26f8e5cbcdc0edc95db3c7baf3b7a3da\" data-media-type=\"image/jpg\" alt=\"\" width=\"487\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/70f13afb26f8e5cbcdc0edc95db3c7baf3b7a3da\"></button>\n</span>\n<p id=\"fs-id1165137464178\">Multiply to find that there are 56 ways for the swimmers to place if Ariel wins first.</p>\n</li>\n<li><span class=\"token\">ⓒ</span>\n<p id=\"fs-id1165137531490\">Draw lines for describing each place in the photo.</p>\n<span data-type=\"media\" id=\"eip-id1165135192171\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4d47cb5173b35feb5f1241bcd4491c267a01ecbf\" data-media-type=\"image/jpg\" alt=\"\" width=\"731\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4d47cb5173b35feb5f1241bcd4491c267a01ecbf\"></button>\n</span>\n<p id=\"fs-id1165137779101\">There are 9 choices for the first spot, then 8 for the second, 7 for the third, 6 for the fourth, and so on until only 1 person remains for the last spot.</p>\n<span data-type=\"media\" id=\"eip-id1165137551358\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/149393030a748d01112332d0534c06c79eecf768\" data-media-type=\"image/jpg\" alt=\"\" width=\"975\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/149393030a748d01112332d0534c06c79eecf768\"></button>\n</span>\n<p id=\"fs-id1165137446031\">There are 362,880 possible permutations for the swimmers to line up.</p>\n</li></ol>",
+      "zh": "<ol id=\"fs-id1165135177686\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>为每个地方画线。 <span data-type=\"media\" id=\"eip-id1165133349418\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/24dda8540561ab86a669e0838450485f5b2efee4\" data-media-type=\"image/jpg\" alt=\"\" width=\"731\" height=\"37\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/24dda8540561ab86a669e0838450485f5b2efee4\"></button>\n</span>\n<p id=\"fs-id1165137827584\">第一名有 9 个选项。一旦有人赢得第一名，还有 8 个选项可以争夺第二名。获得第一名和第二名后，第三名还有 7 个选项。</p>\n<span data-type=\"media\" id=\"eip-id1165135317102\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/88e48995d956531f398c98cdc8a2687032429922\" data-media-type=\"image/jpg\" alt=\"\" width=\"487\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/88e48995d956531f398c98cdc8a2687032429922\"></button>\n</span>\n<p id=\"fs-id1165137533708\">乘以发现游泳者有 504 种放置方式。</p>\n</li>\n<li><span class=\"token\">ⓑ</span>画线来描述每个地方。 <span data-type=\"media\" id=\"eip-id1165133101712\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/5b56f0db5d5ca40d0e342249cebd348333e11dec\" data-media-type=\"image/jpg\" alt=\"\" width=\"731\" height=\"37\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/5b56f0db5d5ca40d0e342249cebd348333e11dec\"></button>\n</span>\n<p id=\"fs-id1165137527991\">我们知道 Ariel 必须赢得第一名，所以第一名只有 1 个选择。第二名剩余8个选项，第三名剩余7个选项。</p>\n<span data-type=\"media\" id=\"eip-id1165137580736\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/70f13afb26f8e5cbcdc0edc95db3c7baf3b7a3da\" data-media-type=\"image/jpg\" alt=\"\" width=\"487\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/70f13afb26f8e5cbcdc0edc95db3c7baf3b7a3da\"></button>\n</span>\n<p id=\"fs-id1165137464178\">乘以发现如果 Ariel 首先获胜，游泳运动员有 56 种排名方式。</p>\n</li>\n<li><span class=\"token\">ⓒ</span>\n<p id=\"fs-id1165137531490\">画出线条来描述照片中的每个地方。</p>\n<span data-type=\"media\" id=\"eip-id1165135192171\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/4d47cb5173b35feb5f1241bcd4491c267a01ecbf\" data-media-type=\"image/jpg\" alt=\"\" width=\"731\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/4d47cb5173b35feb5f1241bcd4491c267a01ecbf\"></button>\n</span>\n<p id=\"fs-id1165137779101\">第一个位置有 9 个选择，第二个位置有 8 个选择，第三个位置有 7 个，第四个位置有 6 个，以此类推，直到最后一个位置只剩下一个人。</p>\n<span data-type=\"media\" id=\"eip-id1165137551358\" data-alt=\"\" data-display=\"block\">\n<button type=\"button\" aria-label=\"Click to enlarge this image\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/149393030a748d01112332d0534c06c79eecf768\" data-media-type=\"image/jpg\" alt=\"\" width=\"975\" height=\"28\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/149393030a748d01112332d0534c06c79eecf768\"></button>\n</span>\n<p id=\"fs-id1165137446031\">游泳者有 362,880 种可能的排列方式。</p>\n</li></ol>",
+      "text_en": "ⓐ Draw lines for each place. There are 9 options for first place. Once someone has won first place, there are 8 remaining options for second place. Once first and second place have been won, there are 7 remaining options for third place. Multiply to find that there are 504 ways for the swimmers to place. ⓑ Draw lines for describing each place. We know Ariel must win first place, so there is only 1 option for first place. There are 8 remaining options for second place, and then 7 remaining options for third place. Multiply to find that there are 56 ways for the swimmers to place if Ariel wins first. ⓒ Draw lines for describing each place in the photo. There are 9 choices for the first spot, then 8 for the second, 7 for the third, 6 for the fourth, and so on until only 1 person remains for the last spot. There are 362,880 possible permutations for the swimmers to line up.",
+      "text_zh": "ⓐ 为每个地方画线。 第一名有 9 个选项。一旦有人赢得第一名，还有 8 个选项可以争夺第二名。获得第一名和第二名后，第三名还有 7 个选项。 乘以发现游泳者有 504 种放置方式。 ⓑ 画线来描述每个地方。 我们知道 Ariel 必须赢得第一名，所以第一名只有 1 个选择。第二名剩余8个选项，第三名剩余7个选项。 乘以发现如果 Ariel 首先获胜，游泳运动员有 56 种排名方式。 ⓒ 画出线条来描述照片中的每个地方。 第一个位置有 9 个选择，第二个位置有 8 个选择，第三个位置有 7 个，第四个位置有 6 个，以此类推，直到最后一个位置只剩下一个人。 游泳者有 362,880 种可能的排列方式。"
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">分析 </span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "eip-327",
+      "tag": "p",
+      "en": "<p id=\"eip-327\">A family of five is having portraits taken. Use the Multiplication Principle to find the following.</p>",
+      "zh": "<p id=\"eip-327\">一家五口正在拍摄肖像。利用乘法原理求下列方程。</p>",
+      "text_en": "A family of five is having portraits taken. Use the Multiplication Principle to find the following.",
+      "text_zh": "一家五口正在拍摄肖像。利用乘法原理求下列方程。"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Number of Permutations of <em data-effect=\"italics\">n</em> Distinct Objects Using a Formula</h4>",
+      "zh": "<h4 data-type=\"title\">求……的排列数 <em data-effect=\"italics\">n</em>使用公式区分不同的对象</h4>",
+      "text_en": "Finding the Number of Permutations of n Distinct Objects Using a Formula",
+      "text_zh": "求……的排列数 n 使用公式区分不同的对象"
+    },
+    {
+      "id": "fs-id1165137862888",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137862888\">For some permutation problems, it is inconvenient to use the Multiplication Principle because there are so many numbers to multiply. Fortunately, we can solve these problems using a formula. Before we learn the formula, let’s look at two common notations for permutations. If we have a set of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> objects and we want to choose <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span> objects from the set in order, we write <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> Another way to write this is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>P</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>P</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> a notation commonly seen on computers and calculators. To calculate <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> we begin by finding <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> the number of ways to line up all <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> objects. We then divide by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span> to cancel out the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> items that we do not wish to line up.</p>",
+      "zh": "<p id=\"fs-id1165137862888\">对于一些排列问题，由于需要相乘的数字太多，使用乘法原理并不方便。幸运的是，我们可以使用公式来解决这些问题。在学习公式之前，让我们先看一下两种常见的排列符号。如果我们有一组 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>我们想要选择的对象 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span>按顺序排列集合中的对象，我们写 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>另一种写法是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>P</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>P</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>计算机和计算器上常见的符号。计算 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>P</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>我们首先找到 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi><mo>!</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>全部排列的方式数 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>对象。然后我们除以 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span>来取消 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>r</mi>\n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math></span>我们不希望排列的项目。</p>",
+      "text_en": "For some permutation problems, it is inconvenient to use the Multiplication Principle because there are so many numbers to multiply. Fortunately, we can solve these problems using a formula. Before we learn the formula, let’s look at two common notations for permutations. If we have a set of n n objects and we want to choose r r objects from the set in order, we write P ( n , r ) . P ( n , r ) . Another way to write this is n P r , n P r , a notation commonly seen on computers and calculators. To calculate P ( n , r ) , P ( n , r ) , we begin by finding n ! , n ! , the number of ways to line up all n n objects. We then divide by ( n − r ) ! ( n − r ) ! to cancel out the ( n − r ) ( n − r ) items that we do not wish to line up.",
+      "text_zh": "对于一些排列问题，由于需要相乘的数字太多，使用乘法原理并不方便。幸运的是，我们可以使用公式来解决这些问题。在学习公式之前，让我们先看一下两种常见的排列符号。如果我们有一组 n n 我们想要选择的对象 r r 按顺序排列集合中的对象，我们写 P ( n , r ) . P ( n , r ) . 另一种写法是 n P r , n P r , 计算机和计算器上常见的符号。计算 P ( n , r ) , P ( n , r ) , 我们首先找到 n ! , n ! , 全部排列的方式数 n n 对象。然后我们除以 ( n − r ) ! ( n − r ) ! 来取消 ( n − r ) ( n − r ) 我们不希望排列的项目。"
+    },
+    {
+      "id": "fs-id1165137530985",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137530985\">Let’s see how this works with a simple example. Imagine a club of six people. They need to elect a president, a vice president, and a treasurer. Six people can be elected president, any one of the five remaining people can be elected vice president, and any of the remaining four people could be elected treasurer. The number of ways this may be done is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<mn>6</mn><mo>×</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>120.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mn>6</mn><mo>×</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>120.</mn>\n </mrow></annotation-xml></semantics></math></span> Using factorials, we get the same result.</p>",
+      "zh": "<p id=\"fs-id1165137530985\">让我们通过一个简单的例子来看看它是如何工作的。想象一下一个六人俱乐部。他们需要选举一名主席、一名副主席和一名财务主管。六人可以当选为主席，其余五人中的任何一人可以当选为副主席，其余四人中的任何一人可以当选为财务主管。可以完成此操作的方法的数量是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<mn>6</mn><mo>×</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>120.</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mn>6</mn><mo>×</mo><mn>5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>120.</mn>\n </mrow></annotation-xml></semantics></math></span>使用阶乘，我们得到相同的结果。</p>",
+      "text_en": "Let’s see how this works with a simple example. Imagine a club of six people. They need to elect a president, a vice president, and a treasurer. Six people can be elected president, any one of the five remaining people can be elected vice president, and any of the remaining four people could be elected treasurer. The number of ways this may be done is 6 × 5 × 4 = 120. 6 × 5 × 4 = 120. Using factorials, we get the same result.",
+      "text_zh": "让我们通过一个简单的例子来看看它是如何工作的。想象一下一个六人俱乐部。他们需要选举一名主席、一名副主席和一名财务主管。六人可以当选为主席，其余五人中的任何一人可以当选为副主席，其余四人中的任何一人可以当选为财务主管。可以完成此操作的方法的数量是 6 × 5 × 4 = 120. 6 × 5 × 4 = 120. 使用阶乘，我们得到相同的结果。"
+    },
+    {
+      "id": "fs-id1165137406160",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137406160\">There are 120 ways to select 3 officers in order from a club with 6 members. We refer to this as a permutation of 6 taken 3 at a time. The general formula is as follows.</p>",
+      "zh": "<p id=\"fs-id1165137406160\">有 120 种方法可以从 6 名会员的俱乐部中按顺序选择 3 名干事。我们将此称为一次 3 个 6 的排列。通用公式如下。</p>",
+      "text_en": "There are 120 ways to select 3 officers in order from a club with 6 members. We refer to this as a permutation of 6 taken 3 at a time. The general formula is as follows.",
+      "text_zh": "有 120 种方法可以从 6 名会员的俱乐部中按顺序选择 3 名干事。我们将此称为一次 3 个 6 的排列。通用公式如下。"
+    },
+    {
+      "id": "fs-id1165137443996",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137443996\">Note that the formula stills works if we are choosing <u data-effect=\"underline\" data-screenreader-begin=\"underline\" data-screenreader-end=\"end underline\"><span data-media=\"screenreader\">underline</span>all<span data-media=\"screenreader\">end underline</span></u> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> objects and placing them in order. In that case we would be dividing by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>n</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>n</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mn>0</mn><mo>!</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mn>0</mn><mo>!</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> which we said earlier is equal to 1. So the number of permutations of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> objects taken <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> at a time is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mfrac>\n   <mrow>\n    <mi>n</mi><mo>!</mo>\n   </mrow>\n   <mn>1</mn>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mfrac>\n   <mrow>\n    <mi>n</mi><mo>!</mo>\n   </mrow>\n   <mn>1</mn>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math></span> or just <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>!</mo><mtext>.</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi><mo>!</mo><mtext>.</mtext>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137443996\">请注意，如果我们选择，公式仍然有效 <u data-effect=\"underline\" data-screenreader-begin=\"underline\" data-screenreader-end=\"end underline\"><span data-media=\"screenreader\">强调</span>全部<span data-media=\"screenreader\">结束下划线</span></u> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>对象并按顺序放置它们。在这种情况下，我们将除以 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>n</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mrow><mo>(</mo>\n   <mrow>\n    <mi>n</mi><mo>−</mo><mi>n</mi>\n   </mrow>\n  <mo>)</mo></mrow><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span>或 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mn>0</mn><mo>!</mo><mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mn>0</mn><mo>!</mo><mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>我们之前说过等于 1。所以排列的数量 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>被拿走的物体 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>一次是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mfrac>\n   <mrow>\n    <mi>n</mi><mo>!</mo>\n   </mrow>\n   <mn>1</mn>\n  </mfrac>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mfrac>\n   <mrow>\n    <mi>n</mi><mo>!</mo>\n   </mrow>\n   <mn>1</mn>\n  </mfrac>\n\n </mrow></annotation-xml></semantics></math></span>或者只是 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>!</mo><mtext>.</mtext>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi><mo>!</mo><mtext>.</mtext>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "Note that the formula stills works if we are choosing underline all end underline n n objects and placing them in order. In that case we would be dividing by ( n − n ) ! ( n − n ) ! or 0 ! , 0 ! , which we said earlier is equal to 1. So the number of permutations of n n objects taken n n at a time is n ! 1 n ! 1 or just n ! . n ! .",
+      "text_zh": "请注意，如果我们选择，公式仍然有效 强调 全部 结束下划线 n n 对象并按顺序放置它们。在这种情况下，我们将除以 ( n − n ) ! ( n − n ) ! 或 0 ! , 0 ! , 我们之前说过等于 1。所以排列的数量 n n 被拿走的物体 n n 一次是 n ! 1 n ! 1 或者只是 n ! . n ! ."
+    },
+    {
+      "id": "fs-id1165135503766",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135503766\">Given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> distinct objects, the number of ways to select <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span> objects from the set in order is</p>",
+      "zh": "<p id=\"fs-id1165135503766\">已知 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>个不同对象中选取 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span>集合中的对象按顺序是</p>",
+      "text_en": "Given n n distinct objects, the number of ways to select r r objects from the set in order is",
+      "text_zh": "已知 n n 个不同对象中选取 r r 集合中的对象按顺序是"
+    },
+    {
+      "id": "fs-id1165137531306",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137531306\"><strong>Given a word problem, evaluate the possible permutations.</strong></p>",
+      "zh": "<p id=\"fs-id1165137531306\"><strong>给定一个应用题，评估可能的排列。</strong></p>",
+      "text_en": "Given a word problem, evaluate the possible permutations.",
+      "text_zh": "给定一个应用题，评估可能的排列。"
+    },
+    {
+      "id": "fs-id1165137461265",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137461265\" type=\"1\">\n<li>Identify <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> from the given information.</li>\n<li>Identify <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math> from the given information.</li>\n<li>Replace <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math> in the formula with the given values.</li>\n<li>Evaluate.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137461265\" type=\"1\">\n<li>识别 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math>根据给定信息。</li>\n<li>识别 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math>根据给定信息。</li>\n<li>替换 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math>和 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math>在具有给定值的公式中。</li>\n<li>评价。</li></ol>",
+      "text_en": "Identify n n from the given information. Identify r r from the given information. Replace n n and r r in the formula with the given values. Evaluate.",
+      "text_zh": "识别 n n 根据给定信息。 识别 r r 根据给定信息。 替换 n n 和 r r 在具有给定值的公式中。 评价。"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Number of Permutations Using the Formula</h4>",
+      "zh": "<h4 data-type=\"title\">使用公式求排列数</h4>",
+      "text_en": "Finding the Number of Permutations Using the Formula",
+      "text_zh": "使用公式求排列数"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1165137597589",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137597589\">Substitute <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>12</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi><mo>=</mo><mn>12</mn>\n </mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi><mo>=</mo><mn>9</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi><mo>=</mo><mn>9</mn>\n </mrow></annotation-xml></semantics></math></span> into the permutation formula and simplify.</p>",
+      "zh": "<p id=\"fs-id1165137597589\">代入 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi><mo>=</mo><mn>12</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi><mo>=</mo><mn>12</mn>\n </mrow></annotation-xml></semantics></math></span>和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi><mo>=</mo><mn>9</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi><mo>=</mo><mn>9</mn>\n </mrow></annotation-xml></semantics></math></span>代入置换公式并化简。</p>",
+      "text_en": "Substitute n = 12 n = 12 and r = 9 r = 9 into the permutation formula and simplify.",
+      "text_zh": "代入 n = 12 n = 12 和 r = 9 r = 9 代入置换公式并化简。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">分析 </span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1165137939711",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137939711\"><strong>Could we have solved <a href=\"13-5-counting-principles#Example_11_05_04\" class=\"autogenerated-content\" aria-label=\"Go to Example 4\">Example 4</a> using the Multiplication Principle?</strong></p>",
+      "zh": "<p id=\"fs-id1165137939711\"><strong>我们可以解决吗 <a href=\"13-5-counting-principles#Example_11_05_04\" class=\"autogenerated-content\" aria-label=\"Go to Example 4\">例 4</a>利用乘法原理？</strong></p>",
+      "text_en": "Could we have solved Example 4 using the Multiplication Principle?",
+      "text_zh": "我们可以解决吗 例 4 利用乘法原理？"
+    },
+    {
+      "id": "eip-333",
+      "tag": "p",
+      "en": "<p id=\"eip-333\">A play has a cast of 7 actors preparing to make their curtain call. Use the permutation formula to find the following.</p>",
+      "zh": "<p id=\"eip-333\">一出戏有 7 名演员准备谢幕。使用置换公式求出以下方程。</p>",
+      "text_en": "A play has a cast of 7 actors preparing to make their curtain call. Use the permutation formula to find the following.",
+      "text_zh": "一出戏有 7 名演员准备谢幕。使用置换公式求出以下方程。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Find the Number of Combinations Using the Formula</h3>",
+      "zh": "<h3 data-type=\"title\">使用公式计算组合数</h3>",
+      "text_en": "Find the Number of Combinations Using the Formula",
+      "text_zh": "使用公式计算组合数"
+    },
+    {
+      "id": "fs-id1165135193615",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135193615\">So far, we have looked at problems asking us to put objects in order. There are many problems in which we want to select a few objects from a group of objects, but we do not care about the order. When we are selecting objects and the order does not matter, we are dealing with <span data-type=\"term\" id=\"term924\" group-by=\"c\">combinations</span>. A selection of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span> objects from a set of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> objects where the order does not matter can be written as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>C</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>C</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> Just as with permutations, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mtext>C</mtext><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mtext>C</mtext><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo>\n </mrow></annotation-xml></semantics></math></span> can also be written as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mspace width=\"0.8em\"></mspace>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>C</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mspace width=\"0.8em\"></mspace>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>C</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span> In this case, the general formula is as follows.</p>",
+      "zh": "<p id=\"fs-id1165135193615\">到目前为止，我们已经研究了要求我们将对象排序的问题。有很多问题，我们想要从一组对象中选择几个对象，但我们不关心顺序。当我们选择对象且顺序无关紧要时，我们正在处理 <span data-type=\"term\" id=\"term924\" group-by=\"c\">组合</span>。精选的 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span>一组中的对象 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>顺序无关紧要的对象可以写成 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>C</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>C</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>就像排列一样， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mtext>C</mtext><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mtext>C</mtext><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo>\n </mrow></annotation-xml></semantics></math></span>也可以写成 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mspace width=\"0.8em\"></mspace>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>C</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mspace width=\"0.8em\"></mspace>\n   <mi>n</mi>\n  </msub>\n  <msub>\n   <mi>C</mi>\n   <mi>r</mi>\n  </msub>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span>在这种情况下，一般公式如下。</p>",
+      "text_en": "So far, we have looked at problems asking us to put objects in order. There are many problems in which we want to select a few objects from a group of objects, but we do not care about the order. When we are selecting objects and the order does not matter, we are dealing with combinations . A selection of r r objects from a set of n n objects where the order does not matter can be written as C ( n , r ) . C ( n , r ) . Just as with permutations, C ( n , r ) C ( n , r ) can also be written as n C r . n C r . In this case, the general formula is as follows.",
+      "text_zh": "到目前为止，我们已经研究了要求我们将对象排序的问题。有很多问题，我们想要从一组对象中选择几个对象，但我们不关心顺序。当我们选择对象且顺序无关紧要时，我们正在处理 组合 。精选的 r r 一组中的对象 n n 顺序无关紧要的对象可以写成 C ( n , r ) . C ( n , r ) . 就像排列一样， C ( n , r ) C ( n , r ) 也可以写成 n C r . n C r . 在这种情况下，一般公式如下。"
+    },
+    {
+      "id": "fs-id1165137654882",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137654882\">An earlier problem considered choosing 3 of 4 possible paintings to hang on a wall. We found that there were 24 ways to select 3 of the 4 paintings in order. But what if we did not care about the order? We would expect a smaller number because selecting paintings 1, 2, 3 would be the same as selecting paintings 2, 3, 1. To find the number of ways to select 3 of the 4 paintings, disregarding the order of the paintings, divide the number of permutations by the number of ways to order 3 paintings. There are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>6</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>6</mn>\n </mrow></annotation-xml></semantics></math></span> ways to order 3 paintings. There are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<mfrac>\n   <mrow>\n    <mn>24</mn>\n   </mrow>\n   <mn>6</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n   <mrow>\n    <mn>24</mn>\n   </mrow>\n   <mn>6</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> or 4 ways to select 3 of the 4 paintings. This number makes sense because every time we are selecting 3 paintings, we are <em data-effect=\"italics\">not</em> selecting 1 painting. There are 4 paintings we could choose <em data-effect=\"italics\">not</em> to select, so there are 4 ways to select 3 of the 4 paintings.</p>",
+      "zh": "<p id=\"fs-id1165137654882\">之前的一个问题考虑了从 4 幅可能的画作中选择 3 幅挂在墙上。我们发现有 24 种方法可以按顺序选择 4 幅画中的 3 幅画。但如果我们不关心顺序怎么办？我们预计数字会更小，因为选择绘画 1, 2, 3 与选择绘画 2, 3, 1 相同。要找到选择 4 幅画中的 3 幅画的方法数，忽略绘画的顺序，请将排列数除以排序 3 幅画的方法数。有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>6</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>3</mn><mo>!</mo><mo>=</mo><mn>3</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>6</mn>\n </mrow></annotation-xml></semantics></math></span>订购 3 幅画的方法。有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n<mfrac>\n   <mrow>\n    <mn>24</mn>\n   </mrow>\n   <mn>6</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n<mfrac>\n   <mrow>\n    <mn>24</mn>\n   </mrow>\n   <mn>6</mn>\n  </mfrac>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>或 4 种方式选择 4 幅画中的 3 幅画。这个数字很有意义，因为每次我们选择 3 幅画时，我们都会 <em data-effect=\"italics\">不</em>选择 1 幅画。有4幅画我们可以选择 <em data-effect=\"italics\">不</em>选择，因此有 4 种方法选择 4 幅画中的 3 幅。</p>",
+      "text_en": "An earlier problem considered choosing 3 of 4 possible paintings to hang on a wall. We found that there were 24 ways to select 3 of the 4 paintings in order. But what if we did not care about the order? We would expect a smaller number because selecting paintings 1, 2, 3 would be the same as selecting paintings 2, 3, 1. To find the number of ways to select 3 of the 4 paintings, disregarding the order of the paintings, divide the number of permutations by the number of ways to order 3 paintings. There are 3 ! = 3 · 2 · 1 = 6 3 ! = 3 · 2 · 1 = 6 ways to order 3 paintings. There are 24 6 , 24 6 , or 4 ways to select 3 of the 4 paintings. This number makes sense because every time we are selecting 3 paintings, we are not selecting 1 painting. There are 4 paintings we could choose not to select, so there are 4 ways to select 3 of the 4 paintings.",
+      "text_zh": "之前的一个问题考虑了从 4 幅可能的画作中选择 3 幅挂在墙上。我们发现有 24 种方法可以按顺序选择 4 幅画中的 3 幅画。但如果我们不关心顺序怎么办？我们预计数字会更小，因为选择绘画 1, 2, 3 与选择绘画 2, 3, 1 相同。要找到选择 4 幅画中的 3 幅画的方法数，忽略绘画的顺序，请将排列数除以排序 3 幅画的方法数。有 3 ! = 3 · 2 · 1 = 6 3 ! = 3 · 2 · 1 = 6 订购 3 幅画的方法。有 24 6 , 24 6 , 或 4 种方式选择 4 幅画中的 3 幅画。这个数字很有意义，因为每次我们选择 3 幅画时，我们都会 不 选择 1 幅画。有4幅画我们可以选择 不 选择，因此有 4 种方法选择 4 幅画中的 3 幅。"
+    },
+    {
+      "id": "fs-id1165137500953",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137500953\">Given <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> distinct objects, the number of ways to select <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span> objects from the set is</p>",
+      "zh": "<p id=\"fs-id1165137500953\">已知 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>个不同对象中选取 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span>集合中的对象是</p>",
+      "text_en": "Given n n distinct objects, the number of ways to select r r objects from the set is",
+      "text_zh": "已知 n n 个不同对象中选取 r r 集合中的对象是"
+    },
+    {
+      "id": "fs-id1165137659772",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137659772\"><strong>Given a number of options, determine the possible number of combinations.</strong></p>",
+      "zh": "<p id=\"fs-id1165137659772\"><strong>给定多个选项，确定可能的组合数量。</strong></p>",
+      "text_en": "Given a number of options, determine the possible number of combinations.",
+      "text_zh": "给定多个选项，确定可能的组合数量。"
+    },
+    {
+      "id": "fs-id1165137411159",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137411159\" type=\"1\">\n<li>Identify <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> from the given information.</li>\n<li>Identify <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math> from the given information.</li>\n<li>Replace <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math> and <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math> in the formula with the given values.</li>\n<li>Evaluate.</li></ol>",
+      "zh": "<ol id=\"fs-id1165137411159\" type=\"1\">\n<li>识别 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math>根据给定信息。</li>\n<li>识别 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math>根据给定信息。</li>\n<li>替换 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>n</mi>\n </mrow></annotation-xml></semantics></math>和 <math display=\"inline\"><semantics><mrow>\n <mrow>\n <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mi>r</mi>\n </mrow></annotation-xml></semantics></math>在具有给定值的公式中。</li>\n<li>评价。</li></ol>",
+      "text_en": "Identify n n from the given information. Identify r r from the given information. Replace n n and r r in the formula with the given values. Evaluate.",
+      "text_zh": "识别 n n 根据给定信息。 识别 r r 根据给定信息。 替换 n n 和 r r 在具有给定值的公式中。 评价。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Number of Combinations Using the Formula</h4>",
+      "zh": "<h4 data-type=\"title\">使用公式查找组合数</h4>",
+      "text_en": "Finding the Number of Combinations Using the Formula",
+      "text_zh": "使用公式查找组合数"
+    },
+    {
+      "id": "fs-id1165137407735",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137407735\">A fast food restaurant offers five side dish options. Your meal comes with two side dishes.</p>",
+      "zh": "<p id=\"fs-id1165137407735\">一家快餐店提供五种配菜可供选择。您的餐点配有两道配菜。</p>",
+      "text_en": "A fast food restaurant offers five side dish options. Your meal comes with two side dishes.",
+      "text_zh": "一家快餐店提供五种配菜可供选择。您的餐点配有两道配菜。"
+    },
+    {
+      "id": "fs-id1165137454885",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137454885\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>How many ways can you select your side dishes?</li>\n<li><span class=\"token\">ⓑ</span>How many ways can you select 3 side dishes?</li></ol>",
+      "zh": "<ol id=\"fs-id1165137454885\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>您有多少种选择配菜的方法？</li>\n<li><span class=\"token\">ⓑ</span>3 种配菜有多少种选择方式？</li></ol>",
+      "text_en": "ⓐ How many ways can you select your side dishes? ⓑ How many ways can you select 3 side dishes?",
+      "text_zh": "ⓐ 您有多少种选择配菜的方法？ ⓑ 3 种配菜有多少种选择方式？"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">Solution</span></h4>",
+      "zh": "<h4 data-type=\"solution-title\">\n  <span class=\"os-title-label\">解</span></h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id1165137593660",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165137593660\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>We want to choose 2 side dishes from 5 options.\n<div data-type=\"equation\" id=\"eip-id1165137805004\" class=\"unnumbered\" data-label=\"\"> <math display=\"block\"><semantics><mrow>\n <mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow></annotation-xml></semantics></math> </div></li>\n<li><span class=\"token\">ⓑ</span>We want to choose 3 side dishes from 5 options.\n<div data-type=\"equation\" id=\"eip-id1165137667309\" class=\"unnumbered\" data-label=\"\"> <math display=\"block\"><semantics><mrow>\n <mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow></annotation-xml></semantics></math> </div></li></ol>",
+      "zh": "<ol id=\"fs-id1165137593660\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>我们想从 5 种配菜中选择 2 种。 <div data-type=\"equation\" id=\"eip-id1165137805004\" class=\"unnumbered\" data-label=\"\"> <math display=\"block\"><semantics><mrow>\n <mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>2</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow></annotation-xml></semantics></math> </div></li>\n<li><span class=\"token\">ⓑ</span>我们想从 5 种配菜中选择 3 种。 <div data-type=\"equation\" id=\"eip-id1165137667309\" class=\"unnumbered\" data-label=\"\"> <math display=\"block\"><semantics><mrow>\n <mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mtext>C</mtext><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac>\n   <mrow>\n    <mn>5</mn><mo>!</mo>\n   </mrow>\n   <mrow>\n    <mn>3</mn><mo>!</mo><mo stretchy=\"false\">(</mo><mn>5</mn><mo>−</mo><mn>3</mn><mo stretchy=\"false\">)</mo><mo>!</mo>\n   </mrow>\n  </mfrac>\n  <mo>=</mo><mn>10</mn>\n </mrow></annotation-xml></semantics></math> </div></li></ol>",
+      "text_en": "ⓐ We want to choose 2 side dishes from 5 options. C ( 5 , 2 ) = 5 ! 2 ! ( 5 − 2 ) ! = 10 C ( 5 , 2 ) = 5 ! 2 ! ( 5 − 2 ) ! = 10 ⓑ We want to choose 3 side dishes from 5 options. C ( 5 , 3 ) = 5 ! 3 ! ( 5 − 3 ) ! = 10 C ( 5 , 3 ) = 5 ! 3 ! ( 5 − 3 ) ! = 10",
+      "text_zh": "ⓐ 我们想从 5 种配菜中选择 2 种。 C ( 5 , 2 ) = 5 ! 2 ! ( 5 − 2 ) ! = 10 C ( 5 , 2 ) = 5 ! 2 ! ( 5 − 2 ) ! = 10 ⓑ 我们想从 5 种配菜中选择 3 种。 C ( 5 , 3 ) = 5 ! 3 ! ( 5 − 3 ) ! = 10 C ( 5 , 3 ) = 5 ! 3 ! ( 5 − 3 ) ! = 10"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">Analysis </span></h4>",
+      "zh": "<h4 data-type=\"commentary-title\"><span class=\"os-title-label\">分析 </span></h4>",
+      "text_en": "Analysis",
+      "text_zh": "分析"
+    },
+    {
+      "id": "fs-id1165137402033",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137402033\"><strong>Is it a coincidence that parts (a) and (b) in <a href=\"13-5-counting-principles#Example_11_05_05\" class=\"autogenerated-content\" aria-label=\"Go to Example 5\">Example 5</a> have the same answers?</strong></p>",
+      "zh": "<p id=\"fs-id1165137402033\"><strong>中的(a)和(b)部分是巧合吗 <a href=\"13-5-counting-principles#Example_11_05_05\" class=\"autogenerated-content\" aria-label=\"Go to Example 5\">例 5</a>有相同的答案吗？</strong></p>",
+      "text_en": "Is it a coincidence that parts (a) and (b) in Example 5 have the same answers?",
+      "text_zh": "中的(a)和(b)部分是巧合吗 例 5 有相同的答案吗？"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding the Number of Subsets of a Set</h3>",
+      "zh": "<h3 data-type=\"title\">求集合的子集个数</h3>",
+      "text_en": "Finding the Number of Subsets of a Set",
+      "text_zh": "求集合的子集个数"
+    },
+    {
+      "id": "fs-id1165135191446",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135191446\">We have looked only at combination problems in which we chose exactly <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span> objects. In some problems, we want to consider choosing every possible number of objects. Consider, for example, a pizza restaurant that offers 5 toppings. Any number of toppings can be ordered. How many different pizzas are possible?</p>",
+      "zh": "<p id=\"fs-id1165135191446\">我们只研究了我们精确选择的组合问题 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>r</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>r</mi>\n </mrow></annotation-xml></semantics></math></span>对象。在某些问题中，我们要考虑选择所有可能数量的对象。例如，考虑一家提供 5 种配料的披萨餐厅。可以订购任意数量的配料。可能有多少种不同的披萨？</p>",
+      "text_en": "We have looked only at combination problems in which we chose exactly r r objects. In some problems, we want to consider choosing every possible number of objects. Consider, for example, a pizza restaurant that offers 5 toppings. Any number of toppings can be ordered. How many different pizzas are possible?",
+      "text_zh": "我们只研究了我们精确选择的组合问题 r r 对象。在某些问题中，我们要考虑选择所有可能数量的对象。例如，考虑一家提供 5 种配料的披萨餐厅。可以订购任意数量的配料。可能有多少种不同的披萨？"
+    },
+    {
+      "id": "fs-id1165137599617",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137599617\">To answer this question, we need to consider pizzas with any number of toppings. There is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math></span> way to order a pizza with no toppings. There are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn>\n </mrow></annotation-xml></semantics></math></span> ways to order a pizza with exactly one topping. If we continue this process, we get</p>",
+      "zh": "<p id=\"fs-id1165137599617\">为了回答这个问题，我们需要考虑具有任意数量配料的披萨。有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1</mn>\n </mrow></annotation-xml></semantics></math></span>订购不带配料的披萨的方法。有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>C</mi><mo stretchy=\"false\">(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>5</mn>\n </mrow></annotation-xml></semantics></math></span>订购只有一种配料的披萨的方法。如果我们继续这个过程，我们会得到</p>",
+      "text_en": "To answer this question, we need to consider pizzas with any number of toppings. There is C ( 5 , 0 ) = 1 C ( 5 , 0 ) = 1 way to order a pizza with no toppings. There are C ( 5 , 1 ) = 5 C ( 5 , 1 ) = 5 ways to order a pizza with exactly one topping. If we continue this process, we get",
+      "text_zh": "为了回答这个问题，我们需要考虑具有任意数量配料的披萨。有 C ( 5 , 0 ) = 1 C ( 5 , 0 ) = 1 订购不带配料的披萨的方法。有 C ( 5 , 1 ) = 5 C ( 5 , 1 ) = 5 订购只有一种配料的披萨的方法。如果我们继续这个过程，我们会得到"
+    },
+    {
+      "id": "fs-id1165137803898",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137803898\">There are 32 possible pizzas. This result is equal to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <msup>\n   <mn>2</mn>\n   <mn>5</mn>\n  </msup>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <msup>\n   <mn>2</mn>\n   <mn>5</mn>\n  </msup>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "zh": "<p id=\"fs-id1165137803898\">有 32 种可能的披萨。这个结果等于 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <msup>\n   <mn>2</mn>\n   <mn>5</mn>\n  </msup>\n  <mo>.</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <msup>\n   <mn>2</mn>\n   <mn>5</mn>\n  </msup>\n  <mo>.</mo>\n </mrow></annotation-xml></semantics></math></span></p>",
+      "text_en": "There are 32 possible pizzas. This result is equal to 2 5 . 2 5 .",
+      "text_zh": "有 32 种可能的披萨。这个结果等于 2 5 . 2 5 ."
+    },
+    {
+      "id": "fs-id1165137473516",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137473516\">We are presented with a sequence of choices. For each of the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> objects we have two choices: include it in the subset or not. So for the whole subset we have made <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> choices, each with two options. So there are a total of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mo>…</mo><mo>·</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mo>…</mo><mo>·</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span> possible resulting subsets, all the way from the empty subset, which we obtain when we say “no” each time, to the original set itself, which we obtain when we say “yes” each time.</p>",
+      "zh": "<p id=\"fs-id1165137473516\">我们面临一系列选择。对于每个 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>对象我们有两个选择：将其包含在子集中或不包含在子集中。所以对于我们制作的整个子集 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>选择，每个选项都有两个选项。所以一共有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mo>…</mo><mo>·</mo><mn>2</mn>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mo>…</mo><mo>·</mo><mn>2</mn>\n </mrow></annotation-xml></semantics></math></span>可能的结果子集，一直从空子集（每次说“不”时获得）到原始集合本身（每次说“是”时获得）。</p>",
+      "text_en": "We are presented with a sequence of choices. For each of the n n objects we have two choices: include it in the subset or not. So for the whole subset we have made n n choices, each with two options. So there are a total of 2 · 2 · 2 · … · 2 2 · 2 · 2 · … · 2 possible resulting subsets, all the way from the empty subset, which we obtain when we say “no” each time, to the original set itself, which we obtain when we say “yes” each time.",
+      "text_zh": "我们面临一系列选择。对于每个 n n 对象我们有两个选择：将其包含在子集中或不包含在子集中。所以对于我们制作的整个子集 n n 选择，每个选项都有两个选项。所以一共有 2 · 2 · 2 · … · 2 2 · 2 · 2 · … · 2 可能的结果子集，一直从空子集（每次说“不”时获得）到原始集合本身（每次说“是”时获得）。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Number of Subsets of a Set</h4>",
+      "zh": "<h4 data-type=\"title\">求集合的子集个数</h4>",
+      "text_en": "Finding the Number of Subsets of a Set",
+      "text_zh": "求集合的子集个数"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Finding the Number of Permutations of <em data-effect=\"italics\">n</em> Non-Distinct Objects</h3>",
+      "zh": "<h3 data-type=\"title\">求……的排列数 <em data-effect=\"italics\">n</em>非独特对象</h3>",
+      "text_en": "Finding the Number of Permutations of n Non-Distinct Objects",
+      "text_zh": "求……的排列数 n 非独特对象"
+    },
+    {
+      "id": "fs-id1165137532439",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137532439\">We have studied permutations where all of the objects involved were distinct. What happens if some of the objects are indistinguishable? For example, suppose there is a sheet of 12 stickers. If all of the stickers were distinct, there would be <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>12</mn><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>12</mn><mo>!</mo></mrow></annotation-xml></semantics></math></span> ways to order the stickers. However, 4 of the stickers are identical stars, and 3 are identical moons. Because all of the objects are not distinct, many of the <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>12</mn><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>12</mn><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span> permutations we counted are duplicates. The general formula for this situation is as follows.</p>",
+      "zh": "<p id=\"fs-id1165137532439\">我们研究了所有涉及的对象都是不同的排列。如果某些对象无法区分会发生什么？例如，假设有一张 12 张贴纸。如果所有的贴纸都是不同的，就会有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>12</mn><mo>!</mo></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>12</mn><mo>!</mo></mrow></annotation-xml></semantics></math></span>订购贴纸的方法。然而，其中 4 个贴纸是相同的恒星，3 个是相同的卫星。因为所有的对象都是不明确的，所以许多 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>12</mn><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>12</mn><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span>我们计算的排列是重复的。这种情况的一般公式如下。</p>",
+      "text_en": "We have studied permutations where all of the objects involved were distinct. What happens if some of the objects are indistinguishable? For example, suppose there is a sheet of 12 stickers. If all of the stickers were distinct, there would be 12 ! 12 ! ways to order the stickers. However, 4 of the stickers are identical stars, and 3 are identical moons. Because all of the objects are not distinct, many of the 12 ! 12 ! permutations we counted are duplicates. The general formula for this situation is as follows.",
+      "text_zh": "我们研究了所有涉及的对象都是不同的排列。如果某些对象无法区分会发生什么？例如，假设有一张 12 张贴纸。如果所有的贴纸都是不同的，就会有 12 ! 12 ! 订购贴纸的方法。然而，其中 4 个贴纸是相同的恒星，3 个是相同的卫星。因为所有的对象都是不明确的，所以许多 12 ! 12 ! 我们计算的排列是重复的。这种情况的一般公式如下。"
+    },
+    {
+      "id": "fs-id1165137416703",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137416703\">In this example, we need to divide by the number of ways to order the 4 stars and the ways to order the 3 moons to find the number of unique permutations of the stickers. There are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>4</mn><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>4</mn><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span> ways to order the stars and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>3</mn><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span> ways to order the moon.</p>",
+      "zh": "<p id=\"fs-id1165137416703\">在此示例中，我们需要除以 4 颗星星的排序方式数量和 3 颗月亮的排序方式数量，以找到贴纸的独特排列数量。有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>4</mn><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>4</mn><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span>排序星星的方法和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mn>3</mn><mo>!</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mn>3</mn><mo>!</mo>\n </mrow></annotation-xml></semantics></math></span>订购月亮的方法。</p>",
+      "text_en": "In this example, we need to divide by the number of ways to order the 4 stars and the ways to order the 3 moons to find the number of unique permutations of the stickers. There are 4 ! 4 ! ways to order the stars and 3 ! 3 ! ways to order the moon.",
+      "text_zh": "在此示例中，我们需要除以 4 颗星星的排序方式数量和 3 颗月亮的排序方式数量，以找到贴纸的独特排列数量。有 4 ! 4 ! 排序星星的方法和 3 ! 3 ! 订购月亮的方法。"
+    },
+    {
+      "id": "fs-id1165137442396",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137442396\">There are 3,326,400 ways to order the sheet of stickers.</p>",
+      "zh": "<p id=\"fs-id1165137442396\">有 3,326,400 种订购贴纸的方法。</p>",
+      "text_en": "There are 3,326,400 ways to order the sheet of stickers.",
+      "text_zh": "有 3,326,400 种订购贴纸的方法。"
+    },
+    {
+      "id": "fs-id1165137452296",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137452296\">If there are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> elements in a set and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span> are alike, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span> are alike, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span> are alike, and so on through <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>r</mi>\n   <mi>k</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>r</mi>\n   <mi>k</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span> the number of permutations can be found by</p>",
+      "zh": "<p id=\"fs-id1165137452296\">若有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>集合中的元素和 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>1</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span>很相似， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <msub>\n   <mi>r</mi>\n   <mn>2</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span>很相似， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>r</mi>\n   <mn>3</mn>\n  </msub>\n\n </mrow></annotation-xml></semantics></math></span>是相似的，依此类推 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <msub>\n   <mi>r</mi>\n   <mi>k</mi>\n  </msub>\n  <mo>,</mo>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <msub>\n   <mi>r</mi>\n   <mi>k</mi>\n  </msub>\n  <mo>,</mo>\n </mrow></annotation-xml></semantics></math></span>排列的数量可以通过以下方式找到</p>",
+      "text_en": "If there are n n elements in a set and r 1 r 1 are alike, r 2 r 2 are alike, r 3 r 3 are alike, and so on through r k , r k , the number of permutations can be found by",
+      "text_zh": "若有 n n 集合中的元素和 r 1 r 1 很相似， r 2 r 2 很相似， r 3 r 3 是相似的，依此类推 r k , r k , 排列的数量可以通过以下方式找到"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Finding the Number of Permutations of <em data-effect=\"italics\">n</em> Non-Distinct Objects</h4>",
+      "zh": "<h4 data-type=\"title\">求……的排列数 <em data-effect=\"italics\">n</em>非独特对象</h4>",
+      "text_en": "Finding the Number of Permutations of n Non-Distinct Objects",
+      "text_zh": "求……的排列数 n 非独特对象"
+    },
+    {
+      "id": "fs-id1165137507102",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137507102\">Access these online resources for additional instruction and practice with combinations and permutations.</p>",
+      "zh": "<p id=\"fs-id1165137507102\">访问这些在线资源以获得额外的组合和排列指导和练习。</p>",
+      "text_en": "Access these online resources for additional instruction and practice with combinations and permutations.",
+      "text_zh": "访问这些在线资源以获得额外的组合和排列指导和练习。"
+    },
+    {
+      "id": "fs-id1165137417044",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1165137417044\">\n<li><a href=\"http://openstax.org/l/combinations\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Combinations\">Combinations</a></li>\n<li><a href=\"http://openstax.org/l/permutations\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Permutations\">Permutations</a></li></ul>",
+      "zh": "<ul id=\"fs-id1165137417044\">\n<li><a href=\"http://openstax.org/l/combinations\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Combinations\">组合</a></li>\n<li><a href=\"http://openstax.org/l/permutations\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"Go to Permutations\">排列</a></li></ul>",
+      "text_en": "Combinations Permutations",
+      "text_zh": "组合 排列"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h3",
+      "en": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">13.5 Section Exercises</span></h3>",
+      "zh": "<h3 data-type=\"document-title\">\n  <span class=\"os-text\">13.5 小节练习</span></h3>",
+      "text_en": "13.5 Section Exercises",
+      "text_zh": "13.5 小节练习"
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Verbal</h4>",
+      "zh": "<h4 data-type=\"title\">口头练习</h4>",
+      "text_en": "Verbal",
+      "text_zh": "口头练习"
+    },
+    {
+      "id": "fs-id1165137634891",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137634891\">For the following exercises, assume that there are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span> ways an event <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>A</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>A</mi>\n </mrow></annotation-xml></semantics></math></span> can happen, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>m</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>m</mi>\n </mrow></annotation-xml></semantics></math></span> ways an event <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>B</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>B</mi>\n </mrow></annotation-xml></semantics></math></span> can happen, and that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>A</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>B</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>A</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>B</mi>\n </mrow></annotation-xml></semantics></math></span> are non-overlapping.</p>",
+      "zh": "<p id=\"fs-id1165137634891\">对于以下练习，假设有 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>n</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>n</mi>\n </mrow></annotation-xml></semantics></math></span>事件的方式 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>A</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>A</mi>\n </mrow></annotation-xml></semantics></math></span>可能发生， <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>m</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>m</mi>\n </mrow></annotation-xml></semantics></math></span>事件的方式 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>B</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>B</mi>\n </mrow></annotation-xml></semantics></math></span>可能会发生，并且 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mi>A</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>B</mi>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mi>A</mi><mspace width=\"0.8em\"></mspace><mtext>and&nbsp;</mtext><mi>B</mi>\n </mrow></annotation-xml></semantics></math></span>是不重叠的。</p>",
+      "text_en": "For the following exercises, assume that there are n n ways an event A A can happen, m m ways an event B B can happen, and that A and&nbsp; B A and&nbsp; B are non-overlapping.",
+      "text_zh": "对于以下练习，假设有 n n 事件的方式 A A 可能发生， m m 事件的方式 B B 可能会发生，并且 A and&nbsp; B A and&nbsp; B 是不重叠的。"
+    },
+    {
+      "id": "fs-id1165137735417",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137735417\">Answer the following questions.</p>",
+      "zh": "<p id=\"fs-id1165137735417\">回答以下问题。</p>",
+      "text_en": "Answer the following questions.",
+      "text_zh": "回答以下问题。"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Numeric</h4>",
+      "zh": "<h4 data-type=\"title\">数值练习</h4>",
+      "text_en": "Numeric",
+      "text_zh": "数值练习"
+    },
+    {
+      "id": "fs-id1165137641893",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137641893\">For the following exercises, determine whether to use the Addition Principle or the Multiplication Principle. Then perform the calculations.</p>",
+      "zh": "<p id=\"fs-id1165137641893\">对于以下练习，确定是使用加法原理还是乘法原理。然后进行计算。</p>",
+      "text_en": "For the following exercises, determine whether to use the Addition Principle or the Multiplication Principle. Then perform the calculations.",
+      "text_zh": "对于以下练习，确定是使用加法原理还是乘法原理。然后进行计算。"
+    },
+    {
+      "id": "fs-id1165137925521",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137925521\">For the following exercises, compute the value of the expression.</p>",
+      "zh": "<p id=\"fs-id1165137925521\">对于下列练习，计算表达式的值。</p>",
+      "text_en": "For the following exercises, compute the value of the expression.",
+      "text_zh": "对于下列练习，计算表达式的值。"
+    },
+    {
+      "id": "fs-id1165137806510",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137806510\">For the following exercises, find the number of subsets in each given set.</p>",
+      "zh": "<p id=\"fs-id1165137806510\">对于以下练习，找出每个给定集合中子集的数量。</p>",
+      "text_en": "For the following exercises, find the number of subsets in each given set.",
+      "text_zh": "对于以下练习，找出每个给定集合中子集的数量。"
+    },
+    {
+      "id": "fs-id1165137628110",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165137628110\">For the following exercises, find the distinct number of arrangements.</p>",
+      "zh": "<p id=\"fs-id1165137628110\">在下面的练习中，找出排列的不同数量。</p>",
+      "text_en": "For the following exercises, find the distinct number of arrangements.",
+      "text_zh": "在下面的练习中，找出排列的不同数量。"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Extensions</h4>",
+      "zh": "<h4 data-type=\"title\">拓展练习</h4>",
+      "text_en": "Extensions",
+      "text_zh": "拓展练习"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Real-World Applications</h4>",
+      "zh": "<h4 data-type=\"title\">实际应用</h4>",
+      "text_en": "Real-World Applications",
+      "text_zh": "实际应用"
+    },
+    {
+      "id": "fs-id1165135593559",
+      "tag": "p",
+      "en": "<p id=\"fs-id1165135593559\">A family consisting of 2 parents and 3 children is to pose for a picture with 2 family members in the front and 3 in the back.</p>",
+      "zh": "<p id=\"fs-id1165135593559\">一个由 2 名父母和 3 名儿童组成的家庭要与 2 名家庭成员在前、3 名在后的家庭成员合影。</p>",
+      "text_en": "A family consisting of 2 parents and 3 children is to pose for a picture with 2 family members in the front and 3 in the back.",
+      "text_zh": "一个由 2 名父母和 3 名儿童组成的家庭要与 2 名家庭成员在前、3 名在后的家庭成员合影。"
+    },
+    {
+      "id": "fs-id1165135593564",
+      "tag": "ol",
+      "en": "<ol id=\"fs-id1165135593564\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>How many arrangements are possible with no restrictions?</li>\n<li><span class=\"token\">ⓑ</span>How many arrangements are possible if the parents must sit in the front?</li>\n<li><span class=\"token\">ⓒ</span>How many arrangements are possible if the parents must be next to each other?</li></ol>",
+      "zh": "<ol id=\"fs-id1165135593564\" type=\"1\" class=\"circled\">\n<li><span class=\"token\">ⓐ</span>没有限制的情况下可以有多少种安排？</li>\n<li><span class=\"token\">ⓑ</span>如果父母必须坐在前排，可以有几种安排？</li>\n<li><span class=\"token\">ⓒ</span>如果父母必须坐在一起，可以有多少种安排？</li></ol>",
+      "text_en": "ⓐ How many arrangements are possible with no restrictions? ⓑ How many arrangements are possible if the parents must sit in the front? ⓒ How many arrangements are possible if the parents must be next to each other?",
+      "text_zh": "ⓐ 没有限制的情况下可以有多少种安排？ ⓑ 如果父母必须坐在前排，可以有几种安排？ ⓒ 如果父母必须坐在一起，可以有多少种安排？"
+    }
+  ]
+}
