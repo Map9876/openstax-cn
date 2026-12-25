@@ -8,7 +8,7 @@
    - 分支/冲突/权限卡住：直接修复或重建 PR，不把问题留给用户。
 4. **已合并**：按 `docs/ops/batches.json` 取下一个 `pending` 批次。当前承接 Issue 评论接近 40 条时先建「承接自 #<旧Issue>」新 Issue 并关闭旧 Issue（幂等：先查是否已有承接 Issue）。
 5. 在当前承接 Issue 发一条**接力评论**：
-   `【派工】@kfc50/OpenStax-cn(Translator) 工作模式：承接 <批次ID>（12 页），book=<book>，slugs: ...，分支 npc/translator/<批次ID>-<book>-batch，Ref #<issue>。`
+   `【派工】@kfc50/OpenStax-cn(Translator) 工作模式：承接 <批次ID>（36 页），book=<book>，slugs: ...，分支 npc/translator/<批次ID>-<book>-batch，Ref #<issue>。`
    发完直接结束。
 
 ## 铁律

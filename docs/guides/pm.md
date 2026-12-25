@@ -6,7 +6,7 @@
 3. `pull_request.merged` 跑 `tools/progress.mjs` 核验译文、更新 registry/toc/PROGRESS、滚动承接 Issue。
 
 接力由 NPC 互相 @ 完成，不经过签发门禁：
-- `Translator` 一次翻完 12 页建 PR → 在承接 Issue 发 `【交接】@kfc50/OpenStax-cn(Reviewer)`（工作模式）；
+- `Translator` 一次翻完 36 页建 PR → 在承接 Issue 发 `【交接】@kfc50/OpenStax-cn(Reviewer)`（工作模式）；
 - `Reviewer` 确认 PR 合并 → 发 `【派工】@kfc50/OpenStax-cn(Translator)`（工作模式）派下一批；
 - `Overseer` 每 10 分钟巡检，发现停滞超 10 分钟发 `【监督唤醒】`@工作模式 催活；
 - `Closeout` 按需核验合并质量。

@@ -55,7 +55,7 @@ const checks = [
   ['Overseer 保底巡检', /role:\s*Overseer/.test(cron10) && /type:\s*npc:go/.test(cron10)
     && /crontab: \*\/10 \* \* \* \*/.test(yml)],
   ['config v8', cfg.issue_max_comments === 40 && cfg.relay_interval_minutes === 10
-    && cfg.auto_merge === true && cfg.batch_size >= 12 && cfg.batch_size <= 20
+    && cfg.auto_merge === true && cfg.batch_size === 36 && cfg.max_pages_per_run === 36
     && cfg.max_pages_per_run === cfg.batch_size && Array.isArray(cfg.priority_books)
     && cfg.priority_books.length === 4],
   ['multi-role supervision', (() => {

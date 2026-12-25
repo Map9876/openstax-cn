@@ -9,7 +9,7 @@ v8 把调度权交回 NPC，CI 只保留机械工作：
 3. `pull_request.merged` 跑 `tools/progress.mjs` 核验译文、更新 registry/toc/PROGRESS、按 40 条评论阈值滚动承接 Issue。
 
 ## NPC 接力链（互相 @，不中断）
-- `Translator`：一次翻完一批 12 页，建 PR 后在承接 Issue 发 `【交接】@kfc50/OpenStax-cn(Reviewer)` 工作模式评论。
+- `Translator`：一次翻完一批 36 页，建 PR 后在承接 Issue 发 `【交接】@kfc50/OpenStax-cn(Reviewer)` 工作模式评论。
 - `Reviewer`：确认 PR 合并后发 `【派工】@kfc50/OpenStax-cn(Translator)` 工作模式评论派下一批；未合并则定位原因并 `@Translator` 返工。
 - `Overseer`：每 10 分钟定时巡检；超 10 分钟无活动发 `【监督唤醒】`@工作模式 催活，有在途则直接结束不评论。
 - `Closeout`：按需核验合并质量。
