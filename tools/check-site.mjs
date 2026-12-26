@@ -160,7 +160,9 @@ ok('所有已译教材兼容层自动生成（导航/图索引/路由/搜索）'
   && fs.existsSync('data/registry/routes.json')
   && Object.keys(nav.books).length >= 17
   && fs.existsSync('data/i18n/figures/introduction-behavioral-neuroscience.json')
-  && fs.existsSync('data/search/introduction-behavioral-neuroscience.json'));
+  && fs.existsSync('data/search/introduction-behavioral-neuroscience.json')
+  && Object.keys(nav.books).length >= JSON.parse(read('data/registry/books.json')).books.filter((b) => b.translated_pages > 0).length
+  && JSON.parse(read('data/registry/routes.json'))['introduction-behavioral-neuroscience'].pages.includes('1-introduction'));
 ok('译文 HTML 兼容层防溢出与破损标签', /localizeHtml/.test(renderJs)
   && /<\/p>|<\/li>/.test(renderJs)
   && /overflow-wrap:\s*anywhere/.test(css)
