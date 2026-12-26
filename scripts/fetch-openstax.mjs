@@ -8,7 +8,13 @@ const [book, slug] = process.argv.slice(2);
 if (!book || !slug) { console.error('usage: fetch-openstax.mjs <book> <slug>'); process.exit(1); }
 const url = `https://openstax.org/books/${book}/pages/${slug}`;
 const tmp = `/tmp/openstax-${book}-${slug}.html`;
-execFileSync('curl', ['-sL', '--max-time', '40', url, '-o', tmp], { stdio: 'inherit' });
+let ok = false;
+for (let attempt = 0; attempt < 4 && !ok; attempt++) {
+  execFileSync('curl', ['-sL', '--max-time', '40', url, '-o', tmp], { stdio: 'inherit' });
+  ok = fs.readFileSync(tmp, 'utf8').includes('<main class="page-content"');
+  if (!ok) execFileSync('sleep', ['1']);
+}
+if (!ok) { console.error('failed to fetch ' + url); process.exit(1); }
 const html = fs.readFileSync(tmp, 'utf8');
 // 抽取 PRELOADED_STATE 的 abstract
 const m = html.match(/window\.__PRELOADED_STATE__\s*=\s*/);
