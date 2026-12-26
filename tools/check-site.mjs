@@ -90,8 +90,12 @@ ok('顶栏与常用入口不做长按解释，提示气泡落在顶栏下方', !
   && /TIP_SELECTOR/.test(app) && /header\.getBoundingClientRect\(\)\.bottom/.test(app)
   && /\.cn-tip[^}]*border-radius:\s*0 0/.test(css)
   && !/for \(const el of \[overlay, drawer, mask\]\)/.test(app));
-ok('首页书行严格分列不重叠，正文与笔记宽度均衡', /\.cn-nav-row\s*\{[^}]*grid-template-columns:\s*22px minmax\(0, 1fr\) auto 72px auto/.test(css)
-  && /\.cn-nav-title\s*\{[^}]*text-overflow:\s*ellipsis/.test(css)
+ok('首页书行标题独占一行、元数据第二行，正文与笔记宽度均衡', /\.cn-nav-row\s*\{[^}]*grid-template-columns:\s*22px minmax\(0, 1fr\) auto/.test(css)
+  && /\.cn-nav-title\s*\{[^}]*grid-column:\s*2 \/ -1;\s*grid-row:\s*1/.test(css)
+  && /\.cn-nav-title\s*\{[^}]*white-space:\s*normal/.test(css)
+  && /\.cn-nav-meta\s*\{[^}]*grid-column:\s*2 \/ -1;\s*grid-row:\s*2/.test(css)
+  && /\.cn-nav-chapters\s*\{[^}]*grid-row:\s*3/.test(css)
+  && /class="cn-nav-meta"/.test(catalogJs)
   && /\.cn-content-wrap\s*\{[^}]*max-width:\s*92rem/.test(css)
   && /\.cn-note-panel\s*\{[^}]*width:\s*min\(32vw, 38rem\)/.test(css));
 ok('首页统计与书行恢复可读间距', /\.cn-nav-stats\s*\{[^}]*padding:\s*10px/.test(css)

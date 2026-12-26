@@ -40,9 +40,7 @@ function bookRow(book, catalog, lang, checked, nav) {
   return `<div class="cn-nav-row${checked ? ' is-done' : ''}">
     <span class="cn-nav-check" aria-label="${checked ? '✓' : '☐'}">${checked ? '✓' : '☐'}</span>
     <a class="cn-nav-title" href="#${book.slug}">${escapeHtml(bookTitle(book, lang))}<small>${escapeHtml(book.title)}</small></a>
-    <span class="cn-nav-count">${count}</span>
-    ${bar}
-    ${searchBtn}
+    <div class="cn-nav-meta"><span class="cn-nav-count">${count}</span>${bar}${searchBtn}</div>
     ${checked && book.translated_pages > 0 ? chapterChips(book, catalog, lang, nav) : ''}
   </div>`;
 }
