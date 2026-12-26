@@ -107,7 +107,7 @@ body.cn-note-open .cn-fab { right: calc(min(32vw, 38rem) + 1rem); }
 .cn-content [data-type="note"] { background: #f5f5f5; border: 2px solid #e0e0e0; padding: 1.4rem 1.8rem; margin: 2rem 0; }
 .cn-content .os-figure { margin: 2rem 0; }
 .cn-content .os-figure, .cn-content figure { display: block; max-width: 100%; margin: 2rem 0; }
-.cn-content figure img, .cn-content .os-figure img, .cn-content [data-type="media"] img { max-width: 100%; width: auto; height: auto; display: block; margin: 0 auto; }
+.cn-content figure img, .cn-content .os-figure img, .cn-content [data-type="media"] img { max-width: 100%; width: auto; height: auto; display: block; margin: 0 auto; background: #fff; }
 .cn-content .os-figure > span[data-type="media"], .cn-content figure > span[data-type="media"] { display: block; max-width: 100%; overflow: hidden; }
 .cn-content .os-figure, .cn-content figure, .cn-content [data-type="media"], .cn-content .image-button-wrapper, .cn-content .cn-block { max-width: 100%; overflow-wrap: anywhere; }
 .cn-content li, .cn-content ul, .cn-content ol { max-width: 100%; overflow-wrap: anywhere; }
@@ -115,12 +115,12 @@ body.cn-note-open .cn-fab { right: calc(min(32vw, 38rem) + 1rem); }
 .cn-content .os-figure .image-button-wrapper, .cn-content figure .image-button-wrapper { display: block; max-width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
 .cn-content img { filter: none; }
 .cn-content .os-figure img, .cn-content figure img, .cn-content [data-type="media"] img { cursor: zoom-in; }
-/* 图片放大：无高斯模糊，仅图与图注周围轻微半透明底，其余保持透明 */
+/* 图片放大：无高斯模糊，图框局部半透明；图片本身纯白不透明，白色图层不透出正文 */
 .cn-lightbox { position: fixed; inset: 0; z-index: 80; display: flex; align-items: flex-start; justify-content: center; padding: calc(var(--cn-header-h) + 1.2rem) 2rem 2rem; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; overflow-y: auto; opacity: 0; pointer-events: none; transition: opacity .12s ease; }
 .cn-lightbox.open { opacity: 1; pointer-events: auto; }
 .cn-lightbox-frame { display: flex; flex-direction: column; align-items: center; gap: .6rem; max-width: 100%; padding: .6rem; border: 0; border-radius: .8rem; background: rgba(255,255,255,.42); box-shadow: 0 8px 32px rgba(34,36,38,.12); }
-.cn-lightbox-img { display: block; max-width: min(94vw, 110rem); width: auto; max-height: none; height: auto; object-fit: contain; filter: none; background: transparent; }
-.cn-lightbox.loading .cn-lightbox-img { min-width: min(60vw, 24rem); min-height: 8rem; background: rgba(255,255,255,.5); }
+.cn-lightbox-img { display: block; max-width: min(94vw, 110rem); width: auto; max-height: none; height: auto; object-fit: contain; filter: none; background: #fff; }
+.cn-lightbox.loading .cn-lightbox-img { min-width: min(60vw, 24rem); min-height: 8rem; background: #fff; }
 .cn-lightbox-loading { display: none; align-self: center; font-size: 1.3rem; color: #666; }
 .cn-lightbox.loading .cn-lightbox-loading { display: block; }
 .cn-lightbox-caption { margin: 0; max-width: min(92vw, 96rem); padding: .6rem 1.2rem; border: 0; border-radius: .5rem; background: rgba(255,255,255,.78); text-align: center; font-size: 1.35rem; line-height: 1.5; color: #424242; overflow-wrap: anywhere; }

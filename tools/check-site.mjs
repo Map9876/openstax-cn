@@ -133,6 +133,7 @@ ok('收藏/重渲染不跳回搜索结果或段落', /scrollSemantic/.test(app)
 ok('图片地址统一到 OpenStax 当前归档 CDN', /IMAGE_ARCHIVE = '20260604\.144757'/.test(renderJs)
   && /normalizeImageSrc/.test(renderJs) && /enSrcs\[k\+\+\]/.test(renderJs));
 ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*transparent/.test(css) && /\.cn-lightbox-frame\s*\{[^}]*background:\s*rgba\(255,255,255,\.42\)/.test(css) && /\.cn-lightbox-caption\s*\{[^}]*background:\s*rgba\(255,255,255,\.78\)/.test(css)
+  && /\.cn-lightbox-img\s*\{[^}]*background:\s*#fff/.test(css)
   && /\.cn-content img\s*\{\s*filter:\s*none/.test(css)
   && /openLightbox/.test(app) && /closeLightbox/.test(app)
   && /prepareFigure/.test(app) && /showFigureLightbox/.test(app)
@@ -178,3 +179,7 @@ ok('译文 HTML 兼容层防溢出与破损标签', /localizeHtml/.test(renderJs
 ok('图片浮窗图注优先当前语言且无图注时回退', /resolveImageCaption/.test(read('src/modules/figures.js'))
   && /resolveImageCaption\(fig, lang\)/.test(app)
   && /该图片暂无图注/.test(app));
+
+ok('图片白色图层不透明，正文与浮窗内均不透出背景', /\.cn-content figure img[^}]*background:\s*#fff/.test(css)
+  && /\.cn-lightbox-img\s*\{[^}]*background:\s*#fff/.test(css)
+  && !/\.cn-lightbox-img\s*\{[^}]*background:\s*transparent/.test(css));
