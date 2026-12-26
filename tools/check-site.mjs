@@ -132,11 +132,19 @@ ok('收藏/重渲染不跳回搜索结果或段落', /scrollSemantic/.test(app)
 // 图片真实地址修复与悬浮放大
 ok('图片地址统一到 OpenStax 当前归档 CDN', /IMAGE_ARCHIVE = '20260604\.144757'/.test(renderJs)
   && /normalizeImageSrc/.test(renderJs) && /enSrcs\[k\+\+\]/.test(renderJs));
-ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*rgba\(244,247,249,\.62\)/.test(css) && /\.cn-lightbox-frame\s*\{[^}]*background:\s*rgba\(255,255,255,\.42\)/.test(css) && /\.cn-lightbox-caption\s*\{[^}]*background:\s*rgba\(255,255,255,\.78\)/.test(css)
+ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*transparent/.test(css) && /\.cn-lightbox-frame\s*\{[^}]*background:\s*rgba\(255,255,255,\.42\)/.test(css) && /\.cn-lightbox-caption\s*\{[^}]*background:\s*rgba\(255,255,255,\.78\)/.test(css)
   && /\.cn-content img\s*\{\s*filter:\s*none/.test(css)
   && /openLightbox/.test(app) && /closeLightbox/.test(app)
   && /prepareFigure/.test(app) && /showFigureLightbox/.test(app)
   && /\.cn-lightbox\s*\{[^}]*justify-content:\s*center/.test(css));
+ok('图片浮窗无背景高斯模糊，仅图框局部半透明', !/backdrop-filter:\s*blur/.test(css)
+  && /\.cn-lightbox\s*\{[^}]*backdrop-filter:\s*none/.test(css)
+  && /\.cn-lightbox\s*\{[^}]*background:\s*transparent/.test(css));
+ok('figure 点击直接复用当前页已加载图片，慢图仅显示加载提示', /prepareFigureSync/.test(app)
+  && /const local = prepareFigureSync\(/.test(app)
+  && /cn-lightbox.loading/.test(css) && /cn-lightbox-loading/.test(html)
+  && /classList\.add\('open', 'loading'\)/.test(app)
+  && /classList\.remove\('loading'\)/.test(app));
 ok('顶栏使用 OpenStax 官方 logo 且右下角按钮无描边', /cn-brand-logo/.test(html)
   && /\.cn-fab-btn\s*\{[^}]*border:\s*0/.test(css));
 ok('页面工具条单行紧凑', /\.cn-page-head\s*\{[^}]*align-items:\s*center/.test(css)

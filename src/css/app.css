@@ -115,11 +115,14 @@ body.cn-note-open .cn-fab { right: calc(min(32vw, 38rem) + 1rem); }
 .cn-content .os-figure .image-button-wrapper, .cn-content figure .image-button-wrapper { display: block; max-width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
 .cn-content img { filter: none; }
 .cn-content .os-figure img, .cn-content figure img, .cn-content [data-type="media"] img { cursor: zoom-in; }
-/* 图片放大：半透明无边框图框 + 半透明说明框，保留正文语境与沉浸看图感 */
-.cn-lightbox { position: fixed; inset: 0; z-index: 80; display: flex; align-items: flex-start; justify-content: center; padding: calc(var(--cn-header-h) + 1.2rem) 2rem 2rem; background: rgba(244,247,249,.62); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); overflow-y: auto; opacity: 0; pointer-events: none; transition: opacity .15s ease; }
+/* 图片放大：无高斯模糊，仅图与图注周围轻微半透明底，其余保持透明 */
+.cn-lightbox { position: fixed; inset: 0; z-index: 80; display: flex; align-items: flex-start; justify-content: center; padding: calc(var(--cn-header-h) + 1.2rem) 2rem 2rem; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; overflow-y: auto; opacity: 0; pointer-events: none; transition: opacity .12s ease; }
 .cn-lightbox.open { opacity: 1; pointer-events: auto; }
 .cn-lightbox-frame { display: flex; flex-direction: column; align-items: center; gap: .6rem; max-width: 100%; padding: .6rem; border: 0; border-radius: .8rem; background: rgba(255,255,255,.42); box-shadow: 0 8px 32px rgba(34,36,38,.12); }
 .cn-lightbox-img { display: block; max-width: min(94vw, 110rem); width: auto; max-height: none; height: auto; object-fit: contain; filter: none; background: transparent; }
+.cn-lightbox.loading .cn-lightbox-img { min-width: min(60vw, 24rem); min-height: 8rem; background: rgba(255,255,255,.5); }
+.cn-lightbox-loading { display: none; align-self: center; font-size: 1.3rem; color: #666; }
+.cn-lightbox.loading .cn-lightbox-loading { display: block; }
 .cn-lightbox-caption { margin: 0; max-width: min(92vw, 96rem); padding: .6rem 1.2rem; border: 0; border-radius: .5rem; background: rgba(255,255,255,.78); text-align: center; font-size: 1.35rem; line-height: 1.5; color: #424242; overflow-wrap: anywhere; }
 .cn-lightbox-close { position: fixed; top: 1rem; right: 1.6rem; width: 4.2rem; height: 4.2rem; border: 0; border-radius: 50%; background: rgba(94,96,98,.88); color: #fff; font-size: 2rem; cursor: pointer; }
 .cn-content .os-caption-container { display: block; max-width: 100%; }

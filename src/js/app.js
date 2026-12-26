@@ -6,7 +6,7 @@ import { updateToggle, bindUi } from '../modules/ui.js';
 import { searchBook, renderSearchResults, highlightBlock, preloadIndex } from '../modules/search.js';
 import { iconSearch, iconBook, iconStar, iconNote } from '../modules/icons.js';
 import { saveNote, getNote, toggleFavorite, isFavorite } from '../modules/userdata.js';
-import { prepareFigure, showFigureLightbox, resolveImageCaption, figureEntryById } from '../modules/figures.js';
+import { prepareFigureSync, prepareFigure, showFigureLightbox, resolveImageCaption, figureEntryById } from '../modules/figures.js';
 
 const state = { registry: null, catalog: null, nav: null, book: null, slug: null, query: '', block: '', fig: '', toc: null, page: null, ui: null, view: null, search: null, routes: null };
 const $ = (s) => document.querySelector(s);
@@ -385,17 +385,33 @@ $('#cn-fab-fav').addEventListener('click', () => {
 });
 function openLightbox(img) {
   if (!img) return;
-  lightboxImg.src = img.currentSrc || img.src;
-  lightboxImg.alt = img.alt || '';
   const fig = img.closest('figure, .os-figure, .cn-block');
   const lang = i18n.getLang();
   lightboxCaption.textContent = resolveImageCaption(fig, lang)
     || (lang === 'zh' ? '该图片暂无图注' : 'No caption available');
-  lightbox.classList.add('open');
+  const src = img.currentSrc || img.src;
+  lightboxImg.alt = img.alt || '';
+  lightbox.classList.add('open', 'loading');
   lightbox.setAttribute('aria-hidden', 'false');
+  if (lightboxImg.src === src && lightboxImg.complete && lightboxImg.naturalWidth) {
+    lightbox.classList.remove('loading');
+    return;
+  }
+  let done = false;
+  const finish = () => {
+    if (done) return;
+    done = true;
+    lightboxImg.removeEventListener('load', finish);
+    lightboxImg.removeEventListener('error', finish);
+    lightbox.classList.remove('loading');
+  };
+  lightboxImg.addEventListener('load', finish);
+  lightboxImg.addEventListener('error', finish);
+  lightboxImg.src = src;
+  if (lightboxImg.complete) finish();
 }
 function closeLightbox() {
-  lightbox.classList.remove('open');
+  lightbox.classList.remove('open', 'loading');
   lightbox.setAttribute('aria-hidden', 'true');
   lightboxImg.removeAttribute('src');
   lightboxCaption.textContent = '';
@@ -419,9 +435,16 @@ document.addEventListener('click', (e) => {
       e.preventDefault();
       e.stopImmediatePropagation();
       if (isFigure) {
-        prepareFigure(state.book, link, state.slug)
-          .then((res) => { if (res) showFigureLightbox(lightbox, res, i18n.getLang()); })
-          .catch(() => {});
+        // 当前页的 figure 已在 DOM 中，直接复用已加载图片，零请求零等待
+        const local = prepareFigureSync(state.book, link, state.slug);
+        if (local) {
+          const cap = local.captionEn || resolveImageCaption(link.closest('figure, .os-figure, .cn-block'), i18n.getLang());
+          showFigureLightbox(lightbox, { ...local, captionZh: cap, captionEn: cap }, i18n.getLang());
+        } else {
+          prepareFigure(state.book, link, state.slug)
+            .then((res) => { if (res) showFigureLightbox(lightbox, res, i18n.getLang()); })
+            .catch(() => {});
+        }
       }
       return;
     }

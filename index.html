@@ -61,11 +61,12 @@
     <div class="cn-note-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary" data-tip-allow>保存</button></div>
   </aside>
 
-  <!-- 点击图片悬浮放大：半透明无边框容器 + 半透明说明框，保留正文语境 -->
+  <!-- 点击图片悬浮放大：无高斯模糊，仅图与图注周围轻微半透明 -->
   <div id="cn-lightbox" class="cn-lightbox" aria-hidden="true" role="dialog" aria-label="图片放大">
     <button type="button" id="cn-lightbox-close" class="cn-lightbox-close" aria-label="关闭">✕</button>
     <div id="cn-lightbox-frame" class="cn-lightbox-frame">
       <img id="cn-lightbox-img" class="cn-lightbox-img" alt="">
+      <span class="cn-lightbox-loading" aria-hidden="true">加载中…</span>
       <p id="cn-lightbox-caption" class="cn-lightbox-caption"></p>
     </div>
   </div>

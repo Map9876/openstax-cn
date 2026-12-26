@@ -119,7 +119,7 @@ export function resolvePageHref(href, book, slug, toc, allTocs = null) {
   const hashIdx = body.indexOf('#');
   const path = (hashIdx >= 0 ? body.slice(0, hashIdx) : body).replace(/^\.?\//, '').trim();
   const frag = hashIdx >= 0 ? body.slice(hashIdx + 1) : '';
-  if (!path || path === slug) return null;
+  if (!path || path === slug || path === `${book}/${slug}`) return null;
   // 纯页内锚点（#footnote-ref1、#Image-3.02）由图片/块处理，不当成页面跳转
   if (isHash && !path.includes('/')) return null;
   let targetBook = book;

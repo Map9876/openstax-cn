@@ -10,13 +10,13 @@ export function renderBlocks(page, lang, { imageBase = OPENSTAX_CDN } = {}) {
     // 中文译文的图片 hash 多为占位值会 404；同段英文块带真实 OpenStax 图片地址，按顺序对齐修复
     if (isZh) {
       const en = b.en || blocks[i - 1]?.en;
-      const enImgs = en ? [...en.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]) : [];
-      const enSrcs = enImgs.map((tag) => (tag.match(/\ssrc="([^"]+)"/i) || [])[1]).filter(Boolean);
-      if (enSrcs.length) {
+      if (en) {
+        const enImgs = [...en.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]);
+        const enSrcs = enImgs.map((tag) => (tag.match(/\ssrc="([^"]+)"/i) || [])[1]).filter(Boolean);
         let k = 0;
         html = html.replace(/(<img\b[^>]*?\ssrc=")([^"]+)("[^>]*>)/gi, (m, a, src, c) =>
           enSrcs[k++] ? `${a}${enSrcs[k - 1]}${c}` : m);
-        if (k === 0 && !/<img\b/i.test(html)) {
+        if (k === 0 && !/<img\b/i.test(html) && enSrcs.length) {
           if (/<span data-type="media"[^>]*><\/span>/i.test(html)) {
             html = html.replace(/<span data-type="media"[^>]*><\/span>/i, `<span data-type="media">${enImgs.join('')}</span>`);
           } else if (/<\/figure>/i.test(html)) {
@@ -26,6 +26,13 @@ export function renderBlocks(page, lang, { imageBase = OPENSTAX_CDN } = {}) {
           } else {
             html += enImgs.join('');
           }
+        }
+        // 中文译文里的 figure 链接被改写成 #blk-NNNNN 占位锚点；按英文图锚点还原真实 Figure_/Table_ ID
+        const enFrags = [...en.matchAll(/\bhref="[^"]*#((?:Figure|Table)_[A-Za-z0-9_]+)"/gi)].map((m) => m[1]);
+        if (enFrags.length) {
+          let j = 0;
+          html = html.replace(/(\bhref="[^"]*#)blk-\d+(")/gi, (m, a, c) =>
+            enFrags[j++] ? `${a}${enFrags[j - 1]}${c}` : m);
         }
       }
     }
