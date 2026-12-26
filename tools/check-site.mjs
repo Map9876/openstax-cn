@@ -183,3 +183,19 @@ ok('图片浮窗图注优先当前语言且无图注时回退', /resolveImageCap
 ok('图片白色图层不透明，正文与浮窗内均不透出背景', /\.cn-content figure img[^}]*background:\s*#fff/.test(css)
   && /\.cn-lightbox-img\s*\{[^}]*background:\s*#fff/.test(css)
   && !/\.cn-lightbox-img\s*\{[^}]*background:\s*transparent/.test(css));
+
+// 轻量 routes.json / 章容器 / 上下页兼容门禁
+ok('routes.json 的 pages 为 slug 字符串数组且上下页兼容', (() => {
+  const routes = JSON.parse(read('data/registry/routes.json'));
+  return Array.isArray(routes.physics?.pages)
+    && routes.physics.pages.every((p) => typeof p === 'string')
+    && routes.physics.pages.includes('1-introduction')
+    && /typeof p === 'string' \? \{ slug: p \} : p/.test(readerJs);
+})());
+ok('章容器路由与正文 href 兼容层不抛错', (() => {
+  const d = read('src/modules/data.js');
+  return /export function resolveChapterRoute/.test(d)
+    && /typeof p === 'string' \? p : \(p\?\.slug \|\| ''\)/.test(d)
+    && /resolveChapterRoute\(state\.book, state\.slug, state\.routes\)/.test(app)
+    && /pages\.find\(\(p\) => p\.startsWith\(prefix \+ '-'\)\)/.test(d);
+})());

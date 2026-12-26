@@ -109,7 +109,42 @@ export function cleanText(html) {
   return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 }
 
-// 正文链接统一兼容层：相对 slug、章容器、跨教材简写、xhtml、页内图/脚注锚点
+// 轻量 routes.json 的 pages 可能是字符串数组，也可能是对象数组
+function pageSlug(p) {
+  return typeof p === 'string' ? p : (p?.slug || '');
+}
+
+function pageList(toc) {
+  const raw = toc?.pages || [];
+  const list = raw.map(pageSlug).filter(Boolean);
+  return { raw, list, has: (s) => list.includes(s) };
+}
+
+function chapterIntro(toc, chapter) {
+  const num = String(chapter?.number || '').match(/\d+/)?.[0];
+  if (!num) return '';
+  const pages = pageList(toc).raw;
+  const ch = (p) => String(pageSlug(p) || (typeof p === 'object' ? p.chapter : '') || '').match(/^(\d+)/)?.[1] === num;
+  return pageSlug(pages.filter(ch).find((p) => /-introduction$/.test(pageSlug(p)))
+    || pages.find(ch)) || '';
+}
+
+// 章容器（如 physics/1-what-is-physics、chemistry-2e/1-introduction）归一到该章导言页
+export function resolveChapterRoute(book, slug, routes) {
+  const toc = routes?.[book];
+  if (!toc) return null;
+  const chapters = toc.chapters || [];
+  const { list } = pageList(toc);
+  if (list.includes(slug)) return slug;
+  const chapter = chapters.find((c) => c && c.slug === slug)
+    || chapters.find((c) => c && String(c.number) === String(slug).match(/^(\d+)/)?.[1] && !/-\d+-/.test(slug));
+  if (!chapter) return null;
+  return chapterIntro(toc, chapter) || null;
+}
+
+const normSlug = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+
+// 正文链接统一兼容层：相对 slug、章容器、跨教材、xhtml、页内图/脚注锚点
 // 全部归一为站内 #<book>/<slug>（图锚点走 ?fig=<id>），不产生 404 或死链。
 export function resolvePageHref(href, book, slug, toc, allTocs = null) {
   const raw = String(href || '').trim();
@@ -119,46 +154,50 @@ export function resolvePageHref(href, book, slug, toc, allTocs = null) {
   const hashIdx = body.indexOf('#');
   const path = (hashIdx >= 0 ? body.slice(0, hashIdx) : body).replace(/^\.?\//, '').trim();
   const frag = hashIdx >= 0 ? body.slice(hashIdx + 1) : '';
-  if (!path || path === slug || path === `${book}/${slug}`) return null;
+  if (!path || path === slug || path === `${book}/${slug}`) {
+    return frag ? `?fig=${encodeURIComponent(frag)}` : null;
+  }
   // 纯页内锚点（#footnote-ref1、#Image-3.02）由图片/块处理，不当成页面跳转
   if (isHash && !path.includes('/')) return null;
   let targetBook = book;
-  let targetSlug = path;
-  if (targetSlug.endsWith('.xhtml')) targetSlug = targetSlug.slice(0, -6);
+  let targetSlug = path.replace(/\.xhtml$/i, '');
   const parts = targetSlug.split('/').filter(Boolean);
   if (parts.length >= 2 && /^[a-z0-9-]+$/i.test(parts[0])) {
     const first = parts[0];
     if (allTocs?.[first] || first === book) {
       targetBook = first;
       targetSlug = parts[1];
-    } else if (parts.length === 2 && /pages$/.test(parts[0])) {
+    } else if (/^pages$/.test(first)) {
       targetBook = book;
       targetSlug = parts[1];
+    } else {
+      // ../../precalculus/pages/3-3-... 或 ../../precalculus-2e/pages/5-introduction
+      const pagesIdx = parts.indexOf('pages');
+      if (pagesIdx > 0 && parts[pagesIdx + 1]) {
+        targetBook = parts[pagesIdx - 1];
+        targetSlug = parts[pagesIdx + 1];
+      }
     }
   }
   targetSlug = targetSlug.replace(/\.xhtml$/i, '');
-  // 译文里偶发把英文 slug 部分汉化（如 7-2-右-triangle-trigonometry），按前导数字/词段回退到真实 slug
   const tocs = allTocs || (toc ? { [book]: toc } : {});
   const targetToc = tocs[targetBook] || toc;
-  let pages = targetToc?.pages || [];
-  const has = (s) => pages.some((p) => p.slug === s);
+  const { list: pages, has } = pageList(targetToc);
+  const chapters = targetToc?.chapters || [];
   if (!has(targetSlug)) {
-    const chapter = (targetToc?.chapters || []).find((c) => c.slug === targetSlug);
-    if (chapter) {
-      const first = pages.find((p) => p.chapter === chapter.number && /-introduction$/.test(p.slug))
-        || pages.find((p) => p.chapter === chapter.number);
-      if (first) targetSlug = first.slug;
-    }
+    const chapter = chapters.find((c) => c && c.slug === targetSlug)
+      || chapters.find((c) => c && String(c.number) === targetSlug.match(/^(\d+)/)?.[1] && !/-\d+-/.test(targetSlug));
+    const intro = chapter && chapterIntro(targetToc, chapter);
+    if (intro) targetSlug = intro;
   }
   if (!has(targetSlug)) {
     const prefix = targetSlug.match(/^(\d+(?:-\d+)?)-/)?.[1];
-    const hit = prefix && pages.find((p) => p.slug.startsWith(prefix + '-'));
-    if (hit) targetSlug = hit.slug;
+    const hit = prefix && pages.find((p) => p.startsWith(prefix + '-'));
+    if (hit) targetSlug = hit;
     else {
-      const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
-      const key = norm(targetSlug);
-      const fuzzy = key && pages.find((p) => norm(p.slug) === key || norm(p.slug).startsWith(key.slice(0, 10)));
-      if (fuzzy) targetSlug = fuzzy.slug;
+      const key = normSlug(targetSlug);
+      const fuzzy = key && pages.find((p) => normSlug(p) === key || normSlug(p).startsWith(key.slice(0, 10)));
+      if (fuzzy) targetSlug = fuzzy;
     }
   }
   if (!has(targetSlug)) return null;

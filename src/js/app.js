@@ -1,5 +1,5 @@
 import { createI18n } from './i18n.js';
-import { loadJson, parseRoute, getLayers, bookTitle, tocPath, pagePath, translationPath, mergePageTranslations, cleanText, resolvePageHref } from '../modules/data.js';
+import { loadJson, parseRoute, getLayers, bookTitle, tocPath, pagePath, translationPath, mergePageTranslations, cleanText, resolvePageHref, resolveChapterRoute } from '../modules/data.js';
 import { renderHome, renderChapterOrBook, renderDrawer, renderSiteDirectory } from '../modules/catalog.js';
 import { renderPage } from '../modules/reader.js';
 import { updateToggle, bindUi } from '../modules/ui.js';
@@ -217,13 +217,13 @@ async function loadRoute() {
     return;
   }
   // 章节锚点（如 #physics/1-what-is-physics）是 TOC 的章容器，不是页面 JSON；
-  // 自动定位到该章首页面（导言），避免 404。
-  if (state.slug && state.toc.by_slug?.[state.slug]?.kind === 'chapter') {
-    const intro = (state.toc.pages || []).find((p) => p.chapter === state.toc.by_slug[state.slug].chapter && /-introduction$/.test(p.slug))
-      || (state.toc.pages || []).find((p) => p.chapter === state.toc.by_slug[state.slug].chapter);
-    if (intro) {
-      state.slug = intro.slug;
-      location.replace(`#${state.book}/${intro.slug}${state.query ? '?' + state.query : ''}`);
+  // 自动定位到该章导言页，避免 404 与空上下页按钮。
+  if (state.slug) {
+    const intro = resolveChapterRoute(state.book, state.slug, state.routes);
+    if (intro && intro !== state.slug) {
+      state.slug = intro;
+      location.hash = `#${state.book}/${intro}${state.query ? '?' + state.query : ''}`;
+      return;
     }
   }
   if (state.slug) {
@@ -239,6 +239,20 @@ async function loadRoute() {
   } else state.page = null;
   render();
   renderDrawerView();
+  preloadAdjacentPages();
+}
+
+// 当前页渲染后后台静默预取下一页 + 下两页，翻页时直接命中浏览器缓存
+function preloadAdjacentPages() {
+  if (!state.book || !state.page || !state.toc) return;
+  const layers = getLayers(state.registry);
+  const pages = (state.toc.pages || []).map((p) => typeof p === 'string' ? p : p.slug);
+  const idx = pages.indexOf(state.slug);
+  if (idx < 0) return;
+  for (const nextSlug of pages.slice(idx + 1, idx + 4)) {
+    fetch(pagePath(layers, state.book, nextSlug), { priority: 'low' }).catch(() => {});
+    fetch(translationPath(layers, state.book, nextSlug), { priority: 'low' }).catch(() => {});
+  }
 }
 
 function renderHomeView() {
@@ -427,6 +441,18 @@ document.addEventListener('click', (e) => {
     if (pageHref) {
       e.preventDefault();
       e.stopImmediatePropagation();
+      if (pageHref.startsWith('?')) {
+        const local = prepareFigureSync(state.book, link, state.slug);
+        if (local) {
+          const cap = local.captionEn || resolveImageCaption(link.closest('figure, .os-figure, .cn-block'), i18n.getLang());
+          showFigureLightbox(lightbox, { ...local, captionZh: cap, captionEn: cap }, i18n.getLang());
+        } else {
+          prepareFigure(state.book, link, state.slug)
+            .then((res) => { if (res) showFigureLightbox(lightbox, res, i18n.getLang()); })
+            .catch(() => {});
+        }
+        return;
+      }
       location.hash = pageHref;
       return;
     }
@@ -509,6 +535,7 @@ window.addEventListener('hashchange', () => {
 (async () => {
   state.registry = await loadJson('data/registry/books.json');
   try { state.routes = await loadJson('data/registry/routes.json'); } catch { state.routes = null; }
+  document.body.dataset.routesReady = state.routes ? '1' : '0';
   try { state.catalog = await loadJson('data/registry/site-catalog.json'); } catch { state.catalog = null; }
   try { state.nav = await loadJson('data/i18n/nav.zh.json'); } catch { state.nav = null; }
   state.ui = await loadJson('data/i18n/ui.json');

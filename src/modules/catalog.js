@@ -86,8 +86,10 @@ export function renderChapterOrBook(toc, registry, book, ui, lang, nav) {
   // 教材首页直接列出章节，章节是并列结构，不做多层嵌套
   const list = chapters.map((c) => {
     const label = chapterTitle(c, lang, nav, book);
-    const first = (toc?.pages || []).find((p) => p.chapter === c.number && /-introduction$/.test(p.slug))?.slug
-      || (toc?.pages || []).find((p) => p.chapter === c.number)?.slug || c.slug || '';
+    const list = (toc?.pages || []).map((p) => typeof p === 'string' ? { slug: p } : p);
+    const first = list.find((p) => String(p.chapter) === String(c.number) && /-introduction$/.test(p.slug))?.slug
+      || list.find((p) => String(p.chapter) === String(c.number)
+        || String(p.slug).match(/^(\d+)/)?.[1] === String(c.number))?.slug || c.slug || '';
     return `<p><a href="#${book}/${first || ''}">${escapeHtml(c.number)} · ${escapeHtml(label)}</a></p>`;
   }).join('');
   const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" title="${zh ? '在此科目搜索' : 'Search in this book'}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button>`;
@@ -109,7 +111,9 @@ export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) 
   if (toc) {
     let unit = '';
     let chapter = '';
-    for (const p of toc.pages || []) {
+    for (const item of toc.pages || []) {
+      const p = typeof item === 'string' ? { slug: item } : item;
+      if (p.slug === slug) continue; // 当前页已在正文渲染，抽屉从下一页开始显示
       if (p.unit && p.unit !== unit) {
         unit = p.unit;
         tocHtml += `<div class="cn-unit">${escapeHtml(unitTitle(unit, lang, nav, book))}</div>`;

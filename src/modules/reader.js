@@ -23,8 +23,10 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
   const chNum = chNo ? `${escapeHtml(chNo)} · ` : '';
   const crumb = `<a href="#">${zh ? '首页' : 'Home'}</a><span class="cn-crumb-sep">›</span><a href="#${book}">${escapeHtml(bTitle)}</a>${chTitle ? `<span class="cn-crumb-sep">›</span><span class="cn-crumb-chapter">${chNum}${escapeHtml(chTitle)}</span>` : ''}`;
   const html = renderBlocks(page, lang);
-  const pages = toc?.pages || [];
-  const idx = pages.findIndex((x) => x.slug === slug);
+  // routes.json 的 pages 是 slug 字符串数组；toc.json 的 pages 是对象数组
+  const pages = (toc?.pages || []).map((p) => typeof p === 'string' ? { slug: p } : p);
+  const slugs = pages.map((p) => p.slug);
+  const idx = slugs.indexOf(slug);
   const prev = idx > 0 ? pages[idx - 1] : null;
   const next = idx >= 0 && idx < pages.length - 1 ? pages[idx + 1] : null;
   const prevText = uiText(ui, lang, 'previous', '上一页');
