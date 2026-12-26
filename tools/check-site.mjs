@@ -79,19 +79,24 @@ ok('笔记与收藏功能', /cn-drawer-notes/.test(html) && /cn-drawer-favorites
 ok('细线加深以减轻视觉疲劳', /--cn-line:\s*2px solid/.test(css));
 
 // v10 移动端收屏与输入法防抖
-ok('viewport 固定可视区防输入法顶起', /interactive-widget=resizes-content/.test(html)
-  && /visualViewport/.test(app) && /syncViewport/.test(app));
+ok('viewport 固定可视区防输入法顶起', /interactive-widget=overlays-content/.test(html)
+  && /visualViewport/.test(app) && /syncViewport/.test(app)
+  && /el\.style\.top = `\$\{top\}px`/.test(app));
 ok('根容器禁止横向撑开', /html, body \{[^}]*overflow-x:\s*hidden/.test(css));
 ok('左上角品牌抬头可回主页且右上单手可达', /cn-brand/.test(html) && /href="#"[^>]*data-tip=/.test(html)
   && /cn-header-actions/.test(html) && /cn-lang-toggle/.test(html));
 ok('首页统计与书行恢复可读间距', /\.cn-nav-stats\s*\{[^}]*padding:\s*10px/.test(css)
   && /\.cn-nav-row\s*\{[^}]*padding:\s*8px/.test(css)
   && /\.cn-nav-group\s*\{[^}]*margin-top:\s*16px/.test(css));
-ok('右上按钮实心无细边框（OpenStax 风格）', /\.cn-icon-btn\s*\{[^}]*border:\s*0/.test(css)
-  && /\.cn-lang-toggle\s*\{[^}]*border:\s*0/.test(css)
-  && /--color-primary-blue-base/.test(css)
-  && /\.cn-tool-btn\s*\{[^}]*border:\s*0/.test(css)
-  && /\.cn-search-book-btn\s*\{[^}]*border:\s*0/.test(css));
+ok('按钮配色与 OpenStax REX 原版一致（灰底透明白描边 + 浅蓝工具按钮）', /\.cn-icon-btn\s*\{[^}]*border:\s*1px solid rgba\(255,255,255,\.45\)/.test(css)
+  && /\.cn-icon-btn\s*\{[^}]*background:\s*rgba\(255,255,255,\.08\)/.test(css)
+  && /\.cn-lang-toggle\s*\{[^}]*border:\s*1px solid rgba\(255,255,255,\.75\)/.test(css)
+  && /\.cn-fab-btn\s*\{[^}]*background:\s*var\(--color-primary-gray-base/.test(css)
+  && /\.cn-tool-btn\s*\{[^}]*background:\s*#f2f8fc/.test(css)
+  && /\.cn-search-book-btn\s*\{[^}]*background:\s*#eaf5fc/.test(css));
+ok('图片按容器自适应不撑破页面', /\.cn-content figure img[^}]*max-width:\s*100%[^}]*width:\s*auto/.test(css)
+  && /\.cn-content\s+\.os-figure\s*,\s*\.cn-content figure\s*\{[^}]*display:\s*block/.test(css)
+  && /\.cn-content \[data-type=\"media\"\] img/.test(css));
 ok('所有按钮禁用浏览器默认选中并支持长按提示', /user-select:\s*none/.test(css)
   && /-webkit-touch-callout:\s*none/.test(css)
   && /-webkit-tap-highlight-color:\s*transparent/.test(css)

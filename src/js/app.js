@@ -19,26 +19,23 @@ const hint = $('#cn-search-hint');
 const searchForm = $('#cn-search-form');
 const noteDialog = $('#cn-note-dialog');
 const noteText = $('#cn-note-text');
-// 把浮层定位到浏览器可视区域（visualViewport）：移动端输入法弹起时不再顶着浮层上下晃
+// 浮层始终以布局视口为基准，输入法弹起时只同步 top，不改高度，避免整页上下抖动
 function syncViewport() {
   const vv = window.visualViewport;
-  const set = (el, top) => {
-    if (!el) return;
-    el.style.top = `${top}px`;
-    el.style.height = `${vv.height}px`;
-  };
-  set(overlay, vv ? vv.offsetTop : 0);
-  set(noteDialog, vv ? vv.offsetTop : 0);
-  set(drawer, vv ? vv.offsetTop : 0);
-  set(mask, vv ? vv.offsetTop : 0);
+  const top = vv ? vv.offsetTop : 0;
+  for (const el of [overlay, noteDialog, drawer, mask]) {
+    if (el) el.style.top = `${top}px`;
+  }
 }
-// 长按提示：所有带 data-tip 的按钮/链接在按住后显示名称，同时阻止浏览器默认选中
+// 长按提示：所有带 data-tip 的按钮/链接按住 320ms 显示名称，同时禁用浏览器默认选中与菜单
 const tipEl = document.createElement('div');
 tipEl.className = 'cn-tip';
 tipEl.setAttribute('role', 'tooltip');
 document.body.appendChild(tipEl);
 let tipTimer = 0;
 let tipTarget = null;
+let tipStartX = 0;
+let tipStartY = 0;
 function clearTip() {
   clearTimeout(tipTimer);
   tipTimer = 0;
@@ -50,30 +47,30 @@ function showTip(target) {
   if (!label) return;
   const r = target.getBoundingClientRect();
   tipEl.textContent = label;
+  tipEl.classList.add('show');
   const w = tipEl.offsetWidth || 80;
   const h = tipEl.offsetHeight || 30;
-  tipEl.style.left = `${Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2))}px`;
   const vv = window.visualViewport;
-  const top = Math.max(8, Math.min((vv ? vv.offsetTop + vv.height : window.innerHeight) - h - 8, r.top - h - 8));
-  tipEl.style.top = `${top}px`;
-  tipEl.classList.add('show');
+  const vw = vv ? vv.width : window.innerWidth;
+  const leftLimit = vv ? vv.offsetLeft + vw : window.innerWidth;
+  const bottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
+  tipEl.style.left = `${Math.max(8, Math.min(leftLimit - w - 8, r.left + r.width / 2 - w / 2))}px`;
+  tipEl.style.top = `${Math.max(8, Math.min(bottom - h - 8, r.top - h - 8))}px`;
 }
 document.addEventListener('pointerdown', (e) => {
   const target = e.target.closest('button, a, [role="button"]');
   if (!target) return;
-  target._tipStartX = e.clientX;
-  target._tipStartY = e.clientY;
-  if (e.pointerType !== 'mouse') e.preventDefault();
+  tipStartX = e.clientX;
+  tipStartY = e.clientY;
+  // 不 preventDefault，避免吞掉 click、滚动与键盘焦点
   clearTip();
   tipTarget = target;
-  clearTimeout(tipTimer);
   tipTimer = setTimeout(() => { if (tipTarget === target) showTip(target); }, 320);
-}, { passive: false });
+}, { passive: true });
 document.addEventListener('pointerup', clearTip);
 document.addEventListener('pointercancel', clearTip);
 document.addEventListener('pointermove', (e) => {
-  if (tipTarget && tipTarget._tipStartX !== undefined
-    && Math.hypot(e.clientX - tipTarget._tipStartX, e.clientY - tipTarget._tipStartY) > 12) clearTip();
+  if (tipTarget && Math.hypot(e.clientX - tipStartX, e.clientY - tipStartY) > 12) clearTip();
 }, { passive: true });
 document.addEventListener('pointerleave', clearTip);
 window.addEventListener('blur', clearTip);

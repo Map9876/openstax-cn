@@ -1,5 +1,5 @@
 /* OpenStax-cn：沿用 OpenStax REX 品牌色，固定顶栏 + 抽屉目录 + 中央悬浮搜索 + 右下角快捷导航 */
-/* 禁止横向撑开与输入法弹起时的布局抖动；搜索/笔记浮层固定到 visualViewport */
+/* 禁止横向撑开与输入法弹起时的布局抖动；浮层固定到 visualViewport 且不随视口高度变化 */
 html, body { width: 100%; max-width: 100%; overflow-x: hidden; overscroll-behavior-x: none; }
 html { font-size: 62.5%; }
 body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; color: var(--color-neutral-foreground, #424242); background: #fff; }
@@ -11,25 +11,26 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
   -webkit-touch-callout: none;
   -webkit-tap-highlight-color: transparent;
   -webkit-user-drag: none;
+  touch-action: manipulation;
 }
 /* 长按显示按钮名称（同时兼容触屏与桌面） */
 [data-tip] { position: relative; }
-.cn-tip { position: fixed; z-index: 200; max-width: 80vw; padding: .6rem 1.2rem; border-radius: .5rem; background: rgba(34,36,38,.94); color: #fff; font-size: 1.3rem; line-height: 1.4; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.28); pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .12s ease, transform .12s ease; }
-.cn-tip.show { opacity: 1; transform: translateY(0); }
+.cn-tip { position: fixed; left: -9999px; top: -9999px; z-index: 200; max-width: 80vw; padding: .6rem 1.2rem; border-radius: .5rem; background: rgba(34,36,38,.94); color: #fff; font-size: 1.3rem; line-height: 1.4; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.28); pointer-events: none; display: none; }
+.cn-tip.show { display: block; }
 
 /* 顶栏：菜单与右侧操作按钮同一视觉权重，语言切换始终可见，绝不被挤出 */
 .cn-header { position: fixed; top: 0; left: 0; right: 0; height: var(--cn-header-h); z-index: 40; display: flex; align-items: center; gap: 1rem; padding: 0 1.2rem; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); width: 100%; max-width: 100vw; overflow: hidden; }
 .cn-header-actions { display: flex; align-items: center; gap: .6rem; flex: none; margin-left: auto; }
 .cn-header .cn-brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.6rem; text-decoration: none; color: #fff; white-space: nowrap; flex: 0 1 auto; min-width: 0; overflow: hidden; }
-.cn-header .cn-brand-mark { display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: .4rem; background: var(--color-primary-blue-base, #002468); color: #fff; font-size: 1.2rem; font-weight: 700; flex: none; }
-.cn-icon-btn { border: 0; background: var(--color-primary-blue-base, #002468); color: #fff; box-shadow: 0 .2rem .4rem rgba(0,0,0,.2); cursor: pointer; width: 4rem; height: 4rem; padding: 0; border-radius: .5rem; font-size: 1.9rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex: none; }
-.cn-icon-btn:hover { background: #00349b; }
-.cn-icon-btn:active { background: #001a4d; }
+.cn-header .cn-brand-mark { display: none; }
+.cn-icon-btn { border: 1px solid rgba(255,255,255,.45); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; width: 4rem; height: 4rem; padding: 0; border-radius: .5rem; font-size: 1.9rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex: none; }
+.cn-icon-btn:hover { background: rgba(255,255,255,.22); border-color: #fff; }
+.cn-icon-btn:active { background: rgba(255,255,255,.3); }
 .cn-icon-btn .cn-icon { width: 2rem; height: 2rem; }
-.cn-lang-toggle { display: inline-flex; border: 0; border-radius: .5rem; overflow: hidden; height: 4rem; flex: none; background: var(--color-primary-blue-base, #002468); box-shadow: 0 .2rem .4rem rgba(0,0,0,.2); }
-.cn-lang-toggle button { border: 0; background: transparent; color: #fff; padding: 0 1.1rem; font-size: 1.35rem; cursor: pointer; white-space: nowrap; }
-.cn-lang-toggle button:hover { background: #00349b; }
-.cn-lang-toggle button.active { background: #fff; color: var(--color-primary-blue-base, #002468); font-weight: 700; }
+.cn-lang-toggle { display: inline-flex; border: 1px solid rgba(255,255,255,.75); border-radius: .5rem; overflow: hidden; height: 4rem; flex: none; }
+.cn-lang-toggle button { border: 0; background: rgba(255,255,255,.1); color: #fff; padding: 0 1.1rem; font-size: 1.35rem; cursor: pointer; white-space: nowrap; }
+.cn-lang-toggle button:hover { background: rgba(255,255,255,.22); }
+.cn-lang-toggle button.active { background: #fff; color: var(--color-primary-gray-base); font-weight: 700; }
 
 .cn-drawer-mask { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 45; opacity: 0; pointer-events: none; transition: opacity .18s ease; }
 .cn-drawer-mask.open { opacity: 1; pointer-events: auto; }
@@ -66,13 +67,13 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
 
 /* 右下角浮动导航：单手拇指可达，常驻不遮挡正文 */
 .cn-fab { position: fixed; right: 1.6rem; bottom: 1.8rem; z-index: 35; display: flex; flex-direction: column; gap: 1rem; }
-.cn-fab-btn { width: 5.2rem; height: 5.2rem; border: 3px solid #fff; border-radius: 50%; background: var(--color-primary-blue-base, #002468); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.28); font-size: 2.2rem; cursor: pointer; display: grid; place-items: center; }
-.cn-fab-btn:hover { background: var(--cn-link); }
-.cn-fab-btn.active { background: var(--cn-link); }
+.cn-fab-btn { width: 5.2rem; height: 5.2rem; border: 2px solid rgba(255,255,255,.75); border-radius: 50%; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.25); font-size: 2.2rem; cursor: pointer; display: grid; place-items: center; }
+.cn-fab-btn:hover { background: #46484a; }
+.cn-fab-btn.active { background: var(--color-primary-gray-darker, #424242); }
 .cn-fab-btn .cn-icon { width: 2.2rem; height: 2.2rem; }
 
 /* 笔记弹窗：超级紧凑，只留一行标题与一行底栏，正文尽量占满可用高度 */
-.cn-modal { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; z-index: 70; background: rgba(0,0,0,.35); display: none; align-items: center; justify-content: center; padding: 0; }
+.cn-modal { position: fixed; left: 0; top: 0; width: 100%; height: 100%; z-index: 70; background: rgba(0,0,0,.35); display: none; align-items: center; justify-content: center; padding: 0; }
 .cn-modal.open { display: flex; }
 .cn-modal-card { width: 100%; max-width: 56rem; height: 100%; background: #fff; border-radius: 0; box-shadow: 0 12px 36px rgba(0,0,0,.25); display: flex; flex-direction: column; overflow: hidden; }
 .cn-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .4rem 1rem; height: 3.2rem; min-height: 3.2rem; background: #f4f4f4; font-size: 1.35rem; }
@@ -94,7 +95,11 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
 .cn-content [data-type="abstract"] { background: #f5f5f5; border-left: 3px solid var(--color-primary-gray-base); padding: 1.4rem 1.8rem; margin-bottom: 2.4rem; }
 .cn-content [data-type="note"] { background: #f5f5f5; border: 2px solid #e0e0e0; padding: 1.4rem 1.8rem; margin: 2rem 0; }
 .cn-content .os-figure { margin: 2rem 0; }
-.cn-content .os-figure img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.cn-content .os-figure, .cn-content figure { display: block; max-width: 100%; margin: 2rem 0; }
+.cn-content figure img, .cn-content .os-figure img, .cn-content [data-type="media"] img { max-width: 100%; width: auto; height: auto; display: block; margin: 0 auto; }
+.cn-content .os-figure > span[data-type="media"], .cn-content figure > span[data-type="media"] { display: block; max-width: 100%; }
+.cn-content .os-figure .image-button-wrapper, .cn-content figure .image-button-wrapper { display: block; max-width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.cn-content .os-caption-container { display: block; max-width: 100%; }
 .cn-content .os-caption-container { font-size: 1.35rem; color: #424242; margin-top: .8rem; }
 .cn-content .os-title-label, .cn-content .os-number { font-weight: 700; }
 .cn-content [data-type="term"] { font-weight: 700; }
@@ -115,8 +120,8 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
 .cn-page-titles h2 { font-size: 2.4rem; line-height: 1.3; margin: 0; }
 .cn-page-sub { margin: .4rem 0 0; font-size: 1.35rem; color: #666; }
 .cn-page-tools { display: flex; gap: .8rem; flex: none; }
-.cn-tool-btn { display: inline-flex; align-items: center; gap: .4rem; height: 3.6rem; padding: 0 1.1rem; border: 0; border-radius: .5rem; background: var(--color-primary-blue-base, #002468); color: #fff; box-shadow: 0 .2rem .4rem rgba(0,0,0,.2); font-size: 1.25rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
-.cn-tool-btn:hover { background: #00349b; }
+.cn-tool-btn { display: inline-flex; align-items: center; gap: .4rem; height: 3.6rem; padding: 0 1.1rem; border: 2px solid #cfe3f0; border-radius: .5rem; background: #f2f8fc; color: var(--cn-link); font-size: 1.25rem; cursor: pointer; white-space: nowrap; }
+.cn-tool-btn:hover { background: #e3f2fb; }
 .cn-tool-btn.active { background: var(--cn-link); color: #fff; border-color: var(--cn-link); }
 .cn-tool-btn .cn-icon { width: 1.7rem; height: 1.7rem; }
 .cn-book-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; }
@@ -172,9 +177,9 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
 
 /* 科目搜索按钮与搜索结果 */
 .cn-icon { display: block; flex: none; vertical-align: middle; }
-.cn-search-book-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; border: 0; background: var(--color-primary-blue-base, #002468); color: #fff; border-radius: .5rem; padding: .55rem 1.1rem; font-size: 1.25rem; font-weight: 700; line-height: 1.4; cursor: pointer; white-space: nowrap; box-shadow: 0 .2rem .4rem rgba(0,0,0,.18); flex: none; }
+.cn-search-book-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; border: 2px solid #bcd9ea; background: #eaf5fc; color: var(--cn-link); border-radius: .5rem; padding: .45rem 1rem; font-size: 1.2rem; font-weight: 600; line-height: 1.4; cursor: pointer; white-space: nowrap; flex: none; }
 .cn-search-book-btn .cn-icon { width: 1.5rem; height: 1.5rem; }
-.cn-search-book-btn:hover { background: #00349b; }
+.cn-search-book-btn:hover { background: #d8ecf8; border-color: var(--cn-link); }
 .cn-book-row { display: flex; align-items: center; gap: .4rem; border-bottom: var(--cn-line); }
 .cn-book-row .cn-book-item { flex: 1; border-bottom: 0; }
 .cn-hit { background: #d6ecff; color: #005b96; padding: 0 .15rem; border-radius: .2rem; font-weight: 700; }

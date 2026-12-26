@@ -36,7 +36,7 @@ function bookRow(book, catalog, lang, checked, nav) {
   const bar = `<span class="cn-nav-bar"><i style="width:${pct}%"></i></span>`;
   const count = `${book.translated_pages}/${book.page_count}`;
   const zh = lang === 'zh';
-  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book.slug)}" title="${zh ? '在此科目搜索' : 'Search in this book'}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '搜本科目' : 'Search'}</span></button>`;
+  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book.slug)}" title="${zh ? '在此科目搜索' : 'Search in this book'}" data-tip="${zh ? '在此科目搜索' : 'Search in this book'}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '搜本科目' : 'Search'}</span></button>`;
   return `<div class="cn-nav-row${checked ? ' is-done' : ''}">
     <span class="cn-nav-check" aria-label="${checked ? '✓' : '☐'}">${checked ? '✓' : '☐'}</span>
     <a class="cn-nav-title" href="#${book.slug}">${escapeHtml(bookTitle(book, lang))}<small>${escapeHtml(book.title)}</small></a>
