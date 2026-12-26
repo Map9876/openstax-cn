@@ -15,8 +15,10 @@ const run = (cmd, args = []) => {
   try { return execFileSync(cmd, args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }); }
   catch (e) { throw new Error(`${cmd} ${args.join(' ')} failed:\n${e.stdout || ''}${e.stderr || ''}`); }
 };
-run('git', ['fetch', 'origin', 'main']);
-run('git', ['checkout', '-B', 'main', 'origin/main']);
+if (!process.argv.includes('--report-only')) {
+  run('git', ['fetch', 'origin', 'main']);
+  run('git', ['checkout', '-B', 'main', 'origin/main']);
+}
 
 const token = process.env.CNB_TOKEN_FOR_WORKBUDDYCODE || process.env.CNB_TOKEN;
 const repo = process.env.CNB_REPO_SLUG;
@@ -76,6 +78,10 @@ queue.current = batches.current;
 const next = batches.pending[0];
 saveJson('docs/ops/queue.json', queue);
 saveJson('docs/ops/batches.json', batches);
+if (process.argv.includes('--report-only')) {
+  console.log('progress: report only');
+  process.exit(0);
+}
 saveJson('docs/ops/heartbeat.json', {
   last_run_at: now(), last_action: next ? 'progress' : 'idle', last_issue: queue.issue,
   last_role: 'Translator', last_n: next?.id || '',

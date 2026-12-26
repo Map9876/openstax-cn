@@ -63,6 +63,21 @@ $:
             node tools/check-site.mjs
             node tools/check-site-catalog.mjs
 
+    # 兼容层全自动重建：译文落地后自动刷新导航译名/图索引/路由/搜索索引，不影响翻译 NPC
+    - runner:
+        cpus: 2
+      stages:
+        - name: rebuild-compat
+          script: |
+            set -e
+            node scripts/rebuild-compat.mjs
+            for t in check-data check-site check-site-catalog; do node tools/$t.mjs; done
+            if ! git diff --quiet -- data/i18n data/registry/routes.json data/search; then
+              git add data/i18n data/registry/routes.json data/search
+              git commit -m "chore(compat): rebuild nav/figure/route/search layers" || true
+              git push origin HEAD:main
+            fi
+
     # CNB -> GitHub 实时镜像：每次 push 同步 main 与 gh-pages（GitHub Pages 静态站点）。
     # 从 kfc50/key 的 envs.yml 导入 GIT_PASSWORD（与 animaku-edgeone 同款方式）。
     - lock:

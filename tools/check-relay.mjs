@@ -91,6 +91,11 @@ const checks = [
     && /state:\s*'closed'/.test(read('tools/progress.mjs'))
     && !/work_mode:\s*true/.test(read('tools/progress.mjs'))
     && !/【派工】/.test(read('tools/progress.mjs'))],
+  ['兼容层自动重建（不碰译文/队列）', /node scripts\/rebuild-compat\.mjs/.test(push)
+    && fs.existsSync('scripts/rebuild-compat.mjs')
+    && /data\/i18n data\/registry\/routes\.json data\/search/.test(push)
+    && !/data\/translations/.test(push.split('rebuild-compat')[1]?.split('sync-to-github')[0] || '')
+    && /nav\/figure\/route\/search/.test(push)],
   ['site discovery', /scripts\/discover-site\.mjs --all/.test(yml) && /crontab: 0 4 /.test(yml)
     && fs.existsSync('data/registry/site-catalog.json')
     && /content\?\.book\?\.tree/.test(read('scripts/discover-site.mjs'))],

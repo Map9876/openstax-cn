@@ -16,10 +16,11 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
   const zh = lang === 'zh';
   const title = pageTitle(page, lang, nav, book, slug);
   const bTitle = bookTitle(b, lang);
-  const chTitle = chapterTitle({ number: page.chapter, title: page.chapter_title }, lang, nav, book);
+  const chNo = page.chapter || (page.chapter_title || '').match(/^(\d+)/)?.[1] || '';
+  const chTitle = chapterTitle({ number: chNo, title: page.chapter_title }, lang, nav, book);
   const fav = isFavorite(book, slug);
   // 不采用多级文件夹式面包屑：首页 → 学科，章节名作为页面副标题
-  const chNum = page.chapter ? `${escapeHtml(page.chapter)} · ` : '';
+  const chNum = chNo ? `${escapeHtml(chNo)} · ` : '';
   const crumb = `<a href="#">${zh ? '首页' : 'Home'}</a><span class="cn-crumb-sep">›</span><a href="#${book}">${escapeHtml(bTitle)}</a>${chTitle ? `<span class="cn-crumb-sep">›</span><span class="cn-crumb-chapter">${chNum}${escapeHtml(chTitle)}</span>` : ''}`;
   const html = renderBlocks(page, lang);
   const pages = toc?.pages || [];

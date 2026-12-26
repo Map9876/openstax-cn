@@ -28,6 +28,17 @@ export function figureEntry(book, href, pageSlug) {
     || data.aliases[`${pageSlug}#${frag}`] || data.aliases[`#${frag}`] || null;
 }
 
+// 由 ?fig=<id> 或页内图锚点定位静态图索引，跨页引用同样可弹窗
+export function figureEntryById(book, frag, pageSlug) {
+  const data = cache.get(book);
+  if (!data || !frag) return null;
+  return data.figures[frag]
+    || data.aliases[`${pageSlug}#${frag}`]
+    || data.aliases[`#${frag}`]
+    || Object.entries(data.aliases).find(([k]) => k.endsWith(`#${frag}`))?.[1]
+    || null;
+}
+
 export function resolveFigureFromDom(book, link, pageSlug) {
   const href = link.getAttribute('href') || '';
   const frag = href.split('#')[1];

@@ -114,9 +114,12 @@ export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) 
         unit = p.unit;
         tocHtml += `<div class="cn-unit">${escapeHtml(unitTitle(unit, lang, nav, book))}</div>`;
       }
-      if (p.chapter_title && p.chapter_title !== chapter) {
-        chapter = p.chapter_title;
-        tocHtml += `<div class="cn-chapter">${p.chapter ? escapeHtml(p.chapter) + ' · ' : ''}${escapeHtml(chapterTitle({ number: p.chapter, title: chapter }, lang, nav, book))}</div>`;
+      const chKey = p.chapter || (p.chapter_title || '').match(/^(\d+)/)?.[1] || '';
+      const chTitle = lang === 'zh' && navZh(nav, book, 'chapters', chKey)
+        || (p.chapter_title || '');
+      if (chTitle && chTitle !== chapter) {
+        chapter = chTitle;
+        tocHtml += `<div class="cn-chapter">${chKey ? escapeHtml(chKey) + ' · ' : ''}${escapeHtml(chTitle)}</div>`;
       }
       const label = tocItemTitle(p, lang, nav, book);
       tocHtml += `<a class="cn-page-link${p.slug === slug ? ' active' : ''}" href="#${book}/${p.slug}">${escapeHtml(label)}</a>`;

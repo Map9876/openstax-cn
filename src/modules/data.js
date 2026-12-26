@@ -25,7 +25,8 @@ export function parseRoute(hash = location.hash) {
     book: parts[0] || null,
     slug: parts[1] || null,
     query: params.get('q') || '',
-    block: params.get('block') || ''
+    block: params.get('block') || '',
+    fig: params.get('fig') || ''
   };
 }
 
@@ -108,43 +109,59 @@ export function cleanText(html) {
   return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 }
 
-// 正文里的章节/页面链接可能是章容器 slug、跨教材简写（<book>/<slug>）或 #<book>/<slug>；
-// 统一规整为站内 hash 路由，避免跳去 404。
-export function resolvePageHref(href, book, slug, toc) {
+// 正文链接统一兼容层：相对 slug、章容器、跨教材简写、xhtml、页内图/脚注锚点
+// 全部归一为站内 #<book>/<slug>（图锚点走 ?fig=<id>），不产生 404 或死链。
+export function resolvePageHref(href, book, slug, toc, allTocs = null) {
   const raw = String(href || '').trim();
   if (!raw || /^(?:https?:|mailto:|tel:|javascript:|data:)/i.test(raw)) return null;
   const isHash = raw.startsWith('#');
   const body = isHash ? raw.slice(1) : raw;
   const hashIdx = body.indexOf('#');
-  const path = (hashIdx >= 0 ? body.slice(0, hashIdx) : body).replace(/^\.?\//, '');
+  const path = (hashIdx >= 0 ? body.slice(0, hashIdx) : body).replace(/^\.?\//, '').trim();
   const frag = hashIdx >= 0 ? body.slice(hashIdx + 1) : '';
   if (!path || path === slug) return null;
-  // 纯页内锚点（#figure-id）交给图片/块定位，不当作页面跳转
+  // 纯页内锚点（#footnote-ref1、#Image-3.02）由图片/块处理，不当成页面跳转
   if (isHash && !path.includes('/')) return null;
-  const query = frag ? '#' + frag : '';
   let targetBook = book;
   let targetSlug = path;
-  const parts = path.split('/').filter(Boolean);
-  if (parts.length === 2 && /^[a-z0-9-]+$/i.test(parts[0])) {
-    targetBook = parts[0];
-    targetSlug = parts[1];
-  }
   if (targetSlug.endsWith('.xhtml')) targetSlug = targetSlug.slice(0, -6);
-  if (toc?.slug === targetBook) {
-    const pages = toc.pages || [];
-    if (!pages.some((p) => p.slug === targetSlug)) {
-      const chapter = (toc.chapters || []).find((c) => c.slug === targetSlug);
-      if (chapter) {
-        const first = pages.find((p) => p.chapter === chapter.number && /-introduction$/.test(p.slug))
-          || pages.find((p) => p.chapter === chapter.number);
-        if (first) targetSlug = first.slug;
-      }
+  const parts = targetSlug.split('/').filter(Boolean);
+  if (parts.length >= 2 && /^[a-z0-9-]+$/i.test(parts[0])) {
+    const first = parts[0];
+    if (allTocs?.[first] || first === book) {
+      targetBook = first;
+      targetSlug = parts[1];
+    } else if (parts.length === 2 && /pages$/.test(parts[0])) {
+      targetBook = book;
+      targetSlug = parts[1];
     }
-    if (!pages.some((p) => p.slug === targetSlug)) return null;
   }
-  return `#${targetBook}/${targetSlug}${query ? '?' + query : ''}`;
-}
-
-export function cleanText(html) {
-  return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  targetSlug = targetSlug.replace(/\.xhtml$/i, '');
+  // 译文里偶发把英文 slug 部分汉化（如 7-2-右-triangle-trigonometry），按前导数字/词段回退到真实 slug
+  const tocs = allTocs || (toc ? { [book]: toc } : {});
+  const targetToc = tocs[targetBook] || toc;
+  let pages = targetToc?.pages || [];
+  const has = (s) => pages.some((p) => p.slug === s);
+  if (!has(targetSlug)) {
+    const chapter = (targetToc?.chapters || []).find((c) => c.slug === targetSlug);
+    if (chapter) {
+      const first = pages.find((p) => p.chapter === chapter.number && /-introduction$/.test(p.slug))
+        || pages.find((p) => p.chapter === chapter.number);
+      if (first) targetSlug = first.slug;
+    }
+  }
+  if (!has(targetSlug)) {
+    const prefix = targetSlug.match(/^(\d+(?:-\d+)?)-/)?.[1];
+    const hit = prefix && pages.find((p) => p.slug.startsWith(prefix + '-'));
+    if (hit) targetSlug = hit.slug;
+    else {
+      const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+      const key = norm(targetSlug);
+      const fuzzy = key && pages.find((p) => norm(p.slug) === key || norm(p.slug).startsWith(key.slice(0, 10)));
+      if (fuzzy) targetSlug = fuzzy.slug;
+    }
+  }
+  if (!has(targetSlug)) return null;
+  const query = frag ? '?fig=' + encodeURIComponent(frag) : '';
+  return `#${targetBook}/${targetSlug}${query}`;
 }

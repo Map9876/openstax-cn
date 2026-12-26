@@ -2,7 +2,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const BOOKS = ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology'];
+const all = process.argv.includes('--all');
+const registry = JSON.parse(fs.readFileSync('data/registry/books.json', 'utf8'));
+const BOOKS = all
+  ? registry.books.filter((b) => b.translated_pages > 0 && fs.existsSync(`data/translations/${b.slug}`)).map((b) => b.slug)
+  : ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology'];
 const ID_RE = /\bid="([^"]+)"/g;
 const IMG_RE = /<img\b[^>]*?\ssrc="([^"]+)"/gi;
 const CAPTION_RE = /<([a-z]+)[^>]*\bclass="[^"]*os-(?:number|caption)\b[^>]*>/gi;
@@ -29,6 +33,7 @@ function clean(s) {
 fs.mkdirSync('data/i18n/figures', { recursive: true });
 for (const book of BOOKS) {
   const dir = path.join('data/books', book, 'pages');
+  if (!fs.existsSync(dir)) continue;
   const index = {}; // id -> { page, imgs, captionZh, captionEn }
   for (const fn of fs.readdirSync(dir)) {
     if (!fn.endsWith('.json')) continue;

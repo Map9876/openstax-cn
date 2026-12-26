@@ -149,9 +149,22 @@ ok('figure 静态索引与章节页防 404', fs.existsSync('tools/build-figure-i
 
 // 正文链接路由归一与图注回退
 ok('正文链接归一为站内路由，章节与跨教材不 404', /resolvePageHref/.test(dataJs)
-  && /resolvePageHref\(href, state\.book, state\.slug, state\.toc\)/.test(app)
-  && /c\.slug === targetSlug/.test(dataJs)
+  && /resolvePageHref\(href, state\.book, state\.slug, state\.toc, state\.routes\)/.test(app)
+  && /state\.routes/.test(app)
+  && /\.xhtml/.test(dataJs)
   && /location\.hash = pageHref/.test(app));
+ok('所有已译教材兼容层自动生成（导航/图索引/路由/搜索）',
+  fs.existsSync('scripts/rebuild-compat.mjs')
+  && /--all/.test(read('scripts/build-nav-i18n.mjs'))
+  && /--all/.test(read('tools/build-figure-index.mjs'))
+  && fs.existsSync('data/registry/routes.json')
+  && Object.keys(nav.books).length >= 17
+  && fs.existsSync('data/i18n/figures/introduction-behavioral-neuroscience.json')
+  && fs.existsSync('data/search/introduction-behavioral-neuroscience.json'));
+ok('译文 HTML 兼容层防溢出与破损标签', /localizeHtml/.test(renderJs)
+  && /<\/p>|<\/li>/.test(renderJs)
+  && /overflow-wrap:\s*anywhere/.test(css)
+  && /\.cn-content img\[width\]/.test(css));
 ok('图片浮窗图注优先当前语言且无图注时回退', /resolveImageCaption/.test(read('src/modules/figures.js'))
   && /resolveImageCaption\(fig, lang\)/.test(app)
   && /该图片暂无图注/.test(app));

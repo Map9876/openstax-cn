@@ -56,7 +56,19 @@ const CHAPTER_ZH = {
 function build(book) {
   const toc = readJson(`data/books/${book}/toc.json`);
   const pages = toc.pages || [];
-  const chapters = toc.chapters || [];
+  // 章节列表可能是对象数组（P0）、字符串数组（部分新发现教材）或缺失；统一从 TOC 推断
+  const chapters = (Array.isArray(toc.chapters) ? toc.chapters : []).map((c) =>
+    typeof c === 'string' ? { number: clean(c).match(/^(\d+)/)?.[1] || '', slug: '', title: clean(c) } : c);
+  if (!chapters.length) {
+    const seen = new Map();
+    for (const p of pages) {
+      const label = clean(p.chapter_title || '');
+      if (!label) continue;
+      const num = label.match(/^(\d+)/)?.[1] || '';
+      if (num && !seen.has(num)) seen.set(num, { number: num, slug: '', title: label });
+    }
+    chapters.push(...[...seen.values()].sort((a, b) => Number(a.number) - Number(b.number)));
+  }
   const pageTitleZh = {};
   const chapterTitleZh = {};
   const unitTitleZh = {};
@@ -74,6 +86,12 @@ function build(book) {
     if (!t) continue;
     const m = (t.blocks?.[`title-${p.slug}`] || '').match(/<span class="os-text">([\s\S]*?)<\/span>/);
     let title = m ? clean(m[1]) : clean(t.title_zh).replace(/^第\s*\d+\s*章\s*/, '').trim();
+    // 章导言标题若是泛称「导言」，用本章大纲里的首节所属章号或章标题回退，避免目录一列都是「导言」
+    if (/^(?:导言|introduction|章节导言)$/i.test(title) && /-introduction$/.test(p.slug)) {
+      const chLabel = clean(p.chapter_title || '');
+      const mCh = chLabel.match(/^\d+\s+(.+)$/);
+      if (mCh && !/导论|Introduction/i.test(mCh[1])) title = mCh[1];
+    }
     // 清理译文标题中残留的章号前缀（如「4 章 导言」「第 1 章 视觉联系题」）
     title = title.replace(/^第?\s*\d+\s*章\s*/, '').trim();
     if (!title) title = clean(t.title_zh).replace(/^第\s*\d+\s*章\s*/, '').trim();
@@ -112,10 +130,13 @@ function build(book) {
     if (hit) unitTitleZh[en] = hit[1].replace(/^(?:第\s*\d+\s*单元|单元\s*\d+)\s*[:：]?\s*/, '').split('。')[0].trim();
   });
 
-  // 3) 章导言「本章大纲」按节号/位置与 TOC 对齐 -> 节中文标题
+  // 3) 章导言「本章大纲」按节号/位置与 TOC 对齐 -> 节/章中文标题
+  const introChapterZh = {};
   for (const c of chapters) {
-    const intro = pages.find((p) => p.chapter === c.number && /-introduction$/.test(p.slug));
-    const secs = pages.filter((p) => p.chapter === c.number && /^\d+\.\d+\s/.test(clean(p.title)));
+    const chNum = c.number || clean(c.title).match(/^(\d+)/)?.[1] || '';
+    const intro = pages.find((p) => p.chapter === c.number && /-introduction$/.test(p.slug))
+      || pages.find((p) => /^(\d+)-introduction$/.test(p.slug) && chNum === p.slug.match(/^(\d+)-/)?.[1]);
+    const secs = pages.filter((p) => (p.chapter === c.number || secNum(p.title).startsWith(chNum + '.')) && /^\d+\.\d+\s/.test(clean(p.title)));
     if (intro && secs.length) {
       const enP = enPage(intro.slug);
       const zhP = tr(intro.slug);
@@ -136,22 +157,54 @@ function build(book) {
           if (zh) pageTitleZh[secs[i].slug] = zh;
         }
       }
+      // 中文大纲存在但英文块不规整时（如行为神经科学），仍用中文节标题与章导言标题做回退
+      if (!zs.length) {
+        const zhOutline = lis((zhP?.blocks || {})['blk-00003'] || '');
+        for (const item of zhOutline) {
+          const n = clean(item).match(/^(\d+\.\d+)/)?.[1];
+          const sec = secs.find((s) => secNum(s.title) === n);
+          if (sec) pageTitleZh[sec.slug] = stripNum(item);
+        }
+      }
+      const introTitle = clean((zhP?.blocks || {})[`title-${intro.slug}`] || zhP?.title_zh || '');
+      const firstSec = pageTitleZh[secs[0]?.slug];
+      if (firstSec && /^\d+\.1\s/.test(clean(secs[0].title))) {
+        const num = clean(secs[0].title).match(/^(\d+)\.1\s/)?.[1];
+        // 若大纲首节译名以「神经化学」等主题词开头，用「第 N 章 + 主题」不如直接用首节去掉序号的主题
+        if (num && introTitle === '导言') introChapterZh[num] = firstSec;
+      }
     }
   }
 
-  // 4) 章标题：前言章节列表精确匹配 -> 首节译文标题章前缀 -> 术语表
+  // 4) 章标题：前言/正文大纲配对 -> 首节译文标题章前缀 -> 章导言标题 -> 术语表
   const chapterPairs = pairs.filter(([, raw]) => /^第\s*\d+\s*章/.test(raw));
+  // 章导言页的译文标题通常形如「第 3 章 神经化学的一般原理：导言」，可直接提取章名
+  for (const p of pages) {
+    if (!/-introduction$/.test(p.slug)) continue;
+    const num = clean(p.title).match(/^(\d+)\s/)?.[1] || p.chapter;
+    const titleZh = clean(tr(p.slug)?.title_zh || '');
+    const m = titleZh.match(/第\s*(\d+)\s*章\s*[:：]?\s*(.+?)(?:\s*[:：]\s*导言|\s+导言|\s*[:：]\s*Introduction|$)/)
+      || titleZh.match(/^(\d+)\s*[:：.]\s*(.+?)(?:\s*[:：]\s*导言|\s+导言|$)/);
+    if ((num || m?.[1]) && m?.[2] && m[2] !== '导言' && !introChapterZh[num || m[1]]) introChapterZh[num || m[1]] = clean(m[2]).replace(/[。.]$/, '');
+  }
   for (const c of chapters) {
+    if (!c.title) continue;
+    const chNum = c.number || clean(c.title).match(/^(\d+)/)?.[1] || '';
     const ck = norm(clean(c.title).replace(/^\d+\s+/, ''));
     let zh = chapterPairs.find(([e]) => e === ck || ck.startsWith(e) || e.startsWith(ck))?.[1] || '';
     zh = zh.replace(/^第\s*\d+\s*章\s*[:：]?\s*/, '').split('。')[0].trim();
+    let firstSecTitle = '';
     if (!zh) {
-      const first = pages.find((p) => p.chapter === c.number && /^\d+\.\d+\s/.test(clean(p.title)));
+      const first = pages.find((p) => (p.chapter === c.number || secNum(p.title).startsWith(chNum + '.')) && /^\d+\.\d+\s/.test(clean(p.title)));
       const m = first && (tr(first.slug)?.title_zh || '').match(/^第\s*\d+\s*章\s*(.+?)\s+第?\s*\d+\.\d+/);
       if (m?.[1]) zh = m[1].trim();
+      else if (first) firstSecTitle = pageTitleZh[first.slug] || '';
     }
+    if (!zh) zh = introChapterZh[String(c.number)] || '';
+    if (!zh && firstSecTitle) zh = clean(firstSecTitle).replace(/^\d+\.\d+\s*/, '');
     if (!zh) zh = CHAPTER_ZH[clean(c.title).replace(/’/g, "'")] || CHAPTER_ZH[clean(c.title)] || '';
-    if (zh) chapterTitleZh[c.number] = zh;
+    const chNo = c.number || clean(c.title).match(/^(\d+)/)?.[1] || '';
+    if (zh && chNo) chapterTitleZh[chNo] = zh;
     chapterList.push({ number: c.number, slug: c.slug, en: clean(c.title), zh });
     // 章节页（toc.chapters 的 slug 不在 toc.pages 中）：补章节中文名，避免导航显示英文/undefined
     if (c.slug && !pageTitleZh[c.slug] && zh) pageTitleZh[c.slug] = zh;
@@ -171,12 +224,19 @@ function build(book) {
   };
 }
 
+const all = process.argv.includes('--all');
+const reg = JSON.parse(fs.readFileSync('data/registry/books.json', 'utf8'));
+const targets = all
+  ? reg.books.map((b) => b.slug).filter((slug) => fs.existsSync(`data/translations/${slug}`))
+  : [...new Set([...P0, ...reg.books.filter((b) => b.translated_pages > 0).map((b) => b.slug)])];
 const out = { version: 1, generated_from: 'data/translations', books: {} };
-for (const book of P0) {
-  const info = build(book);
-  out.books[book] = info;
-  console.log(book, 'pages', Object.keys(info.pages).length,
-    'chapters', Object.values(info.chapters).filter(Boolean).length, '/', info.chapterList.length,
-    'units', Object.keys(info.units).length);
+for (const book of targets) {
+  try {
+    const info = build(book);
+    out.books[book] = info;
+    console.log(book, 'pages', Object.keys(info.pages).length,
+      'chapters', Object.values(info.chapters).filter(Boolean).length, '/', info.chapterList.length,
+      'units', Object.keys(info.units).length);
+  } catch (e) { console.error('nav skip', book, e.message); }
 }
 fs.writeFileSync('data/i18n/nav.zh.json', JSON.stringify(out, null, 1) + '\n');
