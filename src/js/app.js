@@ -19,6 +19,9 @@ const hint = $('#cn-search-hint');
 const searchForm = $('#cn-search-form');
 const notePanel = $('#cn-note-panel');
 const noteText = $('#cn-note-text');
+const lightbox = $('#cn-lightbox');
+const lightboxImg = $('#cn-lightbox-img');
+const lightboxCaption = $('#cn-lightbox-caption');
 // 浮层始终以布局视口为基准，输入法弹起时只同步 top，不改高度，避免整页上下抖动
 function syncViewport() {
   const vv = window.visualViewport;
@@ -359,6 +362,27 @@ $('#cn-fab-fav').addEventListener('click', () => {
     render();
   } else uiApi.openDrawer('favorites');
 });
+function openLightbox(img) {
+  if (!img) return;
+  lightboxImg.src = img.currentSrc || img.src;
+  lightboxImg.alt = img.alt || '';
+  const fig = img.closest('figure, .os-figure, .cn-block');
+  lightboxCaption.textContent = fig?.querySelector('.os-caption-container')?.textContent.replace(/\s+/g, ' ').trim() || '';
+  lightbox.classList.add('open');
+  lightbox.setAttribute('aria-hidden', 'false');
+}
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  lightboxImg.removeAttribute('src');
+}
+$('#cn-lightbox-close').addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox || e.target === lightboxImg || e.target === lightboxCaption) closeLightbox(); });
+document.addEventListener('click', (e) => {
+  const img = e.target.closest('.cn-content img, .image-button-wrapper img');
+  if (img && !lightbox.classList.contains('open')) { e.preventDefault(); openLightbox(img); }
+});
+
 $('#cn-note-close').addEventListener('click', closeNoteDialog);
 $('#cn-note-save').addEventListener('click', closeNoteDialog);
 noteText.addEventListener('input', saveCurrentNote);
@@ -397,6 +421,7 @@ document.addEventListener('click', (e) => {
 
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
+    if (lightbox.classList.contains('open')) closeLightbox();
     if (notePanel.classList.contains('open')) closeNoteDialog();
     if (overlay.classList.contains('open')) closeSearchOverlay();
   }

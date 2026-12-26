@@ -115,3 +115,14 @@ ok('笔记读取过滤 [object Object] 异常落盘', /normalizeNoteText/.test(r
   && !/escapeHtml\(cleanText\(v\.text\)/.test(catalogJs));
 ok('收藏/重渲染不跳回搜索结果或段落', /scrollSemantic/.test(app)
   && /state\.langSwitch/.test(app) && /noteOpen/.test(app));
+
+// 图片真实地址修复与悬浮放大
+ok('图片地址统一到 OpenStax 当前归档 CDN', /IMAGE_ARCHIVE = '20260604\.144757'/.test(renderJs)
+  && /normalizeImageSrc/.test(renderJs) && /enSrcs\[k\+\+\]/.test(renderJs));
+ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*#fff/.test(css)
+  && /\.cn-content img\s*\{\s*filter:\s*none/.test(css)
+  && /openLightbox/.test(app) && /closeLightbox/.test(app));
+ok('顶栏使用 OpenStax 官方 logo 且右下角按钮无描边', /cn-brand-logo/.test(html)
+  && /\.cn-fab-btn\s*\{[^}]*border:\s*0/.test(css));
+ok('页面工具条单行紧凑', /\.cn-page-head\s*\{[^}]*align-items:\s*center/.test(css)
+  && /\.cn-page-links/.test(css) && /cn-page-links/.test(readerJs));

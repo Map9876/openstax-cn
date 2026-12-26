@@ -10,7 +10,7 @@
 <body>
   <header class="cn-header">
     <button id="cn-menu-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="打开目录" data-tip="目录">☰</button>
-    <a id="cn-home-brand" class="cn-brand" href="#" title="OpenStax-cn 首页" data-tip="OpenStax-cn 首页"><span class="cn-brand-mark">OS</span><span class="cn-brand-text">OpenStax-cn</span></a>
+    <a id="cn-home-brand" class="cn-brand" href="#" title="OpenStax-cn 首页" data-tip="OpenStax-cn 首页"><img class="cn-brand-logo" src="src/assets/openstax-logo.svg" alt="OpenStax-cn" width="142" height="33"><span class="cn-brand-text">中文化</span></a>
     <div class="cn-header-actions">
       <button id="cn-books-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="教材列表" data-tip="教材列表"></button>
       <div class="cn-lang-toggle" role="group" aria-label="语言切换">
@@ -60,6 +60,13 @@
     <textarea id="cn-note-text" class="cn-note-text" placeholder="写下这一页的笔记…（自动保存）"></textarea>
     <div class="cn-note-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary" data-tip="保存笔记">保存</button></div>
   </aside>
+
+  <!-- 点击图片悬浮放大：不跳转页面，纯白背景展示原图 -->
+  <div id="cn-lightbox" class="cn-lightbox" aria-hidden="true" role="dialog" aria-label="图片放大">
+    <button type="button" id="cn-lightbox-close" class="cn-lightbox-close" aria-label="关闭" data-tip="关闭">✕</button>
+    <img id="cn-lightbox-img" class="cn-lightbox-img" alt="">
+    <p id="cn-lightbox-caption" class="cn-lightbox-caption"></p>
+  </div>
 
   <main id="cn-main" class="cn-main"></main>
   <script type="module" src="src/js/app.js"></script>
