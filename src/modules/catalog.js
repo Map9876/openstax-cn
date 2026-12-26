@@ -1,7 +1,7 @@
 // 目录层：紧凑高密度翻译导航首页、教材卡片、抽屉目录（TOC/教材/笔记/收藏）与章列表
 import { bookTitle, uiText, cleanText, navZh, chapterTitle, unitTitle, tocItemTitle } from './data.js';
 import { iconSearch, iconBook, iconNote } from './icons.js';
-import { getNotes, getFavorites, pageKey } from './userdata.js';
+import { getNotes, getFavorites, normalizeNoteText } from './userdata.js';
 
 const P0_ORDER = ['physics', 'chemistry-2e', 'biology-2e', 'concepts-biology'];
 
@@ -127,7 +127,7 @@ export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) 
   const notesHtml = notes.length
     ? notes.map(([k, v]) => {
       const [bk, sl] = k.split('/');
-      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><p>${escapeHtml(cleanText(v.text).slice(0, 120))}</p><button type="button" class="cn-saved-del" data-del-note="${escapeAttr(k)}" data-tip="${zh ? '删除笔记' : 'Delete note'}">${zh ? '删除' : 'Delete'}</button></div>`;
+      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><p>${escapeHtml(cleanText(normalizeNoteText(v)).slice(0, 120))}</p><button type="button" class="cn-saved-del" data-del-note="${escapeAttr(k)}" data-tip="${zh ? '删除笔记' : 'Delete note'}">${zh ? '删除' : 'Delete'}</button></div>`;
     }).join('')
     : `<p class="cn-meta">${zh ? '还没有笔记。在页面点 ✎ 记录。' : 'No notes yet. Tap ✎ on a page.'}</p>`;
   const favs = getFavorites();

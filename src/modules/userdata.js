@@ -12,11 +12,22 @@ function write(key, value) {
 export const pageKey = (book, slug) => `${book}/${slug}`;
 
 export const getNotes = () => read(NOTES_KEY, {});
-export const getNote = (book, slug) => getNotes()[pageKey(book, slug)] || '';
+// 旧版本可能把整个记录对象落盘成字符串，读取时还原为纯文本，避免显示 [object Object]
+export const normalizeNoteText = (v) => {
+  if (typeof v === 'string') return v;
+  if (v && typeof v === 'object') return typeof v.text === 'string' ? v.text : '';
+  return '';
+};
+export const getNote = (book, slug) => {
+  const entry = getNotes()[pageKey(book, slug)];
+  const text = normalizeNoteText(typeof entry === 'string' ? (() => { try { return JSON.parse(entry); } catch { return entry; } })() : entry);
+  return text.includes('[object Object]') ? '' : text;
+};
 export const saveNote = (book, slug, text) => {
   const all = getNotes();
   const k = pageKey(book, slug);
-  if (String(text || '').trim()) all[k] = { text: String(text), updated: Date.now() };
+  const clean = normalizeNoteText(text).replace(/\[object Object\]/g, '');
+  if (clean.trim()) all[k] = { text: clean, updated: Date.now() };
   else delete all[k];
   write(NOTES_KEY, all);
   return all;

@@ -54,13 +54,12 @@
     <button type="button" id="cn-fab-fav" class="cn-fab-btn" aria-label="收藏" data-tip="收藏">☆</button>
   </nav>
 
-  <div id="cn-note-dialog" class="cn-modal" aria-hidden="true">
-    <div class="cn-modal-card" role="dialog" aria-modal="true" aria-label="笔记">
-      <div class="cn-modal-head"><strong id="cn-note-title">笔记</strong><button type="button" id="cn-note-close" class="cn-modal-close" aria-label="关闭" data-tip="关闭">✕</button></div>
-      <textarea id="cn-note-text" class="cn-note-text" placeholder="写下这一页的笔记…（自动保存）"></textarea>
-      <div class="cn-modal-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary" data-tip="保存笔记">保存</button></div>
-    </div>
-  </div>
+  <!-- 右侧停靠笔记面板：与正文并排，记笔记时始终可见原文 -->
+  <aside id="cn-note-panel" class="cn-note-panel" aria-hidden="true" aria-label="笔记">
+    <div class="cn-note-head"><strong id="cn-note-title">笔记</strong><button type="button" id="cn-note-close" class="cn-note-close" aria-label="关闭笔记" data-tip="关闭笔记">✕</button></div>
+    <textarea id="cn-note-text" class="cn-note-text" placeholder="写下这一页的笔记…（自动保存）"></textarea>
+    <div class="cn-note-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary" data-tip="保存笔记">保存</button></div>
+  </aside>
 
   <main id="cn-main" class="cn-main"></main>
   <script type="module" src="src/js/app.js"></script>

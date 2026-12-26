@@ -17,13 +17,13 @@ const searchInput = $('#cn-search-input');
 const overlay = $('#cn-search-overlay');
 const hint = $('#cn-search-hint');
 const searchForm = $('#cn-search-form');
-const noteDialog = $('#cn-note-dialog');
+const notePanel = $('#cn-note-panel');
 const noteText = $('#cn-note-text');
 // 浮层始终以布局视口为基准，输入法弹起时只同步 top，不改高度，避免整页上下抖动
 function syncViewport() {
   const vv = window.visualViewport;
   const top = vv ? vv.offsetTop : 0;
-  for (const el of [overlay, noteDialog, drawer, mask]) {
+  for (const el of [overlay, drawer, mask]) {
     if (el) el.style.top = `${top}px`;
   }
 }
@@ -231,6 +231,7 @@ function renderHomeView() {
 function render() {
   const lang = i18n.getLang();
   const scrollY = window.scrollY;
+  const noteOpen = notePanel.classList.contains('open');
   const scrollSemantic = state.langSwitch ? 'lang'
     : (state.view === 'search' || state.block) ? 'anchor'
     : (state.view || 'route');
@@ -260,8 +261,8 @@ function render() {
     registry: state.registry, book: state.book, ui: state.ui, lang, nav: state.nav
   });
   updateFloatingButtons();
-  if (state.block && scrollSemantic === 'anchor') applySearchHighlight(state.query, state.block);
-  else if (scrollSemantic !== 'anchor') window.scrollTo({ top: scrollY, behavior: 'instant' });
+  if (state.block && scrollSemantic === 'anchor' && !noteOpen) applySearchHighlight(state.query, state.block);
+  else window.scrollTo({ top: scrollY, behavior: 'instant' });
 }
 
 function applySearchHighlight(query, blockId) {
@@ -314,13 +315,16 @@ function openNoteDialog(key) {
   const title = state.nav?.books?.[book]?.pages?.[slug] || slug;
   $('#cn-note-title').textContent = `${title} · ${i18n.getLang() === 'zh' ? '笔记' : 'Note'}`;
   noteText.value = getNote(book, slug);
-  noteDialog.classList.add('open');
-  noteDialog.setAttribute('aria-hidden', 'false');
-  setTimeout(() => noteText.focus(), 30);
+  $('#cn-note-status').textContent = '';
+  notePanel.classList.add('open');
+  notePanel.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('cn-note-open');
+  setTimeout(() => noteText.focus({ preventScroll: true }), 30);
 }
 function closeNoteDialog() {
-  noteDialog.classList.remove('open');
-  noteDialog.setAttribute('aria-hidden', 'true');
+  notePanel.classList.remove('open');
+  notePanel.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('cn-note-open');
   noteKey = null;
   updateFloatingButtons();
 }
@@ -358,7 +362,6 @@ $('#cn-fab-fav').addEventListener('click', () => {
 $('#cn-note-close').addEventListener('click', closeNoteDialog);
 $('#cn-note-save').addEventListener('click', closeNoteDialog);
 noteText.addEventListener('input', saveCurrentNote);
-noteDialog.addEventListener('click', (e) => { if (e.target === noteDialog) closeNoteDialog(); });
 
 document.addEventListener('click', (e) => {
   const searchBtn = e.target.closest('[data-search-book]');
@@ -394,7 +397,7 @@ document.addEventListener('click', (e) => {
 
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
-    if (noteDialog.classList.contains('open')) closeNoteDialog();
+    if (notePanel.classList.contains('open')) closeNoteDialog();
     if (overlay.classList.contains('open')) closeSearchOverlay();
   }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {

@@ -102,8 +102,16 @@ ok('所有按钮禁用浏览器默认选中并支持长按提示', /user-select:
   && /-webkit-tap-highlight-color:\s*transparent/.test(css)
   && /\.cn-tip/.test(css) && /data-tip/.test(html) && /data-tip/.test(catalogJs)
   && /pointerdown/.test(app) && /showTip/.test(app));
-ok('笔记弹窗仅留极窄头尾', /\.cn-modal-head\s*\{[^}]*height:\s*3\.2rem/.test(css)
-  && /\.cn-modal-foot\s*\{[^}]*height:\s*3\.2rem/.test(css)
-  && /\.cn-note-text\s*\{[^}]*flex:\s*1/.test(css));
+ok('笔记为侧边停靠面板，正文与笔记同时可见', /cn-note-panel/.test(html)
+  && /\.cn-note-panel\s*\{[^}]*position:\s*fixed/.test(css)
+  && /\.cn-note-panel\.open\s*\{[^}]*transform:\s*translateX\(0\)/.test(css)
+  && /body\.cn-note-open \.cn-main/.test(css)
+  && /\.cn-note-head\s*\{[^}]*height:\s*3\.2rem/.test(css)
+  && /\.cn-note-foot\s*\{[^}]*height:\s*3\.2rem/.test(css)
+  && /\.cn-note-text\s*\{[^}]*flex:\s*1/.test(css)
+  && !/cn-note-dialog|cn-modal/.test(html + css));
+ok('笔记读取过滤 [object Object] 异常落盘', /normalizeNoteText/.test(read('src/modules/userdata.js'))
+  && /normalizeNoteText\(v\)/.test(catalogJs)
+  && !/escapeHtml\(cleanText\(v\.text\)/.test(catalogJs));
 ok('收藏/重渲染不跳回搜索结果或段落', /scrollSemantic/.test(app)
-  && /state\.langSwitch/.test(app));
+  && /state\.langSwitch/.test(app) && /noteOpen/.test(app));

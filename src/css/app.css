@@ -72,16 +72,24 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
 .cn-fab-btn.active { background: var(--color-primary-gray-darker, #424242); }
 .cn-fab-btn .cn-icon { width: 2.2rem; height: 2.2rem; }
 
-/* 笔记弹窗：超级紧凑，只留一行标题与一行底栏，正文尽量占满可用高度 */
-.cn-modal { position: fixed; left: 0; top: 0; width: 100%; height: 100%; z-index: 70; background: rgba(0,0,0,.35); display: none; align-items: center; justify-content: center; padding: 0; }
-.cn-modal.open { display: flex; }
-.cn-modal-card { width: 100%; max-width: 56rem; height: 100%; background: #fff; border-radius: 0; box-shadow: 0 12px 36px rgba(0,0,0,.25); display: flex; flex-direction: column; overflow: hidden; }
-.cn-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .4rem 1rem; height: 3.2rem; min-height: 3.2rem; background: #f4f4f4; font-size: 1.35rem; }
-.cn-modal-head strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.cn-modal-close { border: 0; background: transparent; font-size: 1.7rem; line-height: 1; padding: .2rem .4rem; cursor: pointer; }
+/* 右侧停靠笔记面板：与正文并排显示，记笔记时原文仍可见可滚 */
+.cn-note-panel { position: fixed; top: var(--cn-header-h); right: 0; bottom: 0; width: min(38vw, 42rem); z-index: 50; background: #fff; border-left: var(--cn-line); box-shadow: -6px 0 20px rgba(0,0,0,.15); display: flex; flex-direction: column; transform: translateX(100%); transition: transform .18s ease; }
+.cn-note-panel.open { transform: translateX(0); }
+.cn-note-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .4rem 1rem; height: 3.2rem; min-height: 3.2rem; background: #f4f4f4; font-size: 1.35rem; }
+.cn-note-head strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cn-note-close { border: 0; background: transparent; font-size: 1.7rem; line-height: 1; padding: .2rem .4rem; cursor: pointer; }
 .cn-note-text { flex: 1; width: 100%; min-height: 0; border: 0; outline: 0; padding: 1rem 1.2rem; font: inherit; font-size: 1.5rem; line-height: 1.6; resize: none; overflow-y: auto; }
-.cn-modal-foot { display: flex; align-items: center; justify-content: space-between; flex: none; padding: .3rem 1rem; height: 3.2rem; min-height: 3.2rem; border-top: var(--cn-line); }
+.cn-note-foot { display: flex; align-items: center; justify-content: space-between; flex: none; padding: .3rem 1rem; height: 3.2rem; min-height: 3.2rem; border-top: var(--cn-line); }
 .cn-btn-primary { border: 0; border-radius: .3rem; padding: .3rem 1rem; background: var(--cn-link); color: #fff; font-size: 1.2rem; font-weight: 700; cursor: pointer; }
+/* 笔记展开时正文左移让位，保证原文与笔记同时可见，不互相遮挡 */
+body.cn-note-open .cn-main { padding-right: calc(min(38vw, 42rem) + 2rem); }
+body.cn-note-open .cn-fab { right: calc(min(38vw, 42rem) + 1.4rem); }
+@media (max-width: 700px) {
+  .cn-note-panel { top: auto; left: 0; right: 0; width: 100%; height: min(48vh, 42rem); border-left: 0; border-top: var(--cn-line); transform: translateY(100%); box-shadow: 0 -6px 20px rgba(0,0,0,.15); }
+  .cn-note-panel.open { transform: translateY(0); }
+  body.cn-note-open .cn-main { padding-bottom: calc(min(48vh, 42rem) + 2rem); }
+  body.cn-note-open .cn-fab { right: 1rem; bottom: calc(min(48vh, 42rem) + 1rem); }
+}
 
 .cn-main { margin-top: var(--cn-header-h); padding: 2.4rem 1.6rem 8rem; min-height: calc(100vh - var(--cn-header-h)); }
 .cn-content-wrap { max-width: 82.5rem; margin: 0 auto; padding-right: 5rem; }
