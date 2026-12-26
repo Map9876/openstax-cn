@@ -132,11 +132,11 @@ ok('收藏/重渲染不跳回搜索结果或段落', /scrollSemantic/.test(app)
 // 图片真实地址修复与悬浮放大
 ok('图片地址统一到 OpenStax 当前归档 CDN', /IMAGE_ARCHIVE = '20260604\.144757'/.test(renderJs)
   && /normalizeImageSrc/.test(renderJs) && /enSrcs\[k\+\+\]/.test(renderJs));
-ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*rgba\(255,255,255,\.98\)/.test(css)
+ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*rgba\(244,247,249,\.62\)/.test(css) && /\.cn-lightbox-frame\s*\{[^}]*background:\s*rgba\(255,255,255,\.42\)/.test(css) && /\.cn-lightbox-caption\s*\{[^}]*background:\s*rgba\(255,255,255,\.78\)/.test(css)
   && /\.cn-content img\s*\{\s*filter:\s*none/.test(css)
   && /openLightbox/.test(app) && /closeLightbox/.test(app)
   && /prepareFigure/.test(app) && /showFigureLightbox/.test(app)
-  && /\.cn-lightbox\s*\{[^}]*justify-content:\s*flex-start/.test(css));
+  && /\.cn-lightbox\s*\{[^}]*justify-content:\s*center/.test(css));
 ok('顶栏使用 OpenStax 官方 logo 且右下角按钮无描边', /cn-brand-logo/.test(html)
   && /\.cn-fab-btn\s*\{[^}]*border:\s*0/.test(css));
 ok('页面工具条单行紧凑', /\.cn-page-head\s*\{[^}]*align-items:\s*center/.test(css)
@@ -146,3 +146,12 @@ ok('figure 静态索引与章节页防 404', fs.existsSync('tools/build-figure-i
   && fs.existsSync('data/i18n/figures/physics.json')
   && /by_slug\?\.\[state\.slug\]\?\.kind === 'chapter'/.test(app)
   && /cn-crumb-chapter/.test(readerJs) && /chapterSlug/.test(catalogJs));
+
+// 正文链接路由归一与图注回退
+ok('正文链接归一为站内路由，章节与跨教材不 404', /resolvePageHref/.test(dataJs)
+  && /resolvePageHref\(href, state\.book, state\.slug, state\.toc\)/.test(app)
+  && /c\.slug === targetSlug/.test(dataJs)
+  && /location\.hash = pageHref/.test(app));
+ok('图片浮窗图注优先当前语言且无图注时回退', /resolveImageCaption/.test(read('src/modules/figures.js'))
+  && /resolveImageCaption\(fig, lang\)/.test(app)
+  && /该图片暂无图注/.test(app));

@@ -107,3 +107,44 @@ export function mergePageTranslations(page, translation) {
 export function cleanText(html) {
   return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 }
+
+// 正文里的章节/页面链接可能是章容器 slug、跨教材简写（<book>/<slug>）或 #<book>/<slug>；
+// 统一规整为站内 hash 路由，避免跳去 404。
+export function resolvePageHref(href, book, slug, toc) {
+  const raw = String(href || '').trim();
+  if (!raw || /^(?:https?:|mailto:|tel:|javascript:|data:)/i.test(raw)) return null;
+  const isHash = raw.startsWith('#');
+  const body = isHash ? raw.slice(1) : raw;
+  const hashIdx = body.indexOf('#');
+  const path = (hashIdx >= 0 ? body.slice(0, hashIdx) : body).replace(/^\.?\//, '');
+  const frag = hashIdx >= 0 ? body.slice(hashIdx + 1) : '';
+  if (!path || path === slug) return null;
+  // 纯页内锚点（#figure-id）交给图片/块定位，不当作页面跳转
+  if (isHash && !path.includes('/')) return null;
+  const query = frag ? '#' + frag : '';
+  let targetBook = book;
+  let targetSlug = path;
+  const parts = path.split('/').filter(Boolean);
+  if (parts.length === 2 && /^[a-z0-9-]+$/i.test(parts[0])) {
+    targetBook = parts[0];
+    targetSlug = parts[1];
+  }
+  if (targetSlug.endsWith('.xhtml')) targetSlug = targetSlug.slice(0, -6);
+  if (toc?.slug === targetBook) {
+    const pages = toc.pages || [];
+    if (!pages.some((p) => p.slug === targetSlug)) {
+      const chapter = (toc.chapters || []).find((c) => c.slug === targetSlug);
+      if (chapter) {
+        const first = pages.find((p) => p.chapter === chapter.number && /-introduction$/.test(p.slug))
+          || pages.find((p) => p.chapter === chapter.number);
+        if (first) targetSlug = first.slug;
+      }
+    }
+    if (!pages.some((p) => p.slug === targetSlug)) return null;
+  }
+  return `#${targetBook}/${targetSlug}${query ? '?' + query : ''}`;
+}
+
+export function cleanText(html) {
+  return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+}
