@@ -74,7 +74,7 @@ export function renderHome(registry, ui, lang, catalog, nav) {
 
   return `<div class="cn-nav-wrap">
     ${stats}
-    ${group(zh ? '✓ 已翻译 · 优先' : '✓ Translated · Priority', p0, true)}
+    ${group(zh ? '✓ 已翻译 · 物理 / 化学 / 生物（优先）' : '✓ Translated · Physics / Chemistry / Biology (priority)', p0, true)}
     ${group(zh ? '✓ 已翻译 · 其他教材' : '✓ Translated · Other Books', otherDone, true)}
     ${group(zh ? '☐ 待翻译' : '☐ Pending', pendingSorted, false)}
   </div>`;
@@ -91,7 +91,7 @@ export function renderChapterOrBook(toc, registry, book, ui, lang, nav) {
     const first = c.slug || (toc?.pages || []).find((p) => p.chapter === c.number && /-introduction$/.test(p.slug))?.slug;
     return `<p><a href="#${book}/${first || ''}">${escapeHtml(c.number)} ${escapeHtml(label)}</a></p>`;
   }).join('');
-  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button>`;
+  const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" title="${zh ? '在此科目搜索' : 'Search in this book'}" data-tip="${zh ? '在此科目搜索' : 'Search in this book'}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button>`;
   return `<div class="cn-content-wrap"><div class="cn-book-head"><h2>${escapeHtml(title)}</h2>${searchBtn}</div><div class="cn-chapter-list">${list}</div></div>`;
 }
 
@@ -105,7 +105,7 @@ function pageLabel(book, slug, registry, nav) {
 export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) {
   const books = registry?.books || [];
   const zh = lang === 'zh';
-  const bookList = books.map((b) => `<div class="cn-book-row"><a class="cn-book-item" href="#${b.slug}">${escapeHtml(bookTitle(b, lang))}<span class="cn-meta">${escapeHtml(b.title)} · ${escapeHtml(b.subject || '')} · ${uiText(ui, lang, 'translated', '已中文化')} ${b.translated_pages} ${uiText(ui, lang, 'pageUnit', '页')}</span></a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(b.slug)}" title="${zh ? '在此科目搜索' : 'Search'}" aria-label="${zh ? '在此科目搜索' : 'Search'}">${iconSearch()}</button></div>`).join('');
+  const bookList = books.map((b) => `<div class="cn-book-row"><a class="cn-book-item" href="#${b.slug}">${escapeHtml(bookTitle(b, lang))}<span class="cn-meta">${escapeHtml(b.title)} · ${escapeHtml(b.subject || '')} · ${uiText(ui, lang, 'translated', '已中文化')} ${b.translated_pages} ${uiText(ui, lang, 'pageUnit', '页')}</span></a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(b.slug)}" title="${zh ? '在此科目搜索' : 'Search'}" data-tip="${zh ? '在此科目搜索' : 'Search'}" aria-label="${zh ? '在此科目搜索' : 'Search'}">${iconSearch()}</button></div>`).join('');
   let tocHtml = '';
   if (toc) {
     let unit = '';
@@ -127,14 +127,14 @@ export function renderDrawer(dom, { registry, toc, book, slug, ui, lang, nav }) 
   const notesHtml = notes.length
     ? notes.map(([k, v]) => {
       const [bk, sl] = k.split('/');
-      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><p>${escapeHtml(cleanText(v.text).slice(0, 120))}</p><button type="button" class="cn-saved-del" data-del-note="${escapeAttr(k)}">${zh ? '删除' : 'Delete'}</button></div>`;
+      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><p>${escapeHtml(cleanText(v.text).slice(0, 120))}</p><button type="button" class="cn-saved-del" data-del-note="${escapeAttr(k)}" data-tip="${zh ? '删除笔记' : 'Delete note'}">${zh ? '删除' : 'Delete'}</button></div>`;
     }).join('')
     : `<p class="cn-meta">${zh ? '还没有笔记。在页面点 ✎ 记录。' : 'No notes yet. Tap ✎ on a page.'}</p>`;
   const favs = getFavorites();
   const favsHtml = favs.length
     ? favs.slice().reverse().map((k) => {
       const [bk, sl] = k.split('/');
-      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><button type="button" class="cn-saved-del" data-del-fav="${escapeAttr(k)}">${zh ? '取消收藏' : 'Remove'}</button></div>`;
+      return `<div class="cn-saved-item"><a href="#${bk}/${sl}">${escapeHtml(pageLabel(bk, sl, registry, nav))}</a><button type="button" class="cn-saved-del" data-del-fav="${escapeAttr(k)}" data-tip="${zh ? '取消收藏' : 'Remove favorite'}">${zh ? '取消收藏' : 'Remove'}</button></div>`;
     }).join('')
     : `<p class="cn-meta">${zh ? '还没有收藏页面。在页面点 ☆ 收藏。' : 'No favorites yet. Tap ☆ on a page.'}</p>`;
 

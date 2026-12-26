@@ -32,6 +32,56 @@ function syncViewport() {
   set(drawer, vv ? vv.offsetTop : 0);
   set(mask, vv ? vv.offsetTop : 0);
 }
+// 长按提示：所有带 data-tip 的按钮/链接在按住后显示名称，同时阻止浏览器默认选中
+const tipEl = document.createElement('div');
+tipEl.className = 'cn-tip';
+tipEl.setAttribute('role', 'tooltip');
+document.body.appendChild(tipEl);
+let tipTimer = 0;
+let tipTarget = null;
+function clearTip() {
+  clearTimeout(tipTimer);
+  tipTimer = 0;
+  tipTarget = null;
+  tipEl.classList.remove('show');
+}
+function showTip(target) {
+  const label = target.dataset.tip || target.getAttribute('aria-label') || target.title;
+  if (!label) return;
+  const r = target.getBoundingClientRect();
+  tipEl.textContent = label;
+  const w = tipEl.offsetWidth || 80;
+  const h = tipEl.offsetHeight || 30;
+  tipEl.style.left = `${Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2))}px`;
+  const vv = window.visualViewport;
+  const top = Math.max(8, Math.min((vv ? vv.offsetTop + vv.height : window.innerHeight) - h - 8, r.top - h - 8));
+  tipEl.style.top = `${top}px`;
+  tipEl.classList.add('show');
+}
+document.addEventListener('pointerdown', (e) => {
+  const target = e.target.closest('button, a, [role="button"]');
+  if (!target) return;
+  target._tipStartX = e.clientX;
+  target._tipStartY = e.clientY;
+  if (e.pointerType !== 'mouse') e.preventDefault();
+  clearTip();
+  tipTarget = target;
+  clearTimeout(tipTimer);
+  tipTimer = setTimeout(() => { if (tipTarget === target) showTip(target); }, 320);
+}, { passive: false });
+document.addEventListener('pointerup', clearTip);
+document.addEventListener('pointercancel', clearTip);
+document.addEventListener('pointermove', (e) => {
+  if (tipTarget && tipTarget._tipStartX !== undefined
+    && Math.hypot(e.clientX - tipTarget._tipStartX, e.clientY - tipTarget._tipStartY) > 12) clearTip();
+}, { passive: true });
+document.addEventListener('pointerleave', clearTip);
+window.addEventListener('blur', clearTip);
+document.addEventListener('scroll', clearTip, { passive: true });
+document.addEventListener('contextmenu', (e) => {
+  if (e.target.closest('button, a, [role="button"]')) e.preventDefault();
+});
+
 window.addEventListener('resize', syncViewport);
 window.visualViewport?.addEventListener('resize', syncViewport);
 window.visualViewport?.addEventListener('scroll', syncViewport);
@@ -52,6 +102,7 @@ const i18n = createI18n({
   onLangChange: (lang) => {
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     updateSearchText(lang);
+    updateButtonTips(lang);
     state.langSwitch = true;
     render();
     state.langSwitch = false;
@@ -70,6 +121,28 @@ function currentScope() {
   const books = state.registry?.books || [];
   const target = scopeBook || state.book || defaultScope();
   return books.find((x) => x.slug === target)?.slug || defaultScope();
+}
+
+function updateButtonTips(lang) {
+  const zh = lang === 'zh';
+  const tips = {
+    '#cn-menu-btn': zh ? '目录' : 'Menu',
+    '#cn-home-brand': zh ? 'OpenStax-cn 首页' : 'OpenStax-cn Home',
+    '#cn-books-btn': zh ? '教材列表' : 'Books',
+    '#cn-search-open': zh ? '搜索' : 'Search',
+    '#cn-fab-menu': zh ? '目录' : 'Menu',
+    '#cn-fab-note': zh ? '笔记' : 'Notes',
+    '#cn-note-close': zh ? '关闭' : 'Close',
+    '#cn-note-save': zh ? '保存笔记' : 'Save note',
+    '.cn-lang-toggle button[data-lang="zh"]': zh ? '中文' : 'Chinese',
+    '.cn-lang-toggle button[data-lang="en"]': zh ? 'English' : 'English'
+  };
+  for (const [sel, tip] of Object.entries(tips)) {
+    const el = document.querySelector(sel);
+    if (el) { el.dataset.tip = tip; if (el.tagName === 'BUTTON') el.title = tip; }
+  }
+  const favBtn = $('#cn-fab-fav');
+  if (favBtn) favBtn.dataset.tip = zh ? (isFavorite(state.book, state.slug) ? '取消收藏' : '收藏此页') : (isFavorite(state.book, state.slug) ? 'Remove bookmark' : 'Bookmark');
 }
 
 function updateSearchText(lang) {
@@ -104,8 +177,10 @@ function renderDrawerView() {
 
 function updateFloatingButtons() {
   const fav = state.book && state.slug && isFavorite(state.book, state.slug);
-  $('#cn-fab-fav').innerHTML = iconStar(!!fav, '收藏');
-  $('#cn-fab-fav').classList.toggle('active', !!fav);
+  const favBtn = $('#cn-fab-fav');
+  favBtn.innerHTML = iconStar(!!fav, '收藏');
+  favBtn.dataset.tip = fav ? (i18n.getLang() === 'zh' ? '取消收藏' : '取消收藏') : (i18n.getLang() === 'zh' ? '收藏此页' : 'Bookmark');
+  favBtn.classList.toggle('active', !!fav);
   const noteBtn = $('#cn-fab-note');
   noteBtn.innerHTML = iconNote('笔记');
   noteBtn.classList.toggle('active', !!(state.book && state.slug && getNote(state.book, state.slug)));
@@ -165,6 +240,7 @@ function render() {
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   updateToggle(document, lang);
   updateSearchText(lang);
+  updateButtonTips(lang);
   document.title = state.view === 'search'
     ? (lang === 'zh' ? '搜索 · OpenStax-cn' : 'Search · OpenStax-cn')
     : 'OpenStax-cn · 开放教材中文化';

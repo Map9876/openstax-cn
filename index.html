@@ -9,14 +9,15 @@
 </head>
 <body>
   <header class="cn-header">
-    <button id="cn-menu-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="打开目录" title="目录">☰</button>
+    <button id="cn-menu-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="打开目录" data-tip="目录">☰</button>
+    <a id="cn-home-brand" class="cn-brand" href="#" title="OpenStax-cn 首页" data-tip="OpenStax-cn 首页"><span class="cn-brand-mark">OS</span><span class="cn-brand-text">OpenStax-cn</span></a>
     <div class="cn-header-actions">
-      <button id="cn-books-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="教材列表" title="教材列表"></button>
+      <button id="cn-books-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="教材列表" data-tip="教材列表"></button>
       <div class="cn-lang-toggle" role="group" aria-label="语言切换">
-        <button type="button" data-lang="zh" class="active">中</button>
-        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh" class="active" data-tip="中文">中</button>
+        <button type="button" data-lang="en" data-tip="English">EN</button>
       </div>
-      <button id="cn-search-open" class="cn-icon-btn cn-icon-btn-strong" aria-label="在此科目搜索" title="搜索"></button>
+      <button id="cn-search-open" class="cn-icon-btn cn-icon-btn-strong" aria-label="在此科目搜索" data-tip="搜索"></button>
     </div>
   </header>
 
@@ -48,16 +49,16 @@
 
   <!-- 右下角浮动导航：单手可达的教材/目录、笔记、收藏入口 -->
   <nav id="cn-fab" class="cn-fab" aria-label="快捷导航">
-    <button type="button" id="cn-fab-menu" class="cn-fab-btn" aria-label="打开目录" title="目录">☰</button>
-    <button type="button" id="cn-fab-note" class="cn-fab-btn" aria-label="笔记" title="笔记">✎</button>
-    <button type="button" id="cn-fab-fav" class="cn-fab-btn" aria-label="收藏" title="收藏">☆</button>
+    <button type="button" id="cn-fab-menu" class="cn-fab-btn" aria-label="打开目录" data-tip="目录">☰</button>
+    <button type="button" id="cn-fab-note" class="cn-fab-btn" aria-label="笔记" data-tip="笔记">✎</button>
+    <button type="button" id="cn-fab-fav" class="cn-fab-btn" aria-label="收藏" data-tip="收藏">☆</button>
   </nav>
 
   <div id="cn-note-dialog" class="cn-modal" aria-hidden="true">
     <div class="cn-modal-card" role="dialog" aria-modal="true" aria-label="笔记">
-      <div class="cn-modal-head"><strong id="cn-note-title">笔记</strong><button type="button" id="cn-note-close" class="cn-modal-close" aria-label="关闭">✕</button></div>
+      <div class="cn-modal-head"><strong id="cn-note-title">笔记</strong><button type="button" id="cn-note-close" class="cn-modal-close" aria-label="关闭" data-tip="关闭">✕</button></div>
       <textarea id="cn-note-text" class="cn-note-text" placeholder="写下这一页的笔记…（自动保存）"></textarea>
-      <div class="cn-modal-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary">保存</button></div>
+      <div class="cn-modal-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary" data-tip="保存笔记">保存</button></div>
     </div>
   </div>
 

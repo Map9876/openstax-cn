@@ -33,11 +33,11 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
     <div class="cn-page-head">
       <div class="cn-page-titles"><h2>${escapeHtml(title)}</h2>${chTitle ? `<p class="cn-page-sub">${escapeHtml(page.chapter || '')} · ${escapeHtml(chTitle)}</p>` : ''}</div>
       <div class="cn-page-tools">
-        <button type="button" class="cn-tool-btn" data-note-open="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '笔记' : 'Notes'}" aria-label="${zh ? '笔记' : 'Notes'}">${iconNote()}<span>${zh ? '笔记' : 'Note'}</span></button>
-        <button type="button" class="cn-tool-btn${fav ? ' active' : ''}" data-fav-toggle="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '收藏此页' : 'Bookmark'}" aria-label="${zh ? '收藏此页' : 'Bookmark'}">${iconBookmark(fav)}<span>${fav ? (zh ? '已收藏' : 'Saved') : (zh ? '收藏' : 'Save')}</span></button>
+        <button type="button" class="cn-tool-btn" data-note-open="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '笔记' : 'Notes'}" data-tip="${zh ? '笔记' : 'Notes'}" aria-label="${zh ? '笔记' : 'Notes'}">${iconNote()}<span>${zh ? '笔记' : 'Note'}</span></button>
+        <button type="button" class="cn-tool-btn${fav ? ' active' : ''}" data-fav-toggle="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '收藏此页' : 'Bookmark'}" data-tip="${zh ? '收藏此页' : 'Bookmark'}" aria-label="${zh ? '收藏此页' : 'Bookmark'}">${iconBookmark(fav)}<span>${fav ? (zh ? '已收藏' : 'Saved') : (zh ? '收藏' : 'Save')}</span></button>
       </div>
     </div>
-    <div class="cn-breadcrumb-line"><a href="${page.source_url}" target="_blank" rel="noopener">${uiText(ui, lang, 'source', '查看原版')}</a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button></div>
+    <div class="cn-breadcrumb-line"><a href="${page.source_url}" target="_blank" rel="noopener">${uiText(ui, lang, 'source', '查看原版')}</a><button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" title="${zh ? '在此科目搜索' : 'Search in this book'}" data-tip="${zh ? '在此科目搜索' : 'Search in this book'}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button></div>
     <article class="cn-content" aria-label="${escapeAttr(title)}">${html}</article>
     <nav class="cn-pager">
       ${prev ? `<a href="#${book}/${prev.slug}">← ${prevText}: ${escapeHtml(label(prev))}</a>` : '<span></span>'}

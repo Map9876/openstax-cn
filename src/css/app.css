@@ -5,18 +5,31 @@ html { font-size: 62.5%; }
 body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; color: var(--color-neutral-foreground, #424242); background: #fff; }
 :root { --cn-header-h: 5.6rem; --cn-drawer-w: min(80vw, 34rem); --cn-line: 2px solid #d9d9d9; --cn-link: var(--color-link, #027eb5); }
 * { box-sizing: border-box; }
+/* 所有可点击元素禁用浏览器默认的长按选中蓝底与点击高亮 */
+button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-book-btn, .cn-nav-chip, .cn-lang-toggle button, .cn-drawer-tabs button {
+  -webkit-user-select: none; user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-drag: none;
+}
+/* 长按显示按钮名称（同时兼容触屏与桌面） */
+[data-tip] { position: relative; }
+.cn-tip { position: fixed; z-index: 200; max-width: 80vw; padding: .6rem 1.2rem; border-radius: .5rem; background: rgba(34,36,38,.94); color: #fff; font-size: 1.3rem; line-height: 1.4; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.28); pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .12s ease, transform .12s ease; }
+.cn-tip.show { opacity: 1; transform: translateY(0); }
 
 /* 顶栏：菜单与右侧操作按钮同一视觉权重，语言切换始终可见，绝不被挤出 */
 .cn-header { position: fixed; top: 0; left: 0; right: 0; height: var(--cn-header-h); z-index: 40; display: flex; align-items: center; gap: 1rem; padding: 0 1.2rem; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); width: 100%; max-width: 100vw; overflow: hidden; }
 .cn-header-actions { display: flex; align-items: center; gap: .6rem; flex: none; margin-left: auto; }
-.cn-header .cn-brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.6rem; text-decoration: none; color: #fff; white-space: nowrap; flex: none; }
-.cn-header .cn-brand-mark { display: none; }
-.cn-icon-btn { border: 1px solid rgba(255,255,255,.45); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; width: 4rem; height: 4rem; padding: 0; border-radius: .5rem; font-size: 1.9rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex: none; }
-.cn-icon-btn:hover { background: rgba(255,255,255,.22); border-color: #fff; }
+.cn-header .cn-brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.6rem; text-decoration: none; color: #fff; white-space: nowrap; flex: 0 1 auto; min-width: 0; overflow: hidden; }
+.cn-header .cn-brand-mark { display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: .4rem; background: var(--color-primary-blue-base, #002468); color: #fff; font-size: 1.2rem; font-weight: 700; flex: none; }
+.cn-icon-btn { border: 0; background: var(--color-primary-blue-base, #002468); color: #fff; box-shadow: 0 .2rem .4rem rgba(0,0,0,.2); cursor: pointer; width: 4rem; height: 4rem; padding: 0; border-radius: .5rem; font-size: 1.9rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex: none; }
+.cn-icon-btn:hover { background: #00349b; }
+.cn-icon-btn:active { background: #001a4d; }
 .cn-icon-btn .cn-icon { width: 2rem; height: 2rem; }
-.cn-lang-toggle { display: inline-flex; border: 1px solid rgba(255,255,255,.75); border-radius: .5rem; overflow: hidden; height: 4rem; flex: none; }
-.cn-lang-toggle button { border: 0; background: rgba(255,255,255,.1); color: #fff; padding: 0 1.1rem; font-size: 1.35rem; cursor: pointer; white-space: nowrap; }
-.cn-lang-toggle button.active { background: #fff; color: var(--color-primary-gray-base); font-weight: 700; }
+.cn-lang-toggle { display: inline-flex; border: 0; border-radius: .5rem; overflow: hidden; height: 4rem; flex: none; background: var(--color-primary-blue-base, #002468); box-shadow: 0 .2rem .4rem rgba(0,0,0,.2); }
+.cn-lang-toggle button { border: 0; background: transparent; color: #fff; padding: 0 1.1rem; font-size: 1.35rem; cursor: pointer; white-space: nowrap; }
+.cn-lang-toggle button:hover { background: #00349b; }
+.cn-lang-toggle button.active { background: #fff; color: var(--color-primary-blue-base, #002468); font-weight: 700; }
 
 .cn-drawer-mask { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 45; opacity: 0; pointer-events: none; transition: opacity .18s ease; }
 .cn-drawer-mask.open { opacity: 1; pointer-events: auto; }
@@ -53,7 +66,7 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 
 /* 右下角浮动导航：单手拇指可达，常驻不遮挡正文 */
 .cn-fab { position: fixed; right: 1.6rem; bottom: 1.8rem; z-index: 35; display: flex; flex-direction: column; gap: 1rem; }
-.cn-fab-btn { width: 5.2rem; height: 5.2rem; border: 2px solid rgba(255,255,255,.75); border-radius: 50%; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.25); font-size: 2.2rem; cursor: pointer; display: grid; place-items: center; }
+.cn-fab-btn { width: 5.2rem; height: 5.2rem; border: 3px solid #fff; border-radius: 50%; background: var(--color-primary-blue-base, #002468); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.28); font-size: 2.2rem; cursor: pointer; display: grid; place-items: center; }
 .cn-fab-btn:hover { background: var(--cn-link); }
 .cn-fab-btn.active { background: var(--cn-link); }
 .cn-fab-btn .cn-icon { width: 2.2rem; height: 2.2rem; }
@@ -102,8 +115,8 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 .cn-page-titles h2 { font-size: 2.4rem; line-height: 1.3; margin: 0; }
 .cn-page-sub { margin: .4rem 0 0; font-size: 1.35rem; color: #666; }
 .cn-page-tools { display: flex; gap: .8rem; flex: none; }
-.cn-tool-btn { display: inline-flex; align-items: center; gap: .4rem; height: 3.6rem; padding: 0 1.1rem; border: 2px solid #cfe3f0; border-radius: .5rem; background: #f2f8fc; color: var(--cn-link); font-size: 1.25rem; cursor: pointer; white-space: nowrap; }
-.cn-tool-btn:hover { background: #e3f2fb; }
+.cn-tool-btn { display: inline-flex; align-items: center; gap: .4rem; height: 3.6rem; padding: 0 1.1rem; border: 0; border-radius: .5rem; background: var(--color-primary-blue-base, #002468); color: #fff; box-shadow: 0 .2rem .4rem rgba(0,0,0,.2); font-size: 1.25rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.cn-tool-btn:hover { background: #00349b; }
 .cn-tool-btn.active { background: var(--cn-link); color: #fff; border-color: var(--cn-link); }
 .cn-tool-btn .cn-icon { width: 1.7rem; height: 1.7rem; }
 .cn-book-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; }
@@ -121,26 +134,27 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 
 /* 翻译导航首页：OpenStax REX 风格、紧凑高密度 */
 .cn-nav-wrap { max-width: 118rem; margin: 0 auto; }
-.cn-nav-stats { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 8px; background: var(--color-primary-gray-base, #5e6062); color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 1.05rem; line-height: 1.3; }
-.cn-nav-stats strong { font-size: 1.1rem; }
-.cn-nav-stats em { font-style: normal; font-weight: 700; margin-left: 2px; }
-.cn-nav-links { display: flex; gap: 8px; }
+.cn-nav-stats { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 18px; background: var(--color-primary-gray-base, #5e6062); color: #fff; padding: 10px 14px; border-radius: 4px; font-size: 1.3rem; line-height: 1.5; }
+.cn-nav-stats strong { font-size: 1.5rem; }
+.cn-nav-stats em { font-style: normal; font-weight: 700; margin-left: 4px; }
+.cn-nav-links { display: flex; gap: 14px; }
 .cn-nav-links a { color: #fff; text-decoration: underline; }
-.cn-nav-group { margin-top: 4px; }
-.cn-nav-group h3 { font-size: 1.2rem; margin: 0 0 2px; padding: 1px 8px; background: #f2f2f2; border-left: 3px solid var(--color-primary-gray-base, #5e6062); display: flex; justify-content: space-between; }
+.cn-nav-group { margin-top: 16px; }
+.cn-nav-group h3 { font-size: 1.4rem; margin: 0 0 6px; padding: 5px 8px; background: #f2f2f2; border-left: 4px solid var(--color-primary-gray-base, #5e6062); display: flex; justify-content: space-between; }
 .cn-nav-group h3 span { font-weight: 400; color: #666; }
-.cn-nav-row { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto auto auto; align-items: center; gap: 3px 8px; padding: 2px 8px; border-bottom: var(--cn-line); font-size: 1.25rem; line-height: 1.3; }
+.cn-nav-row { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto auto auto; align-items: center; gap: 8px 10px; padding: 8px 8px; border-bottom: var(--cn-line); font-size: 1.35rem; line-height: 1.4; }
 .cn-nav-row:hover { background: #f7fbfe; }
 .cn-nav-row:not(.is-done) { color: #666; }
 .cn-nav-check { font-weight: 700; color: #2e7d32; text-align: center; }
 .cn-nav-row:not(.is-done) .cn-nav-check { color: #9e9e9e; }
-.cn-nav-title { color: var(--cn-link); text-decoration: none; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.cn-nav-title { color: var(--cn-link); text-decoration: none; font-weight: 600; white-space: nowrap; min-width: 0; }
 .cn-nav-title small { color: #666; font-weight: 400; margin-left: 6px; }
+@media (max-width: 700px) { .cn-nav-title small { display: none; } }
 .cn-nav-subject { font-size: 1.1rem; color: #666; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.cn-nav-count { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
-.cn-nav-bar { display: block; width: 100%; min-width: 28px; height: 6px; background: #e8e8e8; border-radius: 3px; overflow: hidden; }
+.cn-nav-count { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; min-width: 72px; }
+.cn-nav-bar { display: block; width: 72px; height: 6px; background: #e8e8e8; border-radius: 3px; overflow: hidden; }
 .cn-nav-bar i { display: block; height: 100%; background: #4c9b39; }
-.cn-nav-chapters { grid-column: 2 / -1; display: flex; flex-wrap: nowrap; gap: 2px 10px; font-size: 1.05rem; line-height: 1.3; padding: 0 0 1px; overflow-x: auto; scrollbar-width: none; }
+.cn-nav-chapters { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 1.15rem; line-height: 1.4; padding: 2px 0 4px 30px; }
 .cn-nav-chip { color: #424242; text-decoration: none; white-space: nowrap; }
 .cn-nav-chip:hover { color: var(--cn-link); text-decoration: underline; }
 
@@ -158,9 +172,9 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
 
 /* 科目搜索按钮与搜索结果 */
 .cn-icon { display: block; flex: none; vertical-align: middle; }
-.cn-search-book-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; border: 2px solid #bcd9ea; background: #eaf5fc; color: var(--cn-link); border-radius: .5rem; padding: .45rem 1rem; font-size: 1.2rem; font-weight: 600; line-height: 1.4; cursor: pointer; white-space: nowrap; }
+.cn-search-book-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; border: 0; background: var(--color-primary-blue-base, #002468); color: #fff; border-radius: .5rem; padding: .55rem 1.1rem; font-size: 1.25rem; font-weight: 700; line-height: 1.4; cursor: pointer; white-space: nowrap; box-shadow: 0 .2rem .4rem rgba(0,0,0,.18); flex: none; }
 .cn-search-book-btn .cn-icon { width: 1.5rem; height: 1.5rem; }
-.cn-search-book-btn:hover { background: #d8ecf8; border-color: var(--cn-link); }
+.cn-search-book-btn:hover { background: #00349b; }
 .cn-book-row { display: flex; align-items: center; gap: .4rem; border-bottom: var(--cn-line); }
 .cn-book-row .cn-book-item { flex: 1; border-bottom: 0; }
 .cn-hit { background: #d6ecff; color: #005b96; padding: 0 .15rem; border-radius: .2rem; font-weight: 700; }
@@ -182,7 +196,9 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "P
   .cn-icon-btn .cn-icon { width: 1.8rem; height: 1.8rem; }
   .cn-lang-toggle { height: 3.6rem; }
   .cn-lang-toggle button { padding: 0 .8rem; font-size: 1.25rem; }
-  .cn-nav-row { grid-template-columns: 18px minmax(0, 1fr) auto auto auto; }
+  .cn-nav-row { grid-template-columns: 22px minmax(0, 1fr) auto auto auto; }
+  .cn-nav-row > .cn-nav-bar { width: 100%; min-width: 28px; }
+  .cn-header .cn-brand-text { display: none; }
   .cn-content-wrap { padding-right: 0; padding-bottom: 6rem; }
   .cn-fab { right: 1rem; bottom: 1rem; }
   .cn-fab-btn { width: 4.8rem; height: 4.8rem; }

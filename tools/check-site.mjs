@@ -82,11 +82,21 @@ ok('细线加深以减轻视觉疲劳', /--cn-line:\s*2px solid/.test(css));
 ok('viewport 固定可视区防输入法顶起', /interactive-widget=resizes-content/.test(html)
   && /visualViewport/.test(app) && /syncViewport/.test(app));
 ok('根容器禁止横向撑开', /html, body \{[^}]*overflow-x:\s*hidden/.test(css));
-ok('顶栏精简并右上单手可达', !/cn-book-title/.test(html) && !/cn-brand-text/.test(html)
+ok('左上角品牌抬头可回主页且右上单手可达', /cn-brand/.test(html) && /href="#"[^>]*data-tip=/.test(html)
   && /cn-header-actions/.test(html) && /cn-lang-toggle/.test(html));
-ok('首页统计与书行超级紧凑', /\.cn-nav-stats\s*\{[^}]*padding:\s*2px/.test(css)
-  && /\.cn-nav-row\s*\{[^}]*padding:\s*2px/.test(css)
-  && /\.cn-nav-group\s*\{[^}]*margin-top:\s*4px/.test(css));
+ok('首页统计与书行恢复可读间距', /\.cn-nav-stats\s*\{[^}]*padding:\s*10px/.test(css)
+  && /\.cn-nav-row\s*\{[^}]*padding:\s*8px/.test(css)
+  && /\.cn-nav-group\s*\{[^}]*margin-top:\s*16px/.test(css));
+ok('右上按钮实心无细边框（OpenStax 风格）', /\.cn-icon-btn\s*\{[^}]*border:\s*0/.test(css)
+  && /\.cn-lang-toggle\s*\{[^}]*border:\s*0/.test(css)
+  && /--color-primary-blue-base/.test(css)
+  && /\.cn-tool-btn\s*\{[^}]*border:\s*0/.test(css)
+  && /\.cn-search-book-btn\s*\{[^}]*border:\s*0/.test(css));
+ok('所有按钮禁用浏览器默认选中并支持长按提示', /user-select:\s*none/.test(css)
+  && /-webkit-touch-callout:\s*none/.test(css)
+  && /-webkit-tap-highlight-color:\s*transparent/.test(css)
+  && /\.cn-tip/.test(css) && /data-tip/.test(html) && /data-tip/.test(catalogJs)
+  && /pointerdown/.test(app) && /showTip/.test(app));
 ok('笔记弹窗仅留极窄头尾', /\.cn-modal-head\s*\{[^}]*height:\s*3\.2rem/.test(css)
   && /\.cn-modal-foot\s*\{[^}]*height:\s*3\.2rem/.test(css)
   && /\.cn-note-text\s*\{[^}]*flex:\s*1/.test(css));
