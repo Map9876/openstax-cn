@@ -22,15 +22,16 @@ const noteText = $('#cn-note-text');
 const lightbox = $('#cn-lightbox');
 const lightboxImg = $('#cn-lightbox-img');
 const lightboxCaption = $('#cn-lightbox-caption');
-// 浮层始终以布局视口为基准，输入法弹起时只同步 top，不改高度，避免整页上下抖动
+// 抽屉以布局视口为基准；搜索浮窗固定在顶栏下方，不随输入法上下移动
 function syncViewport() {
   const vv = window.visualViewport;
   const top = vv ? vv.offsetTop : 0;
-  for (const el of [overlay, drawer, mask]) {
+  for (const el of [drawer, mask]) {
     if (el) el.style.top = `${top}px`;
   }
 }
-// 长按提示：所有带 data-tip 的按钮/链接按住 320ms 显示名称，同时禁用浏览器默认选中与菜单
+// 长按提示：仅需要解释的操作按钮，气泡固定出现在顶栏正下方，不挡原按钮与圆按钮
+const TIP_SELECTOR = '[data-tip-allow]';
 const tipEl = document.createElement('div');
 tipEl.className = 'cn-tip';
 tipEl.setAttribute('role', 'tooltip');
@@ -52,17 +53,17 @@ function showTip(target) {
   tipEl.textContent = label;
   tipEl.classList.add('show');
   const w = tipEl.offsetWidth || 80;
-  const h = tipEl.offsetHeight || 30;
+  const header = document.querySelector('.cn-header');
+  const top = (header ? header.getBoundingClientRect().bottom : 56) + 4;
   const vv = window.visualViewport;
   const vw = vv ? vv.width : window.innerWidth;
   const leftLimit = vv ? vv.offsetLeft + vw : window.innerWidth;
-  const bottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
   tipEl.style.left = `${Math.max(8, Math.min(leftLimit - w - 8, r.left + r.width / 2 - w / 2))}px`;
-  tipEl.style.top = `${Math.max(8, Math.min(bottom - h - 8, r.top - h - 8))}px`;
+  tipEl.style.top = `${top}px`;
 }
 document.addEventListener('pointerdown', (e) => {
-  const target = e.target.closest('button, a, [role="button"]');
-  if (!target) return;
+  const target = e.target.closest(TIP_SELECTOR);
+  if (!target) { clearTip(); return; }
   tipStartX = e.clientX;
   tipStartY = e.clientY;
   // 不 preventDefault，避免吞掉 click、滚动与键盘焦点
@@ -125,24 +126,21 @@ function currentScope() {
 
 function updateButtonTips(lang) {
   const zh = lang === 'zh';
+  // 只有带 data-tip-allow 的操作按钮才解释；logo、中/EN、目录、搜索等一眼可见的入口不加长按解释
   const tips = {
-    '#cn-menu-btn': zh ? '目录' : 'Menu',
-    '#cn-home-brand': zh ? 'OpenStax-cn 首页' : 'OpenStax-cn Home',
-    '#cn-books-btn': zh ? '教材列表' : 'Books',
-    '#cn-search-open': zh ? '搜索' : 'Search',
-    '#cn-fab-menu': zh ? '目录' : 'Menu',
+    '#cn-fab-fav': zh ? (isFavorite(state.book, state.slug) ? '取消收藏' : '收藏此页') : (isFavorite(state.book, state.slug) ? 'Remove bookmark' : 'Bookmark'),
     '#cn-fab-note': zh ? '笔记' : 'Notes',
-    '#cn-note-close': zh ? '关闭' : 'Close',
     '#cn-note-save': zh ? '保存笔记' : 'Save note',
-    '.cn-lang-toggle button[data-lang="zh"]': zh ? '中文' : 'Chinese',
-    '.cn-lang-toggle button[data-lang="en"]': zh ? 'English' : 'English'
+    '[data-fav-toggle]': zh ? '收藏此页' : 'Bookmark',
+    '[data-note-open]': zh ? '写笔记' : 'Take notes'
   };
   for (const [sel, tip] of Object.entries(tips)) {
-    const el = document.querySelector(sel);
-    if (el) { el.dataset.tip = tip; if (el.tagName === 'BUTTON') el.title = tip; }
+    for (const el of document.querySelectorAll(sel)) {
+      el.dataset.tip = tip;
+      el.setAttribute('data-tip-allow', '');
+      if (el.tagName === 'BUTTON') el.title = tip;
+    }
   }
-  const favBtn = $('#cn-fab-fav');
-  if (favBtn) favBtn.dataset.tip = zh ? (isFavorite(state.book, state.slug) ? '取消收藏' : '收藏此页') : (isFavorite(state.book, state.slug) ? 'Remove bookmark' : 'Bookmark');
 }
 
 function updateSearchText(lang) {
@@ -179,7 +177,6 @@ function updateFloatingButtons() {
   const fav = state.book && state.slug && isFavorite(state.book, state.slug);
   const favBtn = $('#cn-fab-fav');
   favBtn.innerHTML = iconStar(!!fav, '收藏');
-  favBtn.dataset.tip = fav ? (i18n.getLang() === 'zh' ? '取消收藏' : '取消收藏') : (i18n.getLang() === 'zh' ? '收藏此页' : 'Bookmark');
   favBtn.classList.toggle('active', !!fav);
   const noteBtn = $('#cn-fab-note');
   noteBtn.innerHTML = iconNote('笔记');
@@ -444,3 +441,4 @@ window.addEventListener('hashchange', () => {
   await loadRoute();
   preloadIndex(state.book || 'biology-2e', state.registry);
 })();
+

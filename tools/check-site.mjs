@@ -83,8 +83,17 @@ ok('viewport 固定可视区防输入法顶起', /interactive-widget=overlays-co
   && /visualViewport/.test(app) && /syncViewport/.test(app)
   && /el\.style\.top = `\$\{top\}px`/.test(app));
 ok('根容器禁止横向撑开', /html, body \{[^}]*overflow-x:\s*hidden/.test(css));
-ok('左上角品牌抬头可回主页且右上单手可达', /cn-brand/.test(html) && /href="#"[^>]*data-tip=/.test(html)
+ok('左上角品牌抬头可回主页且右上单手可达', /cn-brand/.test(html) && /href="#"[^>]*aria-label=/.test(html)
   && /cn-header-actions/.test(html) && /cn-lang-toggle/.test(html));
+ok('顶栏与常用入口不做长按解释，提示气泡落在顶栏下方', !/cn-header[^>]*data-tip-allow/.test(html)
+  && !/data-tip-allow/.test(html.split('<div class="cn-header-actions"')[0])
+  && /TIP_SELECTOR/.test(app) && /header\.getBoundingClientRect\(\)\.bottom/.test(app)
+  && /\.cn-tip[^}]*border-radius:\s*0 0/.test(css)
+  && !/for \(const el of \[overlay, drawer, mask\]\)/.test(app));
+ok('首页书行严格分列不重叠，正文与笔记宽度均衡', /\.cn-nav-row\s*\{[^}]*grid-template-columns:\s*22px minmax\(0, 1fr\) auto 72px auto/.test(css)
+  && /\.cn-nav-title\s*\{[^}]*text-overflow:\s*ellipsis/.test(css)
+  && /\.cn-content-wrap\s*\{[^}]*max-width:\s*92rem/.test(css)
+  && /\.cn-note-panel\s*\{[^}]*width:\s*min\(32vw, 38rem\)/.test(css));
 ok('首页统计与书行恢复可读间距', /\.cn-nav-stats\s*\{[^}]*padding:\s*10px/.test(css)
   && /\.cn-nav-row\s*\{[^}]*padding:\s*8px/.test(css)
   && /\.cn-nav-group\s*\{[^}]*margin-top:\s*16px/.test(css));
@@ -97,10 +106,10 @@ ok('按钮配色与 OpenStax REX 原版一致（灰底透明白描边 + 浅蓝�
 ok('图片按容器自适应不撑破页面', /\.cn-content figure img[^}]*max-width:\s*100%[^}]*width:\s*auto/.test(css)
   && /\.cn-content\s+\.os-figure\s*,\s*\.cn-content figure\s*\{[^}]*display:\s*block/.test(css)
   && /\.cn-content \[data-type=\"media\"\] img/.test(css));
-ok('所有按钮禁用浏览器默认选中并支持长按提示', /user-select:\s*none/.test(css)
+ok('所有按钮禁用浏览器默认选中，仅必要按钮支持长按提示', /user-select:\s*none/.test(css)
   && /-webkit-touch-callout:\s*none/.test(css)
   && /-webkit-tap-highlight-color:\s*transparent/.test(css)
-  && /\.cn-tip/.test(css) && /data-tip/.test(html) && /data-tip/.test(catalogJs)
+  && /\.cn-tip/.test(css) && /data-tip-allow/.test(html) && /data-tip-allow/.test(readerJs)
   && /pointerdown/.test(app) && /showTip/.test(app));
 ok('笔记为侧边停靠面板，正文与笔记同时可见', /cn-note-panel/.test(html)
   && /\.cn-note-panel\s*\{[^}]*position:\s*fixed/.test(css)

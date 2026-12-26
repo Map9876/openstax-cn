@@ -9,15 +9,15 @@
 </head>
 <body>
   <header class="cn-header">
-    <button id="cn-menu-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="打开目录" data-tip="目录">☰</button>
-    <a id="cn-home-brand" class="cn-brand" href="#" title="OpenStax-cn 首页" data-tip="OpenStax-cn 首页"><img class="cn-brand-logo" src="src/assets/openstax-logo.svg" alt="OpenStax-cn" width="142" height="33"><span class="cn-brand-text">中文化</span></a>
+    <button id="cn-menu-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="打开目录">☰</button>
+    <a id="cn-home-brand" class="cn-brand" href="#" aria-label="OpenStax-cn 首页"><img class="cn-brand-logo" src="src/assets/openstax-logo.svg" alt="OpenStax-cn" width="142" height="33"><span class="cn-brand-text">中文化</span></a>
     <div class="cn-header-actions">
-      <button id="cn-books-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="教材列表" data-tip="教材列表"></button>
+      <button id="cn-books-btn" class="cn-icon-btn cn-icon-btn-strong" aria-label="教材列表"></button>
       <div class="cn-lang-toggle" role="group" aria-label="语言切换">
-        <button type="button" data-lang="zh" class="active" data-tip="中文">中</button>
-        <button type="button" data-lang="en" data-tip="English">EN</button>
+        <button type="button" data-lang="zh" class="active" aria-label="中文">中</button>
+        <button type="button" data-lang="en" aria-label="English">EN</button>
       </div>
-      <button id="cn-search-open" class="cn-icon-btn cn-icon-btn-strong" aria-label="在此科目搜索" data-tip="搜索"></button>
+      <button id="cn-search-open" class="cn-icon-btn cn-icon-btn-strong" aria-label="在此科目搜索"></button>
     </div>
   </header>
 
@@ -49,21 +49,21 @@
 
   <!-- 右下角浮动导航：单手可达的教材/目录、笔记、收藏入口 -->
   <nav id="cn-fab" class="cn-fab" aria-label="快捷导航">
-    <button type="button" id="cn-fab-menu" class="cn-fab-btn" aria-label="打开目录" data-tip="目录">☰</button>
-    <button type="button" id="cn-fab-note" class="cn-fab-btn" aria-label="笔记" data-tip="笔记">✎</button>
-    <button type="button" id="cn-fab-fav" class="cn-fab-btn" aria-label="收藏" data-tip="收藏">☆</button>
+    <button type="button" id="cn-fab-menu" class="cn-fab-btn" aria-label="打开目录">☰</button>
+    <button type="button" id="cn-fab-note" class="cn-fab-btn" aria-label="笔记" data-tip-allow>✎</button>
+    <button type="button" id="cn-fab-fav" class="cn-fab-btn" aria-label="收藏" data-tip-allow>☆</button>
   </nav>
 
   <!-- 右侧停靠笔记面板：与正文并排，记笔记时始终可见原文 -->
   <aside id="cn-note-panel" class="cn-note-panel" aria-hidden="true" aria-label="笔记">
-    <div class="cn-note-head"><strong id="cn-note-title">笔记</strong><button type="button" id="cn-note-close" class="cn-note-close" aria-label="关闭笔记" data-tip="关闭笔记">✕</button></div>
+    <div class="cn-note-head"><strong id="cn-note-title">笔记</strong><button type="button" id="cn-note-close" class="cn-note-close" aria-label="关闭笔记">✕</button></div>
     <textarea id="cn-note-text" class="cn-note-text" placeholder="写下这一页的笔记…（自动保存）"></textarea>
-    <div class="cn-note-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary" data-tip="保存笔记">保存</button></div>
+    <div class="cn-note-foot"><span id="cn-note-status" class="cn-meta"></span><button type="button" id="cn-note-save" class="cn-btn-primary" data-tip-allow>保存</button></div>
   </aside>
 
   <!-- 点击图片悬浮放大：不跳转页面，纯白背景展示原图 -->
   <div id="cn-lightbox" class="cn-lightbox" aria-hidden="true" role="dialog" aria-label="图片放大">
-    <button type="button" id="cn-lightbox-close" class="cn-lightbox-close" aria-label="关闭" data-tip="关闭">✕</button>
+    <button type="button" id="cn-lightbox-close" class="cn-lightbox-close" aria-label="关闭">✕</button>
     <img id="cn-lightbox-img" class="cn-lightbox-img" alt="">
     <p id="cn-lightbox-caption" class="cn-lightbox-caption"></p>
   </div>
