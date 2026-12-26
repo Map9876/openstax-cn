@@ -23,16 +23,16 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
 .cn-header { position: fixed; top: 0; left: 0; right: 0; height: var(--cn-header-h); z-index: 40; display: flex; align-items: center; gap: 1rem; padding: 0 1.2rem; background: var(--color-primary-gray-base, #5e6062); color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); width: 100%; max-width: 100vw; overflow: hidden; }
 .cn-header-actions { display: flex; align-items: center; gap: .6rem; flex: none; margin-left: auto; }
 .cn-header .cn-brand { display: flex; align-items: center; gap: .5rem; font-weight: 700; font-size: 1.4rem; text-decoration: none; color: #fff; white-space: nowrap; flex: 0 1 auto; min-width: 0; overflow: hidden; }
-.cn-header .cn-brand-logo { display: block; width: 9.6rem; height: 4.6rem; max-width: 100%; object-fit: cover; object-position: left center; background: #fff; border-radius: .3rem; padding: .3rem .4rem; }
+.cn-header .cn-brand-logo { display: block; width: 12.9rem; height: 3rem; max-width: 100%; object-fit: contain; object-position: left center; background: #fff; border-radius: .3rem; padding: .2rem .4rem; }
 .cn-header .cn-brand-text { color: #fff; opacity: .9; }
 .cn-lang-toggle button, .cn-header .cn-brand, .cn-header .cn-brand-text { -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
-.cn-icon-btn { border: 1px solid rgba(255,255,255,.45); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; width: 4rem; height: 4rem; padding: 0; border-radius: .5rem; font-size: 1.9rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex: none; }
-.cn-icon-btn:hover { background: rgba(255,255,255,.22); border-color: #fff; }
-.cn-icon-btn:active { background: rgba(255,255,255,.3); }
+.cn-icon-btn { border: 0; background: rgba(255,255,255,.22); color: #fff; cursor: pointer; width: 4rem; height: 4rem; padding: 0; border-radius: .5rem; font-size: 1.9rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; flex: none; }
+.cn-icon-btn:hover { background: rgba(255,255,255,.36); }
+.cn-icon-btn:active { background: rgba(255,255,255,.46); }
 .cn-icon-btn .cn-icon { width: 2rem; height: 2rem; }
-.cn-lang-toggle { display: inline-flex; border: 1px solid rgba(255,255,255,.75); border-radius: .5rem; overflow: hidden; height: 4rem; flex: none; }
-.cn-lang-toggle button { border: 0; background: rgba(255,255,255,.1); color: #fff; padding: 0 1.1rem; font-size: 1.35rem; cursor: pointer; white-space: nowrap; }
-.cn-lang-toggle button:hover { background: rgba(255,255,255,.22); }
+.cn-lang-toggle { display: inline-flex; border: 0; border-radius: .5rem; overflow: hidden; height: 4rem; flex: none; background: rgba(255,255,255,.22); }
+.cn-lang-toggle button { border: 0; background: transparent; color: #fff; padding: 0 1.1rem; font-size: 1.35rem; cursor: pointer; white-space: nowrap; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
+.cn-lang-toggle button:hover { background: rgba(255,255,255,.36); }
 .cn-lang-toggle button.active { background: #fff; color: var(--color-primary-gray-base); font-weight: 700; }
 
 .cn-drawer-mask { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 45; opacity: 0; pointer-events: none; transition: opacity .18s ease; }
@@ -112,11 +112,11 @@ body.cn-note-open .cn-fab { right: calc(min(32vw, 38rem) + 1rem); }
 .cn-content .os-figure .image-button-wrapper, .cn-content figure .image-button-wrapper { display: block; max-width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
 .cn-content img { filter: none; }
 .cn-content .os-figure img, .cn-content figure img, .cn-content [data-type="media"] img { cursor: zoom-in; }
-.cn-lightbox { position: fixed; inset: 0; z-index: 80; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; padding: 3rem 2rem 2rem; background: #fff; opacity: 0; pointer-events: none; transition: opacity .15s ease; }
+.cn-lightbox { position: fixed; inset: 0; z-index: 80; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1rem; padding: calc(var(--cn-header-h) + 1.2rem) 2rem 2rem; background: rgba(255,255,255,.98); overflow-y: auto; opacity: 0; pointer-events: none; transition: opacity .15s ease; }
 .cn-lightbox.open { opacity: 1; pointer-events: auto; }
-.cn-lightbox-img { max-width: 96vw; max-height: 82vh; width: auto; height: auto; object-fit: contain; filter: none; background: #fff; }
-.cn-lightbox-caption { margin: 0; max-width: 90vw; max-height: 10vh; overflow-y: auto; text-align: center; font-size: 1.35rem; line-height: 1.5; color: #424242; }
-.cn-lightbox-close { position: fixed; top: 1.2rem; right: 1.6rem; width: 4.2rem; height: 4.2rem; border: 0; border-radius: 50%; background: var(--color-primary-gray-base, #5e6062); color: #fff; font-size: 2rem; cursor: pointer; }
+.cn-lightbox-img { display: block; max-width: min(96vw, 120rem); width: auto; max-height: none; height: auto; object-fit: contain; filter: none; background: #fff; }
+.cn-lightbox-caption { margin: 0; max-width: 90vw; text-align: center; font-size: 1.35rem; line-height: 1.5; color: #424242; }
+.cn-lightbox-close { position: fixed; top: 1rem; right: 1.6rem; width: 4.2rem; height: 4.2rem; border: 0; border-radius: 50%; background: var(--color-primary-gray-base, #5e6062); color: #fff; font-size: 2rem; cursor: pointer; }
 .cn-content .os-caption-container { display: block; max-width: 100%; }
 .cn-content .os-caption-container { font-size: 1.35rem; color: #424242; margin-top: .8rem; }
 .cn-content .os-title-label, .cn-content .os-number { font-weight: 700; }
@@ -137,6 +137,7 @@ body.cn-note-open .cn-fab { right: calc(min(32vw, 38rem) + 1rem); }
 .cn-breadcrumb-line { display: flex; align-items: center; gap: .6rem; font-size: 1.25rem; margin-bottom: .6rem; flex-wrap: wrap; }
 .cn-breadcrumb-line a { color: var(--cn-link); }
 .cn-crumb-sep { color: #999; }
+.cn-crumb-chapter { font-weight: 600; color: #424242; }
 .cn-page-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 .8rem; flex-wrap: wrap; }
 .cn-page-titles { display: flex; align-items: baseline; gap: .8rem; flex-wrap: wrap; min-width: 0; }
 .cn-page-titles h2 { font-size: 2.2rem; line-height: 1.25; margin: 0; }
@@ -234,7 +235,7 @@ body.cn-note-open .cn-fab { right: calc(min(32vw, 38rem) + 1rem); }
   .cn-icon-btn .cn-icon { width: 1.8rem; height: 1.8rem; }
   .cn-lang-toggle { height: 3.6rem; }
   .cn-lang-toggle button { padding: 0 .7rem; font-size: 1.25rem; }
-  .cn-header .cn-brand-logo { width: 8.8rem; height: 4rem; }
+  .cn-header .cn-brand-logo { width: 11.5rem; height: 2.8rem; }
   .cn-header .cn-brand-text { display: none; }
   .cn-content-wrap { padding: 0 .4rem 6rem; }
   .cn-fab { right: 1rem; bottom: 1rem; }

@@ -88,8 +88,9 @@ export function renderChapterOrBook(toc, registry, book, ui, lang, nav) {
   // 教材首页直接列出章节，章节是并列结构，不做多层嵌套
   const list = chapters.map((c) => {
     const label = chapterTitle(c, lang, nav, book);
-    const first = c.slug || (toc?.pages || []).find((p) => p.chapter === c.number && /-introduction$/.test(p.slug))?.slug;
-    return `<p><a href="#${book}/${first || ''}">${escapeHtml(c.number)} ${escapeHtml(label)}</a></p>`;
+    const first = (toc?.pages || []).find((p) => p.chapter === c.number && /-introduction$/.test(p.slug))?.slug
+      || (toc?.pages || []).find((p) => p.chapter === c.number)?.slug || c.slug || '';
+    return `<p><a href="#${book}/${first || ''}">${escapeHtml(c.number)} · ${escapeHtml(label)}</a></p>`;
   }).join('');
   const searchBtn = `<button type="button" class="cn-search-book-btn" data-search-book="${escapeAttr(book)}" title="${zh ? '在此科目搜索' : 'Search in this book'}" aria-label="${zh ? '在此科目搜索' : 'Search in this book'}">${iconSearch()}<span>${zh ? '在此科目搜索' : 'Search in this book'}</span></button>`;
   return `<div class="cn-content-wrap"><div class="cn-book-head"><h2>${escapeHtml(title)}</h2>${searchBtn}</div><div class="cn-chapter-list">${list}</div></div>`;

@@ -19,7 +19,8 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
   const chTitle = chapterTitle({ number: page.chapter, title: page.chapter_title }, lang, nav, book);
   const fav = isFavorite(book, slug);
   // 不采用多级文件夹式面包屑：首页 → 学科，章节名作为页面副标题
-  const crumb = `<a href="#">${zh ? '首页' : 'Home'}</a><span class="cn-crumb-sep">›</span><a href="#${book}">${escapeHtml(bTitle)}</a>`;
+  const chNum = page.chapter ? `${escapeHtml(page.chapter)} · ` : '';
+  const crumb = `<a href="#">${zh ? '首页' : 'Home'}</a><span class="cn-crumb-sep">›</span><a href="#${book}">${escapeHtml(bTitle)}</a>${chTitle ? `<span class="cn-crumb-sep">›</span><span class="cn-crumb-chapter">${chNum}${escapeHtml(chTitle)}</span>` : ''}`;
   const html = renderBlocks(page, lang);
   const pages = toc?.pages || [];
   const idx = pages.findIndex((x) => x.slug === slug);
@@ -31,7 +32,7 @@ export function renderPage({ page, toc, slug, registry, book, ui, lang, nav }) {
   return `<div class="cn-content-wrap">
     <div class="cn-breadcrumb-line">${crumb}</div>
     <div class="cn-page-head">
-      <div class="cn-page-titles"><h2>${escapeHtml(title)}</h2>${chTitle ? `<p class="cn-page-sub">${escapeHtml(chTitle)}</p>` : ''}</div>
+      <div class="cn-page-titles"><h2>${escapeHtml(title)}</h2></div>
       <div class="cn-page-tools">
         <button type="button" class="cn-tool-btn" data-note-open="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '笔记' : 'Notes'}" aria-label="${zh ? '笔记' : 'Notes'}">${iconNote()}<span>${zh ? '笔记' : 'Note'}</span></button>
         <button type="button" class="cn-tool-btn${fav ? ' active' : ''}" data-fav-toggle="${escapeAttr(book)}/${escapeAttr(slug)}" title="${zh ? '收藏此页' : 'Bookmark'}" data-tip-allow aria-label="${zh ? '收藏此页' : 'Bookmark'}">${iconBookmark(fav)}<span>${fav ? (zh ? '已收藏' : 'Saved') : (zh ? '收藏' : 'Save')}</span></button>

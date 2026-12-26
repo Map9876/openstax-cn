@@ -6,6 +6,7 @@ import { updateToggle, bindUi } from '../modules/ui.js';
 import { searchBook, renderSearchResults, highlightBlock, preloadIndex } from '../modules/search.js';
 import { iconSearch, iconBook, iconStar, iconNote } from '../modules/icons.js';
 import { saveNote, getNote, toggleFavorite, isFavorite } from '../modules/userdata.js';
+import { prepareFigure, showFigureLightbox } from '../modules/figures.js';
 
 const state = { registry: null, catalog: null, nav: null, book: null, slug: null, query: '', block: '', toc: null, page: null, ui: null, view: null, search: null };
 const $ = (s) => document.querySelector(s);
@@ -205,18 +206,33 @@ async function loadRoute() {
   }
   if (!state.book) return renderHomeView();
   const layers = getLayers(state.registry);
-  try {
-    state.toc = await loadJson(tocPath(layers, state.book));
-    state.page = state.slug ? await loadJson(pagePath(layers, state.book, state.slug)) : null;
-    if (state.page) {
-      const translation = await loadJson(translationPath(layers, state.book, state.slug));
-      mergePageTranslations(state.page, translation);
-    }
-  } catch (e) {
+  try { state.toc = await loadJson(tocPath(layers, state.book)); }
+  catch (e) {
     state.toc = null; state.page = null;
     main.innerHTML = `<div class="cn-content-wrap"><h2>未找到内容</h2><p>${cleanText(e.message)}</p></div>`;
     return;
   }
+  // 章节锚点（如 #physics/1-what-is-physics）是 TOC 的章容器，不是页面 JSON；
+  // 自动定位到该章首页面（导言），避免 404。
+  if (state.slug && state.toc.by_slug?.[state.slug]?.kind === 'chapter') {
+    const intro = (state.toc.pages || []).find((p) => p.chapter === state.toc.by_slug[state.slug].chapter && /-introduction$/.test(p.slug))
+      || (state.toc.pages || []).find((p) => p.chapter === state.toc.by_slug[state.slug].chapter);
+    if (intro) {
+      state.slug = intro.slug;
+      location.replace(`#${state.book}/${intro.slug}${state.query ? '?' + state.query : ''}`);
+    }
+  }
+  if (state.slug) {
+    try {
+      state.page = await loadJson(pagePath(layers, state.book, state.slug));
+      const translation = await loadJson(translationPath(layers, state.book, state.slug));
+      mergePageTranslations(state.page, translation);
+    } catch (e) {
+      state.page = null;
+      main.innerHTML = `<div class="cn-content-wrap"><h2>未找到内容</h2><p>${cleanText(e.message)}</p></div>`;
+      return;
+    }
+  } else state.page = null;
   render();
   renderDrawerView();
 }
@@ -372,12 +388,26 @@ function closeLightbox() {
   lightbox.classList.remove('open');
   lightbox.setAttribute('aria-hidden', 'true');
   lightboxImg.removeAttribute('src');
+  lightboxCaption.textContent = '';
 }
 $('#cn-lightbox-close').addEventListener('click', closeLightbox);
 lightbox.addEventListener('click', (e) => { if (e.target === lightbox || e.target === lightboxImg || e.target === lightboxCaption) closeLightbox(); });
 document.addEventListener('click', (e) => {
+  if (lightbox.classList.contains('open')) return;
+  const link = e.target.closest('.cn-content a[href*="#"]');
+  if (link) {
+    const href = link.getAttribute('href') || '';
+    if (/^(?:[a-z0-9-]+\/)?[^#]*#/.test(href)) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      prepareFigure(state.book, link, state.slug)
+        .then((res) => { if (res) showFigureLightbox(lightbox, res, i18n.getLang()); })
+        .catch(() => {});
+      return;
+    }
+  }
   const img = e.target.closest('.cn-content img, .image-button-wrapper img');
-  if (img && !lightbox.classList.contains('open')) { e.preventDefault(); openLightbox(img); }
+  if (img) { e.preventDefault(); openLightbox(img); }
 });
 
 $('#cn-note-close').addEventListener('click', closeNoteDialog);

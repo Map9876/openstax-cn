@@ -97,9 +97,9 @@ ok('首页书行严格分列不重叠，正文与笔记宽度均衡', /\.cn-nav-
 ok('首页统计与书行恢复可读间距', /\.cn-nav-stats\s*\{[^}]*padding:\s*10px/.test(css)
   && /\.cn-nav-row\s*\{[^}]*padding:\s*8px/.test(css)
   && /\.cn-nav-group\s*\{[^}]*margin-top:\s*16px/.test(css));
-ok('按钮配色与 OpenStax REX 原版一致（灰底透明白描边 + 浅蓝工具按钮）', /\.cn-icon-btn\s*\{[^}]*border:\s*1px solid rgba\(255,255,255,\.45\)/.test(css)
-  && /\.cn-icon-btn\s*\{[^}]*background:\s*rgba\(255,255,255,\.08\)/.test(css)
-  && /\.cn-lang-toggle\s*\{[^}]*border:\s*1px solid rgba\(255,255,255,\.75\)/.test(css)
+ok('按钮配色与 OpenStax REX 原版一致（无边框灰底对比 + 浅蓝工具按钮）', /\.cn-icon-btn\s*\{[^}]*border:\s*0/.test(css)
+  && /\.cn-icon-btn\s*\{[^}]*background:\s*rgba\(255,255,255,\.22\)/.test(css)
+  && /\.cn-lang-toggle\s*\{[^}]*border:\s*0/.test(css)
   && /\.cn-fab-btn\s*\{[^}]*background:\s*var\(--color-primary-gray-base/.test(css)
   && /\.cn-tool-btn\s*\{[^}]*background:\s*#f2f8fc/.test(css)
   && /\.cn-search-book-btn\s*\{[^}]*background:\s*#eaf5fc/.test(css));
@@ -128,10 +128,17 @@ ok('收藏/重渲染不跳回搜索结果或段落', /scrollSemantic/.test(app)
 // 图片真实地址修复与悬浮放大
 ok('图片地址统一到 OpenStax 当前归档 CDN', /IMAGE_ARCHIVE = '20260604\.144757'/.test(renderJs)
   && /normalizeImageSrc/.test(renderJs) && /enSrcs\[k\+\+\]/.test(renderJs));
-ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*#fff/.test(css)
+ok('点击图片悬浮放大且不加灰度', /cn-lightbox/.test(html) && /\.cn-lightbox\s*\{[^}]*background:\s*rgba\(255,255,255,\.98\)/.test(css)
   && /\.cn-content img\s*\{\s*filter:\s*none/.test(css)
-  && /openLightbox/.test(app) && /closeLightbox/.test(app));
+  && /openLightbox/.test(app) && /closeLightbox/.test(app)
+  && /prepareFigure/.test(app) && /showFigureLightbox/.test(app)
+  && /\.cn-lightbox\s*\{[^}]*justify-content:\s*flex-start/.test(css));
 ok('顶栏使用 OpenStax 官方 logo 且右下角按钮无描边', /cn-brand-logo/.test(html)
   && /\.cn-fab-btn\s*\{[^}]*border:\s*0/.test(css));
 ok('页面工具条单行紧凑', /\.cn-page-head\s*\{[^}]*align-items:\s*center/.test(css)
   && /\.cn-page-links/.test(css) && /cn-page-links/.test(readerJs));
+
+ok('figure 静态索引与章节页防 404', fs.existsSync('tools/build-figure-index.mjs')
+  && fs.existsSync('data/i18n/figures/physics.json')
+  && /by_slug\?\.\[state\.slug\]\?\.kind === 'chapter'/.test(app)
+  && /cn-crumb-chapter/.test(readerJs) && /chapterSlug/.test(catalogJs));
