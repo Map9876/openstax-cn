@@ -153,7 +153,7 @@ ok('页面工具条单行紧凑', /\.cn-page-head\s*\{[^}]*align-items:\s*center
 
 ok('figure 静态索引与章节页防 404', fs.existsSync('tools/build-figure-index.mjs')
   && fs.existsSync('data/i18n/figures/physics.json')
-  && /by_slug\?\.\[state\.slug\]\?\.kind === 'chapter'/.test(app)
+  && /resolveChapterRoute\(state\.book, state\.slug, state\.routes\)/.test(app)
   && /cn-crumb-chapter/.test(readerJs) && /chapterSlug/.test(catalogJs));
 
 // 正文链接路由归一与图注回退
