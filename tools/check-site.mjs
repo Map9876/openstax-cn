@@ -216,9 +216,16 @@ ok('首页隐藏已翻译进度，点 ? 才显示', /cn-progress-panel/.test(cat
   && /data-progress-toggle/.test(app)
   && /removeAttribute\('hidden'\)/.test(app)
   && /\.cn-progress-panel\[hidden\]\s*\{[^}]*display:\s*none/.test(css));
-ok('首页科目快捷跳转三行可左右滑动', /cn-subject-strip/.test(catalogJs)
+ok('首页学科胶囊三行可左右滑且点击滚到主页下方分组', /cn-subject-strip/.test(catalogJs)
   && /SUBJECT_ORDER/.test(catalogJs)
-  && /grid-template-rows:\s*repeat\(3,/.test(css)
+  && /SUBJECT_ANCHOR/.test(catalogJs)
+  && /data-subject-jump/.test(catalogJs)
+  && /cn-group-p0/.test(catalogJs) && /cn-group-other/.test(catalogJs) && /cn-group-pending/.test(catalogJs)
+  && /grid-template-rows:\s*repeat\(3,\s*3\.4rem\)/.test(css)
+  && /\.cn-subject-pill\s*\{[^}]*border-radius:\s*999px/.test(css)
+  && /\.cn-subject-pill\s*\{[^}]*font-size:\s*1\.4rem/.test(css)
   && /\.cn-subject-pages\s*\{[^}]*overflow-x:\s*auto/.test(css)
-  && /\.cn-subject-pages\s*\{[^}]*scrollbar-width:\s*none/.test(css)
-  && /scroll-snap-type:\s*x mandatory/.test(css));
+  && /scroll-snap-type:\s*x mandatory/.test(css)
+  && /data-subject-jump/.test(app) && /scrollIntoView/.test(app)
+  && /\.cn-nav-group\s*\{[^}]*scroll-margin-top/.test(css)
+  && /\.cn-subject-pill\s*\{[^}]*font-size:\s*1\.2rem/.test(css));

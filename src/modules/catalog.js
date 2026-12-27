@@ -45,7 +45,7 @@ function bookRow(book, catalog, lang, checked, nav) {
   </div>`;
 }
 
-// 学科中文名：首页快捷导航按学科归类，物化生优先展示
+// 学科中文名：首页胶囊入口按学科归类，物化生优先展示
 const SUBJECT_ZH = {
   '生物': '生物', '化学': '化学', '物理': '物理',
   'Math': '数学', 'Science': '科学', 'Computer Science': '计算机科学',
@@ -54,14 +54,21 @@ const SUBJECT_ZH = {
   'Matemáticas': '数学（西语）', 'Ciencia': '科学（西语）'
 };
 const SUBJECT_ORDER = ['物理', '化学', '生物', '数学', '科学', '计算机科学', '社会科学', '商科', '护理', '大学适应', '人文', '其他', '数学（西语）', '科学（西语）'];
+const SUBJECT_ANCHOR = {
+  '物理': 'cn-group-p0', '化学': 'cn-group-p0', '生物': 'cn-group-p0',
+  '数学': 'cn-group-other', '科学': 'cn-group-other', '计算机科学': 'cn-group-other',
+  '社会科学': 'cn-group-other', '商科': 'cn-group-other', '护理': 'cn-group-other',
+  '大学适应': 'cn-group-other', '人文': 'cn-group-other', '其他': 'cn-group-other',
+  '数学（西语）': 'cn-group-pending', '科学（西语）': 'cn-group-pending'
+};
 
 function subjectName(subject, lang) {
   if (lang !== 'zh') return subject || 'Other';
   return SUBJECT_ZH[subject] || subject || '其他';
 }
 
-// 首页三行小字可左右滑动的科目快捷跳转：占高与原来的已翻译进度条相当，不改首屏布局
-function subjectStrip(books, lang) {
+// 首页胶囊式学科快捷跳转：三行可左右滑，点击滚到主页下方对应教材分组，不离开首页
+function subjectCapsules(books, lang) {
   const zh = lang === 'zh';
   const groups = new Map();
   for (const b of books) {
@@ -69,21 +76,21 @@ function subjectStrip(books, lang) {
     if (!groups.has(name)) groups.set(name, []);
     groups.get(name).push(b);
   }
-  const order = zh ? [...SUBJECT_ORDER.filter((s) => groups.has(s)), ...[...groups.keys()].filter((s) => !SUBJECT_ORDER.includes(s))]
+  const order = zh
+    ? [...SUBJECT_ORDER.filter((s) => groups.has(s)), ...[...groups.keys()].filter((s) => !SUBJECT_ORDER.includes(s))]
     : [...groups.keys()].sort((a, b) => a.localeCompare(b));
-  // 每学科生成 3 个直达入口（物化生优先中间 3 项，首屏直接可见）
-  // 按 3 行一组切成多页，每页由三行小字组成，可左右滑动切换
-  const all = [...order].flatMap((name) => {
-    const list = groups.get(name);
-    const picks = [list.find((b) => b.translated_pages > 0) || list[0], list[1] || list[0], list[2] || list[0]];
-    return picks.map((b) => `<a class="cn-subject-pill" href="#${b.slug}" title="${escapeAttr(bookTitle(b, lang))}">${escapeHtml(bookTitle(b, lang))}</a>`);
+  const all = order.map((name) => {
+    const anchor = SUBJECT_ANCHOR[name] || 'cn-group-p0';
+    const count = groups.get(name).length;
+    const label = `${name} · ${count}`;
+    return `<a class="cn-subject-pill" href="#${anchor}" data-subject-jump title="${escapeAttr(label)}">${escapeHtml(label)}</a>`;
   });
   const pages = [];
   for (let i = 0; i < all.length; i += 9) pages.push(all.slice(i, i + 9));
   const tracks = pages.map((p, i) => `<div class="cn-subject-page${i === 0 ? ' active' : ''}">${p.join('')}</div>`).join('');
   return `<div class="cn-subject-strip" role="navigation" aria-label="${zh ? '科目快捷跳转' : 'Subject quick jump'}">
     <div class="cn-subject-pages">${tracks}</div>
-    <div class="cn-subject-dots">${pages.map((_, i) => `<span class="cn-subject-dot${i === 0 ? ' active' : ''}"></span>`).join('')}</div>
+    <div class="cn-subject-dots">${pages.map((_, i) => `<span class="cn-subject-dot${i === 0 ? ' active' : ''}" data-subject-page="${i}"></span>`).join('')}</div>
   </div>`;
 }
 
@@ -118,18 +125,18 @@ export function renderHome(registry, ui, lang, catalog, nav) {
     .sort((a, b) => b.translated_pages - a.translated_pages);
   const pendingSorted = [...pending].sort((a, b) => a.subject.localeCompare(b.subject) || b.page_count - a.page_count);
 
-  const group = (title, list, checked) => list.length
-    ? `<section class="cn-nav-group"><h3>${title} <span>${list.length}</span></h3>${list.map((b) => bookRow(b, catalog, lang, checked, nav)).join('')}</section>`
+  const group = (id, title, list, checked) => list.length
+    ? `<section id="${id}" class="cn-nav-group"><h3>${title} <span>${list.length}</span></h3>${list.map((b) => bookRow(b, catalog, lang, checked, nav)).join('')}</section>`
     : '';
 
   const question = `<button type="button" class="cn-progress-toggle" data-progress-toggle aria-expanded="false" aria-controls="cn-progress-panel" title="${zh ? '查看已翻译进度' : 'Show translation progress'}" aria-label="${zh ? '查看已翻译进度' : 'Show translation progress'}">?</button>`;
 
   return `<div class="cn-nav-wrap">
-    <div class="cn-subject-bar">${subjectStrip(books, lang)}${question}</div>
+    <div class="cn-subject-bar">${subjectCapsules(books, lang)}${question}</div>
     ${statsPanel(registry, lang).replace('class="cn-progress-panel"', 'id="cn-progress-panel" class="cn-progress-panel"')}
-    ${group(zh ? '✓ 已翻译 · 物理 / 化学 / 生物（优先）' : '✓ Translated · Physics / Chemistry / Biology (priority)', p0, true)}
-    ${group(zh ? '✓ 已翻译 · 其他教材' : '✓ Translated · Other Books', otherDone, true)}
-    ${group(zh ? '☐ 待翻译' : '☐ Pending', pendingSorted, false)}
+    ${group('cn-group-p0', zh ? '✓ 已翻译 · 物理 / 化学 / 生物（优先）' : '✓ Translated · Physics / Chemistry / Biology (priority)', p0, true)}
+    ${group('cn-group-other', zh ? '✓ 已翻译 · 其他教材' : '✓ Translated · Other Books', otherDone, true)}
+    ${group('cn-group-pending', zh ? '☐ 待翻译' : '☐ Pending', pendingSorted, false)}
   </div>`;
 }
 

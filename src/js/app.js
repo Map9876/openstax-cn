@@ -93,7 +93,16 @@ document.addEventListener('click', (e) => {
   const dot = e.target.closest('.cn-subject-dot');
   if (dot) {
     const pages = dot.closest('.cn-subject-strip')?.querySelector('.cn-subject-pages');
-    if (pages) pages.scrollTo({ left: [...dot.parentElement.children].indexOf(dot) * pages.clientWidth, behavior: 'smooth' });
+    if (pages) pages.scrollTo({ left: Number(dot.dataset.subjectPage || 0) * pages.clientWidth, behavior: 'smooth' });
+    return;
+  }
+  const jump = e.target.closest('[data-subject-jump]');
+  if (jump) {
+    const target = document.getElementById(jump.getAttribute('href')?.slice(1) || '');
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
     return;
   }
   const toggle = e.target.closest('[data-progress-toggle]');
