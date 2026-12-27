@@ -7,6 +7,7 @@ import { searchBook, renderSearchResults, highlightBlock, preloadIndex } from '.
 import { iconSearch, iconBook, iconStar, iconNote } from '../modules/icons.js';
 import { saveNote, getNote, toggleFavorite, isFavorite } from '../modules/userdata.js';
 import { prepareFigureSync, prepareFigure, showFigureLightbox, resolveImageCaption, figureEntryById } from '../modules/figures.js';
+import { bindScrollbar } from '../modules/scrollbar.js';
 
 const state = { registry: null, catalog: null, nav: null, book: null, slug: null, query: '', block: '', fig: '', toc: null, page: null, ui: null, view: null, search: null, routes: null };
 const $ = (s) => document.querySelector(s);
@@ -80,6 +81,31 @@ document.addEventListener('pointermove', (e) => {
 document.addEventListener('pointerleave', clearTip);
 window.addEventListener('blur', clearTip);
 document.addEventListener('scroll', clearTip, { passive: true });
+document.addEventListener('scroll', (e) => {
+  const pages = e.target?.classList?.contains('cn-subject-pages') ? e.target : null;
+  if (!pages) return;
+  const idx = Math.round(pages.scrollLeft / Math.max(1, pages.clientWidth));
+  const dots = pages.parentElement.querySelectorAll('.cn-subject-dot');
+  dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+}, { passive: true, capture: true });
+
+document.addEventListener('click', (e) => {
+  const dot = e.target.closest('.cn-subject-dot');
+  if (dot) {
+    const pages = dot.closest('.cn-subject-strip')?.querySelector('.cn-subject-pages');
+    if (pages) pages.scrollTo({ left: [...dot.parentElement.children].indexOf(dot) * pages.clientWidth, behavior: 'smooth' });
+    return;
+  }
+  const toggle = e.target.closest('[data-progress-toggle]');
+  if (!toggle) return;
+  const panel = document.getElementById('cn-progress-panel');
+  if (!panel) return;
+  const open = panel.hasAttribute('hidden');
+  if (open) panel.removeAttribute('hidden'); else panel.setAttribute('hidden', '');
+  toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  document.dispatchEvent(new Event('cn:content-change'));
+});
+
 document.addEventListener('contextmenu', (e) => {
   if (e.target.closest('button, a, [role="button"]')) e.preventDefault();
 });
@@ -201,6 +227,7 @@ async function loadRoute() {
   if (state.book === 'site') {
     state.toc = null; state.page = null; state.view = 'site';
     main.innerHTML = renderSiteDirectory(state.catalog, state.registry, i18n.getLang(), state.nav);
+    document.dispatchEvent(new Event('cn:content-change'));
     renderDrawerView();
     updateFloatingButtons();
     return;
@@ -214,6 +241,7 @@ async function loadRoute() {
   catch (e) {
     state.toc = null; state.page = null;
     main.innerHTML = `<div class="cn-content-wrap"><h2>未找到内容</h2><p>${cleanText(e.message)}</p></div>`;
+    document.dispatchEvent(new Event('cn:content-change'));
     return;
   }
   // 章节锚点（如 #physics/1-what-is-physics）是 TOC 的章容器，不是页面 JSON；
@@ -258,6 +286,7 @@ function preloadAdjacentPages() {
 function renderHomeView() {
   state.view = 'home'; state.toc = null; state.page = null;
   main.innerHTML = renderHome(state.registry, state.ui, i18n.getLang(), state.catalog, state.nav);
+  document.dispatchEvent(new Event('cn:content-change'));
   renderDrawerView();
   updateFloatingButtons();
 }
@@ -278,6 +307,7 @@ function render() {
     : 'OpenStax-cn · 开放教材中文化';
   if (state.view === 'search') {
     main.innerHTML = renderSearchResults(state.search || { book: state.book || '', query: state.query, hits: [], lang, registry: state.registry });
+    document.dispatchEvent(new Event('cn:content-change'));
     window.scrollTo({ top: scrollY, behavior: 'instant' });
     return;
   }
@@ -286,6 +316,7 @@ function render() {
   const b = state.registry.books.find((x) => x.slug === state.book);
   if (!state.page) {
     main.innerHTML = renderChapterOrBook(state.toc, state.registry, state.book, state.ui, lang, state.nav);
+    document.dispatchEvent(new Event('cn:content-change'));
     updateFloatingButtons();
     if (scrollSemantic === 'route') window.scrollTo({ top: scrollY, behavior: 'instant' });
     return;
@@ -294,6 +325,7 @@ function render() {
     page: state.page, toc: state.toc, slug: state.slug,
     registry: state.registry, book: state.book, ui: state.ui, lang, nav: state.nav
   });
+  document.dispatchEvent(new Event('cn:content-change'));
   updateFloatingButtons();
   if (state.fig && scrollSemantic === 'route') {
     const entry = figureEntryById(state.book, state.fig, state.slug);
@@ -319,6 +351,7 @@ async function renderSearchView() {
   const lang = i18n.getLang();
   const book = state.book || defaultScope();
   main.innerHTML = `<div class="cn-search-wrap"><div class="cn-search-head"><h2>${lang === 'zh' ? '正在搜索' : 'Searching'}…</h2></div><p class="cn-meta">${bookTitle(state.registry.books.find((x) => x.slug === book), lang)} · “${cleanText(state.query)}”</p></div>`;
+  document.dispatchEvent(new Event('cn:content-change'));
   renderDrawerView();
   try {
     const hits = await searchBook(book, state.query);
@@ -373,6 +406,8 @@ function saveCurrentNote() {
   $('#cn-note-status').textContent = i18n.getLang() === 'zh' ? '已自动保存' : 'Saved';
   renderDrawerView();
 }
+
+const scrollbar = bindScrollbar();
 
 uiApi = bindUi({
   drawer, mask,
@@ -540,6 +575,7 @@ window.addEventListener('hashchange', () => {
   try { state.nav = await loadJson('data/i18n/nav.zh.json'); } catch { state.nav = null; }
   state.ui = await loadJson('data/i18n/ui.json');
   await loadRoute();
+  scrollbar.refresh();
   preloadIndex(state.book || 'biology-2e', state.registry);
 })();
 

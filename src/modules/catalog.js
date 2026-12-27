@@ -45,12 +45,70 @@ function bookRow(book, catalog, lang, checked, nav) {
   </div>`;
 }
 
-export function renderHome(registry, ui, lang, catalog, nav) {
+// 学科中文名：首页快捷导航按学科归类，物化生优先展示
+const SUBJECT_ZH = {
+  '生物': '生物', '化学': '化学', '物理': '物理',
+  'Math': '数学', 'Science': '科学', 'Computer Science': '计算机科学',
+  'Social Sciences': '社会科学', 'Business': '商科', 'Nursing': '护理',
+  'College Success': '大学适应', 'Humanities': '人文', 'Other': '其他',
+  'Matemáticas': '数学（西语）', 'Ciencia': '科学（西语）'
+};
+const SUBJECT_ORDER = ['物理', '化学', '生物', '数学', '科学', '计算机科学', '社会科学', '商科', '护理', '大学适应', '人文', '其他', '数学（西语）', '科学（西语）'];
+
+function subjectName(subject, lang) {
+  if (lang !== 'zh') return subject || 'Other';
+  return SUBJECT_ZH[subject] || subject || '其他';
+}
+
+// 首页三行小字可左右滑动的科目快捷跳转：占高与原来的已翻译进度条相当，不改首屏布局
+function subjectStrip(books, lang) {
+  const zh = lang === 'zh';
+  const groups = new Map();
+  for (const b of books) {
+    const name = subjectName(b.subject, lang);
+    if (!groups.has(name)) groups.set(name, []);
+    groups.get(name).push(b);
+  }
+  const order = zh ? [...SUBJECT_ORDER.filter((s) => groups.has(s)), ...[...groups.keys()].filter((s) => !SUBJECT_ORDER.includes(s))]
+    : [...groups.keys()].sort((a, b) => a.localeCompare(b));
+  // 每学科生成 3 个直达入口（物化生优先中间 3 项，首屏直接可见）
+  // 按 3 行一组切成多页，每页由三行小字组成，可左右滑动切换
+  const all = [...order].flatMap((name) => {
+    const list = groups.get(name);
+    const picks = [list.find((b) => b.translated_pages > 0) || list[0], list[1] || list[0], list[2] || list[0]];
+    return picks.map((b) => `<a class="cn-subject-pill" href="#${b.slug}" title="${escapeAttr(bookTitle(b, lang))}">${escapeHtml(bookTitle(b, lang))}</a>`);
+  });
+  const pages = [];
+  for (let i = 0; i < all.length; i += 9) pages.push(all.slice(i, i + 9));
+  const tracks = pages.map((p, i) => `<div class="cn-subject-page${i === 0 ? ' active' : ''}">${p.join('')}</div>`).join('');
+  return `<div class="cn-subject-strip" role="navigation" aria-label="${zh ? '科目快捷跳转' : 'Subject quick jump'}">
+    <div class="cn-subject-pages">${tracks}</div>
+    <div class="cn-subject-dots">${pages.map((_, i) => `<span class="cn-subject-dot${i === 0 ? ' active' : ''}"></span>`).join('')}</div>
+  </div>`;
+}
+
+// 已翻译进度为隐藏信息：默认收起，点旁边 ? 才展开
+function statsPanel(registry, lang) {
   const zh = lang === 'zh';
   const books = registry?.books || [];
   const totalPages = books.reduce((n, b) => n + (b.page_count || 0), 0);
   const translated = books.reduce((n, b) => n + (b.translated_pages || 0), 0);
   const pct = totalPages ? ((translated / totalPages) * 100).toFixed(1) : '0.0';
+  const done = books.filter((b) => b.translated_pages >= b.page_count && b.page_count > 0);
+  const partial = books.filter((b) => b.translated_pages > 0 && b.translated_pages < b.page_count);
+  const pending = books.filter((b) => !b.translated_pages);
+  return `<section class="cn-progress-panel" hidden>
+    <div class="cn-nav-stats">
+      <div><strong>${translated}</strong> / ${totalPages} ${zh ? '页已中文化' : 'pages translated'} <em>${pct}%</em></div>
+      <div><strong>${done.length}</strong> ${zh ? '本全译' : 'complete'} · <strong>${partial.length}</strong> ${zh ? '本进行中' : 'in progress'} · <strong>${pending.length}</strong> ${zh ? '本待译' : 'pending'}</div>
+      <div class="cn-nav-links"><a href="#site">${zh ? '全站目录 →' : 'Site Directory →'}</a><a href="https://cnb.cool/kfc50/OpenStax-cn/" target="_blank" rel="noopener">CNB</a><a href="https://map9876.github.io/openstax-cn/" target="_blank" rel="noopener">GitHub Pages</a></div>
+    </div>
+  </section>`;
+}
+
+export function renderHome(registry, ui, lang, catalog, nav) {
+  const zh = lang === 'zh';
+  const books = registry?.books || [];
   const done = books.filter((b) => b.translated_pages >= b.page_count && b.page_count > 0);
   const partial = books.filter((b) => b.translated_pages > 0 && b.translated_pages < b.page_count);
   const pending = books.filter((b) => !b.translated_pages);
@@ -60,18 +118,15 @@ export function renderHome(registry, ui, lang, catalog, nav) {
     .sort((a, b) => b.translated_pages - a.translated_pages);
   const pendingSorted = [...pending].sort((a, b) => a.subject.localeCompare(b.subject) || b.page_count - a.page_count);
 
-  const stats = `<div class="cn-nav-stats">
-    <div><strong>${translated}</strong> / ${totalPages} ${zh ? '页已中文化' : 'pages translated'} <em>${pct}%</em></div>
-    <div><strong>${done.length}</strong> ${zh ? '本全译' : 'complete'} · <strong>${partial.length}</strong> ${zh ? '本进行中' : 'in progress'} · <strong>${pending.length}</strong> ${zh ? '本待译' : 'pending'}</div>
-    <div class="cn-nav-links"><a href="#site">${zh ? '全站目录 →' : 'Site Directory →'}</a><a href="https://cnb.cool/kfc50/OpenStax-cn/" target="_blank" rel="noopener">CNB</a><a href="https://map9876.github.io/openstax-cn/" target="_blank" rel="noopener">GitHub Pages</a></div>
-  </div>`;
-
   const group = (title, list, checked) => list.length
     ? `<section class="cn-nav-group"><h3>${title} <span>${list.length}</span></h3>${list.map((b) => bookRow(b, catalog, lang, checked, nav)).join('')}</section>`
     : '';
 
+  const question = `<button type="button" class="cn-progress-toggle" data-progress-toggle aria-expanded="false" aria-controls="cn-progress-panel" title="${zh ? '查看已翻译进度' : 'Show translation progress'}" aria-label="${zh ? '查看已翻译进度' : 'Show translation progress'}">?</button>`;
+
   return `<div class="cn-nav-wrap">
-    ${stats}
+    <div class="cn-subject-bar">${subjectStrip(books, lang)}${question}</div>
+    ${statsPanel(registry, lang).replace('class="cn-progress-panel"', 'id="cn-progress-panel" class="cn-progress-panel"')}
     ${group(zh ? '✓ 已翻译 · 物理 / 化学 / 生物（优先）' : '✓ Translated · Physics / Chemistry / Biology (priority)', p0, true)}
     ${group(zh ? '✓ 已翻译 · 其他教材' : '✓ Translated · Other Books', otherDone, true)}
     ${group(zh ? '☐ 待翻译' : '☐ Pending', pendingSorted, false)}

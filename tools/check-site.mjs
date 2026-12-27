@@ -8,6 +8,7 @@ const html = read('index.html');
 const app = read('src/js/app.js');
 const render = read('src/js/render.js');
 const i18n = read('src/js/i18n.js');
+const scrollbarJs = read('src/modules/scrollbar.js');
 const css = read('src/css/app.css');
 const reg = JSON.parse(read('data/registry/books.json'));
 
@@ -199,3 +200,25 @@ ok('章容器路由与正文 href 兼容层不抛错', (() => {
     && /resolveChapterRoute\(state\.book, state\.slug, state\.routes\)/.test(app)
     && /pages\.find\(\(p\) => p\.startsWith\(prefix \+ '-'\)\)/.test(d);
 })());
+
+// 右侧拖动滚条 + 首页科目快捷跳转 / 隐藏进度
+ok('右侧半透明宽矩形拖动滚条', /cn-scrollbar/.test(html + scrollbarJs)
+  && /cn-scrollbar-thumb/.test(html + scrollbarJs)
+  && /setPointerCapture/.test(scrollbarJs)
+  && /window\.scrollTo/.test(scrollbarJs)
+  && /\.cn-scrollbar-thumb\s*\{[^}]*width:\s*22px/.test(css)
+  && /\.cn-scrollbar-thumb\s*\{[^}]*background:\s*rgba\(/.test(css)
+  && /bindScrollbar\(\)/.test(app));
+ok('首页隐藏已翻译进度，点 ? 才显示', /cn-progress-panel/.test(catalogJs)
+  && /hidden/.test(catalogJs)
+  && /data-progress-toggle/.test(catalogJs)
+  && /aria-label="\$\{zh \? '查看已翻译进度'/.test(catalogJs)
+  && /data-progress-toggle/.test(app)
+  && /removeAttribute\('hidden'\)/.test(app)
+  && /\.cn-progress-panel\[hidden\]\s*\{[^}]*display:\s*none/.test(css));
+ok('首页科目快捷跳转三行可左右滑动', /cn-subject-strip/.test(catalogJs)
+  && /SUBJECT_ORDER/.test(catalogJs)
+  && /grid-template-rows:\s*repeat\(3,/.test(css)
+  && /\.cn-subject-pages\s*\{[^}]*overflow-x:\s*auto/.test(css)
+  && /\.cn-subject-pages\s*\{[^}]*scrollbar-width:\s*none/.test(css)
+  && /scroll-snap-type:\s*x mandatory/.test(css));
