@@ -67,7 +67,7 @@ function subjectName(subject, lang) {
   return SUBJECT_ZH[subject] || subject || '其他';
 }
 
-// 首页胶囊式学科快捷跳转：三行可左右滑，点击滚到主页下方对应教材分组，不离开首页
+// 首页胶囊式学科快捷跳转：交错错落、全宽通栏、自由滑动滑多少移多少
 function subjectCapsules(books, lang) {
   const zh = lang === 'zh';
   const groups = new Map();
@@ -85,12 +85,11 @@ function subjectCapsules(books, lang) {
     const label = `${name} · ${count}`;
     return `<a class="cn-subject-pill" href="#${anchor}" data-subject-jump title="${escapeAttr(label)}">${escapeHtml(label)}</a>`;
   });
-  const pages = [];
-  for (let i = 0; i < all.length; i += 9) pages.push(all.slice(i, i + 9));
-  const tracks = pages.map((p, i) => `<div class="cn-subject-page${i === 0 ? ' active' : ''}">${p.join('')}</div>`).join('');
+  const rows = [[], [], []];
+  all.forEach((pill, i) => rows[i % 3].push(pill));
+  // 三行交错错落，每行独立连续横滑；滑多少移多少，胶囊按文字自然宽度不裁切
   return `<div class="cn-subject-strip" role="navigation" aria-label="${zh ? '科目快捷跳转' : 'Subject quick jump'}">
-    <div class="cn-subject-pages">${tracks}</div>
-    <div class="cn-subject-dots">${pages.map((_, i) => `<span class="cn-subject-dot${i === 0 ? ' active' : ''}" data-subject-page="${i}"></span>`).join('')}</div>
+    <div class="cn-subject-pages">${rows.map((lane) => `<div class="cn-subject-lane">${lane.join('')}</div>`).join('')}</div>
   </div>`;
 }
 

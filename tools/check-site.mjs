@@ -86,10 +86,11 @@ ok('viewport 固定可视区防输入法顶起', /interactive-widget=overlays-co
 ok('根容器禁止横向撑开', /html, body \{[^}]*overflow-x:\s*hidden/.test(css));
 ok('左上角品牌抬头可回主页且右上单手可达', /cn-brand/.test(html) && /href="#"[^>]*aria-label=/.test(html)
   && /cn-header-actions/.test(html) && /cn-lang-toggle/.test(html));
-ok('顶栏与常用入口不做长按解释，提示气泡落在顶栏下方', !/cn-header[^>]*data-tip-allow/.test(html)
+ok('顶栏与常用入口不做长按解释，碳基气泡自适应换行且落在顶栏下方', !/cn-header[^>]*data-tip-allow/.test(html)
   && !/data-tip-allow/.test(html.split('<div class="cn-header-actions"')[0])
   && /TIP_SELECTOR/.test(app) && /header\.getBoundingClientRect\(\)\.bottom/.test(app)
-  && /\.cn-tip[^}]*border-radius:\s*0 0/.test(css)
+  && /\.cn-tip[^}]*white-space:\s*normal/.test(css)
+  && /\.cn-tip[^}]*width:\s*max-content/.test(css)
   && !/for \(const el of \[overlay, drawer, mask\]\)/.test(app));
 ok('首页书行标题独占一行、元数据第二行，正文与笔记宽度均衡', /\.cn-nav-row\s*\{[^}]*grid-template-columns:\s*22px minmax\(0, 1fr\) auto/.test(css)
   && /\.cn-nav-title\s*\{[^}]*grid-column:\s*2 \/ -1;\s*grid-row:\s*1/.test(css)
@@ -216,16 +217,25 @@ ok('首页隐藏已翻译进度，点 ? 才显示', /cn-progress-panel/.test(cat
   && /data-progress-toggle/.test(app)
   && /removeAttribute\('hidden'\)/.test(app)
   && /\.cn-progress-panel\[hidden\]\s*\{[^}]*display:\s*none/.test(css));
-ok('首页学科胶囊三行可左右滑且点击滚到主页下方分组', /cn-subject-strip/.test(catalogJs)
+ok('首页交错胶囊三行全宽自由横滑且点击滚到主页下方分组', /cn-subject-strip/.test(catalogJs)
   && /SUBJECT_ORDER/.test(catalogJs)
   && /SUBJECT_ANCHOR/.test(catalogJs)
+  && /cn-subject-lane/.test(catalogJs)
   && /data-subject-jump/.test(catalogJs)
   && /cn-group-p0/.test(catalogJs) && /cn-group-other/.test(catalogJs) && /cn-group-pending/.test(catalogJs)
-  && /grid-template-rows:\s*repeat\(3,\s*3\.4rem\)/.test(css)
   && /\.cn-subject-pill\s*\{[^}]*border-radius:\s*999px/.test(css)
   && /\.cn-subject-pill\s*\{[^}]*font-size:\s*1\.4rem/.test(css)
   && /\.cn-subject-pages\s*\{[^}]*overflow-x:\s*auto/.test(css)
-  && /scroll-snap-type:\s*x mandatory/.test(css)
+  && /scroll-snap-type:\s*none/.test(css)
+  && /\.cn-subject-lane:nth-child\(2\)/.test(css)
   && /data-subject-jump/.test(app) && /scrollIntoView/.test(app)
   && /\.cn-nav-group\s*\{[^}]*scroll-margin-top/.test(css)
   && /\.cn-subject-pill\s*\{[^}]*font-size:\s*1\.2rem/.test(css));
+ok('表格按 OpenStax REX 原站全宽网格与边框渲染', /\.cn-content \.cn-block table\s*\{[^}]*width:\s*100%/.test(css)
+  && /border-collapse:\s*collapse/.test(css)
+  && /table thead > tr > th[^}]*border:\s*\.2rem solid #ddd/.test(css)
+  && /table tbody > tr > td[^}]*border:\s*\.1rem solid #ddd/.test(css)
+  && /\.os-table-title/.test(css));
+ok('MathML/LaTeX 公式由 MathJax 排版且中文缺式自动补齐', /MathJax/.test(html) && /typesetMath/.test(app)
+  && fs.existsSync('src/vendor/mathjax/tex-mml-chtml.js')
+  && /<math\\b/.test(renderJs) && /enMath/.test(renderJs));

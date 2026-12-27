@@ -16,7 +16,8 @@ button, a, [role="button"], .cn-fab-btn, .cn-icon-btn, .cn-tool-btn, .cn-search-
 /* 长按显示按钮名称（同时兼容触屏与桌面） */
 [data-tip] { position: relative; }
 /* 长按气泡：固定在顶栏下方，不遮挡按钮或右下角圆按钮 */
-.cn-tip { position: fixed; left: -9999px; top: -9999px; z-index: 200; max-width: 80vw; padding: .5rem 1rem; border-radius: 0 0 .5rem .5rem; background: rgba(34,36,38,.94); color: #fff; font-size: 1.25rem; line-height: 1.35; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.28); pointer-events: none; display: none; }
+/* 碳基气泡：交错 adaptive 卡片，不强制等宽、不强制单行，长文可换行显示完整 */
+.cn-tip { position: fixed; left: -9999px; top: -9999px; z-index: 200; width: max-content; max-width: min(88vw, 42rem); padding: .7rem 1.2rem; border-radius: .8rem; background: rgba(34,36,38,.94); color: #fff; font-size: 1.3rem; line-height: 1.45; font-weight: 500; white-space: normal; overflow-wrap: anywhere; text-align: left; box-shadow: 0 6px 20px rgba(0,0,0,.26); pointer-events: none; display: none; }
 .cn-tip.show { display: block; }
 
 /* 顶栏：logo 放大裁切（左右占位不变），菜单/目录/搜索/中英切换常驻可见 */
@@ -266,24 +267,50 @@ body.cn-note-open .cn-fab { right: calc(min(32vw, 38rem) + 1rem); }
 .cn-scrollbar-thumb:hover, .cn-scrollbar.is-dragging .cn-scrollbar-thumb { background: rgba(94, 96, 98, .62); }
 .cn-scrollbar.is-dragging .cn-scrollbar-thumb { cursor: grabbing; }
 
-/* 首页学科胶囊快捷跳转：三行、适中大小、可左右滑，点击滚到主页下方对应分组 */
+/* 首页学科胶囊快捷跳转：全宽交错三行胶囊、自由滑动，点击滚到主页下方对应分组 */
 .cn-subject-bar { display: flex; align-items: center; gap: 8px; background: var(--color-primary-gray-base, #5e6062); color: #fff; padding: 8px 10px; border-radius: 4px; margin-bottom: 10px; }
-.cn-subject-bar .cn-subject-pages { max-width: 62rem; margin: 0 auto; }
+.cn-subject-bar .cn-subject-pages { width: 100%; max-width: none; margin: 0; }
 .cn-subject-strip { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 3px; }
-.cn-subject-pages { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.cn-subject-pages { display: flex; overflow-x: auto; scroll-snap-type: none; -webkit-overflow-scrolling: touch; scrollbar-width: none; overscroll-behavior-x: contain; }
 .cn-subject-pages::-webkit-scrollbar { display: none; }
-.cn-subject-page { flex: 0 0 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(3, 3.4rem); gap: 5px 8px; scroll-snap-align: start; }
-.cn-subject-pill { display: inline-flex; align-items: center; justify-content: center; min-width: 0; padding: 0 1.4rem; border: 1px solid rgba(255,255,255,.48); border-radius: 999px; background: rgba(255,255,255,.16); color: #fff; font-size: 1.4rem; line-height: 1.4; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-decoration: none; }
-.cn-subject-pill:hover { background: rgba(255,255,255,.3); border-color: #fff; }
-.cn-subject-dots { display: flex; justify-content: center; gap: 5px; }
-.cn-subject-dot { width: 5px; height: 3px; border-radius: 2px; background: rgba(255,255,255,.35); cursor: pointer; }
-.cn-subject-dot.active { background: #fff; }
+.cn-subject-pill { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-width: 0; max-width: 100%; padding: 0 1.6rem; height: 3.4rem; border: 1px solid rgba(255,255,255,.48); border-radius: 999px; background: rgba(255,255,255,.16); color: #fff; font-size: 1.4rem; line-height: 1.35; font-weight: 500; white-space: nowrap; text-decoration: none; }
+.cn-subject-pill:nth-child(3n + 2), .cn-subject-pill:nth-child(5n) { height: 3.8rem; background: rgba(255,255,255,.22); font-weight: 600; }
+.cn-subject-pill:hover { background: rgba(255,255,255,.34); border-color: #fff; }
+/* 通栏交错卡片条：三行不强制等宽，滑多少移多少，不吸附、不裁切 */
+.cn-subject-pages { display: flex; flex-direction: column; gap: 4px; padding: 2px 0; }
+.cn-subject-lane { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; width: max-content; min-width: calc(100% + 18rem); padding-right: 2rem; }
+.cn-subject-lane:nth-child(2) { padding-left: 1.6rem; }
+.cn-subject-lane:nth-child(3) { padding-left: .8rem; }
+/* 正文表格：按 OpenStax REX 原站边框与全宽排布，不塌缩成窄列 */
+.cn-content .cn-block table { width: 100%; max-width: 100%; border-collapse: collapse; border-spacing: 0; table-layout: auto; margin: 0; font-size: 1.5rem; line-height: 1.5; }
+.cn-content .cn-block table thead > tr > th, .cn-content .cn-block table thead > tr > td { padding: .5em 1em; border: .2rem solid #ddd; font-weight: 700; text-align: left; }
+.cn-content .cn-block table tbody > tr > td, .cn-content .cn-block table tfoot > tr > td, .cn-content .cn-block table tfoot > tr > th { padding: .5em 1em; border: .1rem solid #ddd; vertical-align: middle; text-align: left; }
+.cn-content .cn-block table [data-align="center"] { text-align: center; }
+.cn-content .cn-block table [data-align="right"] { text-align: right; }
+.cn-content .cn-block table [data-valign="top"] { vertical-align: top; }
+.cn-content .cn-block table tr { border-bottom: .1rem solid #ddd; }
+.cn-content .cn-block .os-table { overflow-x: auto; margin: 2rem 0; }
+.cn-content .cn-block .os-table-title { padding-bottom: 1em; font-weight: 700; text-align: center; }
+.cn-content .cn-block .os-table table { margin: 0; }
+.cn-content .cn-block .top-titled { margin-top: 2rem; }
+/* 原生 MathML 排版：行内公式不撑破行高，块级公式居中可横滚 */
+.cn-content math { font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", serif; font-size: 1.05em; white-space: nowrap; }
+.cn-content math[display="block"], .cn-content .os-math-display math { display: block; margin: 1.2rem auto; overflow-x: auto; text-align: center; }
+.cn-content .os-math-in-para { display: inline; }
+.cn-content mfrac { min-height: 1.6em; }
+.cn-content mtable { font-size: .92em; }
+.cn-content annotation, .cn-content annotation-xml { display: none; }
+/* 化学/物理公式容器防溢出 */
+.cn-content .cn-block { overflow-wrap: anywhere; }
+.cn-content .cn-block table { overflow-wrap: normal; }
+
+
 .cn-progress-toggle { flex: none; width: 3rem; height: 3rem; align-self: center; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: rgba(255,255,255,.16); color: #fff; font-size: 1.5rem; font-weight: 700; line-height: 1; cursor: pointer; padding: 0; }
 .cn-progress-toggle:hover, .cn-progress-toggle[aria-expanded="true"] { background: #fff; color: var(--color-primary-gray-base, #5e6062); }
 .cn-progress-panel { margin-bottom: 10px; }
 .cn-progress-panel[hidden] { display: none; }
 @media (max-width: 700px) {
-  .cn-subject-page { grid-template-rows: repeat(3, 3.1rem); gap: 4px 5px; }
-  .cn-subject-pill { font-size: 1.2rem; padding: 0 .8rem; }
+  .cn-subject-pill { height: 3.1rem; font-size: 1.2rem; padding: 0 1rem; }
+  .cn-subject-pill:nth-child(3n + 2), .cn-subject-pill:nth-child(5n) { height: 3.4rem; }
   .cn-progress-toggle { width: 2.8rem; height: 2.8rem; font-size: 1.4rem; }
 }

@@ -8,6 +8,7 @@ import { iconSearch, iconBook, iconStar, iconNote } from '../modules/icons.js';
 import { saveNote, getNote, toggleFavorite, isFavorite } from '../modules/userdata.js';
 import { prepareFigureSync, prepareFigure, showFigureLightbox, resolveImageCaption, figureEntryById } from '../modules/figures.js';
 import { bindScrollbar } from '../modules/scrollbar.js';
+import { typesetMath } from '../modules/math.js';
 
 const state = { registry: null, catalog: null, nav: null, book: null, slug: null, query: '', block: '', fig: '', toc: null, page: null, ui: null, view: null, search: null, routes: null };
 const $ = (s) => document.querySelector(s);
@@ -53,15 +54,21 @@ function showTip(target) {
   if (!label) return;
   const r = target.getBoundingClientRect();
   tipEl.textContent = label;
+  tipEl.classList.remove('show');
+  // 先显示再取真实宽度，转为多行气泡，避免超长文案被裁切
+  tipEl.style.left = '0px';
+  tipEl.style.top = '0px';
   tipEl.classList.add('show');
-  const w = tipEl.offsetWidth || 80;
-  const header = document.querySelector('.cn-header');
-  const top = (header ? header.getBoundingClientRect().bottom : 56) + 4;
   const vv = window.visualViewport;
   const vw = vv ? vv.width : window.innerWidth;
   const leftLimit = vv ? vv.offsetLeft + vw : window.innerWidth;
-  tipEl.style.left = `${Math.max(8, Math.min(leftLimit - w - 8, r.left + r.width / 2 - w / 2))}px`;
-  tipEl.style.top = `${top}px`;
+  const w = tipEl.offsetWidth || 80;
+  const h = tipEl.offsetHeight || 30;
+  const header = document.querySelector('.cn-header');
+  const top = (header ? header.getBoundingClientRect().bottom : 56) + 4;
+  const left = Math.max(8, Math.min(leftLimit - w - 8, r.left + r.width / 2 - w / 2));
+  tipEl.style.left = `${left}px`;
+  tipEl.style.top = `${Math.min(top, (vv ? vv.offsetTop + vv.height : window.innerHeight) - h - 8)}px`;
 }
 document.addEventListener('pointerdown', (e) => {
   const target = e.target.closest(TIP_SELECTOR);
@@ -334,6 +341,7 @@ function render() {
     page: state.page, toc: state.toc, slug: state.slug,
     registry: state.registry, book: state.book, ui: state.ui, lang, nav: state.nav
   });
+  typesetMath(main);
   document.dispatchEvent(new Event('cn:content-change'));
   updateFloatingButtons();
   if (state.fig && scrollSemantic === 'route') {
@@ -585,6 +593,7 @@ window.addEventListener('hashchange', () => {
   state.ui = await loadJson('data/i18n/ui.json');
   await loadRoute();
   scrollbar.refresh();
+  typesetMath(main);
   preloadIndex(state.book || 'biology-2e', state.registry);
 })();
 
