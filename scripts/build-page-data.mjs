@@ -16,7 +16,7 @@ if (pageStart < 0) { console.error('no [data-type=page] found'); process.exit(1)
 let body = raw.slice(raw.indexOf('>', pageStart) + 1, raw.indexOf('</main>', pageStart)).trim();
 // Mask quoted attribute values so stray '<' inside alt text cannot corrupt tag splitting.
 const attrMask = new Map();
-body = body.replace(/="([^"]*)"/g, (_, v) => `="${v.trim().replace(/"/g, '&quot;')}"`);
+body = body.replace(/="([^"]*)"/g, (_, v) => `="${v.trim().replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}"`);
 while ((body.match(/<div\b/g) || []).length > (body.match(/<\/div>/g) || []).length) body += '</div>';
 body = (body.match(/<\/?div\b/g) || []).length ? body.slice(body.indexOf('<div')) : body;
 if (body.startsWith('<div data-dynamic-style=')) {
