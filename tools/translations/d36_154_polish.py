@@ -1,0 +1,102 @@
+# -*- coding: utf-8 -*-
+"""D36-154: clause-level Chinese smoothing & punctuation normalization."""
+import re
+
+CLAUSES = [
+ (r'\bFor the following exercises,?\s*', '对于下列习题，'),
+ (r'\bIn the following exercises,?\s*', '在下列习题中，'),
+ (r'\bIn this section,?\s*', '在本节中，'),
+ (r'\bIn this chapter,?\s*', '在本章中，'),
+ (r'\bFor example,?\s*', '例如，'),
+ (r'\bFor instance,?\s*', '例如，'),
+ (r'\bIn particular,?\s*', '特别地，'),
+ (r'\bIn general,?\s*', '一般地，'),
+ (r'\bIn fact,?\s*', '事实上，'),
+ (r'\bIn other words,?\s*', '换言之，'),
+ (r'\bNote that\s*', '注意，'),
+ (r'\bNotice that\s*', '注意，'),
+ (r'\bRecall that\s*', '回顾，'),
+ (r'\bObserve that\s*', '观察可知，'),
+ (r'\bSuppose that\s*', '假设'),
+ (r'\bLet us\s*', '令'),
+ (r"Let's\s*", '令'),
+ (r'\bTherefore,?\s*', '因此，'),
+ (r'\bThus,?\s*', '因此，'),
+ (r'\bHence,?\s*', '故，'),
+ (r'\bHowever,?\s*', '然而，'),
+ (r'\bFurthermore,?\s*', '此外，'),
+ (r'\bMoreover,?\s*', '此外，'),
+ (r'\bAdditionally,?\s*', '另外，'),
+ (r'\bSimilarly,?\s*', '类似地，'),
+ (r'\bConversely,?\s*', '反之，'),
+ (r'\bFinally,?\s*', '最后，'),
+ (r'\bOn the other hand,?\s*', '另一方面，'),
+ (r'\bAccording to\s*', '根据'),
+ (r'\bwith respect to\s*', '关于'),
+ (r'\bround your answer to (\d+) decimal places', r'将答案四舍五入到 \1 位小数'),
+ (r'\bUse technology to\s*', '使用技术工具'),
+ (r'\bUse a graphing utility to\s*', '使用绘图工具'),
+ (r'\bShow that\s*', '证明'),
+ (r'\bVerify that\s*', '验证'),
+ (r'\bExplain why\s*', '解释为什么'),
+ (r'\bDetermine whether\s*', '判断'),
+ (r'\bTrue or False\b', '判断正误'),
+ (r'\bas shown in the following figure', '如下图所示'),
+ (r'\bsuch that\s*', '使得'),
+ (r'\bif and only if\s*', '当且仅当'),
+ (r'\bis defined by\s*', '定义为'),
+ (r'\bare defined by\s*', '定义为'),
+ (r'\bis given by\s*', '给出为'),
+ (r'\bare given by\s*', '给出为'),
+ (r'\bparallel to\s*', '平行于'),
+ (r'\bperpendicular to\s*', '垂直于'),
+ (r'\borthogonal to\s*', '与……正交'),
+ (r'\bcentered at\s*', '中心位于'),
+ (r'\blocated at\s*', '位于'),
+ (r'\bpassing through\s*', '经过'),
+ (r'\bthrough the point\s*', '经过点'),
+ (r'\bat the origin\s*', '在原点'),
+ (r'\bfrom left to right\s*', '从左到右'),
+ (r'\bwe have\s*', '我们有'),
+ (r'\bwe can\s*', '我们可以'),
+ (r'\bwe will\s*', '我们将'),
+]
+
+FIXES = [
+ (r'(\s|^)(?:the|a|an|of|to|and|or|in|on|at|by|for|with|from|as)\s+', r'\1'),
+ (r'\s+(?:the|a|an|of|to|and|or|in|on|at|by|for|with|from|as)(?=\s|$)', ''),
+ (r'([\u4e00-\u9fff])\s+(and|or|of|to|in|on|at|by|for|with|from|as|that|which)\s+([\u4e00-\u9fff])', r'\1，\3'),
+ ("Green’s", '格林'), ("Stokes’", '斯托克斯'), ("Fubini’s", '富比尼'),
+ ("Green's", '格林'), ("Stokes's", '斯托克斯'), ("Fubini's", '富比尼'),
+ ("Lagrange’s", '拉格朗日'),
+ ('到……中', '代入'), ('在……上方', '上方'), ('在……下方', '下方'),
+ ('在……之间', '之间'), ('在……内部', '内部'), ('在……外部', '外部'),
+ ('当……时', '时'), ('用……表示', '表示'), ('沿……方向', '方向'),
+ ('由……定义', '定义为'), ('由……给出', '给出为'), ('由……围成', '围成'),
+ ('由……构成', '构成'), ('由……表示', '表示为'), ('由……描述', '描述为'),
+ ('……的定义域', '的定义域'), ('……的值域', '的值域'), ('……的极限', '的极限'),
+ ('……的梯度', '的梯度'), ('……的边界', '的边界'), ('……的中心', '的中心'),
+ ('……的半径', '的半径'), ('……之间', '之间'), ('……的方向', '的方向'),
+ ('……所做的功', '所做的功'), ('……的曲面积分', '的曲面积分'),
+ ('……的线积分', '的线积分'), ('……的二重积分', '的二重积分'),
+ ('……的三重积分', '的三重积分'), ('……的切平面', '的切平面'),
+ ('……的线性近似', '的线性近似'), ('……上的', '上的'),
+ ('the ', ''), (' a ', ' '), (' an ', ' '),
+ (r'([，。；：、])\s*([A-Za-z0-9])', r'\1\2'),
+ (r'([一-鿿])\s+([一-鿿])', r'\1\2'),
+ (r'([一-鿿])\s+([，。；：、])', r'\1\2'),
+ (r'([，。；：、])\s+([一-鿿])', r'\1\2'),
+ (r'的{2,}', '的'), (r'是{2,}', '是'), (r'与{2,}', '与'),
+ (r'在{2,}', '在'), (r'了{2,}', '了'), (r'为{2,}', '为'),
+ (r' {2,}', ' '),
+]
+
+def polish(text):
+    for pat, repl in CLAUSES:
+        text = re.sub(pat, repl, text, flags=re.I)
+    for a, b in FIXES:
+        if any(c in a for c in '*+?[]()\\^$|'):
+            text = re.sub(a, b, text)
+        else:
+            text = text.replace(a, b)
+    return text.strip()
