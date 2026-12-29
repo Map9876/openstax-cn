@@ -1,0 +1,363 @@
+# -*- coding: utf-8 -*-
+"""D36-166: post-pass replacing residual English clauses/phrases with idiomatic Chinese."""
+import json, os, re, sys
+sys.path.insert(0, 'tools/translations')
+import d36_166_engine as eng
+import d36_166_titles as T
+
+BOOK = 'clinical-nursing-skills'
+PDIR = f'data/books/{BOOK}/pages'
+TDIR = f'data/translations/{BOOK}'
+SLUGS = list(T.TITLES.keys())
+
+# Ordered longest-first clause/phrase replacements applied to Chinese text
+PATCH = [
+ (r'(?i)by the end of this section,?\s*you will be able to:?', '学完本节后，你将能够：'),
+ (r'(?i)the rights of medication administration', '给药权利'),
+ (r'(?i)rights of medication administration', '给药权利'),
+ (r'(?i)activities of daily living \(adls\)', '日常生活活动（ADL）'),
+ (r'(?i)activities of daily living \(adl\)', '日常生活活动（ADL）'),
+ (r'(?i)instrumental activities of daily living \(iadls\)', '工具性日常生活活动（IADL）'),
+ (r'(?i)range of motion \(rom\)', '关节活动度（ROM）'),
+ (r'(?i)twenty-four-hour urine collection', '24 小时尿液采集'),
+ (r'(?i)twenty-four hour urine collection', '24 小时尿液采集'),
+ (r'(?i)clean-catch urine sample', '清洁中段尿标本'),
+ (r'(?i)first morning void \(fmv\) sample', '晨尿标本（FMV）'),
+ (r'(?i)first morning void', '晨尿'),
+ (r'(?i)fecal occult blood test \(fobt\)', '粪便隐血试验（FOBT）'),
+ (r'(?i)ova and parasites \(o&p\)', '虫卵与寄生虫检查（O&P）'),
+ (r'(?i)medication administration record \(mar\)', '给药记录单（MAR）'),
+ (r'(?i)electronic medical record \(emr\)', '电子病历（EMR）'),
+ (r'(?i)computerized provider order entry \(cpoe\)', '计算机化医嘱录入（CPOE）'),
+ (r'(?i)bar code medication administration \(bcma\)', '条形码给药管理（BCMA）'),
+ (r'(?i)institute for safe medication practices \(ismp\)', '美国用药安全研究所（ISMP）'),
+ (r'(?i)centers for medicare and medicaid services', '美国医疗保险和医疗补助服务中心'),
+ (r'(?i)centers for disease control and prevention \(cdc\)', '美国疾病控制与预防中心（CDC）'),
+ (r'(?i)centers for disease control and prevention', '美国疾病控制与预防中心'),
+ (r'(?i)u\.s\. food and drug administration \(fda\)', '美国食品药品监督管理局（FDA）'),
+ (r'(?i)united states adopted names \(usan\) council', '美国采用名称（USAN）委员会'),
+ (r'(?i)world health organization \(who\)', '世界卫生组织（WHO）'),
+ (r'(?i)the joint commission', '美国联合委员会'),
+ (r'(?i)national institutes of health \(nih\)', '美国国立卫生研究院（NIH）'),
+ (r'(?i)national institute for aging \(nia\)', '美国国家老龄化研究所（NIA）'),
+ (r'(?i)american heart association', '美国心脏协会'),
+ (r'(?i)unfolding case study', '逐步展开的案例研究'),
+ (r'(?i)clinical safety and procedures \(qsen\)', '临床安全与程序（QSEN）'),
+ (r'(?i)real rn stories', '真实注册护士故事'),
+ (r'(?i)patient conversations', '患者对话'),
+ (r'(?i)link to learning', '拓展学习'),
+ (r'(?i)life-stage context', '生命阶段背景'),
+ (r'(?i)learning objectives', '学习目标'),
+ (r'(?i)key terms', '关键术语'),
+ (r'(?i)review questions', '复习题'),
+ (r'(?i)check your understanding questions', '检验理解问题'),
+ (r'(?i)reflection questions', '反思问题'),
+ (r'(?i)what should the nurse do\?', '护士应该怎么做？'),
+ (r'(?i)competency-based assessments', '基于能力的评估'),
+ (r'(?i)interprofessional team', '跨学科团队'),
+ (r'(?i)interdisciplinary team', '跨学科团队'),
+ (r'(?i)healthcare professionals', '医疗卫生专业人员'),
+ (r'(?i)healthcare providers', '医疗卫生服务提供者'),
+ (r'(?i)healthcare workers', '医疗卫生工作者'),
+ (r'(?i)healthcare facilities', '医疗卫生机构'),
+ (r'(?i)nursing assistants', '护理助理'),
+ (r'(?i)patient care technicians', '患者护理技术员'),
+ (r'(?i)physical therapists', '物理治疗师'),
+ (r'(?i)occupational therapists', '作业治疗师'),
+ (r'(?i)physical therapy', '物理治疗'),
+ (r'(?i)occupational therapy', '作业治疗'),
+ (r'(?i)skilled nursing facility', '专业护理机构'),
+ (r'(?i)assisted living facility', '辅助生活机构'),
+ (r'(?i)long-term care', '长期照护'),
+ (r'(?i)physical mobility', '身体活动能力'),
+ (r'(?i)functional status', '功能状态'),
+ (r'(?i)functional ability', '功能能力'),
+ (r'(?i)mobility disability', '活动能力障碍'),
+ (r'(?i)impaired mobility', '活动能力受损'),
+ (r'(?i)decreased mobility', '活动能力下降'),
+ (r'(?i)mobility assessment', '活动能力评估'),
+ (r'(?i)functional assessment', '功能评估'),
+ (r'(?i)range of motion', '关节活动度'),
+ (r'(?i)activities of daily living', '日常生活活动'),
+ (r'(?i)instrumental activities of daily living', '工具性日常生活活动'),
+ (r'(?i)basic adls', '基础日常生活活动'),
+ (r'(?i)instrumental adls', '工具性日常生活活动'),
+ (r'(?i)pressure injuries', '压力性损伤'),
+ (r'(?i)pressure injury', '压力性损伤'),
+ (r'(?i)blood clots', '血栓'),
+ (r'(?i)blood pressure', '血压'),
+ (r'(?i)heart rate', '心率'),
+ (r'(?i)urinary tract infection', '尿路感染'),
+ (r'(?i)urinary tract infections', '尿路感染'),
+ (r'(?i)orthostatic hypotension', '体位性低血压'),
+ (r'(?i)venous stasis', '静脉淤滞'),
+ (r'(?i)body temperature', '体温'),
+ (r'(?i)body mechanics', '身体力学'),
+ (r'(?i)body alignment', '身体对线'),
+ (r'(?i)body systems', '身体系统'),
+ (r'(?i)body system', '身体系统'),
+ (r'(?i)body weight', '体重'),
+ (r'(?i)center of gravity', '重心'),
+ (r'(?i)base of support', '支撑面'),
+ (r'(?i)gait belt', '步行带'),
+ (r'(?i)sliding board', '滑板'),
+ (r'(?i)sling transfer', '吊带转移'),
+ (r'(?i)stand and pivot', '站立转身转移'),
+ (r'(?i)stand-and-pivot', '站立转身转移'),
+ (r'(?i)walker', '助行器'),
+ (r'(?i)wheelchair', '轮椅'),
+ (r'(?i)crutches', '拐杖'),
+ (r'(?i)cane', '手杖'),
+ (r'(?i)specialty mattresses', '专用减压床垫'),
+ (r'(?i)specialty mattress', '专用减压床垫'),
+ (r'(?i)alternating pressure mattress', '交替充气减压床垫'),
+ (r'(?i)low air loss mattress', '低气压损失床垫'),
+ (r'(?i)foam mattresses', '泡沫床垫'),
+ (r'(?i)gel overlay mattress', '凝胶覆盖床垫'),
+ (r'(?i)wedge pillow', '楔形枕'),
+ (r'(?i)abductor pillow', '外展枕'),
+ (r'(?i)podus boot', '足下垂防护靴'),
+ (r'(?i)foot drop', '足下垂'),
+ (r'(?i)chemical restraint', '化学约束'),
+ (r'(?i)physical restraint', '身体约束'),
+ (r'(?i)physical restraints', '身体约束'),
+ (r'(?i)skeletal traction', '骨牵引'),
+ (r'(?i)external fixation', '外固定'),
+ (r'(?i)immobilization devices', '制动装置'),
+ (r'(?i)immobilization device', '制动装置'),
+ (r'(?i)assistive devices', '辅助器具'),
+ (r'(?i)assistive device', '辅助器具'),
+ (r'(?i)durable medical equipment', '耐用医疗设备'),
+ (r'(?i)minimal assistance', '最小协助'),
+ (r'(?i)moderate assistance', '中度协助'),
+ (r'(?i)maximum assistance', '最大协助'),
+ (r'(?i)total dependence', '完全依赖'),
+ (r'(?i)complete independence', '完全独立'),
+ (r'(?i)weight-bearing', '负重'),
+ (r'(?i)non-weight-bearing', '非负重'),
+ (r'(?i)partial weight-bearing', '部分负重'),
+ (r'(?i)full weight-bearing', '完全负重'),
+ (r'(?i)fall risk', '跌倒风险'),
+ (r'(?i)fall prevention', '跌倒预防'),
+ (r'(?i)bed bath', '床上擦浴'),
+ (r'(?i)bed rest', '卧床休息'),
+ (r'(?i)call bell', '呼叫铃'),
+ (r'(?i)call light', '呼叫灯'),
+ (r'(?i)bedside commode', '床边坐便椅'),
+ (r'(?i)urine sample', '尿液标本'),
+ (r'(?i)urine specimen', '尿液标本'),
+ (r'(?i)urine collection', '尿液采集'),
+ (r'(?i)urine analysis', '尿液分析'),
+ (r'(?i)urinalysis', '尿液分析'),
+ (r'(?i)stool sample', '粪便标本'),
+ (r'(?i)stool specimen', '粪便标本'),
+ (r'(?i)stool culture', '粪便培养'),
+ (r'(?i)sputum sample', '痰液标本'),
+ (r'(?i)sputum specimen', '痰液标本'),
+ (r'(?i)blood sample', '血液标本'),
+ (r'(?i)blood specimen', '血液标本'),
+ (r'(?i)blood sampling', '血液采样'),
+ (r'(?i)capillary blood', '毛细血管血'),
+ (r'(?i)arterial blood', '动脉血'),
+ (r'(?i)venous blood', '静脉血'),
+ (r'(?i)foley catheter', 'Foley 导尿管'),
+ (r'(?i)indwelling catheter', '留置导尿管'),
+ (r'(?i)urinary catheter', '导尿管'),
+ (r'(?i)sampling port', '采样口'),
+ (r'(?i)drainage bag', '集尿袋'),
+ (r'(?i)collection container', '采集容器'),
+ (r'(?i)collection bag', '收集袋'),
+ (r'(?i)specimen container', '标本容器'),
+ (r'(?i)tourniquet', '止血带'),
+ (r'(?i)butterfly needle', '蝶形针'),
+ (r'(?i)vacutainer tube', '真空采血管'),
+ (r'(?i)vacutainer needle', '真空采血针'),
+ (r'(?i)vacutainer adapter', '真空采血管适配器'),
+ (r'(?i)lancet', '采血针'),
+ (r'(?i)reference range', '参考范围'),
+ (r'(?i)therapeutic range', '治疗范围'),
+ (r'(?i)clean-catch', '清洁中段'),
+ (r'(?i)fecal occult blood', '粪便隐血'),
+ (r'(?i)occult blood', '隐血'),
+ (r'(?i)specific gravity', '比重'),
+ (r'(?i)urinary casts', '尿管型'),
+ (r'(?i)red blood cells', '红细胞'),
+ (r'(?i)white blood cells', '白细胞'),
+ (r'(?i)nose and throat', '鼻咽'),
+ (r'(?i)nasopharyngeal swab', '鼻咽拭子'),
+ (r'(?i)oropharyngeal swab', '口咽拭子'),
+ (r'(?i)nasal swab', '鼻拭子'),
+ (r'(?i)sputum trap', '痰液收集器'),
+ (r'(?i)medication order', '药物医嘱'),
+ (r'(?i)medication orders', '药物医嘱'),
+ (r'(?i)medication error', '用药错误'),
+ (r'(?i)medication errors', '用药错误'),
+ (r'(?i)medication administration', '给药'),
+ (r'(?i)drug administration', '给药'),
+ (r'(?i)medication reconciliation', '药物核对'),
+ (r'(?i)routine order', '常规医嘱'),
+ (r'(?i)one-time order', '一次性医嘱'),
+ (r'(?i)standing order', '备用医嘱（长嘱）'),
+ (r'(?i)standing orders', '备用医嘱（长嘱）'),
+ (r'(?i)stat order', '立即执行医嘱（STAT）'),
+ (r'(?i)prn order', '按需医嘱（PRN）'),
+ (r'(?i)as needed', '按需'),
+ (r'(?i)right patient', '正确的患者'),
+ (r'(?i)right drug', '正确的药物'),
+ (r'(?i)right dose', '正确的剂量'),
+ (r'(?i)right route', '正确的途径'),
+ (r'(?i)right time', '正确的时间'),
+ (r'(?i)right reason', '正确的理由'),
+ (r'(?i)right documentation', '正确的记录'),
+ (r'(?i)right response', '正确的反应'),
+ (r'(?i)adverse reaction', '不良反应'),
+ (r'(?i)adverse reactions', '不良反应'),
+ (r'(?i)side effects', '副作用'),
+ (r'(?i)allergic reaction', '过敏反应'),
+ (r'(?i)drug interaction', '药物相互作用'),
+ (r'(?i)drug interactions', '药物相互作用'),
+ (r'(?i)high-alert medication', '高警示药物'),
+ (r'(?i)high-alert medications', '高警示药物'),
+ (r'(?i)controlled substances', '管制药品'),
+ (r'(?i)electronic health record', '电子健康记录'),
+ (r'(?i)automated medication dispensing', '自动药物分发'),
+ (r'(?i)medication dispensing machine', '自动药物分发机'),
+ (r'(?i)dispensing cabinet', '自动发药柜'),
+ (r'(?i)bar code scanner', '条形码扫描仪'),
+ (r'(?i)drug classification', '药物分类'),
+ (r'(?i)drug indications', '药物适应证'),
+ (r'(?i)drug indication', '药物适应证'),
+ (r'(?i)chemical name', '化学名'),
+ (r'(?i)generic name', '通用名'),
+ (r'(?i)brand name', '商品名'),
+ (r'(?i)milligram', '毫克'),
+ (r'(?i)milliliter', '毫升'),
+ (r'(?i)microgram', '微克'),
+ (r'(?i)kilogram', '千克'),
+ (r'(?i)heart rate', '心率'),
+ (r'(?i)respiration rate', '呼吸频率'),
+ (r'(?i)respiratory rate', '呼吸频率'),
+ (r'(?i)blood glucose', '血糖'),
+ (r'(?i)oxygen saturation', '血氧饱和度'),
+ (r'(?i)vital signs', '生命体征'),
+ (r'(?i)quality of life', '生活质量'),
+ (r'(?i)quality of care', '护理质量'),
+ (r'(?i)patient safety', '患者安全'),
+ (r'(?i)patient-centered care', '以患者为中心的护理'),
+ (r'(?i)patient education', '患者教育'),
+ (r'(?i)nursing process', '护理程序'),
+ (r'(?i)plan of care', '护理计划'),
+ (r'(?i)care plan', '护理计划'),
+ (r'(?i)standard precautions', '标准预防'),
+ (r'(?i)evidence-based practice', '循证实践'),
+ (r'(?i)evidence-based', '循证'),
+ (r'(?i)shared decision-making', '共同决策'),
+ (r'(?i)informed consent', '知情同意'),
+ (r'(?i)activities of daily', '日常生活活动'),
+ (r'(?i)ranging from', '包括'),
+ (r'(?i)in conjunction with', '结合'),
+ (r'(?i)with regard to', '关于'),
+ (r'(?i)in addition to', '除……外'),
+ (r'(?i)in order to', '为了'),
+ (r'(?i)as a result of', '由于'),
+ (r'(?i)due to', '由于'),
+ (r'(?i)based on', '基于'),
+ (r'(?i)according to', '根据'),
+ (r'(?i)prior to', '在……之前'),
+ (r'(?i)such as', '例如'),
+ (r'(?i)for example', '例如'),
+ (r'(?i)for instance', '例如'),
+ (r'(?i)in general', '一般地'),
+ (r'(?i)however', '然而'),
+ (r'(?i)therefore', '因此'),
+ (r'(?i)additionally', '此外'),
+ (r'(?i)furthermore', '此外'),
+ (r'(?i)moreover', '此外'),
+ (r'(?i)similarly', '类似地'),
+ (r'(?i)finally', '最后'),
+ (r'(?i)in summary', '总之'),
+ (r'(?i)in conclusion', '总之'),
+ (r'(?i)at least', '至少'),
+ (r'(?i)as well as', '以及'),
+ (r'(?i)rather than', '而非'),
+ (r'(?i)instead of', '代替'),
+ (r'(?i)regardless of', '不论'),
+ (r'(?i)in terms of', '就……而言'),
+ (r'(?i)over time', '随时间推移'),
+ (r'(?i)at the same time', '同时'),
+ (r'(?i)on the other hand', '另一方面'),
+ (r'(?i)for this reason', '因此'),
+ (r'(?i)in the united states', '在美国'),
+ (r'(?i)united states', '美国'),
+ (r'(?i)world health organization', '世界卫生组织'),
+ (r'(?i)centers for disease control', '美国疾病控制与预防中心'),
+ (r'(?i)credit:', '（图片来源：'),
+ (r'(?i)attribution:', '署名：'),
+ (r'(?i)copyright', '版权所有'),
+ (r'(?i)public domain', '公有领域'),
+ (r'(?i)modification of work', '改编自'),
+ (r'(?i)under cc by', '依据 CC BY 许可'),
+ (r'(?i)rice university', '莱斯大学'),
+ (r'(?i)openstax', 'OpenStax'),
+ (r'(?i)wikimedia commons', 'Wikimedia Commons'),
+ (r'(?i)at the bedside', '在床旁'),
+ (r'(?i)step-by-step', '逐步'),
+ (r'(?i)as needed \(prn\)', '按需（PRN）'),
+ (r'(?i)stat \(immediately\)', '立即执行（STAT）'),
+]
+
+# Function-word / auxiliary cleanup between Chinese segments
+FUNC = r'(?:a|an|the|of|to|in|on|at|by|for|with|from|as|over|under|above|below|between|along|across|through|into|and|or|is|are|be|been|was|were|that|which|this|these|those|its|their|our|we|it|than|then|do|does|did|not|no|but|if|so|such|can|may|will|would|should|could|has|have|had|also|when|where|while|very|more|most|other|each|all|any|some|only|both|during|before|after|about|using|used|use|them|they|their|you|your|my|our|he|she|his|her|i|me|this|that|there|here|just|well|up|out|off|one|two|three|been|being|done|make|made|give|given|take|taken|get|got|go|going|come|coming|know|known|see|seen|say|said|tell|told|ask|asked|find|found|keep|kept|let|allow|allowed|require|required|need|needed|able|unable|likely|possible|important|necessary|available|appropriate|correct|accurate|safe|common|different|same|similar|various|specific|general|certain|particular|typical|normal|abnormal|total|partial|full|low|high|right|left|upper|lower|front|back|first|next|last|then|now|here|there)'
+
+def patch_plain(s):
+    for pat, repl in PATCH:
+        s = re.sub(pat, repl, s)
+    s = re.sub(r'(?<![\w])' + FUNC + r'\s+(?=[\u4e00-\u9fff])', '', s, flags=re.I)
+    s = re.sub(r'(?<=[\u4e00-\u9fff])\s+' + FUNC + r'(?=\s|[\u4e00-\u9fff]|$)', '', s, flags=re.I)
+    s = re.sub(r'([\u4e00-\u9fff])\s+([\u4e00-\u9fff])', r'\1\2', s)
+    s = re.sub(r'([，。；：、])\s+', r'\1', s)
+    s = re.sub(r' {2,}', ' ', s)
+    for ch in '的是与在为了': s = re.sub(ch + r'{2,}', ch, s)
+    return s.strip()
+
+def patch_html(h):
+    protected = []
+    def stash(m):
+        protected.append(m.group(0))
+        return f'\x01{len(protected)-1}\x02'
+    s0 = eng.PROTECT.sub(stash, h)
+    out = []
+    for seg in re.split(r'(<[^>]+>)', s0):
+        if seg.startswith('<') or seg.startswith('\x01'): out.append(seg)
+        elif re.search(r'[A-Za-z]{3,}', seg): out.append(patch_plain(seg))
+        else: out.append(seg)
+    s = ''.join(out)
+    s = re.sub(r'\x01(\d+)\x02', lambda m: protected[int(m.group(1))] if int(m.group(1)) < len(protected) else '', s)
+    return s
+
+def main():
+    for slug in SLUGS:
+        pp = f'{PDIR}/{slug}.json'; tp = f'{TDIR}/{slug}.json'
+        page = json.load(open(pp, encoding='utf-8')); tr = json.load(open(tp, encoding='utf-8'))
+        for b in page['blocks']:
+            zh = tr['blocks'][b['id']]
+            if b['id'].startswith('title-') or (b['tag'] in ('h2','h3','h4') and 'data-type="document-title"' in b['en']):
+                continue
+            if b['tag'] == 'dl' and '<dt>' in b['en']:
+                continue
+            old = zh
+            zh = patch_html(zh)
+            if 'os-figure' in b['en'] or '<figcaption' in b['en']:
+                zh = eng.localize_caption(zh, dst_ch=slug.split('-')[0])
+                zh = eng.localize_attrs(zh)
+            if zh != old:
+                tr['blocks'][b['id']] = zh
+                b['zh'] = zh
+                b['text_zh'] = eng.clean_text(zh)
+        json.dump(page, open(pp, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+        json.dump(tr, open(tp, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+        plain_all = ' '.join(eng.clean_text(z) for z in tr['blocks'].values())
+        print(f'{slug:58s} residual Latin4 {len(re.findall(r"[A-Za-z]{4,}", plain_all)):4d}')
+
+if __name__ == '__main__':
+    main()
