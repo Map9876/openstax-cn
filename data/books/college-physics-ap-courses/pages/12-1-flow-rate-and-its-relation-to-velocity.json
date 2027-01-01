@@ -1,0 +1,695 @@
+{
+  "book": "college-physics-ap-courses",
+  "slug": "12-1-flow-rate-and-its-relation-to-velocity",
+  "title": {
+    "en": "12.1 Flow Rate and Its Relation to Velocity",
+    "zh": "12.1 流量及其与流速的关系"
+  },
+  "chapter": "",
+  "chapter_title": "12 Fluid Dynamics and Its Biological and Medical Applications",
+  "unit": null,
+  "source_url": "https://openstax.org/books/college-physics-ap-courses/pages/12-1-flow-rate-and-its-relation-to-velocity",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-12-1-flow-rate-and-its-relation-to-velocity",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.1 Flow Rate and Its Relation to Velocity</span></h2>",
+      "zh": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">12.1 流量及其与流速的关系</span></h2>",
+      "text_en": " 12.1 Flow Rate and Its Relation to Velocity",
+      "text_zh": "12.1 流量及其与流速的关系"
+    },
+    {
+      "id": "page_18c425b0-5b7d-4459-824d-fa3865a85f33_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_18c425b0-5b7d-4459-824d-fa3865a85f33_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Flow Rate and Its Relation to Velocity</span></h2>",
+      "zh": "<h2 data-type=\"document-title\" id=\"page_18c425b0-5b7d-4459-824d-fa3865a85f33_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">12.1</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">12.1 流量及其与流速的关系</span></h2>",
+      "text_en": "12.1 Flow Rate and Its Relation to Velocity",
+      "text_zh": "12.1 12.1 流量及其与流速的关系"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "<h3 data-type=\"title\">学习目标</h3>",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "fs-id2718188",
+      "tag": "p",
+      "en": "<p id=\"fs-id2718188\">By the end of this section, you will be able to:</p>",
+      "zh": "<p id=\"fs-id2718188\">在本部分结束时，您将能够：</p>",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "在本部分结束时，您将能够："
+    },
+    {
+      "id": "fs-id3162298",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id3162298\">\n    <li>Calculate flow rate.</li>\n    <li>Define units of volume.</li>\n    <li>Describe incompressible fluids.</li>\n    <li>Explain the consequences of the equation of continuity.</li></ul>",
+      "zh": "<ul id=\"fs-id3162298\">\n <li>Calculate 流量.</li>\n <li>Define units of volume.</li>\n <li>Describe 不可压缩的 流体.</li>\n <li>Explain the consequences of the equation of continuity.</li></ul>",
+      "text_en": "Calculate flow rate. Define units of volume. Describe incompressible fluids. Explain the consequences of the equation of continuity.",
+      "text_zh": "Calculate 流量. Define units of volume. Describe 不可压缩的 流体. Explain the consequences of the equation of continuity."
+    },
+    {
+      "id": "fs-id2175048",
+      "tag": "p",
+      "en": "<p id=\"fs-id2175048\">The information presented in this section supports the following AP® learning objectives and science practices:</p>",
+      "zh": "<p id=\"fs-id2175048\">本节中提供的信息支持以下AP®学习目标和科学实践：</p>",
+      "text_en": "The information presented in this section supports the following AP® learning objectives and science practices:",
+      "text_zh": "本节中提供的信息支持以下AP®学习目标和科学实践："
+    },
+    {
+      "id": "fs-id1535200",
+      "tag": "ul",
+      "en": "<ul id=\"fs-id1535200\">\n<li><strong>5.F.1.1</strong> The student is able to make calculations of quantities related to flow of a fluid, using mass conservation principles (the continuity equation). <strong>(S.P. 6.4, 7.2)</strong></li></ul>",
+      "zh": "<ul id=\"fs-id1535200\">\n<li><strong>5.F.1.1</strong> The student is able to make calculations of quantities related to flow of a 流体, using 质量 conservation principles (the continuity equation). <strong>(S.P. 6.4, 7.2)</strong></li></ul>",
+      "text_en": "5.F.1.1 The student is able to make calculations of quantities related to flow of a fluid, using mass conservation principles (the continuity equation). (S.P. 6.4, 7.2)",
+      "text_zh": "5.F.1.1 The student is able to make calculations of quantities related to flow of a 流体, using 质量 conservation principles (the continuity equation). (S.P. 6.4, 7.2)"
+    },
+    {
+      "id": "import-auto-id3151377",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3151377\"><span data-type=\"term\" id=\"import-auto-id3399640\" group-by=\"F\">Flow rate</span><em data-effect=\"italics\"> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> is defined to be the volume of fluid passing by some location through an area during a period of time, as seen in <a href=\"12-1-flow-rate-and-its-relation-to-velocity#import-auto-id1062406\" class=\"autogenerated-content\" aria-label=\"View Figure 12.2\">Figure 12.2</a>. In symbols, this can be written as</p>",
+      "zh": "<p id=\"import-auto-id3151377\"><span data-type=\"term\" id=\"import-auto-id3399640\" group-by=\"F\">流量</span><em data-effect=\"italics\"> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> is defined to be the volume of 流体 passing by some location through an area during a period of time, as seen in <a href=\"12-1-flow-rate-and-its-relation-to-velocity#import-auto-id1062406\" class=\"autogenerated-content\" aria-label=\"查看Figure 12.2\">Figure 12.2</a>.In symbols, this can be written as</p>",
+      "text_en": "Flow rate Q Q size 12{Q} {} is defined to be the volume of fluid passing by some location through an area during a period of time, as seen in Figure 12.2 . In symbols, this can be written as",
+      "text_zh": "流量 Q Q size 12{Q} {} is defined to be the volume of 流体 passing by some location through an area during a period of time, as seen in Figure 12.2 .In symbols, this can be written as"
+    },
+    {
+      "id": "import-auto-id3285790",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3285790\">where <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>V</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>V</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{V} {}</annotation></semantics></annotation-xml></semantics></math></span></em> is the volume and <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{t} {}</annotation></semantics></annotation-xml></semantics></math></span></em> is the elapsed time.</p>",
+      "zh": "其中 V V size 12{V} {} 为体积， t t size 12{t} {} 为经过的时间。",
+      "text_en": "where V V size 12{V} {} is the volume and t t size 12{t} {} is the elapsed time.",
+      "text_zh": "其中 V V size 12{V} {} 为体积， t t size 12{t} {} 为经过的时间。"
+    },
+    {
+      "id": "import-auto-id2655857",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2655857\">The SI unit for flow rate is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup><mtext>/s</mtext></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup><mtext>/s</mtext></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{m rSup { size 8{3} } \"/s\"} {}</annotation></semantics></annotation-xml></semantics></math></span>, but a number of other units for <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> are in common use. For example, the heart of a resting adult pumps blood at a rate of 5.00 liters per minute (L/min). Note that a <span data-type=\"term\" id=\"import-auto-id3112840\" group-by=\"l\">liter</span> (L) is 1/1000 of a cubic meter or 1000 cubic centimeters (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mrow><mo stretchy=\"false\">−</mo><mn>3</mn></mrow></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mrow><mo stretchy=\"false\">−</mo><mn>3</mn></mrow></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"10\" rSup { size 8{ - 3} } `m rSup { size 8{3} } } {}</annotation></semantics></annotation-xml></semantics></math></span><sup><!-- no-selfclose --></sup> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mn>3</mn></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>cm</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mn>3</mn></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>cm</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"10\" rSup { size 8{3} } `\"cm\" rSup { size 8{3} } } {}</annotation></semantics></annotation-xml></semantics></math></span>). In this text we shall use whatever metric units are most convenient for a given situation.</p>",
+      "zh": "<p id=\"import-auto-id2655857\">The SI unit for 流量 is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup><mtext>/s</mtext></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup><mtext>/s</mtext></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{m rSup { size 8{3} } \"/s\"} {}</annotation></semantics></annotation-xml></semantics></math></span>, but a number of other units for <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> are in common use.For example, the heart of a resting adult pumps blood at a rate of 5.00 liters per minute (L/min).Note that a <span data-type=\"term\" id=\"import-auto-id3112840\" group-by=\"l\">liter</span> (L) is 1/1000 of a cubic meter or 1000 cubic centimeters (<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mrow><mo stretchy=\"false\">−</mo><mn>3</mn></mrow></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mrow><mo stretchy=\"false\">−</mo><mn>3</mn></mrow></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>m</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"10\" rSup { size 8{ - 3} } `m rSup { size 8{3} } } {}</annotation></semantics></annotation-xml></semantics></math></span><sup><!-- no-selfclose --></sup> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mn>3</mn></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>cm</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msup><mtext>10</mtext><mrow><mn>3</mn></mrow></msup><mi></mi><mspace width=\"0.25em\"></mspace><msup><mtext>cm</mtext><mrow><mn>3</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"10\" rSup { size 8{3} } `\"cm\" rSup { size 8{3} } } {}</annotation></semantics></annotation-xml></semantics></math></span>).In this text we shall use whatever metric units are most convenient for a given situation.</p>",
+      "text_en": "The SI unit for flow rate is m 3 /s m 3 /s size 12{m rSup { size 8{3} } \"/s\"} {} , but a number of other units for Q Q size 12{Q} {} are in common use. For example, the heart of a resting adult pumps blood at a rate of 5.00 liters per minute (L/min). Note that a liter (L) is 1/1000 of a cubic meter or 1000 cubic centimeters ( 10 − 3 m 3 10 − 3 m 3 size 12{\"10\" rSup { size 8{ - 3} } `m rSup { size 8{3} } } {} or 10 3 cm 3 10 3 cm 3 size 12{\"10\" rSup { size 8{3} } `\"cm\" rSup { size 8{3} } } {} ). In this text we shall use whatever metric units are most convenient for a given situation.",
+      "text_zh": "The SI unit for 流量 is m 3 /s m 3 /s size 12{m rSup { size 8{3} } \"/s\"} {} , but a number of other units for Q Q size 12{Q} {} are in common use.For example, the heart of a resting adult pumps blood at a rate of 5.00 liters per minute (L/min).Note that a liter (L) is 1/1000 of a cubic meter or 1000 cubic centimeters ( 10 − 3 m 3 10 − 3 m 3 size 12{\"10\" rSup { size 8{ - 3} } `m rSup { size 8{3} } } {} or 10 3 cm 3 10 3 cm 3 size 12{\"10\" rSup { size 8{3} } `\"cm\" rSup { size 8{3} } } {} ).In this text we shall use whatever metric units are most convenient for a given situation."
+    },
+    {
+      "id": "import-auto-id1062406",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"import-auto-id1062406\"><figure data-id=\"import-auto-id1062406\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"import-auto-id3181830\" data-alt=\"The figure shows a fluid flowing through a cylindrical pipe open at both ends. A portion of the cylindrical pipe with the fluid is shaded for a length d. The velocity of the fluid in the shaded region is shown by v toward the right. The cross sections of the shaded cylinder are marked as A. This cylinder of fluid flows past a point P on the cylindrical pipe. The velocity v is equal to d over t.\">\n                <button type=\"button\" aria-label=\"Click to enlarge image of The figure shows a fluid flowing through a cylindrical pipe open at both ends. A portion of the cylindrical pipe with the fluid is shaded for a length d. The velocity of the fluid in the shaded region is shown by v toward the right. The cross sections of the shaded cylinder are marked as A. This cylinder of fluid flows past a point P on the cylindrical pipe. The velocity v is equal to d over t.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fd62e2e38a3be87b55f34222b30c7f5d8bc95889\" data-media-type=\"image/jpg\" alt=\"The figure shows a fluid flowing through a cylindrical pipe open at both ends. A portion of the cylindrical pipe with the fluid is shaded for a length d. The velocity of the fluid in the shaded region is shown by v toward the right. The cross sections of the shaded cylinder are marked as A. This cylinder of fluid flows past a point P on the cylindrical pipe. The velocity v is equal to d over t.\" width=\"875\" height=\"467\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fd62e2e38a3be87b55f34222b30c7f5d8bc95889\"></button>\n            </span>\n            \n        <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.2</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">Flow rate is the volume of fluid per unit time flowing past a point through the area <math display=\"inline\"><semantics><mrow><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{A} {}</annotation></semantics></annotation-xml></semantics></math>. Here the shaded cylinder of fluid flows past point <math display=\"inline\"><semantics><mrow><mrow><mrow><mtext>P</mtext></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mtext>P</mtext></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{P} {}</annotation></semantics></annotation-xml></semantics></math> in a uniform pipe in time <math display=\"inline\"><semantics><mrow><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{t} {}</annotation></semantics></annotation-xml></semantics></math>. The volume of the cylinder is <math display=\"inline\"><semantics><mrow><mrow><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ ital \"Ad\"} {}</annotation></semantics></annotation-xml></semantics></math> and the average velocity is <math display=\"inline\"><semantics><mrow><mrow><mrow><mrow>\n\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n\n<mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow>\n\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n\n<mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline  {v}} =d/t} {}</annotation></semantics></annotation-xml></semantics></math> so that the flow rate is <math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q= ital \"Ad\"/t=A {overline  {v}} } {}</annotation></semantics></annotation-xml></semantics></math>.</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"import-auto-id1062406\"><figure data-id=\"import-auto-id1062406\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"import-auto-id3181830\" data-alt=\"不同截面管道内流体流动示意图\">\n <button type=\"button\" aria-label=\"点击放大：不同截面管道内流体流动示意图\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/fd62e2e38a3be87b55f34222b30c7f5d8bc95889\" data-media-type=\"image/jpg\" alt=\"不同截面管道内流体流动示意图\" width=\"875\" height=\"467\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/fd62e2e38a3be87b55f34222b30c7f5d8bc95889\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.2</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">流量 is the volume of 流体 per unit time flowing past a point through the area <math display=\"inline\"><semantics><mrow><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{A} {}</annotation></semantics></annotation-xml></semantics></math>.Here the shaded cylinder of 流体 flows past point <math display=\"inline\"><semantics><mrow><mrow><mrow><mtext>P</mtext></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mtext>P</mtext></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{P} {}</annotation></semantics></annotation-xml></semantics></math> in a uniform pipe in time <math display=\"inline\"><semantics><mrow><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{t} {}</annotation></semantics></annotation-xml></semantics></math>.The volume of the cylinder is <math display=\"inline\"><semantics><mrow><mrow><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ ital \"Ad\"} {}</annotation></semantics></annotation-xml></semantics></math> and the average 速度 is <math display=\"inline\"><semantics><mrow><mrow><mrow><mrow>\n\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n\n<mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow>\n\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n\n<mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline {v}} =d/t} {}</annotation></semantics></annotation-xml></semantics></math> so that the 流量 is <math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mstyle fontstyle=\"italic\"><mrow><mtext>Ad</mtext></mrow></mstyle><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q= ital \"Ad\"/t=A {overline {v}} } {}</annotation></semantics></annotation-xml></semantics></math>.</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.2 Flow rate is the volume of fluid per unit time flowing past a point through the area A A size 12{A} {} . Here the shaded cylinder of fluid flows past point P P size 12{P} {} in a uniform pipe in time t t size 12{t} {} . The volume of the cylinder is Ad Ad size 12{ ital \"Ad\"} {} and the average velocity is v ¯ = d / t v ¯ = d / t size 12{ {overline {v}} =d/t} {} so that the flow rate is Q = Ad / t = A v ¯ Q = Ad / t = A v ¯ size 12{Q= ital \"Ad\"/t=A {overline {v}} } {} .",
+      "text_zh": "图 12.2 流量 is the volume of 流体 per unit time flowing past a point through the area A A size 12{A} {} .Here the shaded cylinder of 流体 flows past point P P size 12{P} {} in a uniform pipe in time t t size 12{t} {} .The volume of the cylinder is Ad Ad size 12{ ital \"Ad\"} {} and the average 速度 is v ¯ = d / t v ¯ = d / t size 12{ {overline {v}} =d/t} {} so that the 流量 is Q = Ad / t = A v ¯ Q = Ad / t = A v ¯ size 12{Q= ital \"Ad\"/t=A {overline {v}} } {} ."
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\">\n  <span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">12.1</span>\n  <span class=\"os-divider\"> </span></h3>",
+      "zh": "例题 12.1",
+      "text_en": "Example 12.1",
+      "text_zh": "例题 12.1"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating Volume from Flow Rate: The Heart Pumps a Lot of Blood in a Lifetime</h4>",
+      "zh": "<h4 data-type=\"title\">Calculating Volume from 流量: The Heart Pumps a Lot of Blood in a Lifetime</h4>",
+      "text_en": "Calculating Volume from Flow Rate: The Heart Pumps a Lot of Blood in a Lifetime",
+      "text_zh": "Calculating Volume from 流量: The Heart Pumps a Lot of Blood in a Lifetime"
+    },
+    {
+      "id": "import-auto-id2662952",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2662952\">How many cubic meters of blood does the heart pump in a 75-year lifetime, assuming the average flow rate is 5.00 L/min?</p>",
+      "zh": "<p id=\"import-auto-id2662952\">How many cubic meters of blood does the heart pump in a 75-year lifetime, assuming the average 流量 is 5.00 L/min?</p>",
+      "text_en": "How many cubic meters of blood does the heart pump in a 75-year lifetime, assuming the average flow rate is 5.00 L/min?",
+      "text_zh": "How many cubic meters of blood does the heart pump in a 75-year lifetime, assuming the average 流量 is 5.00 L/min?"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Strategy</h4>",
+      "zh": "对简摆进行类似的计算，结果也大致相同，即：",
+      "text_en": "Strategy",
+      "text_zh": "对简摆进行类似的计算，结果也大致相同，即："
+    },
+    {
+      "id": "fs-id1575796",
+      "tag": "p",
+      "en": "<p id=\"fs-id1575796\">Time and flow rate <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> are given, and so the volume <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>V</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>V</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{V} {}</annotation></semantics></annotation-xml></semantics></math></span></em> can be calculated from the definition of flow rate.</p>",
+      "zh": "<p id=\"fs-id1575796\">Time and 流量 <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> are given, and so the volume <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>V</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>V</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{V} {}</annotation></semantics></annotation-xml></semantics></math></span></em> can be calculated from the definition of 流量.</p>",
+      "text_en": "Time and flow rate Q Q size 12{Q} {} are given, and so the volume V V size 12{V} {} can be calculated from the definition of flow rate.",
+      "text_zh": "Time and 流量 Q Q size 12{Q} {} are given, and so the volume V V size 12{V} {} can be calculated from the definition of 流量."
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution</h4>",
+      "zh": "<h4 data-type=\"title\">解</h4>",
+      "text_en": "Solution",
+      "text_zh": "解"
+    },
+    {
+      "id": "fs-id3397174",
+      "tag": "p",
+      "en": "<p id=\"fs-id3397174\">Solving <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mi>V</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mi>V</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=V/t} {}</annotation></semantics></annotation-xml></semantics></math></span> for volume gives</p>",
+      "zh": "由 Q = V / t Q = V / t size 12{Q=V/t} {} 解出体积，得",
+      "text_en": "Solving Q = V / t Q = V / t size 12{Q=V/t} {} for volume gives",
+      "text_zh": "由 Q = V / t Q = V / t size 12{Q=V/t} {} 解出体积，得"
+    },
+    {
+      "id": "import-auto-id2393627",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2393627\">Substituting known values yields</p>",
+      "zh": "代入已知数值得出",
+      "text_en": "Substituting known values yields",
+      "text_zh": "代入已知数值得出"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Discussion</h4>",
+      "zh": "<h4 data-type=\"title\">讨论</h4>",
+      "text_en": "Discussion",
+      "text_zh": "讨论"
+    },
+    {
+      "id": "fs-id2950171",
+      "tag": "p",
+      "en": "<p id=\"fs-id2950171\">This amount is about 200,000 tons of blood. For comparison, this value is equivalent to about 200 times the volume of water contained in a 6-lane 50-m lap pool.</p>",
+      "zh": "该量约为 20 万吨血液。作为比较，约相当于 6 泳道、长 50 m 泳池蓄水量的 200 倍。",
+      "text_en": "This amount is about 200,000 tons of blood. For comparison, this value is equivalent to about 200 times the volume of water contained in a 6-lane 50-m lap pool.",
+      "text_zh": "该量约为 20 万吨血液。作为比较，约相当于 6 泳道、长 50 m 泳池蓄水量的 200 倍。"
+    },
+    {
+      "id": "import-auto-id2448171",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2448171\">Flow rate and velocity are related, but quite different, physical quantities. To make the distinction clear, think about the flow rate of a river. The greater the velocity of the water, the greater the flow rate of the river. But flow rate also depends on the size of the river. A rapid mountain stream carries far less water than the Amazon River in Brazil, for example. The precise relationship between flow rate <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> and velocity <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline  {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> is</p>",
+      "zh": "<p id=\"import-auto-id2448171\">流量 and 速度 are related, but quite different, physical quantities.To make the distinction clear, think about the 流量 of a river.The greater the 速度 of the water, the greater the 流量 of the river.But 流量 also depends on the size of the river.A rapid mountain stream carries far less water than the Amazon River in Brazil, for example.The precise relationship between 流量 <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>Q</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q} {}</annotation></semantics></annotation-xml></semantics></math></span></em> and 速度 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> is</p>",
+      "text_en": "Flow rate and velocity are related, but quite different, physical quantities. To make the distinction clear, think about the flow rate of a river. The greater the velocity of the water, the greater the flow rate of the river. But flow rate also depends on the size of the river. A rapid mountain stream carries far less water than the Amazon River in Brazil, for example. The precise relationship between flow rate Q Q size 12{Q} {} and velocity v ¯ v ¯ size 12{ {overline {v}} } {} is",
+      "text_zh": "流量 and 速度 are related, but quite different, physical quantities.To make the distinction clear, think about the 流量 of a river.The greater the 速度 of the water, the greater the 流量 of the river.But 流量 also depends on the size of the river.A rapid mountain stream carries far less water than the Amazon River in Brazil, for example.The precise relationship between 流量 Q Q size 12{Q} {} and 速度 v ¯ v ¯ size 12{ {overline {v}} } {} is"
+    },
+    {
+      "id": "import-auto-id3397398",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3397398\">where <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{A} {}</annotation></semantics></annotation-xml></semantics></math></span></em> is the cross-sectional area and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline  {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> is the average velocity. This equation seems logical enough. The relationship tells us that flow rate is directly proportional to both the magnitude of the average velocity (hereafter referred to as the speed) and the size of a river, pipe, or other conduit. The larger the conduit, the greater its cross-sectional area. <a href=\"12-1-flow-rate-and-its-relation-to-velocity#import-auto-id1062406\" class=\"autogenerated-content\" aria-label=\"View Figure 12.2\">Figure 12.2</a> illustrates how this relationship is obtained. The shaded cylinder has a volume</p>",
+      "zh": "<p id=\"import-auto-id3397398\">where <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>A</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{A} {}</annotation></semantics></annotation-xml></semantics></math></span></em> is the cross-sectional area and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> is the average 速度.This equation seems logical enough.The relationship tells us that 流量 is directly proportional to both the magnitude of the average 速度 (hereafter referred to as the 速率) and the size of a river, pipe, or other conduit.The larger the conduit, the greater its cross-sectional area. <a href=\"12-1-flow-rate-and-its-relation-to-velocity#import-auto-id1062406\" class=\"autogenerated-content\" aria-label=\"查看Figure 12.2\">Figure 12.2</a> illustrates how this relationship is obtained.The shaded cylinder has a volume</p>",
+      "text_en": "where A A size 12{A} {} is the cross-sectional area and v ¯ v ¯ size 12{ {overline {v}} } {} is the average velocity. This equation seems logical enough. The relationship tells us that flow rate is directly proportional to both the magnitude of the average velocity (hereafter referred to as the speed) and the size of a river, pipe, or other conduit. The larger the conduit, the greater its cross-sectional area. Figure 12.2 illustrates how this relationship is obtained. The shaded cylinder has a volume",
+      "text_zh": "where A A size 12{A} {} is the cross-sectional area and v ¯ v ¯ size 12{ {overline {v}} } {} is the average 速度.This equation seems logical enough.The relationship tells us that 流量 is directly proportional to both the magnitude of the average 速度 (hereafter referred to as the 速率) and the size of a river, pipe, or other conduit.The larger the conduit, the greater its cross-sectional area. Figure 12.2 illustrates how this relationship is obtained.The shaded cylinder has a volume"
+    },
+    {
+      "id": "import-auto-id2381286",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2381286\">which flows past the point <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mtext>P</mtext></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mtext>P</mtext></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{P} {}</annotation></semantics></annotation-xml></semantics></math></span> in a time <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{t} {}</annotation></semantics></annotation-xml></semantics></math></span>. Dividing both sides of this relationship by <em data-effect=\"italics\"><span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mi>t</mi></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{t} {}</annotation></semantics></annotation-xml></semantics></math></span></em> gives</p>",
+      "zh": "它在时间 P P size 12{P} {} 内流过点 t t size 12{t} {} 。将上式两边同除以 t t size 12{t} {} ，得",
+      "text_en": "which flows past the point P P size 12{P} {} in a time t t size 12{t} {} . Dividing both sides of this relationship by t t size 12{t} {} gives",
+      "text_zh": "它在时间 P P size 12{P} {} 内流过点 t t size 12{t} {} 。将上式两边同除以 t t size 12{t} {} ，得"
+    },
+    {
+      "id": "import-auto-id2648082",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2648082\">We note that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mi>V</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mi>V</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=V/t} {}</annotation></semantics></annotation-xml></semantics></math></span> and the average speed is \n\n<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline  {v}} =d/t} {}</annotation></semantics></annotation-xml></semantics></math></span>. Thus the equation becomes <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline  {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span>.</p>",
+      "zh": "<p id=\"import-auto-id2648082\">We note that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mi>V</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mrow><mi>V</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=V/t} {}</annotation></semantics></annotation-xml></semantics></math></span> and the average 速率 is \n\n<span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mrow><mi>d</mi><mo stretchy=\"false\">/</mo><mi>t</mi></mrow></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline {v}} =d/t} {}</annotation></semantics></annotation-xml></semantics></math></span>.Thus the equation becomes <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span>.</p>",
+      "text_en": "We note that Q = V / t Q = V / t size 12{Q=V/t} {} and the average speed is v ¯ = d / t v ¯ = d / t size 12{ {overline {v}} =d/t} {} . Thus the equation becomes Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} .",
+      "text_zh": "We note that Q = V / t Q = V / t size 12{Q=V/t} {} and the average 速率 is v ¯ = d / t v ¯ = d / t size 12{ {overline {v}} =d/t} {} .Thus the equation becomes Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} ."
+    },
+    {
+      "id": "import-auto-id2671288",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2671288\"><a href=\"12-1-flow-rate-and-its-relation-to-velocity#fs-id3175177\" class=\"autogenerated-content\" aria-label=\"View Figure 12.3\">Figure 12.3</a> shows an incompressible fluid flowing along a pipe of decreasing radius. Because the fluid is incompressible, the same amount of fluid must flow past any point in the tube in a given time to ensure continuity of flow. In this case, because the cross-sectional area of the pipe decreases, the velocity must necessarily increase. This logic can be extended to say that the flow rate must be the same at all points along the pipe. In particular, for points 1 and 2,</p>",
+      "zh": "<p id=\"import-auto-id2671288\"><a href=\"12-1-flow-rate-and-its-relation-to-velocity#fs-id3175177\" class=\"autogenerated-content\" aria-label=\"查看Figure 12.3\">Figure 12.3</a> shows an 不可压缩的 流体 flowing along a pipe of decreasing radius.Because the 流体 is 不可压缩的, the same amount of 流体 must flow past any point in the tube in a given time to ensure continuity of flow.In this case, because the cross-sectional area of the pipe decreases, the 速度 must necessarily increase.This logic can be extended to say that the 流量 must be the same at all points along the pipe.In particular, for points 1 and 2,</p>",
+      "text_en": "Figure 12.3 shows an incompressible fluid flowing along a pipe of decreasing radius. Because the fluid is incompressible, the same amount of fluid must flow past any point in the tube in a given time to ensure continuity of flow. In this case, because the cross-sectional area of the pipe decreases, the velocity must necessarily increase. This logic can be extended to say that the flow rate must be the same at all points along the pipe. In particular, for points 1 and 2,",
+      "text_zh": "Figure 12.3 shows an 不可压缩的 流体 flowing along a pipe of decreasing radius.Because the 流体 is 不可压缩的, the same amount of 流体 must flow past any point in the tube in a given time to ensure continuity of flow.In this case, because the cross-sectional area of the pipe decreases, the 速度 must necessarily increase.This logic can be extended to say that the 流量 must be the same at all points along the pipe.In particular, for points 1 and 2,"
+    },
+    {
+      "id": "import-auto-id3047364",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3047364\">This is called the equation of continuity and is valid for any incompressible fluid. The consequences of the equation of continuity can be observed when water flows from a hose into a narrow spray nozzle: it emerges with a large speed—that is the purpose of the nozzle. Conversely, when a river empties into one end of a reservoir, the water slows considerably, perhaps picking up speed again when it leaves the other end of the reservoir. In other words, speed increases when cross-sectional area decreases, and speed decreases when cross-sectional area increases.</p>",
+      "zh": "<p id=\"import-auto-id3047364\">This is called the equation of continuity and is valid for any 不可压缩的 流体.The consequences of the equation of continuity can be observed when water flows from a hose into a narrow spray nozzle: it emerges with a large 速率—that is the purpose of the nozzle.Conversely, when a river empties into one end of a reservoir, the water slows considerably, perhaps picking up 速率 again when it leaves the other end of the reservoir.In other words, 速率 increases when cross-sectional area decreases, and 速率 decreases when cross-sectional area increases.</p>",
+      "text_en": "This is called the equation of continuity and is valid for any incompressible fluid. The consequences of the equation of continuity can be observed when water flows from a hose into a narrow spray nozzle: it emerges with a large speed—that is the purpose of the nozzle. Conversely, when a river empties into one end of a reservoir, the water slows considerably, perhaps picking up speed again when it leaves the other end of the reservoir. In other words, speed increases when cross-sectional area decreases, and speed decreases when cross-sectional area increases.",
+      "text_zh": "This is called the equation of continuity and is valid for any 不可压缩的 流体.The consequences of the equation of continuity can be observed when water flows from a hose into a narrow spray nozzle: it emerges with a large 速率—that is the purpose of the nozzle.Conversely, when a river empties into one end of a reservoir, the water slows considerably, perhaps picking up 速率 again when it leaves the other end of the reservoir.In other words, 速率 increases when cross-sectional area decreases, and 速率 decreases when cross-sectional area increases."
+    },
+    {
+      "id": "fs-id3175177",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"fs-id3175177\"><figure data-id=\"fs-id3175177\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id3399724\" data-alt=\"The figure shows a cylindrical tube broad at the left and narrow at the right. The fluid is shown to flow through the cylindrical tube toward right along the axis of the tube. A shaded area is marked on the broader cylinder on the left. A cross section is marked on it as A one. A point one is marked on this cross section. The velocity of the fluid through the shaded area on narrow tube is marked by v one as an arrow toward right. Another shaded area is marked on the narrow cylindrical on the right. The shaded area on narrow tube is longer than the one on broader tube to show that when a tube narrows, the same volume occupies a greater length. A cross section is marked on the narrow cylindrical tube as A two. A point two is marked on this cross section. The velocity of fluid through the shaded area on narrow tube is marked v two toward right. The arrow depicting v two is longer than for v one showing v two to be greater in value than v one.\">\n                <button type=\"button\" aria-label=\"Click to enlarge image of The figure shows a cylindrical tube broad at the left and narrow at the right. The fluid is shown to flow through the cylindrical tube toward right along the axis of the tube. A shaded area is marked on the broader cylinder on the left. A cross section is marked on it as A one. A point one is marked on this cross section. The velocity of the fluid through the shaded area on narrow tube is marked by v one as an arrow toward right. Another shaded area is marked on the narrow cylindrical on the right. The shaded area on narrow tube is longer than the one on broader tube to show that when a tube narrows, the same volume occupies a greater length. A cross section is marked on the narrow cylindrical tube as A two. A point two is marked on this cross section. The velocity of fluid through the shaded area on narrow tube is marked v two toward right. The arrow depicting v two is longer than for v one showing v two to be greater in value than v one.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/44fe944d7e9a516fad423187dc27dd6533b5e7d3\" data-media-type=\"image/jpg\" alt=\"The figure shows a cylindrical tube broad at the left and narrow at the right. The fluid is shown to flow through the cylindrical tube toward right along the axis of the tube. A shaded area is marked on the broader cylinder on the left. A cross section is marked on it as A one. A point one is marked on this cross section. The velocity of the fluid through the shaded area on narrow tube is marked by v one as an arrow toward right. Another shaded area is marked on the narrow cylindrical on the right. The shaded area on narrow tube is longer than the one on broader tube to show that when a tube narrows, the same volume occupies a greater length. A cross section is marked on the narrow cylindrical tube as A two. A point two is marked on this cross section. The velocity of fluid through the shaded area on narrow tube is marked v two toward right. The arrow depicting v two is longer than for v one showing v two to be greater in value than v one.\" width=\"875\" height=\"255\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/44fe944d7e9a516fad423187dc27dd6533b5e7d3\"></button>\n            </span>\n            \n          <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">12.3</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">When a tube narrows, the same volume occupies a greater length. For the same volume to pass points 1 and 2 in a given time, the speed must be greater at point 2. The process is exactly reversible. If the fluid flows in the opposite direction, its speed will decrease when the tube widens. (Note that the relative volumes of the two cylinders and the corresponding velocity vector arrows are not drawn to scale.)</span>\n</figcaption></figure></div>",
+      "zh": "<div class=\"os-figure\" id=\"fs-id3175177\"><figure data-id=\"fs-id3175177\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"fs-id3399724\" data-alt=\"不同截面管道内流体流动示意图\">\n <button type=\"button\" aria-label=\"点击放大：不同截面管道内流体流动示意图\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/44fe944d7e9a516fad423187dc27dd6533b5e7d3\" data-media-type=\"image/jpg\" alt=\"不同截面管道内流体流动示意图\" width=\"875\" height=\"255\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/44fe944d7e9a516fad423187dc27dd6533b5e7d3\"></button>\n </span>\n \n <figcaption class=\"os-caption-container\">\n <span class=\"os-title-label\">图 </span>\n<span class=\"os-number\">12.3</span>\n\n\n\n <span class=\"os-divider\"> </span>\n <span class=\"os-caption\">When a tube narrows, the same volume occupies a greater length.For the same volume to pass points 1 and 2 in a given time, the 速率 must be greater at point 2.The process is exactly reversible.If the 流体 flows in the opposite direction, its 速率 will decrease when the tube widens.(Note that the relative volumes of the two cylinders and the corresponding 速度 vector arrows are not drawn to scale.)</span>\n</figcaption></figure></div>",
+      "text_en": "Figure 12.3 When a tube narrows, the same volume occupies a greater length. For the same volume to pass points 1 and 2 in a given time, the speed must be greater at point 2. The process is exactly reversible. If the fluid flows in the opposite direction, its speed will decrease when the tube widens. (Note that the relative volumes of the two cylinders and the corresponding velocity vector arrows are not drawn to scale.)",
+      "text_zh": "图 12.3 When a tube narrows, the same volume occupies a greater length.For the same volume to pass points 1 and 2 in a given time, the 速率 must be greater at point 2.The process is exactly reversible.If the 流体 flows in the opposite direction, its 速率 will decrease when the tube widens.(Note that the relative volumes of the two cylinders and the corresponding 速度 vector arrows are not drawn to scale.)"
+    },
+    {
+      "id": "import-auto-id3358539",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3358539\">Since liquids are essentially incompressible, the equation of continuity is valid for all liquids. However, gases are compressible, and so the equation must be applied with caution to gases if they are subjected to compression or expansion.</p>",
+      "zh": "<p id=\"import-auto-id3358539\">Since liquids are essentially 不可压缩的, the equation of continuity is valid for all liquids.However, gases are 可压缩的, and so the equation must be applied with caution to gases if they are subjected to compression or expansion.</p>",
+      "text_en": "Since liquids are essentially incompressible, the equation of continuity is valid for all liquids. However, gases are compressible, and so the equation must be applied with caution to gases if they are subjected to compression or expansion.",
+      "text_zh": "Since liquids are essentially 不可压缩的, the equation of continuity is valid for all liquids.However, gases are 可压缩的, and so the equation must be applied with caution to gases if they are subjected to compression or expansion."
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\" data-type=\"\">Making Connections: Incompressible Fluid</span></h3>",
+      "zh": "<h3 class=\"os-title\" data-type=\"title\">\n <span class=\"os-title-label\" data-type=\"\">Making Connections: 不可压缩的 流体</span></h3>",
+      "text_en": "Making Connections: Incompressible Fluid",
+      "text_zh": "Making Connections: 不可压缩的 流体"
+    },
+    {
+      "id": "fs-id1373482",
+      "tag": "p",
+      "en": "<p id=\"fs-id1373482\">The continuity equation tells us that the flow rate must be the same throughout an incompressible fluid. The flow rate, <em data-effect=\"italics\">Q</em>, has units of volume per unit time (m<sup>3</sup>/s). Another way to think about it would be as a conservation principle, that the volume of fluid flowing past any point in a given amount of time must be conserved throughout the fluid.</p>",
+      "zh": "<p id=\"fs-id1373482\">The continuity equation tells us that the 流量 must be the same throughout an 不可压缩的 流体.The 流量, <em data-effect=\"italics\">Q</em>, has units of volume per unit time (m<sup>3</sup>/s).Another way to think about it would be as a conservation principle, that the volume of 流体 flowing past any point in a given amount of time must be conserved throughout the 流体.</p>",
+      "text_en": "The continuity equation tells us that the flow rate must be the same throughout an incompressible fluid. The flow rate, Q , has units of volume per unit time (m 3 /s). Another way to think about it would be as a conservation principle, that the volume of fluid flowing past any point in a given amount of time must be conserved throughout the fluid.",
+      "text_zh": "The continuity equation tells us that the 流量 must be the same throughout an 不可压缩的 流体.The 流量, Q , has units of volume per unit time (m 3 /s).Another way to think about it would be as a conservation principle, that the volume of 流体 flowing past any point in a given amount of time must be conserved throughout the 流体."
+    },
+    {
+      "id": "fs-id1935146",
+      "tag": "p",
+      "en": "<p id=\"fs-id1935146\">For incompressible fluids, we can also say that the mass flowing past any point in a given amount of time must also be conserved. That is because the mass of a given volume of fluid is just the density of the fluid multiplied by the volume:</p>",
+      "zh": "<p id=\"fs-id1935146\">For 不可压缩的 流体, we can also say that the 质量 flowing past any point in a given amount of time must also be conserved.That is because the 质量 of a given volume of 流体 is just the 密度 of the 流体 multiplied by the volume:</p>",
+      "text_en": "For incompressible fluids, we can also say that the mass flowing past any point in a given amount of time must also be conserved. That is because the mass of a given volume of fluid is just the density of the fluid multiplied by the volume:",
+      "text_zh": "For 不可压缩的 流体, we can also say that the 质量 flowing past any point in a given amount of time must also be conserved.That is because the 质量 of a given volume of 流体 is just the 密度 of the 流体 multiplied by the volume:"
+    },
+    {
+      "id": "fs-id2002428",
+      "tag": "p",
+      "en": "<p id=\"fs-id2002428\">When we say a fluid is incompressible, we mean that the density of the fluid does not change. Every cubic meter of fluid has the same number of particles. There is no room to add more particles, nor is the fluid allowed to expand so that the particles will spread out. Since the density is constant, we can express the conservation principle as follows for any two regions of fluid flow, starting with the continuity equation:</p>",
+      "zh": "<p id=\"fs-id2002428\">When we say a 流体 is 不可压缩的, we mean that the 密度 of the 流体 does not change.Every cubic meter of 流体 has the same number of particles.There is no room to add more particles, nor is the 流体 allowed to expand so that the particles will spread out.Since the 密度 is constant, we can express the conservation principle as follows for any two regions of 流体 flow, starting with the continuity equation:</p>",
+      "text_en": "When we say a fluid is incompressible, we mean that the density of the fluid does not change. Every cubic meter of fluid has the same number of particles. There is no room to add more particles, nor is the fluid allowed to expand so that the particles will spread out. Since the density is constant, we can express the conservation principle as follows for any two regions of fluid flow, starting with the continuity equation:",
+      "text_zh": "When we say a 流体 is 不可压缩的, we mean that the 密度 of the 流体 does not change.Every cubic meter of 流体 has the same number of particles.There is no room to add more particles, nor is the 流体 allowed to expand so that the particles will spread out.Since the 密度 is constant, we can express the conservation principle as follows for any two regions of 流体 flow, starting with the continuity equation:"
+    },
+    {
+      "id": "fs-id1489192",
+      "tag": "p",
+      "en": "<p id=\"fs-id1489192\">More generally, we say that the mass flow rate <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mi>Δ</mi><mi>m</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mi>Δ</mi><mi>m</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> is conserved.</p>",
+      "zh": "<p id=\"fs-id1489192\">More generally, we say that the 质量流量 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mi>Δ</mi><mi>m</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mi>Δ</mi><mi>m</mi></mrow><mrow><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow><mo>)</mo></mrow></mrow></annotation-xml></semantics></math></span> is conserved.</p>",
+      "text_en": "More generally, we say that the mass flow rate ( Δ m Δ t ) ( Δ m Δ t ) is conserved.",
+      "text_zh": "More generally, we say that the 质量流量 ( Δ m Δ t ) ( Δ m Δ t ) is conserved."
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\">\n  <span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">12.2</span>\n  <span class=\"os-divider\"> </span></h3>",
+      "zh": "例题 12.2",
+      "text_en": "Example 12.2",
+      "text_zh": "例题 12.2"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating Fluid Speed: Speed Increases When a Tube Narrows</h4>",
+      "zh": "<h4 data-type=\"title\">Calculating 流体 速率: 速率 Increases When a Tube Narrows</h4>",
+      "text_en": "Calculating Fluid Speed: Speed Increases When a Tube Narrows",
+      "text_zh": "Calculating 流体 速率: 速率 Increases When a Tube Narrows"
+    },
+    {
+      "id": "import-auto-id2950524",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2950524\">A nozzle with a radius of 0.250 cm is attached to a garden hose with a radius of 0.900 cm. The flow rate through hose and nozzle is 0.500 L/s. Calculate the speed of the water (a) in the hose and (b) in the nozzle.</p>",
+      "zh": "<p id=\"import-auto-id2950524\">A nozzle with a radius of 0.250 cm is attached to a garden hose with a radius of 0.900 cm.The 流量 through hose and nozzle is 0.500 L/s.Calculate the 速率 of the water (a) in the hose and (b) in the nozzle.</p>",
+      "text_en": "A nozzle with a radius of 0.250 cm is attached to a garden hose with a radius of 0.900 cm. The flow rate through hose and nozzle is 0.500 L/s. Calculate the speed of the water (a) in the hose and (b) in the nozzle.",
+      "text_zh": "A nozzle with a radius of 0.250 cm is attached to a garden hose with a radius of 0.900 cm.The 流量 through hose and nozzle is 0.500 L/s.Calculate the 速率 of the water (a) in the hose and (b) in the nozzle."
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Strategy</h4>",
+      "zh": "对简摆进行类似的计算，结果也大致相同，即：",
+      "text_en": "Strategy",
+      "text_zh": "对简摆进行类似的计算，结果也大致相同，即："
+    },
+    {
+      "id": "fs-id2668071",
+      "tag": "p",
+      "en": "<p id=\"fs-id2668071\">We can use the relationship between flow rate and speed to find both velocities. We will use the subscript 1 for the hose and 2 for the nozzle.</p>",
+      "zh": "<p id=\"fs-id2668071\">We can use the relationship between 流量 and 速率 to find both velocities.We will use the subscript 1 for the hose and 2 for the nozzle.</p>",
+      "text_en": "We can use the relationship between flow rate and speed to find both velocities. We will use the subscript 1 for the hose and 2 for the nozzle.",
+      "text_zh": "We can use the relationship between 流量 and 速率 to find both velocities.We will use the subscript 1 for the hose and 2 for the nozzle."
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (a)</h4>",
+      "zh": "<h4 data-type=\"title\">(a) 的解法</h4>",
+      "text_en": "Solution for (a)",
+      "text_zh": "(a) 的解法"
+    },
+    {
+      "id": "fs-id1462186",
+      "tag": "p",
+      "en": "<p id=\"fs-id1462186\">First, we solve <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline  {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{v rSub { size 8{1} } } {}</annotation></semantics></annotation-xml></semantics></math></span> and note that the cross-sectional area is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>A</mi><mo stretchy=\"false\">=</mo><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mi>A</mi><mo stretchy=\"false\">=</mo><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{A=πr rSup { size 8{2} } } {}</annotation></semantics></annotation-xml></semantics></math></span>, yielding</p>",
+      "zh": "<p id=\"fs-id1462186\">First, we solve <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{v rSub { size 8{1} } } {}</annotation></semantics></annotation-xml></semantics></math></span> and note that the cross-sectional area is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>A</mi><mo stretchy=\"false\">=</mo><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mi>A</mi><mo stretchy=\"false\">=</mo><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{A=πr rSup { size 8{2} } } {}</annotation></semantics></annotation-xml></semantics></math></span>生成</p>",
+      "text_en": "First, we solve Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} for v 1 v 1 size 12{v rSub { size 8{1} } } {} and note that the cross-sectional area is A = πr 2 A = πr 2 size 12{A=πr rSup { size 8{2} } } {} , yielding",
+      "text_zh": "First, we solve Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} for v 1 v 1 size 12{v rSub { size 8{1} } } {} and note that the cross-sectional area is A = πr 2 A = πr 2 size 12{A=πr rSup { size 8{2} } } {} 生成"
+    },
+    {
+      "id": "import-auto-id2385058",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2385058\">Substituting known values and making appropriate unit conversions yields</p>",
+      "zh": "代入已知数值并作适当单位换算，得",
+      "text_en": "Substituting known values and making appropriate unit conversions yields",
+      "text_zh": "代入已知数值并作适当单位换算，得"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (b)</h4>",
+      "zh": "<h4 data-type=\"title\">(b) 的解法</h4>",
+      "text_en": "Solution for (b)",
+      "text_zh": "(b) 的解法"
+    },
+    {
+      "id": "fs-id2057762",
+      "tag": "p",
+      "en": "<p id=\"fs-id2057762\">We could repeat this calculation to find the speed in the nozzle <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline  {v rSub { size 8{2} } }} } {}</annotation></semantics></annotation-xml></semantics></math></span>, but we will use the equation of continuity to give a somewhat different insight. Using the equation which states</p>",
+      "zh": "<p id=\"fs-id2057762\">We could repeat this calculation to find the 速率 in the nozzle <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline {v rSub { size 8{2} } }} } {}</annotation></semantics></annotation-xml></semantics></math></span>, but we will use the equation of continuity to give a somewhat different insight.Using the equation which states</p>",
+      "text_en": "We could repeat this calculation to find the speed in the nozzle v ¯ 2 v ¯ 2 size 12{ {overline {v rSub { size 8{2} } }} } {} , but we will use the equation of continuity to give a somewhat different insight. Using the equation which states",
+      "text_zh": "We could repeat this calculation to find the 速率 in the nozzle v ¯ 2 v ¯ 2 size 12{ {overline {v rSub { size 8{2} } }} } {} , but we will use the equation of continuity to give a somewhat different insight.Using the equation which states"
+    },
+    {
+      "id": "import-auto-id1119518",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1119518\">solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline  {v rSub { size 8{2} } }} } {}</annotation></semantics></annotation-xml></semantics></math></span> and substituting <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{πr rSup { size 8{2} } } {}</annotation></semantics></annotation-xml></semantics></math></span> for the cross-sectional area yields</p>",
+      "zh": "解出 v ¯ 2 v ¯ 2 size 12{ {overline {v rSub { size 8{2} } }} } {} 并代入 πr 2 πr 2 size 12{πr rSup { size 8{2} } } {} 作为横截面积，得",
+      "text_en": "solving for v ¯ 2 v ¯ 2 size 12{ {overline {v rSub { size 8{2} } }} } {} and substituting πr 2 πr 2 size 12{πr rSup { size 8{2} } } {} for the cross-sectional area yields",
+      "text_zh": "解出 v ¯ 2 v ¯ 2 size 12{ {overline {v rSub { size 8{2} } }} } {} 并代入 πr 2 πr 2 size 12{πr rSup { size 8{2} } } {} 作为横截面积，得"
+    },
+    {
+      "id": "import-auto-id1186311",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1186311\">Substituting known values,</p>",
+      "zh": "代入已知数值，",
+      "text_en": "Substituting known values,",
+      "text_zh": "代入已知数值，"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Discussion</h4>",
+      "zh": "<h4 data-type=\"title\">讨论</h4>",
+      "text_en": "Discussion",
+      "text_zh": "讨论"
+    },
+    {
+      "id": "import-auto-id1909073",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1909073\">A speed of 1.96 m/s is about right for water emerging from a nozzleless hose. The nozzle produces a considerably faster stream merely by constricting the flow to a narrower tube.</p>",
+      "zh": "<p id=\"import-auto-id1909073\">A 速率 of 1.96 m/s is about right for water emerging from a nozzleless hose.The nozzle produces a considerably faster stream merely by constricting the flow to a narrower tube.</p>",
+      "text_en": "A speed of 1.96 m/s is about right for water emerging from a nozzleless hose. The nozzle produces a considerably faster stream merely by constricting the flow to a narrower tube.",
+      "text_zh": "A 速率 of 1.96 m/s is about right for water emerging from a nozzleless hose.The nozzle produces a considerably faster stream merely by constricting the flow to a narrower tube."
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\" data-type=\"\">Making Connections: Different-Sized Pipes</span></h3>",
+      "zh": "<h3 class=\"os-title\" data-type=\"title\">\n <span class=\"os-title-label\" data-type=\"\">联系与应用：不同尺寸的管道</span></h3>",
+      "text_en": "Making Connections: Different-Sized Pipes",
+      "text_zh": "联系与应用：不同尺寸的管道"
+    },
+    {
+      "id": "fs-id1774759",
+      "tag": "p",
+      "en": "<p id=\"fs-id1774759\">For incompressible fluids, the density of the fluid remains constant throughout, no matter the flow rate or the size of the opening through which the fluid flows. We say that, to ensure continuity of flow, the amount of fluid that flows past any point is constant. That amount can be measured by either volume or mass.</p>",
+      "zh": "<p id=\"fs-id1774759\">For 不可压缩的 流体, the 密度 of the 流体 remains constant throughout, no matter the 流量 or the size of the opening through which the 流体 flows.We say that, to ensure continuity of flow, the amount of 流体 that flows past any point is constant.That amount can be measured by either volume or 质量.</p>",
+      "text_en": "For incompressible fluids, the density of the fluid remains constant throughout, no matter the flow rate or the size of the opening through which the fluid flows. We say that, to ensure continuity of flow, the amount of fluid that flows past any point is constant. That amount can be measured by either volume or mass.",
+      "text_zh": "For 不可压缩的 流体, the 密度 of the 流体 remains constant throughout, no matter the 流量 or the size of the opening through which the 流体 flows.We say that, to ensure continuity of flow, the amount of 流体 that flows past any point is constant.That amount can be measured by either volume or 质量."
+    },
+    {
+      "id": "fs-id2144825",
+      "tag": "p",
+      "en": "<p id=\"fs-id2144825\">Flow rate has units of volume/time (m<sup>3</sup>/s or L/s). Mass flow rate <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mrow>\n      <mi>Δ</mi><mi>m</mi>\n     </mrow>\n     <mrow>\n      <mi>Δ</mi><mi>t</mi>\n     </mrow>\n    </mfrac>\n    \n   </mrow>\n  <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n  <mrow><mo>(</mo>\n   <mrow>\n    <mfrac>\n     <mrow>\n      <mi>Δ</mi><mi>m</mi>\n     </mrow>\n     <mrow>\n      <mi>Δ</mi><mi>t</mi>\n     </mrow>\n    </mfrac>\n    \n   </mrow>\n  <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> has units of mass/time (kg/s) and can be calculated from the flow rate by using the density:</p>",
+      "zh": "<p id=\"fs-id2144825\">流量 has units of volume/time (m<sup>3</sup>/s or L/s).质量流量 <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow>\n <mrow>\n <mrow><mo>(</mo>\n <mrow>\n <mfrac>\n <mrow>\n <mi>Δ</mi><mi>m</mi>\n </mrow>\n <mrow>\n <mi>Δ</mi><mi>t</mi>\n </mrow>\n </mfrac>\n \n </mrow>\n <mo>)</mo></mrow>\n </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><mrow>\n <mrow><mo>(</mo>\n <mrow>\n <mfrac>\n <mrow>\n <mi>Δ</mi><mi>m</mi>\n </mrow>\n <mrow>\n <mi>Δ</mi><mi>t</mi>\n </mrow>\n </mfrac>\n \n </mrow>\n <mo>)</mo></mrow>\n </mrow></annotation-xml></semantics></math></span> has units of 质量/time (kg/s) and can be calculated from the 流量 by using the 密度:</p>",
+      "text_en": "Flow rate has units of volume/time (m 3 /s or L/s). Mass flow rate ( Δ m Δ t ) ( Δ m Δ t ) has units of mass/time (kg/s) and can be calculated from the flow rate by using the density:",
+      "text_zh": "流量 has units of volume/time (m 3 /s or L/s).质量流量 ( Δ m Δ t ) ( Δ m Δ t ) has units of 质量/time (kg/s) and can be calculated from the 流量 by using the 密度:"
+    },
+    {
+      "id": "fs-id1248631",
+      "tag": "p",
+      "en": "<p id=\"fs-id1248631\">The average mass flow rate can be found from the flow rate:</p>",
+      "zh": "<p id=\"fs-id1248631\">The average 质量流量 can be found from the 流量:</p>",
+      "text_en": "The average mass flow rate can be found from the flow rate:",
+      "text_zh": "The average 质量流量 can be found from the 流量:"
+    },
+    {
+      "id": "fs-id1400970",
+      "tag": "p",
+      "en": "<p id=\"fs-id1400970\">Suppose that crude oil with a density of 880 kg/m<sup>3</sup> is flowing through a pipe with a diameter of 55 cm and a speed of 1.8 m/s. Calculate the new speed of the crude oil when the pipe narrows to a new diameter of 31 cm, and calculate the mass flow rate in both sections of the pipe, assuming the density of the oil is constant throughout the pipe.</p>",
+      "zh": "<p id=\"fs-id1400970\">Suppose that crude oil with a 密度 of 880 kg/m<sup>3</sup> is flowing through a pipe with a diameter of 55 cm and a 速率 of 1.8 m/s.Calculate the new 速率 of the crude oil when the pipe narrows to a new diameter of 31 cm, and calculate the 质量流量 in both sections of the pipe, assuming the 密度 of the oil is constant throughout the pipe.</p>",
+      "text_en": "Suppose that crude oil with a density of 880 kg/m 3 is flowing through a pipe with a diameter of 55 cm and a speed of 1.8 m/s. Calculate the new speed of the crude oil when the pipe narrows to a new diameter of 31 cm, and calculate the mass flow rate in both sections of the pipe, assuming the density of the oil is constant throughout the pipe.",
+      "text_zh": "Suppose that crude oil with a 密度 of 880 kg/m 3 is flowing through a pipe with a diameter of 55 cm and a 速率 of 1.8 m/s.Calculate the new 速率 of the crude oil when the pipe narrows to a new diameter of 31 cm, and calculate the 质量流量 in both sections of the pipe, assuming the 密度 of the oil is constant throughout the pipe."
+    },
+    {
+      "id": "fs-id2716338",
+      "tag": "p",
+      "en": "<p id=\"fs-id2716338\">Solution: To calculate the new speed, we simply use the continuity equation.</p>",
+      "zh": "<p id=\"fs-id2716338\">Solution: To calculate the new 速率, we simply use the continuity equation.</p>",
+      "text_en": "Solution: To calculate the new speed, we simply use the continuity equation.",
+      "text_zh": "Solution: To calculate the new 速率, we simply use the continuity equation."
+    },
+    {
+      "id": "fs-id535263",
+      "tag": "p",
+      "en": "<p id=\"fs-id535263\">Since the cross section of a pipe is a circle, the area of each cross section can be found as follows:</p>",
+      "zh": "<p id=\"fs-id535263\">由于管道的横截面是圆形，每个横截面的面积可按如下方式求得：</p>",
+      "text_en": "Since the cross section of a pipe is a circle, the area of each cross section can be found as follows:",
+      "text_zh": "由于管道的横截面是圆形，每个横截面的面积可按如下方式求得："
+    },
+    {
+      "id": "fs-id1328164",
+      "tag": "p",
+      "en": "<p id=\"fs-id1328164\">For the larger pipe:</p>",
+      "zh": "<p id=\"fs-id1328164\">对于较粗的管道：</p>",
+      "text_en": "For the larger pipe:",
+      "text_zh": "对于较粗的管道："
+    },
+    {
+      "id": "fs-id1996998",
+      "tag": "p",
+      "en": "<p id=\"fs-id1996998\">For the smaller pipe:</p>",
+      "zh": "<p id=\"fs-id1996998\">对于较细的管道：</p>",
+      "text_en": "For the smaller pipe:",
+      "text_zh": "对于较细的管道："
+    },
+    {
+      "id": "fs-id1407132",
+      "tag": "p",
+      "en": "<p id=\"fs-id1407132\">So the larger part of the pipe (<em data-effect=\"italics\">A</em><sub>1</sub>) has a cross-sectional area of 0.238 m<sup>2</sup>, and the smaller part of the pipe (<em data-effect=\"italics\">A</em><sub>2</sub>) has a cross-sectional area of 0.0755 m<sup>2</sup>. The continuity equation tells us that the oil will flow faster through the portion of the pipe with the smaller cross-sectional area. Using the continuity equation, we get</p>",
+      "zh": "<p id=\"fs-id1407132\">因此，管道较粗部分（<em data-effect=\"italics\">A</em><sub>1</sub>）的横截面积为 0.238 m<sup>2</sup>，较细部分（<em data-effect=\"italics\">A</em><sub>2</sub>）的横截面积为 0.0755 m<sup>2</sup>。连续性方程告诉我们，油在横截面积较小的管段中流速更快。利用连续性方程，我们得到</p>",
+      "text_en": "So the larger part of the pipe ( A 1 ) has a cross-sectional area of 0.238 m 2 , and the smaller part of the pipe ( A 2 ) has a cross-sectional area of 0.0755 m 2 . The continuity equation tells us that the oil will flow faster through the portion of the pipe with the smaller cross-sectional area. Using the continuity equation, we get",
+      "text_zh": "因此，管道较粗部分（ A 1 ）的横截面积为 0.238 m 2 ，较细部分（ A 2 ）的横截面积为 0.0755 m 2 。连续性方程告诉我们，油在横截面积较小的管段中流速更快。利用连续性方程，我们得到"
+    },
+    {
+      "id": "fs-id1811266",
+      "tag": "p",
+      "en": "<p id=\"fs-id1811266\">So we find that the oil is flowing at a speed of 1.8 m/s through the larger section of the pipe (<em data-effect=\"italics\">A</em><sub>1</sub>), and it is flowing much faster (5.7 m/s) through the smaller section (<em data-effect=\"italics\">A</em><sub>2</sub>).</p>",
+      "zh": "<p id=\"fs-id1811266\">So we find that the oil is flowing at a 速率 of 1.8 m/s through the larger section of the pipe (<em data-effect=\"italics\">A</em><sub>1</sub>), and it is flowing much faster (5.7 m/s) through the smaller section (<em data-effect=\"italics\">A</em><sub>2</sub>).</p>",
+      "text_en": "So we find that the oil is flowing at a speed of 1.8 m/s through the larger section of the pipe ( A 1 ), and it is flowing much faster (5.7 m/s) through the smaller section ( A 2 ).",
+      "text_zh": "So we find that the oil is flowing at a 速率 of 1.8 m/s through the larger section of the pipe ( A 1 ), and it is flowing much faster (5.7 m/s) through the smaller section ( A 2 )."
+    },
+    {
+      "id": "fs-id1441877",
+      "tag": "p",
+      "en": "<p id=\"fs-id1441877\">The mass flow rate in both sections should be the same.</p>",
+      "zh": "<p id=\"fs-id1441877\">The 质量流量 in both sections should be the same.</p>",
+      "text_en": "The mass flow rate in both sections should be the same.",
+      "text_zh": "The 质量流量 in both sections should be the same."
+    },
+    {
+      "id": "fs-id3216297",
+      "tag": "p",
+      "en": "<p id=\"fs-id3216297\">For the larger portion of the pipe:</p>",
+      "zh": "<p id=\"fs-id3216297\">对于管道较粗的部分：</p>",
+      "text_en": "For the larger portion of the pipe:",
+      "text_zh": "对于管道较粗的部分："
+    },
+    {
+      "id": "fs-id1451894",
+      "tag": "p",
+      "en": "<p id=\"fs-id1451894\">For the smaller portion of the pipe:</p>",
+      "zh": "<p id=\"fs-id1451894\">对于管道较细的部分：</p>",
+      "text_en": "For the smaller portion of the pipe:",
+      "text_zh": "对于管道较细的部分："
+    },
+    {
+      "id": "fs-id1926371",
+      "tag": "p",
+      "en": "<p id=\"fs-id1926371\">And so mass is conserved throughout the pipe. Every second, 380 kg of oil flows out of the larger portion of the pipe, and 380 kg of oil flows into the smaller portion of the pipe.</p>",
+      "zh": "<p id=\"fs-id1926371\">And so 质量 is conserved throughout the pipe.Every second, 380 kg of oil flows out of the larger portion of the pipe, and 380 kg of oil flows into the smaller portion of the pipe.</p>",
+      "text_en": "And so mass is conserved throughout the pipe. Every second, 380 kg of oil flows out of the larger portion of the pipe, and 380 kg of oil flows into the smaller portion of the pipe.",
+      "text_zh": "And so 质量 is conserved throughout the pipe.Every second, 380 kg of oil flows out of the larger portion of the pipe, and 380 kg of oil flows into the smaller portion of the pipe."
+    },
+    {
+      "id": "import-auto-id1011172",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1011172\">The solution to the last part of the example shows that speed is inversely proportional to the <em data-effect=\"italics\">square</em> of the radius of the tube, making for large effects when radius varies. We can blow out a candle at quite a distance, for example, by pursing our lips, whereas blowing on a candle with our mouth wide open is quite ineffective.</p>",
+      "zh": "<p id=\"import-auto-id1011172\">The solution to the last part of the example shows that 速率 is inversely proportional to the <em data-effect=\"italics\">square</em> of the radius of the tube, making for large effects when radius varies.We can blow out a candle at quite a distance, for example, by pursing our lips, whereas blowing on a candle with our mouth wide open is quite ineffective.</p>",
+      "text_en": "The solution to the last part of the example shows that speed is inversely proportional to the square of the radius of the tube, making for large effects when radius varies. We can blow out a candle at quite a distance, for example, by pursing our lips, whereas blowing on a candle with our mouth wide open is quite ineffective.",
+      "text_zh": "The solution to the last part of the example shows that 速率 is inversely proportional to the square of the radius of the tube, making for large effects when radius varies.We can blow out a candle at quite a distance, for example, by pursing our lips, whereas blowing on a candle with our mouth wide open is quite ineffective."
+    },
+    {
+      "id": "import-auto-id3450198",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3450198\">In many situations, including in the cardiovascular system, branching of the flow occurs. The blood is pumped from the heart into arteries that subdivide into smaller arteries (arterioles) which branch into very fine vessels called capillaries. In this situation, continuity of flow is maintained but it is the <em data-effect=\"italics\">sum</em> of the flow rates in each of the branches in any portion along the tube that is maintained. The equation of continuity in a more general form becomes</p>",
+      "zh": "在许多情形，包括在系统，分支的流动发生。血液是泵送从…… 心脏进入动脉进入较小的动脉 () 其进入很血管称为毛细血管；毛细管。在此情形，连续性的流动是保持但这是和的流动速率在每个的在任何部分沿管是保持。该方程的连续性在更多一般的形式成为",
+      "text_en": "In many situations, including in the cardiovascular system, branching of the flow occurs. The blood is pumped from the heart into arteries that subdivide into smaller arteries (arterioles) which branch into very fine vessels called capillaries. In this situation, continuity of flow is maintained but it is the sum of the flow rates in each of the branches in any portion along the tube that is maintained. The equation of continuity in a more general form becomes",
+      "text_zh": "在许多情形，包括在系统，分支的流动发生。血液是泵送从…… 心脏进入动脉进入较小的动脉 () 其进入很血管称为毛细血管；毛细管。在此情形，连续性的流动是保持但这是和的流动速率在每个的在任何部分沿管是保持。该方程的连续性在更多一般的形式成为"
+    },
+    {
+      "id": "import-auto-id2404447",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2404447\">where <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mi>n</mi><mrow><mn>1</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mi>n</mi><mrow><mn>1</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{n rSub { size 8{1} } } {}</annotation></semantics></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{n rSub { size 8{2} } } {}</annotation></semantics></annotation-xml></semantics></math></span> are the number of branches in each of the sections along the tube.</p>",
+      "zh": "其中 n 1 n 1 size 12{n rSub { size 8{1} } } {} 与 n 2 n 2 size 12{n rSub { size 8{2} } } {} 分别为管道各段的分支数。",
+      "text_en": "where n 1 n 1 size 12{n rSub { size 8{1} } } {} and n 2 n 2 size 12{n rSub { size 8{2} } } {} are the number of branches in each of the sections along the tube.",
+      "text_zh": "其中 n 1 n 1 size 12{n rSub { size 8{1} } } {} 与 n 2 n 2 size 12{n rSub { size 8{2} } } {} 分别为管道各段的分支数。"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\">\n  <span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">12.3</span>\n  <span class=\"os-divider\"> </span></h3>",
+      "zh": "例题 12.3",
+      "text_en": "Example 12.3",
+      "text_zh": "例题 12.3"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating Flow Speed and Vessel Diameter: Branching in the Cardiovascular System</h4>",
+      "zh": "<h4 data-type=\"title\">Calculating Flow 速率 and Vessel Diameter: Branching in the Cardiovascular System</h4>",
+      "text_en": "Calculating Flow Speed and Vessel Diameter: Branching in the Cardiovascular System",
+      "text_zh": "Calculating Flow 速率 and Vessel Diameter: Branching in the Cardiovascular System"
+    },
+    {
+      "id": "import-auto-id1824959",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1824959\">The aorta is the principal blood vessel through which blood leaves the heart in order to circulate around the body. (a) Calculate the average speed of the blood in the aorta if the flow rate is 5.0 L/min. The aorta has a radius of 10 mm. (b) Blood also flows through smaller blood vessels known as capillaries. When the rate of blood flow in the aorta is 5.0 L/min, the speed of blood in the capillaries is about 0.33 mm/s. Given that the average diameter of a capillary is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>8.0</mn><mspace width=\"0.25em\"></mspace><mi>μ</mi><mtext>m</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mn>8.0</mn><mspace width=\"0.25em\"></mspace><mi>μ</mi><mtext>m</mtext></mrow></semantics></annotation-xml></semantics></math></span>, calculate the number of capillaries in the blood circulatory system.</p>",
+      "zh": "<p id=\"import-auto-id1824959\">The aorta is the principal blood vessel through which blood leaves the heart in order to circulate around the body.(a) Calculate the average 速率 of the blood in the aorta if the 流量 is 5.0 L/min.The aorta has a radius of 10 mm.(b) Blood also flows through smaller blood vessels known as capillaries.When the rate of blood flow in the aorta is 5.0 L/min, the 速率 of blood in the capillaries is about 0.33 mm/s.Given that the average diameter of a capillary is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>8.0</mn><mspace width=\"0.25em\"></mspace><mi>μ</mi><mtext>m</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mn>8.0</mn><mspace width=\"0.25em\"></mspace><mi>μ</mi><mtext>m</mtext></mrow></semantics></annotation-xml></semantics></math></span>, calculate the number of capillaries in the blood circulatory system.</p>",
+      "text_en": "The aorta is the principal blood vessel through which blood leaves the heart in order to circulate around the body. (a) Calculate the average speed of the blood in the aorta if the flow rate is 5.0 L/min. The aorta has a radius of 10 mm. (b) Blood also flows through smaller blood vessels known as capillaries. When the rate of blood flow in the aorta is 5.0 L/min, the speed of blood in the capillaries is about 0.33 mm/s. Given that the average diameter of a capillary is 8.0 μ m 8.0 μ m , calculate the number of capillaries in the blood circulatory system.",
+      "text_zh": "The aorta is the principal blood vessel through which blood leaves the heart in order to circulate around the body.(a) Calculate the average 速率 of the blood in the aorta if the 流量 is 5.0 L/min.The aorta has a radius of 10 mm.(b) Blood also flows through smaller blood vessels known as capillaries.When the rate of blood flow in the aorta is 5.0 L/min, the 速率 of blood in the capillaries is about 0.33 mm/s.Given that the average diameter of a capillary is 8.0 μ m 8.0 μ m , calculate the number of capillaries in the blood circulatory system."
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Strategy</h4>",
+      "zh": "对简摆进行类似的计算，结果也大致相同，即：",
+      "text_en": "Strategy",
+      "text_zh": "对简摆进行类似的计算，结果也大致相同，即："
+    },
+    {
+      "id": "fs-id1222304",
+      "tag": "p",
+      "en": "<p id=\"fs-id1222304\">We can use <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline  {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> to calculate the speed of flow in the aorta and then use the general form of the equation of continuity to calculate the number of capillaries as all of the other variables are known.</p>",
+      "zh": "<p id=\"fs-id1222304\">We can use <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> to calculate the 速率 of flow in the aorta and then use the general form of the equation of continuity to calculate the number of capillaries as all of the other variables are known.</p>",
+      "text_en": "We can use Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} to calculate the speed of flow in the aorta and then use the general form of the equation of continuity to calculate the number of capillaries as all of the other variables are known.",
+      "text_zh": "We can use Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} to calculate the 速率 of flow in the aorta and then use the general form of the equation of continuity to calculate the number of capillaries as all of the other variables are known."
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (a)</h4>",
+      "zh": "<h4 data-type=\"title\">(a) 的解法</h4>",
+      "text_en": "Solution for (a)",
+      "text_zh": "(a) 的解法"
+    },
+    {
+      "id": "fs-id1860922",
+      "tag": "p",
+      "en": "<p id=\"fs-id1860922\">The flow rate is given by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline  {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mfrac><mi>Q</mi><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mfrac></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mfrac><mi>Q</mi><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mfrac></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline  {v}} = {  {Q}  over  {πr rSup { size 8{2} } } } } {}</annotation></semantics></annotation-xml></semantics></math></span> for a cylindrical vessel.</p>",
+      "zh": "<p id=\"fs-id1860922\">The 流量 is given by <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mrow><mi>Q</mi><mo stretchy=\"false\">=</mo><mi>A</mi></mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{Q=A {overline {v}} } {}</annotation></semantics></annotation-xml></semantics></math></span> or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mfrac><mi>Q</mi><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mfrac></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover><mo stretchy=\"false\">=</mo><mfrac><mi>Q</mi><msup><mi fontstyle=\"italic\">πr</mi><mrow><mn>2</mn></mrow></msup></mfrac></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{ {overline {v}} = { {Q} over {πr rSup { size 8{2} } } } } {}</annotation></semantics></annotation-xml></semantics></math></span> for a cylindrical vessel.</p>",
+      "text_en": "The flow rate is given by Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} or v ¯ = Q πr 2 v ¯ = Q πr 2 size 12{ {overline {v}} = { {Q} over {πr rSup { size 8{2} } } } } {} for a cylindrical vessel.",
+      "text_zh": "The 流量 is given by Q = A v ¯ Q = A v ¯ size 12{Q=A {overline {v}} } {} or v ¯ = Q πr 2 v ¯ = Q πr 2 size 12{ {overline {v}} = { {Q} over {πr rSup { size 8{2} } } } } {} for a cylindrical vessel."
+    },
+    {
+      "id": "import-auto-id2612267",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2612267\">Substituting the known values (converted to units of meters and seconds) gives</p>",
+      "zh": "代入已知值 (转换的到单位的米与 seconds) 给出",
+      "text_en": "Substituting the known values (converted to units of meters and seconds) gives",
+      "text_zh": "代入已知值 (转换的到单位的米与 seconds) 给出"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (b)</h4>",
+      "zh": "<h4 data-type=\"title\">(b) 的解法</h4>",
+      "text_en": "Solution for (b)",
+      "text_zh": "(b) 的解法"
+    },
+    {
+      "id": "import-auto-id3229045",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3229045\">Using <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msub><mi>n</mi><mrow><mn>1</mn></mrow></msub><msub><mi>A</mi><mrow><mn>1</mn></mrow></msub><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mrow><msub><mi>A</mi><mrow><mn>2</mn></mrow></msub><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>1</mn></mrow></msub></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msub><mi>n</mi><mrow><mn>1</mn></mrow></msub><msub><mi>A</mi><mrow><mn>1</mn></mrow></msub><mrow><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mrow><msub><mi>A</mi><mrow><mn>2</mn></mrow></msub><msub><mrow>\n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover></mrow><mrow><mn>1</mn></mrow></msub></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{n rSub { size 8{1} } A rSub { size 8{1} }  {overline  {v rSub { size 8{1} } }} =n rSub { size 8{2} } A rSub { size 8{2} }  {overline  {v rSub { size 8{2} } }} } {}</annotation></semantics></annotation-xml></semantics></math></span>, assigning the subscript 1 to the aorta and 2 to the capillaries, and solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{n rSub { size 8{2} } } {}</annotation></semantics></annotation-xml></semantics></math></span> (the number of capillaries) gives <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo>\n      <mfrac>\n       <mrow>\n        <msub>\n         <mi>n</mi>\n         <mrow>\n          <mn>1</mn>\n         </mrow>\n        </msub>\n        <msub>\n         <mi>A</mi>\n         <mrow>\n          <mn>1</mn>\n         </mrow>\n        </msub>\n        <msub>\n             <mrow>\n              \n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n             </mrow>         \n             <mrow>\n          <mn>1</mn>\n         </mrow>\n        </msub>\n       </mrow>\n       <mrow>\n        <msub>\n        <mi>A</mi>\n        <mrow>\n         <mn>2</mn>\n        </mrow>\n       </msub>\n       <msub>\n             <mrow>\n              \n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n             </mrow>         \n             <mrow>\n          <mn>2</mn>\n         </mrow>\n        </msub>\n      </mrow>\n     </mfrac>\n    </mrow>\n   </mrow>\n  </mrow>\n</mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo>\n      <mfrac>\n       <mrow>\n        <msub>\n         <mi>n</mi>\n         <mrow>\n          <mn>1</mn>\n         </mrow>\n        </msub>\n        <msub>\n         <mi>A</mi>\n         <mrow>\n          <mn>1</mn>\n         </mrow>\n        </msub>\n        <msub>\n             <mrow>\n              \n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n             </mrow>         \n             <mrow>\n          <mn>1</mn>\n         </mrow>\n        </msub>\n       </mrow>\n       <mrow>\n        <msub>\n        <mi>A</mi>\n        <mrow>\n         <mn>2</mn>\n        </mrow>\n       </msub>\n       <msub>\n             <mrow>\n              \n<mover>\n <mi>v</mi>\n <mo>¯</mo>\n</mover>\n             </mrow>         \n             <mrow>\n          <mn>2</mn>\n         </mrow>\n        </msub>\n      </mrow>\n     </mfrac>\n    </mrow>\n   </mrow>\n  </mrow>\n </semantics></annotation-xml></semantics></math></span>. Converting all quantities to units of meters and seconds and substituting into the equation above gives</p>",
+      "zh": "用 n 1 A 1 v ¯ 1 = n 2 A 2 v ¯ 1 n 1 A 1 v ¯ 1 = n 2 A 2 v ¯ 1 size 12{n rSub { size 8{1} } A rSub { size 8{1} } {overline {v rSub { size 8{1} } }} =n rSub { size 8{2} } A rSub { size 8{2} } {overline {v rSub { size 8{2} } }} } {} ，以 1 表示主动脉、2 表示毛细血管，解出 n 2 n 2 size 12{n rSub { size 8{2} } } {} （毛细血管数）得 n 2 = n 1 A 1 v ¯ 1 A 2 v ¯ 2 n 2 = n 1 A 1 v ¯ 1 A 2 v ¯ 2 。全部换算为米和秒后代入上式，得",
+      "text_en": "Using n 1 A 1 v ¯ 1 = n 2 A 2 v ¯ 1 n 1 A 1 v ¯ 1 = n 2 A 2 v ¯ 1 size 12{n rSub { size 8{1} } A rSub { size 8{1} } {overline {v rSub { size 8{1} } }} =n rSub { size 8{2} } A rSub { size 8{2} } {overline {v rSub { size 8{2} } }} } {} , assigning the subscript 1 to the aorta and 2 to the capillaries, and solving for n 2 n 2 size 12{n rSub { size 8{2} } } {} (the number of capillaries) gives n 2 = n 1 A 1 v ¯ 1 A 2 v ¯ 2 n 2 = n 1 A 1 v ¯ 1 A 2 v ¯ 2 . Converting all quantities to units of meters and seconds and substituting into the equation above gives",
+      "text_zh": "用 n 1 A 1 v ¯ 1 = n 2 A 2 v ¯ 1 n 1 A 1 v ¯ 1 = n 2 A 2 v ¯ 1 size 12{n rSub { size 8{1} } A rSub { size 8{1} } {overline {v rSub { size 8{1} } }} =n rSub { size 8{2} } A rSub { size 8{2} } {overline {v rSub { size 8{2} } }} } {} ，以 1 表示主动脉、2 表示毛细血管，解出 n 2 n 2 size 12{n rSub { size 8{2} } } {} （毛细血管数）得 n 2 = n 1 A 1 v ¯ 1 A 2 v ¯ 2 n 2 = n 1 A 1 v ¯ 1 A 2 v ¯ 2 。全部换算为米和秒后代入上式，得"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Discussion</h4>",
+      "zh": "<h4 data-type=\"title\">讨论</h4>",
+      "text_en": "Discussion",
+      "text_zh": "讨论"
+    },
+    {
+      "id": "fs-id2591082",
+      "tag": "p",
+      "en": "<p id=\"fs-id2591082\">Note that the speed of flow in the capillaries is considerably reduced relative to the speed in the aorta due to the significant increase in the total cross-sectional area at the capillaries. This low speed is to allow sufficient time for effective exchange to occur although it is equally important for the flow not to become stationary in order to avoid the possibility of clotting. Does this large number of capillaries in the body seem reasonable? In active muscle, one finds about 200 capillaries per <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msup><mtext>mm</mtext><mrow><mn>3</mn></mrow></msup></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msup><mtext>mm</mtext><mrow><mn>3</mn></mrow></msup></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"mm\" rSup { size 8{3} } } {}</annotation></semantics></annotation-xml></semantics></math></span>, or about <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>200</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>6</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mtext>200</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>6</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"200\" times \"10\" rSup { size 8{6} } } {}</annotation></semantics></annotation-xml></semantics></math></span> per 1 kg of muscle. For 20 kg of muscle, this amounts to about <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mn>4</mn><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>9</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mn>4</mn><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>9</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{4 times \"10\" rSup { size 8{9} } } {}</annotation></semantics></annotation-xml></semantics></math></span> capillaries.</p>",
+      "zh": "<p id=\"fs-id2591082\">Note that the 速率 of flow in the capillaries is considerably reduced relative to the 速率 in the aorta due to the significant increase in the total cross-sectional area at the capillaries.This low 速率 is to allow sufficient time for effective exchange to occur although it is equally important for the flow not to become stationary in order to avoid the possibility of clotting.Does this large number of capillaries in the body seem reasonable?In active muscle, one finds about 200 capillaries per <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msup><mtext>mm</mtext><mrow><mn>3</mn></mrow></msup></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><msup><mtext>mm</mtext><mrow><mn>3</mn></mrow></msup></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"mm\" rSup { size 8{3} } } {}</annotation></semantics></annotation-xml></semantics></math></span>, or about <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>200</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>6</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mtext>200</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>6</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{\"200\" times \"10\" rSup { size 8{6} } } {}</annotation></semantics></annotation-xml></semantics></math></span> per 1 kg of muscle.For 20 kg of muscle, this amounts to about <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mn>4</mn><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>9</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><semantics><mrow><mrow><mrow><mn>4</mn><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>9</mn></mrow></msup></mrow></mrow><mrow></mrow></mrow><annotation encoding=\"StarMath 5.0\"> size 12{4 times \"10\" rSup { size 8{9} } } {}</annotation></semantics></annotation-xml></semantics></math></span> capillaries.</p>",
+      "text_en": "Note that the speed of flow in the capillaries is considerably reduced relative to the speed in the aorta due to the significant increase in the total cross-sectional area at the capillaries. This low speed is to allow sufficient time for effective exchange to occur although it is equally important for the flow not to become stationary in order to avoid the possibility of clotting. Does this large number of capillaries in the body seem reasonable? In active muscle, one finds about 200 capillaries per mm 3 mm 3 size 12{\"mm\" rSup { size 8{3} } } {} , or about 200 × 10 6 200 × 10 6 size 12{\"200\" times \"10\" rSup { size 8{6} } } {} per 1 kg of muscle. For 20 kg of muscle, this amounts to about 4 × 10 9 4 × 10 9 size 12{4 times \"10\" rSup { size 8{9} } } {} capillaries.",
+      "text_zh": "Note that the 速率 of flow in the capillaries is considerably reduced relative to the 速率 in the aorta due to the significant increase in the total cross-sectional area at the capillaries.This low 速率 is to allow sufficient time for effective exchange to occur although it is equally important for the flow not to become stationary in order to avoid the possibility of clotting.Does this large number of capillaries in the body seem reasonable?In active muscle, one finds about 200 capillaries per mm 3 mm 3 size 12{\"mm\" rSup { size 8{3} } } {} , or about 200 × 10 6 200 × 10 6 size 12{\"200\" times \"10\" rSup { size 8{6} } } {} per 1 kg of muscle.For 20 kg of muscle, this amounts to about 4 × 10 9 4 × 10 9 size 12{4 times \"10\" rSup { size 8{9} } } {} capillaries."
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\" data-type=\"\">Making Connections: Syringes</span></h3>",
+      "zh": "<h3 class=\"os-title\" data-type=\"title\">\n <span class=\"os-title-label\" data-type=\"\">联系与应用：注射器</span></h3>",
+      "text_en": "Making Connections: Syringes",
+      "text_zh": "联系与应用：注射器"
+    },
+    {
+      "id": "fs-id1545462",
+      "tag": "p",
+      "en": "<p id=\"fs-id1545462\">A horizontally oriented hypodermic syringe has a barrel diameter of 1.2 cm and a needle diameter of 2.4 mm. A plunger pushes liquid in the barrel at a rate of 4.0 mm/s. Calculate the flow rate of liquid in both parts of the syringe (in mL/s) and the velocity of the liquid emerging from the needle.</p>",
+      "zh": "<p id=\"fs-id1545462\">A horizontally oriented hypodermic syringe has a barrel diameter of 1.2 cm and a needle diameter of 2.4 mm.A plunger pushes liquid in the barrel at a rate of 4.0 mm/s.Calculate the 流量 of liquid in both parts of the syringe (in mL/s) and the 速度 of the liquid emerging from the needle.</p>",
+      "text_en": "A horizontally oriented hypodermic syringe has a barrel diameter of 1.2 cm and a needle diameter of 2.4 mm. A plunger pushes liquid in the barrel at a rate of 4.0 mm/s. Calculate the flow rate of liquid in both parts of the syringe (in mL/s) and the velocity of the liquid emerging from the needle.",
+      "text_zh": "A horizontally oriented hypodermic syringe has a barrel diameter of 1.2 cm and a needle diameter of 2.4 mm.A plunger pushes liquid in the barrel at a rate of 4.0 mm/s.Calculate the 流量 of liquid in both parts of the syringe (in mL/s) and the 速度 of the liquid emerging from the needle."
+    },
+    {
+      "id": "fs-id1549484",
+      "tag": "p",
+      "en": "<p id=\"fs-id1549484\">Solution:</p>",
+      "zh": "<p id=\"fs-id1549484\">溶液:</p>",
+      "text_en": "Solution:",
+      "text_zh": "溶液:"
+    },
+    {
+      "id": "fs-id1451581",
+      "tag": "p",
+      "en": "<p id=\"fs-id1451581\">First, calculate the area of both parts of the syringe:</p>",
+      "zh": "<p id=\"fs-id1451581\">首先，计算注射器两部分的横截面积：</p>",
+      "text_en": "First, calculate the area of both parts of the syringe:",
+      "text_zh": "首先，计算注射器两部分的横截面积："
+    },
+    {
+      "id": "fs-id2040169",
+      "tag": "p",
+      "en": "<p id=\"fs-id2040169\">Next, we can use the continuity equation to find the velocity of the liquid in the smaller part of the barrel (<em data-effect=\"italics\">v</em><sub>2</sub>):</p>",
+      "zh": "<p id=\"fs-id2040169\">Next, we can use the continuity equation to find the 速度 of the liquid in the smaller part of the barrel (<em data-effect=\"italics\">v</em><sub>2</sub>):</p>",
+      "text_en": "Next, we can use the continuity equation to find the velocity of the liquid in the smaller part of the barrel ( v 2 ):",
+      "text_zh": "Next, we can use the continuity equation to find the 速度 of the liquid in the smaller part of the barrel ( v 2 ):"
+    },
+    {
+      "id": "fs-id1916138",
+      "tag": "p",
+      "en": "<p id=\"fs-id1916138\">Double-check the numbers to be sure that the flow rate in both parts of the syringe is the same:</p>",
+      "zh": "<p id=\"fs-id1916138\">Double-check the numbers to be sure that the 流量 in both parts of the syringe is the same:</p>",
+      "text_en": "Double-check the numbers to be sure that the flow rate in both parts of the syringe is the same:",
+      "text_zh": "Double-check the numbers to be sure that the 流量 in both parts of the syringe is the same:"
+    },
+    {
+      "id": "fs-id1432866",
+      "tag": "p",
+      "en": "<p id=\"fs-id1432866\">Finally, by converting to mL/s:</p>",
+      "zh": "<p id=\"fs-id1432866\">最后，换算为 mL/s：</p>",
+      "text_en": "Finally, by converting to mL/s:",
+      "text_zh": "最后，换算为 mL/s："
+    }
+  ]
+}
