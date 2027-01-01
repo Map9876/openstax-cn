@@ -1,0 +1,743 @@
+{
+  "book": "college-physics-2e",
+  "slug": "10-5-angular-momentum-and-its-conservation",
+  "title": {
+    "en": "10.5 Angular Momentum and Its Conservation",
+    "zh": "角动量及其守恒"
+  },
+  "chapter": "",
+  "chapter_title": "10 Rotational Motion and Angular Momentum",
+  "unit": null,
+  "source_url": "https://openstax.org/books/college-physics-2e/pages/10-5-angular-momentum-and-its-conservation",
+  "status": "translated",
+  "blocks": [
+    {
+      "id": "title-10-5-angular-momentum-and-its-conservation",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\"><span class=\"os-number\"></span> <span class=\"os-text\">10.5 Angular Momentum and Its Conservation</span></h2>",
+      "zh": " 10.5角动量及其守恒",
+      "text_en": " 10.5 Angular Momentum and Its Conservation",
+      "text_zh": "10.5角动量及其守恒"
+    },
+    {
+      "id": "page_7de5be93-09e1-4ab6-8282-bec00a3e9f3d_titlecreatedbycookbook",
+      "tag": "h2",
+      "en": "<h2 data-type=\"document-title\" id=\"page_7de5be93-09e1-4ab6-8282-bec00a3e9f3d_titlecreatedbycookbook\" data-rex-keep=\"true\"><span class=\"os-number\">10.5</span>\n<span class=\"os-divider\"> </span>\n<span data-type=\"\" itemprop=\"\" class=\"os-text\">Angular Momentum and Its Conservation</span></h2>",
+      "zh": "10.5\n \n角动量及其守恒",
+      "text_en": "10.5 Angular Momentum and Its Conservation",
+      "text_zh": "10.5 角动量及其守恒"
+    },
+    {
+      "id": "blk-00001",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Learning Objectives</h3>",
+      "zh": "学习目标",
+      "text_en": "Learning Objectives",
+      "text_zh": "学习目标"
+    },
+    {
+      "id": "para-00001",
+      "tag": "p",
+      "en": "<p id=\"para-00001\">By the end of this section, you will be able to:</p>",
+      "zh": "学完本节后，您将能够：",
+      "text_en": "By the end of this section, you will be able to:",
+      "text_zh": "学完本节后，您将能够："
+    },
+    {
+      "id": "list-00001",
+      "tag": "ul",
+      "en": "<ul id=\"list-00001\">\n<li>Understand the analogy between angular momentum and linear momentum.</li>\n<li>Observe the relationship between torque and angular momentum.</li>\n<li>Apply the law of conservation of angular momentum.</li></ul>",
+      "zh": "\n了解角动量和线性动量之间的类比。\n观察力矩和角动量之间的关系。\n应用角动量守恒定律。",
+      "text_en": "Understand the analogy between angular momentum and linear momentum. Observe the relationship between torque and angular momentum. Apply the law of conservation of angular momentum.",
+      "text_zh": "了解角动量和线性动量之间的类比。 观察力矩和角动量之间的关系。 应用角动量守恒定律。"
+    },
+    {
+      "id": "import-auto-id1488386",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1488386\">Why does Earth keep on spinning? What started it spinning to begin with? And how does an ice skater manage to spin faster and faster simply by pulling her arms in? Why does she not have to exert a torque to spin faster? Questions like these have answers based in angular momentum, the rotational analog to linear momentum.</p>",
+      "zh": "地球为什么不停地自转？是什么开始让它旋转的？滑冰运动员如何仅仅通过拉动手臂就能旋转得越来越快？为什么她不需要施加力矩来旋转得更快？诸如此类的问题都有基于角动量的答案，角动量是线性动量的旋转模拟。",
+      "text_en": "Why does Earth keep on spinning? What started it spinning to begin with? And how does an ice skater manage to spin faster and faster simply by pulling her arms in? Why does she not have to exert a torque to spin faster? Questions like these have answers based in angular momentum, the rotational analog to linear momentum.",
+      "text_zh": "地球为什么不停地自转？是什么开始让它旋转的？滑冰运动员如何仅仅通过拉动手臂就能旋转得越来越快？为什么她不需要施加力矩来旋转得更快？诸如此类的问题都有基于角动量的答案，角动量是线性动量的旋转模拟。"
+    },
+    {
+      "id": "import-auto-id3397406",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3397406\">By now the pattern is clear—every rotational phenomenon has a direct translational analog. It seems quite reasonable, then, to define <span data-type=\"term\" id=\"import-auto-id3209780\" group-by=\"a\">angular momentum</span> <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>L</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>L</mi></mrow></mrow></annotation-xml></semantics></math></span> as</p>",
+      "zh": "到目前为止，模式已经很清楚了——每一种旋转现象都有一个直接的平移模拟。那么这样定义似乎很合理角动量 LL作为",
+      "text_en": "By now the pattern is clear—every rotational phenomenon has a direct translational analog. It seems quite reasonable, then, to define angular momentum L L as",
+      "text_zh": "到目前为止，模式已经很清楚了——每一种旋转现象都有一个直接的平移模拟。那么这样定义似乎很合理角动量 LL作为"
+    },
+    {
+      "id": "import-auto-id3105554",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3105554\">This equation is an analog to the definition of linear momentum as <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>p</mi><mo stretchy=\"false\">=</mo><mstyle fontstyle=\"italic\"><mrow><mtext>mv</mtext></mrow></mstyle></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mi>p</mi><mo stretchy=\"false\">=</mo><mstyle fontstyle=\"italic\"><mrow><mtext>mv</mtext></mrow></mstyle></mrow></mrow></mrow></annotation-xml></semantics></math></span>. Units for linear momentum are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><mtext>m</mtext><mrow></mrow></mrow><mtext>/s</mtext></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mrow><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><mtext>m</mtext><mrow></mrow></mrow><mtext>/s</mtext></mrow></mrow></mrow></annotation-xml></semantics></math></span> while units for angular momentum are <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow><mtext>/s</mtext></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mrow><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow><mtext>/s</mtext></mrow></mrow></mrow></annotation-xml></semantics></math></span>. As we would expect, an object that has a large moment of inertia <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>I</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>I</mi></mrow></mrow></annotation-xml></semantics></math></span>, such as Earth, has a very large angular momentum. An object that has a large angular velocity <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>ω</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>ω</mi></mrow></mrow></annotation-xml></semantics></math></span>, such as a centrifuge, also has a rather large angular momentum.</p>",
+      "zh": "该方程类似于线性动量的定义：p=MVp=MV。线性动量的单位是千克⋅m/s千克⋅m/s而角动量的单位是千克⋅m2/s千克⋅m2/s。正如我们所期望的，一个具有大转动惯量的物体II比如地球，有非常大的角动量。具有大角速度的物体ωω诸如离心机等，也具有相当大的角动量。",
+      "text_en": "This equation is an analog to the definition of linear momentum as p = mv p = mv . Units for linear momentum are kg ⋅ m /s kg ⋅ m /s while units for angular momentum are kg ⋅ m 2 /s kg ⋅ m 2 /s . As we would expect, an object that has a large moment of inertia I I , such as Earth, has a very large angular momentum. An object that has a large angular velocity ω ω , such as a centrifuge, also has a rather large angular momentum.",
+      "text_zh": "该方程类似于线性动量的定义：p=MVp=MV。线性动量的单位是千克⋅m/s千克⋅m/s而角动量的单位是千克⋅m2/s千克⋅m2/s。正如我们所期望的，一个具有大转动惯量的物体II比如地球，有非常大的角动量。具有大角速度的物体ωω诸如离心机等，也具有相当大的角动量。"
+    },
+    {
+      "id": "blk-00003",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\" data-type=\"\">Making Connections</span></h3>",
+      "zh": "\n  建立联系",
+      "text_en": "Making Connections",
+      "text_zh": "建立联系"
+    },
+    {
+      "id": "import-auto-id1368595",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1368595\">Angular momentum is completely analogous to linear momentum, first presented in <a href=\"6-1-rotation-angle-and-angular-velocity\" aria-label=\"Go to Uniform Circular Motion and Gravitation\" data-page-slug=\"6-1-rotation-angle-and-angular-velocity\" data-page-uuid=\"44216d83-fe7e-461d-a5f4-9f3e2ffa284b\" data-page-fragment=\"\">Uniform Circular Motion and Gravitation</a>. It has the same implications in terms of carrying rotation forward, and it is conserved when the net external torque is zero. Angular momentum, like linear momentum, is also a property of the atoms and subatomic particles.</p>",
+      "zh": "角动量与线性动量完全相似，首先在匀速圆周运动和引力。它在向前旋转方面具有相同的含义，并且当净外部力矩为零时，它是守恒的。角动量与线性动量一样，也是原子和亚原子粒子的属性。",
+      "text_en": "Angular momentum is completely analogous to linear momentum, first presented in Uniform Circular Motion and Gravitation . It has the same implications in terms of carrying rotation forward, and it is conserved when the net external torque is zero. Angular momentum, like linear momentum, is also a property of the atoms and subatomic particles.",
+      "text_zh": "角动量与线性动量完全相似，首先在匀速圆周运动和引力。它在向前旋转方面具有相同的含义，并且当净外部力矩为零时，它是守恒的。角动量与线性动量一样，也是原子和亚原子粒子的属性。"
+    },
+    {
+      "id": "blk-00005",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\">\n  <span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">10.11</span>\n  <span class=\"os-divider\"> </span></h3>",
+      "zh": "\n  例子\n  10.11\n   ",
+      "text_en": "Example 10.11",
+      "text_zh": "例子 10.11"
+    },
+    {
+      "id": "blk-00007",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating Angular Momentum of the Earth</h4>",
+      "zh": "计算地球的角动量",
+      "text_en": "Calculating Angular Momentum of the Earth",
+      "text_zh": "计算地球的角动量"
+    },
+    {
+      "id": "blk-00009",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Strategy</h4>",
+      "zh": "战略",
+      "text_en": "Strategy",
+      "text_zh": "战略"
+    },
+    {
+      "id": "fs-id2436715",
+      "tag": "p",
+      "en": "<p id=\"fs-id2436715\">No information is given in the statement of the problem; so we must look up pertinent data before we can calculate <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>L</mi><mo stretchy=\"false\">=</mo><mi fontstyle=\"italic\">Iω</mi></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mi>L</mi><mo stretchy=\"false\">=</mo><mi fontstyle=\"italic\">Iω</mi></mrow></mrow></mrow></annotation-xml></semantics></math></span>. First, according to <a href=\"10-3-dynamics-of-rotational-motion-rotational-inertia\" class=\"autogenerated-content\" aria-label=\"View Figure 10.11\" data-page-slug=\"10-3-dynamics-of-rotational-motion-rotational-inertia\" data-page-uuid=\"db59f656-e708-4094-a742-1e5560fe97c9\" data-page-fragment=\"fs-id1838666\">Figure 10.11</a>, the formula for the moment of inertia of a sphere is</p>",
+      "zh": "问题陈述中没有给出任何信息；所以我们必须先查找相关数据才能计算L=IωL=Iω。首先，根据10.11，球体转动惯量的公式为",
+      "text_en": "No information is given in the statement of the problem; so we must look up pertinent data before we can calculate L = Iω L = Iω . First, according to Figure 10.11 , the formula for the moment of inertia of a sphere is",
+      "text_zh": "问题陈述中没有给出任何信息；所以我们必须先查找相关数据才能计算L=IωL=Iω。首先，根据10.11，球体转动惯量的公式为"
+    },
+    {
+      "id": "import-auto-id2001560",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2001560\">so that</p>",
+      "zh": "以便",
+      "text_en": "so that",
+      "text_zh": "以便"
+    },
+    {
+      "id": "import-auto-id2591082",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2591082\">Earth’s mass <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>M</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>M</mi></mrow></mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mn>5</mn><mtext>.</mtext><mrow><mtext>979</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mtext>24</mtext></mrow></msup></mrow><mspace width=\"0.25em\"></mspace><mtext> kg</mtext></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mn>5</mn><mtext>.</mtext><mrow><mtext>979</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mtext>24</mtext></mrow></msup></mrow><mspace width=\"0.25em\"></mspace><mtext> kg</mtext></mrow></mrow></mrow></annotation-xml></semantics></math></span> and its radius <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>R</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>R</mi></mrow></mrow></annotation-xml></semantics></math></span> is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mn>6</mn><mtext>.</mtext><mrow><mtext>376</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>6</mn></mrow></msup></mrow><mspace width=\"0.25em\"></mspace><mtext>m</mtext></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mn>6</mn><mtext>.</mtext><mrow><mtext>376</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>6</mn></mrow></msup></mrow><mspace width=\"0.25em\"></mspace><mtext>m</mtext></mrow></mrow></mrow></annotation-xml></semantics></math></span>. The Earth’s angular velocity <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>ω</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>ω</mi></mrow></mrow></annotation-xml></semantics></math></span> is, of course, exactly one revolution per day, but we must covert <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>ω</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>ω</mi></mrow></mrow></annotation-xml></semantics></math></span> to radians per second to do the calculation in SI units.</p>",
+      "zh": "地球的质量MM是5.979×1024千克5.979×1024千克及其半径RR是6.376×106m6.376×106m。地球角速度ωω当然，每天正好转一圈，但我们必须隐蔽ωω每秒弧度以 SI 单位进行计算。",
+      "text_en": "Earth’s mass M M is 5 . 979 × 10 24 kg 5 . 979 × 10 24 kg and its radius R R is 6 . 376 × 10 6 m 6 . 376 × 10 6 m . The Earth’s angular velocity ω ω is, of course, exactly one revolution per day, but we must covert ω ω to radians per second to do the calculation in SI units.",
+      "text_zh": "地球的质量MM是5.979×1024千克5.979×1024千克及其半径RR是6.376×106m6.376×106m。地球角速度ωω当然，每天正好转一圈，但我们必须隐蔽ωω每秒弧度以 SI 单位进行计算。"
+    },
+    {
+      "id": "blk-00011",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution</h4>",
+      "zh": "解决方案",
+      "text_en": "Solution",
+      "text_zh": "解决方案"
+    },
+    {
+      "id": "fs-id1473631",
+      "tag": "p",
+      "en": "<p id=\"fs-id1473631\">Substituting <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>2</mn><mi>π</mi></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>2</mn><mi>π</mi></mrow></annotation-xml></semantics></math></span> rad for rev and approximating 1 day as 24 hours or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mn>8.64</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mspace width=\"0.2em\"></mspace><mtext>s</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mn>8.64</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mspace width=\"0.2em\"></mspace><mtext>s</mtext></mrow></annotation-xml></semantics></math></span>  gives</p>",
+      "zh": "替代2π2πrad 代表转速并近似1日为24小时或8.64×104s8.64×104s给出",
+      "text_en": "Substituting 2 π 2 π rad for rev and approximating 1 day as 24 hours or 8.64 × 10 4 s 8.64 × 10 4 s gives",
+      "text_zh": "替代2π2πrad 代表转速并近似1日为24小时或8.64×104s8.64×104s给出"
+    },
+    {
+      "id": "import-auto-id3081280",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3081280\">Substituting <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mn>2π</mn></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mn>2π</mn></mrow></mrow></annotation-xml></semantics></math></span> rad for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mn>1</mn></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mn>1</mn></mrow></mrow></annotation-xml></semantics></math></span> rev and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mn>8</mn><mtext>.</mtext><mrow><mtext>64</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>4</mn></mrow></msup></mrow><mspace width=\"0.25em\"></mspace><mtext>s</mtext></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mn>8</mn><mtext>.</mtext><mrow><mtext>64</mtext><mo stretchy=\"false\">×</mo><msup><mtext>10</mtext><mrow><mn>4</mn></mrow></msup></mrow><mspace width=\"0.25em\"></mspace><mtext>s</mtext></mrow></mrow></mrow></annotation-xml></semantics></math></span> for 1 day gives</p>",
+      "zh": "替代2π2π拉德为11转速和8.64×104s8.64×104s为了1天给",
+      "text_en": "Substituting 2π 2π rad for 1 1 rev and 8 . 64 × 10 4 s 8 . 64 × 10 4 s for 1 day gives",
+      "text_zh": "替代2π2π拉德为11转速和8.64×104s8.64×104s为了1天给"
+    },
+    {
+      "id": "blk-00013",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Discussion</h4>",
+      "zh": "讨论",
+      "text_en": "Discussion",
+      "text_zh": "讨论"
+    },
+    {
+      "id": "fs-id3095466",
+      "tag": "p",
+      "en": "<p id=\"fs-id3095466\">This number is large, demonstrating that Earth, as expected, has a tremendous angular momentum. The answer is approximate, because we have assumed a constant density for Earth in order to estimate its moment of inertia.</p>",
+      "zh": "这个很大，表明地球正如预期的那样具有巨大的角动量。答案是近似的，因为我们假设地球的密度恒定，以便估计其转动惯量。",
+      "text_en": "This number is large, demonstrating that Earth, as expected, has a tremendous angular momentum. The answer is approximate, because we have assumed a constant density for Earth in order to estimate its moment of inertia.",
+      "text_zh": "这个很大，表明地球正如预期的那样具有巨大的角动量。答案是近似的，因为我们假设地球的密度恒定，以便估计其转动惯量。"
+    },
+    {
+      "id": "import-auto-id2648109",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2648109\">When you push a merry-go-round, spin a bike wheel, or open a door, you exert a torque. If the torque you exert is greater than opposing torques, then the rotation accelerates, and angular momentum increases. The greater the net torque, the more rapid the increase in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>L</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>L</mi></mrow></mrow></annotation-xml></semantics></math></span>. The relationship between torque and angular momentum is</p>",
+      "zh": "当您推动旋转木马、旋转自行车车轮或打开门时，您会施加力矩。如果您施加的力矩大于相反的力矩，则旋转加速，角动量增加。净力矩越大，增加越快LL。力矩和角动量之间的关系为",
+      "text_en": "When you push a merry-go-round, spin a bike wheel, or open a door, you exert a torque. If the torque you exert is greater than opposing torques, then the rotation accelerates, and angular momentum increases. The greater the net torque, the more rapid the increase in L L . The relationship between torque and angular momentum is",
+      "text_zh": "当您推动旋转木马、旋转自行车车轮或打开门时，您会施加力矩。如果您施加的力矩大于相反的力矩，则旋转加速，角动量增加。净力矩越大，增加越快LL。力矩和角动量之间的关系为"
+    },
+    {
+      "id": "import-auto-id2673927",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2673927\">This expression is exactly analogous to the relationship between force and linear momentum, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>F</mi><mo stretchy=\"false\">=</mo><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">p</mi><mo stretchy=\"false\">/</mo><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mi>F</mi><mo stretchy=\"false\">=</mo><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">p</mi><mo stretchy=\"false\">/</mo><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span>. The equation <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mfrac></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mfrac></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span> is very fundamental and broadly applicable. It is, in fact, the rotational form of Newton’s second law.</p>",
+      "zh": "这个表达式完全类似于力和线性动量之间的关系，F=Δp/ΔtF=Δp/Δt。等式网τ=ΔLΔt网τ=ΔLΔt是非常基础和广泛适用的。事实上，它是牛第二定律的旋转形式。",
+      "text_en": "This expression is exactly analogous to the relationship between force and linear momentum, F = Δ p / Δ t F = Δ p / Δ t . The equation net τ = Δ L Δ t net τ = Δ L Δ t is very fundamental and broadly applicable. It is, in fact, the rotational form of Newton’s second law.",
+      "text_zh": "这个表达式完全类似于力和线性动量之间的关系，F=Δp/ΔtF=Δp/Δt。等式网τ=ΔLΔt网τ=ΔLΔt是非常基础和广泛适用的。事实上，它是牛第二定律的旋转形式。"
+    },
+    {
+      "id": "blk-00015",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\">\n  <span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">10.12</span>\n  <span class=\"os-divider\"> </span></h3>",
+      "zh": "\n  例子\n  10.12\n   ",
+      "text_en": "Example 10.12",
+      "text_zh": "例子 10.12"
+    },
+    {
+      "id": "blk-00017",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating the Torque Putting Angular Momentum Into a Rotating Food Tray</h4>",
+      "zh": "计算将角动量放入旋转食物托盘中的力矩",
+      "text_en": "Calculating the Torque Putting Angular Momentum Into a Rotating Food Tray",
+      "text_zh": "计算将角动量放入旋转食物托盘中的力矩"
+    },
+    {
+      "id": "import-auto-id3008692",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3008692\"><a href=\"10-5-angular-momentum-and-its-conservation#import-auto-id1438810\" class=\"autogenerated-content\" aria-label=\"View Figure 10.19\">Figure 10.19</a> shows a rotating food tray, often called a lazy Susan, being turned by a person in quest of sustenance. Suppose the person exerts a 2.50 N force perpendicular to the lazy Susan’s 0.260-m radius for 0.150 s. (a) What is the final angular momentum of the lazy Susan if it starts from rest, assuming friction is negligible? (b) What is the final angular velocity of the lazy Susan, given that its mass is 4.00 kg and assuming its moment of inertia is that of a disk?</p>",
+      "zh": "10.19展示了一个旋转的食物托盘，通常被称为“懒惰的苏珊”，由一个寻求食物的人转动。假设这个人发挥了2.50 N垂直于懒惰苏珊的力0.260-m 半径为0.150 s。 (a) 如果惰性苏珊从静止开始，假设摩擦力可以忽略不计，那么它的最终角动量是多少？ (b) 假设惰性苏珊的质量为，其最终角速度是多少4.00 kg并假设它的转动惯量是圆盘的转动惯量？",
+      "text_en": "Figure 10.19 shows a rotating food tray, often called a lazy Susan, being turned by a person in quest of sustenance. Suppose the person exerts a 2.50 N force perpendicular to the lazy Susan’s 0.260-m radius for 0.150 s. (a) What is the final angular momentum of the lazy Susan if it starts from rest, assuming friction is negligible? (b) What is the final angular velocity of the lazy Susan, given that its mass is 4.00 kg and assuming its moment of inertia is that of a disk?",
+      "text_zh": "10.19展示了一个旋转的食物托盘，通常被称为“懒惰的苏珊”，由一个寻求食物的人转动。假设这个人发挥了2.50 N垂直于懒惰苏珊的力0.260-m 半径为0.150 s。 (a) 如果惰性苏珊从静止开始，假设摩擦力可以忽略不计，那么它的最终角动量是多少？ (b) 假设惰性苏珊的质量为，其最终角速度是多少4.00 kg并假设它的转动惯量是圆盘的转动惯量？"
+    },
+    {
+      "id": "import-auto-id1438810",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"import-auto-id1438810\"><figure data-id=\"import-auto-id1438810\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"import-auto-id3121870\" data-alt=\"The given figure shows a lazy Susan on which various eatables like cake, salad grapes, and a drink are kept. A hand is shown that applies a force F, indicated by a leftward pointing horizontal arrow. This force is perpendicular to the radius r and thus tangential to the circular lazy Susan.\">\n        <button type=\"button\" aria-label=\"Click to enlarge image of The given figure shows a lazy Susan on which various eatables like cake, salad grapes, and a drink are kept. A hand is shown that applies a force F, indicated by a leftward pointing horizontal arrow. This force is perpendicular to the radius r and thus tangential to the circular lazy Susan.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/ff3b4ebed38616c79f6fd1bad11d1ab3c66ab6da\" data-media-type=\"image/jpg\" alt=\"The given figure shows a lazy Susan on which various eatables like cake, salad grapes, and a drink are kept. A hand is shown that applies a force F, indicated by a leftward pointing horizontal arrow. This force is perpendicular to the radius r and thus tangential to the circular lazy Susan.\" width=\"250\" height=\"144\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/ff3b4ebed38616c79f6fd1bad11d1ab3c66ab6da\"></button>\n      </span>\n\n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">10.19</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">A partygoer exerts a torque on a lazy Susan to make it rotate. The equation <math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>net </mtext><mrow><mspace width=\"0.25em\"></mspace><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mfrac></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>net </mtext><mrow><mspace width=\"0.25em\"></mspace><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mfrac></mrow></mrow></mrow></mrow></annotation-xml></semantics></math> gives the relationship between torque and the angular momentum produced.</span>\n</figcaption></figure></div>",
+      "zh": "\n        \n      \n\n    \n  \n10.19\n\n\n\n   \n  一位参加聚会的人对懒惰的苏珊施加力矩，使其旋转。等式网τ=ΔLΔt网τ=ΔLΔt给出了力矩和产生的角动量之间的关系。\n",
+      "text_en": "Figure 10.19 A partygoer exerts a torque on a lazy Susan to make it rotate. The equation net τ = Δ L Δ t net τ = Δ L Δ t gives the relationship between torque and the angular momentum produced.",
+      "text_zh": "10.19 一位参加聚会的人对懒惰的苏珊施加力矩，使其旋转。等式网τ=ΔLΔt网τ=ΔLΔt给出了力矩和产生的角动量之间的关系。"
+    },
+    {
+      "id": "blk-00019",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Strategy</h4>",
+      "zh": "战略",
+      "text_en": "Strategy",
+      "text_zh": "战略"
+    },
+    {
+      "id": "fs-id1792228",
+      "tag": "p",
+      "en": "<p id=\"fs-id1792228\">We can find the angular momentum by solving <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo>\n\n<mfrac>\n<mrow>\n <mtext>Δ</mtext>\n <mi fontstyle=\"italic\">L</mi>\n</mrow>\n<mrow>\n <mtext>Δ</mtext>\n <mi fontstyle=\"italic\">t</mi>\n</mrow>\n</mfrac>\n</mrow>\n</mrow>\n</mrow>\n<mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo>\n\n<mfrac>\n<mrow>\n <mtext>Δ</mtext>\n <mi fontstyle=\"italic\">L</mi>\n</mrow>\n<mrow>\n <mtext>Δ</mtext>\n <mi fontstyle=\"italic\">t</mi>\n</mrow>\n</mfrac>\n</mrow>\n</mrow>\n</mrow>\n<mrow></mrow></mrow></annotation-xml></semantics></math></span> for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow></mrow></annotation-xml></semantics></math></span>, and using the given information to calculate the torque. The final angular momentum equals the change in angular momentum, because the lazy Susan starts from rest. That is, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi><mo stretchy=\"false\">=</mo><mi>L</mi></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi><mo stretchy=\"false\">=</mo><mi>L</mi></mrow></mrow></mrow></annotation-xml></semantics></math></span>. To find the final velocity, we must calculate <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>ω</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>ω</mi></mrow></mrow></annotation-xml></semantics></math></span> from the definition of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>L</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>L</mi></mrow></mrow></annotation-xml></semantics></math></span> in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>L</mi><mo stretchy=\"false\">=</mo><mi fontstyle=\"italic\">Iω</mi></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mi>L</mi><mo stretchy=\"false\">=</mo><mi fontstyle=\"italic\">Iω</mi></mrow></mrow></mrow></annotation-xml></semantics></math></span>.</p>",
+      "zh": "我们可以通过求解得到角动量网τ=\n\n\n\n Δ\n L\n\n\n Δ\n t\n\n\n\n\n\n网τ=\n\n\n\n Δ\n L\n\n\n Δ\n t\n\n\n\n\n\n为了ΔLΔL，并使用给定的信息来计算力矩。最终的角动量等于角动量的变化，因为懒惰的苏珊是从静止开始的。那是，ΔL=LΔL=L。为了找到最终速度，我们必须计算ωω从定义LL在L=IωL=Iω.",
+      "text_en": "We can find the angular momentum by solving net τ = Δ L Δ t net τ = Δ L Δ t for Δ L Δ L , and using the given information to calculate the torque. The final angular momentum equals the change in angular momentum, because the lazy Susan starts from rest. That is, Δ L = L Δ L = L . To find the final velocity, we must calculate ω ω from the definition of L L in L = Iω L = Iω .",
+      "text_zh": "我们可以通过求解得到角动量网τ= Δ L Δ t 网τ= Δ L Δ t 为了ΔLΔL，并使用给定的信息来计算力矩。最终的角动量等于角动量的变化，因为懒惰的苏珊是从静止开始的。那是，ΔL=LΔL=L。为了找到最终速度，我们必须计算ωω从定义LL在L=IωL=Iω."
+    },
+    {
+      "id": "blk-00021",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (a)</h4>",
+      "zh": "解决方案（一）",
+      "text_en": "Solution for (a)",
+      "text_zh": "解决方案（一）"
+    },
+    {
+      "id": "fs-id1562566",
+      "tag": "p",
+      "en": "<p id=\"fs-id1562566\">Solving <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mfrac></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mfrac></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span> for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow></mrow></annotation-xml></semantics></math></span> gives</p>",
+      "zh": "解决网τ=ΔLΔt网τ=ΔLΔt为了ΔLΔL给出",
+      "text_en": "Solving net τ = Δ L Δ t net τ = Δ L Δ t for Δ L Δ L gives",
+      "text_zh": "解决网τ=ΔLΔt网τ=ΔLΔt为了ΔLΔL给出"
+    },
+    {
+      "id": "import-auto-id3063259",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3063259\">Because the force is perpendicular to <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>r</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>r</mi></mrow></mrow></annotation-xml></semantics></math></span>, we see that <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mstyle fontstyle=\"italic\"><mrow><mtext>rF</mtext></mrow></mstyle></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mstyle fontstyle=\"italic\"><mrow><mtext>rF</mtext></mrow></mstyle></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span>, so that</p>",
+      "zh": "因为力垂直于rr，我们看到网τ=射频网τ=射频， 以便",
+      "text_en": "Because the force is perpendicular to r r , we see that net τ = rF net τ = rF , so that",
+      "text_zh": "因为力垂直于rr，我们看到网τ=射频网τ=射频， 以便"
+    },
+    {
+      "id": "blk-00023",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (b)</h4>",
+      "zh": "(b) 的解决方案",
+      "text_en": "Solution for (b)",
+      "text_zh": "(b) 的解决方案"
+    },
+    {
+      "id": "fs-id3424689",
+      "tag": "p",
+      "en": "<p id=\"fs-id3424689\">The final angular velocity can be calculated from the definition of angular momentum,</p>",
+      "zh": "最终角速度可以根据角动量的定义计算，",
+      "text_en": "The final angular velocity can be calculated from the definition of angular momentum,",
+      "text_zh": "最终角速度可以根据角动量的定义计算，"
+    },
+    {
+      "id": "import-auto-id3055425",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3055425\">Solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>ω</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>ω</mi></mrow></mrow></annotation-xml></semantics></math></span> and substituting the formula for the moment of inertia of a disk into the resulting equation gives</p>",
+      "zh": "解决ωω将圆盘转动惯量的公式代入所得方程中，得出",
+      "text_en": "Solving for ω ω and substituting the formula for the moment of inertia of a disk into the resulting equation gives",
+      "text_zh": "解决ωω将圆盘转动惯量的公式代入所得方程中，得出"
+    },
+    {
+      "id": "import-auto-id2583400",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2583400\">And substituting known values into the preceding equation yields</p>",
+      "zh": "将已知值代入前面的方程得出",
+      "text_en": "And substituting known values into the preceding equation yields",
+      "text_zh": "将已知值代入前面的方程得出"
+    },
+    {
+      "id": "blk-00025",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Discussion</h4>",
+      "zh": "讨论",
+      "text_en": "Discussion",
+      "text_zh": "讨论"
+    },
+    {
+      "id": "fs-id1562545",
+      "tag": "p",
+      "en": "<p id=\"fs-id1562545\">Note that the imparted angular momentum does not depend on any property of the object but only on torque and time. The final angular velocity is equivalent to one revolution in 8.71 s (determination of the time period is left as an exercise for the reader), which is about right for a lazy Susan.</p>",
+      "zh": "请注意，所赋予的角动量不取决于物体的任何属性，而仅取决于力矩和时间。最终角速度相当于旋转一圈8.71 s（时间段的确定留给读者作为练习），这对于懒惰的苏珊来说大约是正确的。",
+      "text_en": "Note that the imparted angular momentum does not depend on any property of the object but only on torque and time. The final angular velocity is equivalent to one revolution in 8.71 s (determination of the time period is left as an exercise for the reader), which is about right for a lazy Susan.",
+      "text_zh": "请注意，所赋予的角动量不取决于物体的任何属性，而仅取决于力矩和时间。最终角速度相当于旋转一圈8.71 s（时间段的确定留给读者作为练习），这对于懒惰的苏珊来说大约是正确的。"
+    },
+    {
+      "id": "blk-00027",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\">\n  <span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">10.13</span>\n  <span class=\"os-divider\"> </span></h3>",
+      "zh": "\n  例子\n  10.13\n   ",
+      "text_en": "Example 10.13",
+      "text_zh": "例子 10.13"
+    },
+    {
+      "id": "blk-00029",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating the Torque in a Kick</h4>",
+      "zh": "计算踢中的力矩",
+      "text_en": "Calculating the Torque in a Kick",
+      "text_zh": "计算踢中的力矩"
+    },
+    {
+      "id": "import-auto-id2618001",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2618001\">The person whose leg is shown in <a href=\"10-5-angular-momentum-and-its-conservation#import-auto-id1817652\" class=\"autogenerated-content\" aria-label=\"View Figure 10.20\">Figure 10.20</a> kicks his leg by exerting a 2000-N force with his upper leg muscle. The effective perpendicular lever arm is 2.20 cm. Given the moment of inertia of the lower leg is <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mn>1.25 kg</mn><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mrow><mn>1.25 kg</mn><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span>, (a) find the angular acceleration of the leg. (b) Neglecting the gravitational force, what is the rotational kinetic energy of the leg after it has rotated through <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>57</mtext><mtext>.</mtext><mn>3º</mn></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>57</mtext><mtext>.</mtext><mn>3º</mn></mrow></mrow></mrow></annotation-xml></semantics></math></span> (1.00 rad)?</p>",
+      "zh": "图中所示腿的人10.20用力踢他的腿2000-用大腿肌肉用力N。有效垂直杠杆臂为2.20 cm。给定小腿的转动惯量为1.25 kg⋅m21.25 kg⋅m2，(a) 求腿的角加速度。 (b) 忽略重力，腿旋转经过后的旋转动能是多少57.3º57.3º (1.00 rad)?",
+      "text_en": "The person whose leg is shown in Figure 10.20 kicks his leg by exerting a 2000-N force with his upper leg muscle. The effective perpendicular lever arm is 2.20 cm. Given the moment of inertia of the lower leg is 1.25 kg ⋅ m 2 1.25 kg ⋅ m 2 , (a) find the angular acceleration of the leg. (b) Neglecting the gravitational force, what is the rotational kinetic energy of the leg after it has rotated through 57 . 3º 57 . 3º (1.00 rad)?",
+      "text_zh": "图中所示腿的人10.20用力踢他的腿2000-用大腿肌肉用力N。有效垂直杠杆臂为2.20 cm。给定小腿的转动惯量为1.25 kg⋅m21.25 kg⋅m2，(a) 求腿的角加速度。 (b) 忽略重力，腿旋转经过后的旋转动能是多少57.3º57.3º (1.00 rad)?"
+    },
+    {
+      "id": "import-auto-id1817652",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"import-auto-id1817652\"><figure data-id=\"import-auto-id1817652\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"import-auto-id1429502\" data-alt=\"The figure shows a human leg, from the thighs to the feet which is bent at the knee joint. The radius of curvature of the knee is indicated as r equal to two point two zero centimeters and the moment of inertia of the lower half of the leg is indicated as I equal to one point two five kilogram meter square. The direction of torque is indicated by a red arrow in anti-clockwise direction, near the knee.\">\n        <button type=\"button\" aria-label=\"Click to enlarge image of The figure shows a human leg, from the thighs to the feet which is bent at the knee joint. The radius of curvature of the knee is indicated as r equal to two point two zero centimeters and the moment of inertia of the lower half of the leg is indicated as I equal to one point two five kilogram meter square. The direction of torque is indicated by a red arrow in anti-clockwise direction, near the knee.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/1fec06cc545889c33660fbd80d4e63a92ecf9d5f\" data-media-type=\"image/jpg\" alt=\"The figure shows a human leg, from the thighs to the feet which is bent at the knee joint. The radius of curvature of the knee is indicated as r equal to two point two zero centimeters and the moment of inertia of the lower half of the leg is indicated as I equal to one point two five kilogram meter square. The direction of torque is indicated by a red arrow in anti-clockwise direction, near the knee.\" width=\"250\" height=\"181\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/1fec06cc545889c33660fbd80d4e63a92ecf9d5f\"></button>\n      </span>\n\n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">10.20</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The muscle in the upper leg gives the lower leg an angular acceleration and imparts rotational kinetic energy to it by exerting a torque about the knee. <math display=\"inline\"><semantics><mrow><mrow><mtext mathvariant=\"bold\">F</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext mathvariant=\"bold\">F</mtext></mrow></annotation-xml></semantics></math> is a vector that is perpendicular to <math display=\"inline\"><semantics><mrow><mrow><mtext mathvariant=\"italic\">r</mtext></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mtext mathvariant=\"italic\">r</mtext></mrow></annotation-xml></semantics></math>. This example examines the situation.</span>\n</figcaption></figure></div>",
+      "zh": "\n        \n      \n\n    \n  \n10.20\n\n\n\n   \n  大腿中的肌肉为小腿提供角加速度，并通过围绕膝盖施加力矩来向小腿传递旋转动能。FF是一个垂直于rr。这个例子检验了这种情况。\n",
+      "text_en": "Figure 10.20 The muscle in the upper leg gives the lower leg an angular acceleration and imparts rotational kinetic energy to it by exerting a torque about the knee. F F is a vector that is perpendicular to r r . This example examines the situation.",
+      "text_zh": "10.20 大腿中的肌肉为小腿提供角加速度，并通过围绕膝盖施加力矩来向小腿传递旋转动能。FF是一个垂直于rr。这个例子检验了这种情况。"
+    },
+    {
+      "id": "blk-00031",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Strategy</h4>",
+      "zh": "战略",
+      "text_en": "Strategy",
+      "text_zh": "战略"
+    },
+    {
+      "id": "fs-id2963505",
+      "tag": "p",
+      "en": "<p id=\"fs-id2963505\">The angular acceleration can be found using the rotational analog to Newton’s second law, or <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi>α</mi><mo stretchy=\"false\">=</mo><mtext>net </mtext><mspace width=\"0.25em\"></mspace></mrow><mrow><mi>τ</mi><mo stretchy=\"false\">/</mo><mi>I</mi></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mrow><mi>α</mi><mo stretchy=\"false\">=</mo><mtext>net </mtext><mspace width=\"0.25em\"></mspace></mrow><mrow><mi>τ</mi><mo stretchy=\"false\">/</mo><mi>I</mi></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span>. The moment of inertia <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>I</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>I</mi></mrow></mrow></annotation-xml></semantics></math></span> is given and the torque can be found easily from the given force and perpendicular lever arm. Once the angular acceleration <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>α</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>α</mi></mrow></mrow></annotation-xml></semantics></math></span> is known, the final angular velocity and rotational kinetic energy can be calculated.</p>",
+      "zh": "可以使用牛第二定律的旋转模拟来找到角加速度，或者α=网τ/Iα=网τ/I。转动惯量II给定，并且可以从给定的力和垂直杠杆臂轻松找到力矩。一旦角加速度αα已知的话，就可以计算出最终的角速度和旋转动能。",
+      "text_en": "The angular acceleration can be found using the rotational analog to Newton’s second law, or α = net τ / I α = net τ / I . The moment of inertia I I is given and the torque can be found easily from the given force and perpendicular lever arm. Once the angular acceleration α α is known, the final angular velocity and rotational kinetic energy can be calculated.",
+      "text_zh": "可以使用牛第二定律的旋转模拟来找到角加速度，或者α=网τ/Iα=网τ/I。转动惯量II给定，并且可以从给定的力和垂直杠杆臂轻松找到力矩。一旦角加速度αα已知的话，就可以计算出最终的角速度和旋转动能。"
+    },
+    {
+      "id": "blk-00033",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution to (a)</h4>",
+      "zh": "解决方案（一）",
+      "text_en": "Solution to (a)",
+      "text_zh": "解决方案（一）"
+    },
+    {
+      "id": "fs-id3091788",
+      "tag": "p",
+      "en": "<p id=\"fs-id3091788\">From the rotational analog to Newton’s second law, the angular acceleration <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>α</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>α</mi></mrow></mrow></annotation-xml></semantics></math></span> is</p>",
+      "zh": "从旋转模拟到牛第二定律，角加速度αα是",
+      "text_en": "From the rotational analog to Newton’s second law, the angular acceleration α α is",
+      "text_zh": "从旋转模拟到牛第二定律，角加速度αα是"
+    },
+    {
+      "id": "import-auto-id1421237",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1421237\">Because the force and the perpendicular lever arm are given and the leg is vertical so that its weight does not create a torque, the net torque is thus</p>",
+      "zh": "由于力和垂直杠杆臂已给定，并且腿是垂直的，因此其重量不会产生力矩，因此净力矩为",
+      "text_en": "Because the force and the perpendicular lever arm are given and the leg is vertical so that its weight does not create a torque, the net torque is thus",
+      "text_zh": "由于力和垂直杠杆臂已给定，并且腿是垂直的，因此其重量不会产生力矩，因此净力矩为"
+    },
+    {
+      "id": "import-auto-id2968895",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2968895\">Substituting this value for the torque and the given value for the moment of inertia into the expression for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>α</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>α</mi></mrow></mrow></annotation-xml></semantics></math></span> gives</p>",
+      "zh": "将力矩的该值和转动惯量的给定值代入表达式：αα给出",
+      "text_en": "Substituting this value for the torque and the given value for the moment of inertia into the expression for α α gives",
+      "text_zh": "将力矩的该值和转动惯量的给定值代入表达式：αα给出"
+    },
+    {
+      "id": "blk-00035",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution to (b)</h4>",
+      "zh": "(b) 的解决方案",
+      "text_en": "Solution to (b)",
+      "text_zh": "(b) 的解决方案"
+    },
+    {
+      "id": "fs-id3164133",
+      "tag": "p",
+      "en": "<p id=\"fs-id3164133\">The final angular velocity can be calculated from the kinematic expression</p>",
+      "zh": "最终角速度可以从运动学表达式计算出来",
+      "text_en": "The final angular velocity can be calculated from the kinematic expression",
+      "text_zh": "最终角速度可以从运动学表达式计算出来"
+    },
+    {
+      "id": "eip-14",
+      "tag": "p",
+      "en": "<p id=\"eip-14\">or</p>",
+      "zh": "或者",
+      "text_en": "or",
+      "text_zh": "或者"
+    },
+    {
+      "id": "eip-952",
+      "tag": "p",
+      "en": "<p id=\"eip-952\">because the initial angular velocity is zero. The kinetic energy of rotation is</p>",
+      "zh": "因为初始角速度为零。旋转的动能是",
+      "text_en": "because the initial angular velocity is zero. The kinetic energy of rotation is",
+      "text_zh": "因为初始角速度为零。旋转的动能是"
+    },
+    {
+      "id": "import-auto-id3245148",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3245148\">so it is most convenient to use the value of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><msup><mi>ω</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><msup><mi>ω</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow></mrow></mrow></annotation-xml></semantics></math></span> just found and the given value for the moment of inertia. The kinetic energy is then</p>",
+      "zh": "所以使用的值是最方便的ω2ω2刚刚找到的转动惯量的给定值。那么动能是",
+      "text_en": "so it is most convenient to use the value of ω 2 ω 2 just found and the given value for the moment of inertia. The kinetic energy is then",
+      "text_zh": "所以使用的值是最方便的ω2ω2刚刚找到的转动惯量的给定值。那么动能是"
+    },
+    {
+      "id": "blk-00037",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Discussion</h4>",
+      "zh": "讨论",
+      "text_en": "Discussion",
+      "text_zh": "讨论"
+    },
+    {
+      "id": "fs-id3202824",
+      "tag": "p",
+      "en": "<p id=\"fs-id3202824\">These values are reasonable for a person kicking his leg starting from the position shown. The weight of the leg can be neglected in part (a) because it exerts no torque when the center of gravity of the lower leg is directly beneath the pivot in the knee. In part (b), the force exerted by the upper leg is so large that its torque is much greater than that created by the weight of the lower leg as it rotates. The rotational kinetic energy given to the lower leg is enough that it could give a ball a significant velocity by transferring some of this energy in a kick.</p>",
+      "zh": "对于从所示位置开始踢腿的人来说，这些值是合理的。在(a)部分中可以忽略腿的重量，因为当小腿的重心位于膝盖枢轴的正下方时，腿的重量不施加力矩。在(b)部分中，大腿所施加的力非常大，以至于其旋转时的力矩远大于小腿的重量所产生的力矩。给予小腿的旋转动能足以通过在踢腿中传递部分能量来给球提供显着的速度。",
+      "text_en": "These values are reasonable for a person kicking his leg starting from the position shown. The weight of the leg can be neglected in part (a) because it exerts no torque when the center of gravity of the lower leg is directly beneath the pivot in the knee. In part (b), the force exerted by the upper leg is so large that its torque is much greater than that created by the weight of the lower leg as it rotates. The rotational kinetic energy given to the lower leg is enough that it could give a ball a significant velocity by transferring some of this energy in a kick.",
+      "text_zh": "对于从所示位置开始踢腿的人来说，这些值是合理的。在(a)部分中可以忽略腿的重量，因为当小腿的重心位于膝盖枢轴的正下方时，腿的重量不施加力矩。在(b)部分中，大腿所施加的力非常大，以至于其旋转时的力矩远大于小腿的重量所产生的力矩。给予小腿的旋转动能足以通过在踢腿中传递部分能量来给球提供显着的速度。"
+    },
+    {
+      "id": "blk-00039",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\" data-type=\"\">Making Connections: Conservation Laws</span></h3>",
+      "zh": "\n  建立联系：守恒定律",
+      "text_en": "Making Connections: Conservation Laws",
+      "text_zh": "建立联系：守恒定律"
+    },
+    {
+      "id": "import-auto-id2662425",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2662425\">Angular momentum, like energy and linear momentum, is conserved. This universally applicable law is another sign of underlying unity in physical laws. Angular momentum is conserved when net external torque is zero, just as linear momentum is conserved when the net external force is zero.</p>",
+      "zh": "角动量与能量和线性动量一样，是守恒的。这一普遍适用的定律是物理定律潜在统一性的另一个标志。当净外力矩为零时，角动量守恒，正如当净外力为零时，线动量守恒。",
+      "text_en": "Angular momentum, like energy and linear momentum, is conserved. This universally applicable law is another sign of underlying unity in physical laws. Angular momentum is conserved when net external torque is zero, just as linear momentum is conserved when the net external force is zero.",
+      "text_zh": "角动量与能量和线性动量一样，是守恒的。这一普遍适用的定律是物理定律潜在统一性的另一个标志。当净外力矩为零时，角动量守恒，正如当净外力为零时，线动量守恒。"
+    },
+    {
+      "id": "blk-00041",
+      "tag": "h3",
+      "en": "<h3 data-type=\"title\">Conservation of Angular Momentum</h3>",
+      "zh": "角动量守恒",
+      "text_en": "Conservation of Angular Momentum",
+      "text_zh": "角动量守恒"
+    },
+    {
+      "id": "import-auto-id2919662",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2919662\">We can now understand why Earth keeps on spinning. As we saw in the previous example, <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo></mrow><mrow><mtext>net</mtext><mspace width=\"0.25em\"></mspace></mrow><mi>τ</mi><mrow><mo stretchy=\"false\">)</mo><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo></mrow><mrow><mtext>net</mtext><mspace width=\"0.25em\"></mspace></mrow><mi>τ</mi><mrow><mo stretchy=\"false\">)</mo><mtext>Δ</mtext><mi fontstyle=\"italic\">t</mi></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span>. This equation means that, to change angular momentum, a torque must act over some period of time. Because Earth has a large angular momentum, a large torque acting over a long time is needed to change its rate of spin. So what external torques are there? Tidal friction exerts torque that is slowing Earth’s rotation, but tens of millions of years must pass before the change is very significant. Recent research indicates the length of the day was 18 h some 900 million years ago. Only the tides exert significant retarding torques on Earth, and so it will continue to spin, although ever more slowly, for many billions of years.</p>",
+      "zh": "我们现在可以理解为什么地球持续旋转。正如我们在前面的示例中看到的，ΔL=(网τ)ΔtΔL=(网τ)Δt。该方程意味着，要改变角动量，力矩必须作用一段时间。由于地球具有很大的角动量，因此需要长时间作用的大力矩来改变其自转速率。那么有哪些外部力矩呢？潮汐摩擦产生的力矩减缓了地球的自转，但必须经过数千万年，这种变化才会变得非常显着。最近的研究表明一天的长度18 h一些900万年前。只有潮汐对地球产生显着的减速力矩，因此地球将继续旋转数十亿年，尽管速度越来越慢。",
+      "text_en": "We can now understand why Earth keeps on spinning. As we saw in the previous example, Δ L = ( net τ ) Δ t Δ L = ( net τ ) Δ t . This equation means that, to change angular momentum, a torque must act over some period of time. Because Earth has a large angular momentum, a large torque acting over a long time is needed to change its rate of spin. So what external torques are there? Tidal friction exerts torque that is slowing Earth’s rotation, but tens of millions of years must pass before the change is very significant. Recent research indicates the length of the day was 18 h some 900 million years ago. Only the tides exert significant retarding torques on Earth, and so it will continue to spin, although ever more slowly, for many billions of years.",
+      "text_zh": "我们现在可以理解为什么地球持续旋转。正如我们在前面的示例中看到的，ΔL=(网τ)ΔtΔL=(网τ)Δt。该方程意味着，要改变角动量，力矩必须作用一段时间。由于地球具有很大的角动量，因此需要长时间作用的大力矩来改变其自转速率。那么有哪些外部力矩呢？潮汐摩擦产生的力矩减缓了地球的自转，但必须经过数千万年，这种变化才会变得非常显着。最近的研究表明一天的长度18 h一些900万年前。只有潮汐对地球产生显着的减速力矩，因此地球将继续旋转数十亿年，尽管速度越来越慢。"
+    },
+    {
+      "id": "import-auto-id2234548",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2234548\">What we have here is, in fact, another conservation law. If the net torque is <em data-effect=\"italics\">zero</em>, then angular momentum is constant or <em data-effect=\"italics\">conserved</em>. We can see this rigorously by considering <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac>\n<mrow>\n<mtext>Δ</mtext>\n<mi fontstyle=\"italic\">L</mi>\n</mrow>\n<mrow>\n<mtext>Δ</mtext>\n<mi fontstyle=\"italic\">t</mi>\n</mrow>\n</mfrac></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mtext>net </mtext><mspace width=\"0.25em\"></mspace><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mfrac>\n<mrow>\n<mtext>Δ</mtext>\n<mi fontstyle=\"italic\">L</mi>\n</mrow>\n<mrow>\n<mtext>Δ</mtext>\n<mi fontstyle=\"italic\">t</mi>\n</mrow>\n</mfrac></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span> for the situation in which the net torque is zero. In that case,</p>",
+      "zh": "事实上，我们这里有另一个守恒定律。如果净力矩为零，则角动量恒定或保守的。我们可以通过严格考虑来看到这一点网τ=\n\nΔ\nL\n\n\nΔ\nt\n\n网τ=\n\nΔ\nL\n\n\nΔ\nt\n\n对于净力矩为零的情况。在那种情况下，",
+      "text_en": "What we have here is, in fact, another conservation law. If the net torque is zero , then angular momentum is constant or conserved . We can see this rigorously by considering net τ = Δ L Δ t net τ = Δ L Δ t for the situation in which the net torque is zero. In that case,",
+      "text_zh": "事实上，我们这里有另一个守恒定律。如果净力矩为零，则角动量恒定或保守的。我们可以通过严格考虑来看到这一点网τ= Δ L Δ t 网τ= Δ L Δ t 对于净力矩为零的情况。在那种情况下，"
+    },
+    {
+      "id": "import-auto-id1374894",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1374894\">implying that</p>",
+      "zh": "暗示着",
+      "text_en": "implying that",
+      "text_zh": "暗示着"
+    },
+    {
+      "id": "import-auto-id3415335",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3415335\">If the change in angular momentum <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mtext>Δ</mtext><mi fontstyle=\"italic\">L</mi></mrow></mrow></annotation-xml></semantics></math></span> is zero, then the angular momentum is constant; thus,</p>",
+      "zh": "如果角动量的变化ΔLΔL为零，则角动量恒定；因此，",
+      "text_en": "If the change in angular momentum Δ L Δ L is zero, then the angular momentum is constant; thus,",
+      "text_zh": "如果角动量的变化ΔLΔL为零，则角动量恒定；因此，"
+    },
+    {
+      "id": "import-auto-id1467969",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1467969\">or</p>",
+      "zh": "或者",
+      "text_en": "or",
+      "text_zh": "或者"
+    },
+    {
+      "id": "import-auto-id1367823",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1367823\">These expressions are the <span data-type=\"term\" id=\"import-auto-id1412261\" group-by=\"l\">law of conservation of angular momentum</span>. Conservation laws are as scarce as they are important.</p>",
+      "zh": "这些表达式是角动量守恒定律。保护法既稀缺又重要。",
+      "text_en": "These expressions are the law of conservation of angular momentum . Conservation laws are as scarce as they are important.",
+      "text_zh": "这些表达式是角动量守恒定律。保护法既稀缺又重要。"
+    },
+    {
+      "id": "import-auto-id3151393",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3151393\">An example of conservation of angular momentum is seen in <a href=\"10-5-angular-momentum-and-its-conservation#import-auto-id2452786\" class=\"autogenerated-content\" aria-label=\"View Figure 10.21\">Figure 10.21</a>, in which an ice skater is executing a spin. The net torque on her is very close to zero, because there is relatively little friction between her skates and the ice and because the friction is exerted very close to the pivot point. (Both <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>F</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>F</mi></mrow></mrow></annotation-xml></semantics></math></span> and <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>r</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>r</mi></mrow></mrow></annotation-xml></semantics></math></span> are small, and so <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>τ</mi></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>τ</mi></mrow></mrow></annotation-xml></semantics></math></span> is negligibly small.) Consequently, she can spin for quite some time. She can do something else, too. She can increase her rate of spin by pulling her arms and legs in. Why does pulling her arms and legs in increase her rate of spin? The answer is that her angular momentum is constant, so that</p>",
+      "zh": "角动量守恒的一个例子见10.21，其中一名滑冰运动员正在旋转。她身上的净力矩非常接近于零，因为她的冰鞋和冰之间的摩擦力相对较小，而且摩擦力施加在非常接近枢轴点的位置。 （两个都FF和rr很小，所以ττ小到可以忽略不计。）因此，她可以旋转相当长的一段时间。她还可以做点别的事。她可以通过拉动手臂和腿来增加旋转速度。为什么拉动手臂和腿会增加旋转速度？答案是她的角动量是恒定的，所以",
+      "text_en": "An example of conservation of angular momentum is seen in Figure 10.21 , in which an ice skater is executing a spin. The net torque on her is very close to zero, because there is relatively little friction between her skates and the ice and because the friction is exerted very close to the pivot point. (Both F F and r r are small, and so τ τ is negligibly small.) Consequently, she can spin for quite some time. She can do something else, too. She can increase her rate of spin by pulling her arms and legs in. Why does pulling her arms and legs in increase her rate of spin? The answer is that her angular momentum is constant, so that",
+      "text_zh": "角动量守恒的一个例子见10.21，其中一名滑冰运动员正在旋转。她身上的净力矩非常接近于零，因为她的冰鞋和冰之间的摩擦力相对较小，而且摩擦力施加在非常接近枢轴点的位置。 （两个都FF和rr很小，所以ττ小到可以忽略不计。）因此，她可以旋转相当长的一段时间。她还可以做点别的事。她可以通过拉动手臂和腿来增加旋转速度。为什么拉动手臂和腿会增加旋转速度？答案是她的角动量是恒定的，所以"
+    },
+    {
+      "id": "import-auto-id2604506",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2604506\">Expressing this equation in terms of the moment of inertia,</p>",
+      "zh": "用转动惯量来表达这个方程，",
+      "text_en": "Expressing this equation in terms of the moment of inertia,",
+      "text_zh": "用转动惯量来表达这个方程，"
+    },
+    {
+      "id": "import-auto-id3201484",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3201484\">where the primed quantities refer to conditions after she has pulled in her arms and reduced her moment of inertia. Because <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>I</mi><mo>′</mo></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mi>I</mi><mo>′</mo></mrow></mrow></mrow></annotation-xml></semantics></math></span> is smaller, the angular velocity <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mi>ω</mi><mo>′</mo></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mi>ω</mi><mo>′</mo></mrow></mrow></mrow></annotation-xml></semantics></math></span> must increase to keep the angular momentum constant. The change can be dramatic, as the following example shows.</p>",
+      "zh": "其中启动量是指她收回手臂并减少转动惯量后的情况。因为I′I′越小，角速度ω′ω′必须增加以保持角动量恒定。这种变化可能是巨大的，如以下示例所示。",
+      "text_en": "where the primed quantities refer to conditions after she has pulled in her arms and reduced her moment of inertia. Because I ′ I ′ is smaller, the angular velocity ω ′ ω ′ must increase to keep the angular momentum constant. The change can be dramatic, as the following example shows.",
+      "text_zh": "其中启动量是指她收回手臂并减少转动惯量后的情况。因为I′I′越小，角速度ω′ω′必须增加以保持角动量恒定。这种变化可能是巨大的，如以下示例所示。"
+    },
+    {
+      "id": "import-auto-id2452786",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"import-auto-id2452786\"><figure data-id=\"import-auto-id2452786\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"import-auto-id1103870\" data-alt=\"The image a shows an ice skater spinning on the tip of her skate with both her arms and one leg extended. The image b shows the ice skater spinning on the tip of one skate, with her arms crossed and one leg supported on another.\">\n        <button type=\"button\" aria-label=\"Click to enlarge image of The image a shows an ice skater spinning on the tip of her skate with both her arms and one leg extended. The image b shows the ice skater spinning on the tip of one skate, with her arms crossed and one leg supported on another.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/be7c73bd2cd5a8845861c83453718b277357c40a\" data-media-type=\"image/jpg\" alt=\"The image a shows an ice skater spinning on the tip of her skate with both her arms and one leg extended. The image b shows the ice skater spinning on the tip of one skate, with her arms crossed and one leg supported on another.\" width=\"275\" height=\"166\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/be7c73bd2cd5a8845861c83453718b277357c40a\"></button>\n      </span>\n      <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">10.21</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">(a) An ice skater is spinning on the tip of her skate with her arms extended. Her angular momentum is conserved because the net torque on her is negligibly small. In the next image, her rate of spin increases greatly when she pulls in her arms, decreasing her moment of inertia. The work she does to pull in her arms results in an increase in rotational kinetic energy.</span>\n</figcaption></figure></div>",
+      "zh": "\n        \n      \n      \n  \n10.21\n\n\n\n   \n  (a) 一名滑冰运动员张开双臂，用冰刀尖旋转。她的角动量是守恒的，因为她身上的净力矩小得可以忽略不计。在下一张图片中，当她收回手臂时，她的旋转速度大大增加，从而减少了她的转动惯量。她拉动手臂所做的功导致旋转动能增加。\n",
+      "text_en": "Figure 10.21 (a) An ice skater is spinning on the tip of her skate with her arms extended. Her angular momentum is conserved because the net torque on her is negligibly small. In the next image, her rate of spin increases greatly when she pulls in her arms, decreasing her moment of inertia. The work she does to pull in her arms results in an increase in rotational kinetic energy.",
+      "text_zh": "10.21 (a) 一名滑冰运动员张开双臂，用冰刀尖旋转。她的角动量是守恒的，因为她身上的净力矩小得可以忽略不计。在下一张图片中，当她收回手臂时，她的旋转速度大大增加，从而减少了她的转动惯量。她拉动手臂所做的功导致旋转动能增加。"
+    },
+    {
+      "id": "blk-00043",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\">\n  <span class=\"os-title-label\">Example </span>\n  <span class=\"os-number\">10.14</span>\n  <span class=\"os-divider\"> </span></h3>",
+      "zh": "\n  例子\n  10.14\n   ",
+      "text_en": "Example 10.14",
+      "text_zh": "例子 10.14"
+    },
+    {
+      "id": "blk-00045",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Calculating the Angular Momentum of a Spinning Skater</h4>",
+      "zh": "计算旋转溜冰者的角动量",
+      "text_en": "Calculating the Angular Momentum of a Spinning Skater",
+      "text_zh": "计算旋转溜冰者的角动量"
+    },
+    {
+      "id": "import-auto-id1871721",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1871721\">Suppose an ice skater, such as the one in <a href=\"10-5-angular-momentum-and-its-conservation#import-auto-id2452786\" class=\"autogenerated-content\" aria-label=\"View Figure 10.21\">Figure 10.21</a>, is spinning at 0.800 rev/ s with her arms extended. She has a moment of inertia of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mn>2</mn><mtext>.</mtext><mtext>34</mtext><mi></mi><mrow><mspace width=\"0.25em\"></mspace><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mn>2</mn><mtext>.</mtext><mtext>34</mtext><mi></mi><mrow><mspace width=\"0.25em\"></mspace><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span> with her arms extended and of <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mn>0</mn><mtext>.</mtext><mtext>363</mtext><mi></mi><mrow><mspace width=\"0.25em\"></mspace><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mn>0</mn><mtext>.</mtext><mtext>363</mtext><mi></mi><mrow><mspace width=\"0.25em\"></mspace><mtext>kg</mtext><mo stretchy=\"false\">⋅</mo><msup><mtext>m</mtext><mrow><mn>2</mn></mrow></msup></mrow></mrow></mrow></mrow></annotation-xml></semantics></math></span>with her arms close to her body. (These moments of inertia are based on reasonable assumptions about a 60.0-kg skater.) (a) What is her angular velocity in revolutions per second after she pulls in her arms? (b) What is her rotational kinetic energy before and after she does this?</p>",
+      "zh": "假设有一位滑冰运动员，例如图中的滑冰运动员10.21，正在旋转0.800 rev/ s 张开双臂。她的转动惯量为2.34千克⋅m22.34千克⋅m2她张开双臂0.363千克⋅m20.363千克⋅m2她的手臂靠近她的身体。 （这些转动惯量基于关于60.0-kg 滑冰者。） (a) 在她收回手臂后，她的角速度是多少？ (b) 她这样做之前和之后的旋转动能是多少？",
+      "text_en": "Suppose an ice skater, such as the one in Figure 10.21 , is spinning at 0.800 rev/ s with her arms extended. She has a moment of inertia of 2 . 34 kg ⋅ m 2 2 . 34 kg ⋅ m 2 with her arms extended and of 0 . 363 kg ⋅ m 2 0 . 363 kg ⋅ m 2 with her arms close to her body. (These moments of inertia are based on reasonable assumptions about a 60.0-kg skater.) (a) What is her angular velocity in revolutions per second after she pulls in her arms? (b) What is her rotational kinetic energy before and after she does this?",
+      "text_zh": "假设有一位滑冰运动员，例如图中的滑冰运动员10.21，正在旋转0.800 rev/ s 张开双臂。她的转动惯量为2.34千克⋅m22.34千克⋅m2她张开双臂0.363千克⋅m20.363千克⋅m2她的手臂靠近她的身体。 （这些转动惯量基于关于60.0-kg 滑冰者。） (a) 在她收回手臂后，她的角速度是多少？ (b) 她这样做之前和之后的旋转动能是多少？"
+    },
+    {
+      "id": "blk-00047",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Strategy</h4>",
+      "zh": "战略",
+      "text_en": "Strategy",
+      "text_zh": "战略"
+    },
+    {
+      "id": "fs-id1034064",
+      "tag": "p",
+      "en": "<p id=\"fs-id1034064\">In the first part of the problem, we are looking for the skater’s angular velocity <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>ω</mi><mo>′</mo></mrow><mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>ω</mi><mo>′</mo></mrow><mrow></mrow></mrow></annotation-xml></semantics></math></span> after she has pulled in her arms. To find this quantity, we use the conservation of angular momentum and note that the moments of inertia and initial angular velocity are given. To find the initial and final kinetic energies, we use the definition of rotational kinetic energy given by</p>",
+      "zh": "在问题的第一部分中，我们正在寻找溜冰者的角速度ω′ω′当她把自己拉进怀里之后。为了找到这个量，我们使用角动量守恒，并注意给出了转动惯量和初始角速度。为了找到初始和最终动能，我们使用旋转动能的定义：",
+      "text_en": "In the first part of the problem, we are looking for the skater’s angular velocity ω ′ ω ′ after she has pulled in her arms. To find this quantity, we use the conservation of angular momentum and note that the moments of inertia and initial angular velocity are given. To find the initial and final kinetic energies, we use the definition of rotational kinetic energy given by",
+      "text_zh": "在问题的第一部分中，我们正在寻找溜冰者的角速度ω′ω′当她把自己拉进怀里之后。为了找到这个量，我们使用角动量守恒，并注意给出了转动惯量和初始角速度。为了找到初始和最终动能，我们使用旋转动能的定义："
+    },
+    {
+      "id": "blk-00049",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (a)</h4>",
+      "zh": "解决方案（一）",
+      "text_en": "Solution for (a)",
+      "text_zh": "解决方案（一）"
+    },
+    {
+      "id": "fs-id2618396",
+      "tag": "p",
+      "en": "<p id=\"fs-id2618396\">Because torque is negligible (as discussed above), the conservation of angular momentum given in <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mrow><mrow><mi fontstyle=\"italic\">Iω</mi><mo stretchy=\"false\">=</mo><mi>I</mi><mo>′</mo></mrow><mi>ω</mi><mo>′</mo></mrow></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mrow><mrow><mi fontstyle=\"italic\">Iω</mi><mo stretchy=\"false\">=</mo><mi>I</mi><mo>′</mo></mrow><mi>ω</mi><mo>′</mo></mrow></mrow></mrow></annotation-xml></semantics></math></span> is applicable. Thus,</p>",
+      "zh": "由于力矩可以忽略不计（如上所述），角动量守恒为Iω=I′ω′Iω=I′ω′是适用的。因此，",
+      "text_en": "Because torque is negligible (as discussed above), the conservation of angular momentum given in Iω = I ′ ω ′ Iω = I ′ ω ′ is applicable. Thus,",
+      "text_zh": "由于力矩可以忽略不计（如上所述），角动量守恒为Iω=I′ω′Iω=I′ω′是适用的。因此，"
+    },
+    {
+      "id": "import-auto-id1429548",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1429548\">or</p>",
+      "zh": "或者",
+      "text_en": "or",
+      "text_zh": "或者"
+    },
+    {
+      "id": "import-auto-id3342327",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3342327\">Solving for <span class=\"os-math-in-para\"><math display=\"inline\"><semantics><mrow><mrow><mrow><mi>ω</mi><mo>′</mo></mrow></mrow></mrow><annotation-xml encoding=\"MathML-Content\"><mrow><mrow><mi>ω</mi><mo>′</mo></mrow></mrow></annotation-xml></semantics></math></span>and substituting known values into the resulting equation gives</p>",
+      "zh": "解决ω′ω′将已知值代入所得方程得出",
+      "text_en": "Solving for ω ′ ω ′ and substituting known values into the resulting equation gives",
+      "text_zh": "解决ω′ω′将已知值代入所得方程得出"
+    },
+    {
+      "id": "blk-00051",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Solution for (b)</h4>",
+      "zh": "(b) 的解决方案",
+      "text_en": "Solution for (b)",
+      "text_zh": "(b) 的解决方案"
+    },
+    {
+      "id": "fs-id2832773",
+      "tag": "p",
+      "en": "<p id=\"fs-id2832773\">Rotational kinetic energy is given by</p>",
+      "zh": "旋转动能由下式给出",
+      "text_en": "Rotational kinetic energy is given by",
+      "text_zh": "旋转动能由下式给出"
+    },
+    {
+      "id": "import-auto-id2055423",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2055423\">The initial value is found by substituting known values into the equation and converting the angular velocity to rad/s:</p>",
+      "zh": "将已知值代入方程并将角速度转换为 rad/s 即可找到初始值：",
+      "text_en": "The initial value is found by substituting known values into the equation and converting the angular velocity to rad/s:",
+      "text_zh": "将已知值代入方程并将角速度转换为 rad/s 即可找到初始值："
+    },
+    {
+      "id": "import-auto-id2653529",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2653529\">The final rotational kinetic energy is</p>",
+      "zh": "最终的旋转动能为",
+      "text_en": "The final rotational kinetic energy is",
+      "text_zh": "最终的旋转动能为"
+    },
+    {
+      "id": "import-auto-id1461480",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id1461480\">Substituting known values into this equation gives</p>",
+      "zh": "将已知值代入该方程可得出",
+      "text_en": "Substituting known values into this equation gives",
+      "text_zh": "将已知值代入该方程可得出"
+    },
+    {
+      "id": "blk-00053",
+      "tag": "h4",
+      "en": "<h4 data-type=\"title\">Discussion</h4>",
+      "zh": "讨论",
+      "text_en": "Discussion",
+      "text_zh": "讨论"
+    },
+    {
+      "id": "fs-id2666531",
+      "tag": "p",
+      "en": "<p id=\"fs-id2666531\">In both parts, there is an impressive increase. First, the final angular velocity is large, although most world-class skaters can achieve spin rates about this great. Second, the final kinetic energy is much greater than the initial kinetic energy. The increase in rotational kinetic energy comes from work done by the skater in pulling in her arms. This work is internal work that depletes some of the skater’s food energy.</p>",
+      "zh": "在这两个部分，都有令人印象深刻的增长。首先，最终角速度很大，尽管大多数世界级滑冰运动员都可以达到如此大的旋转速度。其次，最终的动能远大于初始的动能。旋转动能的增加来自滑冰者拉动手臂所做的功。这项功是内部功，会消耗滑冰者的一些食物能量。",
+      "text_en": "In both parts, there is an impressive increase. First, the final angular velocity is large, although most world-class skaters can achieve spin rates about this great. Second, the final kinetic energy is much greater than the initial kinetic energy. The increase in rotational kinetic energy comes from work done by the skater in pulling in her arms. This work is internal work that depletes some of the skater’s food energy.",
+      "text_zh": "在这两个部分，都有令人印象深刻的增长。首先，最终角速度很大，尽管大多数世界级滑冰运动员都可以达到如此大的旋转速度。其次，最终的动能远大于初始的动能。旋转动能的增加来自滑冰者拉动手臂所做的功。这项功是内部功，会消耗滑冰者的一些食物能量。"
+    },
+    {
+      "id": "import-auto-id2075196",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id2075196\">There are several other examples of objects that increase their rate of spin because something reduced their moment of inertia. Tornadoes are one example. Storm systems that create tornadoes are slowly rotating. When the radius of rotation narrows, even in a local region, angular velocity increases, sometimes to the furious level of a tornado. Earth is another example. Our planet was born from a huge cloud of gas and dust, the rotation of which came from turbulence in an even larger cloud. Gravitational forces caused the cloud to contract, and the rotation rate increased as a result. (See <a href=\"10-5-angular-momentum-and-its-conservation#import-auto-id1907322\" class=\"autogenerated-content\" aria-label=\"View Figure 10.22\">Figure 10.22</a>.)</p>",
+      "zh": "还有其他几个物体因为某些东西减少了转动惯量而增加旋转速度的例子。龙卷风就是一个例子。产生龙卷风的风暴系统正在缓慢旋转。当旋转半径变窄时，即使在局部区域，角速度也会增加，有时会达到龙卷风的猛烈程度。地球是另一个例子。我们的星球诞生于巨大的气体和尘埃云，其旋转来自于更大云中的湍流。重力导致云收缩，旋转速度因此增加。 （看10.22.)",
+      "text_en": "There are several other examples of objects that increase their rate of spin because something reduced their moment of inertia. Tornadoes are one example. Storm systems that create tornadoes are slowly rotating. When the radius of rotation narrows, even in a local region, angular velocity increases, sometimes to the furious level of a tornado. Earth is another example. Our planet was born from a huge cloud of gas and dust, the rotation of which came from turbulence in an even larger cloud. Gravitational forces caused the cloud to contract, and the rotation rate increased as a result. (See Figure 10.22 .)",
+      "text_zh": "还有其他几个物体因为某些东西减少了转动惯量而增加旋转速度的例子。龙卷风就是一个例子。产生龙卷风的风暴系统正在缓慢旋转。当旋转半径变窄时，即使在局部区域，角速度也会增加，有时会达到龙卷风的猛烈程度。地球是另一个例子。我们的星球诞生于巨大的气体和尘埃云，其旋转来自于更大云中的湍流。重力导致云收缩，旋转速度因此增加。 （看10.22.)"
+    },
+    {
+      "id": "import-auto-id1907322",
+      "tag": "div",
+      "en": "<div class=\"os-figure\" id=\"import-auto-id1907322\"><figure data-id=\"import-auto-id1907322\" class=\"ui-has-child-figcaption\"><span data-type=\"media\" id=\"import-auto-id1561030\" data-alt=\"The first figure shows a cloud of dust and gas,which is in the shape of a distorted circle, rotating in anti-clockwise direction with an angular velocity omega, indicated by a curved black arrow, and having an angular momentum L. The second figure shows an elliptical cloud of dust with the Sun in the middle of it, rotating in anti-clockwise direction with an angular velocity omega dash, indicated by a curved black arrow, and having an angular momentum L. The third figure depicts the Solar System, with the Sun in the middle of it and the various planets revolve around it in their respective elliptical orbits in anti-clockwise direction, which is indicated by arrows. The angular momentum remains L.\">\n        <button type=\"button\" aria-label=\"Click to enlarge image of The first figure shows a cloud of dust and gas,which is in the shape of a distorted circle, rotating in anti-clockwise direction with an angular velocity omega, indicated by a curved black arrow, and having an angular momentum L. The second figure shows an elliptical cloud of dust with the Sun in the middle of it, rotating in anti-clockwise direction with an angular velocity omega dash, indicated by a curved black arrow, and having an angular momentum L. The third figure depicts the Solar System, with the Sun in the middle of it and the various planets revolve around it in their respective elliptical orbits in anti-clockwise direction, which is indicated by arrows. The angular momentum remains L.\" class=\"image-button-wrapper\"><img src=\"/apps/image-cdn/v1/f=webp/apps/archive/20260604.144757/resources/b9d81d5f9bf28ab436c2d1a0737eb07fd803425c\" data-media-type=\"image/jpg\" alt=\"The first figure shows a cloud of dust and gas,which is in the shape of a distorted circle, rotating in anti-clockwise direction with an angular velocity omega, indicated by a curved black arrow, and having an angular momentum L. The second figure shows an elliptical cloud of dust with the Sun in the middle of it, rotating in anti-clockwise direction with an angular velocity omega dash, indicated by a curved black arrow, and having an angular momentum L. The third figure depicts the Solar System, with the Sun in the middle of it and the various planets revolve around it in their respective elliptical orbits in anti-clockwise direction, which is indicated by arrows. The angular momentum remains L.\" width=\"350\" height=\"249\" loading=\"lazy\" data-original-src=\"/apps/archive/20260604.144757/resources/b9d81d5f9bf28ab436c2d1a0737eb07fd803425c\"></button>\n      </span>\n\n    <figcaption class=\"os-caption-container\">\n  <span class=\"os-title-label\">Figure </span>\n<span class=\"os-number\">10.22</span>\n\n\n\n  <span class=\"os-divider\"> </span>\n  <span class=\"os-caption\">The Solar System coalesced from a cloud of gas and dust that was originally rotating. The orbital motions and spins of the planets are in the same direction as the original spin and conserve the angular momentum of the parent cloud.</span>\n</figcaption></figure></div>",
+      "zh": "\n        \n      \n\n    \n  \n10.22\n\n\n\n   \n  太阳系由最初旋转的气体和尘埃云合并而成。行星的轨道运动和自旋与原始自旋方向相同，并且保持母云的角动量。\n",
+      "text_en": "Figure 10.22 The Solar System coalesced from a cloud of gas and dust that was originally rotating. The orbital motions and spins of the planets are in the same direction as the original spin and conserve the angular momentum of the parent cloud.",
+      "text_zh": "10.22 太阳系由最初旋转的气体和尘埃云合并而成。行星的轨道运动和自旋与原始自旋方向相同，并且保持母云的角动量。"
+    },
+    {
+      "id": "import-auto-id3047642",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3047642\">In case of human motion, one would not expect angular momentum to be conserved when a body interacts with the environment as its foot pushes off the ground. Astronauts floating in space aboard the International Space Station have no angular momentum relative to the inside of the ship if they are motionless. Their bodies will continue to have this zero value no matter how they twist about as long as they do not give themselves a push off the side of the vessel.</p>",
+      "zh": "就人体运动而言，当身体的脚离开地面时与环境相互作用时，人们不会期望角动量守恒。漂浮在国际空间站太空中的宇航员如果静止不动，则相对于飞船内部没有角动量。无论他们如何扭转，只要他们不将自己推离容器的侧面，他们的身体就会继续保持这个零值。",
+      "text_en": "In case of human motion, one would not expect angular momentum to be conserved when a body interacts with the environment as its foot pushes off the ground. Astronauts floating in space aboard the International Space Station have no angular momentum relative to the inside of the ship if they are motionless. Their bodies will continue to have this zero value no matter how they twist about as long as they do not give themselves a push off the side of the vessel.",
+      "text_zh": "就人体运动而言，当身体的脚离开地面时与环境相互作用时，人们不会期望角动量守恒。漂浮在国际空间站太空中的宇航员如果静止不动，则相对于飞船内部没有角动量。无论他们如何扭转，只要他们不将自己推离容器的侧面，他们的身体就会继续保持这个零值。"
+    },
+    {
+      "id": "blk-00055",
+      "tag": "h3",
+      "en": "<h3 class=\"os-title\" data-type=\"title\">\n  <span class=\"os-title-label\">Check Your Understanding</span></h3>",
+      "zh": "\n  检查你的理解情况",
+      "text_en": "Check Your Understanding",
+      "text_zh": "检查你的理解情况"
+    },
+    {
+      "id": "fs-id2617631",
+      "tag": "p",
+      "en": "<p id=\"fs-id2617631\"> Is angular momentum completely analogous to linear momentum? What, if any, are their differences?</p>",
+      "zh": "角动量与线性动量完全相似吗？如果有的话，它们的区别是什么？",
+      "text_en": "Is angular momentum completely analogous to linear momentum? What, if any, are their differences?",
+      "text_zh": "角动量与线性动量完全相似吗？如果有的话，它们的区别是什么？"
+    },
+    {
+      "id": "blk-00057",
+      "tag": "h4",
+      "en": "<h4 class=\"solution-title\" data-type=\"title\">\n  <span class=\"os-text\">Solution</span></h4>",
+      "zh": "\n  解决方案",
+      "text_en": "Solution",
+      "text_zh": "解决方案"
+    },
+    {
+      "id": "import-auto-id3174690",
+      "tag": "p",
+      "en": "<p id=\"import-auto-id3174690\">Yes, angular and linear momentums are completely analogous. While they are exact analogs they have different units and are not directly inter-convertible like forms of energy are.</p>",
+      "zh": "是的，角动量和线性动量是完全相似的。虽然它们是精确的类似物，但它们具有不同的单位，并且不能像能量形式那样直接相互转换。",
+      "text_en": "Yes, angular and linear momentums are completely analogous. While they are exact analogs they have different units and are not directly inter-convertible like forms of energy are.",
+      "text_zh": "是的，角动量和线性动量是完全相似的。虽然它们是精确的类似物，但它们具有不同的单位，并且不能像能量形式那样直接相互转换。"
+    }
+  ]
+}
