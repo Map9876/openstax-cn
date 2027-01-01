@@ -1,4 +1,4 @@
-// 架构 v8 门禁：多 NPC 互相监督接力、CI 仅静态检查/自动合并/记账、零签发脚本
+// 休息模式门禁：NPC 接力与定时唤醒全停用，CI 仅静态检查/自动合并/同步
 import fs from 'node:fs';
 
 const yml = fs.readFileSync('.cnb.yml', 'utf8');
@@ -40,20 +40,16 @@ const checks = [
   ['push 2 CPU + fail-fast + 5 checks', /runner:\s*\n\s*cpus:\s*2/.test(push) && /set -e/.test(push)
     && ['check-data', 'check-plan-docs', 'check-relay', 'check-site', 'check-site-catalog']
       .every((n) => push.includes(`node tools/${n}.mjs`))],
-  ['NPC issue/PR 评论互相 @ 且同锁去抖', /\*npc/.test(npcEvent)
-    && /type:\s*npc:go/.test(prNpcEvent)
-    && /key:\s*npc-issue-\$CNB_ISSUE_IID/.test(yml)
-    && /key:\s*npc-pr-\$CNB_PULL_REQUEST_IID/.test(yml)
-    && /wait:\s*true/.test(yml) && /cancel-in-wait:\s*true/.test(yml)
-    && !/dispatch-gate/.test(yml)],
+  ['休息模式：NPC 评论事件停用', !npcEvent.includes('npc:go') && !prNpcEvent.includes('npc:go')
+    && !/issue\.comment@npc/.test(yml) && !/pull_request\.comment@npc/.test(yml)],
   ['auto-merge gate', yml.includes('node tools/auto-merge.mjs')
     && yml.includes('OpenStax-cn-secrets')
     && /-\s*\*auto_merge/.test(main.get('pull_request') || '')
     && /\*auto_merge/.test(main.get('pull_request.mergeable') || '')],
   ['merged -> progress 记账（不派工）', /\*?progress/.test(merged) && /node tools\/progress\.mjs/.test(merged)
     && !/type:\s*npc:go/.test(merged)],
-  ['Overseer 保底巡检', /role:\s*Overseer/.test(cron10) && /type:\s*npc:go/.test(cron10)
-    && /crontab: \*\/10 \* \* \* \*/.test(yml)],
+  ['NPC 定时/手动唤醒全停用', !/type:\s*npc:go/.test(cron10) && !/role:\s*Overseer/.test(yml)
+    && !/crontab: \*\/10 \* \* \* \*/.test(yml) && !/api_trigger:/.test(yml)],
   ['config v8', cfg.issue_max_comments === 40 && cfg.relay_interval_minutes === 10
     && cfg.auto_merge === true && cfg.batch_size === 36 && cfg.max_pages_per_run === 36
     && cfg.max_pages_per_run === cfg.batch_size && Array.isArray(cfg.priority_books)

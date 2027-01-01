@@ -1,6 +1,6 @@
-# OpenStax-cn: 2 CPU + 多 NPC 互相监督接力（架构 v8）+ 大批量翻译 + PR 自动合并
+# OpenStax-cn: 暂停全部 NPC 接力与定时唤醒（休息模式）+ PR 自动合并
 # 角色与互相监督规则见 .cnb/settings.yml；执行规格见 docs/guides/；协作状态见 docs/ops/
-# CI 只做三件事：静态校验、PR 自动合并、保底唤醒；调度/监督全部由 NPC 互相 @ 完成。
+# 按总任务要求暂停翻译与 NPC 自动接力；保留静态校验、兼容层重建、PR 自动合并与 GitHub 同步。
 
 .auto_merge: &auto_merge
   lock:
@@ -93,24 +93,7 @@ $:
             set -e
             node scripts/sync-github.mjs
 
-  issue.comment@npc:
-    - *npc
-
-  # PR 评论也可互相 @（评审/督办/交班），与 Issue 共用同一把锁，防止自激
-  pull_request.comment@npc:
-    - lock:
-        key: npc-pr-$CNB_PULL_REQUEST_IID
-        expires: 7200
-        wait: true
-        timeout: 7200
-        cancel-in-wait: true
-      runner:
-        cpus: 2
-      docker:
-        image: cnbcool/default-npc:latest
-      stages:
-        - name: npc-go
-          type: npc:go
+  # 休息模式：停用 NPC 评论接力事件，NPC 不再被 @ 唤醒
 
 main:
   pull_request:
@@ -152,35 +135,4 @@ main:
               git push origin HEAD:main
             fi
 
-  # 保底唤醒：每 10 分钟由监督 NPC 检查是否停滞，不中断正在运行的 NPC
-  "crontab: */10 * * * *":
-    - runner:
-        cpus: 2
-      docker:
-        image: cnbcool/default-npc:latest
-      stages:
-        - name: npc-go
-          type: npc:go
-          options:
-            role: Overseer
-            systemPrompt: 你是 OpenStax-cn 的监督者 Overseer（架构 v8），执行规格见 docs/guides/overseer.md。
-            userPrompt: |
-              定时巡检：按 docs/guides/overseer.md 检查当前承接 Issue 的最近活动与在途 Translator/Reviewer。
-              有在途会话则直接结束、不评论；无活动超 10 分钟则发一条【监督唤醒】@工作模式 的接力评论，催促对应角色继续。
-              无待办时直接结束、不评论。禁止改 queue.json/heartbeat.json/batches.json，禁止手工合并 PR。
-
-  api_trigger:
-    - runner:
-        cpus: 2
-      docker:
-        image: cnbcool/default-npc:latest
-      stages:
-        - name: npc-go
-          type: npc:go
-          options:
-            role: Overseer
-            systemPrompt: 你是 OpenStax-cn 的监督者 Overseer（架构 v8），执行规格见 docs/guides/overseer.md。
-            userPrompt: |
-              手动巡检：按 docs/guides/overseer.md 检查当前承接 Issue 的最近活动与在途 Translator/Reviewer。
-              有在途会话则直接结束、不评论；无活动超 10 分钟则发一条【监督唤醒】@工作模式 的接力评论，催促对应角色继续。
-              无待办时直接结束、不评论。禁止改 queue.json/heartbeat.json/batches.json，禁止手工合并 PR。
+  # 休息模式：停用 Overseer 定时巡检唤醒
